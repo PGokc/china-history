@@ -6607,6 +6607,71 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV259WuxiInscriptionShowsCliffAndRubbingSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("刻于祁阳浯溪")
+        let event = app.buttons["search_event_v259_wuxi"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历六年六月（771）"].exists)
+        shot("v259-wuxi-event", app)
+
+        let inscription = app.buttons["eventObject_v259_obj_wuxi"]
+        reach(inscription, in: app)
+        inscription.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["从祁阳浯溪原刻读元结与颜真卿"].exists)
+        shot("v259-wuxi-cliff", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let rubbing = app.buttons["source_v259_wuxi_rub"]
+        reach(rubbing, in: app)
+        XCTAssertTrue(rubbing.isHittable)
+        let license = app.buttons["source_v259_cc"]
+        reach(license, in: app)
+        XCTAssertLessThan(license.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v259-wuxi-sources", app)
+    }
+
+    @MainActor func testV259FiveOxenShowsPaintingAndLinksHanHuang() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("五牛图")
+        let painting = app.buttons["search_object_v259_obj_oxen"]
+        reach(painting, in: app)
+        painting.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 8))
+        shot("v259-oxen-painting", app)
+
+        let painter = app.buttons["explore_t_hanhuang"]
+        reach(painter, in: app)
+        painter.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "韩滉")
+        openArticle(in: app)
+        shot("v259-han-reading", app)
+    }
+
     @MainActor func testV258PrincessDiplomaLinksHerBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

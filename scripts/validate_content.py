@@ -5897,3 +5897,28 @@ if d['version'] >= 232:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v258_')]
   assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
  print('V232 PASS: staged Lulong appointments, army migration, royal fosterage, fiscal changes and late Du Fu sources verified')
+
+if d['version'] >= 233:
+ records = {row['id']: row for row in d['events']}
+ objects = {row['id']: row for row in d['objects']}
+ assert records['v259_household_money']['year'] == '大历四年正月（769）'
+ assert records['v259_tax_rate']['year'] == '大历五年三月（770）'
+ assert records['v259_household_money']['objects'] == []
+ assert records['v259_tax_rate']['objects'] == ['v259_obj_tax']
+ assert {'t_yuanjie', 't_wanghong', 't_limian'} <= set(records['v259_southern_policy']['people'])
+ assert records['v259_zhuxicai_end']['year'] != records['v259_zhuci_confirm']['year']
+ assert records['v259_wuxi']['objects'] == ['v259_obj_wuxi']
+ assert {'v259_wuxi_museum', 'v259_wuxi_rub', 'v259_wuxi_photo', 'v259_cc'} <= set(objects['v259_obj_wuxi']['sources'])
+ assert 'CC BY-SA 4.0' in objects['v259_obj_wuxi']['note']
+ assert 't_hanhuang' in objects['v259_obj_oxen']['people'] and 'v259_ox_museum' in objects['v259_obj_oxen']['sources']
+ for key, digest in (
+  ('v259_obj_wuxi', 'fcfee1929e056458b2b3de77c53e7a6d817e6fa472172354ec2034bcbe8eb7b7'),
+  ('v259_obj_oxen', '3780b2f2dcb344b715466d47b4ffb6e2b9e0104e7fdf2d60a93ca22a0f33d0a8'),
+ ):
+  path = image_path(objects[key]['image'])
+  assert hashlib.sha256(path.read_bytes()).hexdigest() == digest
+  Image.open(path).verify()
+ for pid in ('t_yuanjie', 't_wanghong', 't_limian', 't_hanhuang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v259_')]
+  assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
+ print('V233 PASS: separate household and grain taxes, southern government, Lulong succession and two licensed heritage images verified')
