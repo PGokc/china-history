@@ -5704,3 +5704,20 @@ if d['version']>=221:
  assert ('t_yanjiming','t_yangaoqing','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_yangaoqing','t_yuanlvqian','t_liguangbi','t_yanzhenqing'))
  print('V221 PASS: rebellion opening, phased Tongguan defense, Changshan supply and separately dated memorial linked')
+
+if d['version']>=222:
+ records={row['id']:row for row in d['events']}
+ contexts={row['person']:row for row in d['reignContexts']}
+ assert all(records['v248_'+key]['sortYear']==756 for key in ('jiashan','lingbao','west','enthrone','seal','wax'))
+ assert records['v248_enthrone']['year'].startswith('至德元载七月')
+ assert records['v248_seal']['year'].startswith('至德元载八月')
+ assert {'v248_enthrone','v248_seal','v248_wax'}<=set(contexts['t_suzong']['events'])
+ assert 'v43t_mawei_lingwu' not in contexts['t_suzong']['events']
+ assert records['v248_west']['objects']==records['v43t_mawei_lingwu']['objects']==['v248_obj_shu']
+ assert {'t_duhongjian','t_peimian'}<=set(records['v248_stocks']['people'])
+ assert ('t_litan','t_suzong','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert all(len(articles[pid]['sections'])>=5 for pid in ('t_duhongjian','t_peimian','t_litan'))
+ painting=next(row for row in d['objects'] if row['id']=='v248_obj_shu')
+ assert 'v248_shu' in painting['sources'] and 'CC BY 4.0' in painting['note']
+ Image.open(image_path(painting['image'])).verify()
+ print('V222 PASS: two routes, distinct accession and transfer, and related source image and biographies verified')

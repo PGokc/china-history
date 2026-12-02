@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV248ShuRouteLinksPaintingWithDatingEvidence() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("玄宗经散关入蜀")
+        let event = app.buttons["search_event_v248_west"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["天宝十五载六月—至德元载七月（756）"].exists)
+        shot("v248-shu-route", app)
+
+        let painting = app.buttons["eventObject_v248_obj_shu"]
+        reach(painting, in: app)
+        painting.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["绢本青绿山水中的玄宗入蜀故事"].exists)
+        shot("v248-painting", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v248_shu"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v248-painting-sources", app)
+    }
+
+    @MainActor func testV248ShuofangInventoryLeadsToDuHongjianReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("朔方造册")
+        let event = app.buttons["search_event_v248_stocks"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        shot("v248-stock-report", app)
+
+        let official = app.buttons["explore_t_duhongjian"]
+        reach(official, in: app)
+        official.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "杜鸿渐")
+        openArticle(in: app)
+        shot("v248-duhongjian", app)
+    }
+
     @MainActor func testV247ChangshanLinksLaterDraftAndOfficial() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
