@@ -6299,3 +6299,31 @@ if d['version'] >= 249:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V249 PASS: intercalary fiscal return, surrender stages, civilian and military relief, five biographies and five documents verified')
+
+if d['version'] >= 250:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v276_')]
+ assert len(additions) >= 32 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ stages = ('offer','offer_withdrawn','ziqing_war','yun_turns','ziqing_three','three_offices','prefect_troops')
+ assert [records['v276_' + key]['sortYear'] for key in stages] == [818, 818, 818, 819, 819, 819, 819]
+ body = items['v276_obj_split']['body']
+ assert all(phrase in body for phrase in ('郓、曹、濮','淄、青、齐、登、莱','兖、海、沂、密','仓库'))
+ assert '冒领' in items['v274_obj_inquest']['body'] and '仍有歧异' in items['v274_obj_inquest']['note']
+ assert all('v274_obj_inquest' in records['v276_' + key]['objects'] for key in ('inquest_ledgers','inquest_review'))
+ assert 'v60_obj_famen' in records['v276_famen']['objects']
+ assert '不能由此判定唐廷已经普遍取消摊逃' in items['v276_obj_households']['body']
+ for pid in ('t_lishidao','t_liuwu_zq','t_yangyuling','t_libo_yuanhe','t_huangfubo'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v276_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('split','households','cloth','relic','crocodile'):
+  item = items['v276_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V250 PASS: staged Ziqing transfer, inquest uncertainty, tax and relic links, five readings and five documents verified')

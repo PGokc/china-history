@@ -1,5 +1,5 @@
 {
-  "version": 249,
+  "version": 250,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3790,7 +3790,9 @@
         "v274_han",
         "v274_wu",
         "v275_chron",
-        "v275_pei"
+        "v275_pei",
+        "v276_b",
+        "v276_yang"
       ],
       "dynasty": "tang"
     },
@@ -4190,7 +4192,9 @@
         "v273_b",
         "v275_chron",
         "v275_han",
-        "v275_stele"
+        "v275_stele",
+        "v276_relic",
+        "v276_croc"
       ],
       "dynasty": "tang"
     },
@@ -28950,7 +28954,10 @@
         "v272_t238",
         "v273_b",
         "v272_jiang",
-        "v271_jifu"
+        "v271_jifu",
+        "v276_b",
+        "v276_yang",
+        "v276_liu"
       ]
     },
     {
@@ -29027,7 +29034,8 @@
         "v274_wu",
         "v273_b",
         "v273_cai",
-        "v274_ly"
+        "v274_ly",
+        "v276_b"
       ]
     },
     {
@@ -29178,6 +29186,103 @@
         "v275_chron",
         "v273_b",
         "v275_kong"
+      ]
+    },
+    {
+      "id": "t_lishidao",
+      "name": "李师道",
+      "call": "承李师古领平卢淄青，进献三州之议未行",
+      "summary": "领辖淄青诸州多年。淮西战事中，后续调查指其一方与武元衡案有关。818年上表愿献三州又反悔，819年为部将刘悟所杀。",
+      "note": "武元衡案的早期供词、郓州簿书和819年复讯有歧异。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_shi",
+        "v275_chron",
+        "v276_b",
+        "v274_ly",
+        "v276_liu",
+        "v274_wu"
+      ]
+    },
+    {
+      "id": "t_liuwu_zq",
+      "name": "刘悟",
+      "call": "原为淄青军将，郓州换帅后被调往义成",
+      "summary": "曾奉李师道命领军，819年率部转向，击杀李师道并向朝廷归降。朝廷授他义成节度使，原有淄青地区另分三道。",
+      "note": "刘悟在郓州短暂署官与其后正式受诏领义成，应分阶段阅读。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_liu",
+        "v275_chron",
+        "v276_b",
+        "v276_shi",
+        "v276_yang"
+      ]
+    },
+    {
+      "id": "t_yangyuling",
+      "name": "杨于陵",
+      "call": "以户部侍郎宣抚淄青，奉命核簿分道",
+      "summary": "819年淄青易主后奉命宣抚，参看图籍、行程、兵马、仓库，把十二州划作三道，随后朝廷另任各道主官。",
+      "note": "史籍有“杨於陵”写法。宣抚和经度区划不等同于本人出任三道节度。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_yang",
+        "v276_b",
+        "v275_chron",
+        "v276_liu"
+      ]
+    },
+    {
+      "id": "t_libo_yuanhe",
+      "name": "李渤",
+      "call": "据渭南、阌乡所闻，奏议逃户税摊派",
+      "summary": "819年奉使路上听闻部分乡县户数锐减，认为把逃户未缴的税转给比邻会引来更多逃亡，上奏请求调整。",
+      "note": "阌乡的阌读 wén。奏疏户数属于沿路所闻。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_bo",
+        "v276_b",
+        "v275_chron"
+      ]
+    },
+    {
+      "id": "t_huangfubo",
+      "name": "皇甫镈",
+      "call": "由度支入相，官俸与边军给赐引发争议",
+      "summary": "元和末从度支财计入中书，曾奏减俸，也把内库积年缯帛作边军给赐。裴度、崔群等就给赐品质或迟发提出异议。",
+      "note": "镈读 bó。官员奏议和史书的褒贬各有语境。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_huang",
+        "v275_chron",
+        "v276_b",
+        "v275_cheng"
       ]
     }
   ],
@@ -42681,6 +42786,54 @@
       "title": "白居易《庐山草堂记》",
       "url": "https://zh.wikisource.org/wiki/廬山草堂記",
       "note": "记元和十一年秋初见其地、翌年春草堂建成及当年所作记文。"
+    },
+    {
+      "id": "v276_b",
+      "title": "《资治通鉴》卷二百四十一",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷241",
+      "note": "卷首详记分置淄青三道、郓州与沂州交接、武元衡案复讯和李渤论逃户摊税。"
+    },
+    {
+      "id": "v276_shi",
+      "title": "《旧唐书》卷一百二十四·李正己、李师道传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷124",
+      "note": "记平卢淄青李氏数次交接、李师道的承袭及其终局。"
+    },
+    {
+      "id": "v276_liu",
+      "title": "《旧唐书》卷一百六十一·刘悟传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷161",
+      "note": "记刘悟在李师道军中、郓州归朝以及随后移镇。"
+    },
+    {
+      "id": "v276_yang",
+      "title": "《旧唐书》卷一百六十四·杨于陵传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷164",
+      "note": "记任户部侍郎及宣抚、区划淄青等事。"
+    },
+    {
+      "id": "v276_bo",
+      "title": "《旧唐书》卷一百七十一·李渤传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷171",
+      "note": "记李渤过渭南所闻户数及其对邻保代输逃户租税的奏议。"
+    },
+    {
+      "id": "v276_huang",
+      "title": "《旧唐书》卷一百三十五·皇甫镈传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷135",
+      "note": "记皇甫镈掌度支、入相、官俸与边军给赐的议论。"
+    },
+    {
+      "id": "v276_relic",
+      "title": "韩愈《论佛骨表》",
+      "url": "https://zh.wikisource.org/wiki/論佛骨表",
+      "note": "原表反对迎请佛骨入宫及在诸寺供奉，可与纪传所载处理经过对照。"
+    },
+    {
+      "id": "v276_croc",
+      "title": "韩愈《祭鳄鱼文》",
+      "url": "https://zh.wikisource.org/wiki/祭鱷魚文",
+      "note": "潮州任内告谕鳄鱼的祭文，反映官员如何书写地方生计与祭告。"
     }
   ],
   "relations": [
@@ -146174,23 +146327,27 @@
       "category": "政治",
       "title": "吕元膺从东都案查得李师道相关线索",
       "body": "吕元膺在洛阳审问訾嘉珍、门察等人。《通鉴》记所得线索涉及李师道及武元衡遇害，吕随后密报朝廷。",
-      "impact": "京城先前处置成德军卒，洛阳后来另有查得。唐廷当时未立即转而全面追究淄青。",
+      "impact": "京城初审在前，东都后来获得另一条线索。819年郓州查出赏簿，又经复讯发现供述有歧异。唐廷当时未全面追究淄青。",
       "people": [
         "t_xianzong",
         "t_lvyuanying",
         "t_wuyuanheng",
-        "t_wangchengzong"
+        "t_wangchengzong",
+        "t_lishidao"
       ],
       "peopleRoles": {
         "t_xianzong": "接到东都报告",
         "t_lvyuanying": "审讯后密报",
         "t_wuyuanheng": "案件出现后续线索",
-        "t_wangchengzong": "所领成德早期被疑"
+        "t_wangchengzong": "所领成德早期被疑",
+        "t_lishidao": "东都案的供述涉及其军府人员"
       },
       "sources": [
         "v273_b",
         "v274_ly",
-        "v274_wu"
+        "v274_wu",
+        "v276_b",
+        "v276_shi"
       ],
       "objects": [
         "v274_obj_inquest"
@@ -147430,6 +147587,897 @@
         "v275_obj_cottage",
         "v274_obj_pipa"
       ]
+    },
+    {
+      "id": "v276_offer",
+      "year": "元和十三年春（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李师道请子入侍并献沂、密、海三州",
+      "body": "淮西平定后，李师道接受幕僚建议，请遣长子入侍，并把沂、密、海三州交给唐廷。宪宗准其请，遣李逊赴郓州宣慰。",
+      "impact": "三州后来没有按此次承诺移交。次年另经宣抚与分道，才有新的区划。",
+      "people": [
+        "t_xianzong",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准其请并遣使",
+        "t_lishidao": "上表请献三州"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_palace",
+      "year": "元和十三年二月（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "六军修麟德殿，两名军官因进言调整官职",
+      "body": "唐廷命六军整修麟德殿。张奉国、李文悦觉得地方甫平而营缮过多，托裴度代奏，两人随后调职。",
+      "impact": "本条同时反映大规模修缮的用工与朝议。营建用工和赋税所费若要量化，仍须另外核账。",
+      "people": [
+        "t_xianzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时命修殿并调官",
+        "t_peidu": "奏陈军官对营缮的意见"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v276_chengde_restored",
+      "year": "元和十三年春（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷恢复王承宗及成德将士的官爵",
+      "body": "河北行营撤罢后，成德仍待解决。818年诏恢复王承宗及成德将士官爵。",
+      "impact": "与817年撤行营分开，一项结束当时的出兵，另一项恢复有关人员名位。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "颁布恢复官爵的诏命",
+        "t_wangchengzong": "获复官爵"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v276_offer_withdrawn",
+      "year": "元和十三年春夏间（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李师道改口，入侍和献州安排停下",
+      "body": "李逊赴郓面议后，李师道仍未按先表遣子、交州，后又以军情为由不履约。唐廷决定进讨。",
+      "impact": "先有上表与许诺，再有使者往返和拒绝。进讨另在七月下制。",
+      "people": [
+        "t_xianzong",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "闻李逊复命并决定处置",
+        "t_lishidao": "改口不纳质割地"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_ziqing_war",
+      "year": "元和十三年七月（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "唐廷命五镇进讨淄青，另任供军使",
+      "body": "朝廷命宣武、魏博、义成、武宁、横海合讨李师道，以王遂为供军使。此前李愬已经调领武宁。",
+      "impact": "参战军镇与办理供给的职位同时成文，尚可与淮西各军原有分工对比。",
+      "people": [
+        "t_xianzong",
+        "t_lishidao",
+        "t_lisu",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下制并任供军使",
+        "t_lishidao": "遭五镇进讨",
+        "t_lisu": "领武宁",
+        "t_tianhongzheng": "领魏博参战"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split",
+        "v275_obj_jianghuai"
+      ]
+    },
+    {
+      "id": "v276_han_cao",
+      "year": "元和十三年九月（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "韩弘亲领宣武兵围曹州",
+      "body": "淮西战事结束后，韩弘亲领宣武兵参与进讨，围曹州。此前他曾任淮西都统。",
+      "impact": "两场战事里韩弘的职责有所区别。此次以宣武节帅身份在淄青邻地用兵。",
+      "people": [
+        "t_xianzong",
+        "t_hanhong",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时宣武出兵",
+        "t_hanhong": "领军围曹州",
+        "t_lishidao": "其所辖曹州被围"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v276_finance_pair",
+      "year": "元和十三年九月（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "程异、皇甫镈入相，各仍领原有财计使职",
+      "body": "朝廷任程异、皇甫镈同平章事，两人继续掌原有盐铁或度支事务。裴度等上言朝外有异议。",
+      "impact": "原来办理财赋的官员又进入宰相议事。二人所任使职和随后处置各自有别。",
+      "people": [
+        "t_xianzong",
+        "t_chengyi",
+        "t_huangfubo",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任两名财计官入相",
+        "t_chengyi": "兼相仍领使职",
+        "t_huangfubo": "兼相仍领度支",
+        "t_peidu": "上言任命有异议"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_huang",
+        "v275_cheng"
+      ],
+      "objects": [
+        "v276_obj_cloth",
+        "v275_obj_jianghuai"
+      ]
+    },
+    {
+      "id": "v276_salary",
+      "year": "元和十三年秋（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "皇甫镈议减内外官俸，给事中封还敕书",
+      "body": "皇甫镈建议减内外官俸，以助国用。给事中崔植封还拟行敕书并提出异议，此议停止。",
+      "impact": "朝臣提出减俸与地方实际减发有别。本条可核实的是提议遭封还。",
+      "people": [
+        "t_xianzong",
+        "t_huangfubo"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "听奏后未实行",
+        "t_huangfubo": "提出减官俸"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_huang"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v276_worn_cloth",
+      "year": "元和十三年秋（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "度支购发内库积帛，边军称朽坏难用",
+      "body": "内库拨出陈年缯帛，皇甫镈以高价购入转发边军。编年记织物朽裂，裴度因之奏陈。",
+      "impact": "度支账上的价格与实际衣料品质须分读。次年还有边给迟发和陈败的争论。",
+      "people": [
+        "t_xianzong",
+        "t_huangfubo",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "听取朝臣奏辩",
+        "t_huangfubo": "办理买帛发军",
+        "t_peidu": "上报物料朽坏"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_huang"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v276_debt_jail",
+      "year": "元和十三年冬（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "五坊使因逼取息钱获罪，被拘者释放",
+      "body": "五坊使杨朝汶以索取息钱为由拘捕多人，牵连扩大。御史中丞萧俛弹奏，裴度等也进言，朝廷随后令释放被系者。",
+      "impact": "此事发生在都城人员与财务的管辖范围中。史书统计的是遭系人员，并未给出一份逐户债账。",
+      "people": [
+        "t_xianzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "处置杨朝汶并命释系者",
+        "t_peidu": "奏陈拘捕所致影响"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v276_liu_pills",
+      "year": "元和十三年秋冬间（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宪宗令柳泌炼药，后授权知台州刺史",
+      "body": "宪宗求方士，令柳泌居兴唐观炼药。柳泌以天台山产灵草为由请求地方职权，获权知台州刺史，谏官上言反对。",
+      "impact": "两次任命分别是奉命炼药和代行刺史职务，反映方术与地方行政发生交集。",
+      "people": [
+        "t_xianzong",
+        "t_huangfubo"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "令炼药并授地方职",
+        "t_huangfubo": "为举荐渠道之一"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_huang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v276_river_troops",
+      "year": "元和十三年十一月（818）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "河阳兵不愿离乡赴横海，令狐楚慰抚归城",
+      "body": "乌重胤调任横海，河阳部分精兵从行，因不愿离乡而中途返归。令狐楚到河阳后安抚，将其带回城内。",
+      "impact": "节帅调任可能牵涉军士迁移、家乡及本镇治安。调令和部队实际赴镇不能混为一事。",
+      "people": [
+        "t_xianzong",
+        "t_wuchongyin"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "调乌重胤领横海",
+        "t_wuchongyin": "赴任并带部分河阳军"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_dong_return",
+      "year": "元和十三年十二月（818—819）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "董重质由春州召回，委武宁军任事",
+      "body": "李愬请朝廷重新任用董重质。此前战后贬为春州司户的董重质获召，委武宁军任事。",
+      "impact": "与817年免死并贬春州属于两个阶段。李愬接掌武宁后在另一场战事中用到旧降将。",
+      "people": [
+        "t_xianzong",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "从李愬之请",
+        "t_lisu": "奏请召还董重质"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_border_surrenders",
+      "year": "元和十三年十二月（818—819）",
+      "sortYear": 818,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "魏博、义成解送淄青被俘军人，朝廷许部分归亲",
+      "body": "魏博等将俘者送朝。宪宗准其转到有关行营任事，有父母需要奉养者可以资送归家。",
+      "impact": "改隶行营和回乡有不同条件，保留了朝廷如何处置俘虏及家属的一条记录。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "免诛并许奉亲者归",
+        "t_tianhongzheng": "所领魏博解送俘者",
+        "t_lishidao": "原统领部分降俘"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_famen",
+      "year": "元和十四年正月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "唐廷迎请法门寺佛骨至京师诸寺",
+      "body": "中使迎请法门寺所奉佛骨到长安，先留宫中，再送诸寺供奉。史书记有王公士民瞻礼、施舍。",
+      "impact": "这次迎请见于唐代文献。法门寺地宫出土器物属于另一组证据，形成与封存年代须分别考查。",
+      "people": [
+        "t_xianzong",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命迎请并送寺供奉",
+        "t_hanyu": "随后上表反对"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_relic",
+        "v60_famen"
+      ],
+      "objects": [
+        "v276_obj_relic",
+        "v60_obj_famen"
+      ]
+    },
+    {
+      "id": "v276_han_demoted",
+      "year": "元和十四年正月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "韩愈上《论佛骨表》，贬潮州刺史",
+      "body": "韩愈反对将佛骨迎入宫禁及诸寺供奉。宪宗阅表震怒，裴度、崔群等为他说情。随后命韩愈出任潮州刺史。",
+      "impact": "奏表提出的历史判断和实际贬任属于两类材料。赴潮后留下的祭文另按当地生活阅读。",
+      "people": [
+        "t_xianzong",
+        "t_hanyu",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "读表并决定贬任",
+        "t_hanyu": "上表后贬潮州",
+        "t_peidu": "为韩愈进言"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_han",
+        "v276_relic"
+      ],
+      "objects": [
+        "v276_obj_relic",
+        "v60_obj_famen"
+      ]
+    },
+    {
+      "id": "v276_yutai",
+      "year": "元和十四年正月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李愬取鱼台，魏博在东阿一带交战",
+      "body": "武宁李愬攻取鱼台，魏博田弘正另报在东阿击败淄青军。两镇分别在不同地区进兵。",
+      "impact": "地方报捷不等于已接收整个淄青。郓州易主与正式分道在其后。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_tianhongzheng",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时有各镇战报",
+        "t_lisu": "领武宁取鱼台",
+        "t_tianhongzheng": "领魏博奏东阿战况",
+        "t_lishidao": "所部与各镇交战"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_yun_turns",
+      "year": "元和十四年二月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "刘悟由淄青军中转向，李师道在郓州被杀",
+      "body": "淄青多处承受进兵压力。李师道对部下起疑，刘悟率所部回郓，李师道被杀，刘悟遣使归朝。",
+      "impact": "郓州变动由军府内部引起，朝廷随后要确认归附、任命与地方交接。",
+      "people": [
+        "t_xianzong",
+        "t_lishidao",
+        "t_liuwu_zq",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时获报郓州易主",
+        "t_lishidao": "在郓州被杀",
+        "t_liuwu_zq": "转向后归朝",
+        "t_tianhongzheng": "接收归附信息并奏朝廷"
+      },
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_shi",
+        "v276_liu"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_yang_envoy",
+      "year": "元和十四年二月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郓州捷报至，朝廷派杨于陵宣抚淄青",
+      "body": "田弘正的捷奏到长安后，朝廷派户部侍郎杨于陵宣抚。此时还须确定由谁主持郓州及怎样安排旧辖州。",
+      "impact": "宣抚、田弘正入郓和三道分任各有手续。杨于陵所受命涉及接收与经度。",
+      "people": [
+        "t_xianzong",
+        "t_yangyuling",
+        "t_tianhongzheng",
+        "t_liuwu_zq"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣杨于陵宣抚",
+        "t_yangyuling": "以户部侍郎受命",
+        "t_tianhongzheng": "向朝廷上报捷奏",
+        "t_liuwu_zq": "在郓州等待朝命"
+      },
+      "sources": [
+        "v276_b",
+        "v276_yang"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_liu_reassigned",
+      "year": "元和十四年二月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘悟短暂署官，受诏改往义成",
+      "body": "刘悟归附后一度署军府新官，以为能接领淄青旧地。朝廷决定另任他为义成节度使，他随即交出郓州并赴滑州。",
+      "impact": "军府短期署官与奉诏受任有别。田弘正入郓后，原地区另经区划。",
+      "people": [
+        "t_xianzong",
+        "t_liuwu_zq",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "授刘悟义成节度",
+        "t_liuwu_zq": "交郓州并赴滑州",
+        "t_tianhongzheng": "接郓州"
+      },
+      "sources": [
+        "v276_b",
+        "v276_liu"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_yun_relaxes",
+      "year": "元和十四年春（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "田弘正入郓州，解除宴聚和夜行旧限",
+      "body": "编年记李师道败前曾禁郓人宴聚和路上交谈。田弘正入郓后放宽旧限，寒食数日允许往来。",
+      "impact": "战后管理可以从居民能否出行、聚会等细节观察。史家的评价可与措施本身分别读。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_lishidao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时郓州恢复常行",
+        "t_tianhongzheng": "在郓施行宽待",
+        "t_lishidao": "此前限制城内往来"
+      },
+      "sources": [
+        "v276_b",
+        "v276_shi"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_ziqing_three",
+      "year": "元和十四年春（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杨于陵核图籍、士马与仓库，淄青十二州分为三道",
+      "body": "杨于陵按图籍、道路远近、士马与仓库分旧淄青十二州。郓曹濮、淄青齐登莱、兖海沂密成为三组。",
+      "impact": "划分既要考虑行政距离，也要顾及军队与实有储备。各道任命随后下达。",
+      "people": [
+        "t_xianzong",
+        "t_yangyuling",
+        "t_liuwu_zq"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准分置三道",
+        "t_yangyuling": "核资料并提出分法",
+        "t_liuwu_zq": "在分置前移镇"
+      },
+      "sources": [
+        "v276_b",
+        "v276_yang"
+      ],
+      "objects": [
+        "v276_obj_split",
+        "v273_obj_geography"
+      ]
+    },
+    {
+      "id": "v276_three_offices",
+      "year": "元和十四年三月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "马总、薛平、王遂分别受任淄青新设三道",
+      "body": "朝廷令马总领郓曹濮，薛平领平卢及淄青齐登莱，王遂领沂海兖密。此前马总曾在蔡州参与接管。",
+      "impact": "三道受任经办人不同。重新定辖区并非同时完成各地军心安置。",
+      "people": [
+        "t_xianzong",
+        "t_mazong",
+        "t_yangyuling"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "分别任命各道主官",
+        "t_mazong": "获任郓曹濮节度",
+        "t_yangyuling": "此前经度分置"
+      },
+      "sources": [
+        "v276_b",
+        "v276_yang"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_prefect_troops",
+      "year": "元和十四年四月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷令所统支郡兵马由刺史领之",
+      "body": "横海乌重胤奏已将辖州事务、兵马交还刺史。朝廷下诏，令有关节度、团练、防御、经略所统支郡的兵马由刺史领。",
+      "impact": "此条可核乌重胤的奏报和朝廷诏文。各州以后实际遵行程度仍须逐地查看。",
+      "people": [
+        "t_xianzong",
+        "t_wuchongyin"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下诏支郡兵马归刺史",
+        "t_wuchongyin": "以横海辖州办法奏请"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_croc_text",
+      "year": "元和十四年任潮州期间（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "韩愈在潮州作《祭鳄鱼文》",
+      "body": "韩愈到潮州后，史传记有人告知水域鳄鱼伤及牲畜。他撰祭文告谕鳄鱼，将水边生计与刺史职责写在一起。",
+      "impact": "史传另记祭告后鳄患变化，缺少可独立验证的材料。祭文能证当时的书写与礼仪。",
+      "people": [
+        "t_xianzong",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时韩愈任潮州",
+        "t_hanyu": "在潮州作祭文"
+      },
+      "sources": [
+        "v276_croc",
+        "v275_han"
+      ],
+      "objects": [
+        "v276_obj_crocodile",
+        "v276_obj_relic"
+      ]
+    },
+    {
+      "id": "v276_inquest_ledgers",
+      "year": "元和十四年春（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郓州查得赏簿，武元衡案再有材料",
+      "body": "田弘正入郓后阅李师道簿书，见有奖赏王士元等涉案人员的记录，也有关津吏卒受赏的条目。",
+      "impact": "赏簿表明谁领了赏。819年七月复讯另有称冒领战功的供词，不能单凭赏簿确定谁亲自行刺。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_lishidao",
+        "t_wuyuanheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时获查簿书",
+        "t_tianhongzheng": "入郓后查看簿书",
+        "t_lishidao": "所留军府簿书为证材",
+        "t_wuyuanheng": "遇害案再有材料"
+      },
+      "sources": [
+        "v276_b",
+        "v276_shi",
+        "v274_wu"
+      ],
+      "objects": [
+        "v274_obj_inquest"
+      ]
+    },
+    {
+      "id": "v276_inquest_review",
+      "year": "元和十四年七月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "武元衡案复讯，供词与郓州赏簿有出入",
+      "body": "田弘正送王士元等至京。复讯时有人说成德、淄青均曾遣人，淄青所遣迟到后冒领奖赏。部分细节对不上，朝廷未再辨正，处死送审者。",
+      "impact": "815年京师初审、洛阳线索、819年郓州赏簿与复讯各有来源。现有记录不足以断定直接动手者。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_wuyuanheng",
+        "t_lishidao",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命复讯后处置送审者",
+        "t_tianhongzheng": "送王士元等到京",
+        "t_wuyuanheng": "遇害案经复讯",
+        "t_lishidao": "其军府赏簿涉及受审者",
+        "t_wangchengzong": "复讯指成德方面亦曾遣人"
+      },
+      "sources": [
+        "v276_b",
+        "v275_chron",
+        "v274_ly",
+        "v274_wu"
+      ],
+      "objects": [
+        "v274_obj_inquest"
+      ]
+    },
+    {
+      "id": "v276_office_heat",
+      "year": "元和十四年七月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "沂州暑热兴役触发兵变，王遂被杀",
+      "body": "王遂任沂海等州观察使后，盛暑役士卒营修府舍，且督责严急。士卒王弁等作乱，王遂被杀。",
+      "impact": "战后州道新设不久，服役与惩处直接影响军中秩序。淄青分道与地方安定是两件事。",
+      "people": [
+        "t_xianzong",
+        "t_yangyuling"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时沂州军乱",
+        "t_yangyuling": "此前受命经度并分置新道"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_donations",
+      "year": "元和十四年秋（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "战后进奉另有助赏、贺礼等名目",
+      "body": "宣武韩弘入朝多次献钱物。编年把淮西以来的进奉分述为助军、贺礼或助赏，并记度支、盐铁及各地也有进奉。",
+      "impact": "钱物名目随朝廷事务变化。史书所列为当时的进献记录，不能合并成各州常额税。",
+      "people": [
+        "t_xianzong",
+        "t_hanhong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时接受多名目进奉",
+        "t_hanhong": "入朝并两次献财物"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": [
+        "v276_obj_cloth",
+        "v275_obj_jianghuai"
+      ]
+    },
+    {
+      "id": "v276_tax_appeal",
+      "year": "元和十四年八月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李渤上奏反对把逃户租税摊给邻户",
+      "body": "李渤奉使路过渭南等地，得知有乡县户口锐减。他认为向比邻转摊逃户的税会迫使更多住户离开，建议先用逃户遗产折抵，不足者免。",
+      "impact": "乡县数字是他沿途所得消息，办法是奏请。编年未记朝廷据此普遍取消摊派。",
+      "people": [
+        "t_xianzong",
+        "t_libo_yuanhe"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到李渤奏议",
+        "t_libo_yuanhe": "报告户口变化并请求停止转摊"
+      },
+      "sources": [
+        "v276_b",
+        "v276_bo"
+      ],
+      "objects": [
+        "v276_obj_households",
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v276_caohua",
+      "year": "元和十四年九月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "沂州交接后，曹华诛杀一批旧郓州士卒",
+      "body": "朝廷命曹华接领沂海一带。王弁离职后被捕并处死。曹华到镇后，在聚集士卒时区分沂州本地士卒与迁来的旧郓州士卒，后者多人被杀。",
+      "impact": "同在分道之后，不同地区的处置有宽待和严刑等差别。死者人数据编年记载。",
+      "people": [
+        "t_xianzong",
+        "t_yangyuling"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任曹华接领沂州",
+        "t_yangyuling": "此前经度沂州所在新道"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": [
+        "v276_obj_split"
+      ]
+    },
+    {
+      "id": "v276_border_pay_819",
+      "year": "元和十四年十二月（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "边军给赐迟发且陈败，崔群因奏闻被外调",
+      "body": "编年记皇甫镈掌边赐，给付未及时且有陈败物，军中不安。崔群报告情形，皇甫镈说是崔群煽动，宪宗随后调崔群去湖南。",
+      "impact": "本条是819年军饷争议，与818年内库积帛批次不能混同。",
+      "people": [
+        "t_xianzong",
+        "t_huangfubo",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "听取议论后调崔群",
+        "t_huangfubo": "掌边赐并与崔群争议",
+        "t_liguangyan": "忧军中处境并遣人申诉"
+      },
+      "sources": [
+        "v276_b",
+        "v276_huang"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v276_liao_memorial",
+      "year": "元和十四年春夏间（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李翱上言改税、减进献与问政",
+      "body": "史馆修撰李翱在淄青平定后进言。他建议税收可改交布帛，限制进献，减轻租赋，也谈边军供给与朝廷问政。",
+      "impact": "奏疏讨论的是战后的施政方向。与李渤关于邻户代输的个案进言可对照，实施情形须另查。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收入奏议"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": [
+        "v276_obj_households",
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v276_southern_debate",
+      "year": "元和十四年冬（819）",
+      "sortYear": 819,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "岭南孔戣请慎用兵，江湖征兵有死于疫病者",
+      "body": "桂管、容管主官请讨黄少卿等势力，孔戣曾劝慎重。朝廷调江湖诸地军队南下，编年记士卒多人患病，当地亦受用兵影响。",
+      "impact": "史家用当时的称谓记各方。南方守军、应征士卒及地方群体所受的影响须分别读。",
+      "people": [
+        "t_xianzong",
+        "t_kongkui"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "批准调兵",
+        "t_kongkui": "曾进言劝慎用兵"
+      },
+      "sources": [
+        "v276_b"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -156711,8 +157759,8 @@
     },
     {
       "id": "v274_obj_inquest",
-      "title": "武元衡遇害案的长安初审与东都线索",
-      "subtitle": "把第一次拘审和洛阳后来查得的供述分开读",
+      "title": "武元衡遇害案的初审、东都线索与复讯",
+      "subtitle": "京城初审、郓州赏簿与复讯，为何仍无法确定行刺者",
       "symbol": "doc.text",
       "image": null,
       "people": [
@@ -156720,17 +157768,21 @@
         "t_peidu",
         "t_lvyuanying",
         "t_wangchengzong",
-        "t_xianzong"
+        "t_xianzong",
+        "t_lishidao",
+        "t_tianhongzheng"
       ],
       "dynasties": [
         "tang"
       ],
-      "body": "长安最先知道什么\n\n815年武元衡遇害、裴度受伤。朝廷在京城搜捕。有人指成德军进奏院的张晏等涉案，遂拘审；张弘靖质疑供述，朝廷最终仍处决相关人员。这里有被告者的供词，也有同一时期的朝臣异议。\n\n洛阳的线索从哪里来\n\n后来洛阳留后院出现变乱。吕元膺所审人员的供述使案情另有线索。《资治通鉴》把李师道所派人员同前一案联系起来，记吕元膺密报。《旧唐书》把留后院变乱系在七月，《通鉴》编在八月条下。具体时距记载不同，此处采用秋季的范围。\n\n为什么仍要保留两个阶段\n\n史籍所记的供词和处置只能回答各机关当时知道什么、怎样行动。李师道当时仍领淄青，朝廷另在对付淮西和成德，未立即就其案展开全面追究。初审的判决、后来发现的线索及对各镇的军事决定须分别理解。",
-      "note": "据《资治通鉴》元和十年六月及其后东都纪事，对照武元衡、吕元膺本传。",
+      "body": "长安最先知道什么\n\n815年武元衡遇害、裴度受伤。朝廷拘审成德军进奏院的张晏等人，张弘靖质疑供述，最后仍处决相关人员。京城初审留下供词和朝臣异议。\n\n洛阳后来的线索\n\n吕元膺处置东都留后院事件，查得涉及李师道方面的线索，密报朝廷。纪传对洛阳变乱月份的记载有七、八月之别。朝廷未在当时进一步穷治。\n\n郓州得到赏簿，复讯又有什么说法\n\n819年田弘正入郓，发现王士元等得赏的簿书，送相关人员到京。史书又记复讯中有供词称成德、淄青均遣人，淄青方面迟到而冒领奖赏，若干细节无法对上。朝廷没有再辨正而处死送审者。\n\n这些记载为什么还不能结案\n\n初审、洛阳调查、奖赏记录、复讯各有来处。受赏说明朝廷后来查到军府曾把功劳算给谁，不能单凭此条确定谁实际动手。并读这些记录，可以看见调查先后及证据的限制。",
+      "note": "据《资治通鉴》元和十年及十四年条，参照《旧唐书》武元衡、吕元膺本传。直接行刺者仍有歧异。",
       "sources": [
         "v273_b",
         "v274_wu",
-        "v274_ly"
+        "v274_ly",
+        "v276_b",
+        "v276_shi"
       ]
     },
     {
@@ -156836,6 +157888,113 @@
       "sources": [
         "v275_cottage",
         "v274_pipa"
+      ]
+    },
+    {
+      "id": "v276_obj_split",
+      "title": "杨于陵分置淄青三道",
+      "subtitle": "战后重划十二州，官员要核对哪些资料",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_yangyuling",
+        "t_tianhongzheng",
+        "t_liuwu_zq",
+        "t_mazong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先由谁接收\n\n819年收到郓州捷报，朝廷派户部侍郎杨于陵宣抚。刘悟在当地一度署官，经诏另往义成。田弘正进入郓州，朝廷再命杨于陵经度原辖地，接管与区划是前后两步。\n\n看图籍之外还看什么\n\n据编年，杨于陵核对图籍、道路远近、士马与仓库，再将十二州分开。郓、曹、濮为一道；淄、青、齐、登、莱为一道；兖、海、沂、密为一道。三组州数不同，官员同时考虑驻兵、仓储和地方往来。\n\n谁实际到任\n\n朝廷随后任马总、薛平和王遂分别领各道。分置命令须落实到主官、部队和州县，后来沂州军乱也表明区划已经完成与地方趋于安定之间仍有差距。",
+      "note": "据《资治通鉴》元和十四年二、三月条及杨于陵本传。州名使用通行写法。",
+      "sources": [
+        "v276_b",
+        "v276_yang",
+        "v276_liu"
+      ]
+    },
+    {
+      "id": "v276_obj_households",
+      "title": "李渤论逃户租税与邻户代缴",
+      "subtitle": "一户逃亡以后，未缴的税为什么可能导致更多人离开",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_libo_yuanhe",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "乡县户数从哪里来\n\n李渤奉使途中上报，在渭南、阌乡一带听说若干乡县住户比以前少许多。朝廷官员在路上所闻可以提示变化，未必等同于逐户复核后的官府簿册。\n\n留下的人为什么也会受影响\n\n原有纳税户走后，若把他们欠的租税摊给周边户，仍在当地的人就需承担更多。李渤说这可能使留下的户也离去。他建议停止转摊，先用逃户遗产抵税，不足部分请求减免。\n\n奏上以后怎样理解\n\n编年记他的进言不为执政所喜。这里保留的是他提出的办法和观察，不能由此判定唐廷已经普遍取消摊逃。可同魏博申版籍、淮西设行县并读，区别户口迁移和税额责任。",
+      "note": "据《资治通鉴》元和十四年八月条与李渤本传。所列数字为奏疏转述。",
+      "sources": [
+        "v276_b",
+        "v276_bo"
+      ]
+    },
+    {
+      "id": "v276_obj_cloth",
+      "title": "度支给边军旧缯帛之争",
+      "subtitle": "账上已经购拨的布帛，士卒实际能不能用",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_huangfubo",
+        "t_peidu",
+        "t_liguangyan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "内库怎样交出缯帛\n\n史书记内库拿出积年的缯帛，交度支出售，皇甫镈令以高价买下发给边军。这样账上出现一次购拨，军士手中却有已经朽坏、无法服用的织物。\n\n官员怎样说明是否可用\n\n裴度上报所给缯帛朽坏，皇甫镈举自己的靴子说明内库物品也有耐用的。编年这样并记两人陈述，仍看不出每一批布的实际质量。\n\n为什么要看发出时间\n\n819年又有边给晚发和所给陈旧的军报。把拨付数目、到手时间和物品品质分别核对，能理解为什么朝中有账、军中仍感到供应不足。",
+      "note": "依据《资治通鉴》元和十三、十四年有关条目与皇甫镈本传。两年各次给赐未必同批。",
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_huang"
+      ]
+    },
+    {
+      "id": "v276_obj_relic",
+      "title": "韩愈《论佛骨表》与元和迎请",
+      "subtitle": "读原表、朝廷处置与后来的法门寺地宫资料",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_hanyu",
+        "t_xianzong",
+        "t_peidu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从皇家迎请到寺院供奉\n\n819年初，唐廷迎请法门寺所奉佛骨。编年记先留宫中，继送京城诸寺供奉，有士民向寺院施舍。史书对规模和施舍的写法带有作者判断。\n\n为什么韩愈上表\n\n韩愈从礼制和投入财力等角度反对，引用前代故事，又把宫廷举措与士民效仿联系起来。宪宗震怒，裴度、崔群出言缓解，韩愈随后贬潮州。表文的观点应放在元和朝论争中阅读。\n\n地宫实物能回答什么\n\n法门寺地宫考古提供唐代舍利供养与器物的实物线索。1987年出土所见与晚唐封存经历关系密切。819年的迎请与地宫后来的封存各有年代，应分别以史籍和考古记录核对。",
+      "note": "据韩愈原表、《资治通鉴》及法门寺地宫条目所引机构来源。宗教称谓依传统使用。",
+      "sources": [
+        "v276_relic",
+        "v275_chron",
+        "v275_han",
+        "v60_famen"
+      ]
+    },
+    {
+      "id": "v276_obj_crocodile",
+      "title": "韩愈《祭鳄鱼文》",
+      "subtitle": "潮州地方官怎样在祭文里书写水患与民生",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_hanyu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先看它是一篇什么文\n\n韩愈任潮州刺史时，写文告谕鳄鱼，涉及当地水域、居民饲养的牲畜以及官府对安全的责任。它以祭告的语气向动物发言，可从文体理解其中的夸张与说理。\n\n从文字中可以读到什么\n\n本传记有人向刺史报告水域中鳄鱼危及牲畜，韩愈到当地查看并行祭告。文中把民众的生活和刺史职责连在一起。具体损失规模只见史书记述，难据此核算。\n\n后来故事怎样对待\n\n史传把风雷、水位变化和鳄患消失写在祭文之后。祭文可以确认有这样的书面告谕，鳄患转移或消失仍需另找独立证据。",
+      "note": "据韩愈《祭鳄鱼文》与《旧唐书》韩愈传。祭文、史家记述与环境史证据各有用途。",
+      "sources": [
+        "v276_croc",
+        "v275_han"
       ]
     }
   ],
@@ -184734,7 +185893,9 @@
         "v274_han",
         "v274_wu",
         "v275_chron",
-        "v275_pei"
+        "v275_pei",
+        "v276_b",
+        "v276_yang"
       ],
       "sections": [
         {
@@ -185028,6 +186189,29 @@
             "v275_chron",
             "v273_cai",
             "v275_pei"
+          ]
+        },
+        {
+          "id": "t_xianzong_v276_1",
+          "title": "淄青交接怎样落实到各州",
+          "text": "李师道献地未成，朝廷改命五镇并进。刘悟转向以后，先由田弘正进郓，杨于陵按图籍及仓储分三道。新任马总等接领各处，横海刺史权限另经诏令。沂州此后仍有军乱，可沿新旧州道和士卒服役查看战后处置的差异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishidao",
+            "t_liuwu_zq",
+            "t_yangyuling",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v276_ziqing_war",
+            "v276_yang_envoy",
+            "v276_three_offices",
+            "v276_office_heat"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_b",
+            "v276_yang"
           ]
         }
       ]
@@ -187405,6 +188589,27 @@
             "v275_han",
             "v275_stele"
           ]
+        },
+        {
+          "id": "t_hanyu_v276_1",
+          "title": "《论佛骨表》与潮州祭文为何并读",
+          "text": "819年正月韩愈因反对迎奉佛骨上表，宪宗贬他为潮州刺史。至潮州后他写祭鳄鱼文，讲当地居民所遇水域风险和官府责任。两篇的场合、表达对象与文体都不同。史传后来所写鳄患变化，需要与祭告本身分别看待。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_famen",
+            "v276_han_demoted",
+            "v276_croc_text"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_relic",
+            "v275_han",
+            "v276_croc"
+          ]
         }
       ],
       "sources": [
@@ -187421,7 +188626,9 @@
         "v273_b",
         "v275_chron",
         "v275_han",
-        "v275_stele"
+        "v275_stele",
+        "v276_relic",
+        "v276_croc"
       ]
     },
     {
@@ -341122,6 +342329,29 @@
             "v273_wei",
             "v271_jifu"
           ]
+        },
+        {
+          "id": "t_tianhongzheng_v276_1",
+          "title": "从受朝命的魏博节帅到接收郓州",
+          "text": "田弘正此前已向朝廷报魏博版籍、请任官。此后奉命参与淄青用兵，并在刘悟改任后入郓。他放宽原有宴聚、出行禁令，也查阅军府簿书。郓州此后依新分道交付各任官员，士卒转隶与地方生活是不同的治理问题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangyuling",
+            "t_liuwu_zq",
+            "t_lishidao",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_ziqing_war",
+            "v276_yun_relaxes",
+            "v276_inquest_ledgers",
+            "v276_three_offices"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang",
+            "v276_liu"
+          ]
         }
       ],
       "sources": [
@@ -341129,7 +342359,10 @@
         "v273_wei",
         "v273_b",
         "v272_jiang",
-        "v271_jifu"
+        "v271_jifu",
+        "v276_b",
+        "v276_yang",
+        "v276_liu"
       ]
     },
     {
@@ -341700,13 +342933,37 @@
             "v274_ly",
             "v273_b"
           ]
+        },
+        {
+          "id": "t_wuyuanheng_v276_1",
+          "title": "819年复讯为什么仍有疑问",
+          "text": "田弘正入郓查得赏簿，随后把王士元等送交朝廷。复讯有供词称成德、淄青都遣人，淄青受赏者因迟到而冒领。供述细节不合，朝廷也未再辨正。洛阳所得、军府赏簿与后来供词都能补充案情，现存记述仍不足以断定实际行刺者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishidao",
+            "t_tianhongzheng",
+            "t_lvyuanying",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v274_trial_first",
+            "v274_luoyang_inquiry",
+            "v276_inquest_ledgers",
+            "v276_inquest_review"
+          ],
+          "sources": [
+            "v276_b",
+            "v274_ly",
+            "v274_wu"
+          ]
         }
       ],
       "sources": [
         "v274_wu",
         "v273_b",
         "v273_cai",
-        "v274_ly"
+        "v274_ly",
+        "v276_b"
       ]
     },
     {
@@ -342733,6 +343990,658 @@
         "v275_chron",
         "v273_b",
         "v275_kong"
+      ]
+    },
+    {
+      "person": "t_lishidao",
+      "title": "李师道如何从承领淄青走到失守郓州",
+      "dek": "领辖淄青诸州多年。淮西战事中，后续调查指其一方与武元衡案有关。818年上表愿献三州又反悔，819年为部将刘悟所杀。",
+      "sections": [
+        {
+          "id": "t_lishidao_v276_1",
+          "title": "从密州接掌平卢淄青",
+          "text": "李师道是李师古的异母弟，原在密州办事。李师古去世后，军府方面迎李师道主持。唐廷先授留后，随后再有正式节度职命。当时朝中还在处理西川等地问题。承袭涉及朝廷是否授官，也涉及旧辖州是否交赋、任用哪些官员。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_hanhong"
+          ],
+          "events": [
+            "v267_pinglu",
+            "v276_offer"
+          ],
+          "sources": [
+            "v276_shi",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_lishidao_v276_2",
+          "title": "为何从淮西案读到淄青",
+          "text": "吴元济被围时向淄青和成德求援。史书把李师道一方与河阴转运院遇袭、洛阳留后院及武元衡案相联系。不同案件材料来处各异。武元衡案尤其仍有早年供词、后来赏簿与复讯的歧异，可以从事件相关的几条记录各自查明。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lvyuanying",
+            "t_wuyuanheng",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v274_heyin",
+            "v274_luoyang_inquiry",
+            "v276_inquest_review"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_b",
+            "v276_shi",
+            "v274_ly"
+          ]
+        },
+        {
+          "id": "t_lishidao_v276_3",
+          "title": "献出的三州为什么没有移交",
+          "text": "淮西平定后李师道请子入朝为侍，并表示愿献沂、密、海。朝廷派李逊到郓州察看。李师道一方就移交有不同意见，此后又用军中不许为由拒绝。上表、唐廷许可、实际移交是不同环节，居中使者的回报也改变了朝廷的处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_offer",
+            "v276_offer_withdrawn",
+            "v276_ziqing_war"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_shi"
+          ]
+        },
+        {
+          "id": "t_lishidao_v276_4",
+          "title": "五镇进逼后，州县还有哪些选择",
+          "text": "818年下制进讨，宣武、魏博、武宁等分路而进。次年史书记取鱼台、曹州附近出兵，也有县令以县归降。李师道所领十二州不是同一时间被接收，地方官与军人在战况变化时各自作出选择，有人甚至先于郓州交出所治地方。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_hanhong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v276_ziqing_war",
+            "v276_han_cao",
+            "v276_yutai"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_shi"
+          ]
+        },
+        {
+          "id": "t_lishidao_v276_5",
+          "title": "郓州最终怎样失守",
+          "text": "李师道对领兵将领起疑，要处置刘悟。刘悟回郓，李师道被杀，郓州军府转向。报捷到长安后，朝廷决定刘悟改任义成，田弘正入郓，杨于陵宣抚并经度新设各道。郓州变化很快，但十二州重新划分与新任到镇仍须经过多道手续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuwu_zq",
+            "t_yangyuling",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v276_yun_turns",
+            "v276_liu_reassigned",
+            "v276_ziqing_three"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_b",
+            "v276_shi",
+            "v276_liu"
+          ]
+        },
+        {
+          "id": "t_lishidao_v276_6",
+          "title": "赏簿能证明到哪里",
+          "text": "田弘正接收郓州后清点簿书，找到王士元等领赏的记录。819年复讯时供词称成德、淄青都曾遣人，王士元等未及动手而报功领赏。官府最终未进一步辨正。现存记述能指向不同方面的涉案线索，却难以据此确定亲自动手者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_wuyuanheng",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v276_inquest_ledgers",
+            "v276_inquest_review"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_shi",
+            "v274_ly",
+            "v274_wu"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_shi",
+        "v275_chron",
+        "v276_b",
+        "v274_ly",
+        "v276_liu",
+        "v274_wu"
+      ]
+    },
+    {
+      "person": "t_liuwu_zq",
+      "title": "刘悟归降后为何未继续领淄青",
+      "dek": "曾奉李师道命领军，819年率部转向，击杀李师道并向朝廷归降。朝廷授他义成节度使，原有淄青地区另分三道。",
+      "sections": [
+        {
+          "id": "t_liuwu_zq_v276_1",
+          "title": "在淄青军中领兵",
+          "text": "刘悟早年在地方军队任事，后来为李师道所用。五镇被命进讨后，他仍在李师道军中领兵。这时各路官军获报的战果不一，郓州亦不能借外地一场战事立即判断终局。刘悟的位置是在原军政体系内部，后来的归朝有一段从旧主受任到转向的经过。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishidao",
+            "t_lisu",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v276_ziqing_war",
+            "v276_yutai",
+            "v276_yun_turns"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_liu",
+            "v276_shi"
+          ]
+        },
+        {
+          "id": "t_liuwu_zq_v276_2",
+          "title": "原来的军镇为何先从内部变动",
+          "text": "淄青面对各镇进兵，李师道又疑领兵者不为己尽力，刘悟因此受威胁。刘悟率军回郓，李师道被杀。地方军府先变动，继而才上报和交涉。后人把这段称为归朝，可以同时留意朝廷此前所下招降诏与军士的选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishidao",
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_yutai",
+            "v276_yun_turns"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_b",
+            "v276_liu",
+            "v276_shi"
+          ]
+        },
+        {
+          "id": "t_liuwu_zq_v276_3",
+          "title": "刘悟短期在郓州做了什么",
+          "text": "刘悟进入郓州后，以为朝廷的招降诏许他接替李师道，便补署文武人员并改置部分州县官。编年保留了这一段暂时管理。若把他的署官误作得到朝廷正式任命，就会误以为平卢淄青原来的辖地在换人后没有变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishidao",
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_yun_turns",
+            "v276_liu_reassigned"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_liu"
+          ]
+        },
+        {
+          "id": "t_liuwu_zq_v276_4",
+          "title": "为何最终赴滑州而没留郓",
+          "text": "长安议移刘悟他镇，又担心他拒绝代换，田弘正奉命观察。朝廷下诏授他义成节度使，刘悟离郓赴滑州，带走若干幕僚。移镇之后他仍是节帅，但新的职责对应义成；郓州及淄青的区划和主官另由朝廷处理。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_tianhongzheng",
+            "t_yangyuling"
+          ],
+          "events": [
+            "v276_liu_reassigned",
+            "v276_three_offices"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_liu",
+            "v276_yang"
+          ]
+        },
+        {
+          "id": "t_liuwu_zq_v276_5",
+          "title": "十二州后来由谁接手",
+          "text": "田弘正进入郓州后先处理当地往来禁限。杨于陵受命宣抚、核阅旧辖地并经度为三道，马总等分别到任。刘悟从旧军府调离与朝廷新设三道是相接的两步，这些档案一起说明郓州一时内归没有立即解决十二州中的每项事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangyuling",
+            "t_tianhongzheng",
+            "t_mazong"
+          ],
+          "events": [
+            "v276_yun_relaxes",
+            "v276_ziqing_three",
+            "v276_three_offices"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang",
+            "v276_liu"
+          ]
+        },
+        {
+          "id": "t_liuwu_zq_v276_6",
+          "title": "归降名单与地方安顿如何分看",
+          "text": "朝廷曾准部分被俘军人改隶或返回家乡。郓州解除宴聚旧限，沂州却因暑月营建和严厉督责发生兵变。军将调往哪里和士卒家属留在哪里，往往是不同的处置。刘悟履历接续义成，可回读旧淄青人如何在三道新辖地中生活。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_yangyuling",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_border_surrenders",
+            "v276_yun_relaxes",
+            "v276_office_heat"
+          ],
+          "sources": [
+            "v275_chron",
+            "v276_b",
+            "v276_liu"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_chron",
+        "v276_liu",
+        "v276_shi",
+        "v276_b",
+        "v276_yang"
+      ]
+    },
+    {
+      "person": "t_yangyuling",
+      "title": "杨于陵怎样把淄青十二州分为三道",
+      "dek": "819年淄青易主后奉命宣抚，参看图籍、行程、兵马、仓库，把十二州划作三道，随后朝廷另任各道主官。",
+      "sections": [
+        {
+          "id": "t_yangyuling_v276_1",
+          "title": "由句容主簿走到户部",
+          "text": "杨于陵早年进士及第，先任句容主簿，又在地方幕府与御史、吏部等任事。本传还记韩滉将女儿嫁给他。韩滉领财赋时他曾退处读书，后来回朝。户部官与州县官的职责有别，两类经历后来都能在办理图籍与地方交接时对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanhuang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_yang_envoy",
+            "v276_ziqing_three"
+          ],
+          "sources": [
+            "v276_yang",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_yangyuling_v276_2",
+          "title": "淮西军粮失接曾经牵涉度支",
+          "text": "杨于陵先前判度支时，高霞寓指其军饷供应不继。史书把此意见同唐邓失利及官员调任并述，杨于陵受到贬调。此前进兵和馈运分属不同官员，有无供用与在何处会合须分别核实。他数年后复任户部侍郎并宣抚淄青。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_huangfubo"
+          ],
+          "events": [
+            "v274_tiecheng",
+            "v274_yuanzi",
+            "v276_yang_envoy"
+          ],
+          "sources": [
+            "v276_yang",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_yangyuling_v276_3",
+          "title": "宣抚始于长安收到捷报",
+          "text": "郓州易手后田弘正上奏。朝廷命杨于陵以户部侍郎宣抚，而刘悟如何安置、郓州怎样接收尚在办理。宣抚是对原军镇所辖地方的差遣。杨于陵下一步需要核实旧有行政图籍和资源，才能使中央根据地方状况决定区划。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_liuwu_zq",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_yun_turns",
+            "v276_yang_envoy",
+            "v276_liu_reassigned"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang",
+            "v276_liu"
+          ]
+        },
+        {
+          "id": "t_yangyuling_v276_4",
+          "title": "核资料时为什么要兼看道路与仓储",
+          "text": "据编年杨于陵看地理图籍、土地远近、士马多少与仓库虚实，再经度三道。道路关系各州联系，士马和仓库关系驻防和供给，三者都影响划分可否执行。只按州数把十二州平均分开，无法说明史书所记的分组依据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_mazong"
+          ],
+          "events": [
+            "v276_ziqing_three",
+            "v276_three_offices"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang"
+          ]
+        },
+        {
+          "id": "t_yangyuling_v276_5",
+          "title": "分成三道以后谁到任",
+          "text": "原有十二州分为郓曹濮、淄青齐登莱、兖海沂密三组，朝廷另以马总、薛平、王遂分领。杨于陵先宣抚和办区划，三道实际行政由到任者主持。马总此前已任事蔡州，从这里可以比较朝廷怎样在两次地方交接中利用不同的官员经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_mazong",
+            "t_xianzong",
+            "t_liuwu_zq"
+          ],
+          "events": [
+            "v276_ziqing_three",
+            "v276_three_offices",
+            "v275_ma_appointed"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang"
+          ]
+        },
+        {
+          "id": "t_yangyuling_v276_6",
+          "title": "分道之后为何还要查各州实际处置",
+          "text": "横海乌重胤奏报辖州兵马和职事交由刺史领办，朝廷稍后下诏推广。另在沂州，新任王遂因严急营役导致兵变。分道、州兵归谁管理、军士承担多少差役属于不同问题，杨于陵所规划的行政边界只能回答其中一部分。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuchongyin",
+            "t_mazong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_prefect_troops",
+            "v276_office_heat",
+            "v276_caohua"
+          ],
+          "sources": [
+            "v276_b",
+            "v276_yang"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_yang",
+        "v276_b",
+        "v275_chron",
+        "v276_liu"
+      ]
+    },
+    {
+      "person": "t_libo_yuanhe",
+      "title": "李渤为什么反对让邻户分摊逃户租税",
+      "dek": "819年奉使路上听闻部分乡县户数锐减，认为把逃户未缴的税转给比邻会引来更多逃亡，上奏请求调整。",
+      "sections": [
+        {
+          "id": "t_libo_yuanhe_v276_1",
+          "title": "由读书进入朝廷任事",
+          "text": "李渤本传记他早年以读书作文自持，曾隐居嵩山，并非由常见的应科举途径取得经历。元和年间他在朝任职，奉命吊祭陈许节帅。正是出使路上的见闻，使一份关于地方户口和租税的意见能够送到长安。可先依官历辨认其所处位置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v276_tax_appeal"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_libo_yuanhe_v276_2",
+          "title": "经过渭南时听到什么",
+          "text": "李渤的奏疏记渭南长源乡住户由数百减至百余，阌乡县也听闻户数减少。奏疏明写路上所闻，能提示当时存在大量离乡的现象。各地确数须分别核簿。读者可以先看他何处听闻、如何向朝廷解释，再考虑不同州县能否推及。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_yangyuling"
+          ],
+          "events": [
+            "v276_tax_appeal"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_libo_yuanhe_v276_3",
+          "title": "已经逃离的户为何还影响邻里",
+          "text": "有住户因负担离开以后，未缴租税若被分派到附近仍居的户上，留下的人便要多付。李渤以此说明一种可能不断扩大的后果。需要与元和初关于折纳的议论分读：折价影响一户要交多少实物，摊逃改变一户还要为谁代交。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peiji"
+          ],
+          "events": [
+            "v276_tax_appeal",
+            "v272_three_taxes"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_libo_yuanhe_v276_4",
+          "title": "他提出先抵偿、再请求减免",
+          "text": "李渤建议停止把逃户之税摊给邻户，先由逃户留下的财产偿税，不足者再请求免除。这是由朝臣提出的具体方案，牵涉如何认定财产、如何经办公文。史书写执政对他进言不满，未记因此普遍取消转摊，可保留奏议与落实之间的距离。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_huangfubo"
+          ],
+          "events": [
+            "v276_tax_appeal",
+            "v276_liao_memorial"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_libo_yuanhe_v276_5",
+          "title": "从淮西的行县看另一种迁移",
+          "text": "此前淮西有人因连年兵事缺粮而迁出，朝廷临时设行县收容。李渤讲的是已离乡的人原应缴纳的税，及留者如何受到牵连。两处都出现迁移，前者着重安顿家庭，后者着重旧籍的财赋责任。把两条记录放在一起，更容易找准各自的史料问题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_wuyuanji"
+          ],
+          "events": [
+            "v275_mobile_county",
+            "v276_tax_appeal"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_libo_yuanhe_v276_6",
+          "title": "对照李翱所言的战后财计",
+          "text": "淄青平定后李翱也提出改税纳布帛、限进献和减负。李渤则将问题缩到邻保代输。战后朝廷支出未必立刻下降，比较两份意见，可以分别读税物折纳、额外进献和一户欠税由谁承担，而不将不同制度合成同一项税。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_huangfubo"
+          ],
+          "events": [
+            "v276_liao_memorial",
+            "v276_tax_appeal",
+            "v276_donations"
+          ],
+          "sources": [
+            "v276_bo",
+            "v276_b"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_bo",
+        "v276_b",
+        "v275_chron"
+      ]
+    },
+    {
+      "person": "t_huangfubo",
+      "title": "皇甫镈掌度支时，账面与边军实际所得如何发生冲突",
+      "dek": "元和末从度支财计入中书，曾奏减俸，也把内库积年缯帛作边军给赐。裴度、崔群等就给赐品质或迟发提出异议。",
+      "sections": [
+        {
+          "id": "t_huangfubo_v276_1",
+          "title": "以进士、制科和御史入仕",
+          "text": "皇甫镈由进士、贤良文学制科入仕，曾任监察御史及吏部官。进入度支后逢淮西用兵，朝廷需要短时期内筹办许多钱粮。传记既记供应和升迁，也批评取财严急。先辨这些任官事实，再结合奏疏讨论为何朝臣对财计办法有分歧。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_chengyi"
+          ],
+          "events": [
+            "v276_finance_pair",
+            "v276_worn_cloth"
+          ],
+          "sources": [
+            "v276_huang",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_huangfubo_v276_2",
+          "title": "两名财计官为何同日入相",
+          "text": "818年皇甫镈仍掌度支、程异仍领盐铁，两人同入相位。裴度、崔群反对，所论涉及既有财计和将士是否能依常得到供给。程异经历另有江淮督饷。本传对两人评语不同，任命时间相同也不能推断做法和后来遭遇相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_chengyi",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v276_finance_pair",
+            "v275_jianghuai_return"
+          ],
+          "sources": [
+            "v276_huang",
+            "v275_cheng",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_huangfubo_v276_3",
+          "title": "官俸所议有没有下行",
+          "text": "皇甫镈建议减内外官俸，给事中崔植封还敕书并陈议，提议被停止。这件事有几个层次：建议从何项开支节省、诏书是否发下、官员实际是否减俸。编年能核实前两层，并可见给事中在下行以前提出复查的作用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v276_salary",
+            "v276_finance_pair"
+          ],
+          "sources": [
+            "v276_huang",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_huangfubo_v276_4",
+          "title": "库存入账为何还会有朽坏衣料",
+          "text": "内库陈年缯帛给度支出售，皇甫镈以较高价格买发边军，史书记布帛有朽坏。裴度报告后，皇甫镈用自己所穿的靴举例说内库物品耐用。两人的谈话和现地使用情况由编年并记。若有某件可用，也仍须查给到军中的各批实物。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v276_worn_cloth",
+            "v276_border_pay_819"
+          ],
+          "sources": [
+            "v276_huang",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_huangfubo_v276_5",
+          "title": "为什么还要核对发放时间",
+          "text": "819年另有边给迟发和陈旧的争议，李光颜忧部众处境，崔群将中外所闻上奏。皇甫镈归因于崔群，宪宗之后外调崔群。前一年旧帛和这一年给赐未必同批，分别追踪时间与经手者才能还原军中忧虑怎样传到朝堂。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peidu",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v276_border_pay_819",
+            "v276_worn_cloth"
+          ],
+          "sources": [
+            "v276_huang",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_huangfubo_v276_6",
+          "title": "羡余与进奉有何名称",
+          "text": "史书称战时和战后进奉先后以助军、贺礼、助赏等名目出现。皇甫镈所掌的度支也在财计网络中。进奉的名目、税收经常额和兑发给军士的物资应分开。对照李渤所言逃税邻摊，可看见朝中讨论支出时，地方有人已经承担旧籍未完的税。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_libo_yuanhe",
+            "t_chengyi"
+          ],
+          "events": [
+            "v276_donations",
+            "v276_tax_appeal",
+            "v276_border_pay_819"
+          ],
+          "sources": [
+            "v276_huang",
+            "v275_chron",
+            "v276_b"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_huang",
+        "v275_chron",
+        "v275_cheng",
+        "v276_b"
       ]
     }
   ],
@@ -379124,6 +381033,120 @@
       "sources": [
         "v275_cheng"
       ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lishidao",
+      "role": "献州拒约后遭五镇进讨的平卢节帅",
+      "inverse": "与他议献三州、后命五镇进讨的皇帝",
+      "note": "原辖地后来分为三道。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_shi"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_liuwu_zq",
+      "role": "郓州转向之后出领义成的节帅",
+      "inverse": "接纳归朝并任他领义成的皇帝",
+      "note": "刘悟短期在郓署官，随后赴滑州。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v276_b",
+        "v276_liu"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_yangyuling",
+      "role": "受命宣抚并经度淄青旧辖的户部侍郎",
+      "inverse": "任他赴淄青核簿分道的皇帝",
+      "note": "十二州分三道，实际主官另任。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v276_b",
+        "v276_yang"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_libo_yuanhe",
+      "role": "奏陈逃户税由比邻代输的官员",
+      "inverse": "在位时接到逃户奏议的皇帝",
+      "note": "奏议以渭南、阌乡的见闻为线索。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v276_b",
+        "v276_bo"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_huangfubo",
+      "role": "从度支入中书并仍主财计的官员",
+      "inverse": "擢他入相、听取军中给赐争议的皇帝",
+      "note": "与程异同日入相。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_huang"
+      ]
+    },
+    {
+      "from": "t_lishidao",
+      "to": "t_liuwu_zq",
+      "role": "原先领兵而后在郓州转向的军将",
+      "inverse": "先任他领军，后来在郓州被杀的节帅",
+      "note": "刘悟其后另领义成。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_shi",
+        "v276_liu"
+      ]
+    },
+    {
+      "from": "t_tianhongzheng",
+      "to": "t_yangyuling",
+      "role": "其入郓之后按图籍经度淄青的官员",
+      "inverse": "交接时先入郓约束军府的魏博节帅",
+      "note": "接收郓州与分道由不同官员办理。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v276_b",
+        "v276_yang"
+      ]
+    },
+    {
+      "from": "t_chengyi",
+      "to": "t_huangfubo",
+      "role": "同日入相并继续主度支的官员",
+      "inverse": "同日入相并继续领盐铁的官员",
+      "note": "两人所任使职各有分工。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v275_chron",
+        "v276_huang",
+        "v275_cheng"
+      ]
+    },
+    {
+      "from": "t_peidu",
+      "to": "t_huangfubo",
+      "role": "对其入相和给赐提出异议的度支官",
+      "inverse": "批评其财计任命与军需办法的宰相",
+      "note": "裴度就边军织物朽败进言。",
+      "period": "元和十三至十四年",
+      "sources": [
+        "v275_chron",
+        "v276_b",
+        "v276_huang"
+      ]
     }
   ],
   "dynasties": [
@@ -387993,7 +390016,12 @@
         "t_liyou_cai",
         "t_mazong",
         "t_kongkui",
-        "t_chengyi"
+        "t_chengyi",
+        "t_lishidao",
+        "t_liuwu_zq",
+        "t_yangyuling",
+        "t_libo_yuanhe",
+        "t_huangfubo"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -388175,7 +390203,41 @@
         "v275_ma_appointed",
         "v275_dong_exiled",
         "v275_stele_commission",
-        "v275_bai_cottage"
+        "v275_bai_cottage",
+        "v276_offer",
+        "v276_palace",
+        "v276_chengde_restored",
+        "v276_offer_withdrawn",
+        "v276_ziqing_war",
+        "v276_han_cao",
+        "v276_finance_pair",
+        "v276_salary",
+        "v276_worn_cloth",
+        "v276_debt_jail",
+        "v276_liu_pills",
+        "v276_river_troops",
+        "v276_dong_return",
+        "v276_border_surrenders",
+        "v276_famen",
+        "v276_han_demoted",
+        "v276_yutai",
+        "v276_yun_turns",
+        "v276_yang_envoy",
+        "v276_liu_reassigned",
+        "v276_yun_relaxes",
+        "v276_ziqing_three",
+        "v276_three_offices",
+        "v276_prefect_troops",
+        "v276_croc_text",
+        "v276_inquest_ledgers",
+        "v276_inquest_review",
+        "v276_office_heat",
+        "v276_donations",
+        "v276_tax_appeal",
+        "v276_caohua",
+        "v276_border_pay_819",
+        "v276_liao_memorial",
+        "v276_southern_debate"
       ],
       "sources": [
         "v43t_jts14",
@@ -388228,7 +390290,16 @@
         "v275_pei",
         "v275_han",
         "v275_stele",
-        "v275_cottage"
+        "v275_cottage",
+        "v60_famen",
+        "v276_b",
+        "v276_shi",
+        "v276_liu",
+        "v276_yang",
+        "v276_bo",
+        "v276_huang",
+        "v276_relic",
+        "v276_croc"
       ],
       "note": ""
     },

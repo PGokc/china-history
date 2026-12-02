@@ -6607,6 +6607,120 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV276ZiqingDivisionAndAppointment() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("淄青十二州分为三道")
+        let result = app.buttons["search_event_v276_ziqing_three"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v276-division-event", app)
+
+        let topic = app.buttons["eventObject_v276_obj_split"]
+        reach(topic, in: app)
+        XCTAssertLessThan(topic.frame.midY, app.tabBars.firstMatch.frame.minY)
+        topic.tap()
+        XCTAssertTrue(app.staticTexts["杨于陵分置淄青三道"].waitForExistence(timeout: 8))
+        let jurisdictions = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "淄、青、齐、登、莱为一道")).firstMatch
+        reach(jurisdictions, in: app)
+        shot("v276-division-reading", app)
+    }
+
+    @MainActor func testV276InquestReviewRetainsUncertainty() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("供词与郓州赏簿有出入")
+        let result = app.buttons["search_event_v276_inquest_review"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和十四年七月（819）"].exists)
+        shot("v276-inquest-event", app)
+        let linked = app.buttons["eventObject_v274_obj_inquest"]
+        reach(linked, in: app)
+        XCTAssertLessThan(linked.frame.midY, app.tabBars.firstMatch.frame.minY)
+        linked.tap()
+        XCTAssertTrue(app.staticTexts["武元衡遇害案的初审、东都线索与复讯"].waitForExistence(timeout: 8))
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let laterSource = app.buttons["source_v276_b"]
+        reach(laterSource, in: app)
+        XCTAssertLessThan(laterSource.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v276-inquest-sources", app)
+    }
+
+    @MainActor func testV276TaxPetitionLinksToLiBoReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("把逃户租税摊给邻户")
+        let result = app.buttons["search_event_v276_tax_appeal"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v276-tax-event", app)
+
+        let official = app.buttons["explore_t_libo_yuanhe"]
+        app.swipeUp()
+        reach(official, in: app)
+        XCTAssertLessThan(official.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李渤")
+        shot("v276-li-bo", app)
+        openArticle(in: app)
+        reach(app.staticTexts["由读书进入朝廷任事"], in: app)
+        shot("v276-li-bo-reading", app)
+    }
+
+    @MainActor func testV276FamenLinksRelicTextAndArchaeology() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("迎请法门寺佛骨")
+        let result = app.buttons["search_event_v276_famen"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let archaeology = app.buttons["eventObject_v60_obj_famen"]
+        reach(archaeology, in: app)
+        shot("v276-famen-event", app)
+        let essay = app.buttons["eventObject_v276_obj_relic"]
+        reach(essay, in: app)
+        essay.tap()
+        XCTAssertTrue(app.staticTexts["韩愈《论佛骨表》与元和迎请"].waitForExistence(timeout: 8))
+        shot("v276-famen-reading", app)
+    }
+
     @MainActor func testV275HuaixiReliefDistinguishesRecipients() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
