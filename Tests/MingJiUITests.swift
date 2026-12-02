@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV240HouseholdRegisterLinksYuwenRongBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("检括逃移人户")
+        let result = app.buttons["search_event_v240_register"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v240-register", app)
+
+        let inspector = app.buttons["explore_t_yuwenrong"]
+        reach(inspector, in: app)
+        inspector.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["地方申报为什么值得怀疑"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "把已经登记的人户算作客户"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v240-yuwen-rong", app)
+    }
+
+    @MainActor func testV240PujinBridgeLinksArchaeologyAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("蒲津桥在开元")
+        let result = app.buttons["search_event_v240_bridge"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let object = app.buttons["eventObject_v240_obj_pujin"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["蒲津渡铁牛与浮桥锚碇"].firstMatch.waitForExistence(timeout: 5))
+        shot("v240-pujin-object", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v240_iron"], in: app)
+        let source = app.buttons["source_v240_road"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v240-pujin-sources", app)
+    }
+
     @MainActor func testV239CurrencyRestrictionLinksSuTingBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

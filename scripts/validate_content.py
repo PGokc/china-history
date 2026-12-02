@@ -5599,3 +5599,18 @@ if d['version']>=213:
  assert all(len(articles[pid]['sections'])>=6 for pid in
             ('t_songqingli','t_suting','t_mahuaisu','t_chuwuliang'))
  print('V213 PASS: currency mechanisms, regional administration and successive phases of court cataloguing linked')
+
+if d['version']>=214:
+ records={row['id']:row for row in d['events']}
+ years={'warehouse':713,'register':721,'puzhou':721,'liuhu':721,'appoint':721,'cal_start':721,'bridge':721,
+        'fields':722,'flood':722,'move':722,'north':723,'academy':723,'permit':723,'guard':723,'rooms':723,
+        'survey':724,'levy':724,'counts':724,'qi':725,'jixian':725,'clock':725,'fengshan':725,'stele':726}
+ assert all(records['v240_'+key]['sortYear']==year for key,year in years.items())
+ assert {records['v240_'+key]['category'] for key in years}=={'政治','军事','文化','经济','社会'}
+ assert [records['v240_'+key]['sortYear'] for key in ('register','permit','levy','counts')]==[721,723,724,724]
+ assert {'v240_bridge','v240_iron','v240_road'}<=set(records['v240_bridge']['sources'])
+ assert records['v240_fengshan']['objects']==records['v240_stele']['objects']==['v240_obj_taishan_inscription']
+ assert {'t_jiangshidu','t_songqingli'}<=set(records['v239_ying']['people'])
+ assert all(len(articles[pid]['sections'])>=6 for pid in
+            ('t_zhangshuo','t_yuwenrong','t_yixing','t_jiangshidu'))
+ print('V214 PASS: registration stages, transport evidence, new-calendar observations and dated ritual inscription linked')
