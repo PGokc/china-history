@@ -5839,3 +5839,20 @@ if d['version']>=229:
  assert records['v255_wuji']['objects']==['v255_obj_wuji']
  assert all(len(articles[pid]['sections'])>=5 for pid in ('t_chengyuanzhen','t_yuanzai','t_malin'))
  print('V229 PASS: capital evacuation, civil-year boundary, staged canal repairs and calendar evidence verified')
+
+if d['version']>=230:
+ records={row['id']:row for row in d['events']}
+ assert records['v256_fengtian_764']['sortYear']==764 and records['v256_fengtian_765']['sortYear']==765
+ assert records['v256_pu_death']['year']=='永泰元年九月（765）'
+ assert records['v256_jingyang']['year']=='永泰元年十月（765）'
+ assert records['v256_jian_nan']['year']=='永泰元年闰十月（765）'
+ assert records['v256_market']['objects']==['v256_obj_duan']
+ assert records['v256_du_journey']['objects']==['v256_obj_cottage']
+ assert records['v256_gao_death']['objects']==['v256_obj_yan_song']
+ assert all(len(articles[pid]['sections'])>=5 for pid in
+            ('t_yanwu','t_gaoshi','t_duanxiushi','t_guoyingyi','t_lizhengji'))
+ cottage=next(row for row in d['objects'] if row['id']=='v256_obj_cottage')
+ assert {'v256_museum','v256_layers','v256_photo','v256_cc'}<=set(cottage['sources'])
+ assert 'CC0 1.0' in cottage['note'] and '中晚唐至南宋' in cottage['body']
+ assert hashlib.sha256(image_path(cottage['image']).read_bytes()).hexdigest()=='b3c1c7aa29eb3d0cee1a4a769e17e5f85d4241863c0f71e5f5265bbee8188181'
+ print('V230 PASS: separate western campaigns, military discipline, Sichuan succession and archaeological photo evidence verified')

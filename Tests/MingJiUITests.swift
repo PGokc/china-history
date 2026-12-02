@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV256ChengduDepartureShowsArchaeologyAndMuseumSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杜甫离开成都")
+        let event = app.buttons["search_event_v256_du_journey"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["永泰元年夏秋（765）"].exists)
+        shot("v256-departure", app)
+
+        let site = app.buttons["eventObject_v256_obj_cottage"]
+        reach(site, in: app)
+        site.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["在成都浣花溪一带看唐代生活遗存"].exists)
+        shot("v256-cottage", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v256_museum"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v256-cottage-sources", app)
+    }
+
+    @MainActor func testV256BinzhouIncidentLinksDuanAndLaterAccount() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("军士扰民")
+        let event = app.buttons["search_event_v256_market"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["广德二年十一月系年（764）"].exists)
+
+        let account = app.buttons["eventObject_v256_obj_duan"]
+        reach(account, in: app)
+        account.tap()
+        XCTAssertTrue(app.staticTexts["柳宗元怎样写军纪、田租与拒收馈赠"].waitForExistence(timeout: 8))
+        shot("v256-account", app)
+
+        let person = app.buttons["explore_t_duanxiushi"]
+        reach(person, in: app)
+        person.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "段秀实")
+        openArticle(in: app)
+        shot("v256-duanxiushi", app)
+    }
+
     @MainActor func testV255CapitalOccupationConnectsChengYuanzhenToReading() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
