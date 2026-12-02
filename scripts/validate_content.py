@@ -5562,3 +5562,21 @@ if d['version']>=211:
  assert figures<=set(ctx['people']) and all(len(articles[pid]['sections'])>=6 for pid in figures)
  assert any((r['from'],r['to'],r['kind'])==('t_li_chongfu','t_zhongzong','father') for r in d['familyLinks'])
  print('V211 PASS: Tanglong days, regency, Jingyun institutions and the transfer of reserved powers verified')
+
+if d['version']>=212:
+ kaiyuan={row['id']:row for row in d['events']}
+ years={'translation':706,'pagoda':707,'yijing':713,'review':713,'rename':713,'courtcase':714,
+        'temple':714,'settlement':714,'offices':714,'luan':714,'shang':714,'granary':714,
+        'weiyuan':714,'locust':715,'readers':715,'locust_again':716,'steppe':716,
+        'qiao':716,'recommend':716,'handoff':716,'east':717}
+ assert all(kaiyuan['v238_'+key]['sortYear']==year for key,year in years.items())
+ assert {kaiyuan['v238_'+key]['category'] for key in years}=={'政治','军事','文化','经济','社会'}
+ assert '先天二年十月' in kaiyuan['v43t_kaiyuan_governance']['year']
+ assert {'t_xuene','t_wangjun_kaiyuan'}<=set(kaiyuan['v238_weiyuan']['people'])
+ assert 't_wangjun_kaiyuan' not in kaiyuan['v238_luan']['people']
+ assert {'t_yaochong','t_luhuaishen'}<=set(kaiyuan['v238_locust']['people'])
+ assert set(kaiyuan['v238_translation']['objects'])=={'v238_obj_jianfu_pagoda','v238_obj_yijing_nanhai'}
+ assert any((r['from'],r['to'],r['kind'])==('t_xuene','t_xuerengui','father') for r in d['familyLinks'])
+ assert all(len(articles[pid]['sections'])>=6 for pid in
+            ('t_luhuaishen','t_xuene','t_wangjun_kaiyuan','t_yijing'))
+ print('V212 PASS: early Kaiyuan appointments, recurrent locust disasters, frontier campaigns and Jianfu evidence verified')

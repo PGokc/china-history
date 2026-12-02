@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV238LocustDecisionLinksLuHuaishenBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("督州县捕蝗")
+        let result = app.buttons["search_event_v238_locust"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v238-locust-decision", app)
+
+        let minister = app.buttons["explore_t_luhuaishen"]
+        reach(minister, in: app)
+        minister.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["治蝗为何有不同意见"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "卢怀慎担心大量捕杀会伤和气"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v238-lu-huaishen", app)
+    }
+
+    @MainActor func testV238JianfuTranslationLinksPagodaAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("荐福寺设译场")
+        let result = app.buttons["search_event_v238_translation"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let tower = app.buttons["eventObject_v238_obj_jianfu_pagoda"]
+        reach(tower, in: app)
+        tower.tap()
+        XCTAssertTrue(app.staticTexts["小雁塔"].firstMatch.waitForExistence(timeout: 5))
+        shot("v238-small-pagoda", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v238_pagoda"], in: app)
+        let records = app.buttons["source_v238_monk"]
+        reach(records, in: app)
+        XCTAssertLessThan(records.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v238-pagoda-sources", app)
+    }
+
     @MainActor func testV237RuizongRestorationLinksLiuYouqiuBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

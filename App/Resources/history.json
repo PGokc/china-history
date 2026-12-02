@@ -1,5 +1,5 @@
 {
-  "version": 211,
+  "version": 212,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3544,7 +3544,8 @@
         "v43t_jts7",
         "v43t_jts8",
         "v236_sons",
-        "v236_t209"
+        "v236_t209",
+        "v237_t210"
       ],
       "dynasty": "tang"
     },
@@ -3567,7 +3568,8 @@
         "v43t_jts48",
         "v47t_charity_history",
         "v47t_ihp_medicine",
-        "v237_t210"
+        "v237_t210",
+        "v238_t211"
       ],
       "dynasty": "tang",
       "image": "portrait_t_xuanzong_npm"
@@ -3890,7 +3892,11 @@
         "v43t_jts96",
         "v233_t205",
         "v234_t206",
-        "v43t_jts6"
+        "v43t_jts6",
+        "v237_t210",
+        "v43t_jts8",
+        "v237_song",
+        "v238_t211"
       ],
       "dynasty": "tang"
     },
@@ -25774,7 +25780,9 @@
         "v237_song",
         "v237_t210",
         "v236_t208",
-        "v43t_jts8"
+        "v43t_jts8",
+        "v238_lu",
+        "v238_t211"
       ]
     },
     {
@@ -25794,6 +25802,84 @@
         "v236_t209",
         "v237_t210",
         "v43t_jts7"
+      ]
+    },
+    {
+      "id": "t_luhuaishen",
+      "name": "卢怀慎",
+      "call": "与姚崇共事的开元宰相",
+      "summary": "曾任御史台官，与姚崇共同参与开元初政。曾就任官与外戚案件建言，去世前又荐宋璟等官员。",
+      "note": "史书中的时人评语可与实际奏议和任官对读。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "武周至开元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v238_lu",
+        "v237_t210",
+        "v238_t211",
+        "v43t_jts8"
+      ]
+    },
+    {
+      "id": "t_xuene",
+      "name": "薛讷",
+      "call": "薛仁贵之子，开元初年边将",
+      "summary": "曾镇幽州。714年出兵契丹失利，被削官爵，又受命到陇右，与王晙迎击吐蕃。",
+      "note": "同年的滦河和武街之战分属东北与陇右。",
+      "parent": "t_xuerengui",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "武周至开元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v238_generals",
+        "v237_t210",
+        "v238_t211",
+        "v43t_jts8",
+        "v236_tibet"
+      ]
+    },
+    {
+      "id": "t_wangjun_kaiyuan",
+      "name": "王晙",
+      "call": "兼任民政、边防和群牧的长官",
+      "summary": "曾治桂州，任朔方军将领与陇右群牧使。与薛讷在渭源迎击吐蕃，后来为河曲归附人户的安置建言。",
+      "note": "晙读 jùn。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "武周至开元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v238_generals",
+        "v238_t211",
+        "v43t_jts8",
+        "v236_tibet"
+      ]
+    },
+    {
+      "id": "t_yijing",
+      "name": "义净",
+      "call": "由海路求法，在洛阳、长安译经",
+      "summary": "唐代僧人，曾经由番禺南下，赴南海和印度求法。归来后参与多处译场，著有《南海寄归内法传》。",
+      "note": "宋代僧传记其卒于先天二年。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "武周至开元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v238_monk",
+        "v238_catalog",
+        "v238_text",
+        "v238_pagoda",
+        "v238_unesco"
       ]
     }
   ],
@@ -37485,6 +37571,54 @@
       "title": "《唐会要》卷五十·道观",
       "url": "https://zh.wikisource.org/wiki/唐會要_(四庫全書本)/卷050",
       "note": "按坊记景龙观、金仙观与玉真观，可分辨名称及所处街坊。"
+    },
+    {
+      "id": "v238_t211",
+      "title": "《资治通鉴》卷二百一十一·唐纪二十七",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷211",
+      "note": "载按察、仓法、蝗灾、边务以及姚崇与宋璟的交接。"
+    },
+    {
+      "id": "v238_lu",
+      "title": "《旧唐书》卷九十八·卢怀慎传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷98#盧懷愼",
+      "note": "载卢怀慎任官、上疏与荐举，附记玄宗对其家属的赐恤。"
+    },
+    {
+      "id": "v238_generals",
+      "title": "《旧唐书》卷九十三·薛讷、王晙传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷93",
+      "note": "可对照两人的任官与开元初年渭源战事，纪月和军数与本纪有出入。"
+    },
+    {
+      "id": "v238_monk",
+      "title": "《宋高僧传》卷一·义净传",
+      "url": "https://zh.wikisource.org/wiki/宋高僧傳/01",
+      "note": "记海路求法、洛阳与长安译场及协作者，部分年代称谓需与同时代目录互校。"
+    },
+    {
+      "id": "v238_catalog",
+      "title": "法鼓文理学院｜《南海寄归内法传》经录",
+      "url": "https://authority.dila.edu.tw/catalog/search.php?editor=A001470",
+      "note": "著录作者、卷数、藏经底本和不同版本的年代。"
+    },
+    {
+      "id": "v238_text",
+      "title": "东京大学 SAT 大藏经数据库｜《南海寄归内法传》",
+      "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=1&mode=detail&nonum=&useid=2125_,54,0212",
+      "note": "大正藏第54册第2125号，可检索卷次及僧团日用规则。"
+    },
+    {
+      "id": "v238_pagoda",
+      "title": "《西安市志》｜荐福寺与小雁塔",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201711/P020240923626792713048.pdf#page=149",
+      "note": "说明唐代荐福寺原址和安仁坊塔院的区别，以及后世寺院迁入塔院的过程。"
+    },
+    {
+      "id": "v238_unesco",
+      "title": "联合国教科文组织｜长安—天山廊道路网遗产点",
+      "url": "https://whc.unesco.org/en/list/1442/maps/",
+      "note": "名录与地图列小雁塔为长安—天山廊道路网组成部分。"
     }
   ],
   "relations": [
@@ -43760,10 +43894,10 @@
     },
     {
       "id": "v43t_kaiyuan_governance",
-      "year": "713—716年",
-      "title": "姚崇主持开元初政",
-      "body": "玄宗起用姚崇参与政务，整顿冗官与行政作风，围绕水旱、蝗灾和地方治理作出调整。",
-      "impact": "开元政绩来自君臣分工与持续行政工作，不只是一个盛世称号。",
+      "year": "先天二年十月（713）",
+      "title": "玄宗召姚元之入相",
+      "body": "李隆基在渭川行猎时召见同州刺史姚元之，任兵部尚书、同中书门下三品。十二月改元开元，姚元之兼紫微令，复名姚崇。",
+      "impact": "武周、景云和先天时各有姚崇入相的记载。开元初年参政的起点可以按先天二年的任命来读。",
       "kind": "历史事件",
       "category": "政治",
       "people": [
@@ -43771,8 +43905,16 @@
         "t_yaochong"
       ],
       "sources": [
-        "v43t_jts8"
-      ]
+        "v237_t210",
+        "v43t_jts8",
+        "v237_song"
+      ],
+      "sortYear": 713,
+      "peopleRoles": {
+        "t_xuanzong": "从同州召姚元之入相",
+        "t_yaochong": "由同州刺史返朝任相"
+      },
+      "objects": []
     },
     {
       "id": "v43t_kaiyuan_rites",
@@ -117100,6 +117242,524 @@
         "v43t_jts8"
       ],
       "objects": []
+    },
+    {
+      "id": "v238_translation",
+      "sortYear": 706,
+      "year": "神龙二年（706）",
+      "title": "义净随中宗回长安，荐福寺设译场",
+      "body": "义净随中宗从洛阳返回长安。《宋高僧传》记大荐福寺置翻经院，后来仍在此译经、译律。译场工作包括读梵本、笔受和润文。",
+      "impact": "译场设在荐福寺，数年后所建荐福寺塔在安仁坊塔院。两处都与义净有关，可以从唐长安坊里区分。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_zhongzong",
+        "t_yijing"
+      ],
+      "peopleRoles": {
+        "t_zhongzong": "由东都还京后设译场",
+        "t_yijing": "在荐福寺翻译并讲授戒律"
+      },
+      "sources": [
+        "v238_monk",
+        "v238_pagoda",
+        "v236_t208"
+      ],
+      "objects": [
+        "v238_obj_jianfu_pagoda",
+        "v238_obj_yijing_nanhai"
+      ]
+    },
+    {
+      "id": "v238_pagoda",
+      "sortYear": 707,
+      "year": "景龙年间（707）",
+      "title": "长安安仁坊营建荐福寺塔",
+      "body": "唐中宗时期，荐福寺在原寺院以外的安仁坊营建塔院。塔为砖构密檐式佛塔，后来称小雁塔。",
+      "impact": "唐代寺院与塔院原分处两坊。今日所见寺塔一体的格局还经历了另一段沿革，周围殿宇与唐塔的年代各异。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_zhongzong",
+        "t_yijing"
+      ],
+      "peopleRoles": {
+        "t_zhongzong": "在位时建荐福寺塔",
+        "t_yijing": "其译经活动与荐福寺有关"
+      },
+      "sources": [
+        "v238_pagoda",
+        "v238_unesco",
+        "v238_monk"
+      ],
+      "objects": [
+        "v238_obj_jianfu_pagoda"
+      ]
+    },
+    {
+      "id": "v238_yijing",
+      "sortYear": 713,
+      "year": "先天二年（713）",
+      "title": "荐福寺译经僧义净去世",
+      "body": "义净曾经由海路到南海诸地与印度，归唐后在洛阳和长安参与译经，晚年在荐福寺主持翻经。《宋高僧传》系其卒年于先天二年。",
+      "impact": "义净自撰的《南海寄归内法传》与后世僧传各有用途。前者可读僧团日常规则，后者可查译场纪事。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_xuanzong",
+        "t_yijing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时义净去世",
+        "t_yijing": "海路求法者与译经僧"
+      },
+      "sources": [
+        "v238_monk",
+        "v238_catalog",
+        "v238_text"
+      ],
+      "objects": [
+        "v238_obj_yijing_nanhai",
+        "v238_obj_jianfu_pagoda"
+      ]
+    },
+    {
+      "id": "v238_rename",
+      "sortYear": 713,
+      "year": "先天二年十二月（713）",
+      "title": "改元开元，改京兆、河南两府官名",
+      "body": "玄宗下诏改元开元。同月将雍州改为京兆府、洛州改为河南府，地方长史、司马改称尹、少尹，中书与门下也更改了官署称谓。",
+      "impact": "两京所在地的行政机构和朝中官署同时调整。紫微省、黄门省等称谓在后续几年仍会发生变化。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_yaochong",
+        "t_luhuaishen"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "颁行改元与官名调整",
+        "t_yaochong": "旋以紫微令参议政务",
+        "t_luhuaishen": "改元后同紫微黄门平章事"
+      },
+      "sources": [
+        "v237_t210",
+        "v43t_jts8",
+        "v238_lu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_courtcase",
+      "sortYear": 714,
+      "year": "开元二年正月（714）",
+      "title": "姚崇、卢怀慎复核王仙童案",
+      "body": "御史弹劾王仙童侵扰百姓，薛王李业为他请免。玄宗令两省复查，姚崇、卢怀慎认为御史并无枉断，皇帝采纳。",
+      "impact": "此案可显示弹劾、亲属请托和中央覆核的先后。个案所见的执法结果不能概括所有皇亲所涉案件。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_yaochong",
+        "t_luhuaishen"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "令两省复核并接受奏议",
+        "t_yaochong": "参与覆核",
+        "t_luhuaishen": "共同奏明处分意见"
+      },
+      "sources": [
+        "v238_t211"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_temple",
+      "sortYear": 714,
+      "year": "开元二年二月（714）",
+      "title": "朝廷限制新建佛寺",
+      "body": "朝廷下敕限制创设佛寺。旧寺毁坏需要修葺的，先向官府申报，由主管机关检视后再决定。",
+      "impact": "限制创寺与准许修葺分别规定。可与更早的荐福寺营建并读，观察朝廷对寺院空间的不同管理办法。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下敕规定创寺及修葺程序"
+      },
+      "sources": [
+        "v238_t211",
+        "v43t_jts8"
+      ],
+      "objects": [
+        "v238_obj_jianfu_pagoda"
+      ]
+    },
+    {
+      "id": "v238_settlement",
+      "sortYear": 714,
+      "year": "开元二年闰二月（714）",
+      "title": "安北都护府移治中受降城，置兵屯田",
+      "body": "编年书记王晙兼安北大都护，若干沿河军镇归他节制。大都护府移至中受降城，朝廷安排驻军屯田。",
+      "impact": "都护府迁治影响公文、驻兵和供粮的安排。中受降城早已营建，714年记录的是迁治与屯田。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_xuanzong",
+        "t_wangjun_kaiyuan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时调整安北治所",
+        "t_wangjun_kaiyuan": "任安北大都护"
+      },
+      "sources": [
+        "v238_t211",
+        "v238_generals"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_offices",
+      "sortYear": 714,
+      "year": "开元二年五月（714）",
+      "title": "朝廷因饥荒裁撤多类额外官职",
+      "body": "编年史记年成不佳，朝廷裁撤员外、试、检校官。对战功或另有诏命的任用保留例外。",
+      "impact": "几类官职名目不等同于斜封授官。此次诏书把节用与任官联系起来，其实际施行还要查个别任命。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下诏裁减额外官职"
+      },
+      "sources": [
+        "v238_t211",
+        "v43t_jts8"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_luan",
+      "sortYear": 714,
+      "year": "开元二年夏秋之际（714）",
+      "title": "薛讷出兵契丹，在滦河失利",
+      "body": "薛讷主张出兵恢复营州的军事控制，杜宾客与姚崇等提出异议。薛讷所部在滦河失利，朝廷削其官爵。",
+      "impact": "《旧唐书》本纪与列传纪月和军数不同，宜保留范围。此战与同年秋在渭源迎击吐蕃各有地点和结果。",
+      "kind": "历史事件",
+      "category": "军事",
+      "people": [
+        "t_xuanzong",
+        "t_xuene",
+        "t_yaochong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "同意出兵",
+        "t_xuene": "所部在滦河失利",
+        "t_yaochong": "对出兵提出异议"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v238_generals"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_shang",
+      "sortYear": 714,
+      "year": "开元二年七月（714）",
+      "title": "退位后的李重茂去世",
+      "body": "少帝李重茂退位后复为温王，后来改封襄王，移往外地。《旧唐书》记他在梁州去世，追谥殇帝，十一月葬于武功西原。",
+      "impact": "殇帝是谥号。710年让位、之后改封和714年去世可以查各自的纪年。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_shangdi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时为李重茂定谥",
+        "t_shangdi": "退位数年后去世"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v236_sons",
+        "v237_t210"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_granary",
+      "sortYear": 714,
+      "year": "开元二年九月（714）",
+      "title": "玄宗诏诸州修常平仓法",
+      "body": "玄宗以丰收时谷价过低可能损害农户为由，命诸州修常平仓法。诏书对不宜久贮的部分地区列出例外。",
+      "impact": "常平仓以谷价和储备为施策依据。因湿不便贮积而列出的例外，显示诏令需要考虑当地条件。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下诏修常平仓法"
+      },
+      "sources": [
+        "v238_t211"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_weiyuan",
+      "sortYear": 714,
+      "year": "开元二年十月（714）",
+      "title": "薛讷、王晙在渭源迎击吐蕃",
+      "body": "吐蕃进攻临洮等地并掠群牧。薛讷奉命重新任军职，与王晙等在渭源武街一带迎击。王海宾战死，唐军获胜，朝廷停止亲征准备。",
+      "impact": "同年滦河兵败后薛讷被削官，之后才奉命在陇右任职。本纪和列传的兵数、战果数字不能彼此简单相加。",
+      "kind": "历史事件",
+      "category": "军事",
+      "people": [
+        "t_xuanzong",
+        "t_xuene",
+        "t_wangjun_kaiyuan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "战后停止亲征",
+        "t_xuene": "复起在渭源领兵",
+        "t_wangjun_kaiyuan": "与薛讷同御吐蕃"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v238_generals",
+        "v236_tibet"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_locust",
+      "sortYear": 715,
+      "year": "开元三年六月（715）",
+      "title": "姚崇请遣御史督州县捕蝗",
+      "body": "山东诸州受蝗灾。姚崇主张遣御史督促州县捕蝗，卢怀慎等对大规模捕杀持异议。玄宗准许实施。",
+      "impact": "御史承担督促之责，具体由州县组织。史书所写的灾情和救济成效，仍需区分地点及纪年。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_xuanzong",
+        "t_yaochong",
+        "t_luhuaishen"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "准许遣使督捕",
+        "t_yaochong": "奏请组织治蝗",
+        "t_luhuaishen": "对捕蝗办法持异议"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v237_song"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_readers",
+      "sortYear": 715,
+      "year": "开元三年秋（715）",
+      "title": "玄宗命马怀素、褚无量入内侍读",
+      "body": "玄宗提出选儒学之士入内讲解疑义，卢怀慎荐马怀素。马怀素与褚无量受命轮值，宫中给年长侍读安排乘舆。",
+      "impact": "本纪与编年书对具体月份记载有出入，可确定这一任命发生在该年秋季。侍读与地方学校的职责不同。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_xuanzong",
+        "t_luhuaishen"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命两人侍读",
+        "t_luhuaishen": "荐马怀素"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v238_lu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_locust_again",
+      "sortYear": 716,
+      "year": "开元四年夏（716）",
+      "title": "山东、河南、河北再见蝗灾",
+      "body": "次年夏，山东、河南、河北又发生蝗灾，朝廷再派使者分区组织捕蝗。相邻年份的记载涉及不完全相同的地区。",
+      "impact": "前次议决并未让此后各地免于受灾。分开715年与716年的记录，可读区域、应对与延续。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时再遣使督捕"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_steppe",
+      "sortYear": 716,
+      "year": "开元四年六月（716）",
+      "title": "默啜死后，部分归附人户安置于大武军北",
+      "body": "默啜在同拔曳固交战后被杀，后突厥政权随即出现继承争端。唐廷把回纥、同罗等归附部众安置于大武军以北。",
+      "impact": "可汗更替和归附人户迁居是两件相连的事。史书中的归附名录能说明唐廷安排，部众各自选择仍有不同缘由。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_mochuo",
+        "t_wangjun_kaiyuan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时安排归附人户",
+        "t_mochuo": "去世后汗位转移",
+        "t_wangjun_kaiyuan": "后来就河曲安置建言"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v238_generals"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_qiao",
+      "sortYear": 716,
+      "year": "开元四年十月（716）",
+      "title": "唐睿宗葬于桥陵",
+      "body": "睿宗六月死于百福殿，十月葬于桥陵。朝廷将蒲城改为奉先县，隶京兆府。",
+      "impact": "陵区的礼制和县名改置可以同读。睿宗去世时为太上皇，他在712年传位，次年交出仍由太上皇掌理的政务。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_xuanzong",
+        "t_ruizong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时办理睿宗丧葬",
+        "t_ruizong": "葬于桥陵"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_recommend",
+      "sortYear": 716,
+      "year": "开元四年十一月（716）",
+      "title": "卢怀慎病中上表举荐宋璟等人",
+      "body": "卢怀慎病重时举荐宋璟、李杰、李朝隐、卢从愿，请朝廷重新评估此前处分。史书记玄宗采纳其奏。",
+      "impact": "荐举所列四人各有履历。此表能确认卢怀慎的意见，随后宋璟获任还需看具体人事诏令。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_luhuaishen",
+        "t_songjing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "接受卢怀慎的举荐",
+        "t_luhuaishen": "上表荐四位官员",
+        "t_songjing": "被卢怀慎举荐"
+      },
+      "sources": [
+        "v238_lu",
+        "v238_t211",
+        "v43t_jts8"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_handoff",
+      "sortYear": 716,
+      "year": "开元四年闰十二月（716）",
+      "title": "姚崇罢相，宋璟、苏颋入相",
+      "body": "姚崇请辞相位，推荐宋璟接任。闰月，朝廷命宋璟任吏部尚书兼黄门监、苏颋参与政事，姚崇改授开府仪同三司。",
+      "impact": "姚崇和宋璟在景云年间曾共同议政，开元初年则前后主持政务。《旧唐书》将任命列在本年冬十二月。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_xuanzong",
+        "t_yaochong",
+        "t_songjing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "调整宰辅任命",
+        "t_yaochong": "去相位并荐宋璟",
+        "t_songjing": "返朝入相"
+      },
+      "sources": [
+        "v238_t211",
+        "v43t_jts8",
+        "v237_song"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_east",
+      "sortYear": 717,
+      "year": "开元五年正月至二月（717）",
+      "title": "关中收成不佳，玄宗东行洛阳",
+      "body": "关中收成欠佳，玄宗准备驻东都。遇长安太庙屋舍毁坏，宋璟、苏颋与姚崇先后发表意见。玄宗仍启程，二月到洛阳。",
+      "impact": "迁驻关系到两京供给和沿途州县。宋璟还就沿途道路不畅进谏，担心若过重处分官员，会使地方百姓负担更重。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_xuanzong",
+        "t_yaochong",
+        "t_songjing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "依计划前往洛阳",
+        "t_yaochong": "建议如期启行",
+        "t_songjing": "就行程及沿途负担建言"
+      },
+      "sources": [
+        "v43t_jts8",
+        "v238_t211",
+        "v237_song"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v238_review",
+      "sortYear": 713,
+      "year": "先天二年十月（713）",
+      "title": "玄宗在新丰讲武，郭元振遭贬",
+      "body": "玄宗在骊山一带阅兵，以军容不整追究郭元振。刘幽求、张说等请求保全其性命，郭元振最终被流放。史书另记薛讷与解琬部仍维持队列。",
+      "impact": "这次讲武还带来官员处分和任命变化。史书所列参与人数体现其叙述规模，可与不同记载比对。",
+      "kind": "历史事件",
+      "category": "军事",
+      "people": [
+        "t_xuanzong",
+        "t_xuene",
+        "t_guoyuanzhen"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "主持讲武并处置官员",
+        "t_xuene": "时领一部军队",
+        "t_guoyuanzhen": "讲武后受处分"
+      },
+      "sources": [
+        "v237_t210",
+        "v43t_jts8",
+        "v238_generals"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -124400,6 +125060,45 @@
         "tang"
       ],
       "symbol": "bell"
+    },
+    {
+      "id": "v238_obj_jianfu_pagoda",
+      "title": "小雁塔",
+      "subtitle": "安仁坊荐福寺塔院留下的唐代砖塔",
+      "body": "寺院和塔院原分处两坊\n\n《西安市志》把荐福寺原址放在唐长安开化坊，把小雁塔所在的塔院放在安仁坊。义净在荐福寺译经，唐人专门为寺院另建塔院。今天进入西安博物院看到的寺塔格局，是寺院后来迁入塔院后形成的。\n\n从密檐辨认砖塔\n\n塔身按层叠砌，每层出檐，逐层收分。远看可以先认轮廓，再看砖檐怎样从墙体伸出。现存塔顶与后世地震和修葺有关，不能把现状直接当成唐代最初高度。\n\n海路也通向长安\n\n小雁塔是长安—天山廊道路网的遗产点。与荐福寺相关的义净曾经由南海赴印度求法。寺院、塔院和译经文献可以帮助理解海路抵达中国后，典籍还怎样流向长安。",
+      "note": "塔为唐代遗存。周围殿宇及院落经历后世营建。",
+      "people": [
+        "t_yijing",
+        "t_zhongzong"
+      ],
+      "sources": [
+        "v238_pagoda",
+        "v238_unesco",
+        "v238_monk"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "symbol": "building.columns"
+    },
+    {
+      "id": "v238_obj_yijing_nanhai",
+      "title": "《南海寄归内法传》",
+      "subtitle": "义净记录南海和印度僧团生活的四卷著作",
+      "body": "从卷目读僧团日常\n\n义净把各地所见整理成可逐题查读的文字。卷次写到服装、饮食、安居、礼拜和洁净等问题。有关用匙、使用何种坐具或如何洗浴的条目，让日常生活留下了具体记录。\n\n观察与劝诫同在\n\n义净常把南海或印度的做法同汉地比较，也向僧众提出自己的取舍。文字保存了他所见与所主张的内容。对照不同章节，可以分辨哪些是观察，哪些是他希望读者遵循的规范。\n\n用经录查版本\n\n法鼓文理学院经录将其著录为四卷，列出不同藏经所用年代与底本。大正藏本可通过东京大学数字佛典按行检读。此条所列资料为传世文本与经录。",
+      "note": "成书系年随所用藏经而异。经录与大正藏数字文本可对照。",
+      "people": [
+        "t_yijing"
+      ],
+      "sources": [
+        "v238_catalog",
+        "v238_text",
+        "v238_monk"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "symbol": "book"
     }
   ],
   "sequence": [
@@ -127987,9 +128686,11 @@
       "area": "陕西 · 唐十八陵",
       "location": "陕西蒲城县丰山",
       "status": "唐睿宗李旦陵寝。",
-      "body": "桥陵营建于开元前期，地表石刻与山陵布局体现盛唐皇陵形制。它也提示睿宗虽两度在位、政治形象常被太平公主和玄宗叙事遮蔽，死后礼制仍是王朝秩序的一部分。",
+      "body": "开元四年六月，太上皇李旦在百福殿去世，十月入葬桥陵。朝廷改蒲城县为奉先县，隶京兆府。墓主两次在位、712年传位、713年归政以及716年丧葬，各有独立日期。\n\n桥陵位于蒲城丰山，地面可见神道及石刻。葬陵年月来自本纪，石刻、地形与陵园布局则可从文物资料查读。",
       "note": "桥陵已开放保护；现存地表状态不能直接当作初建原貌，石刻年代和原位关系仍以文物部门记录为准。",
       "sources": [
+        "v43t_jts8",
+        "v238_t211",
         "v61_shaanxi_tombs",
         "v43t_jts7"
       ]
@@ -131746,6 +132447,15 @@
       "note": "《旧唐书》列李重福为中宗第二子。",
       "sources": [
         "v236_sons"
+      ]
+    },
+    {
+      "from": "t_xuene",
+      "to": "t_xuerengui",
+      "kind": "father",
+      "note": "《旧唐书》薛讷传载为薛仁贵之子。",
+      "sources": [
+        "v238_generals"
       ]
     }
   ],
@@ -149569,7 +150279,8 @@
         "v43t_jts7",
         "v43t_jts8",
         "v236_sons",
-        "v236_t209"
+        "v236_t209",
+        "v237_t210"
       ],
       "sections": [
         {
@@ -149683,6 +150394,24 @@
             "v236_t209",
             "v43t_jts7"
           ]
+        },
+        {
+          "id": "t_shangdi_v238_1",
+          "title": "退位后改封与安葬",
+          "text": "李重茂让位后复称温王，后来改封襄王，被安排到外州。714年七月在梁州去世，死后谥殇帝，十一月葬于武功西原。世称殇帝与生前在位时的唐隆年号各有来历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_ruizong"
+          ],
+          "events": [
+            "v238_shang"
+          ],
+          "sources": [
+            "v43t_jts8",
+            "v236_sons",
+            "v237_t210"
+          ]
         }
       ]
     },
@@ -149698,7 +150427,8 @@
         "v43t_jts48",
         "v47t_charity_history",
         "v47t_ihp_medicine",
-        "v237_t210"
+        "v237_t210",
+        "v238_t211"
       ],
       "sections": [
         {
@@ -149857,6 +150587,27 @@
           "sources": [
             "v237_t210",
             "v43t_jts7",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_xuanzong_v238_1",
+          "title": "仓法、治蝗与两京供给",
+          "text": "714年因岁稔伤农修常平仓法，次年与再下一年又为蝗灾派使。到717年关中收成欠佳，玄宗驻洛阳。储粮、州县应灾和迁驻分别处理米价、虫灾和京师供给，可沿时间查读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yaochong",
+            "t_luhuaishen",
+            "t_songjing"
+          ],
+          "events": [
+            "v238_granary",
+            "v238_locust",
+            "v238_locust_again",
+            "v238_east"
+          ],
+          "sources": [
+            "v238_t211",
             "v43t_jts8"
           ]
         }
@@ -151860,13 +152611,55 @@
             "v234_t206",
             "v43t_jts6"
           ]
+        },
+        {
+          "id": "t_yaochong_v238_1",
+          "title": "从任命读开元初年的姚崇",
+          "text": "先天二年十月，玄宗从同州召姚元之入相。十二月改元开元、官署改名，他兼紫微令，复名姚崇。武周入相、景云复用和开元参政各有诏命，不能把几段合成一段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_luhuaishen"
+          ],
+          "events": [
+            "v43t_kaiyuan_governance",
+            "v238_rename"
+          ],
+          "sources": [
+            "v237_t210",
+            "v43t_jts8",
+            "v237_song"
+          ]
+        },
+        {
+          "id": "t_yaochong_v238_2",
+          "title": "州县捕蝗的争论",
+          "text": "姚崇建议由御史督促州县治蝗，玄宗准许。编年书保存卢怀慎的异议。本纪次年再记几处蝗灾。两年记载并读，可以了解朝廷如何决定应对，也能看到灾害仍在不同地点反复发生。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_luhuaishen"
+          ],
+          "events": [
+            "v238_locust",
+            "v238_locust_again"
+          ],
+          "sources": [
+            "v238_t211",
+            "v43t_jts8",
+            "v237_song"
+          ]
         }
       ],
       "sources": [
         "v43t_jts96",
         "v233_t205",
         "v234_t206",
-        "v43t_jts6"
+        "v43t_jts6",
+        "v237_t210",
+        "v43t_jts8",
+        "v237_song",
+        "v238_t211"
       ]
     },
     {
@@ -287243,13 +288036,37 @@
             "v43t_jts8",
             "v237_t210"
           ]
+        },
+        {
+          "id": "t_songjing_v238_1",
+          "title": "荐举与入相各有日期",
+          "text": "716年卢怀慎病中上表举荐宋璟，姚崇后来也荐宋璟接任。闰月宋璟掌黄门，苏颋也参与政务。随后东行时，宋璟还针对处罚道路主管官员提出任官与民力上的顾虑。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_yaochong",
+            "t_luhuaishen"
+          ],
+          "events": [
+            "v238_recommend",
+            "v238_handoff",
+            "v238_east"
+          ],
+          "sources": [
+            "v238_lu",
+            "v238_t211",
+            "v43t_jts8",
+            "v237_song"
+          ]
         }
       ],
       "sources": [
         "v237_song",
         "v236_t208",
         "v237_t210",
-        "v43t_jts8"
+        "v43t_jts8",
+        "v238_lu",
+        "v238_t211"
       ]
     },
     {
@@ -287369,6 +288186,479 @@
         "v43t_jts7",
         "v236_t209",
         "v237_t210"
+      ]
+    },
+    {
+      "person": "t_luhuaishen",
+      "title": "卢怀慎",
+      "dek": "曾任御史台官，与姚崇共同参与开元初政。曾就任官与外戚案件建言，去世前又荐宋璟等官员。",
+      "sections": [
+        {
+          "id": "t_luhuaishen_v238_1",
+          "title": "由进士到御史台",
+          "text": "卢怀慎是滑州灵昌人，祖辈从范阳迁来。他登进士第，任过监察御史和吏部员外郎。中宗景龙年间为御史台中丞，留下多篇关于时政的奏疏。这些经历先于开元入相，能看到御史监察与后来宰相议政的分别。列传也保留了他早年对考课和地方治理的主张。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_rename"
+          ],
+          "sources": [
+            "v238_lu",
+            "v237_t210"
+          ]
+        },
+        {
+          "id": "t_luhuaishen_v238_2",
+          "title": "与姚崇同入中枢",
+          "text": "713年末玄宗调整官名，中书称紫微、门下称黄门。姚崇任紫微令，卢怀慎在同一时期进入议政班列。《旧唐书》与《通鉴》所见头衔随先后任命变化，读这一段宜把官署改名和某人接掌职务分开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_yaochong"
+          ],
+          "events": [
+            "v43t_kaiyuan_governance",
+            "v238_rename"
+          ],
+          "sources": [
+            "v238_lu",
+            "v237_t210",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_luhuaishen_v238_3",
+          "title": "复核王仙童案",
+          "text": "御史上奏王仙童侵扰百姓，王仙童有与薛王相连的亲属关系。玄宗命两省复查，卢怀慎与姚崇联名提出御史所奏有据，不宜因请托而免。另一次，他们也反对由亲属请托直接授官，认为官员任用应交有司核定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_yaochong"
+          ],
+          "events": [
+            "v238_courtcase"
+          ],
+          "sources": [
+            "v238_lu",
+            "v238_t211"
+          ]
+        },
+        {
+          "id": "t_luhuaishen_v238_4",
+          "title": "治蝗为何有不同意见",
+          "text": "715年多州出现蝗灾。姚崇主张组织捕蝗，卢怀慎担心大量捕杀会伤和气。编年史写玄宗采纳姚崇的办法。这里保留的是决策过程，不同意见反映当时人解释灾害的方式。次年仍有蝗灾，不能用一次议决推定各地都已恢复。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yaochong",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_locust",
+            "v238_locust_again"
+          ],
+          "sources": [
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_luhuaishen_v238_5",
+          "title": "荐马怀素入内侍读",
+          "text": "玄宗希望有人解答读书中的疑问，卢怀慎推荐马怀素。朝廷命马怀素与褚无量轮值。编年书还记对年老侍读的乘舆安排，能看到讲读有明确的职事和朝廷礼遇。此任命也提供了观察卢怀慎参与用人的另一项具体记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_readers"
+          ],
+          "sources": [
+            "v238_lu",
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_luhuaishen_v238_6",
+          "title": "最后一次奏表荐了谁",
+          "text": "卢怀慎病重时上表，为宋璟、李杰、李朝隐和卢从愿建言。他要求把官员既有处分与还能承担的职任一并考虑。《旧唐书》保存荐表，编年史继写宋璟入相的过程。两者相连，但任相仍要经过玄宗下达任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_songjing",
+            "t_yaochong"
+          ],
+          "events": [
+            "v238_recommend",
+            "v238_handoff"
+          ],
+          "sources": [
+            "v238_lu",
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        }
+      ],
+      "sources": [
+        "v238_lu",
+        "v237_t210",
+        "v43t_jts8",
+        "v238_t211"
+      ]
+    },
+    {
+      "person": "t_xuene",
+      "title": "薛讷",
+      "dek": "曾镇幽州。714年出兵契丹失利，被削官爵，又受命到陇右，与王晙迎击吐蕃。",
+      "sections": [
+        {
+          "id": "t_xuene_v238_1",
+          "title": "薛仁贵之子也曾任县令",
+          "text": "薛讷是绛州万泉人，父亲是薛仁贵。他早年任蓝田县令。《旧唐书》记有人想以义仓储粮偿还私债，薛讷认为仓粮要备水旱，没有依其处分拨付。列传借此交代他在镇守边地以前，也处理过地方粮食与行政事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuerengui"
+          ],
+          "events": [
+            "v238_granary"
+          ],
+          "sources": [
+            "v238_generals"
+          ]
+        },
+        {
+          "id": "t_xuene_v238_2",
+          "title": "由幽州转到并州",
+          "text": "武周任薛讷经略东北，后来做幽州都督。睿宗末年朝廷换将，以孙佺接任，薛讷转任并州。两年后的滦河之败另有参战者。查冷陉与滦河两次失利，先要看清两次任命和两场战争并非同一件事。713年新丰阅兵时，薛讷已为左军节度，史书记其所部仍维持队列。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v237_lengxing",
+            "v238_review",
+            "v238_luan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v237_t210",
+            "v238_t211"
+          ]
+        },
+        {
+          "id": "t_xuene_v238_3",
+          "title": "出兵契丹之前有过争论",
+          "text": "薛讷提出用兵契丹，主张恢复朝廷对营州的经营。姚崇、杜宾客等对远征有异议，玄宗采纳薛讷的意见。史书的廷议可以查各方事先主张，后来军队在滦河失利，朝廷又作出削去官爵的处分。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_yaochong"
+          ],
+          "events": [
+            "v238_luan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_xuene_v238_4",
+          "title": "同一年改赴陇右",
+          "text": "吐蕃攻临洮一带、掠走官牧牲畜后，玄宗重新任用薛讷。在渭源武街一带，他与王晙等会兵，唐军获得胜利，王海宾战死。地理位置、战后任命与本纪军数各有证据，不能用一次得失覆盖他整年的军事经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_wangjun_kaiyuan"
+          ],
+          "events": [
+            "v238_weiyuan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211",
+            "v43t_jts8",
+            "v236_tibet"
+          ]
+        },
+        {
+          "id": "t_xuene_v238_5",
+          "title": "战后怎样核功",
+          "text": "朝廷停止亲征计划，并派倪若水核录战功。薛讷获复封，死者王海宾也获追赠。列传对获赏、追赠和家属的安排有具体记载，可见军事胜负之后还有验功与任命流程。此次核功对应的是陇右战事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_wangjun_kaiyuan"
+          ],
+          "events": [
+            "v238_weiyuan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_xuene_v238_6",
+          "title": "留在西北的任职",
+          "text": "薛讷战后还担任凉州镇守职务。《通鉴》在邻近年份记他接受朔方差遣，《旧唐书》又载他以年老致仕。幽州、并州、陇右与朔方的称谓指向不同区域，分别列出这些差遣，可以理解同一将领为何同时出现在不同边地的史料里。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_wangjun_kaiyuan"
+          ],
+          "events": [
+            "v238_weiyuan",
+            "v238_steppe"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211"
+          ]
+        }
+      ],
+      "sources": [
+        "v238_generals",
+        "v237_t210",
+        "v238_t211",
+        "v43t_jts8",
+        "v236_tibet"
+      ]
+    },
+    {
+      "person": "t_wangjun_kaiyuan",
+      "title": "王晙",
+      "dek": "曾治桂州，任朔方军将领与陇右群牧使。与薛讷在渭源迎击吐蕃，后来为河曲归附人户的安置建言。",
+      "sections": [
+        {
+          "id": "t_wangjun_kaiyuan_v238_1",
+          "title": "曾任御史，也治理过桂州",
+          "text": "王晙原籍沧州景城，后迁洛阳。他以明经入仕，曾任殿中侍御史和地方长官。史传记他在桂州兼理城防、屯兵和粮食供应。此前军粮由邻州调运，他又提出罢去旧有屯兵和转运，经营本地屯田。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_settlement"
+          ],
+          "sources": [
+            "v238_generals"
+          ]
+        },
+        {
+          "id": "t_wangjun_kaiyuan_v238_2",
+          "title": "迁安北都护府到受降城",
+          "text": "714年编年书记王晙兼安北大都护，中受降城成为安北治所，附近多处军镇受其节制。三受降城早在中宗时由张仁愿主持营建。读王晙的调任，需要分开两朝的营建、迁治、驻军和供粮安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "events": [
+            "v236_forts",
+            "v238_settlement"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211"
+          ]
+        },
+        {
+          "id": "t_wangjun_kaiyuan_v238_3",
+          "title": "群牧与渭源战事相连",
+          "text": "史书称王晙当时为太仆少卿、陇右群牧使。群牧与军马、牲畜供给相关。吐蕃在先前进军中掠取官牧，王晙与薛讷后来在渭源合兵。获胜后史书还记收回被掠的羊马，可以把战事和区域物资相联系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuene",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_weiyuan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211",
+            "v43t_jts8",
+            "v236_tibet"
+          ]
+        },
+        {
+          "id": "t_wangjun_kaiyuan_v238_4",
+          "title": "同一场战事为什么有几种数字",
+          "text": "关于武街一带交战，编年史和列传都记王晙、薛讷共同领军，也都记王海宾阵亡。叙述分别侧重用兵经过和官员功绩，所列军数及战果有出入。可先确认共同记下的人员、地点及战后停止亲征等事项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuene",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_weiyuan"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211",
+            "v43t_jts8"
+          ]
+        },
+        {
+          "id": "t_wangjun_kaiyuan_v238_5",
+          "title": "河曲归附人户如何安置",
+          "text": "默啜死后，唐廷安置从北方归附的人户。王晙认为部众的亲族与既有往来使定居情况复杂，提出迁入内地等方案。他把内迁、增加驻兵和维持现状列为三种选择，并计算如何供应迁途中的粮食。《通鉴》保存的是边臣的奏议，部众各自的意见并未完整记录，施行情况也要查后续材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_mochuo",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_steppe"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211"
+          ]
+        },
+        {
+          "id": "t_wangjun_kaiyuan_v238_6",
+          "title": "地方措施与边将奏议的不同证据",
+          "text": "桂州屯田、受降城迁治、渭源交战和河曲建议，分别属于地方行政、驻守、战事和奏议。王晙任官范围很广。把已经施行的命令与仍在讨论的方案分别对照，才能辨认他何时是在执行政务，何时仅向朝廷说明看法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuene",
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_settlement",
+            "v238_weiyuan",
+            "v238_steppe"
+          ],
+          "sources": [
+            "v238_generals",
+            "v238_t211"
+          ]
+        }
+      ],
+      "sources": [
+        "v238_generals",
+        "v238_t211",
+        "v43t_jts8",
+        "v236_tibet"
+      ]
+    },
+    {
+      "person": "t_yijing",
+      "title": "义净",
+      "dek": "唐代僧人，曾经由番禺南下，赴南海和印度求法。归来后参与多处译场，著有《南海寄归内法传》。",
+      "sections": [
+        {
+          "id": "t_yijing_v238_1",
+          "title": "从番禺登船求法",
+          "text": "义净在唐高宗咸亨二年启程，先到番禺，再搭船向南。《宋高僧传》说他少年已有西行之志，景仰法显和玄奘。其书记录南海各地所见，显示海路不是附在陆路故事后面的注脚，而是僧侣、梵本和知识往来的一条具体路线。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzang"
+          ],
+          "events": [
+            "v238_yijing"
+          ],
+          "sources": [
+            "v238_monk",
+            "v238_text"
+          ]
+        },
+        {
+          "id": "t_yijing_v238_2",
+          "title": "印度寺院怎样安排日常",
+          "text": "义净所写包括寺院供养、饮食、器具和礼仪。大正藏录文可读到他辨析食时如何坐、哪些坐具可用，他还把南海和印度的做法同汉地僧侣习惯比较。他还记录有些地方用粳米饭搭配煮豆，进食时用右手。文章有观察，也有义净自己针对僧团提出的规范。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v238_yijing"
+          ],
+          "sources": [
+            "v238_catalog",
+            "v238_text"
+          ]
+        },
+        {
+          "id": "t_yijing_v238_3",
+          "title": "在武周时带回梵本",
+          "text": "僧传记义净在695年回到洛阳，带回梵本经、律、论，并同实叉难陀等参加译经。各次翻译涉及不同典籍，地点也有洛阳与长安的变化。传记所列卷数和分工可进一步和经录互核。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian"
+          ],
+          "events": [
+            "v238_translation",
+            "v238_yijing"
+          ],
+          "sources": [
+            "v238_monk",
+            "v238_catalog"
+          ]
+        },
+        {
+          "id": "t_yijing_v238_4",
+          "title": "荐福寺翻经院怎样分工",
+          "text": "义净随中宗回长安后，大荐福寺置翻经院。僧传记有僧人读梵文或证义，也有人笔受，官员参与润文或监护。翻译过程还包括校核、誊写以及呈进，不宜把每一部译文都理解成义净独自执笔完成。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong"
+          ],
+          "events": [
+            "v238_translation"
+          ],
+          "sources": [
+            "v238_monk",
+            "v238_pagoda"
+          ]
+        },
+        {
+          "id": "t_yijing_v238_5",
+          "title": "小雁塔原在另一坊",
+          "text": "唐代荐福寺位于开化坊，塔院在安仁坊。义净工作的译经场和今存的砖塔虽都与荐福寺相关，具体空间却需分清。后世寺院移入塔院，形成今日所见的关联。《西安市志》可用来核对旧坊址及现存遗迹。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong"
+          ],
+          "events": [
+            "v238_translation",
+            "v238_pagoda"
+          ],
+          "sources": [
+            "v238_pagoda",
+            "v238_unesco",
+            "v238_monk"
+          ]
+        },
+        {
+          "id": "t_yijing_v238_6",
+          "title": "著作、译经与晚年纪年",
+          "text": "《南海寄归内法传》由义净撰写，和译自梵本的经、律体裁不同。经录可查四卷的传本及底本，也保存了高丽藏与大正藏的系年差异，《宋高僧传》又为译经活动和卒年提供线索。将作者所写、译场协作和宋代僧传分开使用，可以更准确地理解他的工作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "events": [
+            "v238_yijing",
+            "v238_translation"
+          ],
+          "sources": [
+            "v238_monk",
+            "v238_catalog",
+            "v238_text"
+          ]
+        }
+      ],
+      "sources": [
+        "v238_monk",
+        "v238_text",
+        "v238_catalog",
+        "v238_pagoda",
+        "v238_unesco"
       ]
     }
   ],
@@ -320484,6 +321774,66 @@
         "v236_sons",
         "v236_t209"
       ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_luhuaishen",
+      "role": "与姚崇共事的宰相",
+      "inverse": "开元初任其议政的皇帝",
+      "note": "卢怀慎参与复核、用人和灾害议论。",
+      "period": "开元初年与前后",
+      "sources": [
+        "v238_lu",
+        "v238_t211"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_xuene",
+      "role": "在滦河、武街先后任事的边将",
+      "inverse": "两次任用他的皇帝",
+      "note": "薛讷开元二年先北征，后在陇右任事。",
+      "period": "开元初年与前后",
+      "sources": [
+        "v238_generals",
+        "v238_t211"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_wangjun_kaiyuan",
+      "role": "出任安北及群牧职务的臣僚",
+      "inverse": "任命其负责安北与群牧的皇帝",
+      "note": "王晙先后有屯田、群牧和边防差遣。",
+      "period": "开元初年与前后",
+      "sources": [
+        "v238_generals",
+        "v238_t211"
+      ]
+    },
+    {
+      "from": "t_zhongzong",
+      "to": "t_yijing",
+      "role": "荐福寺翻经院的僧人",
+      "inverse": "支持长安译场的皇帝",
+      "note": "义净随中宗回长安后住大荐福寺翻译。",
+      "period": "开元初年与前后",
+      "sources": [
+        "v238_monk",
+        "v238_pagoda"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_songjing",
+      "role": "继姚崇任相的大臣",
+      "inverse": "自广州召其回朝的皇帝",
+      "note": "宋璟在开元四年冬入相。",
+      "period": "开元初年与前后",
+      "sources": [
+        "v237_song",
+        "v238_t211"
+      ]
     }
   ],
   "dynasties": [
@@ -321186,7 +322536,7 @@
         {
           "id": "tang-government",
           "title": "律令、土地、赋役和科举都有执行边界",
-          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。\n\n永徽末更立皇后后，朝廷又改换太子。显庆二年洛阳宫改号东都，此后高宗在长安、洛阳之间往还时，太子一度留在长安监国。同一时期，西突厥战后另行设置昆陵、濛池，安西随后移治龟兹。具体任官与两地政务须按年代阅读。",
+          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。\n\n永徽末更立皇后后，朝廷又改换太子。显庆二年洛阳宫改号东都，此后高宗在长安、洛阳之间往还时，太子一度留在长安监国。同一时期，西突厥战后另行设置昆陵、濛池，安西随后移治龟兹。具体任官与两地政务须按年代阅读。\n\n开元初年，朝廷更名京兆府、河南府，又因岁饥裁减多类额外官职。设置常平仓法时，诏令顾及部分地区不便久贮的问题。715年和716年分别见到朝廷调动御史和州县捕蝗。政策中的任官、仓储和应灾各有程序，从这些具体安排可以认识早期的开元政务。",
           "sources": [
             "v221_t193",
             "v222_t194",
@@ -321205,7 +322555,10 @@
             "v43t_jts50",
             "v228_t200",
             "v228_sons",
-            "v228_helu"
+            "v228_helu",
+            "v237_t210",
+            "v238_t211",
+            "v43t_jts8"
           ]
         },
         {
@@ -321357,7 +322710,8 @@
         "v236_wall",
         "v235_epitaph",
         "v237_t210",
-        "v237_bell"
+        "v237_bell",
+        "v238_t211"
       ]
     },
     {
@@ -327504,7 +328858,8 @@
         "t_li_shouli",
         "t_guoyuanzhen",
         "t_mochuo",
-        "t_li_chongfu"
+        "t_li_chongfu",
+        "t_yijing"
       ],
       "events": [
         "v43t_zhongzong_deposed",
@@ -327537,7 +328892,9 @@
         "v236_grain",
         "v236_escort",
         "v236_relief",
-        "v237_death"
+        "v237_death",
+        "v238_translation",
+        "v238_pagoda"
       ],
       "sources": [
         "v43t_jts7",
@@ -327558,7 +328915,10 @@
         "v236_wall",
         "v236_epitaph",
         "v237_t210",
-        "v43t_jts8"
+        "v43t_jts8",
+        "v238_monk",
+        "v238_pagoda",
+        "v238_unesco"
       ],
       "note": "分列684年与705—710年两段在位，武周阶段不计入中宗在位。"
     },
@@ -327820,7 +329180,11 @@
         "t_luyu",
         "t_jianzhen",
         "t_liuyouqiu",
-        "t_guoyuanzhen"
+        "t_guoyuanzhen",
+        "t_luhuaishen",
+        "t_xuene",
+        "t_wangjun_kaiyuan",
+        "t_songjing"
       ],
       "events": [
         "v43t_ruizong_abdication",
@@ -327835,7 +329199,26 @@
         "v237_exile",
         "v237_balhae",
         "v237_farm",
-        "v237_return"
+        "v237_return",
+        "v238_yijing",
+        "v238_rename",
+        "v238_courtcase",
+        "v238_temple",
+        "v238_settlement",
+        "v238_offices",
+        "v238_luan",
+        "v238_shang",
+        "v238_granary",
+        "v238_weiyuan",
+        "v238_locust",
+        "v238_readers",
+        "v238_locust_again",
+        "v238_steppe",
+        "v238_qiao",
+        "v238_recommend",
+        "v238_handoff",
+        "v238_east",
+        "v238_review"
       ],
       "sources": [
         "v43t_jts8",
@@ -327852,7 +329235,11 @@
         "v60_jianzhen_nmc",
         "v236_t209",
         "v237_t210",
-        "v43t_jts7"
+        "v43t_jts7",
+        "v238_t211",
+        "v238_lu",
+        "v238_generals",
+        "v238_monk"
       ],
       "note": ""
     },
