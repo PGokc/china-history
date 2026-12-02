@@ -5726,7 +5726,7 @@ if d['version']>=223:
  records={row['id']:row for row in d['events']}
  for row in records.values():
   if 'lunarYear' in row:
-   assert row['sortYear']==row['lunarYear']+1 and '十二月' in row['year']
+   assert row['sortYear']==row['lunarYear']+1 and any(month in row['year'] for month in ('十一月','十二月'))
  assert records['v247_retreat']['lunarYear']==755 and records['v249_fleet']['lunarYear']==756
  assert records['v249_chentaoxie']['sortYear']==756 and records['v249_dismissal']['sortYear']==757
  assert 't_dufu' in records['v249_dismissal']['people']
@@ -5748,3 +5748,20 @@ if d['version']>=224:
  assert records['v250_journey']['objects']==['v250_obj_beizheng'] and '闰八月' in records['v250_journey']['year']
  assert all(len(articles[pid]['sections'])>=5 for pid in ('t_zhangxun','t_xuyuan','t_nanjiyun'))
  print('V224 PASS: two capitals, civilian siege costs, split relief effort, postwar testimony, and leap-month poem links verified')
+
+if d['version']>=225:
+ records={row['id']:row for row in d['events']}
+ assert records['v251_escort']['lunarYear']==757 and records['v251_escort']['sortYear']==758
+ assert records['v251_meet']['objects']==['v239_obj_xingqing']
+ assert records['v251_tribunal']['sortYear']==758 and records['v251_tribunal']['lunarYear']==757
+ assert records['v251_release']['year'].startswith('乾元元年六月')
+ assert records['v251_accept']['year'].startswith('至德二载十二月')
+ assert records['v251_wuen']['year'].startswith('乾元元年六月')
+ assert records['v251_families']['objects']==['v247_obj_ji_zhi']
+ assert records['v251_copper']['objects']==['v251_obj_qianyuan']
+ assert all(len(articles[pid]['sections'])>=5 for pid in ('t_diwuqi','t_lixian_qianyuan','t_shisiming'))
+ qianyuan=next(row for row in d['objects'] if row['id']=='v251_obj_qianyuan')
+ assert {'v251_coin','v251_nmc','v43t_jts48'}<=set(qianyuan['sources'])
+ assert 'CC BY 4.0' in qianyuan['note']
+ Image.open(image_path(qianyuan['image'])).verify()
+ print('V225 PASS: two-stage tribunal, postwar households, Fanyang relapse and linked coin evidence verified')

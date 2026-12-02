@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV251MintingConnectsCoinPhotoAndDiwuQi() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("初以一当十")
+        let event = app.buttons["search_event_v251_copper"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["乾元元年七月（758）"].exists)
+        shot("v251-minting", app)
+
+        let coin = app.buttons["eventObject_v251_obj_qianyuan"]
+        reach(coin, in: app)
+        coin.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["从758年新钱看唐廷如何筹措军费"].exists)
+        shot("v251-coin", app)
+
+        let official = app.buttons["explore_t_diwuqi"]
+        reach(official, in: app)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "第五琦")
+        openArticle(in: app)
+        shot("v251-diwuqi", app)
+    }
+
+    @MainActor func testV251TribunalShowsLunarBoundaryAndHistoricalSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("按六等处置")
+        let event = app.buttons["search_event_v251_tribunal"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["至德二载十二月（758）"].exists)
+        shot("v251-tribunal", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let biography = app.buttons["source_v251_xian"]
+        reach(biography, in: app)
+        XCTAssertLessThan(biography.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v251-tribunal-sources", app)
+    }
+
     @MainActor func testV250SuiyangFallConnectsLaterAfterwordToXuYuan() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
