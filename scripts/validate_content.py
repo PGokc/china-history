@@ -5856,3 +5856,25 @@ if d['version']>=230:
  assert 'CC0 1.0' in cottage['note'] and '中晚唐至南宋' in cottage['body']
  assert hashlib.sha256(image_path(cottage['image']).read_bytes()).hexdigest()=='b3c1c7aa29eb3d0cee1a4a769e17e5f85d4241863c0f71e5f5265bbee8188181'
  print('V230 PASS: separate western campaigns, military discipline, Sichuan succession and archaeological photo evidence verified')
+
+if d['version'] >= 231:
+ records = {row['id']: row for row in d['events']}
+ release_events = [row for key, row in records.items() if key.startswith('v257_')]
+ assert {row['category'] for row in release_events} == {'政治', '军事', '经济', '社会', '文化'}
+ assert records['v257_chengdu']['year'] == '永泰二年八月（766）'
+ assert records['v257_two_circuits']['year'] == '大历二年七月（767）'
+ assert records['v257_tax_end']['year'] == '大历元年十一月（766）'
+ assert records['v257_zhou_break']['lunarYear'] == 766 and records['v257_zhou_break']['sortYear'] == 767
+ assert records['v257_zhou_end']['year'] == records['v257_huazhou']['year'] == '大历二年正月（767）'
+ assert records['v257_huazhou']['category'] == '社会'
+ assert 't_cuining' in records['v256_jian_nan']['people']
+ assert '成都尹' in records['v257_chengdu']['peopleRoles']['t_cuining']
+ assert records['v257_two_circuits']['peopleRoles']['t_cuining'] == '正式任西川节度使'
+ for pid in ('t_cuining', 't_zhouzhiguang', 't_changgun'):
+  sections = [section for section in articles[pid]['sections'] if section['id'].startswith(pid + '_v257_')]
+  assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 500, pid
+ assert records['v257_kuizhou']['objects'] == ['v257_obj_qiuxing']
+ assert records['v257_denggao_event']['objects'] == ['v257_obj_denggao']
+ autumn = next(row for row in d['objects'] if row['id'] == 'v257_obj_qiuxing')
+ assert {'v257_qiuxing', 'v257_npm'} <= set(autumn['sources'])
+ print('V231 PASS: successive Sichuan appointments, the Dali year boundary, garrison aftermath and two sourced poems verified')

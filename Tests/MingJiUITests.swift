@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV257WesternSichuanAppointmentLinksCuiNingBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("崔旰正式领西川")
+        let event = app.buttons["search_event_v257_two_circuits"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历二年七月（767）"].exists)
+        shot("v257-two-circuits", app)
+
+        let person = app.buttons["explore_t_cuining"]
+        reach(person, in: app)
+        person.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "崔宁")
+        shot("v257-cui-ning", app)
+        openArticle(in: app)
+        shot("v257-cui-reading", app)
+    }
+
+    @MainActor func testV257KuizhouPoemShowsEditionAndMuseumSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杜甫在夔州写")
+        let event = app.buttons["search_event_v257_kuizhou"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["永泰二年秋（766）"].exists)
+
+        let poem = app.buttons["eventObject_v257_obj_qiuxing"]
+        reach(poem, in: app)
+        poem.tap()
+        XCTAssertTrue(app.staticTexts["从白帝城的暮砧读到长安的宫苑"].waitForExistence(timeout: 8))
+        shot("v257-qiuxing", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v257_npm"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v257-qiuxing-sources", app)
+    }
+
     @MainActor func testV256ChengduDepartureShowsArchaeologyAndMuseumSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
