@@ -6607,6 +6607,68 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV255CapitalOccupationConnectsChengYuanzhenToReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("吐蕃军进入长安")
+        let event = app.buttons["search_event_v43t_tibet_changan"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["广德元年十月9日（763）"].exists)
+        shot("v255-capital", app)
+
+        let official = app.buttons["explore_t_chengyuanzhen"]
+        reach(official, in: app)
+        official.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "程元振")
+        openArticle(in: app)
+        shot("v255-chengyuanzhen", app)
+    }
+
+    @MainActor func testV255GrainTransportConnectsLetterAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("刘晏受命整顿")
+        let result = app.buttons["search_event_v43t_grain_transport"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["广德二年三月起（764）"].exists)
+        shot("v255-transport", app)
+
+        let letter = app.buttons["eventObject_v255_obj_grain_letter"]
+        reach(letter, in: app)
+        letter.tap()
+        XCTAssertTrue(app.staticTexts["从刘晏给元载的信看京畿粮运如何恢复"].waitForExistence(timeout: 8))
+        XCTAssertFalse(app.images["artifactImage"].exists)
+        shot("v255-letter", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let biography = app.buttons["source_v43t_jts123"]
+        reach(biography, in: app)
+        XCTAssertLessThan(biography.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v255-letter-sources", app)
+    }
+
     @MainActor func testV254HebeiDecreeConnectsToChengdeGovernor() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

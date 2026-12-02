@@ -5826,3 +5826,16 @@ if d['version']>=228:
  for pid in ('t_xuesong','t_tianchengsi','t_libaochen','t_lihuaixian'):
   assert len(articles[pid]['sections'])>=5 and pid in next(c['people'] for c in d['reignContexts'] if c['person']=='t_daizong')
  print('V228 PASS: the second recapture, the end of Yan, documented changes in circuit jurisdiction and household perspectives are linked')
+
+if d['version']>=229:
+ records={row['id']:row for row in d['events']}
+ assert [records[key]['year'] for key in ('v255_departure','v43t_tibet_changan','v255_withdraw')]==[
+  '广德元年十月7日（763）','广德元年十月9日（763）','广德元年十月21日（763）']
+ assert all(records['v255_'+key]['sortYear']==764 and records['v255_'+key]['lunarYear']==763
+            for key in ('return','return_guard','hubei_fire'))
+ assert records['v255_start_canal']['year']=='广德二年二月（764）'
+ assert records['v43t_grain_transport']['year']=='广德二年三月起（764）'
+ assert records['v43t_grain_transport']['objects']==['v255_obj_grain_letter','v242_obj_hanjia']
+ assert records['v255_wuji']['objects']==['v255_obj_wuji']
+ assert all(len(articles[pid]['sections'])>=5 for pid in ('t_chengyuanzhen','t_yuanzai','t_malin'))
+ print('V229 PASS: capital evacuation, civil-year boundary, staged canal repairs and calendar evidence verified')
