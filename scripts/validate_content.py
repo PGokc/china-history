@@ -5810,3 +5810,19 @@ if d['version']>=227:
  assert 'CC BY 3.0' in shuntian['note']
  assert hashlib.sha1(image_path(shuntian['image']).read_bytes()).hexdigest()=='217c6605b61f369259053b300c96b55936c20707'
  print('V227 PASS: calendrical transition, separate accessions, comparative coin evidence and four full biographies verified')
+
+if d['version']>=228:
+ records={row['id']:row for row in d['events']}
+ assert records['v254_hengshui']['sortYear']==762 and records['v253_mang']['sortYear']==761
+ assert records['v254_looting']['category']=='社会' and records['v254_henan_grain']['category']=='经济'
+ assert records['v43t_rebellion_end']['year']=='宝应二年正月（763）'
+ assert records['v254_appointments']['year']=='宝应二年闰正月（763）'
+ assert records['v254_districts']['year']=='宝应二年五月（763）'
+ assert records['v254_weibo']['year']=='宝应二年六月（763）'
+ assert records['v254_guangde']['year']=='广德元年七月（763）'
+ assert records['v254_districts']['objects']==records['v254_appointments']['objects']==['v254_obj_hebei']
+ assert records['v254_dufu']['objects']==['v254_obj_dufu_return']
+ assert records['v254_ailing']['objects']==['v254_obj_jianling']
+ for pid in ('t_xuesong','t_tianchengsi','t_libaochen','t_lihuaixian'):
+  assert len(articles[pid]['sections'])>=5 and pid in next(c['people'] for c in d['reignContexts'] if c['person']=='t_daizong')
+ print('V228 PASS: the second recapture, the end of Yan, documented changes in circuit jurisdiction and household perspectives are linked')

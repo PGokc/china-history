@@ -1,5 +1,5 @@
 {
-  "version": 227,
+  "version": 228,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3662,7 +3662,9 @@
         "v250_t220",
         "v253_t",
         "v253_queen",
-        "v253_fu"
+        "v253_fu",
+        "v253_pugu",
+        "v254_siku"
       ],
       "dynasty": "tang"
     },
@@ -3679,7 +3681,12 @@
       "parent": "t_daizong",
       "sources": [
         "v43t_jts12",
-        "v43t_jts13"
+        "v43t_jts13",
+        "v43t_jts14",
+        "v43t_jts48",
+        "v43t_jts49",
+        "v253_t",
+        "v43t_jts11"
       ],
       "dynasty": "tang"
     },
@@ -4050,7 +4057,8 @@
       "sources": [
         "v43t_jts123",
         "v252_t",
-        "v253_t"
+        "v253_t",
+        "v43t_jts11"
       ],
       "dynasty": "tang"
     },
@@ -4110,7 +4118,9 @@
         "v250_bei",
         "v250_bei_edition",
         "v252_shihao",
-        "v252_t"
+        "v252_t",
+        "v254_poem",
+        "v253_t"
       ],
       "dynasty": "tang"
     },
@@ -27045,7 +27055,83 @@
         "v251_shi",
         "v253_t",
         "v43t_jts11",
-        "v252_t"
+        "v252_t",
+        "v254_huai"
+      ]
+    },
+    {
+      "id": "t_xuesong",
+      "name": "薛嵩",
+      "call": "由燕军相州守将转任唐朝节度使",
+      "summary": "曾在围邺时赴范阳求援。史朝义东撤后，他以相州等州归附唐廷，所辖州名见于先后数次命令。",
+      "note": "薛仁贵是他的祖父。薛嵩的归附、受命与其死后职位交接各有时间。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱至代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_xue",
+        "v253_t",
+        "v250_t220",
+        "v254_siku",
+        "v254_tian"
+      ]
+    },
+    {
+      "id": "t_tianchengsi",
+      "name": "田承嗣",
+      "call": "降唐后从魏博都防御使升为节度使",
+      "summary": "出身平州军伍，曾为安、史诸军将领。莫州被围时劝史朝义北出求援，随后以城降唐，受命掌辖魏博等州。",
+      "note": "归降莫州、获授防御使与升节度使是不同的事，魏博范围此后也有变化。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱至代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_tian",
+        "v253_t",
+        "v254_siku",
+        "v254_xue"
+      ]
+    },
+    {
+      "id": "t_libaochen",
+      "name": "李宝臣",
+      "call": "原名张忠志，降唐后掌成德",
+      "summary": "范阳边军出身，曾在安史诸军中守恒州。以恒、赵等州归唐后受命为成德军节度使，朝廷赐名李宝臣。",
+      "note": "史籍又记他曾为安禄山养子而改姓安。不同姓氏见于不同阶段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱至代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_bao",
+        "v253_t"
+      ]
+    },
+    {
+      "id": "t_lihuaixian",
+      "name": "李怀仙",
+      "call": "由燕京留守转任幽州卢龙节度使",
+      "summary": "柳城人，历事安禄山及史氏。史朝义逃回范阳时，李怀仙已向唐廷请降。朝廷随后仍令其掌幽州、卢龙军。",
+      "note": "他怎样取得史朝义首级，在本传与《通鉴》中有不同说法。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱至代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_huai",
+        "v253_t",
+        "v251_shi",
+        "v254_siku"
       ]
     }
   ],
@@ -39391,6 +39477,54 @@
       "title": "Creative Commons｜署名 3.0 许可",
       "url": "https://creativecommons.org/licenses/by/3.0/",
       "note": "顺天元宝照片的再使用许可。"
+    },
+    {
+      "id": "v254_next",
+      "title": "《资治通鉴》卷二百二十三",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷223",
+      "note": "记763年七月改元广德、对回纥册赏、贡举再议及唐与吐蕃的战势变化。"
+    },
+    {
+      "id": "v254_siku",
+      "title": "四库全书本《资治通鉴》卷二百二十二",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑_(四庫全書本)/卷222",
+      "note": "可核莫州、范阳及闰月授职，并与肃宗本纪对读建陵安葬记事。"
+    },
+    {
+      "id": "v254_xue",
+      "title": "《旧唐书》卷一百二十四·薛嵩传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷124#薛嵩",
+      "note": "载薛嵩家世、归唐留守相州以及其死后军中继任的情况。"
+    },
+    {
+      "id": "v254_tian",
+      "title": "《旧唐书》卷一百四十一·田承嗣传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷141#田承嗣",
+      "note": "载田承嗣从范阳军起家、降唐后由防御使转节度使，以及后来魏博军政。"
+    },
+    {
+      "id": "v254_bao",
+      "title": "《旧唐书》卷一百四十二·李宝臣传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷142#李寶臣",
+      "note": "载其旧名张忠志、早年为安禄山养子、数次易属及掌成德军。"
+    },
+    {
+      "id": "v254_huai",
+      "title": "《旧唐书》卷一百四十三·李怀仙传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷143#李懷仙",
+      "note": "载范阳留守、归唐后任卢龙节度使以及李怀仙在军中遇害。"
+    },
+    {
+      "id": "v254_poem",
+      "title": "《全唐诗》卷二百二十七·《闻官军收河南河北》",
+      "url": "https://zh.wikisource.org/wiki/全唐詩/卷227#聞官軍收河南河北",
+      "note": "收录杜诗及田园在东京的原注，记录诗中听讯、举家反应和拟想归途。"
+    },
+    {
+      "id": "v254_ling",
+      "title": "陕西省地方志办公室｜《陕西省志·建设志》唐建陵",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf#page=138",
+      "note": "记武将山地望、陵园南门石刻及石马旁的牵马人，可与本纪的安葬记事对读。"
     }
   ],
   "relations": [
@@ -45843,19 +45977,34 @@
     },
     {
       "id": "v43t_rebellion_end",
-      "year": "763年",
+      "year": "宝应二年正月（763）",
       "title": "史朝义败亡，安史战争结束",
-      "body": "史朝义败亡，部分原叛军将领归唐后仍保有军队与辖地。",
-      "impact": "朝廷以妥协结束大战，河北若干藩镇的独立性由此延续。",
+      "body": "田承嗣降唐后，史朝义走向范阳。李怀仙已向唐廷请降，范阳拒绝接纳。《通鉴》记史朝义逃至温泉栅一带后自缢，李怀仙取首送京。",
+      "impact": "《旧唐书》相关列传记李怀仙擒斩史朝义，细节不同。763年正月燕政权瓦解，河北军府与州县的安排随后仍在调整。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
-        "t_daizong",
-        "t_guoziyi"
+        "t_shichaoyi",
+        "t_lihuaixian",
+        "t_tianchengsi",
+        "t_puguhuaien",
+        "t_daizong"
       ],
       "sources": [
+        "v253_t",
+        "v251_shi",
+        "v254_huai",
         "v43t_jts11"
-      ]
+      ],
+      "sortYear": 763,
+      "peopleRoles": {
+        "t_shichaoyi": "失莫州与范阳，败亡",
+        "t_lihuaixian": "归降并据范阳，遣人献首",
+        "t_tianchengsi": "此前以莫州归附",
+        "t_puguhuaien": "所部参加追击",
+        "t_daizong": "在位时燕政权瓦解"
+      },
+      "objects": []
     },
     {
       "id": "v43t_tibet_changan",
@@ -126986,18 +127135,21 @@
         "t_guoziyi",
         "t_lisiye",
         "t_anqingxu",
-        "t_shisiming"
+        "t_shisiming",
+        "t_xuesong"
       ],
       "peopleRoles": {
         "t_guoziyi": "率军渡河并击败来援燕军",
         "t_lisiye": "参与卫州会师",
         "t_anqingxu": "撤入邺城并求援",
-        "t_shisiming": "先派部将驻滏阳呼应"
+        "t_shisiming": "先派部将驻滏阳呼应",
+        "t_xuesong": "受安庆绪之命赴范阳求援"
       },
       "sources": [
         "v250_t220",
         "v43t_jts200a",
-        "v252_li"
+        "v252_li",
+        "v254_xue"
       ],
       "objects": []
     },
@@ -128043,6 +128195,631 @@
         "v253_t",
         "v43t_jts11",
         "v253_fu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_songzhou",
+      "title": "李光弼自临淮趋徐州，唐军解宋州之围",
+      "year": "宝应元年五月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "史朝义围宋州数月，城中粮食告尽。李光弼从临淮向徐州推进，令田神功进击燕军，燕军失利。",
+      "impact": "这次解围发生在秋冬攻东都之前。宋州靠近河南与江淮的通道，城内粮尽也说明围持数月的代价。",
+      "people": [
+        "t_liguangbi",
+        "t_shichaoyi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "由临淮北进并遣军解围",
+        "t_shichaoyi": "领兵围宋州",
+        "t_daizong": "在位时宋州解围"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_liu_back",
+      "title": "刘晏回朝，再领度支和转运",
+      "year": "宝应元年六月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "刘晏从通州刺史调回，任户部侍郎兼京兆尹，又领度支、转运、盐铁、铸钱等使。其前一次主管财计在肃宗朝。",
+      "impact": "唐廷在战争尚未结束时重组财计人事。随战区北移，朝廷随后还让刘晏兼领河南道水陆转运。",
+      "people": [
+        "t_liuyan",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "由通州调回并领转运等职",
+        "t_daizong": "委任刘晏"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_yuanchao",
+      "title": "袁晁据台州，赋役疲困者有从其部",
+      "year": "宝应元年八月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "袁晁在浙东攻占台州等处，自称改元宝胜。《通鉴》记有不堪赋敛者加入。其部随后扩至信州、温州、明州。",
+      "impact": "起事与河北的燕军是不同战线。百姓参与的背景、地方军的应对和次年平定有各自史料。",
+      "people": [
+        "t_daizong",
+        "t_liguangbi"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时浙东发生起事",
+        "t_liguangbi": "后遣所部进讨"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_alliance",
+      "title": "仆固怀恩会见登里可汗，回纥改为助唐",
+      "year": "宝应元年九月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥出兵前曾听取史朝义关于唐廷动荡的说法。代宗遣使陈说继位情况，又令与可汗有姻亲关系的仆固怀恩会见。回纥最终答应助唐。",
+      "impact": "议兵也要落实粮路。《通鉴》记使者药子昂与可汗讨论入境路线和所需仓粮，最终议从陕州一带渡河。",
+      "people": [
+        "t_puguhuaien",
+        "t_daizong",
+        "t_shichaoyi"
+      ],
+      "peopleRoles": {
+        "t_puguhuaien": "奉命会见女婿登里可汗",
+        "t_daizong": "遣使并安排会见",
+        "t_shichaoyi": "此前试图争取回纥"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v253_pugu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_marshal",
+      "title": "雍王李适统诸军于陕州，仆固怀恩领行营",
+      "year": "宝应元年十月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "代宗命雍王李适为天下兵马元帅。河东、朔方及回纥等军在陕州会师，仆固怀恩领诸军节度行营。出兵后李适留陕州，军队分路趋洛阳。",
+      "impact": "宗室元帅与具体分路带兵的将领职责有别。李适后来即位为唐德宗，当时尚未册为太子。",
+      "people": [
+        "t_dezong",
+        "t_puguhuaien",
+        "t_daizong",
+        "t_liguangbi",
+        "t_yuchaoen"
+      ],
+      "peopleRoles": {
+        "t_dezong": "以雍王身份领元帅名位",
+        "t_puguhuaien": "实际率行营前进",
+        "t_daizong": "定元帅与副帅人事",
+        "t_liguangbi": "从陈留方向进军",
+        "t_yuchaoen": "在西路后殿"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_escort",
+      "title": "两军会师时争拜舞礼，雍王僚属受罚",
+      "year": "宝应元年十月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "李适见回纥可汗，双方对是否当行拜舞礼发生争执。药子昂等以元帅身份和两宫停灵为由争辩，回纥将领鞭打四名僚属。魏琚、韦少华随后死亡。",
+      "impact": "共同出兵并没有消除礼仪和地位分歧。太上皇与肃宗尚未安葬，使礼节争议又牵涉国丧。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "以雍王身份见可汗，受命回营"
+      },
+      "sources": [
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_hengshui",
+      "title": "横水和昭觉寺接战，唐与回纥再取洛阳",
+      "year": "宝应元年十月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "联军先从洛阳北郊分兵取怀州，又在横水、昭觉寺等处与史朝义所部交战。燕军败退，史朝义东走，仆固怀恩推进并取洛阳、河阳。",
+      "impact": "这是762年唐军再次进入东都，和757年第一次收复两京以及761年唐军邙山败退应分开读。两部正史对局部战日和伤亡所记不尽相同。",
+      "people": [
+        "t_puguhuaien",
+        "t_shichaoyi",
+        "t_dezong",
+        "t_liguangbi",
+        "t_yuchaoen"
+      ],
+      "peopleRoles": {
+        "t_puguhuaien": "率前锋并进据东都、河阳",
+        "t_shichaoyi": "从洛阳一线败退",
+        "t_dezong": "任元帅，留陕州",
+        "t_liguangbi": "领陈留方向兵马",
+        "t_yuchaoen": "部署神策及射生兵"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v251_shi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_looting",
+      "title": "洛阳再入唐军之手，居民遭多军剽掠",
+      "year": "宝应元年十月后（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》记回纥入洛阳后杀掠、火灾持续多日，朔方与神策等军也在东都及郑、汴、汝等地抢掠。部分居民衣物和财产散失。",
+      "impact": "收复城池后，居民还要重建生活。书中若干伤亡数字及全城性措辞反映记述者所见与转述，难作完整户口统计。",
+      "people": [
+        "t_daizong",
+        "t_puguhuaien"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时诸军进入东都",
+        "t_puguhuaien": "率军收城并留回纥驻河阳"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_bian",
+      "title": "史朝义奔汴州遭拒，改走濮州",
+      "year": "宝应元年十月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "洛阳失守后，唐军追到郑州。史朝义投汴州，守将张献诚关闭城门拒绝接纳。他转去濮州，张献诚随后向唐军开门归降。",
+      "impact": "城门由谁控制，直接改变溃军的补给与退路。此后燕军又在黄河北岸集兵，归降并非同时完成。",
+      "people": [
+        "t_shichaoyi",
+        "t_puguhuaien"
+      ],
+      "peopleRoles": {
+        "t_shichaoyi": "从汴州改走濮州",
+        "t_puguhuaien": "使所部追击"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v251_shi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_clemency",
+      "title": "唐廷宣布不再追问河南河北旧受燕官者",
+      "year": "宝应元年十一月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "代宗颁制，东京及黄河南北曾接受燕朝所授官职者不再追问。此时唐军仍在追击史朝义，各州归降消息陆续到来。",
+      "impact": "肃宗第一次收复两京后曾按六等处置旧任燕官。两次政策适用时间和对象有别，可见战争不同阶段官府对归附的取舍。",
+      "people": [
+        "t_daizong",
+        "t_shichaoyi"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时颁制停止追究",
+        "t_shichaoyi": "此时仍率余部作战"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_hebei_surrender",
+      "title": "薛嵩与张忠志先后以所辖州归唐",
+      "year": "宝应元年十一月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "薛嵩以相、卫、洺、邢归李抱玉，张忠志以恒、赵、深、定、易归辛云京。两位唐将进营检视部伍，一度由他人接任，仆固怀恩随后使两人恢复原有职务。",
+      "impact": "先归降、进营点检与恢复原职分属不同环节。随后朝廷还须另发任命并调整各州分属。",
+      "people": [
+        "t_xuesong",
+        "t_libaochen",
+        "t_puguhuaien",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_xuesong": "以相州等四州归附",
+        "t_libaochen": "以恒州等五州归附",
+        "t_puguhuaien": "使两人复位",
+        "t_daizong": "在位时接受归降"
+      },
+      "sources": [
+        "v253_t",
+        "v254_xue",
+        "v254_bao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_henan_grain",
+      "title": "刘晏兼领河南道水陆转运",
+      "year": "宝应元年十一月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "在东都重新归唐后，户部侍郎刘晏兼河南道水陆转运都使。名号表明须同时经办水路与陆路调拨。",
+      "impact": "此次任命可与六月复任及后来整顿漕运合读。任命本身只明确职责，粮船实际恢复的规模需要后续记载证明。",
+      "people": [
+        "t_liuyan",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "兼河南道水陆转运都使",
+        "t_daizong": "在位时调整河南转运"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_chengde",
+      "title": "张忠志受成德节度使，赐名李宝臣",
+      "year": "宝应元年十一月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朝廷任张忠志为成德军节度使，领恒、赵、深、定、易五州，赐姓名李宝臣。此次任命发生在归附之后，史朝义仍未败亡。",
+      "impact": "成德并非在763年一纸诏令中与其他各镇同时建立。先任节帅、后调整州属，可按时间理解。",
+      "people": [
+        "t_libaochen",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_libaochen": "受成德军节度使并获赐姓名",
+        "t_daizong": "授职并赐名"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v254_bao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_mozhou",
+      "title": "唐军追击到下博，燕军退入莫州",
+      "year": "宝应元年十一月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "史朝义过黄河后再与各路燕军会合。仆固怀恩之子仆固玚等在临清一带追击，回纥援兵亦至。燕军在下博附近战败，诸军进围莫州。",
+      "impact": "河北战事未随收复洛阳结束。莫州城里仍有军队与史朝义家属，北面幽州能否发兵成为其最后的变数。",
+      "people": [
+        "t_shichaoyi",
+        "t_puguhuaien"
+      ],
+      "peopleRoles": {
+        "t_shichaoyi": "败归莫州",
+        "t_puguhuaien": "所部与诸镇进围"
+      },
+      "sources": [
+        "v253_t",
+        "v253_pugu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_epidemic",
+      "title": "代宗本纪记江东大疫",
+      "year": "宝应元年（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《旧唐书·代宗纪》在这一年的纪事末记江东发生严重疫病。它没有细列各州发病时间、病状或地方处置。",
+      "impact": "史书记载说明江东在这一年又遭遇疫病。原文伤亡数字的统计范围不明，也无法据此辨认具体病原。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时本纪记江东大疫"
+      },
+      "sources": [
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_liu_council",
+      "title": "刘晏入相，仍领度支等财计使职",
+      "year": "宝应二年正月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "代宗任刘晏为吏部尚书、同平章事，度支等使职继续由他掌理。此前他已兼管河南道水陆转运。",
+      "impact": "入相与继续领使并行，使刘晏可在中央议政和经办供运中承担不同任务。后续的漕运改革仍需落实到线路、仓储和交接方式。",
+      "people": [
+        "t_liuyan",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "入相并继续主管有关财计使务",
+        "t_daizong": "任命刘晏参与议政"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_tian_surrender",
+      "title": "史朝义北出求援，田承嗣以莫州归降",
+      "year": "宝应二年正月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "莫州受围日久，田承嗣劝史朝义到幽州求援，自己留下守城。史朝义出城后，他向唐军投降，并将史朝义留在城中的家属交给官军。",
+      "impact": "田承嗣实际交出莫州，与此后获授魏博等地的防御职和节度职是三件事。归降使史朝义失去回莫州的凭借。",
+      "people": [
+        "t_tianchengsi",
+        "t_shichaoyi"
+      ],
+      "peopleRoles": {
+        "t_tianchengsi": "留守莫州并以城归降",
+        "t_shichaoyi": "离莫州往北求援"
+      },
+      "sources": [
+        "v253_t",
+        "v254_tian"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_dufu",
+      "title": "杜甫闻收河南河北，写下拟想中的归途",
+      "year": "763年春",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "杜甫在剑外听闻北方战事告捷，写下《闻官军收河南河北》。诗从落泪、回看家人写到卷书放歌，又写出从巴峡过巫峡、经襄阳到洛阳的返乡想象。",
+      "impact": "这首诗见证的是诗人得讯后的动情与归乡愿望。杜甫当时未循诗中路线立即还乡，江淮和东都的恢复也各有进程。",
+      "people": [
+        "t_dufu"
+      ],
+      "peopleRoles": {
+        "t_dufu": "得讯后写作七言律诗"
+      },
+      "sources": [
+        "v254_poem",
+        "v253_t"
+      ],
+      "objects": [
+        "v254_obj_dufu_return"
+      ]
+    },
+    {
+      "id": "v254_appointments",
+      "title": "唐廷分别授薛嵩、田承嗣、李怀仙职任",
+      "year": "宝应二年闰正月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朝廷授薛嵩领相、卫等州，任田承嗣为魏、博等州都防御使，并令李怀仙仍领幽州、卢龙。李宝臣此前已任成德军节度使。",
+      "impact": "朝廷想尽快止战，也依靠原有军府守住地方。田承嗣此时的职名是都防御使，数月后才改授节度使。",
+      "people": [
+        "t_daizong",
+        "t_xuesong",
+        "t_tianchengsi",
+        "t_lihuaixian",
+        "t_puguhuaien",
+        "t_libaochen"
+      ],
+      "peopleRoles": {
+        "t_daizong": "分别确认职任",
+        "t_xuesong": "领相州等地",
+        "t_tianchengsi": "任魏博等地都防御使",
+        "t_lihuaixian": "仍领幽州卢龙",
+        "t_puguhuaien": "参与奏留河北四将",
+        "t_libaochen": "此前已领成德"
+      },
+      "sources": [
+        "v253_t",
+        "v254_siku",
+        "v43t_jts11",
+        "v254_xue",
+        "v254_tian",
+        "v254_huai",
+        "v254_bao"
+      ],
+      "objects": [
+        "v254_obj_hebei"
+      ]
+    },
+    {
+      "id": "v254_ailing",
+      "title": "玄宗葬泰陵，肃宗葬建陵",
+      "year": "宝应二年三月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "代宗朝安排两位先帝山陵。三月先葬玄宗于泰陵，再葬肃宗于建陵。两处陵区分别在今陕西蒲城和礼泉。",
+      "impact": "两帝在762年四月相继去世，次年才完成安葬。帝陵的所在地与神道石刻可证礼制和空间安排，安葬日期可据本纪核查。",
+      "people": [
+        "t_daizong",
+        "t_xuanzong",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时安排两帝安葬",
+        "t_xuanzong": "葬泰陵",
+        "t_suzong": "葬建陵"
+      },
+      "sources": [
+        "v253_t",
+        "v254_siku",
+        "v43t_jts11",
+        "v43t_jts9",
+        "v43t_jts10",
+        "v254_ling"
+      ],
+      "objects": [
+        "v254_obj_jianling"
+      ]
+    },
+    {
+      "id": "v254_east",
+      "title": "李光弼部擒袁晁，浙东战事平定",
+      "year": "宝应二年四月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "李光弼调兵平定袁晁所部，四月奏报擒获袁晁，浙东诸州逐渐平定。代宗本纪在三月还记唐军袁傪曾破其众。",
+      "impact": "袁傪和袁晁是交战双方的不同人物。河北战事结束后，东南仍有战斗，战后恢复因地而异。",
+      "people": [
+        "t_liguangbi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "负责部军平定浙东",
+        "t_daizong": "在位时收到平乱奏报"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_districts",
+      "title": "唐廷下制分定河北诸州管属",
+      "year": "宝应二年五月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "代宗另下命令，分别厘定幽州、成德、相州、魏州、青淄、泽潞所管州地。此前降将归唐时交出的范围与这次正式分管并不完全相同。",
+      "impact": "战后有六个管辖单位见于这道命令。后世常说的河朔三镇是另一层概括，不能拿来代替五月制书的六处分管。",
+      "people": [
+        "t_daizong",
+        "t_libaochen",
+        "t_lihuaixian",
+        "t_xuesong",
+        "t_tianchengsi"
+      ],
+      "peopleRoles": {
+        "t_daizong": "下制划定各州的管属",
+        "t_libaochen": "继续领成德",
+        "t_lihuaixian": "任幽州卢龙节度使",
+        "t_xuesong": "领相州",
+        "t_tianchengsi": "时任魏博方面防御使"
+      },
+      "sources": [
+        "v253_t",
+        "v254_siku"
+      ],
+      "objects": [
+        "v254_obj_hebei"
+      ]
+    },
+    {
+      "id": "v254_yang",
+      "title": "杨绾议改贡举，贾至谈流寓者如何入选",
+      "year": "宝应二年六月至七月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "礼部侍郎杨绾认为选士应考察行实和经义，建议改变明经与进士旧法。贾至指出长期迁徙使很多士人不在原籍，提出本乡由乡里推举，流寓者由学校举荐。",
+      "impact": "选举争论触及战争与长期迁徙对士人身份的影响。七月有进一步条目，但旧科并未依这次建议停废。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "令有关官署议奏"
+      },
+      "sources": [
+        "v253_t",
+        "v254_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v254_weibo",
+      "title": "田承嗣由魏博都防御使升为节度使",
+      "year": "宝应二年六月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "田承嗣此前已受朝廷防御职，六月再升节度使。史书又记他此后按辖地户口征兵，选择亲兵组成牙兵。",
+      "impact": "六月授官与随后数年军队扩张要分别理解。户籍、耕作与军役逐步结合，地方军府对所辖州县的掌控随之加深。",
+      "people": [
+        "t_tianchengsi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_tianchengsi": "从都防御使升为节度使",
+        "t_daizong": "在位时任命田承嗣"
+      },
+      "sources": [
+        "v253_t",
+        "v254_tian"
+      ],
+      "objects": [
+        "v254_obj_hebei"
+      ]
+    },
+    {
+      "id": "v254_guangde",
+      "title": "代宗改元广德，封赏讨燕诸军与回纥",
+      "year": "广德元年七月（763）",
+      "sortYear": 763,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "代宗在七月颁赦改元广德，给参加讨史朝义的将领进官加爵，并册赏登里可汗、可敦与回纥将领。",
+      "impact": "史书有时按公元年把763全年归入广德元年，年初条目仍可按实际改元前的宝应二年标示。战事结束、册赏与改元相隔数月。",
+      "people": [
+        "t_daizong",
+        "t_puguhuaien"
+      ],
+      "peopleRoles": {
+        "t_daizong": "颁赦改元并册赏将领",
+        "t_puguhuaien": "参战将领"
+      },
+      "sources": [
+        "v254_next",
+        "v43t_jts11"
       ],
       "objects": []
     }
@@ -135869,6 +136646,71 @@
         "v253_photo",
         "v253_license"
       ]
+    },
+    {
+      "id": "v254_obj_dufu_return",
+      "title": "《闻官军收河南河北》",
+      "subtitle": "从听见捷报到想象一家人的归途",
+      "image": null,
+      "symbol": "book.closed",
+      "people": [
+        "t_dufu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "捷报先传到剑外\n\n“剑外忽传收蓟北，初闻涕泪满衣裳。”诗人在西南听到北方消息，开篇写的不是前线所见，而是身在异地的反应。接下来看见妻儿，再到卷诗书、放歌，欢喜逐步变成可以动身的想象。\n\n地名为什么连得这样快\n\n末联把巴峡、巫峡、襄阳和洛阳连在一起。前两个地名指向沿江出峡，后两个指向折赴旧乡。诗的原注说他的田园在东京，也就是洛阳。“青春”指春日，读来像一路有春光相伴。\n\n与《石壕吏》一起读\n\n《石壕吏》从一个不敢安眠的夜晚写征役。《闻官军收河南河北》从异乡闻讯写家人终于有了还乡的盼望。诗中的快速归程出自愿望，现实中的迁徙、复业和战后重建各有自己的时日。",
+      "note": "诗句据《全唐诗》卷二百二十七，转写为简体。诗通常系于763年春。",
+      "sources": [
+        "v254_poem",
+        "v253_t"
+      ]
+    },
+    {
+      "id": "v254_obj_hebei",
+      "title": "河北诸州分属制书",
+      "subtitle": "从六处分管看763年的战后安排",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_daizong",
+        "t_libaochen",
+        "t_xuesong",
+        "t_tianchengsi",
+        "t_lihuaixian"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "制书怎样分州\n\n幽州　幽、莫、妫、檀、平、蓟\n成德　恒、定、赵、深、易\n相州　相、贝、邢、洺\n魏州　魏、博、德\n青淄　沧、棣、冀、瀛\n泽潞　怀、卫、河阳\n\n与前两次记录对照\n\n降唐时，薛嵩交出的州中有卫州，而五月制书把卫州归泽潞。田承嗣闰正月获授的防御范围含沧、瀛，五月制书把二州归青淄。归降、任职和重划辖境分别留下了记录。\n\n管属与实际控制\n\n诏令说明朝廷想怎样分管，也可用来对照地方将领当时所掌兵马。各镇后来又有兼并和更换长官。这张名单只对应763年五月，不能用来代表整个中晚唐。",
+      "note": "分管名单据《资治通鉴》所录五月制书，以简体今字整理。",
+      "sources": [
+        "v253_t",
+        "v254_siku",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "id": "v254_obj_jianling",
+      "title": "唐建陵神道石刻",
+      "subtitle": "从南门石人、翼马和牵马人看唐帝陵礼制",
+      "image": null,
+      "symbol": "building.columns",
+      "people": [
+        "t_suzong",
+        "t_daizong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "在礼泉武将山\n\n建陵是唐肃宗李亨的陵寝，依武将山营建。南门外聚集了多件神道石刻，包括华表、翼马、石鸟、石人和石马。石刻和门道共同构成从陵外进入陵域的礼仪空间。\n\n石马旁还有人\n\n《陕西省志·建设志》特别记建陵南门外的石马旁有牵马人，着武士装。比较位置时，可先找独立列立的石人，再找靠在石马旁的牵马人。这两类人像的安排，有助于理解神道不是单件雕刻的陈列。\n\n从安葬日期到地面遗存\n\n肃宗在762年去世，次年三月才葬建陵。安葬的时间靠本纪与编年史核对，今天对石刻的认识来自地方志和遗存记录。两者共同说明一座陵如何进入历史。",
+      "note": "石刻配置据《陕西省志·建设志》，保存状况以文物部门的后续调查为准。",
+      "sources": [
+        "v254_ling",
+        "v43t_jts10",
+        "v43t_jts11",
+        "v254_siku"
+      ]
     }
   ],
   "sequence": [
@@ -139485,12 +140327,14 @@
       "title": "建陵",
       "area": "陕西 · 唐十八陵",
       "location": "陕西礼泉县武将山",
-      "status": "唐肃宗李亨陵号为建陵。",
-      "body": "建陵属于安史之乱后连续营建的关中唐陵。肃宗在灵武即位、收复两京与晚年宫廷权力变化，都应由文献解释；陵区本身主要提供礼制、地望与物质保存证据。",
-      "note": "公开资料对部分陵区细节不一致，本页只保留墓主、陵号与大致地望。",
+      "status": "763年三月，唐肃宗李亨葬于建陵。",
+      "body": "建陵位于礼泉武将山。肃宗去世后，代宗朝于次年三月举行安葬。南门外神道石刻有华表、翼马、石人和石马等。地方志记石马旁另立武士装牵马人，可由立像与石马的相对位置读神道布局。",
+      "note": "安葬时间据肃宗本纪。地方志未记录成书后的保存变化，今日遗存以近期文物调查为准。",
       "sources": [
         "v61_shaanxi_tombs",
-        "v43t_jts10"
+        "v43t_jts10",
+        "v254_siku",
+        "v254_ling"
       ]
     },
     {
@@ -162483,7 +163327,9 @@
         "v250_t220",
         "v253_t",
         "v253_queen",
-        "v253_fu"
+        "v253_fu",
+        "v253_pugu",
+        "v254_siku"
       ],
       "sections": [
         {
@@ -162614,6 +163460,52 @@
             "v253_accession",
             "v253_disarm"
           ]
+        },
+        {
+          "id": "t_daizong_v254_1",
+          "title": "重新借兵与两次收复洛阳",
+          "text": "代宗即位后，回纥一度因史朝义的说辞而起兵。仆固怀恩与可汗有姻亲关系，朝廷借其交涉，再议路线和供粮。雍王李适在陕州领元帅，诸军分路攻洛阳。收城后回纥、朔方和神策等军仍有大规模剽掠，居民经历与捷报可以并读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_puguhuaien",
+            "t_shichaoyi"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts11",
+            "v253_pugu"
+          ],
+          "events": [
+            "v254_alliance",
+            "v254_marshal",
+            "v254_hengshui",
+            "v254_looting"
+          ]
+        },
+        {
+          "id": "t_daizong_v254_2",
+          "title": "河北降将如何留任",
+          "text": "薛嵩、张忠志先以诸州归唐，田承嗣后献莫州，李怀仙也在范阳请降。归降先后、任命名号与五月划州分别留下记录。代宗在其中让若干旧将继续掌兵，也划分了青淄、泽潞等区。多数辖地由不同军府分管，不能用后世的河朔三镇概括全部处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_xuesong",
+            "t_tianchengsi",
+            "t_libaochen",
+            "t_lihuaixian"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_siku",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v254_hebei_surrender",
+            "v254_appointments",
+            "v254_districts",
+            "v254_weibo"
+          ]
         }
       ]
     },
@@ -162626,7 +163518,9 @@
         "v43t_jts13",
         "v43t_jts14",
         "v43t_jts48",
-        "v43t_jts49"
+        "v43t_jts49",
+        "v253_t",
+        "v43t_jts11"
       ],
       "sections": [
         {
@@ -162748,6 +163642,25 @@
             "t_shunzong",
             "t_yangyan",
             "t_hanyu"
+          ]
+        },
+        {
+          "id": "t_dezong_v254_1",
+          "title": "在陕州领兵马元帅",
+          "text": "762年李适以雍王身份担任元帅。会师后访问回纥可汗，因拜舞礼产生争执，几名僚属被罚，两人随后死亡。诸军前进时他留在陕州，洛阳一线由仆固怀恩等分路领兵。李适当时还未册立为太子，史书转述的礼仪辩词可与正式册命的时间分开阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_puguhuaien"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v254_marshal",
+            "v254_escort",
+            "v254_hengshui"
           ]
         }
       ]
@@ -164921,12 +165834,32 @@
             "v253_finance",
             "v253_par"
           ]
+        },
+        {
+          "id": "t_liuyan_v254_1",
+          "title": "回朝以后先兼河南水陆转运",
+          "text": "代宗即位后，刘晏在宝应元年六月复任户部侍郎，兼管转运、盐铁等使务；再取洛阳后，十一月兼领河南道水陆转运。此前粮道受战争影响，各营如何向西北运粮、沿途如何交接，需要分阶段恢复。这两次任命也早于广德时期运河等处的进一步整顿。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v254_liu_back",
+            "v254_henan_grain",
+            "v254_liu_council",
+            "v43t_grain_transport"
+          ]
         }
       ],
       "sources": [
         "v43t_jts123",
         "v252_t",
-        "v253_t"
+        "v253_t",
+        "v43t_jts11"
       ]
     },
     {
@@ -165191,6 +166124,21 @@
             "v252_flight",
             "v43t_anye"
           ]
+        },
+        {
+          "id": "t_dufu_v254_1",
+          "title": "在剑外听到河南河北捷报",
+          "text": "763年春，杜甫仍在西南，听闻北方战事告捷，把泪水、妻儿和漫卷诗书写进七律。诗中连用巴峡、巫峡、襄阳、洛阳四个地名，像一路已经在眼前。与《北征》写实际旅程相较，这次是从消息到想象的归程。战后流寓者何时能够返乡、能否恢复生活，还要看各地情形。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v254_poem",
+            "v253_t"
+          ],
+          "events": [
+            "v254_dufu",
+            "v250_journey"
+          ]
         }
       ],
       "sources": [
@@ -165204,7 +166152,9 @@
         "v250_bei",
         "v250_bei_edition",
         "v252_shihao",
-        "v252_t"
+        "v252_t",
+        "v254_poem",
+        "v253_t"
       ]
     },
     {
@@ -307164,6 +308114,28 @@
             "v253_mang",
             "v253_accession"
           ]
+        },
+        {
+          "id": "t_puguhuaien_v254_1",
+          "title": "追击、奏留与河东猜疑",
+          "text": "取洛阳后，仆固怀恩遣军在黄河北岸追击，并支持薛嵩、张忠志恢复所部。战后又奏请留用几名原燕军将领。与此同时，李抱玉和辛云京担心他的军权与地方关系。他是战后人事安排的参与者，但各州实际管辖还须按朝廷任命及五月制书核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuesong",
+            "t_libaochen",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts11",
+            "v253_pugu"
+          ],
+          "events": [
+            "v254_hengshui",
+            "v254_hebei_surrender",
+            "v254_appointments",
+            "v254_districts"
+          ]
         }
       ],
       "sources": [
@@ -307263,13 +308235,447 @@
           "events": [
             "v253_accession"
           ]
+        },
+        {
+          "id": "t_shichaoyi_v254_1",
+          "title": "从河南退到莫州，再失范阳",
+          "text": "762年联军进入洛阳后，史朝义先去汴州，城门被闭，只得北渡黄河。燕军几度合兵失败，之后退入莫州。田承嗣劝他往幽州求援却转而交城，李怀仙先行向唐廷请降。沿途哪座城还肯接纳、哪支军还能补充，逐渐决定了史朝义的最后去向。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianchengsi",
+            "t_lihuaixian"
+          ],
+          "sources": [
+            "v253_t",
+            "v251_shi",
+            "v254_huai"
+          ],
+          "events": [
+            "v254_bian",
+            "v254_mozhou",
+            "v254_tian_surrender",
+            "v43t_rebellion_end"
+          ]
         }
       ],
       "sources": [
         "v252_t",
         "v251_shi",
         "v253_t",
-        "v43t_jts11"
+        "v43t_jts11",
+        "v254_huai"
+      ]
+    },
+    {
+      "person": "t_xuesong",
+      "title": "薛嵩：由燕军相州守将转任唐朝节度使",
+      "dek": "曾在围邺时赴范阳求援。史朝义东撤后，他以相州等州归附唐廷，所辖州名见于先后数次命令。",
+      "sections": [
+        {
+          "id": "t_xuesong_v254_1",
+          "title": "军人家世与燕军差遣",
+          "text": "薛嵩祖父薛仁贵是高宗朝将领，父亲薛楚玉做过范阳、平卢节度使。薛嵩本人的官职有另一条线索。安史之乱时他进入燕军，758年唐军围邺，安庆绪遣他赴范阳向史思明求援。家族曾在唐军任职、本人后来为燕军办事，在史书中有各自的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming"
+          ],
+          "sources": [
+            "v254_xue",
+            "v250_t220"
+          ],
+          "events": [
+            "v252_wei"
+          ]
+        },
+        {
+          "id": "t_xuesong_v254_2",
+          "title": "为何带四州归降",
+          "text": "762年洛阳失守后，史朝义渡黄河北走。薛嵩所在的相州军府仍掌有相、卫、洺、邢四州，他带辖地向李抱玉归唐。唐军已经进营点检部队，一度让人接替其职。降将能带地归附，也就说明州县归属不能仅从京师一道任命得知。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi",
+            "t_puguhuaien"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_xue"
+          ],
+          "events": [
+            "v254_hengshui",
+            "v254_hebei_surrender"
+          ]
+        },
+        {
+          "id": "t_xuesong_v254_3",
+          "title": "先归附，再由朝廷授职",
+          "text": "仆固怀恩使薛嵩复位，随后又奏请留用河北几个降将。763年闰正月薛嵩正式领相州等地，五月朝廷重新分配州属。《通鉴》在几个时间点列的州名不同。若只抄其中一份名单，会把降时所辖、获授范围和调整后的管属混到一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_puguhuaien",
+            "t_libaochen"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_siku",
+            "v254_xue"
+          ],
+          "events": [
+            "v254_hebei_surrender",
+            "v254_appointments",
+            "v254_districts"
+          ]
+        },
+        {
+          "id": "t_xuesong_v254_4",
+          "title": "相州并入后来藩镇争端",
+          "text": "《旧唐书》记薛嵩在代宗朝治理辖地，并累迁官职。大历八年他去世，朝廷先令其弟薛崿知留后。后来兵马使裴志清率部逐走薛崿并归顺田承嗣，薛崿入朝待罪，获得赦免。官文书里的接任者、军府将士拥护者和接收辖地的人，未必是同一人。卫州还有另一条人事线，薛嵩族子薛雄在他死后奉诏任卫州刺史，后遭田承嗣遣人杀害。两地后继者的不同遭遇说明，若干州的改属经历并不整齐。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianchengsi",
+            "t_daizong"
+          ],
+          "sources": [
+            "v254_xue",
+            "v254_tian"
+          ],
+          "events": [
+            "v254_districts",
+            "v254_weibo"
+          ]
+        },
+        {
+          "id": "t_xuesong_v254_5",
+          "title": "为什么要分开读安抚与管辖",
+          "text": "列传把接受降将说成疲于战争后安定州县的一种办法，也写出仆固怀恩保留人事影响的意图。具体到薛嵩，可以顺着四州归附、唐将入营、恢复职务、朝廷换置辖地来核查。这些过程说明，战后重划辖境和更换将帅不是一次完成的。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_daizong"
+          ],
+          "sources": [
+            "v254_xue",
+            "v253_t"
+          ],
+          "events": [
+            "v254_hebei_surrender",
+            "v254_appointments",
+            "v254_districts"
+          ]
+        }
+      ],
+      "sources": [
+        "v254_xue",
+        "v250_t220",
+        "v253_t",
+        "v254_siku",
+        "v254_tian"
+      ]
+    },
+    {
+      "person": "t_tianchengsi",
+      "title": "田承嗣：降唐后从魏博都防御使升为节度使",
+      "dek": "出身平州军伍，曾为安、史诸军将领。莫州被围时劝史朝义北出求援，随后以城降唐，受命掌辖魏博等州。",
+      "sections": [
+        {
+          "id": "t_tianchengsi_v254_1",
+          "title": "从平州军伍到燕军将领",
+          "text": "田承嗣出自平州军人家庭，祖父和父亲都在东北边地一带活动。他早年在安禄山所部任前锋，凭作战受官。安禄山起兵后，田承嗣与张忠志等随军攻入河洛。其后他又在史氏朝廷领兵。传记从边镇的军职起笔，能说明他在燕军任职前已有军队关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming",
+            "t_libaochen"
+          ],
+          "sources": [
+            "v254_tian"
+          ],
+          "events": [
+            "v43t_anlushan"
+          ]
+        },
+        {
+          "id": "t_tianchengsi_v254_2",
+          "title": "败军中仍带兵会史朝义",
+          "text": "762年东都失守后，史朝义经濮州奔黄河北。田承嗣等曾率军再与史朝义相会，继续抵抗仆固怀恩所部。数次败退后，燕军才转到莫州受围。田承嗣其后归唐是战局继续变化的结果，他在失洛阳至围莫州之间仍为燕军统兵。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi",
+            "t_puguhuaien"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_tian"
+          ],
+          "events": [
+            "v254_hengshui",
+            "v254_mozhou"
+          ]
+        },
+        {
+          "id": "t_tianchengsi_v254_3",
+          "title": "莫州交降与三种阶段",
+          "text": "莫州长久被围，田承嗣劝史朝义亲自赴幽州求援，待其离开后向唐军交出城池。唐廷随后让他任魏、博等州都防御使，六月改任节度使。莫州是交降之地，后来魏博是所掌军区。对照月份与地名，才能把行军结局和战后授职读清。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_tian",
+            "v254_siku"
+          ],
+          "events": [
+            "v254_tian_surrender",
+            "v254_appointments",
+            "v254_weibo"
+          ]
+        },
+        {
+          "id": "t_tianchengsi_v254_4",
+          "title": "军府如何掌握人和粮",
+          "text": "《通鉴》记田承嗣掌魏博后按户口登记兵员，又择强健者组成牙兵。军府据辖地取粮和用兵，户籍便同时牵涉耕作、供养和军役。史书给出的军队人数来自若干年间的记述。难以确认每年实数，但可以据此理解领州和团结亲军怎样支撑节帅的地位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_libaochen"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_tian"
+          ],
+          "events": [
+            "v254_districts",
+            "v254_weibo"
+          ]
+        },
+        {
+          "id": "t_tianchengsi_v254_5",
+          "title": "从任命书到后来州镇重组",
+          "text": "五月制书所列魏州军区只辖魏、博、德。以后田承嗣所辖各州还发生变化，薛嵩死后，相州及其周边也卷入重新争夺。由此可见，魏博在不同阶段是不同的州属组合。大历后期列传曾记魏博掌七州，已同763年的最初管属不同。田承嗣临终命从子田悦知军务，诸子辅佐，后来朝廷再任田悦为留后。军府内部交接和朝廷授官仍是两步。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuesong",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_tian",
+            "v254_xue"
+          ],
+          "events": [
+            "v254_districts",
+            "v254_weibo"
+          ]
+        }
+      ],
+      "sources": [
+        "v254_tian",
+        "v253_t",
+        "v254_siku",
+        "v254_xue"
+      ]
+    },
+    {
+      "person": "t_libaochen",
+      "title": "李宝臣：原名张忠志，降唐后掌成德",
+      "dek": "范阳边军出身，曾在安史诸军中守恒州。以恒、赵等州归唐后受命为成德军节度使，朝廷赐名李宝臣。",
+      "sections": [
+        {
+          "id": "t_libaochen_v254_1",
+          "title": "张忠志与李宝臣是同一人",
+          "text": "本传说李宝臣早年被范阳将领收为养子，因此姓张、名忠志，后来又一度获安禄山收为养子。他曾随安禄山入朝，玄宗留为射生子弟。及起兵又回范阳，从燕军在井陉一带扼守要地。唐、燕两方的记录会用不同名字，先核对改名和任官时间，才能把生平连起来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v254_bao"
+          ],
+          "events": [
+            "v43t_anlushan",
+            "v43t_anye"
+          ]
+        },
+        {
+          "id": "t_libaochen_v254_2",
+          "title": "恒州曾在不同军队之间易属",
+          "text": "《旧唐书》记张忠志由安庆绪署为恒州刺史。唐军围邺时，他一度向肃宗请归，仍受恒州任命。史思明再举兵后又授他守常山的职任。恒州据井陉出入的道路，地方将领及军队是否听命，比一份官名更能影响军区的归属。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_shisiming"
+          ],
+          "sources": [
+            "v254_bao",
+            "v253_t"
+          ],
+          "events": [
+            "v43t_anye",
+            "v252_exodus"
+          ]
+        },
+        {
+          "id": "t_libaochen_v254_3",
+          "title": "井陉东出与五州交降",
+          "text": "史朝义败退后，河东军准备从井陉东出。《通鉴》记裨将王武俊劝张忠志归唐，认为难敌河东军。张忠志以恒、赵、深、定、易五州归附，唐将曾入营按察。随后仆固怀恩令其复位，唐廷再授成德军节度使。此时战争仍在莫州方向继续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_shichaoyi"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_bao"
+          ],
+          "events": [
+            "v254_hebei_surrender",
+            "v254_chengde",
+            "v254_mozhou"
+          ]
+        },
+        {
+          "id": "t_libaochen_v254_4",
+          "title": "受赐姓名以后怎样掌军",
+          "text": "朝廷授成德军节度使的同时赐名李宝臣。五月重新分管河北时仍以恒、定、赵、深、易归成德。到他的任期后段，本传又载辖州变化、军费自给及其与别镇结姻。应把早期五州与后来增减分开，赐名本身也无法说明唐廷能否完全掌握各州赋役。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_tianchengsi"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_bao"
+          ],
+          "events": [
+            "v254_chengde",
+            "v254_districts"
+          ]
+        },
+        {
+          "id": "t_libaochen_v254_5",
+          "title": "军府家族与朝廷任命的界限",
+          "text": "本传记李宝臣曾想让子孙继掌军区，与别镇营造姻亲关系。朝廷在763年保留原有节帅，是在战后急于稳定州县的处境下作出的具体任命。以后地方谋求自行交接，和中央确认官员、划置州界是不同的主张，这也埋下德宗朝摩擦。李宝臣去世后，军中推其子李惟岳知留后，派人向朝廷申请袭职。德宗不许，后来部分将领也离开李惟岳阵营。这个接班过程再次改变成德所辖州的归属。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_dezong"
+          ],
+          "sources": [
+            "v254_bao",
+            "v253_t"
+          ],
+          "events": [
+            "v254_appointments",
+            "v254_districts"
+          ]
+        }
+      ],
+      "sources": [
+        "v254_bao",
+        "v253_t"
+      ]
+    },
+    {
+      "person": "t_lihuaixian",
+      "title": "李怀仙：由燕京留守转任幽州卢龙节度使",
+      "dek": "柳城人，历事安禄山及史氏。史朝义逃回范阳时，李怀仙已向唐廷请降。朝廷随后仍令其掌幽州、卢龙军。",
+      "sections": [
+        {
+          "id": "t_lihuaixian_v254_1",
+          "title": "从柳城与营州认识早年",
+          "text": "《旧唐书》记李怀仙为柳城人，家族曾事契丹，他后来守营州。安禄山起兵时，李怀仙以裨将从军，参与攻取河洛。安庆绪败后，他又归属史思明。列传以当时的边地人与军队关系交代其经历，后来的幽州任命不能倒推为他一直掌握同一军区。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming"
+          ],
+          "sources": [
+            "v254_huai"
+          ],
+          "events": [
+            "v43t_anlushan",
+            "v252_yan_emperor"
+          ]
+        },
+        {
+          "id": "t_lihuaixian_v254_2",
+          "title": "燕京留守和范阳军府",
+          "text": "史朝义继位以后，范阳发生争斗，李怀仙被署为范阳尹、燕京留守。洛阳是燕廷所在，范阳仍有可以调动的驻军。将领有时收到洛阳命令，有时自行决定出兵和城门开闭。史朝义失去洛阳以后企图从北方再起，正要依赖这座城的兵力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_huai",
+            "v251_shi"
+          ],
+          "events": [
+            "v253_yan_transfer",
+            "v254_hengshui"
+          ]
+        },
+        {
+          "id": "t_lihuaixian_v254_3",
+          "title": "归附后拒绝史朝义入境",
+          "text": "史朝义离莫州时，李怀仙已通过唐廷使者请降，遣部将镇范阳县。史朝义前来发兵时被拒，后来在范阳东面继续逃走。《通鉴》载他在温泉栅一带自缢，李怀仙取首来献。《旧唐书》李怀仙本传记先擒人再斩，结果相同，遇死经过有异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi",
+            "t_tianchengsi"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_huai",
+            "v251_shi"
+          ],
+          "events": [
+            "v254_tian_surrender",
+            "v43t_rebellion_end"
+          ]
+        },
+        {
+          "id": "t_lihuaixian_v254_4",
+          "title": "幽州卢龙为何仍归旧将",
+          "text": "仆固怀恩在战后奏请保留数名原燕军将领。唐廷授李怀仙幽州大都督府长史、卢龙军节度一类职任，仍用旧地军队。五月制书把幽、莫、妫、檀、平、蓟划归幽州。莫州先前由田承嗣以城归降，此时划入幽州，显示交降的路径与后来辖地不一样。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_daizong",
+            "t_tianchengsi"
+          ],
+          "sources": [
+            "v253_t",
+            "v254_siku",
+            "v254_huai"
+          ],
+          "events": [
+            "v254_appointments",
+            "v254_districts"
+          ]
+        },
+        {
+          "id": "t_lihuaixian_v254_5",
+          "title": "军府内外谁能决定接班",
+          "text": "大历三年，李怀仙被部将朱希彩等杀害。朝廷虽另命王缙任幽州节度使，王缙到镇后未能直接控制军队，朱希彩后来获地方军职。这个接班过程显示，原军府的兵权和朝廷任命之间存在持续张力。《旧唐书》记王缙在幽州慰劳部众后还京，朱希彩则从权知军州事、留后逐步获授节度使。后来仍有军中另立留后。朝廷官文书有多次变化，短期不能把军人当时的拥护关系一下改掉。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_libaochen"
+          ],
+          "sources": [
+            "v254_huai"
+          ],
+          "events": [
+            "v254_districts"
+          ]
+        }
+      ],
+      "sources": [
+        "v254_huai",
+        "v253_t",
+        "v251_shi",
+        "v254_siku"
       ]
     }
   ],
@@ -341319,6 +342725,95 @@
         "v253_pugu",
         "v43t_jts11"
       ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_xuesong",
+      "role": "受命继续统相州等地的降将",
+      "inverse": "确认相州职任的皇帝",
+      "note": "薛嵩先以所辖州归唐，后由朝廷确认职任。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_xue",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_tianchengsi",
+      "role": "先任魏博都防御使、后任节度使的降将",
+      "inverse": "先后颁授两种职任的皇帝",
+      "note": "田承嗣以莫州归降，任防御使后再升节度使。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_tian"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_libaochen",
+      "role": "受赐姓名的成德节度使",
+      "inverse": "授成德节度并赐名的皇帝",
+      "note": "张忠志以恒、赵等州归唐后得到新任与赐名。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_bao",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_lihuaixian",
+      "role": "降后继续领幽州卢龙的将领",
+      "inverse": "授卢龙职任的皇帝",
+      "note": "李怀仙在燕朝掌范阳，归附后仍获朝廷留任。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_huai",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "from": "t_puguhuaien",
+      "to": "t_tianchengsi",
+      "role": "与其他河北降将一同获奏留的魏博将领",
+      "inverse": "参与平乱、奏留降将的副元帅",
+      "note": "仆固怀恩奏留降将，唐廷分别确认职任。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v253_pugu",
+        "v254_tian"
+      ]
+    },
+    {
+      "from": "t_puguhuaien",
+      "to": "t_libaochen",
+      "role": "曾受支持复领所部的成德将领",
+      "inverse": "使他恢复原职的唐军主将",
+      "note": "李宝臣归附后曾受代，仆固怀恩又使其复位。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_bao",
+        "v253_pugu"
+      ]
+    },
+    {
+      "from": "t_shichaoyi",
+      "to": "t_lihuaixian",
+      "role": "先为燕京留守、后拒其入范阳的部将",
+      "inverse": "任他为范阳尹的燕主",
+      "note": "李怀仙先掌燕京，后请降并拒史朝义入范阳。",
+      "period": "宝应年间收复与战后任命",
+      "sources": [
+        "v253_t",
+        "v254_huai"
+      ]
     }
   ],
   "dynasties": [
@@ -342152,7 +343647,7 @@
         {
           "id": "tang-transformation",
           "title": "安史以后是结构转型，不是一百五十年连续衰败",
-          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。\n\n乱起之初，可以同时读洛阳、潼关与河北。安禄山军渡河攻下洛阳，唐军退到潼关重整。河北的常山与平原分头举兵，争夺穿越太行的井陉通道；清河地方仓库也卷入调粮和募兵。常山在756年陷落，颜真卿于758年写下《祭侄文稿》，留下家族如何记住这场战事的手迹。\n\n756年夏，潼关守军转为出关迎战，在灵宝败退，关门随后失守。玄宗和太子在马嵬分途，一方经蜀道去成都，一方借朔方的兵马和粮储在灵武立朝。秋间由蜡丸传递赦书、由成都使者奉送册宝，各地依据不同途径得知新朝的诏令。\n\n756年冬至次年春，彭原和凤翔逐步接入江淮供给，但唐军在陈涛斜、清渠两度未能进取长安。同一时期，永王军与朝廷在长江下游交兵，河北城池相继易手，困在长安的杜甫写下《春望》。\n\n757年唐军会回纥等部先后收复长安和洛阳，需要同时筹军粮与处理盟军报偿。同年睢阳久围，粮食与外援断绝，守城军民承受饥荒与暴力。两京重归唐廷时，安庆绪已转向邺郡重新聚众。\n\n两京收复后，朝廷处理曾任燕官者并停止在长安坊市追查库物。河北的史思明一度降唐，却仍掌范阳兵力。乾元初的免租庸和铸乾元重宝，可以与此前江淮转运、榷盐合读，观察战时怎样筹钱粮以及措施怎样进入市场。\n\n759年相州战事牵涉江淮与并汾的粮路。围军退败后，安庆绪被史思明所杀，唐军也经历换帅与洛阳撤守。杜甫《石壕吏》让读者从一个村落和一户人家的视角观察同一时期的征役与离散。\n\n肃宗末年，江淮从供运重地卷入地方战事，唐廷还多次调低乾元钱的折值。洛阳流通的顺天元宝留下了燕军筹财的实物线索。762年，玄宗、肃宗相继去世，代宗在宫廷争夺中继位，战争仍未结束。",
+          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。\n\n乱起之初，可以同时读洛阳、潼关与河北。安禄山军渡河攻下洛阳，唐军退到潼关重整。河北的常山与平原分头举兵，争夺穿越太行的井陉通道；清河地方仓库也卷入调粮和募兵。常山在756年陷落，颜真卿于758年写下《祭侄文稿》，留下家族如何记住这场战事的手迹。\n\n756年夏，潼关守军转为出关迎战，在灵宝败退，关门随后失守。玄宗和太子在马嵬分途，一方经蜀道去成都，一方借朔方的兵马和粮储在灵武立朝。秋间由蜡丸传递赦书、由成都使者奉送册宝，各地依据不同途径得知新朝的诏令。\n\n756年冬至次年春，彭原和凤翔逐步接入江淮供给，但唐军在陈涛斜、清渠两度未能进取长安。同一时期，永王军与朝廷在长江下游交兵，河北城池相继易手，困在长安的杜甫写下《春望》。\n\n757年唐军会回纥等部先后收复长安和洛阳，需要同时筹军粮与处理盟军报偿。同年睢阳久围，粮食与外援断绝，守城军民承受饥荒与暴力。两京重归唐廷时，安庆绪已转向邺郡重新聚众。\n\n两京收复后，朝廷处理曾任燕官者并停止在长安坊市追查库物。河北的史思明一度降唐，却仍掌范阳兵力。乾元初的免租庸和铸乾元重宝，可以与此前江淮转运、榷盐合读，观察战时怎样筹钱粮以及措施怎样进入市场。\n\n759年相州战事牵涉江淮与并汾的粮路。围军退败后，安庆绪被史思明所杀，唐军也经历换帅与洛阳撤守。杜甫《石壕吏》让读者从一个村落和一户人家的视角观察同一时期的征役与离散。\n\n肃宗末年，江淮从供运重地卷入地方战事，唐廷还多次调低乾元钱的折值。洛阳流通的顺天元宝留下了燕军筹财的实物线索。762年，玄宗、肃宗相继去世，代宗在宫廷争夺中继位，战争仍未结束。\n\n唐与回纥联军在762年再取洛阳，城中居民仍遭剽掠。次年燕军败亡，唐廷先后接受各军归附、任命节帅、重划河北州属。杜甫在西南写下想象的归途，流寓者回乡和各地恢复还需要时间。",
           "sources": [
             "v246_t217",
             "v247_changshan",
@@ -342174,7 +343669,9 @@
             "v252_t",
             "v252_shihao",
             "v253_t",
-            "v253_museum"
+            "v253_museum",
+            "v254_siku",
+            "v254_poem"
           ]
         }
       ],
@@ -342304,7 +343801,9 @@
         "v252_t",
         "v252_shihao",
         "v253_t",
-        "v253_museum"
+        "v253_museum",
+        "v254_siku",
+        "v254_poem"
       ]
     },
     {
@@ -349359,7 +350858,11 @@
         "t_luyu",
         "t_lifuguo",
         "t_shichaoyi",
-        "t_puguhuaien"
+        "t_puguhuaien",
+        "t_xuesong",
+        "t_tianchengsi",
+        "t_libaochen",
+        "t_lihuaixian"
       ],
       "events": [
         "v43t_rebellion_end",
@@ -349370,7 +350873,32 @@
         "v60t_c01",
         "v253_accession",
         "v253_par",
-        "v253_disarm"
+        "v253_disarm",
+        "v254_songzhou",
+        "v254_liu_back",
+        "v254_yuanchao",
+        "v254_alliance",
+        "v254_marshal",
+        "v254_escort",
+        "v254_hengshui",
+        "v254_looting",
+        "v254_bian",
+        "v254_clemency",
+        "v254_hebei_surrender",
+        "v254_henan_grain",
+        "v254_chengde",
+        "v254_mozhou",
+        "v254_epidemic",
+        "v254_liu_council",
+        "v254_tian_surrender",
+        "v254_dufu",
+        "v254_appointments",
+        "v254_ailing",
+        "v254_east",
+        "v254_districts",
+        "v254_yang",
+        "v254_weibo",
+        "v254_guangde"
       ],
       "sources": [
         "v43t_jts11",
@@ -349383,7 +350911,15 @@
         "v60_nopss_tax",
         "v60_dpm_yan",
         "v253_t",
-        "v253_fu"
+        "v253_fu",
+        "v254_siku",
+        "v254_next",
+        "v254_xue",
+        "v254_tian",
+        "v254_bao",
+        "v254_huai",
+        "v254_poem",
+        "v254_ling"
       ],
       "note": ""
     },

@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV254HebeiDecreeConnectsToChengdeGovernor() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("河北诸州管属")
+        let result = app.buttons["search_event_v254_districts"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["宝应二年五月（763）"].exists)
+        shot("v254-districts", app)
+
+        let decree = app.buttons["eventObject_v254_obj_hebei"]
+        reach(decree, in: app)
+        decree.tap()
+        XCTAssertTrue(app.staticTexts["从六处分管看763年的战后安排"].waitForExistence(timeout: 8))
+        shot("v254-decree", app)
+
+        let governor = app.buttons["explore_t_libaochen"]
+        reach(governor, in: app)
+        governor.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "李宝臣")
+        openArticle(in: app)
+        shot("v254-libaochen", app)
+    }
+
+    @MainActor func testV254PoemShowsAnImaginedJourneyAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("拟想中的归途")
+        let event = app.buttons["search_event_v254_dufu"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["763年春"].exists)
+
+        let poem = app.buttons["eventObject_v254_obj_dufu_return"]
+        reach(poem, in: app)
+        poem.tap()
+        XCTAssertTrue(app.staticTexts["从听见捷报到想象一家人的归途"].waitForExistence(timeout: 8))
+        XCTAssertFalse(app.images["artifactImage"].exists)
+        shot("v254-dufu", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let anthology = app.buttons["source_v254_poem"]
+        reach(anthology, in: app)
+        XCTAssertLessThan(anthology.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v254-dufu-sources", app)
+    }
+
     @MainActor func testV253PalaceTransitionConnectsZhangToReading() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
