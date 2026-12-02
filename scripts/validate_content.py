@@ -6244,3 +6244,30 @@ if d['version'] >= 247:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V247 PASS: Wei-Bo succession, military rewards and household relief, Huaixi chronology, four readings and four sources verified')
+
+if d['version'] >= 248:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v274_')]
+ assert len(additions) >= 30 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ stages = [records['v274_' + key] for key in ('shiqu_spring','shiqu_autumn','lingyun_spring','lingyun_autumn')]
+ assert [row['sortYear'] for row in stages] == [815, 815, 816, 816]
+ assert '获胜' in stages[0]['title'] and '失利' in stages[1]['title'] and '奏拔' in stages[3]['title']
+ assert '张弘靖' in records['v274_trial_first']['title'] and '李师道' in records['v274_luoyang_inquiry']['title']
+ assert records['v274_bai_exile']['sortYear'] < records['v274_pipa']['sortYear']
+ assert '史书' in items['v274_obj_heyin']['body'] and '主要见于诗人所写的序与诗' in items['v274_obj_pipa']['body']
+ assert '连州' in records['v274_liu_prefecture']['title']
+ for pid in ('t_wuyuanheng','t_liguangyan','t_wuchongyin','t_lvyuanying'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v274_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('heyin','petition','pipa','inquest','plant'):
+  item = items['v274_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V248 PASS: distinct campaign reports and inquests, Jiangzhou chronology, four long readings and five documents verified')

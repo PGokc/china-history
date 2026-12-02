@@ -6607,6 +6607,123 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV274HuaixiGrainRouteFromTransferDepot() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("河阴转运院遇袭")
+        let result = app.buttons["search_event_v274_heyin"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v274-heyin-event", app)
+        let reading = app.buttons["eventObject_v274_obj_heyin"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["河阴转运院与江淮粮运"].waitForExistence(timeout: 8))
+        let storage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "河阴院存什么")).firstMatch
+        reach(storage, in: app)
+        shot("v274-heyin-reading", app)
+    }
+
+    @MainActor func testV274LuoyangInvestigationLinksToLuYuanyingReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("查得李师道相关线索")
+        let result = app.buttons["search_event_v274_luoyang_inquiry"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v274-luoyang-event", app)
+        let inquest = app.buttons["eventObject_v274_obj_inquest"]
+        reach(inquest, in: app)
+        XCTAssertTrue(inquest.exists)
+        let official = app.buttons["explore_t_lvyuanying"]
+        app.swipeUp()
+        reach(official, in: app)
+        XCTAssertLessThan(official.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "吕元膺")
+        shot("v274-lu-yuanying", app)
+        openArticle(in: app)
+        reach(app.staticTexts["地方办案与朝中封驳"], in: app)
+        shot("v274-lu-yuanying-reading", app)
+    }
+
+    @MainActor func testV274PipaReadingDistinguishesPrefaceAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("在江州作")
+        let result = app.buttons["search_event_v274_pipa"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和十一年秋（816）"].exists)
+        let reading = app.buttons["eventObject_v274_obj_pipa"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["白居易《琵琶行》并序"].waitForExistence(timeout: 8))
+        let opening = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "先读序里的两年")).firstMatch
+        reach(opening, in: app)
+        shot("v274-pipa-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let original = app.buttons["source_v274_pipa"]
+        reach(original, in: app)
+        XCTAssertLessThan(original.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v274-pipa-sources", app)
+    }
+
+    @MainActor func testV274LiuAppointmentsLinkToLiteraryContext() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("先授播州又改连州")
+        let result = app.buttons["search_event_v274_liu_prefecture"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v274-liu-appointments", app)
+        let reading = app.buttons["eventObject_v274_obj_plant"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["柳宗元《种树郭橐驼传》"].waitForExistence(timeout: 8))
+
+        let note = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "不等同于创作年月")).firstMatch
+        reach(note, in: app)
+        XCTAssertLessThan(note.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v274-liu-literary-context", app)
+    }
+
     @MainActor func testV273WeiBoRewardsAndHouseholdRelief() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
