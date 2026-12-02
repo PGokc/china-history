@@ -5443,7 +5443,7 @@ if d['version']>=206:
  assert len({transition['v232_'+key]['category'] for key in expected})==5
  assert transition['v43t_wuzhou']['sortYear']==690
  assert transition['v232_hall_start']['objects']==transition['v232_mingtang']['objects']==['v232_obj_mingtang']
- assert transition['v232_characters']['objects']==['v232_obj_dunhuang_xiaochao']
+ assert 'v232_obj_dunhuang_xiaochao' in transition['v232_characters']['objects']
  assert transition['v232_clouds']['objects']==['v232_obj_dayun_commentary']
  assert 't_lichong_langye' in transition['v232_bozhou']['people'] and 'ns_li_chong' not in transition['v232_bozhou']['people']
  t_contexts={row['person']:row for row in d['reignContexts']}
@@ -5455,3 +5455,22 @@ if d['version']>=206:
  family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
  assert {('t_lichong_langye','t_lizhen_yue','father'),('t_lizhen_yue','t_taizong','father')}<=family
  print('V206 PASS: petition channels, princely revolt, Mingtang evidence and the Zhou transition have distinct records')
+
+if d['version']>=207:
+ early_zhou={row['id']:row for row in d['events']}
+ expected={'exam':690,'zhou_xing':691,'households':691,'di_office':691,'di_case':692,
+           'li_office':692,'rui_case':693,'copper':694,'li_demoted':694,'fire':695,
+           'tianshu':695,'defeat':696,'rebuild':696}
+ assert all(early_zhou['v233_'+key]['sortYear']==year for key,year in expected.items())
+ four=early_zhou['v43t_four_garrisons']
+ assert four['sortYear']==692 and four['objects']==['v233_obj_yutian_record']
+ assert all(place in four['body'] for place in ('龟兹','于阗','疏勒','碎叶')) and '焉耆' not in four['body']
+ assert '彭泽令' in early_zhou['v233_di_case']['body']
+ assert {'v232_obj_dunhuang_xiaochao','v233_obj_laolong_inscriptions'}<=set(early_zhou['v232_characters']['objects'])
+ assert early_zhou['v233_fire']['objects']==early_zhou['v233_rebuild']['objects']==['v232_obj_mingtang']
+ context=next(row for row in d['reignContexts'] if row['person']=='t_wuzetian')
+ figures={'t_wangxiaojie','t_laijunchen','t_lizhaode'}
+ assert figures<=set(context['people']) and not figures&emperors
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert {'v233_di_case','v43t_four_garrisons','v233_copper','v233_rebuild'}<=set(context['events'])
+ print('V207 PASS: appointments, reviews, garrison records and Luoyang building stages are distinct')

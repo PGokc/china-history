@@ -66,13 +66,16 @@ struct DetailScreen: View {
             SourcesView(store: store, ids: t.sources)
         }
     }
+    @ViewBuilder
     func linkedPeople(_ ids: [String], roles: [String: String]? = nil) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            sectionTitle("从人物继续探索")
-            ForEach(ids, id: \.self) { id in
-                NavigationLink(value: store.person(id).kind == "皇帝" ? DetailRoute.family(id) : DetailRoute.person(id)) {
-                    HStack { Text(store.person(id).name); Spacer(); Text(roles?[id] ?? (store.person(id).kind == "皇帝" ? "家族" : "人物")).font(.caption).foregroundStyle(Theme.muted) }.frame(minHeight: 52).contentShape(Rectangle())
-                }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("explore_\(id)")
+        if !ids.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                sectionTitle("从人物继续探索")
+                ForEach(ids, id: \.self) { id in
+                    NavigationLink(value: store.person(id).kind == "皇帝" ? DetailRoute.family(id) : DetailRoute.person(id)) {
+                        HStack { Text(store.person(id).name); Spacer(); Text(roles?[id] ?? (store.person(id).kind == "皇帝" ? "家族" : "人物")).font(.caption).foregroundStyle(Theme.muted) }.frame(minHeight: 52).contentShape(Rectangle())
+                    }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("explore_\(id)")
+                }
             }
         }
     }

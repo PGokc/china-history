@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV233DiCaseLinksContemporaryBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("狄仁杰等被控谋反")
+        let result = app.buttons["search_event_v233_di_case"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["狄仁杰等被控谋反，复核后免死"].firstMatch.waitForExistence(timeout: 5))
+        shot("v233-di-case", app)
+        let official = app.buttons["explore_t_laijunchen"]
+        reach(official, in: app)
+        official.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["狄仁杰等案牵涉多人"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "重新查问后"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v233-lai-biography", app)
+    }
+
+    @MainActor func testV233FourGarrisonsLinkYutianManuscript() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("复取安西四镇")
+        let result = app.buttons["search_event_v43t_four_garrisons"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let manuscript = app.buttons["eventObject_v233_obj_yutian_record"]
+        reach(manuscript, in: app)
+        manuscript.tap()
+        XCTAssertTrue(app.staticTexts["于阗汉文文书《事目历》"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["从人物继续探索"].exists)
+        shot("v233-yutian-manuscript", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let catalog = app.buttons["source_v233_record"]
+        reach(catalog, in: app)
+        let frontier = app.buttons["source_v233_western"]
+        reach(frontier, in: app)
+        XCTAssertLessThan(frontier.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v233-yutian-sources", app)
+    }
+
     @MainActor func testV232BozhouLinksTangPrinceWithSameName() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
