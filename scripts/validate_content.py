@@ -4996,3 +4996,23 @@ if d['version'] >= 184:
   assert set(required_events)<={eid for section in sections for eid in section['events']}
   assert all(set(section['sources'])<=sources.keys() for section in sections)
  print('V184 PASS: Northern Wei readings connect regency, garrison crisis, resettlement, Yongning Temple and two centers of power')
+
+if d['version'] >= 185:
+ wei_division_events={event['id']:event for event in d['events'] if event['id'].startswith('v211_')}
+ assert len(wei_division_events)==16
+ assert {event['category'] for event in wei_division_events.values()}=={'政治','军事','文化','经济','社会'}
+ assert wei_division_events['v211_west']['sortYear']==wei_division_events['v211_ye']['sortYear']==534
+ assert wei_division_events['v211_wen']['sortYear']==535
+ wei_division_paths={
+  'ns_wei_xiaowu': ('v211_enthrone','v211_west','v211_storage','v211_wen'),
+  'ns_ewei_xiaojing': ('v211_ye','v211_relocation','v211_timber','v211_ritual','v211_famine'),
+  'ns_wwei_wen': ('v211_wen','v211_storage','v211_newrules','v53ns_m09'),
+  'ns_gao_huan': ('v211_hebei','v211_hanling','v211_jinyang','v211_ye'),
+  'ns_yuwen_tai': ('v211_pingliang','v211_grain','v211_wen','v211_newrules','v53ns_m09'),
+ }
+ for pid, path_events in wei_division_paths.items():
+  sections=articles[pid]['sections']
+  assert len(sections)>=6 and all('_v211_' in section['id'] for section in sections)
+  assert set(path_events)<={eid for section in sections for eid in section['events']},pid
+  assert all(section['sources'] and section['people'] and section['events'] for section in sections),pid
+ print('V185 PASS: the two Wei courts connect the military commands to migration, provisioning and new capitals')

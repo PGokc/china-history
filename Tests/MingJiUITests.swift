@@ -6607,6 +6607,34 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV211EasternWeiRelocationShowsBothCommunities() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("元善见")
+        let emperor = app.buttons["search_person_ns_ewei_xiaojing"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["谁要为迁邺让出居处"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "部分邺城旧居民又被迁往西面"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v211-ye-relocation-reading", app)
+        openChapterSources("ns_ewei_xiaojing_v211_3", in: app)
+        let source = app.buttons["source_v211_ws12"]
+        XCTAssertTrue(source.waitForExistence(timeout: 5))
+        shot("v211-ye-relocation-source", app)
+    }
+
     @MainActor func testV210NorthernWeiReadingLinksLevyToSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
