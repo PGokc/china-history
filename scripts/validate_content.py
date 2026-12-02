@@ -5128,3 +5128,22 @@ if d['version']>=191:
  site=next(obj for obj in d['objects'] if obj['id']=='v217_obj_liyang')
  assert set(site['dynasties'])=={'sui','tang'} and 'v217_arch' in site['sources']
  print('V191 PASS: the three campaigns, relief and Liyang granary connect distinct years and forms of evidence')
+
+if d['version']>=192:
+ terminal_events={event['id']:event for event in d['events']}
+ stages=['v50s_changan_court','v50s_jiangdu_coup','v218_hao_install','v218_tang','v50s_parallel_courts','v218_hao_end','v218_zheng']
+ assert [terminal_events[eid]['sortYear'] for eid in stages]==[617,618,618,618,618,618,619]
+ assert '先逊位' in articles['sui_yanghao']['sections'][-1]['text']
+ assert '此前已逊位' in terminal_events['v50s_parallel_courts']['peopleRoles']['sui_gongdi_you']
+ claims={context['person']:set(context['events']) for context in d['reignContexts']}
+ assert claims['sui_gongdi_you']=={'v50s_changan_court','v218_tang'}
+ assert {'v218_hao_install','v218_hao_end'}<=claims['sui_yanghao'] and 'v218_tang' not in claims['sui_yanghao']
+ assert {'v50s_parallel_courts','v218_zheng'}<=claims['sui_gongdi_tong'] and 'v218_hao_end' not in claims['sui_gongdi_tong']
+ assert next(s for s in d['sequence'] if s['person']=='sui_yanghao')['eraLabel']=='另立年号未见确载'
+ for pid,num in [('sui_gongdi_you',7),('sui_yanghao',7),('sui_gongdi_tong',7),('sui_xiaohou',5)]:
+  chapters=articles[pid]['sections']
+  assert len(chapters)==num and all(s['events'] and s['sources'] and s['people'] for s in chapters),pid
+ assert terminal_events['v218_luokou']['sortYear']==617
+ site=next(o for o in d['objects'] if o['id']=='v218_obj_luokou')
+ assert {'v218_store','v218_survey'}<=set(site['sources']) and 'sui_limi' in site['people']
+ print('V192 PASS: Yining, Huangtai and Yang Hao have distinct court events, source links and succession boundaries')

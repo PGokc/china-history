@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV218HuangtaiChapterFollowsTangFounding() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        app.tabBars.buttons["帝序"].tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "唐朝建立之后，杨侗在东都即位"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v218-sui-succession-introduction", app)
+        app.tabBars.buttons["朝代"].tap()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杨侗")
+        let emperor = app.buttons["search_person_sui_gongdi_tong"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["皇泰朝廷成立时，唐已在大兴建立"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李渊先在大兴即位"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v218-sui-huangtai-succession", app)
+        openChapterSources("sui_gongdi_tong_v218_3", in: app)
+        XCTAssertTrue(app.buttons["source_v218_t185"].waitForExistence(timeout: 5))
+        shot("v218-sui-huangtai-source", app)
+    }
+
+    @MainActor func testV218LuokouGranarySearchAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("洛口仓")
+        let granary = app.buttons["search_object_v218_obj_luokou"]
+        XCTAssertTrue(granary.waitForExistence(timeout: 5))
+        granary.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "617年翟让、李密"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v218-sui-luokou-granary", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let document = app.buttons["source_v218_store"]
+        XCTAssertTrue(document.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(document.isHittable)
+        XCTAssertLessThan(document.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v218-sui-luokou-source", app)
+    }
+
     @MainActor func testV217YangGuangSecondCampaignChapter() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
