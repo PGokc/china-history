@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV252BattleOfYeConnectsToAnQingxu() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("相州战事失利")
+        let battle = app.buttons["search_event_v43t_anye"]
+        XCTAssertTrue(battle.waitForExistence(timeout: 10))
+        battle.tap()
+        XCTAssertTrue(app.staticTexts["乾元二年三月（759）"].exists)
+        shot("v252-ye", app)
+
+        let ruler = app.buttons["explore_t_anqingxu"]
+        reach(ruler, in: app)
+        ruler.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "安庆绪")
+        openArticle(in: app)
+        shot("v252-anqingxu", app)
+    }
+
+    @MainActor func testV252PoemConnectsWartimeHouseholdsToSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("夜间征役")
+        let event = app.buttons["search_event_v252_shihao"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["乾元二年春（759）"].exists)
+
+        let poem = app.buttons["eventObject_v252_obj_shihao"]
+        reach(poem, in: app)
+        poem.tap()
+        XCTAssertTrue(app.staticTexts["从一户人家的夜晚读相州败后的征役"].waitForExistence(timeout: 8))
+        XCTAssertFalse(app.images["artifactImage"].exists)
+        shot("v252-poem", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let anthology = app.buttons["source_v252_shihao"]
+        reach(anthology, in: app)
+        XCTAssertLessThan(anthology.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v252-poem-sources", app)
+    }
+
     @MainActor func testV251MintingConnectsCoinPhotoAndDiwuQi() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

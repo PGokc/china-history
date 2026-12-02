@@ -31,6 +31,10 @@ repeated={'qizhen','t_zhongzong','t_ruizong','y_tugh_temur'} if d['version']>=25
 assert all(counts[p]==2 for p in repeated) and all(v==1 for k,v in counts.items() if k not in repeated)
 assert [s['years'] for s in d['sequence'] if s['person']=='qizhen']==['1435—1449','1457—1464']
 object_ids={obj['id'] for obj in d['objects']}
+for obj in d['objects']:
+ if (image:=obj.get('image')) is not None:
+  assert image.strip(), (obj['id'], 'empty image resource name')
+  Image.open(image_path(image)).verify()
 for event in d['events']:
  linked_objects=event.get('objects',[])
  assert set(linked_objects)<=object_ids and len(set(linked_objects))==len(linked_objects),(event['id'],'linked objects')
@@ -5765,3 +5769,22 @@ if d['version']>=225:
  assert 'CC BY 4.0' in qianyuan['note']
  Image.open(image_path(qianyuan['image'])).verify()
  print('V225 PASS: two-stage tribunal, postwar households, Fanyang relapse and linked coin evidence verified')
+
+if d['version']>=226:
+ records={row['id']:row for row in d['events']}
+ assert records['v252_command']['year'].startswith('乾元元年九月')
+ assert records['v252_lisiye']['year'].startswith('乾元二年正月')
+ assert records['v43t_anye']['year'].startswith('乾元二年三月')
+ assert records['v252_exodus']['year'].startswith('乾元二年九月')
+ assert records['v252_flight']['year']!=records['v252_exodus']['year']
+ assert records['v252_flood']['category']=='社会' and records['v252_supplies']['category']=='经济'
+ assert records['v252_coin']['objects']==records['v252_devalue']['objects']==['v251_obj_qianyuan']
+ assert {'t_anqingxu','t_shisiming','t_yuchaoen'}<=set(records['v43t_anye']['people'])
+ assert ('t_anqingxu','t_anlushan','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert people['t_anqingxu']['parent']=='t_anlushan'
+ assert all(len(articles[pid]['sections'])>=5 and sum(len(sec['text']) for sec in articles[pid]['sections'])>=500
+            for pid in ('t_anqingxu','t_lisiye','t_yuchaoen'))
+ poem=next(row for row in d['objects'] if row['id']=='v252_obj_shihao')
+ assert '暮投石壕村' in poem['body'] and 'v252_shihao' in poem['sources']
+ assert records['v252_shihao']['objects']==[poem['id']]
+ print('V226 PASS: siege dates, distinct Luoyang movements, household testimony, new currency and linked biographies verified')
