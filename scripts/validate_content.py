@@ -6405,3 +6405,31 @@ if d['version'] >= 253:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V253 PASS: separate accession and investiture, two dowagers, distinct office disputes and five readings verified')
+
+if d['version'] >= 254:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ additions = [row for row in records.values() if row['id'].startswith('v280_')]
+ assert len(additions) >= 34 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(contexts['t_jingzong']['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ succession = ('jing_dies','jiang_enters','wen_ascends','three_palaces','wei_promoted')
+ assert {'v280_' + key for key in succession} <= set(contexts['t_wenzong']['events'])
+ assert all(records['v280_' + key]['year'] == '宝历二年十二月（826—827）' for key in succession)
+ assert '十九里' in items['v280_obj_canal']['body'] and '何时通水，还须另查' in items['v280_obj_canal']['body']
+ poems = items['v280_obj_poems']
+ assert {'v280_toast','v280_answer'} <= set(poems['sources'])
+ assert '不能仅凭一题认定' in poems['body']
+ assert records['v280_liu_interim']['sortYear'] < records['v280_liu_granted']['sortYear']
+ assert '赐名载义' in records['v280_zai_granted']['body']
+ for pid in ('t_weichuhou','t_liucongjian','t_lizaiyi','t_zhangzhongfang','t_cuifa_hu'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v280_')]
+  assert len(sections) == 5 and pid in contexts['t_jingzong']['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('advice','east','canal','poems','handoff','justice'):
+  item = items['v280_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V254 PASS: Baoli petitions, Yangzhou canal and poems, military appointments and Wenzong investiture verified')
