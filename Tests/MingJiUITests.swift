@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV250SuiyangFallConnectsLaterAfterwordToXuYuan() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("睢阳失陷")
+        let event = app.buttons["search_event_v250_fall"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["至德二载十月9日（757）"].exists)
+        shot("v250-suiyang", app)
+
+        let afterword = app.buttons["eventObject_v250_obj_suiyang"]
+        reach(afterword, in: app)
+        afterword.tap()
+        XCTAssertTrue(app.staticTexts["韩愈于807年追记睢阳，并为许远作辨"].waitForExistence(timeout: 5))
+        shot("v250-afterword", app)
+        let commander = app.buttons["explore_t_xuyuan"]
+        reach(commander, in: app)
+        commander.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "许远")
+        openArticle(in: app)
+        shot("v250-xuyuan", app)
+    }
+
+    @MainActor func testV250BeizhengDisplaysLeapMonthAndEditionSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("凤翔北行探家")
+        let event = app.buttons["search_event_v250_journey"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["至德二载闰八月（757）"].exists)
+        let poem = app.buttons["eventObject_v250_obj_beizheng"]
+        reach(poem, in: app)
+        poem.tap()
+        let verse = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "闰八月初吉")).firstMatch
+        XCTAssertTrue(verse.waitForExistence(timeout: 5))
+        shot("v250-beizheng", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let edition = app.buttons["source_v250_bei_edition"]
+        reach(edition, in: app)
+        XCTAssertLessThan(edition.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v250-beizheng-sources", app)
+    }
+
     @MainActor func testV249SearchKeepsCrossYearLunarOrder() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

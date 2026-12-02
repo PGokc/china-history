@@ -5735,3 +5735,16 @@ if d['version']>=223:
  assert ('t_li_lin_yongwang','t_xuanzong','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
  assert all(len(articles[pid]['sections'])>=5 for pid in ('t_fangguan','t_li_lin_yongwang','t_dufu'))
  print('V223 PASS: lunar-year boundary, two failed advances, prince lineage and Spring View reading path verified')
+
+if d['version']>=224:
+ records={row['id']:row for row in d['events']}
+ assert records['v250_changan']['year'].startswith('至德二载九月')
+ assert records['v250_fall']['year'].startswith('至德二载十月')
+ assert records['v250_luoyang']['year'].startswith('至德二载十月')
+ assert records['v250_request']['year']!=records['v250_return']['year']
+ assert {'t_zhangxun','t_xuyuan','t_nanjiyun'}<=set(records['v250_fall']['people'])
+ assert records['v250_hunger']['category']=='社会' and records['v250_ration']['category']=='经济'
+ assert records['v250_request']['objects']==records['v250_fall']['objects']==['v250_obj_suiyang']
+ assert records['v250_journey']['objects']==['v250_obj_beizheng'] and '闰八月' in records['v250_journey']['year']
+ assert all(len(articles[pid]['sections'])>=5 for pid in ('t_zhangxun','t_xuyuan','t_nanjiyun'))
+ print('V224 PASS: two capitals, civilian siege costs, split relief effort, postwar testimony, and leap-month poem links verified')
