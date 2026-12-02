@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV244TaiheChronologyLinksArchaeologyAndRuler() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("迁居太和城")
+        let result = app.buttons["search_event_v244_taihe"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "另有741年说"
+        )).firstMatch.exists)
+        shot("v244-taihe-move", app)
+
+        let artifact = app.buttons["eventObject_v244_obj_taihe"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["南诏太和城遗址"].firstMatch.waitForExistence(timeout: 5))
+        shot("v244-taihe-site", app)
+        let ruler = app.buttons["explore_t_piluoge"]
+        reach(ruler, in: app)
+        ruler.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "皮逻阁")
+        shot("v244-piluoge", app)
+    }
+
+    @MainActor func testV244CensusLinksNanpingFragmentsAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("全国户、口和乡县")
+        let result = app.buttons["search_event_v244_census"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["天宝元年（742）"].exists)
+        shot("v244-census", app)
+        let artifact = app.buttons["eventObject_v244_obj_nanping"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["开元二十九年西州天山县南平乡籍"].firstMatch.waitForExistence(timeout: 5))
+        shot("v244-nanping", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let primaryStudy = app.buttons["source_v244_register"]
+        reach(primaryStudy, in: app)
+        XCTAssertLessThan(primaryStudy.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v244-nanping-sources", app)
+    }
+
     @MainActor func testV243ThreePrincesCaseLinksLiYingReading() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

@@ -1,5 +1,5 @@
 {
-  "version": 217,
+  "version": 218,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3591,7 +3591,11 @@
         "v243_linfu",
         "v43t_jts99",
         "v243_sons",
-        "v242_transport"
+        "v242_transport",
+        "v244_t215",
+        "v244_register",
+        "v244_wei",
+        "v244_nanzhao"
       ],
       "dynasty": "tang",
       "image": "portrait_t_xuanzong_npm"
@@ -3957,7 +3961,9 @@
       "note": "生平据正史相关列传，官职与政治评价分开理解。",
       "parent": null,
       "sources": [
-        "v43t_jts200a"
+        "v43t_jts200a",
+        "v242_t214",
+        "v244_t215"
       ],
       "dynasty": "tang"
     },
@@ -26156,7 +26162,8 @@
         "v241_xiao",
         "v241_t213",
         "v241_survey",
-        "v241_canal"
+        "v241_canal",
+        "v242_t214"
       ]
     },
     {
@@ -26257,7 +26264,8 @@
         "v241_hex",
         "v242_t214",
         "v243_linfu",
-        "v242_transport"
+        "v242_transport",
+        "v244_t215"
       ]
     },
     {
@@ -26357,6 +26365,80 @@
         "v242_t214",
         "v43t_jts10",
         "v243_linfu"
+      ]
+    },
+    {
+      "id": "t_piluoge",
+      "name": "皮逻阁",
+      "call": "南诏蒙舍一支的君长，唐册云南王",
+      "summary": "由蒙舍扩张到洱海周围，获唐廷册封并逐步兼并其余诸诏，后迁太和城。其子阁罗凤继位。",
+      "note": "归义为唐廷所赐名。迁城有739年与741年两种系年。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "开元末至天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v244_nanzhao",
+        "v244_yunnan",
+        "v242_t214",
+        "v244_archaeology"
+      ]
+    },
+    {
+      "id": "t_weijian",
+      "name": "韦坚",
+      "call": "主持连通长安城东与旧漕渠的转运官",
+      "summary": "由长安令任陕郡太守兼转运使，在长安城东引水修渠、建广运潭。潭成后玄宗临楼观船，史书同时记役夫与劳费。",
+      "note": "为肃宗在太子时期的韦妃之兄。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "开元末至天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v244_wei",
+        "v244_t215",
+        "v242_transport"
+      ]
+    },
+    {
+      "id": "t_wangzhongsi",
+      "name": "王忠嗣",
+      "call": "历任河东、朔方等镇的边将",
+      "summary": "早年入宫抚养，长成后历边军差遣。参与738年陇右战事，又由河东赴朔方，742年应对后突厥政局。",
+      "note": "王忠嗣传保存军器登记办法，也有史家对其军略的评价。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "开元末至天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v244_wang",
+        "v242_t214",
+        "v244_t215"
+      ]
+    },
+    {
+      "id": "t_gaijiayun",
+      "name": "盖嘉运",
+      "call": "曾掌碛西、河西与陇右军务",
+      "summary": "先在西域应对突骑施内争，主持碎叶、怛罗斯两路出兵；后奉命经营河西陇右，石堡城失守时不能抵御。",
+      "note": "碎叶与怛罗斯在739年两路行动中分别有记载，与751年唐军在怛罗斯的战事相隔十二年。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "开元末至天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v242_t214",
+        "v244_t215",
+        "v241_ministers",
+        "v235_beiting"
       ]
     }
   ],
@@ -38354,6 +38436,54 @@
       "title": "中国国家图书馆｜唐代官方典籍的庋藏和域外流传",
       "url": "https://www.nlc.cn/pcab/zy/pxjz/20260727_2654037.shtml",
       "note": "对读吉备真备携归书目与唐代官藏的关系。"
+    },
+    {
+      "id": "v244_t215",
+      "title": "《资治通鉴》卷二百一十五",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷215",
+      "note": "载天宝初的官制名目、户口统计、转运工程和边镇交涉。"
+    },
+    {
+      "id": "v244_nanzhao",
+      "title": "《旧唐书》卷一百九十七·南诏传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷197#南詔蠻",
+      "note": "记皮逻阁获封、并五诏、迁大和城与阁罗凤继位。"
+    },
+    {
+      "id": "v244_yunnan",
+      "title": "云南省民族宗教事务委员会｜皮逻阁",
+      "url": "https://mzzj.yn.gov.cn/html/2002/yunnanlishiminzurenwu_0101/8179.html",
+      "note": "介绍皮逻阁在位经过，迁城采用开元二十九年说。"
+    },
+    {
+      "id": "v244_archaeology",
+      "title": "中国社会科学院｜太和城遗址考古交流",
+      "url": "https://www.cass.cn/keyandongtai/xueshuhuiyi/202303/t20230324_5615547.shtml",
+      "note": "报道云南省文物考古研究所关于太和城建筑基址和都城布局的研究。"
+    },
+    {
+      "id": "v244_register",
+      "title": "北京大学中国古代史研究中心｜荣新江《中国散藏吐鲁番文献知见录》",
+      "url": "https://zggds.pku.edu.cn/xrlwyzj/28zggdsyjzx57378.htm",
+      "note": "据正反面、纸缝和旧图版缀合南平乡籍，记录各残片所藏。"
+    },
+    {
+      "id": "v244_wei",
+      "title": "《旧唐书》卷一百〇五·韦坚传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷105#韋堅",
+      "note": "载韦坚履历、穿渠方案和广运潭入京船货。"
+    },
+    {
+      "id": "v244_wang",
+      "title": "《旧唐书》卷一百〇三·王忠嗣传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷103#王忠嗣",
+      "note": "记王忠嗣的早年、河东朔方任命、塞外战事和军政。"
+    },
+    {
+      "id": "v244_relief",
+      "title": "《唐会要》卷三十五·褒崇先圣",
+      "url": "https://www.shidianguji.com/book/NA02312/chapter/1m5qbrchnitcr",
+      "note": "存开元二十七年追谥孔子诏及国子监册礼。"
     }
   ],
   "relations": [
@@ -121618,15 +121748,20 @@
       "body": "开元后期，蒙舍诏在洱海周围势力增强。唐廷同意皮逻阁所请，赐名归义，册为云南王。",
       "impact": "册封与六诏逐步归并有各自的政治过程，地方行动也受到吐蕃和唐剑南边镇的影响。",
       "people": [
-        "t_xuanzong"
+        "t_xuanzong",
+        "t_piluoge"
       ],
       "peopleRoles": {
-        "t_xuanzong": "册皮逻阁为云南王"
+        "t_xuanzong": "册皮逻阁为云南王",
+        "t_piluoge": "受册为云南王"
       },
       "sources": [
-        "v242_t214"
+        "v242_t214",
+        "v244_nanzhao"
       ],
-      "objects": []
+      "objects": [
+        "v244_obj_taihe"
+      ]
     },
     {
       "id": "v243_waterway",
@@ -121676,6 +121811,690 @@
       "objects": [
         "v243_obj_liudian"
       ]
+    },
+    {
+      "id": "v244_salt_spring",
+      "title": "杜希望在盐泉一带迎战，王忠嗣率部参战",
+      "year": "开元二十六年秋（738）",
+      "sortYear": 738,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "杜希望占取河桥并筑盐泉城，吐蕃发兵来争，王忠嗣率本部先战，杜希望继而推进。唐廷后置镇西军于盐泉。",
+      "impact": "这次行动是王忠嗣早期边镇履历的一部分，与他后来在河东、朔方任节帅是不同阶段。",
+      "people": [
+        "t_xuanzong",
+        "t_wangzhongsi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时设镇西军",
+        "t_wangzhongsi": "参与盐泉一带作战"
+      },
+      "sources": [
+        "v242_t214",
+        "v244_wang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_jail",
+      "title": "幽州隐报战败案发，张守珪被贬",
+      "year": "开元二十七年六月（739）",
+      "sortYear": 739,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "平卢将领在奚地作战先胜后败，张守珪以克获上报。唐廷遣牛仙童调查，张守珪贿赂调查官，事情再被揭发后贬括州刺史，萧嵩也因另有行贿事被贬。",
+      "impact": "出军命令、战报、调查与再揭发各有参与者。要分别看谁在指挥、谁上报结果和谁负责调查。",
+      "people": [
+        "t_xuanzong",
+        "t_zhangshougui"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时派员核查并处分",
+        "t_zhangshougui": "隐报战败并受处分"
+      },
+      "sources": [
+        "v242_t214",
+        "v244_wang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_suyab",
+      "title": "盖嘉运攻碎叶，两路兵擒突骑施可汗",
+      "year": "开元二十七年八月（739）",
+      "sortYear": 739,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "突骑施首领苏禄死后诸部相争。盖嘉运进攻碎叶，擒吐火仙；夫蒙灵察与拔汗那王另路攻入怛罗斯，擒黑姓可汗尔微。",
+      "impact": "739年的怛罗斯是与碎叶配合的一路，和751年高仙芝与大食交战有不同的起因及对手。",
+      "people": [
+        "t_xuanzong",
+        "t_gaijiayun"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时唐军在碛西出兵",
+        "t_gaijiayun": "主持两路作战"
+      },
+      "sources": [
+        "v242_t214"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_confucius",
+      "title": "唐廷追谥孔子为文宣王，改学校祭礼",
+      "year": "开元二十七年八月（739）",
+      "sortYear": 739,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "玄宗下诏追谥孔子为文宣王，调整释奠时孔子的位置、服饰和所用钟磬等级，并对孔门弟子追加爵号。",
+      "impact": "这道诏关乎学校祭礼。不同地方执行到什么程度，需要查各地学校或庙宇记录。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下诏追谥并调整祭礼"
+      },
+      "sources": [
+        "v242_t214",
+        "v244_relief"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_affiliates",
+      "title": "原隶突骑施的一些部落请徙安西管内",
+      "year": "开元二十七年九月（739）",
+      "sortYear": 739,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《通鉴》记处木昆、鼠尼施、弓月等此前隶突骑施的部众前来归附，请迁到安西辖内。",
+      "impact": "归附和申请迁居都有记载。记下请徙不等于全部族人同时迁至同一地点。",
+      "people": [
+        "t_xuanzong",
+        "t_gaijiayun"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时接到归附与迁居请求",
+        "t_gaijiayun": "此前在碛西领军"
+      },
+      "sources": [
+        "v242_t214"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_taihe",
+      "title": "皮逻阁迁居太和城",
+      "year": "开元二十七年至二十九年（739—741）",
+      "sortYear": 739,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "皮逻阁得到唐册封并兼并其他诸诏后，将治所移向洱海西侧太和城。今大理太和城遗址经调查发现成片建筑基址。",
+      "impact": "《旧唐书》系于739年，另有741年说。册封、移居、扩建城址是不同的历史过程。",
+      "people": [
+        "t_xuanzong",
+        "t_piluoge"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时南诏移治",
+        "t_piluoge": "迁治太和城"
+      },
+      "sources": [
+        "v244_nanzhao",
+        "v244_yunnan",
+        "v244_archaeology"
+      ],
+      "objects": [
+        "v244_obj_taihe"
+      ]
+    },
+    {
+      "id": "v244_zhang_death",
+      "title": "张九龄在任荆州长史期间去世",
+      "year": "开元二十八年二月（740）",
+      "sortYear": 740,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "张九龄外贬荆州后仍任长史，开元二十八年去世。《通鉴》在这一年记卒，列传保存他此前在朝的任免与建言。",
+      "impact": "罢相、离京和去世有独立时间。玄宗后来称许其风度的史传叙事，不能改写生前的处分。",
+      "people": [
+        "t_xuanzong",
+        "t_zhangjiuling"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "其在位期间张九龄去世",
+        "t_zhangjiuling": "外任荆州后去世"
+      },
+      "sources": [
+        "v242_t214",
+        "v43t_jts99"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_anrong",
+      "title": "唐军取安戎城，吐蕃再来围攻",
+      "year": "开元二十八年三月至冬（740）",
+      "sortYear": 740,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "章仇兼琼经城内人员接应，取安戎城，遣许远守。吐蕃随后围城，又进攻安戎城和维州，唐廷发兵援救，改称平戎城。",
+      "impact": "这是738年唐军逼近安戎城受挫后的新一轮。夺城、增援和改名分别有记载。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时唐军取城并发援兵"
+      },
+      "sources": [
+        "v242_t214",
+        "v242_tibet"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_gai_court",
+      "title": "盖嘉运入献捷，后转任河西陇右",
+      "year": "开元二十八年三月至六月（740）",
+      "sortYear": 740,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "盖嘉运入朝献西域战捷。玄宗赦免被俘的吐火仙并授官，同意册立阿史那昕。其后又命盖嘉运领河西、陇右。",
+      "impact": "西域册立与转调对吐蕃方向任事有不同背景。盖嘉运迟迟未出发，裴耀卿还就此进言。",
+      "people": [
+        "t_xuanzong",
+        "t_gaijiayun",
+        "t_peiyaoqing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "赦吐火仙、册立并调任节帅",
+        "t_gaijiayun": "献捷后转任河西陇右",
+        "t_peiyaoqing": "请催盖嘉运赴任"
+      },
+      "sources": [
+        "v242_t214",
+        "v241_ministers"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_mohe",
+      "title": "莫贺达干反对册立阿史那昕，唐廷再行招谕",
+      "year": "开元二十八年冬（740）",
+      "sortYear": 740,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "莫贺达干以自己先杀苏禄、册立却未及己为由率部反叛，唐廷又授他可汗名号，遣盖嘉运招谕，十二月记其来降。",
+      "impact": "两次册立与后来实际拥兵的力量并不一致。阿史那昕在742年赴突骑施途中又遭杀害。",
+      "people": [
+        "t_xuanzong",
+        "t_gaijiayun"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命招谕莫贺达干",
+        "t_gaijiayun": "奉命招谕"
+      },
+      "sources": [
+        "v242_t214",
+        "v244_t215"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_jincheng_notice",
+      "title": "吐蕃遣使告金城公主之丧并请和",
+      "year": "开元二十八年（740）",
+      "sortYear": 740,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "据《资治通鉴》本年纪事，金城公主去世后，吐蕃遣使告丧并请和，唐廷没有同意。",
+      "impact": "史书写的是公主去世后的一次交涉。可与她生前求书、请立赤岭碑及毁碑的先后次序对照。",
+      "people": [
+        "t_xuanzong",
+        "t_jincheng_princess"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "未同意告丧使所请议和",
+        "t_jincheng_princess": "吐蕃向唐廷告其丧"
+      },
+      "sources": [
+        "v242_t214",
+        "v242_tibet"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_relief",
+      "title": "州县赈饥可先开仓，办毕再报",
+      "year": "开元二十九年正月（741）",
+      "sortYear": 741,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "过去诸州遇饥馑通常先奏报，获准才开仓。玄宗下制，交由州县长官与采访使视情给粮，办毕奏闻。",
+      "impact": "制度改动主要针对往返请示的耗时。赈济效果还取决于地方存粮和核查、发放能力。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下制改开仓顺序"
+      },
+      "sources": [
+        "v242_t214"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_taoist",
+      "title": "玄元皇帝像迎入兴庆宫，诸州开元观置画像",
+      "year": "开元二十九年闰四月至五月（741）",
+      "sortYear": 741,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "朝廷从楼观一带取像置于兴庆宫，继而命绘玄元皇帝像，分置诸州开元观。",
+      "impact": "玄元皇帝是唐廷给老子的尊号。史书所载梦告属于营建礼祀的叙事，具体可以核的是迎置和分设画像的命令。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命迎置神像及分绘"
+      },
+      "sources": [
+        "v242_t214"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_flood",
+      "title": "洛水泛滥，东都居民遇灾",
+      "year": "开元二十九年七月（741）",
+      "sortYear": 741,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "编年史载洛水溢出，东都有居民溺亡。这是开元中后期东都又一次有明确纪年的水患。",
+      "impact": "它与730年洛水泛滥是两次记录，前一条主要记受淹人家，这一条记人员死亡，两种数字不能相加。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时洛水泛滥"
+      },
+      "sources": [
+        "v242_t214",
+        "v241_t213"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_yingzhou",
+      "title": "安禄山任营州都督兼平卢军使",
+      "year": "开元二十九年八月（741）",
+      "sortYear": 741,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "张利贞赴河北采访后褒举安禄山，唐廷任安禄山为营州都督兼平卢军使，并领对奚、契丹、渤海和黑水等地的经略差遣。",
+      "impact": "741年的任命与次年的平卢节度、后来兼范阳是不同的升迁节点，不能预先合并成多镇兼领。",
+      "people": [
+        "t_xuanzong",
+        "t_anlushan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "任命营州与平卢军职",
+        "t_anlushan": "受命领平卢及相关经略"
+      },
+      "sources": [
+        "v242_t214",
+        "v43t_jts9"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_shuofang",
+      "title": "王忠嗣由河东转掌朔方",
+      "year": "开元二十九年（741）",
+      "sortYear": 741,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《旧唐书》记王忠嗣上年兼河东节度，本年接替韦光乘掌朔方，一度仍权知河东事，后由田仁琬分领河东。",
+      "impact": "此时河东、朔方有交接经过，和王忠嗣后来先后兼掌其他边镇不能混在一份任命里。",
+      "people": [
+        "t_xuanzong",
+        "t_wangzhongsi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时调整河东朔方差遣",
+        "t_wangzhongsi": "领朔方节度"
+      },
+      "sources": [
+        "v244_wang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_beiting",
+      "title": "北庭与安西分为两节度",
+      "year": "开元二十九年十月（741）",
+      "sortYear": 741,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《资治通鉴》本年记北庭与安西分作两节度。两处都护府及相应管辖各有沿革。",
+      "impact": "这是节度分置的时间。北庭都护府较早已经存在，不能据741年分置倒推此前没有相关官署。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时分置北庭和安西节度"
+      },
+      "sources": [
+        "v242_t214",
+        "v235_beiting"
+      ],
+      "objects": [
+        "v235_obj_beiting"
+      ]
+    },
+    {
+      "id": "v244_nanping",
+      "title": "西州天山县南平乡户籍留下地方登记",
+      "year": "开元二十九年（741）",
+      "sortYear": 741,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "吐鲁番传世残纸经研究者比对纸缝文字、书写格式和背面文书，缀合为开元二十九年的西州天山县南平乡籍。",
+      "impact": "这是某乡的登记残件，能与官修全国统计参看。残件内容反映当时登记范围，无法给出全乡完整人口。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时西州地方有籍帐记录"
+      },
+      "sources": [
+        "v244_register"
+      ],
+      "objects": [
+        "v244_obj_nanping"
+      ]
+    },
+    {
+      "id": "v244_shibao",
+      "title": "吐蕃攻陷石堡城",
+      "year": "开元二十九年十二月（741）",
+      "sortYear": 741,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《通鉴》记吐蕃攻达化县并陷石堡城，负责河西陇右军务的盖嘉运未能抵挡。",
+      "impact": "石堡城先在729年为信安王李祎所取，741年又失。可沿不同年份对比边镇分工和城塞易手。",
+      "people": [
+        "t_xuanzong",
+        "t_gaijiayun"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时失石堡城",
+        "t_gaijiayun": "任河西陇右节帅时未能守住"
+      },
+      "sources": [
+        "v242_t214"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_pinglu",
+      "title": "唐廷分设平卢节度，任安禄山为使",
+      "year": "天宝元年正月（742）",
+      "sortYear": 742,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "唐廷将平卢另设为节度，任安禄山为节度使。此前一年，他已任营州及平卢方面的军职。",
+      "impact": "这是平卢成为独立节度的节点。安禄山后来兼领范阳，发生在另一道任命。",
+      "people": [
+        "t_xuanzong",
+        "t_anlushan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时分设平卢并任节度使",
+        "t_anlushan": "受命任平卢节度使"
+      },
+      "sources": [
+        "v244_t215",
+        "v43t_jts200a"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_canal",
+      "title": "陕州李齐物所穿三门运渠告成",
+      "year": "天宝元年正月（742）",
+      "sortYear": 742,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "李齐物在三门险段穿渠，编年史在天宝元年初记告成。食货志另在开元二十九年叙述其开山与通运作为。",
+      "impact": "此举承接此前三门两岸建仓、分段转运的安排。陕州这个工程点与随后长安城东广运潭是两个地点。",
+      "people": [
+        "t_xuanzong",
+        "t_peiyaoqing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时陕州工程告成",
+        "t_peiyaoqing": "此前提出三门分段转运"
+      },
+      "sources": [
+        "v244_t215",
+        "v242_transport"
+      ],
+      "objects": [
+        "v242_obj_hanjia"
+      ]
+    },
+    {
+      "id": "v244_rename",
+      "title": "唐廷改州为郡，刺史改称太守",
+      "year": "天宝元年二月（742）",
+      "sortYear": 742,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "玄宗在南郊祭礼后下诏，改州为郡、刺史为太守，并改侍中为左相、中书令为右相，东都和北都改称京。",
+      "impact": "名目改了，既有州治和城市仍在原地。阅读同一官员履历时，应留意开元与天宝使用的职称差异。",
+      "people": [
+        "t_xuanzong",
+        "t_lilinfu",
+        "t_niuxianke"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "下诏调整官署名称",
+        "t_lilinfu": "兼中书令，随制称右相",
+        "t_niuxianke": "任侍中，随制称左相"
+      },
+      "sources": [
+        "v244_t215",
+        "v43t_jts9"
+      ],
+      "objects": [
+        "v243_obj_liudian"
+      ]
+    },
+    {
+      "id": "v244_wei_job",
+      "title": "韦坚任陕郡太守，领江淮转运",
+      "year": "天宝元年三月（742）",
+      "sortYear": 742,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "长安令韦坚转任陕郡太守兼掌江、淮租庸转运，随后营建通到长安城东的运渠与水潭。",
+      "impact": "本官和兼领的转运差遣有不同管辖。陕郡是改州为郡后的称呼。",
+      "people": [
+        "t_xuanzong",
+        "t_weijian"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "任命转运使",
+        "t_weijian": "由长安令出任陕郡及转运差遣"
+      },
+      "sources": [
+        "v244_t215",
+        "v244_wei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_ashina",
+      "title": "阿史那昕赴突骑施途中遇害",
+      "year": "天宝元年夏（742）",
+      "sortYear": 742,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "唐廷派兵送受册为十姓可汗的阿史那昕赴突骑施。他到俱兰城被莫贺达干所杀，另一首领都摩度随后归附唐廷。",
+      "impact": "先前册立、护送和当地首领的行动各有时间。从册封文书不能推知实际控制各部。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时遣兵护送"
+      },
+      "sources": [
+        "v242_t214",
+        "v244_t215"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_left_chancellor",
+      "title": "牛仙客卒，李适之接任左相",
+      "year": "天宝元年七月至八月（742）",
+      "sortYear": 742,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "天宝元年七月左相牛仙客去世，八月朝廷任刑部尚书李适之为左相，李林甫仍为右相。",
+      "impact": "此时牛仙客已由旧称侍中改称左相。李适之的接任和右相继续任职可一同核对。",
+      "people": [
+        "t_xuanzong",
+        "t_niuxianke",
+        "t_lilinfu"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命李适之接任",
+        "t_niuxianke": "任左相时去世",
+        "t_lilinfu": "仍任右相"
+      },
+      "sources": [
+        "v244_t215",
+        "v43t_jts9"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_turk",
+      "title": "王忠嗣赴碛口，突厥多支部众来降",
+      "year": "天宝元年八月至九月（742）",
+      "sortYear": 742,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "拔悉密、回纥、葛逻禄联合攻击突厥一方，突厥余众另立乌苏米施。王忠嗣在碛口陈兵并联络诸部，后出兵。阿布思等率部众来降，唐廷在花萼楼接待。",
+      "impact": "当时各部联盟仍在变化。唐军的出击与各支部众归降有各自记载，后突厥也尚未于本年全部消亡。",
+      "people": [
+        "t_xuanzong",
+        "t_wangzhongsi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "遣使招谕并接待降者",
+        "t_wangzhongsi": "以朔方节度使调兵与联络诸部"
+      },
+      "sources": [
+        "v244_t215",
+        "v244_wang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_census",
+      "title": "天宝元年官府汇报全国户、口和乡县",
+      "year": "天宝元年（742）",
+      "sortYear": 742,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《通鉴》记户八百五十二万余，口四千八百九十万余，并列乡、县数。全国数字由州县簿籍层层汇报汇成。",
+      "impact": "这组数是官籍的登记结果。可以把吐鲁番存下的南平乡籍与全国数对读，区分户、口、行政单位和失载者。",
+      "people": [
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时收到官籍统计"
+      },
+      "sources": [
+        "v244_t215",
+        "v244_register"
+      ],
+      "objects": [
+        "v244_obj_nanping"
+      ]
+    },
+    {
+      "id": "v244_blank",
+      "title": "铨选榜首遭质疑，玄宗重新面试",
+      "year": "天宝二年正月（743）",
+      "sortYear": 743,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "吏部铨选中，御史中丞张倚之子张奭被列为首。舆论质疑，玄宗复试入选者。编年史称张奭未能作答，主持铨选的宋遥、苗晋卿等遭贬。",
+      "impact": "这次是吏部选官测试，不是另办一次进士科。时人称这次交白卷为曳白。",
+      "people": [
+        "t_xuanzong",
+        "t_lilinfu"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命重新面试入等者",
+        "t_lilinfu": "兼领吏部，日常选务委侍郎"
+      },
+      "sources": [
+        "v244_t215"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_pond",
+      "title": "广运潭通漕船，长安城东展示各郡货物",
+      "year": "天宝二年三月至四月（743）",
+      "sortYear": 743,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "韦坚引滻水，在望春楼附近置潭接纳漕船。玄宗临楼观船，各船标郡名并陈放当地货物，潭随后名广运。",
+      "impact": "史书既载展陈，也记通渠所需的劳役和扰动。所展示货物能看见部分物产，不能据此统计平常漕运的货量。",
+      "people": [
+        "t_xuanzong",
+        "t_weijian"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "临望春楼观船并命名",
+        "t_weijian": "主持建渠、置潭与船货展示"
+      },
+      "sources": [
+        "v244_t215",
+        "v244_wei",
+        "v242_transport"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v244_shenjing",
+      "title": "杨慎矜辞御史中丞差遣，仍领太府出纳",
+      "year": "天宝二年春末（743）",
+      "sortYear": 743,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "玄宗拟让杨慎矜领御史中丞事务，杨慎矜固辞，后授谏议大夫。列传记他仍办太府出纳。",
+      "impact": "任命、辞让、别授官与保留出纳差遣均有线索。可据此看监察职任与财政职事怎样交叉。",
+      "people": [
+        "t_xuanzong",
+        "t_lilinfu"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "在位时调整杨慎矜职任",
+        "t_lilinfu": "当时任右相"
+      },
+      "sources": [
+        "v244_t215",
+        "v244_wei"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -129244,6 +130063,41 @@
         "tang"
       ],
       "symbol": "book.closed"
+    },
+    {
+      "id": "v244_obj_taihe",
+      "title": "南诏太和城遗址",
+      "subtitle": "洱海西侧的南诏早期都城",
+      "body": "把太和城放到洱海边\n\n太和城遗址在今云南大理。考古调查辨识出城内成片的建筑基址，为观察南诏早期都城布局提供了材料。把城址同苍山、洱海的位置一起看，有助于理解治所迁移所涉及的空间。\n\n哪一年迁居\n\n《旧唐书》将皮逻阁徙居大和城系于开元二十七年，另有二十九年说。先有册为云南王，后有迁治和城址扩建。各基址何时使用仍应据各处地层与考古年代。\n\n城址与碑刻各自作证\n\n后世仍可见太和城内的南诏德化碑。它晚于皮逻阁最初迁治，应按其立碑时代阅读。建筑基址使都城的位置和建设可考；它们不能单独说明诸诏归并的外交与军事经过。",
+      "note": "遗址又作大和城。迁治纪年采用739年、741年两说。",
+      "people": [
+        "t_piluoge"
+      ],
+      "sources": [
+        "v244_archaeology",
+        "v244_nanzhao",
+        "v244_yunnan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "symbol": "building.columns"
+    },
+    {
+      "id": "v244_obj_nanping",
+      "title": "开元二十九年西州天山县南平乡籍",
+      "subtitle": "由四片残纸缀合的唐代地方户籍",
+      "body": "名字从哪里读出来\n\n残纸本身已不完整。研究者利用纸缝文字、户籍书写格式和背面的《礼忏文》辨认接合关系。旧刊所载的另一片文书还能与北大所藏接合，纸缝上读出天山县南平乡。\n\n残片分藏何处\n\n荣新江的考释记一组残片藏北京大学图书馆，另一片入藏中国历史博物馆，今中国国家博物馆。北大藏片编为D205号，已有图版刊布。藏品分散的状况也说明为什么要对照旧刊和藏本。\n\n从一乡到全国\n\n地方簿籍是行政登记的一环。将这一残件同天宝元年汇报的户数、口数对读，可以区别某乡残存的记录与全国奏报数。无法从这组残片直接算出天山县全部居民。",
+      "note": "据纸缝及正背文书缀合定名。现存为残件。",
+      "people": [],
+      "sources": [
+        "v244_register",
+        "v244_t215"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "symbol": "doc.text"
     }
   ],
   "sequence": [
@@ -154650,7 +155504,11 @@
         "v243_linfu",
         "v43t_jts99",
         "v243_sons",
-        "v242_transport"
+        "v242_transport",
+        "v244_t215",
+        "v244_register",
+        "v244_wei",
+        "v244_nanzhao"
       ],
       "sections": [
         {
@@ -155104,6 +155962,66 @@
             "v243_purchase",
             "v243_recruit",
             "v243_return_troops"
+          ]
+        },
+        {
+          "id": "t_xuanzong_v244_1",
+          "title": "地方先开仓与全国汇报",
+          "text": "741年的赈饥敕令让州县与采访使先视情发粮，随后汇报。第二年的户口数字则是全国登记汇总。地方遇到的饥荒、地方簿籍留存和中央汇总反映不同范围，可结合南平乡户籍残件理解。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v242_t214",
+            "v244_t215",
+            "v244_register"
+          ],
+          "events": [
+            "v244_relief",
+            "v244_flood",
+            "v244_nanping",
+            "v244_census"
+          ]
+        },
+        {
+          "id": "t_xuanzong_v244_2",
+          "title": "从称州刺史到称郡太守",
+          "text": "进入天宝后，朝廷更改州郡和宰辅名号。韦坚新任陕郡太守，同时另领转运。在名号变更的前后对照文献，也需要查同一机构是否仍在原地、某一官员还有什么实际差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "t_weijian",
+            "t_niuxianke",
+            "t_lilinfu"
+          ],
+          "sources": [
+            "v244_t215",
+            "v244_wei"
+          ],
+          "events": [
+            "v244_rename",
+            "v244_wei_job",
+            "v244_pond"
+          ]
+        },
+        {
+          "id": "t_xuanzong_v244_3",
+          "title": "四个地方各有边情",
+          "text": "太和城的迁治、安戎城的争夺、碛西册立与朔方北向交涉发生在不同地点。南诏合诸诏、吐蕃攻守、突骑施分裂与后突厥变局相互牵连程度各异，宜由边镇、当地首领和官府往来分别阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_piluoge",
+            "t_gaijiayun",
+            "t_wangzhongsi"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_t215",
+            "v244_nanzhao"
+          ],
+          "events": [
+            "v244_taihe",
+            "v244_anrong",
+            "v244_suyab",
+            "v244_turk"
           ]
         }
       ]
@@ -157325,10 +158243,30 @@
             "v43t_two_capitals",
             "v43t_rebellion_end"
           ]
+        },
+        {
+          "id": "t_anlushan_v244_1",
+          "title": "从营州军职到平卢节度",
+          "text": "741年河北采访使张利贞入奏后，安禄山获任营州与平卢军职。742年唐廷将平卢分设为独立节度，再任他为节度使。这里能分别看到地方荐报与军镇制度调整；后来安禄山另领范阳，并不发生在这次任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_t215",
+            "v43t_jts200a"
+          ],
+          "events": [
+            "v244_yingzhou",
+            "v244_pinglu"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts200a"
+        "v43t_jts200a",
+        "v242_t214",
+        "v244_t215"
       ]
     },
     {
@@ -292293,6 +293231,24 @@
             "v243_western",
             "v243_boundary_end"
           ]
+        },
+        {
+          "id": "t_jincheng_princess_v244_1",
+          "title": "公主去世后的告丧与请和",
+          "text": "《通鉴》把吐蕃告金城公主之丧和请和系于开元二十八年，并记唐廷不许。此前赤岭互市曾获准，碑也曾立起，后来又奉命毁去。读公主生平，可以按她参与的交涉、唐蕃军事变化与公主死后的使节分别查证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v242_tibet"
+          ],
+          "events": [
+            "v242_boundary",
+            "v243_boundary_end",
+            "v244_jincheng_notice"
+          ]
         }
       ],
       "sources": [
@@ -294776,6 +295732,21 @@
             "v241_hex",
             "v241_xiao"
           ]
+        },
+        {
+          "id": "t_zhangshougui_v244_1",
+          "title": "战报与查受赂为何要分开",
+          "text": "边将出军先胜后败，张守珪以上报获胜掩盖败绩。调查者牛仙童又因受赂使第一次调查偏离事实，直到受赂被揭发才有再处分。《通鉴》在739年记张守珪被贬，两次调查结果应各按所据看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214"
+          ],
+          "events": [
+            "v244_jail"
+          ]
         }
       ],
       "sources": [
@@ -294783,7 +295754,8 @@
         "v241_xiao",
         "v241_t213",
         "v241_survey",
-        "v241_canal"
+        "v241_canal",
+        "v242_t214"
       ]
     },
     {
@@ -295362,13 +296334,32 @@
             "v243_jingzhou",
             "v243_law"
           ]
+        },
+        {
+          "id": "t_niuxianke_v244_1",
+          "title": "侍中改名左相后的任免",
+          "text": "742年的诏令改侍中名为左相。牛仙客随后以左相身份去世，李适之接任。对照此前侍中与此时左相的称呼，能认出他仍是此前参与律令格式修订和和籴政务的同一位官员。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_lilinfu"
+          ],
+          "sources": [
+            "v244_t215",
+            "v242_t214"
+          ],
+          "events": [
+            "v244_rename",
+            "v244_left_chancellor"
+          ]
         }
       ],
       "sources": [
         "v241_hex",
         "v242_t214",
         "v243_linfu",
-        "v242_transport"
+        "v242_transport",
+        "v244_t215"
       ]
     },
     {
@@ -295975,6 +296966,444 @@
         "v242_t214",
         "v43t_jts10",
         "v243_linfu"
+      ]
+    },
+    {
+      "person": "t_piluoge",
+      "title": "皮逻阁",
+      "dek": "由蒙舍扩张到洱海周围，获唐廷册封并逐步兼并其余诸诏，后迁太和城。其子阁罗凤继位。",
+      "sections": [
+        {
+          "id": "t_piluoge_v244_1",
+          "title": "蒙舍在六诏中所处的位置",
+          "text": "皮逻阁是盛逻皮之子。《旧唐书》把蒙舍列为洱海周边诸诏之一，蒙舍的位置较南，故史书又称南诏。六诏各有君长。理解皮逻阁的扩张，可以先把原先分立的政治格局与后来南诏的都城放到同一地区比较。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v244_nanzhao",
+            "v242_t214",
+            "v244_yunnan"
+          ],
+          "events": [
+            "v243_nanzhao"
+          ]
+        },
+        {
+          "id": "t_piluoge_v244_2",
+          "title": "唐朝授名与云南王册封",
+          "text": "开元二十六年前后史籍记皮逻阁受唐廷授官封爵，赐名归义，随后受册为云南王。归义与皮逻阁在这里指同一人。唐廷的册封记录了朝廷承认的身份，南诏实际怎样整合周围势力，还要根据诸诏的战事与交涉核查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_nanzhao"
+          ],
+          "events": [
+            "v243_nanzhao"
+          ]
+        },
+        {
+          "id": "t_piluoge_v244_3",
+          "title": "王昱的奏请与诸诏归并",
+          "text": "唐朝史书把剑南节度使王昱的奏请与皮逻阁的扩张连记，也写南诏用兵归并其余诸诏。册封、说服唐廷与地方动员不是一次行动。记载以唐朝方面的视角为主，其他诸诏怎样应对、归并后当地如何治理，缺少同等详尽的材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_nanzhao"
+          ],
+          "events": [
+            "v243_nanzhao",
+            "v244_taihe"
+          ]
+        },
+        {
+          "id": "t_piluoge_v244_4",
+          "title": "太和城的两种迁治纪年",
+          "text": "《旧唐书》系开元二十七年移居大和城，另有开元二十九年说。迁治所和持续修建城内设施可以前后相继。考古材料能够说明遗址都有何种建筑基址，确定某一座建筑的年代则需要各自的地层与出土物，不能直接套用一次迁治日期。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v244_nanzhao",
+            "v244_yunnan",
+            "v244_archaeology"
+          ],
+          "events": [
+            "v244_taihe"
+          ]
+        },
+        {
+          "id": "t_piluoge_v244_5",
+          "title": "与剑南边镇的往来",
+          "text": "南诏一面接受唐册命，一面扩大自己在洱海周围的势力。皮逻阁在位时，唐廷在安戎城等地也与吐蕃交兵。地理位置使南诏与剑南、吐蕃都有交涉。唐官的差遣、南诏君臣的决策和不同边地战事需要分别叙述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_nanzhao",
+            "v242_t214"
+          ],
+          "events": [
+            "v244_taihe",
+            "v244_anrong"
+          ]
+        },
+        {
+          "id": "t_piluoge_v244_6",
+          "title": "从归义到阁罗凤",
+          "text": "《旧唐书》记皮逻阁去世后，其子阁罗凤受命袭云南王，随后南诏同唐地方官的矛盾扩大。太和城是后续争端中反复出现的地点。把城址的延续与阶段性的册封、战事分开，才能理解为什么同一处都城会出现在不同性质的记载中。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v244_nanzhao",
+            "v244_archaeology"
+          ],
+          "events": [
+            "v244_taihe"
+          ]
+        }
+      ],
+      "sources": [
+        "v244_nanzhao",
+        "v242_t214",
+        "v244_yunnan",
+        "v244_archaeology"
+      ]
+    },
+    {
+      "person": "t_weijian",
+      "title": "韦坚",
+      "dek": "由长安令任陕郡太守兼转运使，在长安城东引水修渠、建广运潭。潭成后玄宗临楼观船，史书同时记役夫与劳费。",
+      "sections": [
+        {
+          "id": "t_weijian_v244_1",
+          "title": "长安地方官与太子外亲",
+          "text": "韦坚出自京兆万年，其妹为后来肃宗在太子时期的韦妃。开元末为长安令，因处理租运受玄宗注意。传记记亲属关系，同时记他督察江淮租粮的职事。亲属、正式任命与地方供给工作各有记录，不能用其中一项代替其余两项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wei",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_wei_job"
+          ]
+        },
+        {
+          "id": "t_weijian_v244_2",
+          "title": "陕郡太守为什么还领转运",
+          "text": "742年韦坚由长安令任陕郡太守，另兼江淮转运差遣。太守有本郡的日常政务；转运则涉及远处税粮的安排。用变更后的陕郡名可以和此前的陕州对读。官号名称改变并没有使陕郡和长安变成同一个运输地点。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wei",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_rename",
+            "v244_wei_job"
+          ]
+        },
+        {
+          "id": "t_weijian_v244_3",
+          "title": "从三门险段到长安城东",
+          "text": "改进进入关中的运输要经过不止一处工程。天宝元年初李齐物所穿三门运渠告成，韦坚随后经营长安城东的渠道和广运潭。前者处理黄河险段，后者让运船接近长安。新做法仍利用已有水道、转运节点和旧仓。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiyaoqing"
+          ],
+          "sources": [
+            "v244_t215",
+            "v242_transport",
+            "v244_wei"
+          ],
+          "events": [
+            "v244_canal",
+            "v244_pond"
+          ]
+        },
+        {
+          "id": "t_weijian_v244_4",
+          "title": "广运潭怎样接船",
+          "text": "《旧唐书》记韦坚调配渭、灞、浐水与旧运渠，在望春楼附近设潭。水渠负责把船和粮接到首都附近，潭可供船聚集。工程需要役夫和工匠，编年史还记受影响的坟墓及沿线不满；这些是京城供给当时实际要付的成本。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wei",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_pond"
+          ]
+        },
+        {
+          "id": "t_weijian_v244_5",
+          "title": "船上标地名，陈列各地物产",
+          "text": "潭成后玄宗登楼观船，所列船各标郡名，陈放当地物产。列传列举广陵铜器、会稽绫罗和豫章瓷器等。可以把陈列看成一次对各地物产的集中展示。被选出的船数和陈设物，不能直接代表平常运到长安的商品总量。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wei",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_pond"
+          ]
+        },
+        {
+          "id": "t_weijian_v244_6",
+          "title": "价格、仓簿和贡物各讲一件事",
+          "text": "转运使的任命可说明朝廷如何分配职责，仓场能看粮食怎样交接，宫廷演示则记录如何呈现工程成果。裴耀卿此前的分段办法解决的是换船和转储，韦坚的工程继续向长安城东延伸。沿着这些地点读，才能把工程与展示放回粮运系统。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiyaoqing"
+          ],
+          "sources": [
+            "v244_wei",
+            "v242_transport",
+            "v244_t215"
+          ],
+          "events": [
+            "v242_warehouses",
+            "v244_canal",
+            "v244_pond"
+          ]
+        }
+      ],
+      "sources": [
+        "v244_wei",
+        "v244_t215",
+        "v242_transport"
+      ]
+    },
+    {
+      "person": "t_wangzhongsi",
+      "title": "王忠嗣",
+      "dek": "早年入宫抚养，长成后历边军差遣。参与738年陇右战事，又由河东赴朔方，742年应对后突厥政局。",
+      "sections": [
+        {
+          "id": "t_wangzhongsi_v244_1",
+          "title": "王海宾战死后入宫",
+          "text": "王忠嗣初名训，父王海宾开元初在陇右战死。《旧唐书》说玄宗赐名忠嗣，将他留在宫中抚养，后来和当时的忠王有交往。史书把早年的宫廷经历同其后来受任连在一起，但每次授职仍各有纪年与职责。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_suzong"
+          ],
+          "sources": [
+            "v244_wang"
+          ],
+          "events": [
+            "v244_salt_spring"
+          ]
+        },
+        {
+          "id": "t_wangzhongsi_v244_2",
+          "title": "盐泉作战与早年边务",
+          "text": "王忠嗣早年任职河西等处，738年参与盐泉一带作战。《通鉴》记杜希望领兵，王忠嗣率本部先战。两人军职与参与方式各有证据。战事中立功与后来独领节度，发生在不同任命阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_wang"
+          ],
+          "events": [
+            "v244_salt_spring"
+          ]
+        },
+        {
+          "id": "t_wangzhongsi_v244_3",
+          "title": "河东到朔方的交接",
+          "text": "740年列传记王忠嗣兼河东节度，次年接韦光乘任朔方节度，曾暂知河东事，随后田仁琬任河东节度。田仁琬分领后，王忠嗣继续领朔方。两镇并没有在这次交接后合并。说某人曾有多镇差遣，还须问是否同一时间、是否长期兼领以及是哪几处。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wang"
+          ],
+          "events": [
+            "v244_shuofang"
+          ]
+        },
+        {
+          "id": "t_wangzhongsi_v244_4",
+          "title": "碛口与突厥内部变化",
+          "text": "742年拔悉密、葛逻禄、回纥与突厥不同支系争斗，乌苏米施受立。王忠嗣在碛口陈兵，遣使联络各部，又乘局势变化出兵。其他部众归降也有各自原因。北方格局的改变涉及多方，不能只用唐军一次出动作解释。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_t215",
+            "v244_wang"
+          ],
+          "events": [
+            "v244_turk"
+          ]
+        },
+        {
+          "id": "t_wangzhongsi_v244_5",
+          "title": "按名发放兵器",
+          "text": "《旧唐书》记王忠嗣军中领取弓箭要登记姓名，战事结束后归还，损失依据人名查问。军器登记是边镇治理的一项具体工作，可以与编年史多写的出战和封赏互补。史传称这种做法整齐军备，实际领还总数今无完整簿册可核。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v244_wang"
+          ],
+          "events": [
+            "v244_shuofang",
+            "v244_turk"
+          ]
+        },
+        {
+          "id": "t_wangzhongsi_v244_6",
+          "title": "读战功也要留意停战的意见",
+          "text": "列传写他任边帅时强调安边和训练，避免以消耗人力物资求战功。传记中的这类议论可同确切交战日期和职任核对。它反映统帅如何说明自己的选择，不能据一句话将朔方、河东、河西和陇右所有出战看作同一政策。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v244_wang",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_turk"
+          ]
+        }
+      ],
+      "sources": [
+        "v244_wang",
+        "v242_t214",
+        "v244_t215"
+      ]
+    },
+    {
+      "person": "t_gaijiayun",
+      "title": "盖嘉运",
+      "dek": "先在西域应对突骑施内争，主持碎叶、怛罗斯两路出兵；后奉命经营河西陇右，石堡城失守时不能抵御。",
+      "sections": [
+        {
+          "id": "t_gaijiayun_v244_1",
+          "title": "从北庭到碛西",
+          "text": "盖嘉运在开元后期见于北庭都护与碛西军职的记载。西域军府在安西、北庭有不同中心，对当地诸部的交涉又常经其他地方君长。读盖嘉运任命，要把朝廷官号、军队所在地与参与战事的当地力量分开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v235_beiting"
+          ],
+          "events": [
+            "v244_suyab",
+            "v244_beiting"
+          ]
+        },
+        {
+          "id": "t_gaijiayun_v244_2",
+          "title": "碎叶与怛罗斯是两路",
+          "text": "739年盖嘉运攻碎叶，俘吐火仙。夫蒙灵察与拔汗那王另从一处进军，攻入怛罗斯并擒另一可汗。两路属于同年对突骑施的军事行动。它和751年常被称为怛罗斯之战的交战，在对手与目的上各有自己的来由。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v242_t214"
+          ],
+          "events": [
+            "v244_suyab"
+          ]
+        },
+        {
+          "id": "t_gaijiayun_v244_3",
+          "title": "献捷后怎样册立",
+          "text": "盖嘉运入朝，玄宗赦吐火仙，又同意立阿史那昕。反对者莫贺达干认为自己参与杀苏禄却未获承认，率部反对。唐廷随后再授莫贺达干可汗号，由盖嘉运招谕。册立、反对与招谕，反映朝廷如何反复同当地实际掌兵者交涉。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_gai_court",
+            "v244_mohe",
+            "v244_ashina"
+          ]
+        },
+        {
+          "id": "t_gaijiayun_v244_4",
+          "title": "裴耀卿为什么催他赴任",
+          "text": "玄宗调盖嘉运掌河西、陇右使经略吐蕃，裴耀卿奏称边防需要提前到任，主帅须有时间认识部下、训练军队，拖到临战难以准备。这是朝臣对另一次任命的评价。碛西的战功与在河西、陇右能否及时接手并无直接等同关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiyaoqing",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v241_ministers"
+          ],
+          "events": [
+            "v244_gai_court"
+          ]
+        },
+        {
+          "id": "t_gaijiayun_v244_5",
+          "title": "石堡城又一次易手",
+          "text": "741年史书记吐蕃攻达化县、陷石堡城，盖嘉运未能御。开元十七年信安王所取的城堡遂再次易手。把数次得失按年排开，能看到朝廷名义设置的军镇和当时能实际控制的地点会随战事变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214"
+          ],
+          "events": [
+            "v241_charge",
+            "v244_shibao"
+          ]
+        },
+        {
+          "id": "t_gaijiayun_v244_6",
+          "title": "册封之后还发生了什么",
+          "text": "阿史那昕虽然曾获册立，742年奉送赴突骑施途中仍被莫贺达干杀害。盖嘉运此前的西域行动改变了力量平衡，并未使各支部众接受同一个统治者。要了解那里的政局，战报中的俘获与随后册立者的处境同样重要。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v242_t214",
+            "v244_t215"
+          ],
+          "events": [
+            "v244_mohe",
+            "v244_ashina"
+          ]
+        }
+      ],
+      "sources": [
+        "v242_t214",
+        "v235_beiting",
+        "v244_t215",
+        "v241_ministers"
       ]
     }
   ],
@@ -329441,6 +330870,54 @@
         "v242_t214",
         "v43t_jts10"
       ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_piluoge",
+      "role": "受唐册封为云南王的南诏君长",
+      "inverse": "册其为云南王的唐帝",
+      "note": "册封、诸诏归并与迁治太和城分别有记录。",
+      "period": "开元末至天宝初",
+      "sources": [
+        "v242_t214",
+        "v244_nanzhao"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_weijian",
+      "role": "主持长安城东转运工程",
+      "inverse": "授其江淮转运差遣的皇帝",
+      "note": "韦坚任陕郡太守兼领转运，广运潭工程随后完成。",
+      "period": "开元末至天宝初",
+      "sources": [
+        "v244_t215",
+        "v244_wei"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_wangzhongsi",
+      "role": "先后领河东和朔方的将领",
+      "inverse": "赐名并任用他的皇帝",
+      "note": "王忠嗣在朔方任事时对应突厥内部变化。",
+      "period": "开元末至天宝初",
+      "sources": [
+        "v244_wang",
+        "v244_t215"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_gaijiayun",
+      "role": "由碛西调河西陇右的节度使",
+      "inverse": "令其分掌不同边地差遣的皇帝",
+      "note": "盖嘉运先在碛西献捷，后转任河西、陇右。",
+      "period": "开元末至天宝初",
+      "sources": [
+        "v242_t214",
+        "v241_ministers"
+      ]
     }
   ],
   "dynasties": [
@@ -330143,7 +331620,7 @@
         {
           "id": "tang-government",
           "title": "律令、土地、赋役和科举都有执行边界",
-          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。\n\n永徽末更立皇后后，朝廷又改换太子。显庆二年洛阳宫改号东都，此后高宗在长安、洛阳之间往还时，太子一度留在长安监国。同一时期，西突厥战后另行设置昆陵、濛池，安西随后移治龟兹。具体任官与两地政务须按年代阅读。\n\n开元初年，朝廷更名京兆府、河南府，又因岁饥裁减多类额外官职。设置常平仓法时，诏令顾及部分地区不便久贮的问题。715年和716年分别见到朝廷调动御史和州县捕蝗。政策中的任官、仓储和应灾各有程序，从这些具体安排可以认识早期的开元政务。\n\n宋璟、苏颋主政时，朝廷试过定钱币标准、用官粮回收劣钱，再遣使江淮查括，最后因执行扰民而放宽。类似的政策变化，可以从谁接到诏令、谁实际办理、哪些地方需要调整读起。朝廷也在两京校理典籍。马怀素、褚无量到元行冲，几批人才最终把异本、校本与目录接续起来。\n\n开元中期，逃移人户的登记办法反复调整。朝廷先令查核，再要求安集，后来允许登记与开垦并规定赋役。官府申报的户数既能看到施行规模，也有地方虚报的记录。两京的供给则离不开不同地点的仓、道路与渡口。陕州仓粮要过水陆交接，黄河蒲津的铁牛和锚碇也留下渡桥营建的物证。\n\n开元中期，张说离开中枢以后仍参与整理一行留下的历稿。历稿草成、奏进与颁给有司有不同纪年。同期河西换帅，萧嵩荐张守珪去恢复瓜州。重筑州城之外，还要安置流散居民、修复渠堰。可以同读历志、边将的列传和锁阳城古渠遗址，了解制度怎样落实到办事机构与地方。\n\n开元二十一年关中久雨，京师谷价上涨，朝廷既要调粮救急，也要补足长安的储备。裴耀卿提出在河口及三门两侧置仓，把远程漕运分成可以交接的几段。含嘉仓的铭砖让人看到另一端的作业：一批粮入窖时，交纳地、数量和窖位会被记录下来。\n\n开元后期的变化既在于谁任宰相，也在于职务如何执行。张九龄与裴耀卿罢知政事后，李林甫、牛仙客在中枢任事。两京畿增价买粮与暂停当年江淮漕租是两种供给安排。《大唐六典》记官署通常职掌，可以和具体任命、转运差遣放在一起读。",
+          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。\n\n永徽末更立皇后后，朝廷又改换太子。显庆二年洛阳宫改号东都，此后高宗在长安、洛阳之间往还时，太子一度留在长安监国。同一时期，西突厥战后另行设置昆陵、濛池，安西随后移治龟兹。具体任官与两地政务须按年代阅读。\n\n开元初年，朝廷更名京兆府、河南府，又因岁饥裁减多类额外官职。设置常平仓法时，诏令顾及部分地区不便久贮的问题。715年和716年分别见到朝廷调动御史和州县捕蝗。政策中的任官、仓储和应灾各有程序，从这些具体安排可以认识早期的开元政务。\n\n宋璟、苏颋主政时，朝廷试过定钱币标准、用官粮回收劣钱，再遣使江淮查括，最后因执行扰民而放宽。类似的政策变化，可以从谁接到诏令、谁实际办理、哪些地方需要调整读起。朝廷也在两京校理典籍。马怀素、褚无量到元行冲，几批人才最终把异本、校本与目录接续起来。\n\n开元中期，逃移人户的登记办法反复调整。朝廷先令查核，再要求安集，后来允许登记与开垦并规定赋役。官府申报的户数既能看到施行规模，也有地方虚报的记录。两京的供给则离不开不同地点的仓、道路与渡口。陕州仓粮要过水陆交接，黄河蒲津的铁牛和锚碇也留下渡桥营建的物证。\n\n开元中期，张说离开中枢以后仍参与整理一行留下的历稿。历稿草成、奏进与颁给有司有不同纪年。同期河西换帅，萧嵩荐张守珪去恢复瓜州。重筑州城之外，还要安置流散居民、修复渠堰。可以同读历志、边将的列传和锁阳城古渠遗址，了解制度怎样落实到办事机构与地方。\n\n开元二十一年关中久雨，京师谷价上涨，朝廷既要调粮救急，也要补足长安的储备。裴耀卿提出在河口及三门两侧置仓，把远程漕运分成可以交接的几段。含嘉仓的铭砖让人看到另一端的作业：一批粮入窖时，交纳地、数量和窖位会被记录下来。\n\n开元后期的变化既在于谁任宰相，也在于职务如何执行。张九龄与裴耀卿罢知政事后，李林甫、牛仙客在中枢任事。两京畿增价买粮与暂停当年江淮漕租是两种供给安排。《大唐六典》记官署通常职掌，可以和具体任命、转运差遣放在一起读。\n\n开元末州县遇到饥馑，可以先视情开仓，办毕再报。天宝元年的全国户口奏报可同西州南平乡籍残件对读，前者保留汇总数字，后者能看地方登记。此时三门的运渠已有新的工程尝试，长安城东的广运潭则把水运延伸到都城附近。",
           "sources": [
             "v221_t193",
             "v222_t194",
@@ -330179,7 +331656,10 @@
             "v242_t214",
             "v242_rubbing",
             "v243_edition",
-            "v243_text"
+            "v243_text",
+            "v244_t215",
+            "v244_register",
+            "v244_wei"
           ]
         },
         {
@@ -330225,7 +331705,7 @@
         {
           "id": "tang-world",
           "title": "开放帝国由许多城市、道路和不平等身份组成",
-          "text": "长安与洛阳是宫城、官署、坊里、市场、寺观、作坊和居民共同构成的城市，宵禁、坊门和市令等管理会随时期和地点变化。陆上绿洲、草原路线与广州、扬州等海路连接中亚、西亚、南亚、东南亚、朝鲜半岛和日本，使者、商人、僧侣、留学生、乐工和军人因不同目的往来。粟特人等来华群体可能经商、任官、从军或世代定居，不能永远视为同质“外国人”；婚姻、籍贯和法律身份也会随世代改变。三彩胡俑、骆驼和金银器多出自墓葬，是上层丧葬选择与艺术表达，不是街头人口统计；诗歌描绘的长安繁华也不能证明所有居民富裕。农业、驿传、船运和地方工匠支撑交流，战争、奴役、迁徙和宗教限制则构成同一网络的另一面。\n\n632年焉耆请求复开旧道，高昌出兵。此后唐与高昌又因使者通行、邻国和人口遣返发生争议。640年唐军受降后置西州、庭州，安西都护府初治交河。对照635年册封吐谷浑可汗，可以看出地理、驻兵成本和当地政权的去留各有条件。\n\n从638年松州交兵，到640年末禄东赞请婚，再到641年文成公主入吐蕃，可以顺着史料看见战争和使聘交错发生。同一时期，阿史那思摩部北迁并向唐求援，薛延陀与唐虽曾交战，也曾互遣使团商议婚事。\n\n645年唐军攻取辽东等城，却未克安市；668年平壤失守是高宗朝的另一轮战争。同在645年，玄奘自域外归来，先后在长安受迎、在洛阳面见太宗，再回长安组织译场。军队、使者、求法者往来各有目的与条件。\n\n七世纪中叶，海路既供使节往来，也承载士卒与粮食。唐和新罗先后在百济、高句丽共同作战，百济复国军则向倭国寻求支援。泗沘遗址上的百济石塔与660年唐军刻铭把寺院营造和战争叙事留在同一件遗存上。白江口之后还有村落重建、熊津会盟与安东设官，盟友之间随后也为城地发生战争。\n\n观察唐朝和邻国的关系，也可从战后人的去向来读。669年唐廷强迁高句丽民户，另有遗民随安胜投向新罗。两国围绕百济故地与高句丽遗民发生冲突，安东和熊津的治所又各自改变。西边吐谷浑部众在大非川战后迁往灵州。地图上的府州名称会保留，但人口与实际驻地往往已经变化。\n\n开元中期的唐蕃交涉经历复通使节、准在赤岭互市、金城公主请立碑，直到李佺奉命赴赤岭分界立碑。几次安排各有纪年。使者还曾转达公主求书，引发朝廷对是否赠送典籍的讨论。\n\n开元二十三年，日本留学生吉备真备带回礼书、历书和测影、音律用的器物。书目和卷数保存在《续日本纪》，可对照唐朝此时的礼制和改历。书籍何时到日本、当地何时采用其中制度，是两个有各自纪年的问题。",
+          "text": "长安与洛阳是宫城、官署、坊里、市场、寺观、作坊和居民共同构成的城市，宵禁、坊门和市令等管理会随时期和地点变化。陆上绿洲、草原路线与广州、扬州等海路连接中亚、西亚、南亚、东南亚、朝鲜半岛和日本，使者、商人、僧侣、留学生、乐工和军人因不同目的往来。粟特人等来华群体可能经商、任官、从军或世代定居，不能永远视为同质“外国人”；婚姻、籍贯和法律身份也会随世代改变。三彩胡俑、骆驼和金银器多出自墓葬，是上层丧葬选择与艺术表达，不是街头人口统计；诗歌描绘的长安繁华也不能证明所有居民富裕。农业、驿传、船运和地方工匠支撑交流，战争、奴役、迁徙和宗教限制则构成同一网络的另一面。\n\n632年焉耆请求复开旧道，高昌出兵。此后唐与高昌又因使者通行、邻国和人口遣返发生争议。640年唐军受降后置西州、庭州，安西都护府初治交河。对照635年册封吐谷浑可汗，可以看出地理、驻兵成本和当地政权的去留各有条件。\n\n从638年松州交兵，到640年末禄东赞请婚，再到641年文成公主入吐蕃，可以顺着史料看见战争和使聘交错发生。同一时期，阿史那思摩部北迁并向唐求援，薛延陀与唐虽曾交战，也曾互遣使团商议婚事。\n\n645年唐军攻取辽东等城，却未克安市；668年平壤失守是高宗朝的另一轮战争。同在645年，玄奘自域外归来，先后在长安受迎、在洛阳面见太宗，再回长安组织译场。军队、使者、求法者往来各有目的与条件。\n\n七世纪中叶，海路既供使节往来，也承载士卒与粮食。唐和新罗先后在百济、高句丽共同作战，百济复国军则向倭国寻求支援。泗沘遗址上的百济石塔与660年唐军刻铭把寺院营造和战争叙事留在同一件遗存上。白江口之后还有村落重建、熊津会盟与安东设官，盟友之间随后也为城地发生战争。\n\n观察唐朝和邻国的关系，也可从战后人的去向来读。669年唐廷强迁高句丽民户，另有遗民随安胜投向新罗。两国围绕百济故地与高句丽遗民发生冲突，安东和熊津的治所又各自改变。西边吐谷浑部众在大非川战后迁往灵州。地图上的府州名称会保留，但人口与实际驻地往往已经变化。\n\n开元中期的唐蕃交涉经历复通使节、准在赤岭互市、金城公主请立碑，直到李佺奉命赴赤岭分界立碑。几次安排各有纪年。使者还曾转达公主求书，引发朝廷对是否赠送典籍的讨论。\n\n开元二十三年，日本留学生吉备真备带回礼书、历书和测影、音律用的器物。书目和卷数保存在《续日本纪》，可对照唐朝此时的礼制和改历。书籍何时到日本、当地何时采用其中制度，是两个有各自纪年的问题。\n\n开元末的西南和西域各有变化。南诏获得唐册命后迁太和城，洱海西侧留下都城遗址。碛西方面，突骑施分裂后发生碎叶与怛罗斯两路作战，也有反复册立、接纳归附与迁居的交涉。",
           "sources": [
             "v222_t194",
             "v223_t195",
@@ -330250,7 +331730,10 @@
             "v242_tibet",
             "v243_japan",
             "v243_exchange",
-            "v241_calendar"
+            "v241_calendar",
+            "v242_t214",
+            "v244_nanzhao",
+            "v244_archaeology"
           ]
         },
         {
@@ -330354,7 +331837,12 @@
         "v243_edition",
         "v243_text",
         "v243_japan",
-        "v243_exchange"
+        "v243_exchange",
+        "v244_t215",
+        "v244_register",
+        "v244_wei",
+        "v244_nanzhao",
+        "v244_archaeology"
       ]
     },
     {
@@ -336849,7 +338337,11 @@
         "t_li_ying",
         "t_li_yao",
         "t_li_ju",
-        "t_li_mao"
+        "t_li_mao",
+        "t_piluoge",
+        "t_weijian",
+        "t_wangzhongsi",
+        "t_gaijiayun"
       ],
       "events": [
         "v43t_ruizong_abdication",
@@ -337017,7 +338509,37 @@
         "v243_investiture",
         "v243_nanzhao",
         "v243_waterway",
-        "v243_code"
+        "v243_code",
+        "v244_salt_spring",
+        "v244_jail",
+        "v244_suyab",
+        "v244_confucius",
+        "v244_affiliates",
+        "v244_taihe",
+        "v244_zhang_death",
+        "v244_anrong",
+        "v244_gai_court",
+        "v244_mohe",
+        "v244_jincheng_notice",
+        "v244_relief",
+        "v244_taoist",
+        "v244_flood",
+        "v244_yingzhou",
+        "v244_shuofang",
+        "v244_beiting",
+        "v244_nanping",
+        "v244_shibao",
+        "v244_pinglu",
+        "v244_canal",
+        "v244_rename",
+        "v244_wei_job",
+        "v244_ashina",
+        "v244_left_chancellor",
+        "v244_turk",
+        "v244_census",
+        "v244_blank",
+        "v244_pond",
+        "v244_shenjing"
       ],
       "sources": [
         "v43t_jts8",
@@ -337063,7 +338585,12 @@
         "v243_sons",
         "v243_linfu",
         "v243_consort",
-        "v43t_jts10"
+        "v43t_jts10",
+        "v244_t215",
+        "v244_register",
+        "v244_nanzhao",
+        "v244_wei",
+        "v244_wang"
       ],
       "note": ""
     },

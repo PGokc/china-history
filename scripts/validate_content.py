@@ -5652,3 +5652,14 @@ if d['version']>=217:
  assert records['v243_code']['year'].endswith('（738—739）')
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_wuhuifei','t_li_ying','t_lilinfu','t_niuxianke'))
  print('V217 PASS: succession, named brothers, differentiated appointments, burial and institutional compilation connected')
+
+if d['version']>=218:
+ records={row['id']:row for row in d['events']}
+ assert [records['v244_'+key]['sortYear'] for key in ('suyab','gai_court','mohe','ashina')]==[739,740,740,742]
+ assert records['v244_taihe']['year'].endswith('（739—741）')
+ assert records['v244_taihe']['objects']==records['v243_nanzhao']['objects']==['v244_obj_taihe']
+ assert 't_piluoge' in records['v243_nanzhao']['people']
+ assert records['v244_nanping']['objects']==records['v244_census']['objects']==['v244_obj_nanping']
+ assert [records['v244_'+key]['sortYear'] for key in ('nanping','census','canal','wei_job','pond')]==[741,742,742,742,743]
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_piluoge','t_weijian','t_wangzhongsi','t_gaijiayun'))
+ print('V218 PASS: Taihe chronology, local registration, official totals, and separate grain-transfer works linked')
