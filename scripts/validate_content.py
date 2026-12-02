@@ -5295,3 +5295,22 @@ if d['version']>=199:
   chapters=articles[pid]['sections']
   assert len(chapters)>=6 and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters)
  print('V199 PASS: campaign, translation bureau and the 648 preface and 672 inscription have distinct evidence')
+
+if d['version']>=200:
+ zhenguan_end={row['id']:row for row in d['events']}
+ steps={'review':646,'collapse':646,'lingzhou':646,'delegate':646,'prefectures':647,
+        'yanran':647,'raids':647,'resettle':647,'shipyard':647,'ma_death':648,
+        'fang_memorial':648,'ship_levy':648,'tumidu_death':648,'cien':648,'kucha':648,
+        'hear':649,'death':649,'accession':649,'pagoda':652}
+ assert all(zhenguan_end['v226_'+key]['sortYear']==year for key,year in steps.items())
+ assert '闰十二月' in zhenguan_end['v226_kucha']['year']
+ assert zhenguan_end['v226_ship_levy']['category']=='社会'
+ assert {'v225_t198','v226_uyghur'}<=set(zhenguan_end['v226_prefectures']['sources'])
+ assert all(zhenguan_end['v226_'+key]['objects']==['v226_obj_wild_goose_pagoda'] for key in ('cien','pagoda'))
+ contexts={row['person']:row for row in d['reignContexts']}
+ assert {'v226_'+key for key in steps.keys()-{'accession','pagoda'}}<=set(contexts['t_taizong']['events'])
+ assert {'v226_accession','v226_pagoda'}<=set(contexts['t_gaozong']['events'])
+ assert 'v226_hear' not in contexts['t_gaozong']['events']
+ for pid in ['t_ashinasheer','t_tumidu','t_mazhou']:
+  assert len(articles[pid]['sections'])>=5 and all(chapter['events'] and chapter['sources'] for chapter in articles[pid]['sections'])
+ print('V200 PASS: late Zhenguan governance, levies, accession and temple construction have distinct dated records')

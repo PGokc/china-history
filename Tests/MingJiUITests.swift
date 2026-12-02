@@ -6607,6 +6607,57 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV226SearchOrdersZhenguanEventsByRecordedMonth() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("贞观二十年")
+        let inspection = app.buttons["search_event_v226_review"]
+        XCTAssertTrue(inspection.waitForExistence(timeout: 10))
+        let actual = app.buttons.allElementsBoundByIndex.map(\.identifier).filter { $0.hasPrefix("search_event_") }
+        let expected = ["v226_review", "v225_trial", "v226_collapse", "v43t_xiyuji", "v226_lingzhou", "v226_delegate"]
+            .map { "search_event_" + $0 }
+        XCTAssertEqual(actual.filter { expected.contains($0) }, expected)
+        shot("v226-recorded-month-order", app)
+    }
+
+    @MainActor func testV226TempleAndPagodaHaveSeparateConstructionDates() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("为文德皇后营大慈恩寺")
+        let temple = app.buttons["search_event_v226_cien"]
+        XCTAssertTrue(temple.waitForExistence(timeout: 10))
+        temple.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "慈恩寺塔始建于高宗永徽三年"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v226-temple-event", app)
+        let heritage = app.buttons["eventObject_v226_obj_wild_goose_pagoda"]
+        reach(heritage, in: app)
+        heritage.tap()
+        XCTAssertTrue(app.staticTexts["大慈恩寺与大雁塔"].firstMatch.waitForExistence(timeout: 5))
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let unesco = app.buttons["source_v226_unesco"]
+        reach(unesco, in: app)
+        XCTAssertLessThan(unesco.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v226-pagoda-sources", app)
+    }
+
     @MainActor func testV225AnsiWithdrawalPreservesAnonymousDefender() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
