@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV239CurrencyRestrictionLinksSuTingBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("江淮查括恶钱")
+        let result = app.buttons["search_event_v239_currency_end"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v239-currency-restrictions", app)
+
+        let minister = app.buttons["explore_t_suting"]
+        reach(minister, in: app)
+        minister.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["钱禁到江淮之后"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "萧隐之在江淮的做法引起怨言"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v239-su-ting", app)
+    }
+
+    @MainActor func testV239EasternCapitalBooksLinkCatalogAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("马怀素请校官书")
+        let result = app.buttons["search_event_v239_eastbooks"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let catalogue = app.buttons["eventObject_v239_obj_sibu"]
+        reach(catalogue, in: app)
+        catalogue.tap()
+        XCTAssertTrue(app.staticTexts["《群书四部录》"].firstMatch.waitForExistence(timeout: 5))
+        shot("v239-book-catalogue", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v239_biblio"], in: app)
+        let annals = app.buttons["source_v43t_jts8"]
+        reach(annals, in: app)
+        XCTAssertLessThan(annals.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v239-catalogue-sources", app)
+    }
+
     @MainActor func testV238LocustDecisionLinksLuHuaishenBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

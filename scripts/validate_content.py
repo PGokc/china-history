@@ -5580,3 +5580,22 @@ if d['version']>=212:
  assert all(len(articles[pid]['sections'])>=6 for pid in
             ('t_luhuaishen','t_xuene','t_wangjun_kaiyuan','t_yijing'))
  print('V212 PASS: early Kaiyuan appointments, recurrent locust disasters, frontier campaigns and Jianfu evidence verified')
+
+if d['version']>=213:
+ institutions={row['id']:row for row in d['events']}
+ years={'palace':714,'remit':717,'ying':717,'farm':717,'flood_gong':717,'eastbooks':717,
+        'ban':718,'luohong':718,'flood_luo':718,'salaries':718,'township':718,'returnbooks':718,
+        'cashgrain':719,'horses':719,'tomb':719,'mourning':719,'sulu':719,
+        'currency_end':720,'cabinet':720,'bookhandoff':720,'flood_gu':720,'catalogue':721}
+ assert all(institutions['v239_'+key]['sortYear']==year for key,year in years.items())
+ assert {institutions['v239_'+key]['category'] for key in years}=={'政治','军事','文化','经济','社会'}
+ assert all('v219_obj_kaiyuan' in institutions['v239_'+key]['objects']
+            for key in ('ban','cashgrain','currency_end'))
+ assert all('v239_obj_sibu' in institutions['v239_'+key]['objects']
+            for key in ('eastbooks','returnbooks','bookhandoff','catalogue'))
+ assert institutions['v239_palace']['objects']==['v239_obj_xingqing']
+ assert {'t_mahuaisu','t_chuwuliang'}<=set(institutions['v238_readers']['people'])
+ assert {'t_songjing','t_suting'}<=set(institutions['v239_currency_end']['people'])
+ assert all(len(articles[pid]['sections'])>=6 for pid in
+            ('t_songqingli','t_suting','t_mahuaisu','t_chuwuliang'))
+ print('V213 PASS: currency mechanisms, regional administration and successive phases of court cataloguing linked')
