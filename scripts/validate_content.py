@@ -5245,3 +5245,30 @@ if d['version']>=197:
   chapters=[chapter for chapter in articles[pid]['sections'] if '_v223_' in chapter['id']]
   assert len(chapters)==5 and all(chapter['people'] and chapter['events'] and chapter['sources'] for chapter in chapters)
  print('V197 PASS: five histories, Zhaoling evidence, clan ranking and Gaochang annexation link to separate dated events')
+
+if d['version']>=198:
+ succession_events={event['id']:event for event in d['events']}
+ steps={'v60t_m01':640,'v43t_wencheng':641,'v224_simo_cross':641,'v224_nuozhen':641,
+        'v224_kuodizhi':642,'v224_register':642,'v224_diary':642,'v224_wei_death':643,
+        'v224_gallery':643,'v224_hearing':643,'v224_depose':643,'v224_appoint_zhi':643,
+        'v224_alliance':643,'v224_yanqi':644}
+ assert all(succession_events[eid]['sortYear']==year for eid,year in steps.items())
+ assert succession_events['v60t_m01']['peopleRoles']['t_ludongzan']=='奉命出使'
+ assert 'v224_tib_annals' in succession_events['v43t_wencheng']['sources']
+ assert {'v224_hearing','v224_depose'}<=set(next(
+  chapter for chapter in articles['t_lichengqian']['sections'] if chapter['id']=='t_lichengqian_v222_4'
+ )['events'])
+ assert succession_events['v224_appoint_zhi']['peopleRoles']['t_gaozong']=='受立为皇太子'
+ assert succession_events['v224_kuodizhi']['objects']==['v224_obj_kuodizhi']
+ assert succession_events['v60t_m01']['objects']==['v60_obj_bunian']
+ links={(link['from'],link['to'],link['kind']) for link in d['familyLinks']}
+ assert {('t_litai','t_changsun_empress','mother'),('t_gaozong','t_changsun_empress','mother'),
+         ('t_wencheng_princess','t_songtsengampo','spouse')}<=links
+ context=next(item for item in d['reignContexts'] if item['person']=='t_taizong')
+ assert set(steps)<=set(context['events'])
+ new_people={'t_litai','t_ashinasimo','t_yinan','t_ludongzan','t_songtsengampo'}
+ assert new_people<=set(context['people'])
+ for pid in new_people:
+  chapters=[chapter for chapter in articles[pid]['sections'] if '_v224_' in chapter['id']]
+  assert len(chapters)==5 and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters)
+ print('V198 PASS: Tang-Tibetan diplomacy, frontier settlement and the 643 succession link to dated evidence and heritage')

@@ -32,10 +32,10 @@ enum SourceProvenance: String {
         let heritageHosts = ["ncha.gov.cn", "whc.unesco.org", "kaogu.cssn.cn", "cach.org.cn", "ihchina.cn", "fhac.com.cn", "qingxiling.com", "shanxiqianling.com"]
         if heritageHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.hasPrefix("wwj.") || title.contains("考古") || title.contains("文化遗产") { return .heritage }
 
-        let archiveHosts = ["nlc.cn", "ncl.edu.tw", "loc.gov", "fjlib.net", "commons.wikimedia.org", "saac.gov.cn", "nbdaj.gov.cn", "sdaj.hunan.gov.cn", "library.metro.tokyo.lg.jp", "gpi.culture.tw"]
+        let archiveHosts = ["nlc.cn", "ncl.edu.tw", "loc.gov", "fjlib.net", "commons.wikimedia.org", "saac.gov.cn", "nbdaj.gov.cn", "sdaj.hunan.gov.cn", "library.metro.tokyo.lg.jp", "gpi.culture.tw", "otdo.aa-ken.jp"]
         if archiveHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.contains("archive") || sourceHost.hasPrefix("lib.") || sourceHost.hasPrefix("memory.") { return .archive }
 
-        let scholarshipHosts = ["cssn.cn", "nopss.gov.cn", "cambridge.org", "academic.oup.com", "plato.stanford.edu", "britannica.com", "qinghistory.cn"]
+        let scholarshipHosts = ["cssn.cn", "nopss.gov.cn", "cambridge.org", "academic.oup.com", "plato.stanford.edu", "britannica.com", "qinghistory.cn", "cuhk.edu.hk"]
         if scholarshipHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.hasSuffix(".edu.cn") || sourceHost.hasSuffix(".ac.cn") || sourceHost.hasSuffix(".cas.cn") || sourceHost.hasSuffix(".sinica.edu.tw") || sourceHost.hasSuffix(".harvard.edu") || sourceHost.hasSuffix(".uchicago.edu") { return .scholarship }
 
         let newsHosts = ["chinanews.com.cn", "xinhuanet.com", "people.com.cn"]

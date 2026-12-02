@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV224WenchengDepartureIncludesTibetanManuscript() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("文成公主入吐蕃")
+        let result = app.buttons["search_event_v43t_wencheng"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let painting = app.buttons["eventObject_v60_obj_bunian"]
+        reach(painting, in: app)
+        shot("v224-wencheng-departure", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let manuscript = app.buttons["source_v224_tib_annals"]
+        reach(manuscript, in: app)
+        let provenance = app.staticTexts["sourceKind_v224_tib_annals"]
+        XCTAssertTrue(provenance.exists)
+        XCTAssertTrue(provenance.label.contains("图像与档案"))
+        XCTAssertLessThan(manuscript.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v224-wencheng-manuscript-source", app)
+    }
+
+    @MainActor func testV224JinPrinceIsAppointedBeforeAccession() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("晋王李治")
+        let result = app.buttons["search_event_v224_appoint_zhi"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "立储在643年，即位在649年"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v224-li-zhi-appointed", app)
+        let liTai = app.buttons["explore_t_litai"]
+        reach(liTai, in: app)
+        liTai.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["王府学士如何写出《括地志》"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "今天读到的是残文和后人辑校本"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v224-li-tai-geography-chapter", app)
+    }
+
     @MainActor func testV223ZhaolingFuneralLinksHorseReliefAndSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
