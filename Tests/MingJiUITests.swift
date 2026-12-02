@@ -6607,6 +6607,103 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV271FiscalSurveyShowsCoverageAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("汇报户口")
+        let result = app.buttons["search_event_v271_census_807"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和二年（807）"].exists)
+        shot("v271-census-event", app)
+
+        let reading = app.buttons["eventObject_v271_obj_census"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["李吉甫《元和国计簿》"].waitForExistence(timeout: 8))
+        let scope = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "十五道七十一州")).firstMatch
+        reach(scope, in: app)
+        shot("v271-census-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v271_t237"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v271-census-sources", app)
+    }
+
+    @MainActor func testV271LutouPassLinksToGaoChongwenBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("鹿头关西粮路")
+        let result = app.buttons["search_event_v271_lutou_supplies"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和元年九月（806）"].exists)
+        shot("v271-lutou-event", app)
+
+        let reading = app.buttons["eventObject_v271_obj_lutou"]
+        reach(reading, in: app)
+        XCTAssertTrue(reading.exists)
+        let general = app.buttons["explore_t_gaochongwen"]
+        reach(general, in: app)
+        general.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "高崇文")
+        shot("v271-gao-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["从长武军府的备粮练兵起步"]
+        reach(chapter, in: app)
+        shot("v271-gao-article", app)
+    }
+
+    @MainActor func testV271SpecialExamConnectsToWheatHarvestPoem() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("元和初策试制举")
+        let result = app.buttons["search_event_v271_exam_806"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和元年四月（806）"].exists)
+        shot("v271-exam-event", app)
+
+        let policies = app.buttons["eventObject_v271_obj_special_exam"]
+        reach(policies, in: app)
+        XCTAssertTrue(policies.exists)
+        let poem = app.buttons["eventObject_v271_obj_wheat"]
+        reach(poem, in: app)
+        poem.tap()
+        XCTAssertTrue(app.staticTexts["白居易《观刈麦》"].waitForExistence(timeout: 8))
+        shot("v271-wheat-reading", app)
+    }
+
     @MainActor func testV270ShunzongReadingLinksIllnessAndSuccession() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

@@ -1,5 +1,5 @@
 {
-  "version": 244,
+  "version": 245,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3774,7 +3774,12 @@
       "parent": "t_shunzong",
       "sources": [
         "v43t_jts14",
-        "v43t_jts15"
+        "v43t_jts15",
+        "v269_t236",
+        "v271_t237",
+        "v271_gao",
+        "v271_du",
+        "v269_qi"
       ],
       "dynasty": "tang"
     },
@@ -16762,7 +16767,11 @@
       "note": "作品中的讽谕对象和作者实际施政需分别核对。",
       "parent": null,
       "sources": [
-        "v60_jts166"
+        "v60_jts166",
+        "v60_tang_overview",
+        "v271_t237",
+        "v271_policy",
+        "v271_wheat"
       ],
       "dynasty": "tang"
     },
@@ -28581,7 +28590,9 @@
       "sources": [
         "v269_qi",
         "v267_t235",
-        "v269_t236"
+        "v269_t236",
+        "v271_t237",
+        "v43t_jts14"
       ]
     },
     {
@@ -28680,6 +28691,104 @@
         "v60_jts160",
         "v270_court",
         "v269_t236"
+      ]
+    },
+    {
+      "id": "t_gaochongwen",
+      "name": "高崇文",
+      "call": "长武守将，出斜谷，进梓州与成都",
+      "summary": "早年从平卢军，后来随韩全义镇长武。元和元年奉朝命率军入蜀，经梓州、鹿头关攻取成都，随后任西川节度使。次年自请出镇西北。",
+      "note": "同时出兵的还有李元奕、严砺等，分路进军与主帅职任可分别查读。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗末至元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v271_gao",
+        "v271_t237",
+        "v43t_jts14",
+        "v271_du",
+        "v265_wei"
+      ]
+    },
+    {
+      "id": "t_liubi_xichuan",
+      "name": "刘辟",
+      "call": "由韦皋幕僚接掌西川，争领三川后兵败",
+      "summary": "曾任韦皋幕中的支度副使。805年韦皋死后自领西川军务，唐廷一度授节。次年要求兼领三川，未准后围攻梓州，被进讨军击败。",
+      "note": "读 bì。唐廷一度承认其西川职任，后来因先后发生的军事冲突削其官爵。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗末至元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v271_liu",
+        "v271_t237",
+        "v269_t236",
+        "v265_wei",
+        "v43t_jts14",
+        "v271_gao"
+      ]
+    },
+    {
+      "id": "t_duhuangshang",
+      "name": "杜黄裳",
+      "call": "曾在郭子仪幕府任事，宪宗初荐高崇文讨蜀",
+      "summary": "登进士与宏辞科，曾掌朔方留务。顺宗末参与监国议论，李纯听政时入相。元和初主张由朝廷选帅，举高崇文讨刘辟，807年出领河中。",
+      "note": "杜黄裳与杜佑是两位宰相，在元和初年承担的职任各异。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗末至元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v271_du",
+        "v271_t237",
+        "v269_t236",
+        "v271_gao"
+      ]
+    },
+    {
+      "id": "t_lijifu",
+      "name": "李吉甫",
+      "call": "宪宗初年入相，汇编全国赋税与供军资料",
+      "summary": "曾任地方官，与谪居忠州的陆贽交往。宪宗即位后入翰林，807年与武元衡同入相，同年上《元和国计簿》。",
+      "note": "《元和国计簿》的统计口径需随被计入的地区、户数和兵粮来源一同阅读。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗末至元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v271_jifu",
+        "v271_t237",
+        "v269_t236",
+        "v43t_jts14"
+      ]
+    },
+    {
+      "id": "t_lixun",
+      "name": "李巽",
+      "call": "由地方观察使入朝，继杜佑掌度支盐铁",
+      "summary": "明经出身，历任州县和地方观察使。顺宗时入为兵部侍郎，后入度支盐铁。806年杜佑请解财赋职务，举李巽接替。",
+      "note": "巽读 xùn。史书记税课与运米数字多用来比较历任使臣，不能直接代表民户境况。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗末至元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v271_xun",
+        "v271_t237",
+        "v271_jifu",
+        "v269_qi"
       ]
     }
   ],
@@ -41943,6 +42052,60 @@
       "title": "韩愈《顺宗实录》卷三至五",
       "url": "https://zh.wikisource.org/zh-hans/全唐文/卷0561",
       "note": "可与《旧唐书·顺宗纪》核对册太子、监国、传位与改元的顺序。"
+    },
+    {
+      "id": "v271_t237",
+      "title": "《资治通鉴》卷二百三十七",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷237",
+      "note": "记元和元年西川战事、制举和财赋更替，并载次年镇海事变及《元和国计簿》数据。"
+    },
+    {
+      "id": "v271_gao",
+      "title": "《旧唐书》卷一百五十一·高崇文传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷151#高崇文",
+      "note": "记高崇文从长武出兵、梓州及鹿头关战事、入成都和改任邠宁。"
+    },
+    {
+      "id": "v271_liu",
+      "title": "《旧唐书》卷一百四十·韦皋传附刘辟",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷140#附_劉辟",
+      "note": "记刘辟以进士入韦皋幕，韦皋死后领军府，继而求兼三川并出兵东川。"
+    },
+    {
+      "id": "v271_du",
+      "title": "《旧唐书》卷一百四十七·杜黄裳传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷147#杜黃裳",
+      "note": "记杜黄裳由朔方幕府入朝，参与监国议论及推荐高崇文讨蜀。"
+    },
+    {
+      "id": "v271_jifu",
+      "title": "《旧唐书》卷一百四十八·李吉甫传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷148#李吉甫",
+      "note": "可核对李吉甫地方履历、入相与所撰《元和国计簿》。"
+    },
+    {
+      "id": "v271_xun",
+      "title": "《旧唐书》卷一百二十三·李巽传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷123#李巽",
+      "note": "记李巽由州县及地方观察使入财赋部门，载榷利收入与江淮运米数字。"
+    },
+    {
+      "id": "v271_policy",
+      "title": "白居易《对才识兼茂明于体用策》",
+      "url": "https://zh.wikisource.org/zh-hant/對才識兼茂明於體用策_(白居易)",
+      "note": "元和初制举策文，可与元稹同题策及任官记载对读。"
+    },
+    {
+      "id": "v271_yuan",
+      "title": "元稹《对才识兼茂明于体用策》",
+      "url": "https://zh.wikisource.org/wiki/對才識兼茂明於體用策_(元稹)",
+      "note": "保存元稹对制科题目的系统回答，可与其任拾遗后的奏议分读。"
+    },
+    {
+      "id": "v271_wheat",
+      "title": "白居易《观刈麦》",
+      "url": "https://zh.wikisource.org/zh/觀刈麥",
+      "note": "诗题下注时为盩厔县尉，记录麦收、拾穗及诗人对俸粮与赋税的反思。"
     }
   ],
   "relations": [
@@ -48649,16 +48812,26 @@
     {
       "id": "v43t_xichuan",
       "year": "806年",
-      "title": "讨平刘辟",
-      "body": "刘辟在西川扩张并抗命，宪宗派军进讨，唐军取成都，刘辟被擒。",
-      "impact": "中央通过一次成功军事行动增强干预藩镇的信心。",
+      "title": "元和初年西川、东川改派节帅",
+      "body": "韦皋去世后，西川刘辟获朝廷暂准领镇。次年围攻东川治所梓州后，遭高崇文等进讨。成都攻克后，唐廷重设西川、东川节帅并调整六州隶属。",
+      "impact": "可按梓州易手、鹿头关补给、成都接管以及六州改隶几条事件了解这场政军变动。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
-        "t_xianzong"
+        "t_xianzong",
+        "t_liubi_xichuan",
+        "t_gaochongwen",
+        "t_duhuangshang"
       ],
       "sources": [
-        "v43t_jts14"
+        "v43t_jts14",
+        "v271_t237",
+        "v271_gao",
+        "v271_du",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
       ]
     },
     {
@@ -142459,6 +142632,911 @@
         "v43t_jts14"
       ],
       "objects": []
+    },
+    {
+      "id": "v271_wei_dies",
+      "year": "永贞元年八月（805）",
+      "sortYear": 805,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "韦皋去世，刘辟自行掌西川留务",
+      "body": "长期领西川的韦皋在成都去世，原支度副使刘辟自为留后，后使军将上表求节。",
+      "impact": "由幕府官主持眼前事务，与得到正式节度任命分属不同步骤。朝廷一度不许，并另派袁滋。",
+      "people": [
+        "t_xianzong",
+        "t_weigao",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时西川出现继任争议",
+        "t_weigao": "在任去世",
+        "t_liubi_xichuan": "自为西川留后"
+      },
+      "sources": [
+        "v269_t236",
+        "v265_wei",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_yuan_recalled",
+      "year": "永贞元年秋冬（805）",
+      "sortYear": 805,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "袁滋奉命赴西川，刘辟不受征召",
+      "body": "朝廷先派袁滋安抚剑南等地，后正式任命他为西川节度使，征刘辟入朝。刘辟拥兵拒绝，袁滋未能前往接镇，后被贬。",
+      "impact": "刘辟由暂掌军府转而抗拒朝命。外地受命的袁滋并未入成都主持西川。",
+      "people": [
+        "t_xianzong",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣袁滋接办并征刘辟入朝",
+        "t_liubi_xichuan": "拒绝离开西川"
+      },
+      "sources": [
+        "v269_t236",
+        "v271_liu",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_liu_appointed",
+      "year": "永贞元年十二月（805—806）",
+      "sortYear": 805,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷暂许刘辟知西川节度事",
+      "body": "刘辟拒征后，宪宗以刚即位，先让刘辟知西川节度事。谏官韦丹进言不可纵任；朝廷随后任韦丹为东川节度使。",
+      "impact": "先承认西川主事者、后用兵征讨，是两阶段决策。朝廷此时并未应允兼领东川等地。",
+      "people": [
+        "t_xianzong",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "一度准刘辟领西川",
+        "t_liubi_xichuan": "获授节度副使、知节度事"
+      },
+      "sources": [
+        "v269_t236",
+        "v271_liu",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_yuanhe",
+      "year": "元和元年正月2日（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宪宗颁赦，改元元和",
+      "body": "宪宗在805年已经即位，次年正月颁赦改元元和。《通鉴》把朝见太上皇和改元分别记在正月初一、初二。",
+      "impact": "永贞与元和的更迭跨到下一年。宪宗即位礼与元和年号启用相隔数月。",
+      "people": [
+        "t_xianzong",
+        "t_shunzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "颁赦改元",
+        "t_shunzong": "当时尚为太上皇"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v270_obj_succession"
+      ]
+    },
+    {
+      "id": "v271_shun_dies",
+      "year": "元和元年正月19日（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "太上皇李诵卒于兴庆宫",
+      "body": "顺宗传位退居兴庆宫后，于元和元年正月去世。宪宗时朝廷随后为他议谥，秋天葬丰陵。",
+      "impact": "李诵退出帝位在805年，去世在806年。两年间的事不宜都编入在位政绩。",
+      "people": [
+        "t_xianzong",
+        "t_shunzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时顺宗去世",
+        "t_shunzong": "于兴庆宫去世"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v270_obj_succession"
+      ]
+    },
+    {
+      "id": "v271_zi_siege",
+      "year": "元和元年正月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "刘辟求兼三川被拒，发兵围梓州",
+      "body": "朝廷不许刘辟扩大所辖军镇，刘辟遣兵围东川治所梓州，欲以旧幕僚卢文若领东川。幕僚林蕴反对出兵，受贬。",
+      "impact": "西川幕府内部亦有反对意见。围梓州使西川争继转入两个军镇之间的实际交战。",
+      "people": [
+        "t_xianzong",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "未许刘辟兼领三川",
+        "t_liubi_xichuan": "发军围东川"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_gao_commands",
+      "year": "元和元年正月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "杜黄裳荐高崇文，唐军分道入蜀",
+      "body": "杜黄裳举长武守将高崇文，主张专责其军事。朝廷命高崇文为前军、李元奕为次军，并令山南西道严砺协同。",
+      "impact": "应分清中书举荐、朝廷发兵、几路军实际走向及随后统兵权限。",
+      "people": [
+        "t_xianzong",
+        "t_duhuangshang",
+        "t_gaochongwen",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命分路用兵",
+        "t_duhuangshang": "荐高崇文并请专责军事",
+        "t_gaochongwen": "受命为前军主将",
+        "t_lijifu": "当时以翰林身份亦劝讨蜀"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_du",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v271_xingyuan_discipline",
+      "year": "元和元年正月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "唐军经兴元，旅店纠纷受到严厉军法处置",
+      "body": "高崇文部自长武出兵、经过兴元。传记和编年史均举军士损坏旅店食具、被主将处死的例子。",
+      "impact": "材料以此事说明行军约束很严，也显示出军法处置的严酷。个案不能证明全军沿途所作所为。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时出讨西川",
+        "t_gaochongwen": "率部经兴元并执行军法"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_zi_lost",
+      "year": "元和元年正月至二月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "梓州一度失守，山南军另拔剑州",
+      "body": "围梓州后，刘辟军攻入东川治所、扣押李康。二月山南西道严砺部攻下剑州。",
+      "impact": "梓州是东川治所，剑州在北面交通路上。此时唐军各路先后与西川兵交战。",
+      "people": [
+        "t_xianzong",
+        "t_liubi_xichuan",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时分兵救东川",
+        "t_liubi_xichuan": "攻陷梓州并俘李康",
+        "t_gaochongwen": "另路向梓州推进"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_zi_recovered",
+      "year": "元和元年三月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "高崇文从阆州进入梓州，唐廷削刘辟官爵",
+      "body": "高崇文由阆州向梓州推进，西川守将邢泚退走。刘辟释放李康求免，高崇文以失守为由处死李康。朝廷随后削刘辟官爵。",
+      "impact": "梓州易手、处置李康和削刘辟官爵是几件相继的事。成都此时仍在刘辟手中。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下制削刘辟官爵",
+        "t_gaochongwen": "入梓州并处置李康",
+        "t_liubi_xichuan": "失梓州后送还俘将"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_xia_rejects",
+      "year": "元和元年三月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "杨惠琳拒绝交出夏绥，夏州军中另有处置",
+      "body": "韩全义被令致仕后，朝廷派李演领夏绥。权掌军务的杨惠琳拥兵拒绝。唐廷令河东、天德军合击，夏州兵马使张承金先杀杨惠琳。",
+      "impact": "此事和讨蜀同时发生。地方内部处置先于外镇接管，结果有别于持续数月的西川之战。",
+      "people": [
+        "t_xianzong",
+        "t_hanquanyi",
+        "t_duhuangshang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣别镇进讨",
+        "t_hanquanyi": "致仕前曾让外甥杨惠琳暂掌军务",
+        "t_duhuangshang": "主张韩全义致仕"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_du"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v271_gao_east",
+      "year": "元和元年四月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "韦丹请以梓州任高崇文，朝廷准其领东川",
+      "body": "韦丹赴汉中后上言，高崇文远来作战，补给须有依托，请由他兼掌梓州。宪宗任高崇文知东川节度事。",
+      "impact": "东川由此成为出兵者的地方依托。后面高崇文改镇西川，属于成都攻克以后的任命。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任高崇文领东川",
+        "t_gaochongwen": "在任务期间取得东川职权"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v271_audit_removed",
+      "year": "元和元年四月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "察江淮的潘孟阳去盐铁转运副使职",
+      "body": "此前奉命察江淮税课的潘孟阳，史书称其出使途中聚宴、受贿。宪宗闻报，改任潘为大理卿，解除度支盐铁转运副使职。",
+      "impact": "出使察民间疾苦是原有任务，副使被更换是朝廷的后续处置。史籍未因此留下逐州调查的完整报告。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "调整潘孟阳职务"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_t236"
+      ],
+      "objects": [
+        "v262_obj_luzhi"
+      ]
+    },
+    {
+      "id": "v271_exam_806",
+      "year": "元和元年四月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "元和初策试制举，元稹与白居易等入选",
+      "body": "朝廷举行制举策试，史书列元稹、独孤郁、白居易、萧俛、沈传师等。随后元稹除右拾遗，白居易为盩厔县尉兼集贤校理。",
+      "impact": "两人的同题对策可以对读。制科答卷的议政与后来上任办事，发生在不同场合。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时策试并任官",
+        "t_baijuyi": "应制举，后任县尉兼集贤校理"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_policy",
+        "v271_yuan"
+      ],
+      "objects": [
+        "v271_obj_special_exam",
+        "v271_obj_wheat"
+      ]
+    },
+    {
+      "id": "v271_xun_takes",
+      "year": "元和元年四月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "杜佑请解财赋使职，李巽接领度支盐铁",
+      "body": "杜佑请求卸任财赋使职，并举此前任副使的李巽。宪宗加杜佑司徒，令李巽主管度支、盐铁转运。",
+      "impact": "相位与财赋使职可以分授。史书记李巽后来课入和运米增多，先后数年的指标应分别读。",
+      "people": [
+        "t_xianzong",
+        "t_duyou",
+        "t_lixun"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任李巽掌财赋",
+        "t_duyou": "辞领财赋并荐李巽",
+        "t_lixun": "由副使接掌度支盐铁"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_xun"
+      ],
+      "objects": [
+        "v271_obj_census",
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v271_remonstrances",
+      "year": "元和元年春夏（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "元稹请恢复面奏并限制额外贡献",
+      "body": "元稹任右拾遗后上疏说谏官常来不及在诏令发出前进言，请增加召对等机会，并列恢复正牙奏事、限制不时贡献等项目。",
+      "impact": "奏议承接德宗后期改奏事渠道和顺宗限进奉的问题。可查的是元稹提出了哪些做法。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到元稹奏疏"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_yuan"
+      ],
+      "objects": [
+        "v271_obj_special_exam"
+      ]
+    },
+    {
+      "id": "v271_lutou_first",
+      "year": "元和元年六月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "官军在鹿头关交战并取附近高地",
+      "body": "刘辟在鹿头关设栅防御。高崇文部在关前交战，又令高霞寓攻夺万胜堆，再向德阳、汉州等地进军。",
+      "impact": "攻取制高处与入秋时关栅守将投降分属不同战事。鹿头关的攻防持续数月。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时官军推进",
+        "t_gaochongwen": "调军攻关外高地",
+        "t_liubi_xichuan": "设栅拦截"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_xian_orders",
+      "year": "元和元年七月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "唐廷命续援西川诸军听高崇文调遣",
+      "body": "高崇文接连奏捷。唐廷另下诏书，后续援兵到西川均听高崇文处分。",
+      "impact": "下一步合兵需要明定命令链。可与贞元时讨淮西诸军屡不相协的经历相参。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "诏援军归高崇文调度",
+        "t_gaochongwen": "负责指挥后续援军"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_du",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v271_fengling",
+      "year": "元和元年七月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "李诵葬丰陵，庙号顺宗",
+      "body": "太上皇李诵于当年正月去世，朝廷后来上谥，七月葬入丰陵，庙号顺宗。",
+      "impact": "传位、去世、下葬分别有明确时点。丰陵与上一年德宗的崇陵属于不同山陵礼仪。",
+      "people": [
+        "t_xianzong",
+        "t_shunzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时办理丰陵山陵",
+        "t_shunzong": "葬丰陵并定庙号"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v270_obj_succession"
+      ]
+    },
+    {
+      "id": "v271_lutou_supplies",
+      "year": "元和元年九月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "鹿头关西粮路被断，守将相继降",
+      "body": "河东将阿跌光颜来会高崇文，在鹿头关以西截断运输。西川关栅将领李文悦、仇良辅随后先后降唐。",
+      "impact": "夏天攻取附近高地以后，守关仍有兵。入秋粮路失去，关防瓦解，唐军才得以继续向成都推进。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时官军过关推进",
+        "t_gaochongwen": "接收关栅降兵",
+        "t_liubi_xichuan": "所部失去鹿头关防线"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v271_chengdu",
+      "year": "元和元年九月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "高崇文入成都，刘辟西逃后被擒",
+      "body": "鹿头关失守后，高崇文直入成都。刘辟、卢文若西逃，唐军派高霞寓等追击，最终擒获刘辟并押赴长安。",
+      "impact": "成都攻克、刘辟被擒与押解抵京处死是相继事件，时间各异。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时官军攻克成都",
+        "t_gaochongwen": "入城并遣军追击",
+        "t_liubi_xichuan": "自成都西逃后被俘"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14",
+        "v271_gao",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_chengdu_shops",
+      "year": "元和元年九月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "唐军入成都后接办军府，旧僚受到分别处置",
+      "body": "《通鉴》记唐军入城后屯驻，市肆未惊。高崇文大体沿用韦皋留下的军府旧规，并接纳或举荐部分旧幕僚。",
+      "impact": "关于市面的记载反映史书所述的入城秩序，缺少逐户细况。保留制度与重新任命官员可以并行。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen",
+        "t_weigao"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时成都恢复军府运转",
+        "t_gaochongwen": "整顿军府并处置旧僚",
+        "t_weigao": "其旧规与幕僚仍影响接管"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao",
+        "v265_wei"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_split_chuan",
+      "year": "元和元年十月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "西川、东川重置节帅，六州划隶东川",
+      "body": "成都既下，唐廷将资、简、陵、荣、昌、泸六州改归东川，高崇文任西川节度，严砺领东川。山南西道另任柳晟。",
+      "impact": "军事胜利之后，还须重新定管辖、节帅及驻军。六州改隶是具体可查的行政变化。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "调整东川、西川及山南西道任命",
+        "t_gaochongwen": "由东川改任西川"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14",
+        "v271_gao"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_returning_troops",
+      "year": "元和元年十月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "山南军正还乡，奉诏又赴梓州驻守",
+      "body": "山南西道士卒参与讨刘辟，归途中又奉命戍梓州。士卒怨愤，曾挟制监军。新任山南西道主帅柳晟赶至兴元慰劳并传达诏意，军士后来奉命赴戍。",
+      "impact": "攻取成都后，驻军还要重新配置。士卒原以为可回本镇，却须再次离家驻守，史书以此记军中情状。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时命还军转戍梓州",
+        "t_gaochongwen": "此前入蜀后转任西川节度"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_liu_capital",
+      "year": "元和元年十月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘辟押抵长安，朝廷下令处死",
+      "body": "刘辟在成都附近被擒后押至京师。《资治通鉴》记十月抵长安，朝廷下令处分刘辟及其亲属、同党。",
+      "impact": "押解到京在成都失守次月。后续东川、西川人事与军队调度仍在进行。",
+      "people": [
+        "t_xianzong",
+        "t_liubi_xichuan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时处置刘辟案",
+        "t_liubi_xichuan": "押至京师后被处死"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14",
+        "v271_liu"
+      ],
+      "objects": [
+        "v271_obj_lutou"
+      ]
+    },
+    {
+      "id": "v271_wuning_restored",
+      "year": "元和元年十一月（806）",
+      "sortYear": 806,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "张愔请代，濠泗二州复归武宁军",
+      "body": "张愔患病，请朝廷另择节度。唐廷命王绍代任，并将濠州、泗州复归武宁军。",
+      "impact": "这是800年徐州事变后数次分置与再调整中的一环，涉及原徐、濠、泗三州的同一条地方管辖线。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "调王绍代任并收回两州管辖"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_t236"
+      ],
+      "objects": [
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v271_jifu_chancellor",
+      "year": "元和二年正月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杜黄裳出领河中，李吉甫、武元衡入相",
+      "body": "杜黄裳由中书政务改领河中等州。宪宗任武元衡与李吉甫同平章事。《通鉴》记李吉甫向裴垍访求可用人员。",
+      "impact": "由宰相外任与继任荐举的细节，可以分辨朝廷的人事位置如何改变。",
+      "people": [
+        "t_xianzong",
+        "t_duhuangshang",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任李吉甫、武元衡入相",
+        "t_duhuangshang": "由中枢出领河中",
+        "t_lijifu": "入相并向裴垍访贤"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_du",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v271_fan_border",
+      "year": "元和二年四月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "范希朝出领朔方、灵盐，朝廷调整驻军归属",
+      "body": "朝廷任范希朝领朔方、灵、盐军务，把右神策等处驻军划归其统领。",
+      "impact": "范希朝在顺宗时接掌京西神策诸镇未成。此次他领的是北边军镇，倚赖的调度和授权各不相同。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命范希朝主管北边并调整驻军隶属"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_t236"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v271_hebei_envoy",
+      "year": "元和二年八月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘济等交章论罪，房式奉命赴河北宣慰",
+      "body": "卢龙刘济、成德王士真、义武张茂昭互相上表指责。唐廷遣给事中房式到三镇宣慰，调解不和。",
+      "impact": "朝廷在同一时期也随事采用劝解。三镇往来与西川直接用兵处在不同的地方形势中。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "派房式出面调解"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_jifu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v271_runzhou_levy",
+      "year": "元和二年十月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李锜抗拒入朝，浙西刺史与镇将分立相争",
+      "body": "唐廷征李锜入朝，改命李元素领镇海。李锜杀留后及属将，又令置于诸州的亲信处置当地刺史。常州、湖州的刺史先后反抗，唐廷发诸道军进讨。",
+      "impact": "浙西节度使署与各州刺史并不总是同向行动。有人就地反抗，有人被拘，局势在州县间也不同。",
+      "people": [
+        "t_xianzong",
+        "t_liqi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "征李锜入朝、不从后下令进讨",
+        "t_liqi": "阻命并遣亲信控制各州"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_qi",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v271_runzhou_capture",
+      "year": "元和二年十月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李锜部将与城内相应，将李锜交朝廷",
+      "body": "李锜派张子良等出兵宣州，诸将转与裴行立联络，回向润州，城内外相应。李锜被拘捕后送往京师。",
+      "impact": "朝廷已命外镇出兵，实际拘送李锜的是镇海本军将领。此事不宜概括为官军攻破润州城。",
+      "people": [
+        "t_xianzong",
+        "t_liqi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "接到本军拘送李锜的奏报",
+        "t_liqi": "为属将捕获并送京"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_qi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v271_liqi_quota",
+      "year": "元和二年十一月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李锜财产原拟运京，宪宗准留浙西抵赋",
+      "body": "李锜父子在京被处死。府库原拟将籍没财物运京，裴垍、李绛说财货取自当地，宜留给浙西百姓抵本年租赋，宪宗同意。",
+      "impact": "这是对籍没财产用途的决策，和免赋范围、各州如何折抵之间尚有执行材料待查。",
+      "people": [
+        "t_xianzong",
+        "t_liqi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "批准财物就地抵赋",
+        "t_liqi": "被籍没家财的原镇海主帅"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_qi",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v271_obj_census",
+        "v262_obj_luzhi"
+      ]
+    },
+    {
+      "id": "v271_bai_joins",
+      "year": "元和二年冬（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "白居易从盩厔县尉入翰林",
+      "body": "白居易先任盩厔尉、兼集贤校理，任内以诗文言事。元和二年朝廷召入翰林。《观刈麦》题下注记他写作时任盩厔县尉。",
+      "impact": "县尉任上所见与之后翰林职掌相异。诗中麦收、拾穗及俸粮反思，可按题注和政务材料一起读。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "召白居易入翰林",
+        "t_baijuyi": "由地方县尉改入翰林"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_wheat"
+      ],
+      "objects": [
+        "v271_obj_wheat",
+        "v271_obj_special_exam"
+      ]
+    },
+    {
+      "id": "v271_census_807",
+      "year": "元和二年（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李吉甫上《元和国计簿》，汇报户口、财赋和供军",
+      "body": "李吉甫把方镇、州县数与报户、常规赋税及官府所供军士并列上报。史书同时说明一些道没有申报户口，许多经常赋税倚赖东南。",
+      "impact": "这是根据可掌握数据形成的账册。临时调发、水旱损失与未申报户口有不同口径。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到国计簿",
+        "t_lijifu": "汇编和上报财赋户口数据"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v271_gao_leaves",
+      "year": "元和二年十月至十二月（807）",
+      "sortYear": 807,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "高崇文请求赴边，武元衡接镇西川",
+      "body": "高崇文任西川节度使后屡请到边地任职。朝廷命武元衡继掌西川，高崇文后来受任邠宁节度、京西诸军都统。",
+      "impact": "从平叛主将转为西川节度，再到邠宁，是三次职务。离蜀和新任邠宁数月内相继发生。",
+      "people": [
+        "t_xianzong",
+        "t_gaochongwen"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "安排武元衡与高崇文各自镇守",
+        "t_gaochongwen": "改任邠宁及京西都统"
+      },
+      "sources": [
+        "v271_t237",
+        "v271_gao"
+      ]
     }
   ],
   "objects": [
@@ -151401,6 +152479,90 @@
         "v270_record",
         "v43t_jts14",
         "v269_t236"
+      ]
+    },
+    {
+      "id": "v271_obj_census",
+      "title": "李吉甫《元和国计簿》",
+      "subtitle": "谁报户口，谁供应军费，国计簿怎样把两者放在一起",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_lijifu",
+        "t_duyou",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "中央看到了哪些州县\n\n李吉甫在元和二年汇集方镇、州府、县的数量，连同户口、钱谷与由官府供给的军士一起上报。《资治通鉴》录四十八方镇、二百九十五州府，另列十五道七十一州没有申报户口。地图上的行政范围比账册上真正掌握的户口范围要大。\n\n财赋集中从哪些地方来\n\n编年史所录经常赋税主要仰赖江淮、两浙和东南其他若干道，供给的军士却遍布各地。所录八道共一百四十四万户，另载由官府供给的军士八十三万余人，两项范围不同。书中户兵比是按所录口径作的概数，只据此无法判断某家实际承担了多少。\n\n有哪些开支没有算进来\n\n水旱损失和临时调发另有口径。比较天宝与元和的数据，还须考虑报户方式与军士供给制度已经改变。现存讲解依据史书转录的摘记，不以摘录替代整部账籍。",
+      "note": "《资治通鉴》于元和二年载其撮要，李吉甫本传可参。",
+      "sources": [
+        "v271_t237",
+        "v271_jifu"
+      ]
+    },
+    {
+      "id": "v271_obj_special_exam",
+      "title": "元稹、白居易的制科对策",
+      "subtitle": "同一科策问，如何把治国议论写在答卷里",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_baijuyi",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "两种取士场合\n\n两人此前已走过入仕的途径。元和元年又参与朝廷的制举策试，从题意出发陈述怎样用人、听意见和处理政事。一次制举的结果不能代替他们先前的科举与任官记录。\n\n同科之后分别去了哪里\n\n《资治通鉴》记元稹为右拾遗，白居易授盩厔尉兼集贤校理。同科选士可以通向不同部门。后来元稹奏论谏官见君的机会，白居易在地方写下麦收，均有各自的职任背景。\n\n把策文和后来奏议放在一起\n\n制举答卷回应考试所设问题，奏议则针对已在运作的官署。可比较两种文字如何选例、如何向皇帝陈说。选试、授官与具体施政的结果分别见于不同材料。",
+      "note": "两篇同题策现见古籍数字转录；策试、任职见《资治通鉴》。",
+      "sources": [
+        "v271_policy",
+        "v271_yuan",
+        "v271_t237"
+      ]
+    },
+    {
+      "id": "v271_obj_wheat",
+      "title": "白居易《观刈麦》",
+      "subtitle": "从麦收中的拾穗人，读到粮食如何变成赋税",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_baijuyi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "麦熟时劳作如何分工\n\n白居易写五月麦黄，田间有人割麦，有人送饭送水。采收在暑热中进行，时间紧，几类劳动都关系到能否及时收麦。\n\n拾麦的人为什么没有余粮\n\n诗中另有一位妇人拾取掉落的麦穗，并说家田已因输税耗尽。诗将收麦和拾穗的人放在同一处，让赋税的压力具体可见。妇人是诗中所写的人物，史料没有提供能核对其姓名的户籍。\n\n写诗人为什么谈起俸粮\n\n白居易在末尾转向自己领俸，反问为何自己不参与农桑却有余粮。题下注记当时任盩厔县尉。作品可与贞元末年韩愈的旱饥奏状对读：一篇写麦收现场，一篇请求改征收期限，观察立足点不同。",
+      "note": "诗题原注自记任盩厔县尉，作年宜放在早期官历中理解。",
+      "sources": [
+        "v271_wheat",
+        "v271_t237",
+        "v270_drought"
+      ]
+    },
+    {
+      "id": "v271_obj_lutou",
+      "title": "鹿头关与成都北路",
+      "subtitle": "从梓州到成都，关栅和粮路怎样决定进退",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_gaochongwen",
+        "t_liubi_xichuan",
+        "t_duhuangshang"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "由梓州转向成都\n\n入蜀的军队先从不同谷道进发。重新进入梓州后，高崇文等才向西川腹地进军。鹿头关与德阳、汉州等地的战事见于连续数月的记载。\n\n关口以外的高地与粮路\n\n《通鉴》记刘辟在鹿头关连设关栅，官军攻占邻近高地万胜堆。入秋河东来军又切断关西粮路。关口既要能守，还须能运入粮草。\n\n进城后还有新的安排\n\n守关者投降后，高崇文才直进成都。史书随后分写进城秩序、韦皋旧僚、东川西川的节度任用和六州改隶。由入关到复建军府，时间和主事者都有变化。",
+      "note": "这是根据唐代战事记录所作的地理导读。古关、栅、粮道的现地边界尚需考古与历史地理核对。",
+      "sources": [
+        "v271_t237",
+        "v271_gao",
+        "v271_liu"
       ]
     }
   ],
@@ -179283,7 +180445,12 @@
       "dek": "元和时期借将相、财赋和军事压力整顿藩镇，淮西胜利之后仍有财政、边镇与继承隐患。",
       "sources": [
         "v43t_jts14",
-        "v43t_jts15"
+        "v43t_jts15",
+        "v269_t236",
+        "v271_t237",
+        "v271_gao",
+        "v271_du",
+        "v269_qi"
       ],
       "sections": [
         {
@@ -179400,6 +180567,50 @@
           ],
           "people": [
             "t_peidu"
+          ]
+        },
+        {
+          "id": "t_xianzong_v271_1",
+          "title": "从安抚、任命再到分道出兵",
+          "text": "宪宗即位之初先派袁滋往西川，又一度承认刘辟主持该镇。刘辟围梓州后，朝廷改用军事。杜黄裳荐高崇文，李元奕、严砺另道进军。放在一条时间线看，安抚、换帅、准任和征讨，是面对局势变化而作的相继决策。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liubi_xichuan",
+            "t_gaochongwen",
+            "t_duhuangshang"
+          ],
+          "events": [
+            "v271_yuan_recalled",
+            "v271_liu_appointed",
+            "v271_zi_siege",
+            "v271_gao_commands"
+          ],
+          "sources": [
+            "v269_t236",
+            "v271_t237",
+            "v271_gao",
+            "v271_du"
+          ]
+        },
+        {
+          "id": "t_xianzong_v271_2",
+          "title": "两类军镇冲突如何告终",
+          "text": "西川经过关口、补给和成都入城等阶段，才由朝廷重设节帅。浙西则在诸道奉命进讨后，由本军将领擒送李锜。两案均有诏令与地方势力的互动。具体经过有区别，收尾还各涉及地方军府和财物处理。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaochongwen",
+            "t_liqi",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_split_chuan",
+            "v271_runzhou_capture",
+            "v271_liqi_quota"
+          ],
+          "sources": [
+            "v271_t237",
+            "v43t_jts14",
+            "v269_qi"
           ]
         }
       ]
@@ -257486,11 +258697,33 @@
             "t_muzong",
             "t_liuzongyuan"
           ]
+        },
+        {
+          "id": "t_baijuyi_v271_1",
+          "title": "同题制科之后为何看麦收",
+          "text": "元和元年白居易与元稹参加同题策试，授盩厔尉兼集贤校理，次年入翰林。题下注明任县尉的《观刈麦》写农家在暑热中收麦，也写拾穗者如何面对赋税。制科答卷、地方所见和后来职任分开阅读，能看出这些文字面对的听众和具体处境各有不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_exam_806",
+            "v271_bai_joins"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_policy",
+            "v271_wheat"
+          ]
         }
       ],
       "sources": [
         "v60_jts166",
-        "v60_tang_overview"
+        "v60_tang_overview",
+        "v271_t237",
+        "v271_policy",
+        "v271_wheat"
       ]
     },
     {
@@ -333090,12 +334323,52 @@
             "v269_t236",
             "v267_t235"
           ]
+        },
+        {
+          "id": "t_liqi_v271_1",
+          "title": "失去盐铁使职而留掌镇海",
+          "text": "顺宗朝调整度支盐铁后，李锜不再任全国转运使，却仍在镇海领军。先前经手盐铁财物的权限与后来控制地方军镇不是同一职任。807年宪宗征他入朝，他试图凭原来部署在各州的镇将控制地方，却遭部分刺史抵抗。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_duyou"
+          ],
+          "events": [
+            "v270_fiscal_transfer",
+            "v271_runzhou_levy"
+          ],
+          "sources": [
+            "v269_qi",
+            "v271_t237",
+            "v43t_jts14"
+          ]
+        },
+        {
+          "id": "t_liqi_v271_2",
+          "title": "被部将拘送后，家财如何处置",
+          "text": "唐廷动员外镇时，李锜命张子良等另攻宣州。诸将转而回兵，与裴行立相应，将他捕送长安。官府原拟把查没财物运走，有官员主张来源在浙西，应留当地抵赋，宪宗允许。拘送、判罪与处置财物分属不同阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_runzhou_capture",
+            "v271_liqi_quota"
+          ],
+          "sources": [
+            "v271_t237",
+            "v269_qi",
+            "v43t_jts14"
+          ]
         }
       ],
       "sources": [
         "v269_qi",
         "v267_t235",
-        "v269_t236"
+        "v269_t236",
+        "v271_t237",
+        "v43t_jts14"
       ]
     },
     {
@@ -333734,6 +335007,636 @@
         "v60_jts160",
         "v269_t236",
         "v270_court"
+      ]
+    },
+    {
+      "person": "t_gaochongwen",
+      "title": "高崇文从长武出兵到接掌西川",
+      "dek": "早年从平卢军，后来随韩全义镇长武。元和元年奉朝命率军入蜀，经梓州、鹿头关攻取成都，随后任西川节度使。次年自请出镇西北。",
+      "sections": [
+        {
+          "id": "t_gaochongwen_v271_1",
+          "title": "从长武军府的备粮练兵起步",
+          "text": "高崇文生于幽州，其先为渤海人，早年从平卢军。韩全义驻长武时，高在其部下任事。贞元十四年长武军不愿全队移往夏绥，高崇文平乱后获命驻守当地。列传记他在长武备粮练兵，这也是后来突然获诏却能很快动员的背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanquanyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v268_changwu",
+            "v271_gao_commands"
+          ],
+          "sources": [
+            "v271_gao",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_gaochongwen_v271_2",
+          "title": "被选中时还有其他进军方向",
+          "text": "宪宗初年议讨刘辟，杜黄裳推荐高崇文，朝廷命高率前军，李元奕为次军，严砺从山南西道进发。高部出斜谷，李元奕走骆谷，严砺又攻剑州。这支军队以高为主要将领，实际出师仍由来自不同地方的人和道路组成。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duhuangshang",
+            "t_xianzong",
+            "t_liubi_xichuan"
+          ],
+          "events": [
+            "v271_gao_commands",
+            "v271_zi_lost"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao",
+            "v271_du"
+          ]
+        },
+        {
+          "id": "t_gaochongwen_v271_3",
+          "title": "梓州既是目的，也是补给依托",
+          "text": "梓州一度为刘辟所破，后来高崇文自阆州入梓州。韦丹以远来部队需要供给为由，请由高崇文领东川。朝廷接受后，他的任务既包括继续向成都推进，也包括以梓州为据点安排地方军务与补给。东川任命在西川攻克之前。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_liubi_xichuan"
+          ],
+          "events": [
+            "v271_zi_lost",
+            "v271_zi_recovered",
+            "v271_gao_east"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao"
+          ]
+        },
+        {
+          "id": "t_gaochongwen_v271_4",
+          "title": "同一个关口有几次交战",
+          "text": "六月在鹿头关附近夺取万胜堆，后续行动仍须同守栅者周旋。入秋阿跌光颜断关西粮路，李文悦、仇良辅等降唐。军事进展要按占高地、截粮、受降逐项看。朝廷先前命续援部队听高崇文调遣，也改变了后续部队的命令关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_liubi_xichuan"
+          ],
+          "events": [
+            "v271_lutou_first",
+            "v271_xian_orders",
+            "v271_lutou_supplies"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao"
+          ]
+        },
+        {
+          "id": "t_gaochongwen_v271_5",
+          "title": "入城后沿用哪些旧规",
+          "text": "高崇文入成都后屯军，史书记市肆未乱，军府多按韦皋时的旧例延续。韦皋的部分旧僚被接纳或荐用。军事占领以后，钱粮、军府案件和属官任用仍须照办。高后来改领西川，原先的东川和若干州县则由朝廷重新安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_weigao",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_chengdu",
+            "v271_chengdu_shops",
+            "v271_split_chuan"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao",
+            "v265_wei"
+          ]
+        },
+        {
+          "id": "t_gaochongwen_v271_6",
+          "title": "一年后又从西川出发",
+          "text": "成都接管之后，高崇文屡次请调往边地。朝廷以武元衡接镇西川，让高改任邠宁节度及京西诸军都统。高不能以战时权力继续领东、西川，也没有因攻城就长期留在原镇。元和初的用兵、军府交接与后来的边地任事，是他经历中连续的三段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_liubi_xichuan"
+          ],
+          "events": [
+            "v271_split_chuan",
+            "v271_gao_leaves"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao"
+          ]
+        }
+      ],
+      "sources": [
+        "v271_gao",
+        "v271_t237",
+        "v271_du",
+        "v265_wei"
+      ]
+    },
+    {
+      "person": "t_liubi_xichuan",
+      "title": "刘辟如何由西川留后走向兵争",
+      "dek": "曾任韦皋幕中的支度副使。805年韦皋死后自领西川军务，唐廷一度授节。次年要求兼领三川，未准后围攻梓州，被进讨军击败。",
+      "sections": [
+        {
+          "id": "t_liubi_xichuan_v271_1",
+          "title": "科举出身，入韦皋掌下办钱谷",
+          "text": "刘辟曾由进士入仕，进入西川韦皋幕府，任支度副使。支度牵涉军府钱粮和后勤调拨。其早期在成都任职的材料可以说明韦皋死后他为何有机会暂管军府，同时须分清幕僚经手财赋与领节度使职权是两回事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_weigao",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_wei_dies"
+          ],
+          "sources": [
+            "v271_liu",
+            "v265_wei",
+            "v269_t236"
+          ]
+        },
+        {
+          "id": "t_liubi_xichuan_v271_2",
+          "title": "自为留后以后，长安先派谁来",
+          "text": "韦皋死后，刘辟自为留后，令军将上表求朝命。朝廷起初派袁滋安抚及接镇，同时欲把刘辟召入京师。刘不奉命，使袁滋无法完成接任。留后已经掌握当地事务，长安所任的新人仍须实际到任，这就是西川交接争议的起点。",
+          "kind": "史实与解读",
+          "people": [
+            "t_weigao",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_wei_dies",
+            "v271_yuan_recalled"
+          ],
+          "sources": [
+            "v269_t236",
+            "v43t_jts14",
+            "v271_liu"
+          ]
+        },
+        {
+          "id": "t_liubi_xichuan_v271_3",
+          "title": "获授西川为何还围攻梓州",
+          "text": "宪宗暂准刘辟领西川，刘仍求兼领三川。请求未获准，他发兵围东川治所梓州，希望把旧僚放在东川。推官林蕴反对而遭贬。唐廷承认其西川地位，与允许他处置东川，权限不同。两次决策之间很快发生实际交兵。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_duhuangshang"
+          ],
+          "events": [
+            "v271_liu_appointed",
+            "v271_zi_siege",
+            "v271_zi_lost"
+          ],
+          "sources": [
+            "v269_t236",
+            "v271_t237",
+            "v271_liu"
+          ]
+        },
+        {
+          "id": "t_liubi_xichuan_v271_4",
+          "title": "送回李康还是未能停战",
+          "text": "梓州一度被刘辟攻下，东川节度使李康被擒。之后高崇文军入梓州，刘送还李康，意图由此获朝廷宽免。李康却以失守受到高崇文处置，唐廷也削刘官爵。释放先前的俘将与解决两镇争执并未等同，成都仍处在战事范围内。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaochongwen",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_zi_lost",
+            "v271_zi_recovered"
+          ],
+          "sources": [
+            "v271_t237",
+            "v43t_jts14",
+            "v271_gao"
+          ]
+        },
+        {
+          "id": "t_liubi_xichuan_v271_5",
+          "title": "失去关栅，也失去成都北路",
+          "text": "刘辟先在鹿头关连营设栅。唐军占万胜堆后，双方仍继续交战。再至秋季，守关者面对粮路被截及官军合兵，先后投降。这样看西川的失利要分开读工事、交通、给养和归降，而不止是把所有交战合写成攻克成都的一日。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaochongwen",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_lutou_first",
+            "v271_lutou_supplies",
+            "v271_chengdu"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_gao",
+            "v271_liu"
+          ]
+        },
+        {
+          "id": "t_liubi_xichuan_v271_6",
+          "title": "从西逃被擒到押解长安",
+          "text": "成都被攻克，刘辟等西逃。高崇文遣兵追击，在成都以外捕获刘辟。唐廷改任军帅、调整六州隶属，刘辟则被押送长安，十月抵京后被处死。多个阶段各有参与者。可从西川军府仍沿用一些韦皋旧例看出，处置当事人和重办地方事务是两条路径。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaochongwen",
+            "t_xianzong",
+            "t_weigao"
+          ],
+          "events": [
+            "v271_chengdu",
+            "v271_chengdu_shops",
+            "v271_liu_capital",
+            "v271_split_chuan"
+          ],
+          "sources": [
+            "v271_t237",
+            "v43t_jts14",
+            "v271_gao",
+            "v271_liu"
+          ]
+        }
+      ],
+      "sources": [
+        "v271_liu",
+        "v265_wei",
+        "v269_t236",
+        "v43t_jts14",
+        "v271_t237",
+        "v271_gao"
+      ]
+    },
+    {
+      "person": "t_duhuangshang",
+      "title": "杜黄裳怎样参与元和初年的选帅和用兵",
+      "dek": "登进士与宏辞科，曾掌朔方留务。顺宗末参与监国议论，李纯听政时入相。元和初主张由朝廷选帅，举高崇文讨刘辟，807年出领河中。",
+      "sections": [
+        {
+          "id": "t_duhuangshang_v271_1",
+          "title": "从朔方幕府认识军镇",
+          "text": "杜黄裳登进士及宏辞科，入郭子仪的朔方幕府。郭入朝时曾命他掌留务。列传记他辨认伪诏和应对军中争夺，显示幕府当时要核查真伪、约束将领。后来他在朝廷参与任免节帅，正涉及诏命如何在地方取得执行。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_gao_commands"
+          ],
+          "sources": [
+            "v271_du",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_duhuangshang_v271_2",
+          "title": "劝请监国，与家中姻亲意见不同",
+          "text": "顺宗朝，杜黄裳曾劝女婿韦执谊率官员请太子代办军国事务。韦执谊有异议，史书留下两人的争执。七月李纯获命处理军国事，杜黄裳同袁滋入相。姻亲的存在说明二人能议及此事，朝廷选择和两人政见要分别判断。",
+          "kind": "史实与解读",
+          "people": [
+            "t_weizhiyi",
+            "t_shunzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v270_heir",
+            "v270_monitor"
+          ],
+          "sources": [
+            "v271_du",
+            "v269_t236"
+          ]
+        },
+        {
+          "id": "t_duhuangshang_v271_3",
+          "title": "朝中如何议论要不要进蜀",
+          "text": "刘辟围梓州以后，朝廷议论四川道路险阻，担心不易攻取。杜黄裳认为高崇文可以担责，主张让他有明确的统兵权限。宪宗采用其推荐，又听李吉甫等意见。任命决定、从何处征调各路兵和战中是否补充授权，是不同阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaochongwen",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_zi_siege",
+            "v271_gao_commands",
+            "v271_xian_orders"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_du",
+            "v271_gao"
+          ]
+        },
+        {
+          "id": "t_duhuangshang_v271_4",
+          "title": "夏绥与西川并行，处置方式有别",
+          "text": "杜黄裳请罢韩全义职务，朝廷改派夏绥主帅，杨惠琳拒命。河东、天德奉诏用兵，但夏州内部先处理了杨惠琳。对照西川经过多处交战才易手，能看出朝廷同样要确认任命，却要随各军镇对主帅的支持和外地兵力调整办法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_hanquanyi",
+            "t_gaochongwen"
+          ],
+          "events": [
+            "v271_xia_rejects",
+            "v271_chengdu"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_du"
+          ]
+        },
+        {
+          "id": "t_duhuangshang_v271_5",
+          "title": "对宪宗谈委任与奖惩",
+          "text": "史书录杜黄裳劝宪宗选合适的人负责具体事务，再按功过奖惩。他批评以往主要听近使回报而任命节帅。这里既有参与新朝整顿的说法，也有对德宗朝的政治评价。可以把其奏议同对刘辟、高崇文等人的实际任命对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_dezong",
+            "t_gaochongwen"
+          ],
+          "events": [
+            "v271_gao_commands",
+            "v271_xian_orders"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_du"
+          ]
+        },
+        {
+          "id": "t_duhuangshang_v271_6",
+          "title": "由入相转任河中",
+          "text": "元和二年朝廷以杜黄裳出领河中，李吉甫、武元衡相继入相。杜在中枢的话语权改变，而河中事务仍与方镇任命有关。列传在称其善于谋划之外，也记对其廉洁的批评。把伐蜀期间的明确职掌与这些评价分别读，可保留人物经历的不同侧面。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_jifu_chancellor"
+          ],
+          "sources": [
+            "v271_du",
+            "v271_t237"
+          ]
+        }
+      ],
+      "sources": [
+        "v271_du",
+        "v271_t237",
+        "v269_t236",
+        "v271_gao"
+      ]
+    },
+    {
+      "person": "t_lijifu",
+      "title": "李吉甫如何把地方财赋写进国计簿",
+      "dek": "曾任地方官，与谪居忠州的陆贽交往。宪宗即位后入翰林，807年与武元衡同入相，同年上《元和国计簿》。",
+      "sections": [
+        {
+          "id": "t_lijifu_v271_1",
+          "title": "地方履历中与陆贽相遇",
+          "text": "李吉甫在德宗朝经历出任地方官，曾任忠州刺史。陆贽被贬忠州后，他以尊礼相待。《资治通鉴》写两人先前曾因任免有隔阂，后来转相往来。行政经历和朝中结识各有背景，为理解他后来如何重入中枢提供可追溯的线索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luzhi",
+            "t_dezong"
+          ],
+          "events": [
+            "v267_zhongzhou",
+            "v270_recalls"
+          ],
+          "sources": [
+            "v271_jifu",
+            "v269_t236"
+          ]
+        },
+        {
+          "id": "t_lijifu_v271_2",
+          "title": "宪宗朝从翰林参与议兵",
+          "text": "宪宗即位后，李吉甫以翰林学士入近职。刘辟围东川，朝廷议讨，李吉甫也支持出兵。杜黄裳当时是宰相，高崇文是受命领军者。参与讨论、指定主将和在战场受降都分别有负责人。李吉甫后来入相，有其先前担任翰林的经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duhuangshang",
+            "t_gaochongwen",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_zi_siege",
+            "v271_gao_commands"
+          ],
+          "sources": [
+            "v271_jifu",
+            "v271_t237",
+            "v43t_jts14"
+          ]
+        },
+        {
+          "id": "t_lijifu_v271_3",
+          "title": "入相之后如何访求任官人选",
+          "text": "元和二年李吉甫由翰林改任宰相。《通鉴》说他自言久在地方、与朝中新人接触不多，向中书舍人裴垍询问人才。这个片段说明官员的推荐有既有的认知渠道。史书称后来有多人获用，逐项考察实际任官仍须查各人的任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duhuangshang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_jifu_chancellor"
+          ],
+          "sources": [
+            "v271_jifu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lijifu_v271_4",
+          "title": "为何把户赋、州县和兵籍并列",
+          "text": "李吉甫与史官汇集当时户赋、兵籍，形成《元和国计簿》。在同一份材料看到掌握的户口、常规纳赋来源和由官府给养的兵，便可以估计经常供给压力。要把这些数字用来比较，还要先看方镇是否向中央申报以及实际资料覆盖了多少州。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_duyou"
+          ],
+          "events": [
+            "v271_census_807"
+          ],
+          "sources": [
+            "v271_jifu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lijifu_v271_5",
+          "title": "东南交赋在数字里有多重要",
+          "text": "《通鉴》录国计簿称常规供给较为集中，并列举两浙、江淮等道。一些边镇或内地方镇不报户口，史书另列。由这些资料可比较哪些地区负担常规税赋、哪些在报户上缺项。不能把某道未报户口解释成该道没有居民或不承担任何费用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lixun"
+          ],
+          "events": [
+            "v271_census_807",
+            "v271_liqi_quota"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_jifu"
+          ]
+        },
+        {
+          "id": "t_lijifu_v271_6",
+          "title": "赋税账籍与地理编纂的关切",
+          "text": "本传除国计簿外，另记李吉甫编过各镇山川形势和旧事的图籍。地理资料回答哪里有州县、交通和险要；国计簿回答朝廷看到了多少人口、税物与供军。两类编纂都与实际治理相关，具体行政区和数值也须据各自的编写时间核查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_duyou"
+          ],
+          "events": [
+            "v271_census_807",
+            "v271_split_chuan"
+          ],
+          "sources": [
+            "v271_jifu",
+            "v271_t237"
+          ]
+        }
+      ],
+      "sources": [
+        "v271_jifu",
+        "v269_t236",
+        "v271_t237",
+        "v43t_jts14"
+      ]
+    },
+    {
+      "person": "t_lixun",
+      "title": "李巽怎样经手税课与江淮运米",
+      "dek": "明经出身，历任州县和地方观察使。顺宗时入为兵部侍郎，后入度支盐铁。806年杜佑请解财赋职务，举李巽接替。",
+      "sections": [
+        {
+          "id": "t_lixun_v271_1",
+          "title": "从县署和台省到地方观察使",
+          "text": "李巽以明经入仕，早年在华州和鄠县任职，后在台省及多个地方州镇任事。《旧唐书》记他做过湖南观察使和江西观察使。办州县政务和经手跨地区财赋，所核账簿与职责不同；地方任职可用来理解他进入中央财计前所积累的经验。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyou",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_xun_takes"
+          ],
+          "sources": [
+            "v271_xun",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lixun_v271_2",
+          "title": "杜佑为何先举他为副",
+          "text": "顺宗、宪宗交接后，李巽以兵部侍郎任财赋副使，杜佑还领度支、盐铁转运。后来杜佑请解使职，又举李巽代任。官员可保有原官而另领使职，同一部门正、副使也可相继交接。杜佑继续身任高官，盐铁、度支经办则转到李巽。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyou",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_xun_takes",
+            "v270_fiscal_transfer"
+          ],
+          "sources": [
+            "v271_xun",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lixun_v271_3",
+          "title": "接任者兼顾税课、专卖与运输",
+          "text": "《旧唐书》用专卖征课的收入比较李巽与较早任使的刘晏。度支、盐铁转运使既经手钱谷，也要安排运送和核验，记录中提高的收入与更多粮食抵仓是两项指标。把两者分开，才能判断史书具体在称赞一位财赋主管的什么做法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyou",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_xun_takes",
+            "v271_census_807"
+          ],
+          "sources": [
+            "v271_xun",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lixun_v271_4",
+          "title": "河阴仓到粮多少如何看",
+          "text": "李巽本传记旧有岁运江淮米到河阴的定额，一度不足，李巽任事后数年达到定额。定额是原先要求，达标是传记所记的结果。米到河阴仍只是运输节点，京师、沿途仓储或边地如何分配，不能从河阴一处到货数中直接读出。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luzhi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_xun_takes",
+            "v267_local_grain"
+          ],
+          "sources": [
+            "v271_xun",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lixun_v271_5",
+          "title": "课入增多能否说明民户改善",
+          "text": "史书统计使职任内的课收入，有的还与前任比较。可是米价、收成、战争、劳役和中间费用仍会改变居民负担。可对读陆贽关于就地购粮的意见与李吉甫稍后的国计簿，分别辨别财政运作、计入的地区和各地家庭自身的生计。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_luzhi"
+          ],
+          "events": [
+            "v271_xun_takes",
+            "v271_census_807"
+          ],
+          "sources": [
+            "v271_xun",
+            "v271_t237",
+            "v271_jifu"
+          ]
+        },
+        {
+          "id": "t_lixun_v271_6",
+          "title": "浙西的籍没财物为何可以就地抵赋",
+          "text": "李巽在中枢主管财赋时，朝廷取得李锜籍没家财。裴垍、李绛请保留在浙西抵本年租赋，宪宗批准。此处是另一项财政决定，并无史料把提议归给李巽。同一时期的两类账，可辨经常运输、税课收入及事后对某地负担作的处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liqi",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v271_liqi_quota",
+            "v271_census_807"
+          ],
+          "sources": [
+            "v271_t237",
+            "v271_xun",
+            "v269_qi"
+          ]
+        }
+      ],
+      "sources": [
+        "v271_xun",
+        "v271_t237",
+        "v271_jifu",
+        "v269_qi"
       ]
     }
   ],
@@ -369508,6 +371411,155 @@
         "v60_jts160",
         "v269_t236"
       ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_gaochongwen",
+      "role": "奉诏讨蜀、后来改镇邠宁的主将",
+      "inverse": "任其进兵并先后授东川、西川的皇帝",
+      "note": "高崇文806年讨蜀，807年底改领邠宁。",
+      "period": "元和初年",
+      "sources": [
+        "v271_gao",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_liubi_xichuan",
+      "role": "先获准领西川、后遭讨伐的节度使",
+      "inverse": "先准其知节度事、后发兵讨伐的皇帝",
+      "note": "获授西川职任之后，刘辟围攻东川。",
+      "period": "元和初年",
+      "sources": [
+        "v269_t236",
+        "v271_t237",
+        "v271_liu"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_duhuangshang",
+      "role": "举高崇文讨刘辟的宰相",
+      "inverse": "接受其选将与用兵意见的皇帝",
+      "note": "杜黄裳建议专责高崇文。",
+      "period": "元和初年",
+      "sources": [
+        "v271_du",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lijifu",
+      "role": "元和二年入相并上国计簿的官员",
+      "inverse": "任其为相并收阅国计簿的皇帝",
+      "note": "807年入相，同年上书。",
+      "period": "元和初年",
+      "sources": [
+        "v271_jifu",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lixun",
+      "role": "继杜佑主管度支、盐铁转运的使臣",
+      "inverse": "命其经办度支与盐铁的皇帝",
+      "note": "杜佑解财赋使职后由李巽接领。",
+      "period": "元和初年",
+      "sources": [
+        "v271_xun",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_shunzong",
+      "role": "传位后居兴庆宫、元和初去世的父亲",
+      "inverse": "受传位并为顺宗办理丰陵的儿子",
+      "note": "805年受禅，次年顺宗去世并葬丰陵。",
+      "period": "元和初年",
+      "sources": [
+        "v43t_jts14",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_liqi",
+      "role": "不受征召、后为镇海将士拘送的节度使",
+      "inverse": "在浙西兵变后处置并准财物抵赋的皇帝",
+      "note": "807年浙西兵变。",
+      "period": "元和初年",
+      "sources": [
+        "v269_qi",
+        "v43t_jts14",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_duhuangshang",
+      "to": "t_gaochongwen",
+      "role": "所荐举的西川前军主将",
+      "inverse": "以长武守将任其为前军的举荐者",
+      "note": "杜黄裳举荐高崇文，朝廷采纳。",
+      "period": "元和初年",
+      "sources": [
+        "v271_du",
+        "v271_gao",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_gaochongwen",
+      "to": "t_liubi_xichuan",
+      "role": "经梓州、鹿头关而最终擒获的西川主帅",
+      "inverse": "由朝廷选派进军的西川前军主将",
+      "note": "成都攻克后刘辟西逃被擒。",
+      "period": "元和初年",
+      "sources": [
+        "v271_gao",
+        "v271_t237",
+        "v271_liu"
+      ]
+    },
+    {
+      "from": "t_weigao",
+      "to": "t_liubi_xichuan",
+      "role": "曾在幕下主管部分钱谷的支度副使",
+      "inverse": "刘辟任幕僚时的西川主帅",
+      "note": "韦皋卒后，刘辟自掌军府。",
+      "period": "元和初年",
+      "sources": [
+        "v265_wei",
+        "v269_t236",
+        "v271_liu"
+      ]
+    },
+    {
+      "from": "t_duyou",
+      "to": "t_lixun",
+      "role": "任财赋副使并经举荐接替使职的官员",
+      "inverse": "先以其为副、后举荐接任的财赋主使",
+      "note": "元和元年杜佑推荐李巽接替。",
+      "period": "元和初年",
+      "sources": [
+        "v271_xun",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_luzhi",
+      "to": "t_lijifu",
+      "role": "曾在忠州礼待其为旧相的地方官",
+      "inverse": "同在忠州的贬官，李吉甫以相礼待之",
+      "note": "李吉甫任忠州刺史时与陆贽交往。",
+      "period": "元和初年",
+      "sources": [
+        "v271_jifu",
+        "v269_t236"
+      ]
     }
   ],
   "dynasties": [
@@ -378352,7 +380404,14 @@
         "t_weizhiyi",
         "t_liuyuxi",
         "t_wangshuwen",
-        "t_weicigong"
+        "t_weicigong",
+        "t_gaochongwen",
+        "t_liubi_xichuan",
+        "t_duhuangshang",
+        "t_lijifu",
+        "t_lixun",
+        "t_shunzong",
+        "t_liqi"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -378373,7 +380432,42 @@
         "v270_heir",
         "v270_monitor",
         "v270_abdication",
-        "v270_era_change"
+        "v270_era_change",
+        "v271_wei_dies",
+        "v271_yuan_recalled",
+        "v271_liu_appointed",
+        "v271_yuanhe",
+        "v271_shun_dies",
+        "v271_zi_siege",
+        "v271_gao_commands",
+        "v271_xingyuan_discipline",
+        "v271_zi_lost",
+        "v271_zi_recovered",
+        "v271_xia_rejects",
+        "v271_gao_east",
+        "v271_audit_removed",
+        "v271_exam_806",
+        "v271_xun_takes",
+        "v271_remonstrances",
+        "v271_lutou_first",
+        "v271_xian_orders",
+        "v271_fengling",
+        "v271_lutou_supplies",
+        "v271_chengdu",
+        "v271_chengdu_shops",
+        "v271_split_chuan",
+        "v271_returning_troops",
+        "v271_liu_capital",
+        "v271_wuning_restored",
+        "v271_jifu_chancellor",
+        "v271_fan_border",
+        "v271_hebei_envoy",
+        "v271_runzhou_levy",
+        "v271_runzhou_capture",
+        "v271_liqi_quota",
+        "v271_bai_joins",
+        "v271_census_807",
+        "v271_gao_leaves"
       ],
       "sources": [
         "v43t_jts14",
@@ -378386,7 +380480,16 @@
         "v269_t236",
         "v270_court",
         "v270_guard",
-        "v270_record_end"
+        "v270_record_end",
+        "v271_t237",
+        "v271_gao",
+        "v271_liu",
+        "v271_du",
+        "v271_jifu",
+        "v271_xun",
+        "v271_policy",
+        "v271_yuan",
+        "v271_wheat"
       ],
       "note": ""
     },

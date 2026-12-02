@@ -6160,3 +6160,31 @@ if d['version'] >= 244:
   item = items['v270_obj_' + key]
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
  print('V244 PASS: two imperial successions, Zhenyuan–Yongzhen boundary, drought evidence, fiscal decrees and two-stage exiles verified')
+
+if d['version'] >= 245:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v271_')]
+ assert len(additions) >= 35 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ stages = [records['v271_' + key] for key in
+           ('liu_appointed','zi_siege','zi_recovered','lutou_first','lutou_supplies','chengdu','liu_capital')]
+ assert [row['sortYear'] for row in stages] == [805, 806, 806, 806, 806, 806, 806]
+ assert [part in row['year'] for row,part in zip(stages,('十二月','正月','三月','六月','九月','九月','十月'))] == [True] * 7
+ assert all('v271_obj_lutou' in row['objects'] for row in stages)
+ assert records['v271_yuanhe']['year'] == '元和元年正月2日（806）'
+ assert records['v270_xian_succeeds']['sortYear'] < records['v271_yuanhe']['sortYear']
+ assert records['v271_exam_806']['objects'] == ['v271_obj_special_exam','v271_obj_wheat']
+ assert '十五道七十一州' in items['v271_obj_census']['body']
+ assert records['v271_liqi_quota']['objects'][0] == 'v271_obj_census'
+ for pid in ('t_gaochongwen','t_liubi_xichuan','t_duhuangshang','t_lijifu','t_lixun'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v271_')]
+  assert len(sections) >= 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 515, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('census','special_exam','wheat','lutou'):
+  item = items['v271_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+ print('V245 PASS: staged Sichuan campaigns, the Yuanhe boundary, direct exam texts, census coverage and five long readings verified')
