@@ -6433,3 +6433,28 @@ if d['version'] >= 254:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V254 PASS: Baoli petitions, Yangzhou canal and poems, military appointments and Wenzong investiture verified')
+
+if d['version'] >= 255:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wenzong')
+ additions = [row for row in records.values() if row['id'].startswith('v281_')]
+ assert len(additions) == 40 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert {records[key]['year'] for key in ('v43t_wenzong_retrench','v281_court_release','v281_supply_quota')} == {'宝历二年十二月（826—827）'}
+ for first, second in (('exam_held','exam_result'),('dizhou_attack','dizhou_taken'),('farm_book','waterwheel')):
+  assert records['v281_' + first]['year'] != records['v281_' + second]['year']
+ assert '太和二年闰三月' in records['v281_exam_result']['year'] and '此前已中进士' in records['v281_exam_result']['impact']
+ assert '五月' in records['v281_reroute']['year'] and '李同捷后来拒绝离开横海' in records['v281_reroute']['impact']
+ assert '本纪把诏集朝臣系于六月' in records['v281_yin_debate']['impact']
+ for pid in ('t_liufen_tang','t_litongjie','t_gaoyu_tang','t_wangzhixing','t_yinyou_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v281_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('court','exam','henghai','officers','fields','supplies'):
+  item = items['v281_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V255 PASS: court decrees, Liu Fen examination, Henghai stages, rural irrigation and six readings verified')

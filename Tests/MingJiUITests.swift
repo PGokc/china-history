@@ -6607,8 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV281CourtCutsOpenDecreeAndSource() {
+        let app = openSearchEvent("文宗诏遣放无职掌宫人", id: "v281_court_release")
+        XCTAssertTrue(app.staticTexts["宝历二年十二月（826—827）"].exists)
+        let reading = app.buttons["eventObject_v281_obj_court"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["文宗初诏中的宫人、教坊与供给"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "名额，编年作约数")).firstMatch, in: app)
+        shot("v281-court-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let decree = app.buttons["source_v280_wen"]
+        reach(decree, in: app)
+        XCTAssertLessThan(decree.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v281-court-sources", app)
+    }
+
+    @MainActor func testV281ExamResultOpensLiuFenBiography() {
+        let app = openSearchEvent("刘蕡落第", id: "v281_exam_result")
+        XCTAssertTrue(app.staticTexts["太和二年闰三月（828）"].exists)
+        shot("v281-exam-result", app)
+        let person = app.buttons["explore_t_liufen_tang"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "刘蕡")
+        shot("v281-liufen-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["两次应试各是哪一科"], in: app)
+        shot("v281-liufen-reading", app)
+    }
+
+    @MainActor func testV281HenghaiReassignmentShowsSeparateAppointments() {
+        let app = openSearchEvent("李同捷获授兖海", id: "v281_reroute")
+        XCTAssertTrue(app.staticTexts["太和元年五月（827）"].exists)
+        shot("v281-henghai-event", app)
+        let reading = app.buttons["eventObject_v281_obj_henghai"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["横海、兖海与沧景之争"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "九月才奏报拔城")).firstMatch, in: app)
+        shot("v281-henghai-reading", app)
+    }
+
+    @MainActor func testV281WaterwheelLinksToFarmBookReading() {
+        let app = openSearchEvent("给郑白渠沿线百姓", id: "v281_waterwheel")
+        XCTAssertTrue(app.staticTexts["太和二年闰三月（828）"].exists)
+        let reading = app.buttons["eventObject_v281_obj_fields"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太和二年的农书与郑白渠水车"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "《兆人本业》三卷")).firstMatch, in: app)
+        shot("v281-fields-reading", app)
+    }
+
     @MainActor func testV280YangzhouCanalOpensProposalAndSource() {
-        let app = openV280Event("王播奏开扬州新河", id: "canal")
+        let app = openSearchEvent("王播奏开扬州新河", id: "v280_canal")
         let reading = app.buttons["eventObject_v280_obj_canal"]
         reach(reading, in: app)
         reading.tap()
@@ -6626,7 +6685,7 @@ final class MingJiUITests: XCTestCase {
     }
 
     @MainActor func testV280YangzhouPoemsDistinguishGiftAndReply() {
-        let app = openV280Event("在扬州席上赠诗", id: "yangzhou")
+        let app = openSearchEvent("在扬州席上赠诗", id: "v280_yangzhou")
         let reading = app.buttons["eventObject_v280_obj_poems"]
         reach(reading, in: app)
         reading.tap()
@@ -6636,7 +6695,7 @@ final class MingJiUITests: XCTestCase {
     }
 
     @MainActor func testV280WenzongHandoffShowsAccessionAndTitulature() {
-        let app = openV280Event("江王李涵受册即位", id: "wen_ascends")
+        let app = openSearchEvent("江王李涵受册即位", id: "v280_wen_ascends")
         XCTAssertTrue(app.staticTexts["宝历二年十二月（826—827）"].exists)
         shot("v280-wenzong-event", app)
         let reading = app.buttons["eventObject_v280_obj_handoff"]
@@ -6648,7 +6707,7 @@ final class MingJiUITests: XCTestCase {
     }
 
     @MainActor func testV280ZhaoyiInterimAssignmentLinksToBiography() {
-        let app = openV280Event("刘从谏先获留后", id: "liu_interim")
+        let app = openSearchEvent("刘从谏先获留后", id: "v280_liu_interim")
         let person = app.buttons["explore_t_liucongjian"]
         app.swipeUp()
         reach(person, in: app)
@@ -6662,7 +6721,7 @@ final class MingJiUITests: XCTestCase {
         shot("v280-zhaoyi-reading", app)
     }
 
-    @MainActor private func openV280Event(_ query: String, id: String) -> XCUIApplication {
+    @MainActor private func openSearchEvent(_ query: String, id: String) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
         app.launch()
@@ -6674,7 +6733,7 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(search.waitForExistence(timeout: 5))
         search.tap()
         search.typeText(query)
-        let result = app.buttons["search_event_v280_" + id]
+        let result = app.buttons["search_event_" + id]
         XCTAssertTrue(result.waitForExistence(timeout: 10))
         result.tap()
         return app
