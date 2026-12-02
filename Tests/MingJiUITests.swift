@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV217YangGuangSecondCampaignChapter() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杨广")
+        let emperor = app.buttons["search_person_sui_yangdi"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["第二次撤兵的原因，在黎阳和东都"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "杨玄感在黎阳督办粮运"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v217-sui-second-campaign", app)
+        openChapterSources("sui_yangdi_v217_3", in: app)
+        XCTAssertTrue(app.buttons["source_v217_t182"].waitForExistence(timeout: 5))
+        shot("v217-sui-second-campaign-source", app)
+    }
+
+    @MainActor func testV217LiyangGranaryArchaeologySource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("黎阳仓")
+        let granary = app.buttons["search_object_v217_obj_liyang"]
+        reach(granary, in: app)
+        granary.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "大伾山北麓"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v217-sui-liyang-granary", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let archaeology = app.buttons["source_v217_arch"]
+        XCTAssertTrue(archaeology.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(archaeology.isHittable)
+        XCTAssertLessThan(archaeology.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v217-sui-liyang-granary-source", app)
+    }
+
     @MainActor func testV216CanalChapterDistinguishesWaterways() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]

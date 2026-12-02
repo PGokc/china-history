@@ -5111,3 +5111,20 @@ if d['version']>=190:
  assert set(sites['v216_obj_gate']['dynasties'])=={'sui','tang'} and 'v216_gate' in sites['v216_obj_gate']['sources']
  assert sites['v216_obj_huiluo']['dynasties']==['sui'] and 'v216_store' in sites['v216_obj_huiluo']['sources']
  print('V190 PASS: the eastern capital connects four waterways, two capitals and granary archaeology to their distinct dates')
+
+if d['version']>=191:
+ campaign_events={e['id']:e for e in d['events']}
+ campaigns=['v50s_koguryo','v217_second','v217_third']
+ assert [campaign_events[eid]['sortYear'] for eid in campaigns]==[612,613,614]
+ assert all('v217_goguryeo' in campaign_events[eid]['sources'] for eid in campaigns)
+ assert campaign_events['v50s_koguryo_mobilization']['sortYear']==611
+ assert campaign_events['v217_families']['category']=='社会' and campaign_events['v217_relief']['peopleRoles']['sui_zhangxutuo']=='主持开仓的齐郡丞'
+ assert campaign_events['v50s_xuangan']['peopleRoles']['sui_gongdi_tong']=='留守东都'
+ yangdi_context=next(c for c in d['reignContexts'] if c['person']=='sui_yangdi')
+ assert set(campaigns+['v217_flood','v217_relief','v217_hold','v217_aftermath','v50s_fiscal_overload'])<=set(yangdi_context['events'])
+ for pid, count in [('sui_yangdi',5),('sui_yangxuangan',5),('sui_zhangxutuo',5),('sui_limi',1)]:
+  chapters=[s for s in articles[pid]['sections'] if '_v217_' in s['id']]
+  assert len(chapters)==count and all(s['events'] and s['sources'] and s['people'] for s in chapters),pid
+ site=next(obj for obj in d['objects'] if obj['id']=='v217_obj_liyang')
+ assert set(site['dynasties'])=={'sui','tang'} and 'v217_arch' in site['sources']
+ print('V191 PASS: the three campaigns, relief and Liyang granary connect distinct years and forms of evidence')
