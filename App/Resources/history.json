@@ -1,5 +1,5 @@
 {
-  "version": 235,
+  "version": 236,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3705,7 +3705,11 @@
         "v43t_jts11",
         "v260_t225",
         "v43t_jts120",
-        "v43t_jts123"
+        "v43t_jts123",
+        "v43t_jts118",
+        "v262_t226",
+        "v262_luzhi",
+        "v262_t227"
       ],
       "dynasty": "tang"
     },
@@ -4061,7 +4065,10 @@
       "note": "生平据正史及相关作品；史家褒贬与后世传说须分别理解。",
       "parent": null,
       "sources": [
-        "v43t_jts118"
+        "v43t_jts118",
+        "v262_t226",
+        "v262_t227",
+        "v43t_jts48"
       ],
       "dynasty": "tang"
     },
@@ -4082,7 +4089,9 @@
         "v253_t",
         "v43t_jts11",
         "v254_next",
-        "v255_route"
+        "v255_route",
+        "v43t_jts118",
+        "v262_t226"
       ],
       "dynasty": "tang"
     },
@@ -27653,7 +27662,8 @@
       "sources": [
         "v261_ma",
         "v260_t225",
-        "v261_zhong"
+        "v261_zhong",
+        "v262_t227"
       ]
     },
     {
@@ -27710,6 +27720,84 @@
         "v261_yang_cui",
         "v260_t225",
         "v43t_jts12"
+      ]
+    },
+    {
+      "id": "t_tianyue",
+      "name": "田悦",
+      "call": "田承嗣之侄，继领魏博",
+      "summary": "779年接掌魏博。德宗初年，巡察使拟裁撤部分军士，他出家财安抚被裁军士并使其复归队伍。781年联络成德、淄青，围攻邢州与临洺。",
+      "note": "田承嗣的侄子。代宗朝获得魏博旌节，与德宗朝李惟岳、李纳的请袭结果不同。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗末至德宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_tian",
+        "v262_t226",
+        "v262_t227",
+        "v260_t225",
+        "v43t_jts11",
+        "v262_chengde",
+        "v261_ma"
+      ]
+    },
+    {
+      "id": "t_liweiyue",
+      "name": "李惟岳",
+      "call": "李宝臣之子，曾自领成德军务",
+      "summary": "781年父死后掌握成德军府，请求授节未获批准，与魏博、淄青联络。所辖易州随后转附朝廷，军府逐渐分裂。",
+      "note": "惟岳一名亦见作惟嶽。留后是主持军务的称谓，须与朝廷正式授任节度使分开看。",
+      "parent": "t_libaochen",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗末至德宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v254_bao",
+        "v262_chengde",
+        "v262_t226",
+        "v262_t227"
+      ]
+    },
+    {
+      "id": "t_lina",
+      "name": "李纳",
+      "call": "李正己之子，继领平卢淄青军务",
+      "summary": "781年父死，李纳先匿丧主持军务，遣军援田悦。正式发丧后请袭未许，继而在徐州与归唐的本镇将领交战。",
+      "note": "平卢淄青治所在郓州。徐、海、密等州的动向显示军镇在战事中会分裂。",
+      "parent": "t_lizhengji",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗末至德宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_li",
+        "v262_t226",
+        "v262_t227"
+      ]
+    },
+    {
+      "id": "t_lixilie",
+      "name": "李希烈",
+      "call": "由淮西军中接掌军府，奉诏攻襄阳",
+      "summary": "曾受李忠臣器重。779年参与逐李忠臣并领淮西。781年奉诏讨梁崇义，攻取襄阳后与朝廷为当地接管发生冲突。",
+      "note": "在淮西的接掌、奉诏讨梁和后来与朝廷交战属于三个阶段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗末至德宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v262_huaixi",
+        "v43t_jts12",
+        "v262_t227",
+        "v262_t226"
       ]
     }
   ],
@@ -40535,6 +40623,36 @@
       "title": "方令光｜〈颜勤礼碑〉、〈颜家庙碑〉真伪考",
       "url": "https://www.npm.gov.tw/Research-Content.aspx?a=9667&l=1&sno=03012666&type=2020",
       "note": "以颜氏人物的称谓、卒葬记载和其他碑刻对读，提出766年说。"
+    },
+    {
+      "id": "v262_t226",
+      "title": "《资治通鉴》卷二百二十六",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷226",
+      "note": "载建中元年财政与边务，以及建中二年春夏成德、魏博等镇事。"
+    },
+    {
+      "id": "v262_t227",
+      "title": "《资治通鉴》卷二百二十七",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷227",
+      "note": "由建中二年六月起，记涡口、临洺、襄阳、易州和徐州，以及杨炎罢相和去世。"
+    },
+    {
+      "id": "v262_luzhi",
+      "title": "陆贽《均节赋税恤百姓六条》",
+      "url": "https://zh.wikisource.org/wiki/均節賦稅恤百姓六條",
+      "note": "德宗贞元年间奏议，回看建中定税，并讨论税额、折纳、附加科敛和灾荒后的负担。"
+    },
+    {
+      "id": "v262_chengde",
+      "title": "《新唐书》卷二百一十二·藩镇镇冀",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷212",
+      "note": "成德诸人的传记，结合编年史核对李宝臣、李惟岳和张孝忠之间的关系。"
+    },
+    {
+      "id": "v262_huaixi",
+      "title": "《旧唐书》卷一百四十五·李希烈传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷145",
+      "note": "记李希烈与李忠臣的关系、取淮西与攻取襄阳，以及此后同朝廷的冲突。"
     }
   ],
   "relations": [
@@ -47076,20 +47194,30 @@
     },
     {
       "id": "v43t_two_tax",
-      "year": "780年",
+      "year": "建中元年二月（780）",
       "title": "两税法推行",
-      "body": "德宗采纳杨炎建议，以户等和资产等作为征税的重要依据，按夏秋两季征收，整合部分原有赋役。",
-      "impact": "赋税制度适应户籍、土地与人口流动变化，实际执行仍有加派和折纳问题。",
+      "body": "德宗采杨炎之议。常住户按实际居处登记，再依家产分等。田亩税参考上一年的垦田额，夏、秋两期输纳，行商另有税率。",
+      "impact": "征税更依赖居住地、资产和田亩。丁口仍旧申报。新法能否约束额外征取，又受地方原有税额、军费和折纳价格影响。",
       "kind": "历史事件",
       "category": "经济",
       "people": [
         "t_dezong",
-        "t_yangyan",
-        "t_liuyan"
+        "t_yangyan"
       ],
       "sources": [
         "v43t_jts12",
-        "v43t_jts48"
+        "v43t_jts48",
+        "v43t_jts118",
+        "v262_luzhi"
+      ],
+      "sortYear": 780,
+      "peopleRoles": {
+        "t_dezong": "采纳建议并推行",
+        "t_yangyan": "奏议两税办法"
+      },
+      "objects": [
+        "v262_obj_two_tax",
+        "v262_obj_luzhi"
       ]
     },
     {
@@ -133502,17 +133630,20 @@
       "people": [
         "t_lizhongchen",
         "t_limian",
-        "t_daizong"
+        "t_daizong",
+        "t_lixilie"
       ],
       "peopleRoles": {
         "t_lizhongchen": "被逐后入京",
         "t_limian": "增领汴、颍并移镇汴州",
-        "t_daizong": "重新任定地方军职"
+        "t_daizong": "重新任定地方军职",
+        "t_lixilie": "参与逐李忠臣，后受命为淮西留后"
       },
       "sources": [
         "v260_t225",
         "v261_zhong",
-        "v259_li"
+        "v259_li",
+        "v262_huaixi"
       ],
       "objects": []
     },
@@ -133687,6 +133818,763 @@
       "objects": [
         "v261_obj_guest_office"
       ]
+    },
+    {
+      "id": "v262_wei_succession",
+      "title": "田承嗣去世，田悦接掌魏博",
+      "year": "大历十四年二月（779）",
+      "sortYear": 779,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "田承嗣死后，军务由侄子田悦主持。代宗任田悦为留后，后来授节。李宝臣也曾为田悦向朝廷请命。",
+      "impact": "朝廷任命使田家继续掌魏博。田承嗣卒年从《旧唐书·代宗纪》和《通鉴》系于大历十四年，《旧唐书》本传记为大历十三年九月。",
+      "people": [
+        "t_daizong",
+        "t_tianchengsi",
+        "t_tianyue",
+        "t_libaochen"
+      ],
+      "peopleRoles": {
+        "t_daizong": "准田悦领魏博军务",
+        "t_tianchengsi": "在魏博任内去世",
+        "t_tianyue": "继伯父掌军府",
+        "t_libaochen": "为田悦请命"
+      },
+      "sources": [
+        "v260_t225",
+        "v43t_jts11",
+        "v254_tian",
+        "v262_t226"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_liu_removed",
+      "title": "刘晏被罢财赋使职",
+      "year": "建中元年正月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "德宗起初命刘晏兼领原由韩滉办理的度支。杨炎随后建议把财赋交回尚书省金部、仓部，刘晏的转运、租庸、青苗、盐铁等使职一并被罢。",
+      "impact": "财政机构的调整和针对刘晏的指控同时出现。崔祐甫曾阻止朝廷追究关于独孤妃的传言。",
+      "people": [
+        "t_dezong",
+        "t_liuyan",
+        "t_yangyan",
+        "t_cuiyoufu"
+      ],
+      "peopleRoles": {
+        "t_dezong": "下诏更改财赋分工",
+        "t_liuyan": "失去原领财赋使职",
+        "t_yangyan": "请求钱谷归尚书省",
+        "t_cuiyoufu": "反对追究传闻"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12",
+        "v43t_jts123"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_wei_discharge",
+      "title": "巡察使裁撤魏博军士，田悦使其复归",
+      "year": "建中元年二月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "洪经纶在河北巡察，令魏博一批军士回乡务农。史书记田悦起初按令裁兵，随后把被裁者召来，出私财给付，又令他们归队。",
+      "impact": "军人的口粮和家属的衣食都受裁撤影响。魏博军府借给养维系军士，巡察使的一纸公文无法代替安置。",
+      "people": [
+        "t_tianyue",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_tianyue": "使被裁军士归队",
+        "t_dezong": "遣使分巡诸道"
+      },
+      "sources": [
+        "v262_t226",
+        "v254_tian"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_yuan_plan",
+      "title": "朝廷筹修原州，段秀实认为时机未到",
+      "year": "建中元年二月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "杨炎采用元载旧议，拟在原州筑城，并另议开渠屯田。段秀实认为边备不足。朝廷召他为司农卿，改派李怀光兼领泾原。",
+      "impact": "筑城涉及搬迁、守军配置和运料。此处从本纪与编年史系于780年，杨炎本传将相关事放在建中二年。",
+      "people": [
+        "t_yangyan",
+        "t_duanxiushi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangyan": "请筑原州",
+        "t_duanxiushi": "反对遽开边事，改任司农卿",
+        "t_dezong": "更换泾原主帅"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12",
+        "v43t_jts118"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_liu_demoted",
+      "title": "刘晏出任忠州刺史",
+      "year": "建中元年二月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "财赋使职被撤后，刘晏又以奏事不实之名被贬为忠州刺史。",
+      "impact": "正月罢使、二月出守忠州、七月被杀相隔数月。刘晏在不同阶段仍有不同官名。",
+      "people": [
+        "t_liuyan",
+        "t_yangyan",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "被贬至忠州",
+        "t_yangyan": "建议追究刘晏",
+        "t_dezong": "下令贬官"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts123"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_fiscal_restore",
+      "title": "韩洄与杜佑重新分办度支、转运",
+      "year": "建中元年三月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "金部、仓部接手后，各地报送与钱粮调拨难以统合。朝廷改任韩洄判度支，杜佑暂管江淮水陆转运。",
+      "impact": "度支办理收支统筹，转运办理运输与供应。更改这两项职务的归属，与夏秋两税如何计算是两件事。",
+      "people": [
+        "t_duyou",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_duyou": "权江淮水陆转运使",
+        "t_dezong": "恢复分设的财赋职任"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": [
+        "v262_obj_two_tax"
+      ]
+    },
+    {
+      "id": "v262_jing_siege",
+      "title": "刘文喜据泾州求节，城内将领转而降唐",
+      "year": "建中元年四月至五月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "调防原州引发泾州军人不安。刘文喜占据泾州，求朝廷授节，并向吐蕃求援。朱泚等围城时，朝廷仍给城中应领春服的军士发衣。吐蕃未发兵，城内将领最终杀刘文喜而降。",
+      "impact": "筑原州的计划随之中止。泾州军变发生在780年，姚令言率军东援途中倒戈、德宗出奔奉天则在783年。",
+      "people": [
+        "t_dezong",
+        "t_zhuci"
+      ],
+      "peopleRoles": {
+        "t_dezong": "拒绝授刘文喜旌节",
+        "t_zhuci": "受命与李怀光等围泾州"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_gifts",
+      "title": "德宗拒例行寿贡，以两镇所献绢抵常赋",
+      "year": "建中元年四月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "德宗生日，朝廷拒收外地节日献物。李正己、田悦送来的绢交给度支，抵作常赋。",
+      "impact": "部分地方曾在常赋之外筹办节礼，给居民增添征索。此举尝试把已送来的物资计入原来应缴的账目。",
+      "people": [
+        "t_dezong",
+        "t_lizhengji",
+        "t_tianyue"
+      ],
+      "peopleRoles": {
+        "t_dezong": "限收额外寿贡",
+        "t_lizhengji": "献绢转抵常赋",
+        "t_tianyue": "献绢转抵常赋"
+      },
+      "sources": [
+        "v262_t226",
+        "v262_luzhi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_tubo",
+      "title": "韦伦送还吐蕃俘虏，双方继续遣使",
+      "year": "建中元年四月至十二月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "韦伦护送吐蕃俘虏返回，吐蕃随后派使者入唐。德宗又遣韦伦往返，岁末有吐蕃使臣同行来朝。",
+      "impact": "俘虏归还与使节往来缓和了关系。后续还有边界和敕书称谓的争议，清水会盟另在783年举行。",
+      "people": [
+        "t_dezong",
+        "t_yangyan"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命归还俘虏，再遣韦伦出使",
+        "t_yangyan": "参与讨论盟书由谁署名"
+      },
+      "sources": [
+        "v262_t226",
+        "v262_t227"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_cui_death",
+      "title": "崔祐甫在相位去世",
+      "year": "建中元年六月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "崔祐甫因病久不视事，建中元年六月去世。德宗即位后的丧礼争议与补任朝官，都有他参与。",
+      "impact": "读刘晏案可以留意时间，崔祐甫曾反对追究传言，但在刘晏被杀前已经去世。",
+      "people": [
+        "t_cuiyoufu",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_cuiyoufu": "病中去世",
+        "t_dezong": "即位初任其为宰相"
+      },
+      "sources": [
+        "v262_t226",
+        "v261_yang_cui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_liu_case",
+      "title": "刘晏在忠州被杀",
+      "year": "建中元年七月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "荆南节度使庾准指控刘晏向朱泚求援、补州兵以抗命。杨炎支持追究。德宗秘密遣使杀刘晏，随后才颁下赐死诏书。",
+      "impact": "本传与《通鉴》对指控多有质疑。财政上主张设使还是归尚书省，可以和此案的指控、办理过程分别核对。",
+      "people": [
+        "t_liuyan",
+        "t_yangyan",
+        "t_dezong",
+        "t_zhuci"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "被朝廷遣使处死",
+        "t_yangyan": "推动追究",
+        "t_dezong": "遣使执行后颁诏",
+        "t_zhuci": "指控所涉收信人"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts123",
+        "v43t_jts118",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_zhenwu_envoys",
+      "title": "张光晟在振武袭杀回纥使者",
+      "year": "建中元年八月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥政变后，唐廷同新可汗遣使往来。一批回纥使者和随行者返程经振武，驻留期间与当地发生冲突。张光晟在请示未获准后袭杀突董等人。",
+      "impact": "朝廷调回并贬张光晟，另遣使致意。边镇如何接待使团、支应粮肉，直接影响当地居民与两边的关系。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "未准袭杀，事后调回并贬张光晟"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_marriage",
+      "title": "礼官重定公主拜见夫家长辈的礼节",
+      "year": "建中元年十一月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "德宗命礼官规定公主出嫁后如何拜见公婆及丈夫的长辈、兄姊。同月，岳阳等十一位县主出嫁。",
+      "impact": "从谁行礼、在哪一间堂受礼，可看到皇家身份与家内辈分如何同时进入婚礼。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命礼官定婚仪并主持宗女婚事安排"
+      },
+      "sources": [
+        "v262_t226"
+      ],
+      "objects": [
+        "v262_obj_marriage"
+      ]
+    },
+    {
+      "id": "v262_chengde_succession",
+      "title": "李宝臣去世，李惟岳请袭成德未许",
+      "year": "建中二年正月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李宝臣去世前试图确保儿子接任。李惟岳先隐瞒父丧，随后公开发丧，自领军府，请朝廷授予旌节，两次请求皆未获准。",
+      "impact": "本镇主持军务和得到朝命是两个步骤。田悦、李正己在朝廷拒命后遣人联络李惟岳，谋划共同抵制。",
+      "people": [
+        "t_libaochen",
+        "t_liweiyue",
+        "t_tianyue",
+        "t_lizhengji",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_libaochen": "为儿子接掌军府预作安排",
+        "t_liweiyue": "继领军务，未获授节",
+        "t_tianyue": "为惟岳请命并随后联络",
+        "t_lizhengji": "遣人同成德商议",
+        "t_dezong": "拒绝授节"
+      },
+      "sources": [
+        "v262_t226",
+        "v254_bao",
+        "v262_chengde"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_xuanwu",
+      "title": "朝廷拆分永平军，重布汴宋防务",
+      "year": "建中二年正月至二月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "朝廷从旧永平军划出宋、亳、颍三州交刘洽分领，重排河阳一带军务，并使李勉统领相关军事行动。汴宋军随后号宣武。",
+      "impact": "军镇名称、治所与辖州在调整中并非一一对应。汴州沟通河南东部的水陆路，淄青备战后，这片区域的防务也随之加重。",
+      "people": [
+        "t_limian",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_limian": "统领相关军队以备淄青",
+        "t_dezong": "调整永平、汴宋和河阳军防"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_shang_rate",
+      "title": "战事扩大，朝廷增商税为十分之一",
+      "year": "建中二年五月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "两税初制中，行商依所在州县缴三十分之一。次年五月，编年史载朝廷因战争把商税增为十分之一。",
+      "impact": "前后都是对商的征收。军费紧张很快改变初定税率。两次条文也不能代替对各关津实际征收的考察。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "因军费增商税"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts48"
+      ],
+      "objects": [
+        "v262_obj_two_tax"
+      ]
+    },
+    {
+      "id": "v262_xing_siege",
+      "title": "田悦围邢州与临洺",
+      "year": "建中二年五月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "魏博同时派军围邢州、阻击昭义援路，田悦亲至临洺。两城守将抵抗。魏博还派孟祐赴成德，援助李惟岳。",
+      "impact": "邢州和临洺在魏博通往西面山地的路线附近。围攻把此前的继任争议转成了多镇交战。",
+      "people": [
+        "t_tianyue",
+        "t_liweiyue"
+      ],
+      "peopleRoles": {
+        "t_tianyue": "调军围城及北援",
+        "t_liweiyue": "接纳魏博援军"
+      },
+      "sources": [
+        "v262_t226",
+        "v254_tian"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_wokou",
+      "title": "涡口舟船停滞，张万福赶赴放行",
+      "year": "建中二年六月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "淄青遣兵据甬桥、涡口，襄阳方向也受阻。一批江淮进奉船在涡口停泊不前。朝廷任张万福为濠州刺史，张到岸边护船通行。",
+      "impact": "单次船队通过与全线恢复有时差。入冬徐州解围之后，《通鉴》才记江淮漕运恢复。",
+      "people": [
+        "t_lizhengji",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_lizhengji": "遣兵控制通路",
+        "t_dezong": "更换濠州刺史以应对阻运"
+      },
+      "sources": [
+        "v262_t227",
+        "v256_li"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_guo_death",
+      "title": "郭子仪在长安去世",
+      "year": "建中二年六月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "郭子仪于建中二年去世，谥忠武。他此前参与收复两京与边地战事，德宗即位时受尊为尚父，所兼军使已分别交给其他将领。",
+      "impact": "郭子仪的部将浑瑊、李怀光仍在活动。781年之后的战事应按各将职任和史料分别归属。",
+      "people": [
+        "t_guoziyi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_guoziyi": "在长安去世",
+        "t_dezong": "在位时郭子仪去世"
+      },
+      "sources": [
+        "v262_t227",
+        "v43t_jts120",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_western_envoys",
+      "title": "安西、北庭借回纥通道报讯长安",
+      "year": "建中二年七月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "吐蕃取河西、陇右后，安西与北庭使者难到长安。李元忠与郭昕所遣使者经回纥境内抵达，唐廷分别授二人大都护等职。",
+      "impact": "朝廷知道两处守军仍在。消息路线绕经回纥，河西旧通道依然阻隔。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "授李元忠、郭昕职爵"
+      },
+      "sources": [
+        "v262_t227",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_linming",
+      "title": "马燧等破田悦于临洺，邢州解围",
+      "year": "建中二年七月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "临洺被围数月后城中缺粮。马燧与李抱真、李晟所率军队从西面驰援，先破城外断援军，再进击田悦。魏博军夜退，邢州也解围。",
+      "impact": "李纳在父丧尚未公开时已派部队救魏博。此战改变城池围困，却未拆散诸镇联军。",
+      "people": [
+        "t_masui",
+        "t_tianyue",
+        "t_lina",
+        "t_liweiyue"
+      ],
+      "peopleRoles": {
+        "t_masui": "率河东军与昭义、神策合击田悦",
+        "t_tianyue": "围城失利后撤",
+        "t_lina": "临洺失利后遣兵助田悦",
+        "t_liweiyue": "另遣兵救魏博"
+      },
+      "sources": [
+        "v262_t227",
+        "v261_ma",
+        "v254_tian"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_pinglu_succession",
+      "title": "李正己去世，李纳发丧请袭未许",
+      "year": "建中二年七月至八月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李正己去世后，李纳先隐丧接掌淄青军政。八月公开发丧，请求承袭父亲的职位，德宗未允。",
+      "impact": "李纳正式请袭之前，已能从淄青发兵救援田悦。各州刺史随后有的拒其命令并转向朝廷。",
+      "people": [
+        "t_lizhengji",
+        "t_lina",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_lizhengji": "在平卢淄青任内去世",
+        "t_lina": "先掌军府，其后请袭",
+        "t_dezong": "拒绝承袭"
+      },
+      "sources": [
+        "v262_t227",
+        "v256_li",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_xiangyang",
+      "title": "李希烈攻取襄阳，李承赴镇接管",
+      "year": "建中二年八月至九月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "朝廷曾加恩梁崇义并召他入朝，梁拒命。李希烈奉诏督兵，打败襄阳守军，梁崇义在城中自尽。朝廷改任李承，李希烈起初阻其接管，撤走前大掠当地。",
+      "impact": "攻城和重建地方统治各有过程。李希烈由朝廷授招讨使，取胜后则试图控制当地。",
+      "people": [
+        "t_lixilie",
+        "t_dezong",
+        "t_yangyan"
+      ],
+      "peopleRoles": {
+        "t_lixilie": "奉命讨梁并在接管时与李承冲突",
+        "t_dezong": "发兵讨梁，另命李承接镇",
+        "t_yangyan": "反对使李希烈主持讨伐"
+      },
+      "sources": [
+        "v262_t227",
+        "v262_huaixi",
+        "v43t_jts118"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_yizhou",
+      "title": "张孝忠以易州归附唐廷",
+      "year": "建中二年九月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朱滔军驻莫州，派蔡雄去见易州刺史张孝忠。张孝忠同意以易州归唐，又遣人入奏。朝廷授他成德节度使，令李惟岳护丧入朝，惟岳未从。",
+      "impact": "成德节度使的任命发出时，恒州尚在李惟岳控制下。军名与实领州城需要分开辨认。",
+      "people": [
+        "t_zhutao",
+        "t_liweiyue",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_zhutao": "派蔡雄说张孝忠归附",
+        "t_liweiyue": "拒绝护丧入朝",
+        "t_dezong": "任张孝忠为成德节度使"
+      },
+      "sources": [
+        "v262_t227",
+        "v262_chengde"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_yang_case",
+      "title": "杨炎贬崖州途中被杀",
+      "year": "建中二年十月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "卢杞与杨炎先同为相。杨炎因讨梁用兵问题及相争失势，七月罢政，随后家宅交易、建家庙等事被用作指控。十月贬崖州司马，途中被遣使处死。",
+      "impact": "《通鉴》列出官员对宅交易的不同议法，也记有关家庙地势的指控。宜把可核的任免与发落同罪名论证一并读。",
+      "people": [
+        "t_yangyan",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangyan": "七月罢相，十月被贬并遇害",
+        "t_dezong": "下令贬官并遣使处死"
+      },
+      "sources": [
+        "v262_t227",
+        "v43t_jts118",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_shen_search",
+      "title": "德宗遥尊生母沈氏，派人继续查访",
+      "year": "建中元年七月至十月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "沈氏在安史之乱中失去下落。德宗即位次年遥尊她为皇太后，随后命睦王李述等与沈氏家族成员分赴各地查访。",
+      "impact": "尊号先于访得本人。其后有宫人据年貌误认高力士养女，核实后撤回，沈氏本人的结局仍无确证。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "遥尊生母并命分道访求"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_feng_tian",
+      "title": "京兆征发丁夫修筑奉天城",
+      "year": "建中元年六月（780）",
+      "sortYear": 780,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "朝廷命京兆发丁夫，同军士一起修筑奉天城。《通鉴》把动工和术士桑道茂的建议相连。",
+      "impact": "动用京畿劳力修城有明确记载。三年后德宗避兵至奉天，可以沿时间线看城防怎样进入战事。术士的预测属于史书所记说辞。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命京兆发丁夫协修奉天城"
+      },
+      "sources": [
+        "v262_t226",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_yue_resupply",
+      "title": "魏博收拢退兵，淄青与成德会援洹水",
+      "year": "建中二年七月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "田悦败退后收拢军士，李纳派卫俊领兵，李惟岳也另遣援军。三镇分营驻扎，互为声援。马燧进屯邺地并请求增兵。",
+      "impact": "临洺一战后，围城虽解，双方又因军队会合而出现新的对峙，战事延续到下一年。",
+      "people": [
+        "t_tianyue",
+        "t_liweiyue",
+        "t_lina",
+        "t_masui"
+      ],
+      "peopleRoles": {
+        "t_tianyue": "收拢败兵待援",
+        "t_liweiyue": "遣兵会合",
+        "t_lina": "遣卫俊救援",
+        "t_masui": "进驻邺地并求援兵"
+      },
+      "sources": [
+        "v262_t227",
+        "v261_ma"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_wei_deprived",
+      "title": "朝廷削李惟岳官爵，招抚所属军人",
+      "year": "建中二年十一月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "易州归唐后，李惟岳仍留在恒州。朝廷宣布削其官爵，并允对所属归降者赦免和给赏。",
+      "impact": "朝廷对李惟岳本人的处置和对其所部的招抚同时发出，影响了不同将领和州县的选择。",
+      "people": [
+        "t_liweiyue",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liweiyue": "被削官爵，仍掌恒州",
+        "t_dezong": "削爵并招抚其所部"
+      },
+      "sources": [
+        "v262_t227",
+        "v262_chengde"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_temple",
+      "title": "太庙合祭恢复献祖东向",
+      "year": "建中二年十月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "朝廷举祫祭合祭先祖。太祖原居东向尊位，献祖、懿祖曾另藏于夹室，此次恢复献祖在祭礼中东向。",
+      "impact": "太庙礼制既要尊开国一系，也要安排更早的祖先。东向表示神位在具体合祭中的尊次。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时调整太庙合祭位序"
+      },
+      "sources": [
+        "v262_t227",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v262_xuzhou",
+      "title": "徐州转附朝廷，七里沟战后漕运复通",
+      "year": "建中二年十月至十一月（781）",
+      "sortYear": 781,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "徐州刺史李洧向朝廷请命。李纳军和魏博军合围徐州，刘洽等受命救援，在七里沟附近击败围城军。魏博、淄青军退出，江淮漕运恢复。",
+      "impact": "地方刺史的选择影响了水运。可把徐州解围同六月涡口舟船受阻一起阅读。",
+      "people": [
+        "t_lina",
+        "t_tianyue",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_lina": "调淄青军围攻徐州",
+        "t_tianyue": "属下魏博军参与围城",
+        "t_dezong": "调军援徐州"
+      },
+      "sources": [
+        "v262_t227",
+        "v43t_jts12",
+        "v256_li"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -141991,6 +142879,65 @@
       "sources": [
         "v260_t225"
       ]
+    },
+    {
+      "id": "v262_obj_two_tax",
+      "title": "建中两税法",
+      "subtitle": "从报户口、核田亩到夏秋两次输纳",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_yangyan",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "户籍按哪里登记\n\n早期租庸调的法条以丁为重要基础。战争使许多人离开旧籍所在，地方供军又积下不同名目的征派。两税法要求依现实居住地记户，再据家产贫富定等。丁口仍报送官府。\n\n一州一年要收多少\n\n杨炎提出先核州县费用和上供，再筹收入。田亩税参考大历十四年垦田额。改革尝试将旧有征项合并，将常住户的税分夏、秋两期，规定最迟分别在农历六月、十一月输纳。行商另有征收办法，初定三十分之一。\n\n税单上的钱和手里的布\n\n贞元年间，陆贽指出部分征税以钱立额，却以绢折交。绢计价降低时，同一笔税就需要更多布匹。他还指出旧时额外征派可能被沿用为定额。可以把两份文字对读，分清改革之初的办法、后来州县的做法和纳税者的负担。",
+      "note": "制度专题，以《旧唐书》所收奏议、食货志和陆贽后来上奏互参。",
+      "sources": [
+        "v43t_jts118",
+        "v43t_jts48",
+        "v262_luzhi"
+      ]
+    },
+    {
+      "id": "v262_obj_luzhi",
+      "title": "陆贽《均节赋税恤百姓六条》",
+      "subtitle": "钱额不变时，一户为什么可能多交布",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dezong",
+        "t_yangyan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "按钱记税，按布交税\n\n陆贽举例说，一匹绢从抵三千多文变成抵一千多文。按同一钱额交税的家庭，便可能要交两倍以上的绢。数字来自他向皇帝说明负担的奏议，各地实际比价还需要用具体账簿核实。\n\n人走了，税怎么办\n\n他又说，有的地方仍须交足旧额，逃亡或死亡的户留下税额，可能被摊给在籍户。负担继续加重，又有人离开，形成循环。\n\n陆贽请求改变什么\n\n他建议按布帛等物立额、减少军费加派与额外征索，并让各道同度支重新比较户数、土地和地方物产。奏议是贞元年间的论辩，记录了他所见的问题与主张。",
+      "note": "据《全唐文》所收陆贽奏议，作者以论证和劝谏为目的。",
+      "sources": [
+        "v262_luzhi",
+        "v43t_jts48"
+      ]
+    },
+    {
+      "id": "v262_obj_marriage",
+      "title": "唐代公主拜见舅姑礼",
+      "subtitle": "一项婚礼改动如何安排皇女与夫家长辈的礼数",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "舅姑指谁\n\n婚礼所称舅姑，指新妇的公婆。公主有皇家身份，唐代一度有夫家长辈先拜、公主不答拜的做法。\n\n建中的新仪节\n\n德宗命礼官规定公主如何向公婆和丈夫的长辈行礼。按《通鉴》记载，公婆在中堂坐受礼，丈夫的伯叔与兄姊在东序立受礼。行礼处所和坐立之别都反映了长幼关系。\n\n公主和县主\n\n同一段史文也记德宗接见部分久未获安排婚事的宗室女子，以及封为县主者集中出嫁。公主与县主是不同的封号，阅读同卷的礼制与婚事记载时可以分别辨认。",
+      "note": "据《资治通鉴》建中元年十一月条，婚礼仪节以记载所及为限。",
+      "sources": [
+        "v262_t226"
+      ]
     }
   ],
   "sequence": [
@@ -149481,6 +150428,27 @@
       "sources": [
         "v256_next",
         "v258_diploma"
+      ]
+    },
+    {
+      "from": "t_liweiyue",
+      "to": "t_libaochen",
+      "kind": "father",
+      "note": "父子关系与节度使的任命分别记载。",
+      "sources": [
+        "v254_bao",
+        "v262_chengde",
+        "v262_t226"
+      ]
+    },
+    {
+      "from": "t_lina",
+      "to": "t_lizhengji",
+      "kind": "father",
+      "note": "父子关系与节度使的任命分别记载。",
+      "sources": [
+        "v256_li",
+        "v262_t227"
       ]
     }
   ],
@@ -169061,7 +170029,11 @@
         "v43t_jts11",
         "v260_t225",
         "v43t_jts120",
-        "v43t_jts123"
+        "v43t_jts123",
+        "v43t_jts118",
+        "v262_t226",
+        "v262_luzhi",
+        "v262_t227"
       ],
       "sections": [
         {
@@ -169077,7 +170049,9 @@
             "v43t_jts49"
           ],
           "events": [
-            "v43t_two_tax"
+            "v43t_two_tax",
+            "v262_liu_removed",
+            "v262_cui_death"
           ],
           "people": [
             "t_daizong",
@@ -169117,7 +170091,11 @@
             "v43t_jts49"
           ],
           "events": [
-            "v43t_jingyuan"
+            "v43t_jingyuan",
+            "v262_chengde_succession",
+            "v262_pinglu_succession",
+            "v262_linming",
+            "v262_xuzhou"
           ],
           "people": [
             "t_yangyan"
@@ -169227,6 +170205,51 @@
             "v43t_jts12",
             "v43t_jts120",
             "v43t_jts123"
+          ]
+        },
+        {
+          "id": "t_dezong_v262_1",
+          "title": "夏秋税与转运使为何同时出现",
+          "text": "建中元年定立两税，钱谷使职却先被收回尚书省、继而部分恢复分办。州县要明确向哪些户征收、怎样折算，朝廷还得安排到手的钱粮怎样支出、运输。两者连在同一条供给链上，各有制度和人员。读完杨炎的条文，可以接着看陆贽对日后折纳的批评。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangyan",
+            "t_liuyan",
+            "t_duyou"
+          ],
+          "events": [
+            "v262_liu_removed",
+            "v43t_two_tax",
+            "v262_fiscal_restore",
+            "v262_shang_rate"
+          ],
+          "sources": [
+            "v43t_jts48",
+            "v43t_jts118",
+            "v262_t226",
+            "v262_luzhi"
+          ]
+        },
+        {
+          "id": "t_dezong_v262_2",
+          "title": "河北拒袭与江淮漕路",
+          "text": "德宗不准李惟岳与李纳承袭。魏博、成德、淄青军队互援，战区一度由邢州、临洺延伸到徐州周围。船只先在涡口停住，获张万福护送后通过，随后徐州解围使江淮漕运恢复。相隔数百里的军镇和关津会同时牵动长安的粮食供应。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianyue",
+            "t_liweiyue",
+            "t_lina",
+            "t_masui"
+          ],
+          "events": [
+            "v262_chengde_succession",
+            "v262_wokou",
+            "v262_pinglu_succession",
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_t227"
           ]
         }
       ]
@@ -171376,12 +172399,42 @@
             "t_dezong"
           ],
           "events": [
-            "v43t_two_tax"
+            "v43t_two_tax",
+            "v262_liu_case",
+            "v262_yang_case"
+          ]
+        },
+        {
+          "id": "t_yangyan_v262_1",
+          "title": "从夏秋税制到自己的去职",
+          "text": "杨炎条陈两税，主张核费用、按现居地登户、依贫富定差。他另曾要求由金部、仓部接管钱谷。制度方面的争议之外，他与刘晏、卢杞先后发生冲突。781年他在襄阳战事期间罢相，家宅交易等事又遭弹劾，终于被贬并在路上被杀。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuyan",
+            "t_duyou",
+            "t_dezong",
+            "t_lixilie"
+          ],
+          "events": [
+            "v43t_two_tax",
+            "v262_fiscal_restore",
+            "v262_liu_case",
+            "v262_xiangyang",
+            "v262_yang_case"
+          ],
+          "sources": [
+            "v43t_jts118",
+            "v262_t226",
+            "v262_t227",
+            "v43t_jts48"
           ]
         }
       ],
       "sources": [
-        "v43t_jts118"
+        "v43t_jts118",
+        "v262_t226",
+        "v262_t227",
+        "v43t_jts48"
       ]
     },
     {
@@ -171439,7 +172492,10 @@
             "t_dezong"
           ],
           "events": [
-            "v43t_two_tax"
+            "v43t_two_tax",
+            "v262_liu_removed",
+            "v262_liu_demoted",
+            "v262_liu_case"
           ]
         },
         {
@@ -171502,6 +172558,29 @@
             "v43t_grain_transport",
             "v255_give"
           ]
+        },
+        {
+          "id": "t_liuyan_v262_1",
+          "title": "建中元年从罢使到忠州处死",
+          "text": "刘晏先在德宗即位后兼掌度支，780年正月失去财赋诸使，二月出为忠州刺史，七月遇害。庾准向朝廷控告他私通朱泚并补兵抗命，杨炎促成追究。诏书公布前，德宗已命人执行。把几道任免和史家对指控的质疑放在一起，可看清此案的过程。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangyan",
+            "t_cuiyoufu",
+            "t_zhuci",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_finance",
+            "v262_liu_removed",
+            "v262_liu_demoted",
+            "v262_liu_case"
+          ],
+          "sources": [
+            "v43t_jts123",
+            "v43t_jts118",
+            "v262_t226"
+          ]
         }
       ],
       "sources": [
@@ -171510,7 +172589,9 @@
         "v253_t",
         "v43t_jts11",
         "v254_next",
-        "v255_route"
+        "v255_route",
+        "v43t_jts118",
+        "v262_t226"
       ]
     },
     {
@@ -317118,12 +318199,33 @@
           "sources": [
             "v261_ma"
           ]
+        },
+        {
+          "id": "t_masui_v262_1",
+          "title": "从河东出援临洺",
+          "text": "田悦分兵围攻邢州、临洺并截断援路。马燧受命和昭义的李抱真、神策的李晟合击，越壶关至邯郸一带，先破围城外围的兵，再向临洺推进。两城解除围困后，魏博仍从成德与淄青得到援军，战事继续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianyue",
+            "t_liweiyue",
+            "t_lina"
+          ],
+          "events": [
+            "v262_xing_siege",
+            "v262_linming",
+            "v262_pinglu_succession"
+          ],
+          "sources": [
+            "v261_ma",
+            "v262_t227"
+          ]
         }
       ],
       "sources": [
         "v261_ma",
         "v260_t225",
-        "v261_zhong"
+        "v261_zhong",
+        "v262_t227"
       ]
     },
     {
@@ -317425,6 +318527,500 @@
         "v261_yang_cui",
         "v260_t225",
         "v43t_jts12"
+      ]
+    },
+    {
+      "person": "t_tianyue",
+      "title": "田悦与魏博的两次选择",
+      "dek": "779年接掌魏博。德宗初年，巡察使拟裁撤部分军士，他出家财安抚被裁军士并使其复归队伍。781年联络成德、淄青，围攻邢州与临洺。",
+      "sections": [
+        {
+          "id": "t_tianyue_v262_1",
+          "title": "接掌魏博",
+          "text": "田承嗣从安史旧军转入唐廷，获任魏博节度使。大历末他病故，侄子田悦接办军务。李宝臣为田悦向代宗请命，田悦先获留后，随后领得节度。朝廷能够决定是否授命，却须面对田氏已经在当地掌权的形势。成德后来也要求这样的结果。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianchengsi",
+            "t_libaochen",
+            "t_daizong"
+          ],
+          "events": [
+            "v262_wei_succession"
+          ],
+          "sources": [
+            "v260_t225",
+            "v43t_jts11",
+            "v254_tian",
+            "v262_t226"
+          ]
+        },
+        {
+          "id": "t_tianyue_v262_2",
+          "title": "裁兵以后，军士靠什么生活",
+          "text": "德宗派黜陟使巡察。河北使洪经纶认为魏博军员过多，命裁去一批。田悦照办后，召被裁者讲到父母妻子缺衣食，并取家财给他们，让他们重新归队。史家写下军士因此更依赖田悦的过程。裁兵牵涉一家人的生计，中央命令到了当地便遇到实际阻力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_lizhengji"
+          ],
+          "events": [
+            "v262_wei_discharge",
+            "v262_gifts"
+          ],
+          "sources": [
+            "v262_t226",
+            "v254_tian"
+          ]
+        },
+        {
+          "id": "t_tianyue_v262_3",
+          "title": "为什么替李惟岳请命",
+          "text": "李宝臣生前为田悦承袭出力。李宝臣死后，田悦屡为其子惟岳请授成德，德宗未许。魏博副使田庭玠劝田悦保有已经受命的职位，田悦仍遣人联络淄青和成德。他随后发兵相助，原先的相互请托逐渐变成军事联盟。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liweiyue",
+            "t_libaochen",
+            "t_lizhengji",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_chengde_succession"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_chengde"
+          ]
+        },
+        {
+          "id": "t_tianyue_v262_4",
+          "title": "围城为何变成长战",
+          "text": "田悦希望控制邢、磁一带，派兵围邢州，另在邯郸附近阻援，自己率部攻临洺。几支军队要分头维持围城、断援与支援成德，各处都需要粮械。临洺守军在粮食不足时挺住，朝廷终于调集河东、昭义和神策数路军队。",
+          "kind": "史实与解读",
+          "people": [
+            "t_masui",
+            "t_liweiyue"
+          ],
+          "events": [
+            "v262_xing_siege",
+            "v262_linming"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_t227"
+          ]
+        },
+        {
+          "id": "t_tianyue_v262_5",
+          "title": "败退后仍能联兵",
+          "text": "马燧等从山口东出，陆续破魏博负责断援的部队与临洺围军，田悦夜退。淄青的李纳、成德的李惟岳又遣兵来救，各军分驻洹水一带，相互策应。入冬，魏博部队另赴徐州协助淄青。临洺解围改变战线，仍不足以结束战争。",
+          "kind": "史实与解读",
+          "people": [
+            "t_masui",
+            "t_liweiyue",
+            "t_lina"
+          ],
+          "events": [
+            "v262_linming",
+            "v262_pinglu_succession",
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t227",
+            "v261_ma"
+          ]
+        },
+        {
+          "id": "t_tianyue_v262_6",
+          "title": "从魏博的早期获授看德宗的拒命",
+          "text": "田悦接手魏博时，代宗尚接受州镇推举和李宝臣的请托。到了建中二年，德宗不准成德承袭，主张不再用授节换取暂时平静。并读两次交接，可以看清田悦当时已经持有正式职任，他替李惟岳请命却没有成功。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianchengsi",
+            "t_liweiyue",
+            "t_daizong",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_wei_succession",
+            "v262_chengde_succession"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_chengde"
+          ]
+        }
+      ],
+      "sources": [
+        "v260_t225",
+        "v43t_jts11",
+        "v254_tian",
+        "v262_t226",
+        "v262_chengde",
+        "v262_t227",
+        "v261_ma"
+      ]
+    },
+    {
+      "person": "t_liweiyue",
+      "title": "李惟岳与成德军府的分裂",
+      "dek": "781年父死后掌握成德军府，请求授节未获批准，与魏博、淄青联络。所辖易州随后转附朝廷，军府逐渐分裂。",
+      "sections": [
+        {
+          "id": "t_liweiyue_v262_1",
+          "title": "父亲怎样为他铺路",
+          "text": "李宝臣在安史之乱后受命领成德，打算使行军司马李惟岳继承军府。史书记他除去一批自觉难以控制的将领。张孝忠守易州，畏惧召见后遭杀，拒绝赴恒州。李宝臣为儿子清除对手时，军府内部已因这些处置产生裂痕。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libaochen",
+            "t_tianyue"
+          ],
+          "events": [
+            "v262_chengde_succession"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_chengde"
+          ]
+        },
+        {
+          "id": "t_liweiyue_v262_2",
+          "title": "两度请命，两度被拒",
+          "text": "李惟岳采纳属员胡震等人的办法，匿父丧，假称父亲尚在，请让儿子接事。德宗派班宏问疾和晓谕，未准其请。李惟岳随后公开发丧，再让将佐联名求授旌节。朝廷仍不答应。恒州军府在他手中，职位却没有得到唐廷确认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libaochen",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_chengde_succession"
+          ],
+          "sources": [
+            "v262_t226",
+            "v254_bao"
+          ]
+        },
+        {
+          "id": "t_liweiyue_v262_3",
+          "title": "留在军府，还是入朝",
+          "text": "判官邵真主张拘送淄青的使者以表明归顺，长史毕华认为一旦翻脸，孤军难当淄青之兵。其舅谷从政又劝他把军务暂交兄长，自赴朝廷。几种主张都关系到如何保全本人及军府。惟岳最后继续同魏博和淄青往来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_chengde_succession",
+            "v262_xing_siege"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_chengde"
+          ]
+        },
+        {
+          "id": "t_liweiyue_v262_4",
+          "title": "前线盟军能提供多少帮助",
+          "text": "魏博派孟祐带兵北援成德，自己的主力同时围邢州和临洺。待田悦败退，惟岳又须回援魏博。军镇之间可以互派部队，粮食和兵力却要在不同战线上周转。与外镇结盟也无法确保成德所属的每一位刺史听命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianyue",
+            "t_lina",
+            "t_masui"
+          ],
+          "events": [
+            "v262_xing_siege",
+            "v262_linming"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_t227"
+          ]
+        },
+        {
+          "id": "t_liweiyue_v262_5",
+          "title": "易州为何另走一条路",
+          "text": "朱滔派人说守易州的张孝忠归唐，朝廷任张为成德节度使，令惟岳护送父丧归朝。惟岳继续拒命，朝廷十一月又削其官爵。此时易州和恒州已有不同的实际控制者。从人物的地盘、军职和时间读，才能理解两处如何同时与成德军相关。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_libaochen",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_yizhou",
+            "v262_wei_deprived"
+          ],
+          "sources": [
+            "v262_t227",
+            "v262_chengde"
+          ]
+        },
+        {
+          "id": "t_liweiyue_v262_6",
+          "title": "各军怎样重新站队",
+          "text": "张孝忠据易州归唐后，与出兵相助的朱滔结为儿女亲家。李惟岳在恒州仍与魏博互通援兵。州守可以越过旧帅同朝廷或邻镇结交，家族也以婚姻稳固新关系。由易州和恒州的分立可见，当时的成德已有不止一条军令来源。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_yizhou",
+            "v262_wei_deprived"
+          ],
+          "sources": [
+            "v262_t227",
+            "v262_chengde"
+          ]
+        }
+      ],
+      "sources": [
+        "v262_t226",
+        "v262_chengde",
+        "v254_bao",
+        "v262_t227"
+      ]
+    },
+    {
+      "person": "t_lina",
+      "title": "李纳、平卢淄青与徐州漕路",
+      "dek": "781年父死，李纳先匿丧主持军务，遣军援田悦。正式发丧后请袭未许，继而在徐州与归唐的本镇将领交战。",
+      "sections": [
+        {
+          "id": "t_lina_v262_1",
+          "title": "从父亲手里接过哪些城",
+          "text": "李正己从平卢军入主淄青后，把军府移到郓州，管辖范围向河南与山东各州扩展。各州刺史有自己的兵马和人事。781年，李纳接过父亲的军府，也接过同这些州将和邻镇的关系。徐州能否听命，对漕路和军府势力都重要。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_wokou",
+            "v262_pinglu_succession"
+          ],
+          "sources": [
+            "v256_li",
+            "v262_t227"
+          ]
+        },
+        {
+          "id": "t_lina_v262_2",
+          "title": "军权先于发丧",
+          "text": "李正己去世，李纳暂未公布死讯，先接手军务。临洺之败后，田悦求援，李纳派大将卫俊出兵。到八月公布父丧再求朝廷授节时，德宗拒绝了他的请求。可以把发兵、发丧、请袭三个动作分开，看他如何在正式身份悬而未定时使用兵权。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_linming",
+            "v262_pinglu_succession"
+          ],
+          "sources": [
+            "v256_li",
+            "v262_t227"
+          ]
+        },
+        {
+          "id": "t_lina_v262_3",
+          "title": "徐州刺史另有选择",
+          "text": "李洧是李正己同祖父的兄长，在徐州任刺史。李纳进逼宋州时，彭城令白季庚劝李洧向唐廷请命。李洧同海、沂二州已有联络，因此请求兼领三州以应对淄青军，朝廷当时只授予招谕之职。军府原有的亲族关系，已经不能保证各州立场一致。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t227",
+            "v256_li"
+          ]
+        },
+        {
+          "id": "t_lina_v262_4",
+          "title": "从围徐州到漕运恢复",
+          "text": "淄青与魏博派兵共攻徐州。朝廷调宣武、神策和朔方等军支援。围军在七里沟近处败退后撤围，之前受到阻隔的江淮漕运得以恢复。涡口一批进奉船曾受护送通过，这次恢复牵涉的是徐州方向的一整段运输。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_wokou",
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t227"
+          ]
+        },
+        {
+          "id": "t_lina_v262_5",
+          "title": "淄青失去部分外围州",
+          "text": "徐州解围后，海州刺史王涉归唐，密州刺史马万通后来也请降。战事改变了李纳能从哪些地方调动兵粮，也显示新帅的权力受当地守将选择制约。淄青还在继续战斗，徐州一仗的结局与各州先后转附需按时序理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_tianyue",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_pinglu_succession",
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t227",
+            "v256_li"
+          ]
+        },
+        {
+          "id": "t_lina_v262_6",
+          "title": "关津如何影响江淮运输",
+          "text": "淄青所领徐州、海州等地接近江淮水运路线。淄青兵据甬桥、涡口时，南方船只受阻，朝廷不得不更调地方官员。徐州守军后来转附，官军解城围，运输才有较稳定的通路。理解这场战争也要沿货船行路看地理。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhengji",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_wokou",
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v262_t227",
+            "v256_li"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_li",
+        "v262_t227"
+      ]
+    },
+    {
+      "person": "t_lixilie",
+      "title": "李希烈从蔡州到襄阳",
+      "dek": "曾受李忠臣器重。779年参与逐李忠臣并领淮西。781年奉诏讨梁崇义，攻取襄阳后与朝廷为当地接管发生冲突。",
+      "sections": [
+        {
+          "id": "t_lixilie_v262_1",
+          "title": "随平卢军将领进入淮西",
+          "text": "李希烈早年在平卢军，后随李忠臣由河北海路南下。李忠臣任淮西节度使时署他为偏裨，获得所部实职。此时的淮西和后来定名的淮宁军属于前后相承的军府，治所在蔡州。理解李希烈的权力起点，要从其在李忠臣部下的军职读起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhongchen",
+            "t_limian"
+          ],
+          "events": [
+            "v261_huai_loss"
+          ],
+          "sources": [
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_lixilie_v262_2",
+          "title": "779年蔡州军中的交接",
+          "text": "李忠臣把事务交给亲属张惠光，军人对其处置积怨。李希烈与丁皓等杀张惠光父子，迫李忠臣离开。朝廷任希烈为淮西留后，由李勉兼领汴州。德宗即位后，李希烈又获正式任命。可把军中控制权、朝廷命令与汴州另授分别看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhongchen",
+            "t_limian",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_huai_loss"
+          ],
+          "sources": [
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_lixilie_v262_3",
+          "title": "德宗为何要派他讨梁",
+          "text": "梁崇义驻襄阳，得到封赏后仍不肯应召入朝。李希烈多次请求出兵。德宗令他督诸军，进爵南平郡王；杨炎顾虑他已经逐过自己的旧帅，朝廷将难以约束。朝中争论牵涉两件迫切之事，如何尽快打通襄汉，以及胜兵由谁节制。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangyan",
+            "t_dezong",
+            "t_lizhongchen"
+          ],
+          "events": [
+            "v262_xiangyang",
+            "v262_yang_case"
+          ],
+          "sources": [
+            "v262_t226",
+            "v262_t227",
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_lixilie_v262_4",
+          "title": "攻破襄阳",
+          "text": "李希烈使熟悉荆南的吴少诚为先锋，诸军相继沿汉水推进。梁崇义的部将先后败降，他在襄阳城门失守后同妻投井。朝廷加授李希烈同平章事。同月又另命李承接管山南东道，襄阳军务与李希烈原有的淮宁职任由此需要交接。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_yangyan"
+          ],
+          "events": [
+            "v262_xiangyang"
+          ],
+          "sources": [
+            "v262_t227",
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_lixilie_v262_5",
+          "title": "胜兵撤走，地方怎样恢复",
+          "text": "李承在当地受到威胁，仍坚持赴任。李希烈后来撤走，带走大量财物，并留人看管所得。李承治理一段时间后，当地军府渐渐恢复。此后李希烈与朝廷矛盾加深，781年的奉诏出征与后来进攻唐军，须沿着接管与用兵的时间线理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_yangyan",
+            "t_limian"
+          ],
+          "events": [
+            "v262_xiangyang",
+            "v262_yang_case"
+          ],
+          "sources": [
+            "v262_t227",
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_lixilie_v262_6",
+          "title": "淮西接镇与襄阳接镇的差别",
+          "text": "779年李忠臣逐走后，李希烈已经掌蔡州，得到留后职任。781年襄阳平定时，他同样握有战胜之军，但朝廷另任李承治理襄阳。比较两次军府交接，可以理解为什么同一次出兵的功勋和此后由谁治理，并无固定的对应关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhongchen",
+            "t_limian",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_huai_loss",
+            "v262_xiangyang"
+          ],
+          "sources": [
+            "v262_t227",
+            "v262_huaixi"
+          ]
+        }
+      ],
+      "sources": [
+        "v262_huaixi",
+        "v262_t226",
+        "v262_t227"
       ]
     }
   ],
@@ -352083,6 +353679,125 @@
         "v260_t225",
         "v43t_jts12"
       ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_tianyue",
+      "role": "大历末获任的魏博节度使",
+      "inverse": "准授魏博旌节的皇帝",
+      "note": "田承嗣去世后，代宗准田悦继领魏博。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v260_t225",
+        "v43t_jts11",
+        "v254_tian"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_lixilie",
+      "role": "大历末接掌淮西军务的留后",
+      "inverse": "任其淮西留后的皇帝",
+      "note": "李忠臣被逐后，代宗另定淮西、汴州职任。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_huaixi"
+      ]
+    },
+    {
+      "from": "t_tianchengsi",
+      "to": "t_tianyue",
+      "role": "继掌魏博的侄子",
+      "inverse": "去世后由他接掌魏博的伯父",
+      "note": "田悦于大历十四年接掌魏博，代宗准授旌节。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v260_t225",
+        "v43t_jts11",
+        "v254_tian"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_tianyue",
+      "role": "接掌魏博后联兵的节度使",
+      "inverse": "遣使巡察并派兵攻魏博的皇帝",
+      "note": "780年有遣使巡察与裁兵事，781年转为军队交战。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t226",
+        "v262_t227"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_liweiyue",
+      "role": "请袭成德未获准的李宝臣之子",
+      "inverse": "两次未许其请袭的皇帝",
+      "note": "李惟岳先掌实际军务，请节两次未获允许。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t226",
+        "v262_chengde"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_lina",
+      "role": "请袭平卢未获准的李正己之子",
+      "inverse": "拒绝其请袭并派兵援徐州的皇帝",
+      "note": "李纳掌军后发丧请袭，德宗拒绝。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t227",
+        "v256_li"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_lixilie",
+      "role": "奉命讨梁崇义的淮宁节度使",
+      "inverse": "授招讨职任并派李承接管襄阳的皇帝",
+      "note": "李希烈奉诏攻取襄阳后曾阻李承接管。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t227",
+        "v262_huaixi"
+      ]
+    },
+    {
+      "from": "t_lizhongchen",
+      "to": "t_lixilie",
+      "role": "曾署为偏裨、后来逐己的部将",
+      "inverse": "早年随从并最终被其逐去的主帅",
+      "note": "两人先后担任淮西军府主帅。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_huaixi"
+      ]
+    },
+    {
+      "from": "t_tianyue",
+      "to": "t_liweiyue",
+      "role": "请袭未许后共同抵制朝命的成德军帅",
+      "inverse": "请袭时为其向朝廷求命的魏博军帅",
+      "note": "田悦多次请朝廷授李惟岳成德旌节，随后双方互派援军。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t226",
+        "v262_t227"
+      ]
+    },
+    {
+      "from": "t_tianyue",
+      "to": "t_lina",
+      "role": "临洺败后出兵救援的淄青继领者",
+      "inverse": "曾派军救应的魏博军帅",
+      "note": "李纳继掌军府后，遣卫俊赴援魏博。",
+      "period": "大历末与建中初年",
+      "sources": [
+        "v262_t227"
+      ]
     }
   ],
   "dynasties": [
@@ -360174,7 +361889,9 @@
         "t_masui",
         "t_lizhongchen",
         "t_yangwan",
-        "t_cuiyoufu"
+        "t_cuiyoufu",
+        "t_tianyue",
+        "t_lixilie"
       ],
       "events": [
         "v43t_rebellion_end",
@@ -360362,7 +362079,8 @@
         "v261_lingzhou_channel",
         "v261_rui",
         "v261_huai_loss",
-        "v261_monitor"
+        "v261_monitor",
+        "v262_wei_succession"
       ],
       "sources": [
         "v43t_jts11",
@@ -360426,7 +362144,8 @@
         "v261_yang_cui",
         "v261_beilin",
         "v261_yan_dating",
-        "v261_canal"
+        "v261_canal",
+        "v262_huaixi"
       ],
       "note": ""
     },
@@ -360450,7 +362169,11 @@
         "t_baijuyi",
         "t_luyu",
         "t_cuiyoufu",
-        "t_masui"
+        "t_masui",
+        "t_tianyue",
+        "t_liweiyue",
+        "t_lina",
+        "t_lixilie"
       ],
       "events": [
         "v43t_two_tax",
@@ -360463,7 +362186,37 @@
         "v261_shuo_split",
         "v261_hedong",
         "v261_finance",
-        "v261_guest_reform"
+        "v261_guest_reform",
+        "v262_liu_removed",
+        "v262_wei_discharge",
+        "v262_yuan_plan",
+        "v262_liu_demoted",
+        "v262_fiscal_restore",
+        "v262_jing_siege",
+        "v262_gifts",
+        "v262_tubo",
+        "v262_cui_death",
+        "v262_liu_case",
+        "v262_zhenwu_envoys",
+        "v262_marriage",
+        "v262_chengde_succession",
+        "v262_xuanwu",
+        "v262_shang_rate",
+        "v262_xing_siege",
+        "v262_wokou",
+        "v262_guo_death",
+        "v262_western_envoys",
+        "v262_linming",
+        "v262_pinglu_succession",
+        "v262_xiangyang",
+        "v262_yizhou",
+        "v262_yang_case",
+        "v262_shen_search",
+        "v262_feng_tian",
+        "v262_yue_resupply",
+        "v262_wei_deprived",
+        "v262_temple",
+        "v262_xuzhou"
       ],
       "sources": [
         "v43t_jts12",
@@ -360476,7 +362229,13 @@
         "v260_t225",
         "v261_yang_cui",
         "v43t_jts120",
-        "v43t_jts123"
+        "v43t_jts123",
+        "v262_t226",
+        "v262_t227",
+        "v43t_jts48",
+        "v262_luzhi",
+        "v262_chengde",
+        "v262_huaixi"
       ],
       "note": ""
     },

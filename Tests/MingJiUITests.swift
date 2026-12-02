@@ -6607,6 +6607,70 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV262TwoTaxEventLinksToReformAndMemorial() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("两税法推行")
+        let result = app.buttons["search_event_v43t_two_tax"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["建中元年二月（780）"].exists)
+        shot("v262-two-tax-event", app)
+
+        let reform = app.buttons["eventObject_v262_obj_two_tax"]
+        reach(reform, in: app)
+        XCTAssertTrue(app.buttons["eventObject_v262_obj_luzhi"].exists)
+        reform.tap()
+        XCTAssertTrue(app.staticTexts["从报户口、核田亩到夏秋两次输纳"].waitForExistence(timeout: 8))
+        shot("v262-two-tax-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let memorial = app.buttons["source_v262_luzhi"]
+        reach(memorial, in: app)
+        XCTAssertLessThan(memorial.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v262-two-tax-sources", app)
+    }
+
+    @MainActor func testV262ChengdeSuccessionLinksToLiWeiyueLongRead() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李惟岳请袭成德")
+        let result = app.buttons["search_event_v262_chengde_succession"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["建中二年正月（781）"].exists)
+        shot("v262-chengde-event", app)
+
+        let person = app.buttons["explore_t_liweiyue"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李惟岳")
+        shot("v262-li-weiyue", app)
+
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["李惟岳与成德军府的分裂"].exists)
+        shot("v262-li-weiyue-reader", app)
+    }
+
     @MainActor func testV261BaiquWaterUseLinksToCanalGazetteer() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

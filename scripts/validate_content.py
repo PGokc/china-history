@@ -5957,3 +5957,21 @@ if d['version'] >= 235:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v261_')]
   assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
  print('V235 PASS: Dali succession and calendar boundary, water use, inscription dating and corrected actor linkage verified')
+
+if d['version'] >= 236:
+ records = {row['id']: row for row in d['events']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ fathers = {(row['from'], row['to']) for row in d['familyLinks'] if row['kind'] == 'father'}
+ first_tax = records['v43t_two_tax']
+ assert first_tax['sortYear'] == 780 and first_tax['objects'] == ['v262_obj_two_tax', 'v262_obj_luzhi']
+ assert set(first_tax['people']) == {'t_dezong', 't_yangyan'}
+ assert all(records['v262_' + key]['year'] == '建中元年' + date + '（780）'
+            for key, date in [('liu_removed', '正月'), ('liu_demoted', '二月'), ('liu_case', '七月')])
+ assert records['v262_shang_rate']['sortYear'] == records['v262_xuzhou']['sortYear'] == 781
+ assert 'v262_wei_succession' in contexts['t_daizong']['events']
+ assert 'v262_wei_succession' not in contexts['t_dezong']['events']
+ assert ('t_liweiyue', 't_libaochen') in fathers and ('t_lina', 't_lizhengji') in fathers
+ for pid in ('t_tianyue', 't_liweiyue', 't_lina', 't_lixilie'):
+  assert pid in contexts['t_dezong']['people']
+  assert len([row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v262_')]) >= 5
+ print('V236 PASS: Jianzhong fiscal stages, succession records, parentage and article links verified')
