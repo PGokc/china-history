@@ -6607,6 +6607,64 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV223ZhaolingFuneralLinksHorseReliefAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("葬于昭陵")
+        let result = app.buttons["search_event_v223_funeral"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let relief = app.buttons["eventObject_v223_obj_zhaoling_horses"]
+        reach(relief, in: app)
+        relief.tap()
+        XCTAssertTrue(app.images["昭陵六骏"].waitForExistence(timeout: 5))
+        shot("v223-zhaoling-relief", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v223_penn"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v223-zhaoling-relief-sources", app)
+    }
+
+    @MainActor func testV223HistoriesSeparateBiographiesAndTreatises() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("五部前朝纪传")
+        let result = app.buttons["search_event_v223_histories"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let collection = app.buttons["eventObject_v223_obj_five_histories"]
+        reach(collection, in: app)
+        collection.tap()
+        let later = app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "显庆元年（656）才进呈"
+        )).firstMatch
+        reach(later, in: app)
+        shot("v223-histories-and-treatises", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v223_huiyao"]
+        reach(chronicle, in: app)
+        XCTAssertLessThan(chronicle.frame.maxY, app.tabBars.firstMatch.frame.minY)
+    }
+
     @MainActor func testV222JiuchengEventOpensRubbingAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

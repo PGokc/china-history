@@ -5222,3 +5222,26 @@ if d['version']>=196:
  assert set(steps)<=set(context['events'])
  assert {'t_lichengqian','t_ouyangxun','t_murongshun'}<=set(context['people'])
  print('V196 PASS: settlement, Tuyuhun succession and the Jiucheng rubbing link events, material evidence and family')
+
+if d['version']>=197:
+ zhenguan={event['id']:event for event in d['events']}
+ steps={'v223_histories':636,'v223_funeral':636,'v223_fold':636,'v43t_zhenguan_law':637,
+        'v223_flood':637,'v223_hereditary':637,'v223_clans':638,'v223_songzhou':638,
+        'v223_stop':639,'v223_dispatch':639,'v223_capture':640,'v223_anxi':640,'v223_harvest':640}
+ assert all(zhenguan[eid]['sortYear']==year for eid,year in steps.items())
+ assert '656年' in zhenguan['v223_histories']['impact']
+ assert '麴智盛开城投降' in zhenguan['v223_capture']['body']
+ assert '交河城' in zhenguan['v223_anxi']['body']
+ assert zhenguan['v223_funeral']['objects']==['v61_obj_zhaoling_necrop','v223_obj_zhaoling_horses']
+ assert zhenguan['v223_histories']['objects']==['v223_obj_five_histories']
+ zhaoling=next(obj for obj in d['objects'] if obj['id']=='v223_obj_zhaoling_horses')
+ assert {'v223_penn','v223_arch','v223_photo','v223_license'}<=set(zhaoling['sources'])
+ Image.open(image_path(zhaoling['image'])).verify()
+ context=next(item for item in d['reignContexts'] if item['person']=='t_taizong')
+ assert set(steps)<=set(context['events'])
+ new_figures={'t_gaoshilian','t_linghudefen','t_houjunji','t_quwentai'}
+ assert new_figures<=set(context['people'])
+ for pid in new_figures:
+  chapters=[chapter for chapter in articles[pid]['sections'] if '_v223_' in chapter['id']]
+  assert len(chapters)==5 and all(chapter['people'] and chapter['events'] and chapter['sources'] for chapter in chapters)
+ print('V197 PASS: five histories, Zhaoling evidence, clan ranking and Gaochang annexation link to separate dated events')
