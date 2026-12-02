@@ -6607,6 +6607,104 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV266GrainPurchasesKeepLunarAndCivilDates() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("赵光奇陈说负担")
+        let result = app.buttons["search_event_v266_grain_purchase"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元三年十二月1日（788）"].exists)
+        shot("v266-hedi-event", app)
+
+        let reading = app.buttons["eventObject_v266_obj_he_di"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["为什么丰收以后，一户人家仍说日子难过"].waitForExistence(timeout: 8))
+        shot("v266-hedi-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v266_t233"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v266-hedi-sources", app)
+    }
+
+    @MainActor func testV266ZhongheFestivalDistinguishesDecreeAndHoliday() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("定二月初一为中和节")
+        let result = app.buttons["search_event_v266_zhonghe"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元五年正月（789）"].exists)
+        shot("v266-zhonghe-event", app)
+
+        let reading = app.buttons["eventObject_v266_obj_zhonghe"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["春日放假、馈赠刀尺、献种与祈年"].waitForExistence(timeout: 8))
+        shot("v266-zhonghe-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v266_festival"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v266-zhonghe-sources", app)
+    }
+
+    @MainActor func testV266XiananMarriageLinksToPrincessAndFather() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("准咸安公主婚事")
+        let result = app.buttons["search_event_v266_heqin_approved"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元三年九月（787）"].exists)
+        let princess = app.buttons["explore_t_xianan_princess"]
+        reach(princess, in: app)
+        princess.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "咸安公主")
+        shot("v266-xianan-person", app)
+
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        let father = app.buttons["parent_t_dezong"]
+        XCTAssertTrue(father.waitForExistence(timeout: 8))
+        XCTAssertTrue(father.label.contains("李适"))
+        shot("v266-xianan-family", app)
+    }
+
     @MainActor func testV265PingliangAccordsKeepIntercalaryDateAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

@@ -1,5 +1,5 @@
 {
-  "version": 239,
+  "version": 240,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3717,7 +3717,8 @@
         "v264_t230",
         "v264_t231",
         "v265_t232",
-        "v265_libi"
+        "v265_libi",
+        "v266_t233"
       ],
       "dynasty": "tang"
     },
@@ -16638,7 +16639,11 @@
         "v248_sons",
         "v265_libi",
         "v265_t232",
-        "v43t_jts12"
+        "v43t_jts12",
+        "v266_t233",
+        "v266_uyghur",
+        "v43t_jts13",
+        "v266_festival"
       ],
       "dynasty": "tang"
     },
@@ -28109,7 +28114,9 @@
         "v265_t232",
         "v43t_jts12",
         "v263_t228",
-        "v264_t231"
+        "v264_t231",
+        "v266_t233",
+        "v43t_jts13"
       ]
     },
     {
@@ -28131,7 +28138,9 @@
         "v43t_jts12",
         "v264_sheng",
         "v261_ma",
-        "v263_hun"
+        "v263_hun",
+        "v266_t233",
+        "v43t_jts13"
       ]
     },
     {
@@ -28152,6 +28161,101 @@
         "v265_t232",
         "v43t_jts12",
         "v262_huaixi"
+      ]
+    },
+    {
+      "id": "t_liuchang",
+      "name": "刘昌",
+      "call": "由宣武行营赴泾原，修堡屯田",
+      "summary": "早年在河南从军，曾守宋州。贞元四年任泾原节度使，修复连云堡等边防据点，并组织士卒垦田，逐步增加军粮。",
+      "note": "其在宋州、宣武与泾原的履职分属不同时段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v266_chang",
+        "v266_t233",
+        "v43t_jts13",
+        "v265_liu",
+        "v265_t232"
+      ]
+    },
+    {
+      "id": "t_zhangjianfeng",
+      "name": "张建封",
+      "call": "由淮南北部改镇徐、泗、濠，守甬桥漕路",
+      "summary": "曾在刘晏、马燧等人署下任事，后来在寿、庐、濠领军。贞元四年调往徐州，管理靠近江淮漕运的一段州镇。",
+      "note": "护运涉及配置州镇和控制咽喉水道，徐州与陕州转运相隔甚远。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v266_zhang",
+        "v266_t233",
+        "v43t_jts13"
+      ]
+    },
+    {
+      "id": "t_yangcheng",
+      "name": "阳城",
+      "call": "由中条山居读入朝为谏议大夫",
+      "summary": "早年在集贤处抄书读书，后来居中条山，附近有人来从学或请他调解争执。788年经李泌荐举入朝，后来就朝政进谏。",
+      "note": "阳城是姓名，此处所指为唐代谏官。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v266_yang",
+        "v266_t233",
+        "v43t_jts13",
+        "v265_libi"
+      ]
+    },
+    {
+      "id": "t_doucan",
+      "name": "窦参",
+      "call": "由御史入相，并兼管度支与转运",
+      "summary": "早年作县官并办理刑狱，后来在御史台任职。贞元五年与董晋同入相，又兼领度支等财赋事务。",
+      "note": "参读 cān。任相与兼管财政是同一时期的不同职任。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v266_dou",
+        "v266_t233",
+        "v43t_jts13"
+      ]
+    },
+    {
+      "id": "t_xianan_princess",
+      "name": "咸安公主",
+      "call": "唐德宗之女，788年赴回鹘和亲",
+      "summary": "787年唐廷许婚，次年回鹘使团到长安迎亲，朝廷派关播护送。咸安公主在回鹘获可敦称号，元和年间唐廷另遣使致祭。",
+      "note": "许婚、迎亲与后来致祭分别见于唐朝史籍及文书。她与长庆年间出嫁的太和公主是不同的人。",
+      "parent": "t_dezong",
+      "kind": "公主",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new",
+        "v266_sacrifice"
       ]
     }
   ],
@@ -41193,6 +41297,66 @@
       "title": "甘肃省地方史志办公室｜《平凉市志》",
       "url": "https://www.gsdfszw.org.cn/gssz_58/dyl_69/pls_225/202406/P020240606435962235815.pdf#page=10",
       "note": "大事记载唐蕃于清水和平凉两次会盟，以及平凉会上使团遭袭。"
+    },
+    {
+      "id": "v266_t233",
+      "title": "《资治通鉴》卷二百三十三",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷233",
+      "note": "记平凉后边事、贞元和籴、唐与回纥议婚、泾陇职任及北庭争夺。"
+    },
+    {
+      "id": "v266_chang",
+      "title": "《旧唐书》卷一百五十二·刘昌传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷152",
+      "note": "记刘昌在宋州、宣武、泾原的经历及守备、垦田。"
+    },
+    {
+      "id": "v266_zhang",
+      "title": "《旧唐书》卷一百四十·张建封传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷140#張建封",
+      "note": "记张建封从刘晏、马燧至寿州和徐州的历官。"
+    },
+    {
+      "id": "v266_yang",
+      "title": "《旧唐书》卷一百九十二·阳城传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷192#陽城",
+      "note": "记阳城读书、居中条、入任谏官及后来经历。"
+    },
+    {
+      "id": "v266_dou",
+      "title": "《旧唐书》卷一百三十六·窦参传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷136",
+      "note": "记窦参由县官、御史入相和兼管财计。"
+    },
+    {
+      "id": "v266_uyghur",
+      "title": "《旧唐书》卷一百九十五·回纥传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷195",
+      "note": "保存唐朝与回纥、回鹘往来、和亲和北庭有关记载。"
+    },
+    {
+      "id": "v266_uyghur_new",
+      "title": "《新唐书》卷二百一十七上·回鹘传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷217上",
+      "note": "详载迎亲使团、长安接待、送行任官和册可敦。"
+    },
+    {
+      "id": "v266_festival",
+      "title": "《全唐文》卷五十二·《改二月一日为中和节诏》",
+      "url": "https://zh.wikisource.org/zh-hans/全唐文/卷0052",
+      "note": "诏文定二月一日为中和节，代正月晦日，内外官司休假一日。"
+    },
+    {
+      "id": "v266_sacrifice",
+      "title": "《全唐文》卷六百八十一·《祭咸安公主文》",
+      "url": "https://zh.wikisource.org/zh-hans/全唐文/卷0681",
+      "note": "元和三年遣祭咸安大长公主所用文章，可以观察唐廷后来如何记述和亲。"
+    },
+    {
+      "id": "v266_beiting",
+      "title": "中国丝绸博物馆丝路遗产数据库｜北庭故城遗址",
+      "url": "https://iidos.cn/SilkRoadHeritage/info.aspx?itemid=8943&lcid=19",
+      "note": "可与编年史对读北庭的位置、城址和丝绸之路背景。"
     }
   ],
   "relations": [
@@ -137597,6 +137761,752 @@
         "v265_wei"
       ],
       "objects": []
+    },
+    {
+      "id": "v266_cui_return",
+      "title": "平凉被俘的崔汉衡获释回唐",
+      "year": "贞元三年八月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "吐蕃方面送崔汉衡返回，同时递表求和。使团至潘原，边将依诏收表，拒绝继续接待来使。",
+      "impact": "五月会盟遇袭，八月才有副使返回与新一次文书往来，边地进兵并未因此停止。",
+      "people": [
+        "t_dezong",
+        "t_hunjian"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命边将依诏处置后续来使",
+        "t_hunjian": "此前为同团会盟使"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v266_east_palace",
+      "title": "郜国公主案牵及东宫，李泌劝慎议储位",
+      "year": "贞元三年八月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "有人告发郜国大长公主，皇帝拘禁她，太子李诵也受到责问。李泌劝德宗查实相关指控，顾及太子本人是否知情，德宗随后未更易储位。",
+      "impact": "应分清对郜国公主的告发、太子的处境和继承人的选择。史书所录长篇对话还包含事后叙述。",
+      "people": [
+        "t_dezong",
+        "t_libi",
+        "t_shunzong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "责问太子，后未改立储君",
+        "t_libi": "进言先查证",
+        "t_shunzong": "因太子妃母亲涉案而受责"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v265_libi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_heqin_approved",
+      "title": "李泌议和，唐廷准咸安公主婚事",
+      "year": "贞元三年九月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥可汗多次求亲，德宗起初顾虑陕州旧事。李泌以边防和马匹供给进言，双方谈了入朝称谓、使团规模、马匹及出塞人员等要求。唐廷同意许婚。",
+      "impact": "唐廷另允支付旧马价的一部分。许婚在787年，迎亲、册号和送行主要在下一年。",
+      "people": [
+        "t_libi",
+        "t_dezong",
+        "t_xianan_princess"
+      ],
+      "peopleRoles": {
+        "t_libi": "就马源、外交和礼制进言",
+        "t_dezong": "同意约议并许婚",
+        "t_xianan_princess": "被指定出嫁回纥可汗"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v266_harvest_blocked",
+      "title": "连云堡失守，泾州人采樵与秋收受阻",
+      "year": "贞元三年九月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "吐蕃进取华亭、连云堡，驱走人口、牲畜。泾州失去近处的守望据点，城西出入受限，收割需要士兵护卫。",
+      "impact": "史书记居民往往错过收获时机，泾州因此缺食。平凉遇袭后的边防危机直接波及村户生计。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时泾、陇多处民户受冲击"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v266_palace_budget",
+      "title": "李泌请定宫中岁给，减少诸道额外贡献",
+      "year": "贞元三年九月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "德宗说各道所献减少，宫中用度不敷。李泌建议每年定额，由官府给付宫中费用，其他需求经敕令折入常赋，并请停额外献纳和直接征索。",
+      "impact": "这是一项开支安排。次年淮南钱帛虽送到大盈库，史书仍记有宫中另行征索。",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "同意以给足宫中用度减少额外贡献",
+        "t_libi": "建议给定额并以有司办理"
+      },
+      "sources": [
+        "v266_t233",
+        "v265_libi"
+      ],
+      "objects": [
+        "v264_obj_treasury"
+      ]
+    },
+    {
+      "id": "v266_grain_purchase",
+      "title": "丰收后官府和籴，赵光奇陈说负担",
+      "year": "贞元三年十二月1日（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "秋粮丰收后朝廷命地方买粮。赵光奇向出猎的德宗说，自己遭强行取粮又未得钱，还须送远路，车牛损失难以承担。",
+      "impact": "德宗免赵家赋役。《通鉴》借这次问答记录地方办理与诏令之间的差距，所述个案需与其他地区材料相参。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "询问民情并免赵家赋役"
+      },
+      "sources": [
+        "v266_t233",
+        "v263_calendar"
+      ],
+      "objects": [
+        "v266_obj_he_di",
+        "v262_obj_luzhi"
+      ],
+      "lunarYear": 787
+    },
+    {
+      "id": "v266_tax_ranks",
+      "title": "朝廷下令两税户等每三年重定",
+      "year": "贞元四年正月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "德宗在新年赦令中规定，两税的户等每三年重新评定一次。",
+      "impact": "贫富、居住和资产会变化，更新户等关系家庭实际负担。何时评定由中央规定，州县办理仍须核查。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "定三年一评户等"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v43t_jts48"
+      ],
+      "objects": [
+        "v262_obj_two_tax",
+        "v266_obj_he_di"
+      ]
+    },
+    {
+      "id": "v266_salary",
+      "title": "李泌奏请增加京官俸给",
+      "year": "贞元四年正月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "李泌认为京官原俸偏薄，请增三师以下各级俸给，得到德宗同意。",
+      "impact": "这项支出与州县官额、军费安排和宫廷另有的日用财物都需从财计观察。",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "同意增加俸给",
+        "t_libi": "奏请给京官加俸"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_frontier",
+      "title": "刘昌任泾原节度，李元谅任陇右节度",
+      "year": "贞元四年正月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "唐廷从宣武行营起用刘昌领泾原，由镇国军系统调李元谅领陇右。两地是唐蕃战争反复波及的边区。",
+      "impact": "先安排主帅，再修城、开垦、积粮。史书称数年后军粮较充，改善有过程。",
+      "people": [
+        "t_liuchang",
+        "t_liyuanliang",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuchang": "任泾原节度使",
+        "t_liyuanliang": "任陇右节度使",
+        "t_dezong": "调整边帅配置"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_chang",
+        "v264_han"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_local_harvest",
+      "title": "泾陇整修堡城，并由士卒分担垦田",
+      "year": "贞元四年春夏（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "刘昌复筑连云堡。李元谅到陇右后于四月筑良原故城，移驻其地。两处又安排军士耕种，以补给军中。",
+      "impact": "修城先保通行和耕作，人们仍要承担开垦、守卫及劳作。军粮增加是好几年后的变化。",
+      "people": [
+        "t_liuchang",
+        "t_liyuanliang",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuchang": "复筑连云堡并组织泾原屯田",
+        "t_liyuanliang": "筑良原并兴屯田",
+        "t_dezong": "在位时推行边地整备"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_chang",
+        "v264_han"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_daying",
+      "title": "淮南钱帛送入大盈库，宫廷仍另有征索",
+      "year": "贞元四年二月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "元友直送淮南钱帛至长安，李泌将这批财物纳入大盈库。德宗仍有宫中直接索取财物的命令。",
+      "impact": "可与陆贽在奉天请求撤二库榜对读。军费、州道贡纳与宫中所用之间的划分此后仍在变动。",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "接收淮南财物并仍有宣索",
+        "t_libi": "令钱帛入大盈库"
+      },
+      "sources": [
+        "v266_t233",
+        "v265_libi"
+      ],
+      "objects": [
+        "v264_obj_treasury"
+      ]
+    },
+    {
+      "id": "v266_ten_armies",
+      "title": "左右射生改神威军，京师禁军称十军",
+      "year": "贞元四年四月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朝廷改殿前左右射生军名为神威，其与左右羽林、龙武、神武、神策合称十军。神策军有一部分驻在京西、畿甸诸处。",
+      "impact": "名号改动和军队驻地相互关联。禁旅既守京师，也分驻近畿以应对边防。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "改军号并定称谓"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_nanzhao_delegation",
+      "title": "异牟寻借边地首领向唐廷送达意向",
+      "year": "贞元四年五月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "南诏王异牟寻希望同唐联系，先遣边地首领赴长安。朝廷在麟德殿接待并给印赐物。",
+      "impact": "先遣来人所具身份与后来正式使节不同，边地首领在递报与维持通路中有实际作用。",
+      "people": [
+        "t_weigao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_weigao": "经西川与南诏开展联络",
+        "t_dezong": "在长安接待来人"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v265_wei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_yang_called",
+      "title": "李泌举荐阳城入朝为谏官",
+      "year": "贞元四年六月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "阳城因学行著闻，李泌举荐。朝廷征他为谏议大夫，由山居进入朝廷。",
+      "impact": "阳城的地方声望来自教学与乡里交往，入朝后所任的是进谏职务。后来他就陆贽被贬再度公开进言。",
+      "people": [
+        "t_dezong",
+        "t_yangcheng",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "征阳城为谏官",
+        "t_yangcheng": "奉召进入谏官之列",
+        "t_libi": "举荐阳城"
+      },
+      "sources": [
+        "v266_t233",
+        "v266_yang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_summer_raid",
+      "title": "吐蕃盛夏进兵，泾邠等州居民受掠",
+      "year": "贞元四年夏（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "吐蕃骑兵于盛夏进入泾、邠、宁、庆等州。各州闭城守备，城外仍有居民和牲畜被掳。",
+      "impact": "刘昌、李元谅在这一年才开始推进堡城和屯田。边区有军政整备，也仍有新一轮侵扰。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时泾、邠等州受侵扰"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_binning_change",
+      "title": "韩游瑰离邠州，接帅前发生兵变",
+      "year": "贞元四年七月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "韩游瑰请代后先行归京。继任的张献甫未到，部分军士拒其接任，剽掠城市并围监军住处。杨朝晟等重掌军队后迎接张献甫。",
+      "impact": "原帅离镇、继任到达之间出现空隙，军人对将领的预期也影响城中居民和军府安全。",
+      "people": [
+        "t_hanyougui",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hanyougui": "在继任到前离镇",
+        "t_dezong": "另任张献甫"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v264_han"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_zhenwu_envoys",
+      "title": "迎亲使者经振武，途中遭遇边地冲突",
+      "year": "贞元四年七月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥迎亲的人众经过振武时，奚、室韦军在当地袭掠。振武军与回纥军追击，有回纥使者遇害。其余使团随后获准继续赴唐。",
+      "impact": "迎亲要穿过几个政权和边地军镇。十月抵长安是此行后续，先前损失见于多种编年和回鹘传记。",
+      "people": [
+        "t_xianan_princess",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_xianan_princess": "迎亲使团在此途中受阻",
+        "t_dezong": "在位时使团经振武入唐"
+      },
+      "sources": [
+        "v266_t233",
+        "v266_uyghur_new"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v266_extra_collections",
+      "title": "朝廷停止尚未征入的税外钱物",
+      "year": "贞元四年九月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "元友直核取诸道税外物，交户部，百姓负担加重，多地向朝廷申诉。德宗下令，已入官的钱物送京，未纳的退免，其后停收。",
+      "impact": "退免针对仍未征入部分。它与两税户等三年一定，以及地方和籴时发生的负担，共同呈现贞元初财计。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命停收未纳部分及次年以后征项"
+      },
+      "sources": [
+        "v266_t233"
+      ],
+      "objects": [
+        "v266_obj_he_di"
+      ]
+    },
+    {
+      "id": "v266_name_change",
+      "title": "迎亲使团入长安，可汗请改称回鹘",
+      "year": "贞元四年十月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥可汗派其妹与其他使者赴唐迎亲，又上表请求把回纥的称谓改写为回鹘，德宗同意。",
+      "impact": "两种名称在汉文史书中前后并用。这里是可汗向唐提出用字改变的一次明确记载。",
+      "people": [
+        "t_dezong",
+        "t_xianan_princess"
+      ],
+      "peopleRoles": {
+        "t_dezong": "允改名并接待来使",
+        "t_xianan_princess": "迎亲使团为其婚事赴唐"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v266_xian_departure",
+      "title": "朝廷册咸安公主，命关播送行",
+      "year": "贞元四年十月至十一月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "唐廷为咸安公主安排册命，授可汗新号。其后命关播护送，婚事还涉及回鹘可敦称号、两边使者及礼仪。",
+      "impact": "册命与送行有不同职掌，与前一年许婚也属不同时点。公主个人的经历，史料多通过这些礼仪文件呈现。",
+      "people": [
+        "t_dezong",
+        "t_xianan_princess"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命使臣负责册命和送行",
+        "t_xianan_princess": "赴回鹘和亲，获可敦称号"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_uyghur_new",
+        "v266_sacrifice"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v266_qingxi",
+      "title": "西川与边地各部合兵于清溪关",
+      "year": "贞元四年十月至十一月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "吐蕃调兵赴剑南，同时欲动用南诏兵。南诏方面撤回自己的部队。韦皋派将同边地各部协力，在清溪关方向应战。",
+      "impact": "南诏是否出兵、各部是否通使、蜀军怎样应战，各有不同选择。南诏正式与唐盟誓还在后面。",
+      "people": [
+        "t_weigao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_weigao": "安排西川军与边地部众合击",
+        "t_dezong": "在位时剑南边防受到冲击"
+      },
+      "sources": [
+        "v266_t233",
+        "v265_wei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_xusi",
+      "title": "张建封调镇徐州，护江淮甬桥漕路",
+      "year": "贞元四年十一月（788）",
+      "sortYear": 788,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "李泌指出甬桥附近连通淮河、汴渠，地近淄青。唐廷从寿、庐、濠调张建封镇徐州，使其领徐、泗、濠，庐、寿仍归淮南。",
+      "impact": "今苏皖北部的漕路控制，需要军镇稳定和船路畅通。行政区调整与漕运关节的地理相关。",
+      "people": [
+        "t_zhangjianfeng",
+        "t_libi",
+        "t_lina",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_zhangjianfeng": "调镇徐州，领徐泗濠",
+        "t_libi": "建议改变漕运沿线的军镇配置",
+        "t_lina": "所领淄青在相关水路附近",
+        "t_dezong": "同意改置"
+      },
+      "sources": [
+        "v266_t233",
+        "v266_zhang",
+        "v43t_jts13"
+      ],
+      "objects": [
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v266_zhonghe",
+      "title": "德宗下诏定二月初一为中和节",
+      "year": "贞元五年正月（789）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "唐廷将原来的正月晦日庆节改为二月朔。李泌建议进农书、献种、馈赠刀尺，村社作酒祈年。",
+      "impact": "颁诏在正月，节日定二月初一。新节试图把春日休假与农业活动联系起来。",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "颁诏设节",
+        "t_libi": "议节期和所行活动"
+      },
+      "sources": [
+        "v266_festival",
+        "v43t_jts13",
+        "v265_libi"
+      ],
+      "objects": [
+        "v266_obj_zhonghe"
+      ]
+    },
+    {
+      "id": "v266_new_chancellors",
+      "title": "董晋与窦参同入相，窦参兼财计",
+      "year": "贞元五年二月（789）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李泌病重后再荐董晋、窦参。德宗任二人同平章事，窦参另外兼领相关财赋使职。",
+      "impact": "中枢人事交接也改变了谁能单独奏报运粮、税物等事务，任相和财赋任命需要分别看。",
+      "people": [
+        "t_doucan",
+        "t_libi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_doucan": "入相并兼理财赋",
+        "t_libi": "荐举二人",
+        "t_dezong": "任命二人"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_dou"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_li_dies",
+      "title": "李泌在相位去世",
+      "year": "贞元五年三月（789）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李泌历仕数朝，贞元年间曾管陕州粮运，后为宰相。德宗未准其早日离职，至贞元五年春李泌去世。",
+      "impact": "李泌此前的事迹见于数朝和多种传记。可按陕州漕运、回纥交涉、节日与中枢任免分别阅读。",
+      "people": [
+        "t_libi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_libi": "于相位去世",
+        "t_dezong": "在位时李泌去世"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v265_libi"
+      ],
+      "objects": [
+        "v266_obj_zhonghe",
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v266_household_rites",
+      "title": "德宗命李怀光外孙承祀并侍养老人",
+      "year": "贞元五年三月（789）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "李怀光死后，德宗希望留其后。此时命他的外孙承祀，并赐姓名李承绪、授职与钱，使之侍养李怀光之妻王氏。",
+      "impact": "家祭和照顾遗属有明确命令，李承绪是外孙。这一安排发生在河中平定数年后。",
+      "people": [
+        "t_dezong",
+        "t_lihuaiguang"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命外孙承祀，给予官职和财物",
+        "t_lihuaiguang": "死后由外孙承其祭祀"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_festival"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_taideng",
+      "title": "韦皋部与边地各部在台登谷击退吐蕃军",
+      "year": "贞元五年十月（789）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "韦皋派王有道领兵，与当地多部合力在巂州台登一带迎战吐蕃军。吐蕃一方战败。",
+      "impact": "西川在谈判之外仍依赖当地力量协同。恢复州域并非一战完成，持续到往后数年。",
+      "people": [
+        "t_weigao"
+      ],
+      "peopleRoles": {
+        "t_weigao": "调部将与当地军队协作"
+      },
+      "sources": [
+        "v266_t233",
+        "v265_wei",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_khagan_successor",
+      "title": "唐廷获知长寿天亲可汗去世，遣使册其子",
+      "year": "贞元五年十二月（789—790）",
+      "sortYear": 789,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回鹘遣报旧可汗之丧，唐派郭锋向其子致册。报丧和遣册先后发生于贞元五年岁末。",
+      "impact": "与唐议婚的可汗去世后，回鹘的继承与对唐往来仍在继续。北庭方面也同时面临战事。",
+      "people": [
+        "t_dezong",
+        "t_xianan_princess"
+      ],
+      "peopleRoles": {
+        "t_dezong": "派郭锋册命",
+        "t_xianan_princess": "其和亲对象去世，留居回鹘"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v266_relic",
+      "title": "佛骨由岐山迎入长安，市民前往瞻礼",
+      "year": "贞元六年春（790）",
+      "sortYear": 790,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "朝廷将岐山无忧王寺所供佛骨迎入禁中，后送诸寺，使更多人得以瞻礼，又于二月送归。",
+      "impact": "此次迎奉发生在德宗时期，早于宪宗朝韩愈上《论佛骨表》所针对的迎佛骨。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "下令迎奉并遣使送归"
+      },
+      "sources": [
+        "v266_t233",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v266_beiting_falls",
+      "title": "北庭失守，杨袭古领余部退往西州",
+      "year": "贞元六年五月至秋（790）",
+      "sortYear": 790,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "吐蕃与葛逻禄等势力进攻北庭。回鹘援兵未能守住，部分军民归降，唐将杨袭古带余部退往西州。回鹘与杨袭古后来谋复北庭，仍然受挫。",
+      "impact": "北庭、西州和安西各有位置及遭遇。《通鉴》将再次争夺北庭置于贞元六年，《旧唐书·回纥传》则记于贞元十年。此处依《通鉴》排列。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时北庭军失守"
+      },
+      "sources": [
+        "v266_t233",
+        "v266_uyghur",
+        "v266_beiting"
+      ],
+      "objects": [
+        "v235_obj_beiting"
+      ]
     }
   ],
   "objects": [
@@ -144852,14 +145762,17 @@
       "id": "v235_obj_beiting",
       "title": "北庭故城遗址",
       "subtitle": "吉木萨尔的庭州与北庭府治",
-      "body": "从城门辨认遗址\n\n北庭故城位于新疆吉木萨尔。考古工作涉及内城、外城多处城门与佛寺遗存。城墙和门址提供城市空间的证据。\n\n府治与更早的城\n\n702年在庭州置北庭都护府，沿用了原有城址。今日看到的遗存经过不同时期的积累，不能把每一段墙体都归入设府当年。\n\n从北庭看安西\n\n北庭和位于龟兹的安西都护府处在不同地点。读设府年代、治所和后续调整时，可以把朝廷任官、地方城址及政区沿革各自列出。",
+      "body": "从城门辨认遗址\n\n北庭故城位于新疆吉木萨尔。考古工作涉及内城、外城多处城门与佛寺遗存。城墙和门址提供城市空间的证据。\n\n府治与更早的城\n\n702年在庭州置北庭都护府，沿用了原有城址。今日看到的遗存经过不同时期的积累，不能把每一段墙体都归入设府当年。\n\n从北庭看安西\n\n北庭和位于龟兹的安西都护府处在不同地点。读设府年代、治所和后续调整时，可以把朝廷任官、地方城址及政区沿革各自列出。\n\n781年，北庭方面的使者仍能经回纥通道到长安。790年，吐蕃军进入北庭，杨袭古率余部退往西州。变化涉及州城控制、旧有交通与不同人群的迁徙，可将城址说明与唐代编年记载对照。",
       "note": "此处为北庭府治相关遗存。具体城墙和建筑的年代应随考古层位判断。",
       "people": [
         "t_wuzetian"
       ],
       "sources": [
         "v235_beiting",
-        "v235_tanghuiyao"
+        "v235_tanghuiyao",
+        "v266_t233",
+        "v266_uyghur",
+        "v266_beiting"
       ],
       "dynasties": [
         "tang"
@@ -146166,6 +147079,67 @@
         "v265_pingliang",
         "v263_hun",
         "v264_han"
+      ]
+    },
+    {
+      "id": "v266_obj_he_di",
+      "title": "和籴与赵光奇所述的输粮",
+      "subtitle": "为什么丰收以后，一户人家仍说日子难过",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "和籴是怎样的办法\n\n这里的籴指买入粮食。贞元三年丰收后，朝廷令地方和籴。按诏令的名义，官府出钱买粮，可以补充供应。\n\n一户人家遇到了什么\n\n《资治通鉴》记德宗在新店问赵光奇生计。赵说，官府按名目收粮却不给价，还把交粮地点改到较远的军营。车坏、牛死等损失也由运粮人承担。这样一来，粮价低和收成好都未必减轻负担。\n\n材料能说明到哪里\n\n史书记德宗免了赵家赋役。它保留的是一位居民所述和一次个别处置，可用来追问地方怎样实施和籴，也要查其他州县的材料才能理解差异。",
+      "note": "据《资治通鉴》贞元三年十二月条，此时按公元纪年已到788年。",
+      "sources": [
+        "v266_t233"
+      ]
+    },
+    {
+      "id": "v266_obj_zhonghe",
+      "title": "《改二月一日为中和节诏》",
+      "subtitle": "春日放假、馈赠刀尺、献种与祈年",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "哪一天发生变化\n\n贞元五年，德宗下诏定农历二月初一为中和节，替代正月晦日，内外官司休假一日。此前与上巳、重阳并列的是正月晦日。\n\n宫廷与村社有什么活动\n\n《旧唐书》记李泌提议进农书、献种，王公进春服，士庶互赠刀尺，村社作中和酒、祭勾芒祈求年谷。诏书与本纪分别保留了改节日期和活动安排。\n\n怎样理解这份节日规定\n\n春耕将起，种子、农书与祈年都围绕下一季收成。中央规定与实际民俗的传播范围仍需分地方、分时代核查。",
+      "note": "二月一日为唐历日期。见《全唐文》所收诏书，并参《旧唐书·德宗纪》。",
+      "sources": [
+        "v266_festival",
+        "v43t_jts13",
+        "v265_libi"
+      ]
+    },
+    {
+      "id": "v266_obj_xianan",
+      "title": "《祭咸安公主文》",
+      "subtitle": "由一份祭文回看和亲中的公主与可敦身份",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_xianan_princess",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从册封到出塞\n\n朝廷先同意和亲，次年迎亲使团到长安，关播等奉命送行。唐方以公主称之，史料另记她获回鹘可敦称号。称号显示她分别在两边以何种身份受到接待。\n\n祭文记住了哪些事\n\n元和三年，唐廷为已经去世的咸安大长公主遣祭。文中以亲属和外交两种关系追述她，强调婚姻对于维持往来的作用。\n\n能否还原她的日常生活\n\n现有文字较详的是议亲、使节、册命与祭奠。祭文以礼赞为目的，对她在回鹘生活的具体细节着墨很少。",
+      "note": "据《全唐文》卷六百八十一所收祭文，并参两《唐书》回纥、回鹘传。",
+      "sources": [
+        "v266_sacrifice",
+        "v266_uyghur",
+        "v266_uyghur_new",
+        "v266_t233"
       ]
     }
   ],
@@ -153678,6 +154652,17 @@
       "sources": [
         "v256_li",
         "v262_t227"
+      ]
+    },
+    {
+      "from": "t_xianan_princess",
+      "to": "t_dezong",
+      "kind": "father",
+      "note": "据唐代和亲记载，咸安公主为德宗之女。",
+      "sources": [
+        "v43t_jts13",
+        "v266_uyghur_new",
+        "v266_sacrifice"
       ]
     }
   ],
@@ -173270,7 +174255,8 @@
         "v264_t230",
         "v264_t231",
         "v265_t232",
-        "v265_libi"
+        "v265_libi",
+        "v266_t233"
       ],
       "sections": [
         {
@@ -173638,6 +174624,27 @@
           "sources": [
             "v265_t232",
             "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_dezong_v266_1",
+          "title": "地方买粮如何引出生计争论",
+          "text": "史书记关中一度丰收，朝廷令各地和籴。赵光奇自述被无偿取粮、送往远处军营，皇帝免其一家赋役。次年朝廷还规定户等定期重评，并停取部分未入官的税外钱物。法令与一户的实际负担能够在这些条文和记载间对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v266_palace_budget",
+            "v266_grain_purchase",
+            "v266_tax_ranks",
+            "v266_extra_collections"
+          ],
+          "sources": [
+            "v266_t233",
+            "v43t_jts13",
+            "v43t_jts48"
           ]
         }
       ]
@@ -251179,6 +252186,49 @@
             "v43t_jts12",
             "v265_t232"
           ]
+        },
+        {
+          "id": "t_libi_v266_1",
+          "title": "如何把回纥议婚放回边防",
+          "text": "李泌进言先与回纥议和，又希望联系南诏等地。德宗因早年陕州受辱不愿许婚，朝议还牵涉边军缺马。李泌连续解释往事和当时的取舍，双方终于议定使节和马匹等条件。婚事在下一年才进入实际迎送阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_xianan_princess",
+            "t_weigao"
+          ],
+          "events": [
+            "v266_heqin_approved",
+            "v266_name_change",
+            "v266_xian_departure"
+          ],
+          "sources": [
+            "v265_libi",
+            "v266_t233",
+            "v266_uyghur"
+          ]
+        },
+        {
+          "id": "t_libi_v266_2",
+          "title": "由徐州护运到设中和节",
+          "text": "李泌请改置徐、泗、濠等州的军镇安排以保江淮漕路，又参与改设中和节，提出进农书、献种和春日村社活动。前一事关系粮食怎样转运，后一事围绕春耕安排礼俗。两件事同属入相后参与的政务，各有文书和实施条件。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangjianfeng",
+            "t_dezong",
+            "t_doucan"
+          ],
+          "events": [
+            "v266_xusi",
+            "v266_zhonghe",
+            "v266_li_dies"
+          ],
+          "sources": [
+            "v265_libi",
+            "v266_t233",
+            "v43t_jts13",
+            "v266_festival"
+          ]
         }
       ],
       "sources": [
@@ -251189,7 +252239,11 @@
         "v248_sons",
         "v265_libi",
         "v265_t232",
-        "v43t_jts12"
+        "v43t_jts12",
+        "v266_t233",
+        "v266_uyghur",
+        "v43t_jts13",
+        "v266_festival"
       ]
     },
     {
@@ -324471,6 +325525,27 @@
             "v265_wei",
             "v265_t232"
           ]
+        },
+        {
+          "id": "t_weigao_v266_1",
+          "title": "使者与西川诸部平行行动",
+          "text": "南诏通过边地首领向唐表达联络意向，唐方接待来人。之后清溪关与台登又有战事，西川军和当地各部共同应对。看韦皋的西南治理要同时追踪谁来通使、谁选择出兵，以及唐廷与南诏政权何时谈到正式盟誓。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi",
+            "t_xianan_princess"
+          ],
+          "events": [
+            "v266_nanzhao_delegation",
+            "v266_qingxi",
+            "v266_taideng"
+          ],
+          "sources": [
+            "v266_t233",
+            "v265_wei",
+            "v43t_jts13"
+          ]
         }
       ],
       "sources": [
@@ -324478,7 +325553,9 @@
         "v263_t228",
         "v43t_jts12",
         "v264_t231",
-        "v265_t232"
+        "v265_t232",
+        "v266_t233",
+        "v43t_jts13"
       ]
     },
     {
@@ -324603,6 +325680,27 @@
             "v265_t232",
             "v43t_jts12"
           ]
+        },
+        {
+          "id": "t_liyuanliang_v266_1",
+          "title": "赴陇右经营良原",
+          "text": "李元谅此时已经获赐姓名，由镇国节度调任陇右。贞元四年筑良原故城并移驻，同时组织军士垦田以助军食。战时接应使团与任节镇长期备边，是他前后面临的两类事务，可以沿平凉、良原的记录逐步核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuchang",
+            "t_dezong",
+            "t_hunjian"
+          ],
+          "events": [
+            "v60t_m06",
+            "v266_frontier",
+            "v266_local_harvest"
+          ],
+          "sources": [
+            "v266_t233",
+            "v43t_jts13",
+            "v264_han"
+          ]
         }
       ],
       "sources": [
@@ -324612,7 +325710,9 @@
         "v264_sheng",
         "v261_ma",
         "v263_hun",
-        "v43t_jts12"
+        "v43t_jts12",
+        "v266_t233",
+        "v43t_jts13"
       ]
     },
     {
@@ -324739,6 +325839,615 @@
         "v264_t231",
         "v262_huaixi",
         "v265_t232"
+      ]
+    },
+    {
+      "person": "t_liuchang",
+      "title": "刘昌从守宋州到经营泾原",
+      "dek": "早年在河南从军，曾守宋州。贞元四年任泾原节度使，修复连云堡等边防据点，并组织士卒垦田，逐步增加军粮。",
+      "sections": [
+        {
+          "id": "t_liuchang_v266_1",
+          "title": "早年在河南军中",
+          "text": "刘昌由军伍起家，安史之乱时先在河南一带任事。《旧唐书》记史朝义部围宋州时，守军缺粮，刘昌提出利用库存继续支撑，并亲自参加守御。待李光弼援兵到达，宋州解围。守城能否等到援军，自早期经历中就同粮储和交通有关。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liguangbi",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_bian_retake"
+          ],
+          "sources": [
+            "v266_chang"
+          ]
+        },
+        {
+          "id": "t_liuchang_v266_2",
+          "title": "从宋州到宣武",
+          "text": "大历末，李灵曜据汴州，刘昌又参与当地军府的交涉。其后从永平、汴宋相关军职进入宣武行营。留在城中守备、在行营随军出战和调领整个军镇，所担职责不一样。刘昌在泾原以前的经验来自河南数处军队与城市。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuxuanzuo",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_bian_retake",
+            "v265_bian_recovered"
+          ],
+          "sources": [
+            "v266_chang",
+            "v265_liu"
+          ]
+        },
+        {
+          "id": "t_liuchang_v266_3",
+          "title": "调往泾原之前的边地",
+          "text": "平凉遇袭后，唐蕃边境战事延续，连云堡失守。泾州人出城采樵须顾及守备，秋收也会误时。朝廷派刘昌由宣武行营镇守泾原，同时调李元谅去陇右。新的任命都要面对军食紧张、乡村失收和城外通行受限。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyuanliang",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_harvest_blocked",
+            "v266_frontier"
+          ],
+          "sources": [
+            "v265_t232",
+            "v266_t233",
+            "v266_chang"
+          ]
+        },
+        {
+          "id": "t_liuchang_v266_4",
+          "title": "复筑连云堡与恢复通行",
+          "text": "刘昌出镇后重新修筑连云堡，补回泾州附近的守望支点。堡城提供驻守与联络的地方，军士要从本城出发守住外围，才可能在边地重新耕作。修筑、驻守、屯田先后相接，应按不同年份的记载理解恢复进度。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyuanliang",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_harvest_blocked",
+            "v266_local_harvest"
+          ],
+          "sources": [
+            "v266_chang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_liuchang_v266_5",
+          "title": "军粮为什么需要几年",
+          "text": "《通鉴》记刘昌、李元谅领军后使士卒垦田，数年后军食较为充足。起初需要安排守堡，又得开地、播种和收获；战事也可能使人失去生产时间。将附近耕地用于供军可以减少远程运输压力，但要有城障、劳力和连续收成配合。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyuanliang",
+            "t_hanyougui",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_frontier",
+            "v266_local_harvest",
+            "v266_summer_raid"
+          ],
+          "sources": [
+            "v266_chang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_liuchang_v266_6",
+          "title": "同一时期还有新的侵扰",
+          "text": "刘昌接任当年，吐蕃军仍在盛夏进入泾、邠等州，居民与牲畜再受冲击。修堡屯田与这种侵扰同在数年间，说明朝廷可以重新组织边防，居民日常能否恢复要看接下来的安全和收成。刘昌本传叙守备功劳，编年史还能补见各州所受影响。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyuanliang",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_local_harvest",
+            "v266_summer_raid"
+          ],
+          "sources": [
+            "v266_chang",
+            "v266_t233",
+            "v43t_jts13"
+          ]
+        }
+      ],
+      "sources": [
+        "v266_chang",
+        "v265_liu",
+        "v265_t232",
+        "v266_t233",
+        "v43t_jts13"
+      ]
+    },
+    {
+      "person": "t_zhangjianfeng",
+      "title": "张建封如何接手徐州漕路",
+      "dek": "曾在刘晏、马燧等人署下任事，后来在寿、庐、濠领军。贞元四年调往徐州，管理靠近江淮漕运的一段州镇。",
+      "sections": [
+        {
+          "id": "t_zhangjianfeng_v266_1",
+          "title": "早年在江淮之间任事",
+          "text": "张建封早年以文章和议论受知。安史之乱后，他参与苏、常一带的招抚。之后曾因不愿入令狐彰幕府转向刘晏，受荐任职。江淮、河南之间的地方官与军帅各有用人网络，他前期的履历由不同幕府和财政官的荐引串在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuyan",
+            "t_dezong"
+          ],
+          "events": [
+            "v43t_grain_transport"
+          ],
+          "sources": [
+            "v266_zhang"
+          ]
+        },
+        {
+          "id": "t_zhangjianfeng_v266_2",
+          "title": "在马燧幕府接触汴宋战事",
+          "text": "张建封受马燧延为判官，随其处理河阳、汴宋一带军务。李灵曜据汴州后，多镇合兵收接这片地方，张建封参与马燧军中的议论。到德宗初年，他还曾任岳州刺史。幕府与州县经历使他既熟悉军务，也有单独治理地方的履历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_masui",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_bian_retake"
+          ],
+          "sources": [
+            "v266_zhang"
+          ]
+        },
+        {
+          "id": "t_zhangjianfeng_v266_3",
+          "title": "从寿、庐、濠改往徐州",
+          "text": "唐廷曾使张建封管寿、庐、濠方面军务。贞元四年，李泌认为徐州控制江淮漕船经过的甬桥，又靠近李纳的淄青，主张换任熟悉军政的将领。朝廷准奏，调张建封镇徐州，徐、泗、濠归其统领，寿、庐重新交淮南。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_lina",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_xusi"
+          ],
+          "sources": [
+            "v266_zhang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_zhangjianfeng_v266_4",
+          "title": "甬桥何以关系京师",
+          "text": "江淮转运由淮水通汴渠，一些要处可拦船、换运或设兵。建中年间，淄青曾扼甬桥、涡口，徐州解围后漕运才接通。李泌重新安排张建封镇徐州，考虑的是让关键水道持续通行。陕州开三门车道则解决向西运输的另一段难题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_lina",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_wokou",
+            "v262_xuzhou",
+            "v266_xusi",
+            "v265_sanmen"
+          ],
+          "sources": [
+            "v266_zhang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_zhangjianfeng_v266_5",
+          "title": "军镇日常怎样维持",
+          "text": "史籍称张建封兼顾军中纪律和地方治理。漕运靠的不仅是一个驻军，也有船户、仓场、沿途州县和各自的给养。将徐、泗、濠重新归一军府，可以减少沿线军令分头办理的问题。守镇成效仍须同后来当地的政令、军情分别核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_xusi"
+          ],
+          "sources": [
+            "v266_zhang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_zhangjianfeng_v266_6",
+          "title": "同在漕路，各管一段",
+          "text": "刘晏组织分段转运，韩滉送江淮米到陕，李泌开陆道，张建封领兵守徐州。几人的活动分属不同年事和不同职责。读张建封可从甬桥出发，向东联系江淮筹粮，向西联系陕州转装，理解都城依赖的不只是一座仓库或一条运河。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuyan",
+            "t_hanhuang",
+            "t_libi"
+          ],
+          "events": [
+            "v265_han_transport",
+            "v265_rice_shan",
+            "v266_xusi"
+          ],
+          "sources": [
+            "v266_zhang",
+            "v266_t233"
+          ]
+        }
+      ],
+      "sources": [
+        "v266_zhang",
+        "v266_t233"
+      ]
+    },
+    {
+      "person": "t_yangcheng",
+      "title": "阳城从山居读书到进入谏院",
+      "dek": "早年在集贤处抄书读书，后来居中条山，附近有人来从学或请他调解争执。788年经李泌荐举入朝，后来就朝政进谏。",
+      "sections": [
+        {
+          "id": "t_yangcheng_v266_1",
+          "title": "在集贤机构抄书",
+          "text": "阳城出身北平，家境一度贫困。《旧唐书》说他求任集贤写书吏，借抄书的机会读官府藏书。抄书是具体劳动，官藏也提供了私人难以得到的材料。读史需要留意传记强调他勤学的目的，其能够接触书籍的处境仍有可考意义。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called"
+          ],
+          "sources": [
+            "v266_yang"
+          ]
+        },
+        {
+          "id": "t_yangcheng_v266_2",
+          "title": "在中条山生活和授学",
+          "text": "阳城后来居中条山，附近有人来向他求学，乡里争执也有人请他居间断理。传记写这类经历，是为了说明他在做官以前已有声望。私人调解的影响来自邻里和门生关系，与县衙依法裁判所拥有的官职权力不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called"
+          ],
+          "sources": [
+            "v266_yang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_yangcheng_v266_3",
+          "title": "朝廷为何能听到他的名字",
+          "text": "李泌以阳城学行受到称许而推荐入朝。贞元四年六月，皇帝征他为谏议大夫。一个人过去居山读书，此时纳入中枢谏官队伍。李泌走过荐举这一步，德宗发了任命，阳城本人则要从乡里活动转到面对朝廷政务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called"
+          ],
+          "sources": [
+            "v266_yang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_yangcheng_v266_4",
+          "title": "谏官有什么职掌",
+          "text": "谏议大夫要就政事得失进言。阳城入职时，边防、粮税和地方征取都有人在朝中提出异议。乡里习惯请他调解，与在朝廷向君主谈人事、法令、争议仍是不同的角色。官名只是职任，何时发言和进言是否被听取还要看具体记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called",
+            "v266_tax_ranks",
+            "v266_grain_purchase"
+          ],
+          "sources": [
+            "v266_yang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_yangcheng_v266_5",
+          "title": "后来为何为陆贽进言",
+          "text": "陆贽后来遭贬，传记记阳城与其他谏官就相关处置据理力争。贞元四年的征召只是阳城进入中枢的时点，后来这次进言另有时代和人事背景。顺读征召与其后经历，能看出一项荐举怎样逐渐改变此人能参与的事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_luzhi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called"
+          ],
+          "sources": [
+            "v266_yang"
+          ]
+        },
+        {
+          "id": "t_yangcheng_v266_6",
+          "title": "由地方生活回看朝廷荐举",
+          "text": "阳城的传记连接了抄书、山居、授业和朝廷谏职。近人所知最多的是史书挑出的几项经历，家计和日常生活所见有限。李泌荐他是在任相期间，也是德宗希望由新的途径听取意见的一个例子，与正途中参加常科又各有渊源。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_dezong"
+          ],
+          "events": [
+            "v266_yang_called"
+          ],
+          "sources": [
+            "v266_yang",
+            "v266_t233",
+            "v265_libi"
+          ]
+        }
+      ],
+      "sources": [
+        "v266_yang",
+        "v266_t233",
+        "v265_libi"
+      ]
+    },
+    {
+      "person": "t_doucan",
+      "title": "窦参如何从刑狱进入财计中枢",
+      "dek": "早年作县官并办理刑狱，后来在御史台任职。贞元五年与董晋同入相，又兼领度支等财赋事务。",
+      "sections": [
+        {
+          "id": "t_doucan_v266_1",
+          "title": "早年在县中办理刑狱",
+          "text": "窦参早年以门荫入仕，做过万年等县的县尉。县尉工作包括维持辖境秩序与办理部分案件。传记叙他替同僚当值、因囚犯逃脱受处分，用来表现其为人。联系县职看，更可见值日、狱籍与主官追查怎样构成责任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors"
+          ],
+          "sources": [
+            "v266_dou"
+          ]
+        },
+        {
+          "id": "t_doucan_v266_2",
+          "title": "从地方问狱到御史",
+          "text": "窦参后来任大理司直和监察御史，奉命查办地方案件。史传保存他对赦令能否用于某些贪赃案的争论。负责查核者可以据法向朝廷陈述，也可能受到地方主官和当朝大臣干预。县官、法司和御史的职责在其官历中依次出现。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors"
+          ],
+          "sources": [
+            "v266_dou"
+          ]
+        },
+        {
+          "id": "t_doucan_v266_3",
+          "title": "李泌举荐时看重哪些长处",
+          "text": "李泌病中一再建议另任宰相。据《通鉴》，他认为窦参可以兼管度支盐铁，董晋适宜任门下。德宗起初不从，后任二人同平章事。这段议论既涉及两人在朝中的性格和声誉，也牵涉中书、门下及财计由谁负责的问题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors",
+            "v266_li_dies"
+          ],
+          "sources": [
+            "v266_dou",
+            "v266_t233",
+            "v43t_jts13"
+          ]
+        },
+        {
+          "id": "t_doucan_v266_4",
+          "title": "一面为相，一面管财赋",
+          "text": "窦参入相时又兼掌财计，能以钱谷事务直接向德宗奏事。此时距离崔造分判六曹、撤回财赋改制不久，专门使职已经恢复。皇帝需要宰相参与大政，也需要有人处理运输和支用。两套职务兼在一身会改变当时实际奏议的机会。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi",
+            "t_cuizao"
+          ],
+          "events": [
+            "v266_new_chancellors",
+            "v265_fiscal_reverse"
+          ],
+          "sources": [
+            "v266_dou",
+            "v43t_jts13",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_doucan_v266_5",
+          "title": "史书怎样评价同相中的分工",
+          "text": "《通鉴》称窦参常借报告度支而在其他宰相退后独留。记载也赞董晋谨密。此类评价可同官职核对，说明看到了怎样的议事方式。谁被任命以及谁能直接陈报钱谷，可以查实；几位宰相各次议论则未必都留下文字。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors"
+          ],
+          "sources": [
+            "v266_dou",
+            "v266_t233",
+            "v43t_jts13"
+          ]
+        },
+        {
+          "id": "t_doucan_v266_6",
+          "title": "从税额到送达是两件事",
+          "text": "作为财计主事者，窦参承接的不只是税额，还包括各地财物怎样进入京师和军用。贞元初年已见和籴、退免税外钱物和调整徐州漕路。读任命可先看他兼领什么，再到这些事中观察既有制度怎样给后来任相者设定职责。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v266_grain_purchase",
+            "v266_extra_collections",
+            "v266_xusi",
+            "v266_new_chancellors"
+          ],
+          "sources": [
+            "v266_dou",
+            "v266_t233"
+          ]
+        }
+      ],
+      "sources": [
+        "v266_dou",
+        "v266_t233",
+        "v43t_jts13"
+      ]
+    },
+    {
+      "person": "t_xianan_princess",
+      "title": "咸安公主从长安赴回鹘",
+      "dek": "787年唐廷许婚，次年回鹘使团到长安迎亲，朝廷派关播护送。咸安公主在回鹘获可敦称号，元和年间唐廷另遣使致祭。",
+      "sections": [
+        {
+          "id": "t_xianan_princess_v266_1",
+          "title": "德宗之女的封号",
+          "text": "咸安是公主封号，她是唐德宗之女。史书多在两国使节往来时记到她。早年的个人生活材料稀少，较能核查的是许婚、迎亲、册命和后来致祭。读这一段要看《德宗纪》记录何时发命，也看回纥、回鹘传怎样写对方使节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_heqin_approved",
+            "v266_xian_departure"
+          ],
+          "sources": [
+            "v43t_jts13",
+            "v266_uyghur",
+            "v266_uyghur_new",
+            "v266_sacrifice"
+          ]
+        },
+        {
+          "id": "t_xianan_princess_v266_2",
+          "title": "787年先谈条件",
+          "text": "回纥可汗求婚，德宗起初顾虑旧怨。李泌把伙伴关系、边地马源和吐蕃压力放在一起进言。使团人数、马匹及出塞人员也进入约议。唐廷在贞元三年同意以公主和亲，同时安排偿付一部分旧马价。此时仍在决定婚事和礼节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_heqin_approved"
+          ],
+          "sources": [
+            "v266_t233",
+            "v266_uyghur"
+          ]
+        },
+        {
+          "id": "t_xianan_princess_v266_3",
+          "title": "788年接待迎亲使团",
+          "text": "次年可汗之妹带人与使节迎亲。使团途中曾在振武一带遭遇冲突，部分人员后来抵长安。唐廷要安排来使与宗室会面，也要准备公主的随行人员。接待、送行和两方使用的称名，各自在不同记录中留下了细节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_zhenwu_envoys",
+            "v266_name_change",
+            "v266_xian_departure"
+          ],
+          "sources": [
+            "v266_t233",
+            "v266_uyghur_new",
+            "v43t_jts13"
+          ]
+        },
+        {
+          "id": "t_xianan_princess_v266_4",
+          "title": "回纥改称与获得可敦称号",
+          "text": "迎亲使团抵唐时，可汗又请以回鹘称之，德宗同意。朝廷授可汗新号，并派关播等护送。咸安公主在回鹘获可敦称号。汉文史料用公主、可敦等名号，表明婚礼与册立同时关乎两方亲属和政治关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_name_change",
+            "v266_xian_departure"
+          ],
+          "sources": [
+            "v266_uyghur",
+            "v266_uyghur_new",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_xianan_princess_v266_5",
+          "title": "可汗去世之后",
+          "text": "贞元五年岁末，唐廷获知长寿天亲可汗去世，又派人册命继任者。咸安公主仍在回鹘，和亲带来的关系还要经过新的可汗与使节维持。同时北庭和回鹘西线另有战事。婚姻外交可以维持联络，但不消除各处军事和继承争议。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_khagan_successor",
+            "v266_beiting_falls"
+          ],
+          "sources": [
+            "v266_t233",
+            "v266_uyghur",
+            "v266_uyghur_new"
+          ]
+        },
+        {
+          "id": "t_xianan_princess_v266_6",
+          "title": "元和祭文留下什么",
+          "text": "元和三年祭文称她为咸安大长公主与可敦，追述和亲与两地关系。唐廷以宗室长辈的礼仪遣使致祭。文书所称贡献是朝廷的褒扬，个人感受和在回鹘日常所见仍少。与早年议婚和册命相连，可以核对同一人的不同身份。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_shunzong"
+          ],
+          "events": [
+            "v266_heqin_approved",
+            "v266_xian_departure",
+            "v266_khagan_successor"
+          ],
+          "sources": [
+            "v266_sacrifice",
+            "v266_uyghur_new"
+          ]
+        }
+      ],
+      "sources": [
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new",
+        "v266_sacrifice",
+        "v266_t233"
       ]
     }
   ],
@@ -359842,6 +361551,105 @@
         "v265_t232",
         "v265_liu"
       ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_liuchang",
+      "role": "调往泾原、主持修堡屯田的将领",
+      "inverse": "从宣武行营调他镇泾原的皇帝",
+      "note": "贞元四年刘昌出任泾原节度使，整备边地。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_chang",
+        "v266_t233",
+        "v43t_jts13"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_zhangjianfeng",
+      "role": "奉命改镇徐州的地方主帅",
+      "inverse": "准其改领徐、泗、濠三州的皇帝",
+      "note": "李泌以甬桥漕运为由建议调张建封。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_zhang",
+        "v266_t233"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_yangcheng",
+      "role": "经李泌举荐入朝的谏议大夫",
+      "inverse": "征他出任谏官的皇帝",
+      "note": "阳城在贞元四年由山居入朝。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_yang",
+        "v266_t233"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_doucan",
+      "role": "任相兼领财计的旧御史",
+      "inverse": "任其同平章事并兼财赋职任的皇帝",
+      "note": "贞元五年窦参同董晋入相。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_dou",
+        "v266_t233"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_xianan_princess",
+      "role": "获准赴回鹘和亲的女儿",
+      "inverse": "命使册封并护送的父亲",
+      "note": "德宗之女咸安公主于贞元四年赴回鹘。",
+      "period": "贞元初年",
+      "sources": [
+        "v43t_jts13",
+        "v266_uyghur",
+        "v266_uyghur_new"
+      ]
+    },
+    {
+      "from": "t_libi",
+      "to": "t_yangcheng",
+      "role": "由中条山征入朝廷的被荐者",
+      "inverse": "举荐他出任谏官的宰相",
+      "note": "李泌荐阳城，贞元四年朝廷征拜谏议大夫。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_yang",
+        "v266_t233"
+      ]
+    },
+    {
+      "from": "t_libi",
+      "to": "t_zhangjianfeng",
+      "role": "改领徐、泗、濠的地方主帅",
+      "inverse": "以保护甬桥漕运荐其镇徐州的宰相",
+      "note": "改任使张建封领徐、泗、濠，庐、寿归淮南。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_zhang",
+        "v266_t233"
+      ]
+    },
+    {
+      "from": "t_liuchang",
+      "to": "t_liyuanliang",
+      "role": "同年任陇右节度、兴屯田的将领",
+      "inverse": "同年任泾原节度、修堡屯田的将领",
+      "note": "贞元四年两人分别守两个相邻军镇。",
+      "period": "贞元初年",
+      "sources": [
+        "v266_t233",
+        "v43t_jts13",
+        "v266_chang"
+      ]
     }
   ],
   "dynasties": [
@@ -368232,7 +370040,12 @@
         "t_cuizao",
         "t_weigao",
         "t_liyuanliang",
-        "t_liuxuanzuo"
+        "t_liuxuanzuo",
+        "t_liuchang",
+        "t_zhangjianfeng",
+        "t_yangcheng",
+        "t_doucan",
+        "t_xianan_princess"
       ],
       "events": [
         "v43t_two_tax",
@@ -368367,7 +370180,37 @@
         "v265_salt_city",
         "v265_restore_offices",
         "v265_luo_name",
-        "v265_wei_envoys"
+        "v265_wei_envoys",
+        "v266_cui_return",
+        "v266_east_palace",
+        "v266_heqin_approved",
+        "v266_harvest_blocked",
+        "v266_palace_budget",
+        "v266_grain_purchase",
+        "v266_tax_ranks",
+        "v266_salary",
+        "v266_frontier",
+        "v266_local_harvest",
+        "v266_daying",
+        "v266_ten_armies",
+        "v266_nanzhao_delegation",
+        "v266_yang_called",
+        "v266_summer_raid",
+        "v266_binning_change",
+        "v266_zhenwu_envoys",
+        "v266_extra_collections",
+        "v266_name_change",
+        "v266_xian_departure",
+        "v266_qingxi",
+        "v266_xusi",
+        "v266_zhonghe",
+        "v266_new_chancellors",
+        "v266_li_dies",
+        "v266_household_rites",
+        "v266_taideng",
+        "v266_khagan_successor",
+        "v266_relic",
+        "v266_beiting_falls"
       ],
       "sources": [
         "v43t_jts12",
@@ -368416,7 +370259,17 @@
         "v265_epitaph",
         "v265_xu",
         "v265_dpm",
-        "v265_pingliang"
+        "v265_pingliang",
+        "v266_t233",
+        "v266_chang",
+        "v266_zhang",
+        "v266_yang",
+        "v266_dou",
+        "v266_uyghur",
+        "v266_uyghur_new",
+        "v266_festival",
+        "v266_sacrifice",
+        "v266_beiting"
       ],
       "note": ""
     },

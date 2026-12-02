@@ -6029,3 +6029,20 @@ if d['version'] >= 239:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v265_')]
   assert pid in ctx['people'] and len(sections) >= 6
  print('V239 PASS: Zhenyuan famine, fiscal reversals, leap-month diplomacy, names and disputed death date verified')
+
+if d['version'] >= 240:
+ records = {row['id']: row for row in d['events']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ grain_purchase = records['v266_grain_purchase']
+ assert (grain_purchase['lunarYear'], grain_purchase['sortYear']) == (787, 788)
+ assert grain_purchase['objects'][0] == 'v266_obj_he_di'
+ assert records['v266_heqin_approved']['sortYear'] == 787
+ assert records['v266_xian_departure']['sortYear'] == 788
+ assert records['v266_zhonghe']['year'] == '贞元五年正月（789）'
+ assert records['v266_beiting_falls']['objects'] == ['v235_obj_beiting']
+ assert any(row['from'] == 't_xianan_princess' and row['to'] == 't_dezong' and row['kind'] == 'father'
+            for row in d['familyLinks'])
+ for pid in ('t_liuchang','t_zhangjianfeng','t_yangcheng','t_doucan','t_xianan_princess'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v266_')]
+  assert pid in ctx['people'] and len(sections) >= 6
+ print('V240 PASS: cross-year grain purchases, separate marriage stages, princess parentage and linked readings verified')
