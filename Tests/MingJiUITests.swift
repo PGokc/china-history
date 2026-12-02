@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV220JianchengChapterDistinguishesCaptureFromCommand() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李建成")
+        let result = app.buttons["search_person_t_lijiancheng"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["从释放俘囚到诸葛德威交俘"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "原属其部的诸葛德威在饶阳擒获"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v220-jiancheng-hebei", app)
+        openChapterSources("t_lijiancheng_v220_2", in: app)
+        XCTAssertTrue(app.buttons["source_v220_t190"].waitForExistence(timeout: 5))
+        shot("v220-jiancheng-hebei-source", app)
+    }
+
+    @MainActor func testV220JianchengEpitaphSearchAndCatalog() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李建成墓志")
+        let result = app.buttons["search_object_v220_obj_jiancheng"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "武德九年六月四日"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v220-jiancheng-epitaph", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let catalog = app.buttons["source_v220_catalog"]
+        XCTAssertTrue(catalog.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(catalog.isHittable)
+        XCTAssertLessThan(catalog.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v220-jiancheng-epitaph-source", app)
+    }
+
     @MainActor func testV219LiJingJianglingReliefChapter() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

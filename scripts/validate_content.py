@@ -5161,3 +5161,19 @@ if d['version']>=193:
  kaiyuan=next(o for o in d['objects'] if o['id']=='v219_obj_kaiyuan')
  assert kaiyuan['people']==['t_gaozu'] and 'v219_coin' in kaiyuan['sources']
  print('V193 PASS: early Tang connects staged regional transfers, court appointments and the Wude coinage')
+
+if d['version']>=194:
+ late_wude={e['id']:e for e in d['events']}
+ years={'v220_ming':622,'v220_second_hebei':622,'v43t_jiancheng_hebei':623,'v220_pingyang':623,
+        'v220_danyang':624,'v43t_wude_law':624,'v43t_xuanwumen':626,'v220_crown':626,'v220_abdication':626}
+ assert all(late_wude[key]['sortYear']==year for key,year in years.items())
+ assert '诸葛德威' in late_wude['v43t_jiancheng_hebei']['body']
+ assert late_wude['v220_release']['peopleRoles']['t_weizheng']=='提出开释俘囚'
+ assert '八月' in late_wude['v220_abdication']['year'] and '六月' in late_wude['v220_crown']['year']
+ wude_ctx={item['person']:item for item in d['reignContexts']}
+ assert set(years)<=set(wude_ctx['t_gaozu']['events']) and 'v220_abdication' in wude_ctx['t_taizong']['events']
+ assert {'t_liuheitai','t_pingyang'}<=set(wude_ctx['t_gaozu']['people'])
+ assert any(link['from']=='t_pingyang' and link['to']=='t_gaozu' and link['kind']=='father' for link in d['familyLinks'])
+ ep=next(obj for obj in d['objects'] if obj['id']=='v220_obj_jiancheng')
+ assert {'v220_epitaph','v220_catalog'}<=set(ep['sources']) and 't_lijiancheng' in ep['people']
+ print('V194 PASS: late Wude distinguishes two campaigns, three succession steps and the physical epitaph')
