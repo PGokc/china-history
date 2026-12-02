@@ -6607,6 +6607,101 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV273WeiBoRewardsAndHouseholdRelief() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("六州居民给复")
+        let result = app.buttons["search_event_v273_wei_reward"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和七年十一月（812）"].exists)
+        shot("v273-weibo-reward", app)
+
+        let reading = app.buttons["eventObject_v273_obj_wei_arrangement"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["魏博六州的版籍、官员与犒赏"].waitForExistence(timeout: 8))
+        let distinction = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "前者犒军")).firstMatch
+        reach(distinction, in: app)
+        shot("v273-weibo-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v273_b"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v273-weibo-sources", app)
+    }
+
+    @MainActor func testV273HuaixiSuccessionLinksToWuYuanji() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("吴元济隐匿丧讯")
+        let result = app.buttons["search_event_v273_wuyang_dies"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和九年九月（814）"].exists)
+        shot("v273-huaixi-succession", app)
+
+        let successor = app.buttons["explore_t_wuyuanji"]
+        reach(successor, in: app)
+        successor.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "吴元济")
+        shot("v273-wu-yuanji", app)
+
+        openArticle(in: app)
+        reach(app.staticTexts["父亲在世时任过哪些官"], in: app)
+        shot("v273-wu-yuanji-article", app)
+    }
+
+    @MainActor func testV273GeographicTreatiseExplainsMissingMaps() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李吉甫编成")
+        let result = app.buttons["search_event_v273_geography"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let reading = app.buttons["eventObject_v273_obj_geography"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["李吉甫《元和郡县图志》"].waitForExistence(timeout: 8))
+        let passage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "原配地图也已不存")).firstMatch
+        reach(passage, in: app)
+        shot("v273-geography-transmission", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v273_geo"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v273-geography-sources", app)
+    }
+
     @MainActor func testV272TaxValuationDistinguishesMoneyAndGoods() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

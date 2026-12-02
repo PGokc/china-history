@@ -1,5 +1,5 @@
 {
-  "version": 246,
+  "version": 247,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3783,7 +3783,10 @@
         "v272_pei",
         "v272_lu",
         "v272_wang",
-        "v272_t238"
+        "v272_t238",
+        "v273_b",
+        "v273_wei",
+        "v273_cai"
       ],
       "dynasty": "tang"
     },
@@ -4170,7 +4173,9 @@
         "v270_drought",
         "v60_jts160",
         "v269_t236",
-        "v270_court"
+        "v270_court",
+        "v272_t238",
+        "v273_law"
       ],
       "dynasty": "tang"
     },
@@ -28779,7 +28784,9 @@
         "v43t_jts14",
         "v272_pei",
         "v272_niu",
-        "v272_exam"
+        "v272_exam",
+        "v272_t238",
+        "v273_geo"
       ]
     },
     {
@@ -28841,7 +28848,8 @@
         "v272_t238",
         "v272_pei",
         "v43t_jts14",
-        "v272_wang"
+        "v272_wang",
+        "v273_b"
       ]
     },
     {
@@ -28900,6 +28908,81 @@
         "v272_t238",
         "v272_stop",
         "v272_pei"
+      ]
+    },
+    {
+      "id": "t_tianhongzheng",
+      "name": "田弘正",
+      "call": "魏博军中所推的主帅，归附后上报六州版籍",
+      "summary": "原名田兴。田季安去世后，军士推他主持魏博。他要求军士保全田怀谏，遵守朝廷法令，随后承唐廷任命、报版籍并请补官。",
+      "note": "813年朝廷赐名弘正。早于赐名的史事常称田兴。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v273_wei",
+        "v272_t238",
+        "v273_b",
+        "v272_jiang",
+        "v271_jifu"
+      ]
+    },
+    {
+      "id": "t_tianjian_weibo",
+      "name": "田季安",
+      "call": "承父田绪领魏博，去世后幼子一度继掌",
+      "summary": "796年田绪死后掌魏博。元和年间在位日久，田怀谏年幼，父死后的府内用人引发军士不满，军权随即转到田兴手中。",
+      "note": "田季安与田兴同出魏博田氏，分属不同支系。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v273_wei",
+        "v272_t238",
+        "v273_b"
+      ]
+    },
+    {
+      "id": "t_wushaoyang",
+      "name": "吴少阳",
+      "call": "吴少诚病后掌淮西，先后获留后与节度使职",
+      "summary": "早年为淮西将，吴少诚病重时控制镇务。809年朝廷先授留后，811年才正式授节度使。814年他去世，淮西再起接任争议。",
+      "note": "《旧唐书》说吴少诚以堂弟名义引吴少阳入淮西任职。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_cai"
+      ]
+    },
+    {
+      "id": "t_wuyuanji",
+      "name": "吴元济",
+      "call": "吴少阳之子，未获任命即自掌淮西",
+      "summary": "814年吴少阳去世，吴元济控制淮西军政，起初隐匿死讯。朝廷派人吊祭，使者未能入镇，舞阳、叶县等地随后受到波及。",
+      "note": "本篇追溯814年的交接和开战缘由，战事另从元和十年读起。",
+      "parent": "t_wushaoyang",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_cai",
+        "v273_geo"
       ]
     }
   ],
@@ -42265,6 +42348,36 @@
       "title": "白居易《请罢兵第二状》",
       "url": "https://zh.wikisource.org/zh-hans/請罷兵第二狀",
       "note": "论河北用兵的军费、暑疫和军镇行为，同次年夏秋军情并读。"
+    },
+    {
+      "id": "v273_b",
+      "title": "《资治通鉴》卷二百三十九",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷239",
+      "note": "卷首承接魏博换帅，兼载犒军、归附后的任官、河防争议与淮西交接。"
+    },
+    {
+      "id": "v273_wei",
+      "title": "《旧唐书》卷一百四十一·魏博田氏",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+      "note": "按家系叙述田季安、田怀谏与田弘正，记魏博兵变和上报六州版籍。"
+    },
+    {
+      "id": "v273_cai",
+      "title": "《旧唐书》卷一百四十五·淮西诸将",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷145",
+      "note": "记吴少诚、吴少阳、吴元济的交接，可与编年所载出任与吊祭互校。"
+    },
+    {
+      "id": "v273_geo",
+      "title": "李吉甫《元和郡县图志》及序",
+      "url": "https://zh.wikisource.org/wiki/元和志",
+      "note": "卷首收原序及后世提要，可分辨呈进年代、所列军镇、原卷数与今本存佚。"
+    },
+    {
+      "id": "v273_law",
+      "title": "韩愈《复讎状》",
+      "url": "https://zh.wikisource.org/wiki/復讎狀",
+      "note": "就富平梁悦案讨论礼、律和个案报审，保存韩愈当时的集议意见。"
     }
   ],
   "relations": [
@@ -144353,11 +144466,13 @@
       "impact": "淮西换帅发生在朝廷向成德用兵之际，唐廷次年另有承认之举。",
       "people": [
         "t_xianzong",
-        "t_wushaocheng"
+        "t_wushaocheng",
+        "t_wushaoyang"
       ],
       "peopleRoles": {
         "t_xianzong": "在位时淮西易人",
-        "t_wushaocheng": "去世前军务已由吴少阳掌握"
+        "t_wushaocheng": "去世前军务已由吴少阳掌握",
+        "t_wushaoyang": "接掌军府，后获朝廷留后任命"
       },
       "sources": [
         "v272_t238"
@@ -144592,6 +144707,768 @@
       ],
       "objects": [
         "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v273_wuyang_appointed",
+      "year": "元和六年正月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷正式授吴少阳淮西节度使",
+      "body": "吴少诚死后，吴少阳已实际管领军务，唐廷先给留后身份。811年正月，朝廷正式命他为节度使。",
+      "impact": "留后主持镇务，正式授节度则另经诏命。两道任命可以和魏博田兴接任的程序比较。",
+      "people": [
+        "t_xianzong",
+        "t_wushaoyang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "正式授节度",
+        "t_wushaoyang": "获得朝廷任命"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_cai"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_jifu_return",
+      "year": "元和六年正月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李吉甫由淮南还朝再任宰相",
+      "body": "李吉甫结束在淮南的任职，回长安担任宰相。随后议减官俸支出，又参与魏博和淮西的交涉与调兵。",
+      "impact": "让淮南靠近淮西的旧建议和后来的中书议事可分开阅读。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "召任宰相",
+        "t_lijifu": "由外镇还中书"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v273_obj_payroll"
+      ]
+    },
+    {
+      "id": "v273_treasury_transfer",
+      "year": "元和六年二月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李绛不以左藏公款移入内库作羡余",
+      "body": "李绛离翰林改任户部侍郎。皇帝问财政有无羡余可进，李绛回答，将原在左藏的公款转给内库，只是改变钱财的保管处。",
+      "impact": "这一奏对可和顺宗时将旧设别库财物并回正库，以及次年议动内库犒军并读。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "询问能否进羡余",
+        "t_lijiang": "解释移库不是增收"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation",
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_grain_audit",
+      "year": "元和六年四月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "度支使卢坦请由经办官查代北水运案",
+      "body": "代北水运使薛謇被告发隐匿马匹。卢坦已经安排属官核查，听说皇帝还派内使，便请求由财计官查清责任。朝廷召回内使。",
+      "impact": "查的是经办运输的官员，争论焦点是由哪个官署查账和复核。",
+      "people": [
+        "t_xianzong",
+        "t_lutan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "召回另派的内使",
+        "t_lutan": "安排所属官吏核查"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_lu"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain",
+        "v273_obj_payroll"
+      ]
+    },
+    {
+      "id": "v273_ploughs",
+      "year": "元和六年五月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "凤翔给无力自备的农户耕牛和农具",
+      "body": "李惟简领凤翔后，限制边将擅自到对方地区抄掠，购耕牛、铸农具，交给无力自备者耕作。史书记此后垦田增加，接连有年成较好的年份。",
+      "impact": "给耕牛和农具是帮助农户恢复耕种的一项措施。书中田亩为史家记述，丰收同时与年成有关。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任李惟简领凤翔"
+      },
+      "sources": [
+        "v272_t238"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v273_payroll_review",
+      "year": "元和六年六月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李吉甫请核定州县建置、官俸和杂给",
+      "body": "李吉甫请有司审查适合裁并的州县与吏员，也请复核有名无事、裁额仍给的俸料。朝廷命段平仲、韦贯之、许孟容、李绛等详定。",
+      "impact": "改置州县、裁员、核定俸给是三件事，九月有吏部关于人数的回报。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下令核议",
+        "t_lijifu": "提出详核",
+        "t_lijiang": "参与详定"
+      },
+      "sources": [
+        "v272_t238",
+        "v271_jifu",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v273_obj_payroll",
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v273_payroll_report",
+      "year": "元和六年九月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吏部回报内外官及诸司流外人员省并",
+      "body": "六月奉命核查以后，吏部上报减并内外官八百零八员、诸司流外一千七百六十九人。",
+      "impact": "上报同时计入官员与品阶制度之外的低等职员。仅凭这两个数字无法列出撤并的州县。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到吏部回报",
+        "t_lijifu": "先奏请省并冗员",
+        "t_lijiang": "受命参与核定"
+      },
+      "sources": [
+        "v272_t238"
+      ],
+      "objects": [
+        "v273_obj_payroll"
+      ]
+    },
+    {
+      "id": "v273_liang_yue",
+      "year": "元和六年九月（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "梁悦案交官员集议，韩愈提议逐案报审",
+      "body": "富平人梁悦为父报仇杀人，自赴县请罪。朝廷令官员讨论礼经与律令的张力。韩愈建议把同类案件的事实报尚书省集议。朝廷对梁悦减死，改杖一百、流循州。",
+      "impact": "韩愈的奏议保留了他为个案设计的程序，具体裁决所针对的是梁悦。",
+      "people": [
+        "t_xianzong",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命集议案情",
+        "t_hanyu": "以职方员外郎参加议论"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_law"
+      ],
+      "objects": [
+        "v273_obj_liang_case"
+      ]
+    },
+    {
+      "id": "v273_qian_labour",
+      "year": "元和六年秋（811）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "黔州水毁后督修城郭，辰、溆出现反抗",
+      "body": "大水冲坏黔州城郭。观察使窦群征发溪峒居民修城，史书记催督严急，辰、溆两州继起反抗。窦群未能平定，随即被贬。",
+      "impact": "灾后修城如何征工，直接关系到附近居民承担何种劳役。史书主要写州府处置，未细记各地居民遭遇。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时黔州灾后征役失当"
+      },
+      "sources": [
+        "v272_t238"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v273_december_jiang",
+      "year": "元和六年十二月（811—812）",
+      "sortYear": 811,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李绛由户部侍郎入相",
+      "body": "李绛先出翰林任户部侍郎，参与核议州县与官俸，年终任中书侍郎、同平章事。",
+      "impact": "同李吉甫并列宰相后，李绛先后在魏博任命、内库犒军与河防等具体事务上提出意见。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任李绛为相",
+        "t_lijiang": "由户部入相",
+        "t_lijifu": "与李绛同在相位"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v273_obj_payroll",
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_east_flood",
+      "year": "元和七年春（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "黄河水涨冲毁东受降城",
+      "body": "振武一带河水漫溢，东受降城受损。次年出现两种安置意见，一种就近退筑，另一种把原有骑士划给天德军。",
+      "impact": "这里的水患影响驻军生活和警报联络。城毁在先，改隶处置在后。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时获报城毁"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_b"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v273_jiangnan_relief",
+      "year": "元和七年五月（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "淮浙灾情奏报不一，唐廷令减免租赋",
+      "body": "一名自淮浙归来的御史说灾情不重。李绛核对淮南、浙西、浙东来报，见各处都称水旱致人口流亡，宪宗随后命从速蠲租。",
+      "impact": "流亡、县报灾情与租赋减免互相关联。奏报有分歧时，朝廷以多处来报重新判断。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命速蠲租",
+        "t_lijiang": "据三道奏状申明灾情"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v273_jian_death",
+      "year": "元和七年秋（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "田季安死，魏博一度拥立田怀谏",
+      "body": "田季安病势加重，以儿子田怀谏为副大使，自己死后怀谏一度主事。怀谏年幼，蒋士则等人更换不少将领，军心不安。",
+      "impact": "节帅职位由家内承接，仍须应对军内支持与皇帝诏命。田怀谏留任时间很短。",
+      "people": [
+        "t_xianzong",
+        "t_tianjian_weibo",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到魏博交接消息",
+        "t_tianjian_weibo": "病后去世",
+        "t_tianhongzheng": "仍在魏博军中任职"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_wei_army_choice",
+      "year": "元和七年秋（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "魏博军士拥田兴，田兴请报六州版籍",
+      "body": "魏博军士拥田兴暂掌军镇。田兴要求不得侵害田怀谏，须遵朝令、报版籍、请任官吏，军士同意。他随后清除蒋士则等人，并将怀谏移出权力中心。",
+      "impact": "军士选择主持者、田兴提出条件与朝廷确定正式官职是相邻的三个阶段。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时得到魏博来报",
+        "t_tianhongzheng": "获军士拥推并提出条件"
+      },
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_wei_appointment",
+      "year": "元和七年十月（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷直接授田兴魏博节度使",
+      "body": "李吉甫请先遣使察看，李绛则主张在使者返回之前直接授职。宪宗一度考虑只命留后，最终正式任田兴为节度使。",
+      "impact": "争的是何时下达什么任命。消息经监军送达，宪宗最后在宣慰使返回前完成授职。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_lijiang",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定直接授节",
+        "t_tianhongzheng": "获正式任命",
+        "t_lijiang": "主张尽快授节",
+        "t_lijifu": "请先遣使察看"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_wei_reward",
+      "year": "元和七年十一月（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "魏博赏军士，六州居民给复一年",
+      "body": "朝廷从内库拨钱。裴度到魏博宣慰，史书记以一百五十万缗赏军士，给六州百姓一年复免。",
+      "impact": "赏钱发给军士，复免面向六州户民。将这两项措施分开，才能理解一份诏命怎样分别安置军人与百姓。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_peidu",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "允从内库拨钱",
+        "t_tianhongzheng": "接待宣慰使",
+        "t_peidu": "赴魏博宣慰",
+        "t_lijiang": "建言赏军士"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_wei_registers",
+      "year": "元和七年十一月（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "田兴请朝廷补六州缺官并任节度副使",
+      "body": "田兴请裴度遍到州县宣布朝命，请中央任节度副使。朝廷派户部郎中胡证。田兴又报所部缺官并请有司拟补，承诺行朝令、输赋税。",
+      "impact": "输赋承诺与当年给复各有范围。州县官请补的记录，也有助于具体理解节帅归附的行政后果。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命胡证副魏博",
+        "t_tianhongzheng": "请补官并行朝令",
+        "t_peidu": "宣示朝命"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement",
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v273_huai_jian_arrives",
+      "year": "元和七年十一月（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "田怀谏到长安，改任右监门卫将军",
+      "body": "田兴下葬田季安后，送田怀谏赴长安。朝廷任命田怀谏为右监门卫将军。",
+      "impact": "这次任官把田季安之子安置在京师，其父原掌的魏博由田兴节度。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "授田怀谏京职",
+        "t_tianhongzheng": "送怀谏到长安"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_northern_farmland",
+      "year": "元和七年冬（812）",
+      "sortYear": 812,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李绛请在振武、天德开营田",
+      "body": "李绛建议选择官员在两军附近开营田，由度支使卢坦估算办理。编年叙数年后有收谷、省费之效。",
+      "impact": "营田兼顾驻军口粮与运输经费。篇中收谷数字为史书的汇总，可与个别边镇用粮和设备的记载对照。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang",
+        "t_lutan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准办营田",
+        "t_lijiang": "建议择吏开田",
+        "t_lutan": "掌度支经度用费"
+      },
+      "sources": [
+        "v273_b",
+        "v272_jiang",
+        "v272_lu"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v273_xing_renamed",
+      "year": "元和八年正月（813）",
+      "sortYear": 813,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷赐魏博节度使田兴名弘正",
+      "body": "田兴在前一年已任魏博节度使，朝廷于次年正月赐名弘正。传记称田弘正，接掌魏博时的编年仍常用田兴。",
+      "impact": "人名变化与任官时间相隔数月，田兴和田弘正指同一个人。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下赐名诏",
+        "t_tianhongzheng": "受赐名弘正"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_east_relocation",
+      "year": "元和八年七月（813）",
+      "sortYear": 813,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "东受降城毁后，骑士改隶天德军",
+      "body": "李吉甫主张移往天德旧城，李绛、卢坦及城使主张就近退筑，以维持水草、关口和烽候联系。朝廷采用李吉甫方案，将所部骑士改隶天德军。",
+      "impact": "旧籍与实到兵员相差甚大，也让朝廷看见旧驻军的账面数字须核查。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu",
+        "t_lijiang",
+        "t_lutan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定改隶",
+        "t_lijifu": "建议改向天德",
+        "t_lijiang": "主张就近退筑",
+        "t_lutan": "与李绛同议"
+      },
+      "sources": [
+        "v273_b",
+        "v272_jiang",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v273_zhenwu_revolt",
+      "year": "元和八年冬（813）",
+      "sortYear": 813,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "振武军士因资装虚估和途中露宿作乱",
+      "body": "振武出兵，史书记装备发给中有虚估，至鸣沙时牙将居屋、士卒露宿。军士随后杀牙将，回攻军府，节度使李进贤出逃。朝廷遣张煦接掌。",
+      "impact": "这里的虚估是军中资装供给的问题。和地方折税一样涉及实际物资，承受短缺的人又各不同。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命张煦赴镇"
+      },
+      "sources": [
+        "v273_b"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v273_liy_hydraulic",
+      "year": "元和八年冬（813）",
+      "sortYear": 813,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "调郑滑、魏博军士开凿黎阳古河",
+      "body": "滑州有水患，朝廷调郑滑、魏博军士疏凿黎阳一段旧河。编年记所凿为十四里。",
+      "impact": "魏博归附后，参与工程的不只有本地军队。工程目的为疏减当地水患，河道范围须结合旧地名考证。",
+      "people": [
+        "t_xianzong",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时两镇发卒施工",
+        "t_tianhongzheng": "任魏博节度使时出卒参与"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement"
+      ]
+    },
+    {
+      "id": "v273_geography",
+      "year": "元和八年（813）",
+      "sortYear": 813,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "李吉甫编成《元和郡县图志》",
+      "body": "李吉甫依军镇及地域编列州县，记沿革、里程、山川与贡赋等。按原序，每镇原有图与文字配读。宋人跋文系呈进于元和八年。",
+      "impact": "传本有缺卷，原图已佚，部分条目记到元和九年。现存文本仍可辨认唐人怎样用州县记录处理行政地理。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时呈进",
+        "t_lijifu": "主持编撰并作序"
+      },
+      "sources": [
+        "v273_geo",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v273_obj_geography",
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v273_jiang_exits",
+      "year": "元和九年二月（814）",
+      "sortYear": 814,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李绛辞相，吐突承璀复任神策中尉",
+      "body": "李绛屡以足疾请辞，去相位任礼部尚书。宪宗从淮南召回吐突承璀，而后授他左神策军中尉等职。",
+      "impact": "史书将两项官职调整相接叙述。和810年吐突承璀战后去中尉职对读，可辨官职复任与战事结局。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准李绛辞相并复用吐突承璀",
+        "t_lijiang": "改任礼部尚书"
+      },
+      "sources": [
+        "v273_b",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v273_heyang_moves",
+      "year": "元和九年八月（814）",
+      "sortYear": 814,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "河阳军治徙汝州，朝廷调整洛阳周边驻军",
+      "body": "李吉甫认为魏博已归朝廷，河阳不必像此前那样屯重兵防备魏博，建议把节度治所移到汝州。朝廷命乌重胤以汝州刺史兼节度。",
+      "impact": "编年又记朝廷赠魏博军钱，田弘正更看重河阳移治。对一位节帅，邻近的驻军布局和收到的犒赏各有意义。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命乌重胤移治汝州",
+        "t_lijifu": "建议调整驻军",
+        "t_tianhongzheng": "以移治为喜"
+      },
+      "sources": [
+        "v273_b",
+        "v273_wei",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v273_obj_wei_arrangement",
+        "v273_obj_geography"
+      ]
+    },
+    {
+      "id": "v273_wuyang_dies",
+      "year": "元和九年九月（814）",
+      "sortYear": 814,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吴少阳死，吴元济隐匿丧讯主持军务",
+      "body": "吴少阳去世，吴元济掌控镇内军政，起初没有对外公布死讯。赴长安办事的杨元卿向李吉甫报告淮西内情。",
+      "impact": "吴少阳朝廷授职的经历不能直接套到吴元济身上。这次交接首先发生在军府，朝廷也另向边镇换将备守。",
+      "people": [
+        "t_xianzong",
+        "t_wushaoyang",
+        "t_wuyuanji",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时淮西军府交接",
+        "t_wushaoyang": "去世",
+        "t_wuyuanji": "在镇内接掌军政",
+        "t_lijifu": "听取杨元卿报告"
+      },
+      "sources": [
+        "v273_b",
+        "v273_cai"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v273_cai_mourning_envoy",
+      "year": "元和九年秋（814）",
+      "sortYear": 814,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "淮西未迎吊祭使，舞阳、叶等地遭兵",
+      "body": "李吉甫建议出兵，张弘靖请先辍朝、赠官、遣使吊祭。吴元济不接敕使并出兵，舞阳、叶、鲁山、襄城等地先后受侵。唐使未能入镇。",
+      "impact": "吊祭能提供一次与朝廷协商的机会。使者没有到达，战争又使淮西以外的居民受害。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu",
+        "t_wuyuanji",
+        "t_wushaoyang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "先议遣使吊祭",
+        "t_lijifu": "主张讨吴元济",
+        "t_wuyuanji": "未接诏使并出兵",
+        "t_wushaoyang": "所遣使者拟吊祭之人"
+      },
+      "sources": [
+        "v273_b",
+        "v273_cai"
+      ],
+      "objects": [
+        "v273_obj_geography"
+      ]
+    },
+    {
+      "id": "v273_jifu_death",
+      "year": "元和九年十月（814）",
+      "sortYear": 814,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李吉甫去世，淮西问题留待朝廷续议",
+      "body": "李吉甫第二次在相位期间去世。此时魏博已重归朝命，汝州等地布防刚经调整，淮西的吊祭与接任又起冲突。",
+      "impact": "李吉甫去世早于官军后来攻入蔡州。地理著述、财计奏议与战争结局可沿各自时间线阅读。",
+      "people": [
+        "t_xianzong",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时宰相去世",
+        "t_lijifu": "卒于相任"
+      },
+      "sources": [
+        "v273_b",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v273_obj_geography",
+        "v273_obj_payroll"
       ]
     }
   ],
@@ -153706,6 +154583,91 @@
       "sources": [
         "v271_t237",
         "v272_lu"
+      ]
+    },
+    {
+      "id": "v273_obj_wei_arrangement",
+      "title": "魏博六州的版籍、官员与犒赏",
+      "subtitle": "田兴接掌魏博后，军士、户民和地方官各遇到什么变化",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_tianhongzheng",
+        "t_peidu",
+        "t_lijiang",
+        "t_tianjian_weibo",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先从谁来领军说起\n\n田季安死后，军中先奉年幼的田怀谏，旋推田兴主事。田兴要求保全怀谏，遵守朝令，上报版籍并请求任官。朝廷随后正式任命田兴。版籍是了解辖地和户口等情况的行政依据。掌握一支军队和向朝廷提供可以核查的地方簿籍，须各办一道手续。\n\n两笔给付给了谁\n\n李绛建议动用内库，朝廷遣裴度宣慰。编年记赏军士一百五十万缗，六州百姓给复一年。前者犒军，后者使本地居民在期限内得到赋役减免。把钱送到士卒手中与减轻居民负担，是同一次交涉里的不同安排。\n\n归附后怎样任官\n\n田兴请求从朝廷任节度副使，并报州县缺官，请有司拟补、行法令、输赋税。军镇仍由田兴节度，唐廷取得了参与州县人事和赋役的一条渠道。与成德的交涉对读，可见授一个节度使头衔和如何管州县是两层事情。",
+      "note": "据《资治通鉴》卷二百三十八、二百三十九及《旧唐书》田氏传。给复的具体项目与普遍落实情况未见同样详尽的逐州账籍。",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "id": "v273_obj_payroll",
+      "title": "元和六年的州县与官俸核议",
+      "subtitle": "一个职位仍列在簿上，经费怎样复核",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_lijifu",
+        "t_lijiang",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "请清点三件事\n\n811年，李吉甫请有司核查官员数、州县设置及入仕途径。他注意到有些行政单位规模小，职位和支出却仍具备，因而提出能省官则省官，适合并的州县再并。奏中拿不同朝代和唐前期作比较，服务于当时裁减支出的议题。\n\n官俸以外还给什么\n\n州县和使府除了正式俸钱，还有因职务和差遣给付的费用。奏议要逐项核查，一种情形是职事已经不办，账上仍有名目或给付。只看官品和正式俸额，可能看不见这些款项。\n\n奏请与回报各记了什么\n\n六月命段平仲、韦贯之、许孟容、李绛详定。九月吏部回报减并内外官及诸司流外人员的数字。原文能用来核查中央命令和吏部回报；要知道具体哪一县撤并，还要逐条寻找地方建置记录。",
+      "note": "据《资治通鉴》元和六年六月、九月条。奏中对天下户口、职业和兵数的估计须按陈策语境理解。",
+      "sources": [
+        "v272_t238",
+        "v271_jifu",
+        "v272_jiang"
+      ]
+    },
+    {
+      "id": "v273_obj_geography",
+      "title": "李吉甫《元和郡县图志》",
+      "subtitle": "从一州到治所的路程，能回答哪些政务问题",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_lijifu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从京畿读到陇右\n\n李吉甫把州县置于军镇和道的框架下，原序列四十七镇、四十卷。条目可检州县的沿革、方位、距离及山川，并随州写贡赋物产或城防设施。与户口和军费统计并读，可以看出官员怎样用不同文书认识地方。\n\n地图和文字怎样搭配\n\n原序说每镇图在文字之前，读者可以先看方位，再查各处沿革。以州城至京师、邻州的道路里程作例，这类数字有助于理解唐人怎样安排通报和交通，具体路线仍须与其他地理记录相证。\n\n今天读到的是哪一个版本\n\n宋人洪迈的跋文系初次呈进于元和八年。通行传本有卷佚，原配地图也已不存，个别条目记到次年。书成、进呈和后来增写可以分别理解。读者仍可从存卷查某州的旧名和交通，但不能从缺载倒推当地当时没有相应设施。",
+      "note": "据李吉甫原序与四库本提要所引宋人跋文。后世称《元和郡县志》亦与原图散佚有关。",
+      "sources": [
+        "v273_geo",
+        "v271_jifu"
+      ]
+    },
+    {
+      "id": "v273_obj_liang_case",
+      "title": "韩愈《复讎状》与梁悦案",
+      "subtitle": "富平一件命案，为什么送尚书省集议",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_hanyu",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "案件从县里报到朝廷\n\n811年，富平人梁悦为父报仇，杀人后到县请罪。朝廷令官员讨论。议题在于，当礼经要求重视亲属遇害，法令又须惩治杀人时，承办机关如何处置这种案件。\n\n韩愈提出怎样的办法\n\n韩愈区分不同情形，例如父亲遭私人杀害与为官府处死，各有应核的事实。他担心普遍许可会让人借复仇名义私下杀人，建议把经过报尚书省，由官员集议请朝廷裁处。文中以《春秋》《礼记》《周官》解释如何讨论个案。\n\n这一案后来怎么判\n\n编年记朝廷减免梁悦死罪，杖一百并流循州。这道处置写的是梁悦本人。韩愈建议的报审程序、朝廷对该案的裁决、后世同类案件的量刑，都可各自查证。",
+      "note": "《通鉴》作秦杲，一些传本作秦果。正文保留可由各本共同确认的案情。",
+      "sources": [
+        "v272_t238",
+        "v273_law"
       ]
     }
   ],
@@ -181597,7 +182559,10 @@
         "v272_pei",
         "v272_lu",
         "v272_wang",
-        "v272_t238"
+        "v272_t238",
+        "v273_b",
+        "v273_wei",
+        "v273_cai"
       ],
       "sections": [
         {
@@ -181801,6 +182766,50 @@
             "v272_wang",
             "v271_t237",
             "v272_t238"
+          ]
+        },
+        {
+          "id": "t_xianzong_v273_1",
+          "title": "调一笔内库钱和管六州是两件事",
+          "text": "李绛先在户部解释，左藏转给内库的钱不能算作新增财赋。次年魏博来归，他又提议朝廷动内库赏军士，比较犒赏与用兵的代价。裴度的宣慰还涉及百姓给复、田兴请补官和承诺输赋。财库放在哪里、军士何时领到钱、州县由谁办事，需要逐项追踪。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_peidu",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v273_treasury_transfer",
+            "v273_wei_reward",
+            "v273_wei_registers"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_xianzong_v273_2",
+          "title": "两处换帅，为什么收到不同的答复",
+          "text": "812年魏博军士拥田兴，田兴愿意申报版籍并请从朝廷任官，两年后军镇仍由他管领。814年吴少阳去世，吴元济先隐匿死讯，唐使未能入镇。将两处消息如何抵达、使者是否到镇和朝廷承认何种任命并读，能理解转向战争以前还有哪些决定可以作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_wushaoyang",
+            "t_wuyuanji"
+          ],
+          "events": [
+            "v273_wei_army_choice",
+            "v273_wei_appointment",
+            "v273_wuyang_dies",
+            "v273_cai_mourning_envoy"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v273_wei",
+            "v273_cai"
           ]
         }
       ]
@@ -184070,6 +185079,23 @@
             "v269_t236",
             "v270_court"
           ]
+        },
+        {
+          "id": "t_hanyu_v273_1",
+          "title": "梁悦案为什么交官员集议",
+          "text": "富平人梁悦为父报仇后到县请罪。韩愈参加集议，既讨论礼经，也顾及允许私下杀人会造成的后果。他提议将同类案件逐件报尚书省审议。朝廷给梁悦的实际裁决是杖一百、流循州。把奏议和裁断分开读，可以避免把一个个案误当成后世通行的法条。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v273_liang_yue"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_law"
+          ]
         }
       ],
       "sources": [
@@ -184079,7 +185105,9 @@
         "v270_drought",
         "v60_jts160",
         "v269_t236",
-        "v270_court"
+        "v270_court",
+        "v272_t238",
+        "v273_law"
       ]
     },
     {
@@ -336760,6 +337788,27 @@
             "v272_niu",
             "v272_exam"
           ]
+        },
+        {
+          "id": "t_lijifu_v273_1",
+          "title": "核定支出和整理地方地理",
+          "text": "李吉甫811年回朝后，请核定州县建置、内外官及官俸等，秋天吏部有数字回报。其《元和郡县图志》将沿革、方位、道路和贡赋分镇编排。前者关心一项职位及给付是否仍须保留，后者记录办理各地政务所需的空间知识，两类文书可同此前的国计簿一起读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jifu_return",
+            "v273_payroll_review",
+            "v273_payroll_report",
+            "v273_geography"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_geo",
+            "v271_jifu"
+          ]
         }
       ],
       "sources": [
@@ -336769,7 +337818,9 @@
         "v43t_jts14",
         "v272_pei",
         "v272_niu",
-        "v272_exam"
+        "v272_exam",
+        "v272_t238",
+        "v273_geo"
       ]
     },
     {
@@ -337149,6 +338200,26 @@
             "v272_t238",
             "v272_jiang"
           ]
+        },
+        {
+          "id": "t_lijiang_v273_1",
+          "title": "从移库争议到发内库犒军",
+          "text": "李绛在户部拒绝把左藏的钱移入内库以作羡余，认为这不能增加财政总量。魏博来归时他又建议宪宗从内库拨出犒赏，认为这样既能及时安军，花费也较大举出兵低。两次奏对所问不同：先谈收入怎样计算，后来谈已有的钱该在什么情况下动用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v273_treasury_transfer",
+            "v273_wei_reward"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v272_jiang"
+          ]
         }
       ],
       "sources": [
@@ -337157,7 +338228,8 @@
         "v272_pei",
         "v43t_jts14",
         "v272_t238",
-        "v272_wang"
+        "v272_wang",
+        "v273_b"
       ]
     },
     {
@@ -337532,6 +338604,512 @@
         "v272_t238",
         "v272_stop",
         "v272_pei"
+      ]
+    },
+    {
+      "person": "t_tianhongzheng",
+      "title": "田弘正如何把魏博六州交回朝廷管辖",
+      "dek": "原名田兴。田季安去世后，军士推他主持魏博。他要求军士保全田怀谏，遵守朝廷法令，随后承唐廷任命、报版籍并请补官。",
+      "sections": [
+        {
+          "id": "t_tianhongzheng_v273_1",
+          "title": "田兴为何能在魏博军中任职",
+          "text": "田兴原是魏博田氏一员，与田季安同族分支。田氏自安史乱后长期在当地领军，各支仍须因实际军职与将士关系取得地位。史书说田兴熟习军务，田季安末年又曾外任。他后来被军士拥推，与旧田氏军中关系和新主年幼都有联系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianjian_weibo",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jian_death",
+            "v273_wei_army_choice"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianhongzheng_v273_2",
+          "title": "入府时军士提出什么要求",
+          "text": "田季安死后，田怀谏一度主持军府，实际办事落到蒋士则等人手里。田兴入府时士卒围拢请他任留后。他要求军士不害田怀谏，遵朝廷法令、申报版籍、请授官吏。编年将军士拥戴和田兴附带的条件并记，两件事共同决定了魏博交接的方向。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianjian_weibo",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jian_death",
+            "v273_wei_army_choice"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianhongzheng_v273_3",
+          "title": "留后与节度使之间隔着什么",
+          "text": "长安得报以后，李吉甫建议先派人看清情形，李绛怕久候会使任命像是应士卒请托，劝宪宗尽早正式授节。十月朝廷正式任田兴，诏命早于初派的宣慰使回京。从地方开始主事，到朝廷确认官职和品位，中间有一次可以改变交涉结果的政治选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_wei_army_choice",
+            "v273_wei_appointment"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_wei",
+            "v272_jiang"
+          ]
+        },
+        {
+          "id": "t_tianhongzheng_v273_4",
+          "title": "裴度到镇，军士和居民得到不同安排",
+          "text": "裴度赴魏博宣慰，带去朝廷给军士的犒赏。六州居民所得为一年给复。田兴接待裴度，请他遍到州县宣布朝命，又请从朝廷那边任副使。这样一来，军府、州县和居民听到的诏命，分别关系军中供给、地方官任用及住户接下来一年所承担的赋役。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v273_wei_reward",
+            "v273_wei_registers"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianhongzheng_v273_5",
+          "title": "请补州县官，旧主家属亦获安置",
+          "text": "归附后田兴请有司拟补出缺官员，答应依朝廷法令输赋。他下葬田季安，将田怀谏送到京师，朝廷授怀谏卫府职。次年田兴获赐名弘正。若在编年和纪传之间来回翻阅，同一人的姓名可能变动；从补官、输赋与家属安置看，也能发现更换节帅之后要持续处理的日常事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianjian_weibo",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_wei_registers",
+            "v273_huai_jian_arrives",
+            "v273_xing_renamed"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianhongzheng_v273_6",
+          "title": "为什么他在意河阳移治",
+          "text": "814年，朝廷采李吉甫的意见，将河阳节度治所移到汝州。唐廷同年另向魏博军拨钱，田弘正更看重移治。河阳驻兵旧有牵制魏博的用途，新的部署也会改变北方各镇对朝廷意图的判断。这里可以看出拨钱和调动驻军两项决定在地方具有不同分量。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_heyang_moves",
+            "v273_wei_reward"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_wei",
+            "v271_jifu"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_t238",
+        "v273_wei",
+        "v273_b",
+        "v272_jiang",
+        "v271_jifu"
+      ]
+    },
+    {
+      "person": "t_tianjian_weibo",
+      "title": "田季安身后的魏博交接为何失控",
+      "dek": "796年田绪死后掌魏博。元和年间在位日久，田怀谏年幼，父死后的府内用人引发军士不满，军权随即转到田兴手中。",
+      "sections": [
+        {
+          "id": "t_tianjian_weibo_v273_1",
+          "title": "从祖辈形成的军镇读起",
+          "text": "田季安的父亲田绪出自魏博田氏。军镇长官在当地掌握军队和州县，家内继承又涉及朝廷授任。796年田绪死后田季安接掌魏博，此后长期主持军府。理解他的地位，要把家族身份、军中能否推戴和朝廷愿意何时授予名号分别放进时间线。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jian_death",
+            "v273_wei_appointment"
+          ],
+          "sources": [
+            "v273_wei",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_tianjian_weibo_v273_2",
+          "title": "同属田氏，军中支持各有来处",
+          "text": "田季安是田绪之子。田兴另出田氏一支，早年在魏博军中任职。在田季安末年，田兴在军中已经有一定地位。氏族相同不能说明军队一定会按同一顺序接班；继位者能否协调将领，与他是否是前任的儿子关系也各有不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jian_death",
+            "v273_wei_army_choice"
+          ],
+          "sources": [
+            "v273_wei",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_tianjian_weibo_v273_3",
+          "title": "田怀谏怎样短暂接掌军府",
+          "text": "田季安在病重时以儿子田怀谏为副大使。父死后，怀谏留下主事。因为他年幼，编年说蒋士则等掌握不少决定，并更易将领。史书描写了军官对此不满。军中反应是后续换帅的重要条件，史家对人物动机的判断则须与可核实的官职和处置分开读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_jian_death",
+            "v273_wei_army_choice"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianjian_weibo_v273_4",
+          "title": "士卒拥立，田兴也提出条件",
+          "text": "军士拥田兴主持镇务时，田兴以保全怀谏、遵朝廷法令、报版籍并请官为条件。其后蒋士则等被清除，怀谏迁出府内。田兴的安排让田季安的继承中断，也预先决定了将以不同方式和朝廷联系。由军中推戴到皇帝下诏，仍经过另一次对任命时机的讨论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v273_wei_army_choice",
+            "v273_wei_appointment"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianjian_weibo_v273_5",
+          "title": "这个支系怎样退出魏博的权力中心",
+          "text": "田兴下葬田季安后，将怀谏送至京师。朝廷给怀谏右监门卫将军的官衔，魏博则仍由田兴负责。这个细节帮助区分家属处置与接收地方权力。把怀谏赴京、朝廷遣副使和有司拟补州县官放在一起，可以看到原有家庭和新任政府走向了两条不同路径。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_huai_jian_arrives",
+            "v273_wei_registers"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_tianjian_weibo_v273_6",
+          "title": "魏博旧例为什么值得同成德对照",
+          "text": "成德在810年刚结束一轮争战，王承宗获复节度，德棣仍归成德。田季安身后的魏博经历了另一种结果：新帅虽也由士卒推起，却愿把任官、法令和税赋交给朝廷参与。两处都有军镇的承继问题，若只比继任者的家族关系，就难以解释为何要采用不同的善后办法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_wang_restored",
+            "v273_wei_registers"
+          ],
+          "sources": [
+            "v273_wei",
+            "v272_t238",
+            "v273_b"
+          ]
+        }
+      ],
+      "sources": [
+        "v273_wei",
+        "v272_t238",
+        "v273_b"
+      ]
+    },
+    {
+      "person": "t_wushaoyang",
+      "title": "吴少阳怎样掌淮西，朝廷为何后来改变态度",
+      "dek": "早年为淮西将，吴少诚病重时控制镇务。809年朝廷先授留后，811年才正式授节度使。814年他去世，淮西再起接任争议。",
+      "sections": [
+        {
+          "id": "t_wushaoyang_v273_1",
+          "title": "由魏博旧关系入淮西",
+          "text": "《旧唐书》记吴少阳原是沧州清池人，早先和吴少诚父亲在魏博军中的经历相接。吴少诚到淮西后，以堂弟的名义招少阳入军。少阳曾出任申州刺史，对各项军务已有实际经验。这些经历说明两人如何来往，史书所用的亲属名分不能直接当作血缘证明。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaocheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_wus_succession",
+            "v273_wuyang_appointed"
+          ],
+          "sources": [
+            "v273_cai",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_wushaoyang_v273_2",
+          "title": "吴少诚病中，谁实际发号施令",
+          "text": "吴少诚病重时，府中人员将吴少阳迎回，让他署理军州。吴少诚去世前后发生军府内部争权，本传记其子吴元庆遇害。唐廷所面对的是少阳已经就地管镇的事实。要读清这次交接，可以先看谁调动军队和府内人事，再看朝廷如何在诏令中确认他。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaocheng",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_wus_succession",
+            "v273_wuyang_appointed"
+          ],
+          "sources": [
+            "v273_cai",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_wushaoyang_v273_3",
+          "title": "先授留后，后来再正式授节",
+          "text": "809年长安正同成德争论德、棣二州，史书说朝廷不愿同时开两处兵事，因而首先准少阳为留后。811年正月始命节度使。过了一年多才正式授节，中间成德已罢兵。这和后来魏博田兴短时间内获正授节度的途径可以对照，朝廷每次衡量的外部条件不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v272_wus_succession",
+            "v273_wuyang_appointed",
+            "v273_wei_appointment"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_wushaoyang_v273_4",
+          "title": "在镇任上怎样取得物资",
+          "text": "史传写蔡州一带多广野、湖泽，可以豢养马畜，又说淮西曾取利于寿州茶山。少阳也曾献牧马于朝廷。几个地理与物资细节让人看到牧养、邻境利益与进献都和军用资源相连。献马见于史传记载，并不能用来推算淮西军府的整体收支。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaocheng",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_wuyang_appointed",
+            "v273_heyang_moves"
+          ],
+          "sources": [
+            "v273_cai",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_wushaoyang_v273_5",
+          "title": "是否入朝，军府中出现分歧",
+          "text": "史传称吴少阳领蔡州数年未亲自朝觐。苏兆、杨元卿和侯惟清曾劝他入朝，吴元济掌军后打击相关人员。杨元卿此前正在长安，可以将军府情形报给李吉甫。淮西转入冲突前，有人试图保留直接见皇帝的路径，军府内部也有人阻止这种选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuyuanji",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_wuyang_appointed",
+            "v273_wuyang_dies"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_wushaoyang_v273_6",
+          "title": "少阳死后，两种任命走向分开",
+          "text": "814年九月少阳去世，吴元济先隐匿消息而接掌军务。朝廷调整附近驻军、后来遣人吊祭，吴元济未迎使者并向邻地出兵。吴少阳在前一次承继中等到了正式俸秩与节度官号。他的儿子遇到不同的朝廷选择，尤其在敕使未能入蔡之后，交接转为公开冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuyuanji",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_wuyang_dies",
+            "v273_cai_mourning_envoy"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai"
+          ]
+        }
+      ],
+      "sources": [
+        "v273_cai",
+        "v272_t238",
+        "v273_b"
+      ]
+    },
+    {
+      "person": "t_wuyuanji",
+      "title": "父亲死后，吴元济如何走到与朝廷开战",
+      "dek": "814年吴少阳去世，吴元济控制淮西军政，起初隐匿死讯。朝廷派人吊祭，使者未能入镇，舞阳、叶县等地随后受到波及。",
+      "sections": [
+        {
+          "id": "t_wuyuanji_v273_1",
+          "title": "父亲在世时任过哪些官",
+          "text": "吴元济是吴少阳的长子，本传说他曾摄蔡州刺史，也任过试协律郎、监察御史等。蔡州是镇府所在，能在那里办州务和承袭一个节度使职分量不同。读他的官历，可先分清生前所署地方职务和父死后自行掌军两件事，再看朝廷收到哪种文书。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaoyang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_wuyang_appointed",
+            "v273_wuyang_dies"
+          ],
+          "sources": [
+            "v273_cai",
+            "v272_t238",
+            "v273_b"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v273_2",
+          "title": "家里的死讯怎样变成朝廷的军情",
+          "text": "少阳去世后，淮西对外暂称主帅有病。《旧唐书》记军府曾用少阳名义请吴元济主兵，朝廷派医者探问，未能见到本人。编年将这段日子与附近换将备兵并列。在一个主帅继任还没确定的军镇，讣告、奏请和诏书每迟一步，各方所知的情形就可能不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaoyang",
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v273_wuyang_dies",
+            "v273_heyang_moves"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v273_3",
+          "title": "杨元卿为何能够向长安报告",
+          "text": "杨元卿曾作为淮西判官参与劝少阳入朝，吴元济接掌时他正在长安办事。史籍载他向李吉甫递交了对淮西的情况判断。与在蔡州当地的苏兆、侯惟清相比，他处在不同位置，得以直接同朝廷官员交涉。朝廷如何选择行动，还取决于对周围各镇和军费的另行判断。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaoyang",
+            "t_lijifu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_wuyang_dies",
+            "v273_cai_mourning_envoy"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v273_4",
+          "title": "为什么先要遣人吊祭",
+          "text": "李吉甫主张抓住交接未定时进讨。张弘靖提出先按朝廷礼制暂停朝会、追赠少阳、派使者吊祭，再等对方回应。宪宗先采纳这一意见。派人赴蔡既处理已死节帅的官礼，也给唐廷一个观察新掌军者会怎样对待诏命的机会。前往吊祭与承认吴元济世袭之间还有距离。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_wushaoyang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_wuyang_dies",
+            "v273_cai_mourning_envoy"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v273_5",
+          "title": "使者未能入蔡，附近居民开始逃避",
+          "text": "吴元济没有接引敕使，并从淮西出兵。舞阳、叶、鲁山、襄城陆续被波及。《旧唐书》还记汝、许等处有人到山谷间躲避。这类记载带有朝廷方面的视角，却能提示各县居民所遇已经超出谁来继位的争论。读这段时可把受侵州县与蔡州军府的位置联系起来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_cai_mourning_envoy",
+            "v273_heyang_moves"
+          ],
+          "sources": [
+            "v273_b",
+            "v273_cai",
+            "v273_geo"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v273_6",
+          "title": "为什么不能沿用父亲的接任结果",
+          "text": "吴少阳在成德战事牵制朝廷时先得留后，后来受节度任命。吴元济自掌淮西后未循同一条途径，长安所获消息与邻境遭遇都发生了变化。李吉甫又在当年十月去世。后续出兵、进蔡州和朝廷处置属于新的阶段，须从814年的换帅和外交形势接着读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wushaoyang",
+            "t_lijifu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v273_wuyang_appointed",
+            "v273_cai_mourning_envoy",
+            "v273_jifu_death"
+          ],
+          "sources": [
+            "v272_t238",
+            "v273_b",
+            "v273_cai"
+          ]
+        }
+      ],
+      "sources": [
+        "v273_cai",
+        "v272_t238",
+        "v273_b",
+        "v273_geo"
       ]
     }
   ],
@@ -373566,6 +375144,132 @@
         "v272_t238",
         "v272_stop"
       ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_tianhongzheng",
+      "role": "归附后请朝廷补官的魏博节度使",
+      "inverse": "授他节度并遣裴度宣慰的皇帝",
+      "note": "812年报版籍并请任官。",
+      "period": "元和中期",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_tianjian_weibo",
+      "role": "去世后魏博军中更换主帅的节度使",
+      "inverse": "在田季安死后另授田兴节度的皇帝",
+      "note": "幼子怀谏曾短暂领镇。",
+      "period": "元和中期",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_wushaoyang",
+      "role": "先授留后、后正式任节度的淮西主帅",
+      "inverse": "811年授他淮西节度的皇帝",
+      "note": "814年去世，朝廷派使吊祭。",
+      "period": "元和中期",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_cai"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_wuyuanji",
+      "role": "父死后自掌淮西的军府继任者",
+      "inverse": "派使入蔡吊祭、后与淮西起兵争的皇帝",
+      "note": "814年诏使未能入蔡。",
+      "period": "元和中期",
+      "sources": [
+        "v273_b",
+        "v273_cai"
+      ]
+    },
+    {
+      "from": "t_tianjian_weibo",
+      "to": "t_tianhongzheng",
+      "role": "同族中在自己死后接任魏博的将领",
+      "inverse": "死后引发军府交接的同族节帅",
+      "note": "两人出自不同支系，在魏博先后掌军。",
+      "period": "元和中期",
+      "sources": [
+        "v272_t238",
+        "v273_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_lijiang",
+      "to": "t_tianhongzheng",
+      "role": "其归附后获议正式授节与赏军的魏博节帅",
+      "inverse": "为早授节度和拨款赏军进言的宰相",
+      "note": "奏议先论任命时机，再论给付。",
+      "period": "元和中期",
+      "sources": [
+        "v273_b",
+        "v273_wei",
+        "v272_jiang"
+      ]
+    },
+    {
+      "from": "t_peidu",
+      "to": "t_tianhongzheng",
+      "role": "请他到所辖州县宣朝命的魏博节帅",
+      "inverse": "奉命犒军并到魏博宣慰的使者",
+      "note": "812年十一月宣慰魏博。",
+      "period": "元和中期",
+      "sources": [
+        "v273_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_wushaocheng",
+      "to": "t_wushaoyang",
+      "role": "以堂弟名义招入军中、后来领淮西的将领",
+      "inverse": "授他军职的前任淮西主帅",
+      "note": "少阳曾任申州刺史。",
+      "period": "元和中期",
+      "sources": [
+        "v273_cai",
+        "v272_t238"
+      ]
+    },
+    {
+      "from": "t_wushaoyang",
+      "to": "t_wuyuanji",
+      "role": "自己死后控制淮西军府的长子",
+      "inverse": "先领淮西、死后引起任命争议的父亲",
+      "note": "元和九年九月，少阳卒。",
+      "period": "元和中期",
+      "sources": [
+        "v273_b",
+        "v273_cai"
+      ]
+    },
+    {
+      "from": "t_lijifu",
+      "to": "t_wuyuanji",
+      "role": "向朝廷奏请处置的淮西自领军务者",
+      "inverse": "从杨元卿处获报并倡议讨伐的宰相",
+      "note": "宪宗最先采纳的是遣使吊祭。",
+      "period": "元和中期",
+      "sources": [
+        "v273_b",
+        "v273_cai",
+        "v271_jifu"
+      ]
     }
   ],
   "dynasties": [
@@ -382422,7 +384126,11 @@
         "t_lijiang",
         "t_lutan",
         "t_niusengru",
-        "t_wangchengzong"
+        "t_wangchengzong",
+        "t_tianhongzheng",
+        "t_tianjian_weibo",
+        "t_wushaoyang",
+        "t_wuyuanji"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -382513,7 +384221,36 @@
         "v272_wang_restored",
         "v272_tutu_demoted",
         "v272_yiding",
-        "v272_pei_steps_down"
+        "v272_pei_steps_down",
+        "v273_wuyang_appointed",
+        "v273_jifu_return",
+        "v273_treasury_transfer",
+        "v273_grain_audit",
+        "v273_ploughs",
+        "v273_payroll_review",
+        "v273_payroll_report",
+        "v273_liang_yue",
+        "v273_qian_labour",
+        "v273_december_jiang",
+        "v273_east_flood",
+        "v273_jiangnan_relief",
+        "v273_jian_death",
+        "v273_wei_army_choice",
+        "v273_wei_appointment",
+        "v273_wei_reward",
+        "v273_wei_registers",
+        "v273_huai_jian_arrives",
+        "v273_northern_farmland",
+        "v273_xing_renamed",
+        "v273_east_relocation",
+        "v273_zhenwu_revolt",
+        "v273_liy_hydraulic",
+        "v273_geography",
+        "v273_jiang_exits",
+        "v273_heyang_moves",
+        "v273_wuyang_dies",
+        "v273_cai_mourning_envoy",
+        "v273_jifu_death"
       ],
       "sources": [
         "v43t_jts14",
@@ -382543,7 +384280,12 @@
         "v272_niu",
         "v272_wang",
         "v272_exam",
-        "v272_stop"
+        "v272_stop",
+        "v273_b",
+        "v273_wei",
+        "v273_cai",
+        "v273_geo",
+        "v273_law"
       ],
       "note": ""
     },

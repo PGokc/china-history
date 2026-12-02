@@ -6214,3 +6214,33 @@ if d['version'] >= 246:
   item = items['v272_obj_' + key]
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
  print('V246 PASS: examination review, tax valuation, leap-month relief, staged Chengde settlement and five readings verified')
+
+if d['version'] >= 247:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v273_')]
+ assert len(additions) >= 28 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ keys = ('jian_death','wei_army_choice','wei_appointment','wei_reward','wei_registers','xing_renamed','heyang_moves')
+ stages = [records['v273_' + key] for key in keys]
+ assert [row['sortYear'] for row in stages] == [812, 812, 812, 812, 812, 813, 814]
+ assert all('v273_obj_wei_arrangement' in row['objects'] for row in stages)
+ assert '朝廷补六州缺官' in stages[4]['title']
+ assert '一百五十万缗赏军士' in stages[3]['body'] and '百姓一年复免' in stages[3]['body']
+ assert records['v273_wuyang_appointed']['sortYear'] == 811
+ assert records['v273_wuyang_dies']['year'] == '元和九年九月（814）'
+ assert '唐使未能入镇' in records['v273_cai_mourning_envoy']['body']
+ assert '杖一百' in items['v273_obj_liang_case']['body'] and '报尚书省' in items['v273_obj_liang_case']['body']
+ assert '原配地图也已不存' in items['v273_obj_geography']['body']
+ for pid in ('t_tianhongzheng','t_tianjian_weibo','t_wushaoyang','t_wuyuanji'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v273_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 525, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('wei_arrangement','payroll','geography','liang_case'):
+  item = items['v273_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V247 PASS: Wei-Bo succession, military rewards and household relief, Huaixi chronology, four readings and four sources verified')
