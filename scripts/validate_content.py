@@ -4943,3 +4943,42 @@ if d['version'] >= 182:
  assert '从这里继续' not in overview_source and 'DynastyContinuationGuide' not in overview_source
  assert overview_source.count('DynastyOverviewBlock(title: "朝代总览", text: profile.overview)')==1
  print('V182 PASS: 549-557 Liang now connects the fall of Taicheng, regional civil wars, the recovery of Jiankang, Western Wei conquest, civilian displacement, Northern Qi intervention and the Liang-Chen transition without restoring the duplicate dynasty guide')
+
+if d['version'] >= 183:
+ v183_emperors={'ns_chen_wen','ns_chen_fei','ns_chen_xuan','ns_chen_houzhu'}
+ v183_new_people={'ns_hou_tian','ns_hou_andu','ns_zhang_zhaoda','ns_wu_mingche','ns_xu_ling','ns_yuan_xian','ns_xiao_mohe'}
+ v183_people=v183_emperors|v183_new_people
+ v183_sources={item['id'] for item in d['sources'] if item['id'].startswith('v209_')}
+ v183_events=[item for item in d['events'] if item['id'].startswith('v209_')]
+ assert len(v183_sources)==19 and v183_sources<=sources.keys()
+ assert len(v183_events)==40 and Counter(item['category'] for item in v183_events)=={'政治':8,'军事':8,'文化':8,'经济':8,'社会':8}
+ assert len({item['title'] for item in v183_events})==40 and len({item['body'] for item in v183_events})==40 and len({item['impact'] for item in v183_events})==40
+ assert all(item.get('sortYear') is not None and set(item['people'])==set(item['peopleRoles']) and set(item['sources'])<=v183_sources for item in v183_events)
+ assert v183_new_people<=people.keys() and all(people[pid]['dynasty']=='northern_southern' for pid in v183_new_people)
+ target_articles={item['person']:item for item in d['articles'] if item['person'] in v183_people}
+ assert target_articles.keys()==v183_people
+ for pid,article in target_articles.items():
+  sections=[section for section in article['sections'] if '_v209_' in section['id']]
+  section_chars=[len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in sections]
+  assert len(sections)==9,(pid,len(sections))
+  assert sum(section_chars)>=(750 if pid in v183_emperors else 520),(pid,sum(section_chars))
+  assert min(section_chars)>=50,(pid,section_chars)
+  assert set(article['sources'])<=v183_sources and article['sources']
+  assert all(section['kind']=='史实与解读' and section['events'] and section['people'] and set(section['sources'])<=v183_sources for section in sections)
+ association_pairs={(item['from'],item['to']) for item in d['associations']}
+ for frm,to in [('ns_chen_wen','ns_hou_tian'),('ns_chen_wen','ns_hou_andu'),('ns_chen_fei','ns_chen_xuan'),('ns_chen_xuan','ns_wu_mingche'),('ns_chen_xuan','ns_xu_ling'),('ns_chen_houzhu','ns_yuan_xian'),('ns_chen_houzhu','ns_xiao_mohe')]:
+  assert (frm,to) in association_pairs or (to,frm) in association_pairs,(frm,to)
+ for pid in v183_emperors:
+  context=next(item for item in d['reignContexts'] if item['person']==pid)
+  linked={item['id'] for item in v183_events if pid in item['people'] and any(min(period['start'],period['end'])<=item['sortYear']<=max(period['start'],period['end']) for period in context['periods'])}
+  assert linked<=set(context['events']),(pid,linked-set(context['events']))
+ corpus=json.dumps(list(target_articles.values())+v183_events+[item for item in d['sources'] if item['id'] in v183_sources],ensure_ascii=False)
+ for term in ['梁山水战击败王琳','废帝诏书不能当作人物体检报告','吕梁失败暴露扩张已超过承受力','张丽华不应替国家制度承担亡国责任','井中被俘只是结果','望订租调加重弱户负担','宫廷女性被写成亡国替罪者']:
+  assert term in corpus,('missing Chen term',term)
+ for boundary in ['军数与斩获不作精确统计','不应把有争议的单一作者说成定论','具体罪状与对白带有整肃文本性质','不能推算实际覆盖率','避免虚构精确伤亡']:
+  assert boundary in corpus,('missing Chen evidence boundary',boundary)
+ assert not re.search(r'本轮|补充内容|数据缺口|高标准|验收线|开发进度|AI生成|fallback|占位|正在完善|产品不用|产品将|产品采用|本产品|从产品|人物页面|页面采用|页面因此|让用户|产品|人物页|事件页',corpus,re.I)
+ overview_source=(R/'App/DynastyViews.swift').read_text()
+ assert '从这里继续' not in overview_source and 'DynastyContinuationGuide' not in overview_source
+ assert overview_source.count('DynastyOverviewBlock(title: "朝代总览", text: profile.overview)')==1
+ print('V183 PASS: 557-589 Chen now connects reconstruction, regional consolidation, succession coups, Huajiao, Huainan expansion, Lvliang defeat, fiscal strain, court information and the Sui conquest without restoring the duplicate dynasty guide')

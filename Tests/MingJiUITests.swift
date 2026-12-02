@@ -6607,4 +6607,42 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV209ChenFallSeparatesPoetryFromStateFailure() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
+        app.launch()
+        XCTAssertTrue(app.descendants(matching: .any)["dynastyPage"].waitForExistence(timeout: 10))
+        app.buttons["dynasty_northern_southern"].tap()
+        let overview = app.descendants(matching: .any)["dynastyDetail_northern_southern"]
+        XCTAssertTrue(overview.waitForExistence(timeout: 5))
+        XCTAssertTrue(overview.staticTexts["朝代总览"].exists)
+        XCTAssertFalse(overview.staticTexts["从这里继续"].exists)
+        XCTAssertFalse(overview.buttons["dynastySequence_northern_southern"].exists)
+        XCTAssertFalse(overview.buttons["dynastyFamily_northern_southern"].exists)
+        XCTAssertFalse(overview.buttons["dynastyCollection_northern_southern"].exists)
+        shot("v209-overview-remains-direct-and-uncluttered", app)
+
+        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5)); search.tap(); search.typeText("陈叔宝")
+        let emperor = app.buttons["search_person_ns_chen_houzhu"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5)); emperor.tap()
+        XCTAssertTrue(app.buttons["articleEntry"].waitForExistence(timeout: 5))
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["隋的统一优势也需要具体解释"]
+        XCTAssertTrue(chapter.exists); chapter.tap()
+        let boundary = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "不能用强弱结局倒推必然")).firstMatch
+        XCTAssertTrue(boundary.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["从这里继续"].exists)
+        shot("v209-chen-fall-separates-structure-from-moral-blame", app)
+        openChapterSources("ns_chen_houzhu_v209_9", in: app)
+        let source = app.descendants(matching: .any)["source_v209_zztj176"]
+        reach(source, in: app, attempts: 8)
+        XCTAssertTrue(source.exists)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        shot("v209-chen-fall-source-and-safe-ending", app)
+    }
+
 }
