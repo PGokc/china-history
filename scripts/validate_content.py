@@ -5938,3 +5938,22 @@ if d['version'] >= 234:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v260_')]
   assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
  print('V234 PASS: contrasting garrison successions, split Lulong leadership, supply pressures and Buddhist records verified')
+
+if d['version'] >= 235:
+ records = {row['id']: row for row in d['events']}
+ objects = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ assert records['v261_malin_death']['lunarYear'] == 776 and records['v261_malin_death']['sortYear'] == 777
+ assert records['v261_supply_change']['year'] == '大历十二年九月（777）'
+ assert records['v261_baiqu']['objects'] == ['v261_obj_baiqu']
+ assert records['v261_monitor']['year'] == '大历十四年五月21日（779）'
+ assert records['v261_accession']['year'] == '大历十四年五月23日（779）'
+ assert 'v261_accession' in contexts['t_dezong']['events'] and 'v261_accession' not in contexts['t_daizong']['events']
+ assert 'v261_monitor' in contexts['t_daizong']['events'] and 'v261_monitor' not in contexts['t_dezong']['events']
+ assert {'v261_beilin', 'v261_yan_dating'} <= set(objects['v60_obj_yanqinli']['sources'])
+ assert records['v60t_c01']['year'] == '大历年间（766—779）'
+ assert 't_guoziyi' not in records['v60t_m05']['people'] and 't_guoziyi' not in records['v60t_m05']['peopleRoles']
+ for pid in ('t_masui', 't_lizhongchen', 't_yangwan', 't_cuiyoufu'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v261_')]
+  assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
+ print('V235 PASS: Dali succession and calendar boundary, water use, inscription dating and corrected actor linkage verified')

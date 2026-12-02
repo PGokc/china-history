@@ -6607,6 +6607,98 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV261BaiquWaterUseLinksToCanalGazetteer() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("白渠支流拆")
+        let event = app.buttons["search_event_v261_baiqu"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历十三年正月（778）"].exists)
+        shot("v261-baiqu-event", app)
+
+        let reading = app.buttons["eventObject_v261_obj_baiqu"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["用同一条水渠灌田、磨粮，如何分配用水"].waitForExistence(timeout: 8))
+        shot("v261-baiqu-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let gazetteer = app.buttons["source_v261_canal"]
+        reach(gazetteer, in: app)
+        XCTAssertLessThan(gazetteer.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v261-baiqu-sources", app)
+    }
+
+    @MainActor func testV261DezongAccessionHasSeparateRecordedDate() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李适即位")
+        let event = app.buttons["search_event_v261_accession"]
+        reach(event, in: app)
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历十四年五月23日（779）"].exists)
+        shot("v261-dezong-accession", app)
+
+        let ruler = app.buttons["explore_t_dezong"]
+        reach(ruler, in: app)
+        ruler.tap()
+        let hero = app.buttons["personHero"]
+        XCTAssertTrue(hero.waitForExistence(timeout: 8))
+        XCTAssertTrue(hero.label.contains("李适"))
+        hero.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "李适")
+        shot("v261-dezong-person", app)
+    }
+
+    @MainActor func testV261YanStelePresentsMuseumAndResearchDates() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("颜勤礼碑")
+        let stele = app.buttons["search_object_v60_obj_yanqinli"]
+        XCTAssertTrue(stele.waitForExistence(timeout: 10))
+        stele.tap()
+        let dating = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@ AND label CONTAINS %@", "779年", "766年")).firstMatch
+        XCTAssertTrue(dating.waitForExistence(timeout: 8))
+        shot("v261-yan-dates", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let research = app.buttons["source_v261_yan_dating"]
+        reach(research, in: app)
+        XCTAssertLessThan(research.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v261-yan-sources", app)
+    }
+
     @MainActor func testV260YongpingMemorialLinksFromEventToBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
