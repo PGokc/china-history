@@ -6130,3 +6130,33 @@ if d['version'] >= 243:
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
   assert any(row['from'] == 't_dezong' and row['to'] == pid and row['sources'] for row in d['associations'])
  print('V243 PASS: distinct Huaixi battles, Xuzhou appointments, siege results and three Pyu reading paths verified')
+
+if d['version'] >= 244:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ additions = [row for row in records.values() if row['id'].startswith('v270_')]
+ assert len(additions) >= 32 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= {key for pid in ('t_dezong','t_shunzong','t_xianzong') for key in contexts[pid]['events']}
+ dates = {
+  'death':'贞元二十一年正月23日（805）', 'shun_succeeds':'贞元二十一年正月26日（805）',
+  'palace_ban':'贞元二十一年二月24日（805）', 'stop_monthly':'贞元二十一年二月25日（805）',
+  'abdication':'贞元二十一年八月4日（805）', 'era_change':'永贞元年八月5日（805）',
+  'two_wangs':'永贞元年八月6日（805）', 'xian_succeeds':'永贞元年八月9日（805）',
+ }
+ assert all(records['v270_' + key]['year'] == date for key,date in dates.items())
+ assert '二十年' in records['v270_drought_year']['impact']
+ assert {'v270_drought','v60_jts160','v269_t236'} <= set(records['v270_hanyu_petition']['sources'])
+ assert 'v270_obj_palace_ban' in records['v270_stop_monthly']['objects']
+ assert '邵州' in records['v270_liu_first_exile']['title'] and '永州' in records['v270_liu_second_exile']['title']
+ assert '连州' in records['v270_liu_first_exile']['title'] and '朗州' in records['v270_liu_second_exile']['title']
+ for pid in ('t_lishi_jingzhao','t_wangpi','t_weizhiyi','t_weicigong','t_liuyuxi'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v270_')]
+  assert len(sections) >= 6
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 515, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(pid in contexts[ruler]['people'] for ruler in ('t_dezong','t_shunzong','t_xianzong'))
+ for key in ('drought','succession','palace_ban'):
+  item = items['v270_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+ print('V244 PASS: two imperial successions, Zhenyuan–Yongzhen boundary, drought evidence, fiscal decrees and two-stage exiles verified')

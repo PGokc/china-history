@@ -6607,6 +6607,131 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV270ShunzongReadingLinksIllnessAndSuccession() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let button = app.buttons["globalSearch"]
+        XCTAssertTrue(button.waitForExistence(timeout: 10))
+        button.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李诵")
+        let result = app.buttons["search_person_t_shunzong"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        openArticle(in: app)
+        let chapter = app.staticTexts["从储位到病中即位"]
+        reach(chapter, in: app)
+        shot("v270-shun-reading", app)
+
+        let contents = app.buttons["articleContents"]
+        XCTAssertTrue(contents.isHittable)
+        contents.tap()
+        XCTAssertTrue(app.buttons["储位长期受到宫廷事务牵动"].waitForExistence(timeout: 5))
+        let retirement = app.buttons["退居兴庆宫以后"]
+        XCTAssertTrue(retirement.exists)
+        retirement.tap()
+        XCTAssertTrue(app.staticTexts["退居兴庆宫以后"].waitForExistence(timeout: 5))
+        shot("v270-shun-retirement", app)
+    }
+
+    @MainActor func testV270DroughtMemorialDistinguishesDelayAndRemission() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let button = app.buttons["globalSearch"]
+        XCTAssertTrue(button.waitForExistence(timeout: 10))
+        button.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("韩愈奏请缓征")
+        let result = app.buttons["search_event_v270_hanyu_petition"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十九年冬（803—804）"].exists)
+        shot("v270-drought-event", app)
+
+        let reading = app.buttons["eventObject_v270_obj_drought"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["韩愈《御史台上论天旱人饥状》"].waitForExistence(timeout: 8))
+        let passage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "延期与免除的差别")).firstMatch
+        reach(passage, in: app)
+        shot("v270-drought-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v270_drought"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v270-drought-sources", app)
+    }
+
+    @MainActor func testV270SuccessionKeepsEraAndEdictDatesSeparate() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let button = app.buttons["globalSearch"]
+        XCTAssertTrue(button.waitForExistence(timeout: 10))
+        button.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("太上皇诰改贞元")
+        let result = app.buttons["search_event_v270_era_change"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["永贞元年八月5日（805）"].exists)
+        shot("v270-era-change", app)
+
+        let reading = app.buttons["eventObject_v270_obj_succession"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["805年的遗诏、监国制与传位诰"].waitForExistence(timeout: 8))
+        let passage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "储君身份与受命听政")).firstMatch
+        reach(passage, in: app)
+        shot("v270-succession-reading", app)
+    }
+
+    @MainActor func testV270LiuYuxiExileLinksToEarlierAdministrativeCareer() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let button = app.buttons["globalSearch"]
+        XCTAssertTrue(button.waitForExistence(timeout: 10))
+        button.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("刘禹锡再贬朗州")
+        let result = app.buttons["search_event_v270_liu_second_exile"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["永贞元年十一月（805）"].exists)
+        shot("v270-liu-exile", app)
+
+        let official = app.buttons["explore_t_liuyuxi"]
+        reach(official, in: app)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "刘禹锡")
+        shot("v270-liu-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["从科举进杜佑幕府"]
+        reach(chapter, in: app)
+        shot("v270-liu-article", app)
+    }
+
     @MainActor func testV269PyuMusicLinksToInstrumentsAndWorldHeritage() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
