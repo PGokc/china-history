@@ -6607,6 +6607,64 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV225AnsiWithdrawalPreservesAnonymousDefender() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("安市未克")
+        let result = app.buttons["search_event_v225_withdraw"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "史书失其姓名"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v225-ansi-withdrawal", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let samguk = app.buttons["source_v225_samguk"]
+        reach(samguk, in: app)
+        XCTAssertLessThan(samguk.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v225-ansi-sources", app)
+    }
+
+    @MainActor func testV225TranslationPrefaceLinksSteleAndRubbing() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("译经撰")
+        let result = app.buttons["search_event_v225_preface"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "672年"
+        )).firstMatch.waitForExistence(timeout: 5))
+        let stele = app.buttons["eventObject_v225_obj_shengjiao"]
+        reach(stele, in: app)
+        stele.tap()
+        XCTAssertTrue(app.staticTexts["怀仁集王圣教序碑与拓本"].firstMatch.waitForExistence(timeout: 5))
+        shot("v225-shengjiao-object", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let rubbing = app.buttons["source_v225_rubbing"]
+        reach(rubbing, in: app)
+        XCTAssertLessThan(rubbing.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v225-shengjiao-sources", app)
+    }
+
     @MainActor func testV224WenchengDepartureIncludesTibetanManuscript() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

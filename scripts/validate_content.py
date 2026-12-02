@@ -5272,3 +5272,26 @@ if d['version']>=198:
   chapters=[chapter for chapter in articles[pid]['sections'] if '_v224_' in chapter['id']]
   assert len(chapters)==5 and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters)
  print('V198 PASS: Tang-Tibetan diplomacy, frontier settlement and the 643 succession link to dated evidence and heritage')
+
+if d['version']>=199:
+ campaign={event['id']:event for event in d['events']}
+ steps={'v225_envoy':644,'v225_supply':644,'v43t_taizong_goguryeo':645,'v225_regency':645,
+        'v225_liaodong':645,'v225_bisha':645,'v225_baiyan':645,'v225_anshi':645,'v225_withdraw':645,
+        'v43t_xuanzang_return':645,'v225_bureau':645,'v225_trial':646,'v43t_xiyuji':646,
+        'v225_preface':648,'v225_stele':672}
+ assert all(campaign[eid]['sortYear']==year for eid,year in steps.items())
+ assert {'v225_t198','v225_samguk'}<=set(campaign['v225_withdraw']['sources'])
+ assert '失其姓名' in campaign['v225_withdraw']['impact']
+ assert campaign['v225_supply']['category']=='经济' and campaign['v225_baiyan']['category']=='社会'
+ assert campaign['v225_regency']['peopleRoles']['t_gaozong']=='在定州监国'
+ assert campaign['v43t_xiyuji']['objects']==['v43t_xiyuji_object']
+ assert all(campaign[eid]['objects']==['v225_obj_shengjiao'] for eid in ('v225_preface','v225_stele'))
+ assert 't_lidaozong' in campaign['v43t_wencheng']['people']
+ taizong=next(item for item in d['reignContexts'] if item['person']=='t_taizong')
+ gaozong=next(item for item in d['reignContexts'] if item['person']=='t_gaozong')
+ assert set(steps)-{'v225_stele'}<=set(taizong['events'])
+ assert 'v225_stele' in gaozong['events'] and 'v225_stele' not in taizong['events']
+ for pid in ['t_lishiji','t_yeongaesomun','t_lidaozong','t_zhangliang','t_bianji']:
+  chapters=articles[pid]['sections']
+  assert len(chapters)>=6 and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters)
+ print('V199 PASS: campaign, translation bureau and the 648 preface and 672 inscription have distinct evidence')
