@@ -5614,3 +5614,17 @@ if d['version']>=214:
  assert all(len(articles[pid]['sections'])>=6 for pid in
             ('t_zhangshuo','t_yuwenrong','t_yixing','t_jiangshidu'))
  print('V214 PASS: registration stages, transport evidence, new-calendar observations and dated ritual inscription linked')
+
+if d['version']>=215:
+ records={row['id']:row for row in d['events']}
+ objects={row['id']:row for row in d['objects']}
+ stages=[records['v241_'+key] for key in ('draft','submitted','publish')]
+ assert [row['sortYear'] for row in stages]==[727,728,729]
+ assert all(row['objects']==['v241_obj_dayan'] and 'v241_calendar' in row['sources'] for row in stages)
+ assert [records['v241_'+key]['sortYear'] for key in ('dismiss','retire','du','xiao_enter','cabinet')]==[726,727,726,728,729]
+ assert 't_zhangshougui' in records['v241_restore']['people']
+ assert records['v241_restore']['objects']==['v241_obj_suoyang']
+ assert {'v241_survey','v241_canal','v241_hex'}<=set(objects['v241_obj_suoyang']['sources'])
+ assert all(len(articles[pid]['sections'])>=6 for pid in
+            ('t_yuanqianyao','t_duxian','t_xiaosong','t_zhangshougui'))
+ print('V215 PASS: three calendar milestones, court turnover and Guazhou resettlement linked to reading and sources')

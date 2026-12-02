@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV241CalendarLinksDatedMilestonesAndPrimarySource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("颁于有司")
+        let result = app.buttons["search_event_v241_publish"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["开元十七年（729）"].exists)
+        shot("v241-calendar-publish", app)
+
+        let object = app.buttons["eventObject_v241_obj_dayan"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["《开元大衍历》"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "728年奏进"
+        )).firstMatch.exists)
+        shot("v241-calendar-object", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v241_calendar"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v241-calendar-sources", app)
+    }
+
+    @MainActor func testV241GuazhouRecoveryLinksZhangShouguiAndArchaeology() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("召集流散居民")
+        let result = app.buttons["search_event_v241_restore"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v241-guazhou-recovery", app)
+        let person = app.buttons["explore_t_zhangshougui"]
+        reach(person, in: app)
+        XCTAssertTrue(person.exists)
+        let object = app.buttons["eventObject_v241_obj_suoyang"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["锁阳城遗址与古渠系"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "塔尔寺遗址"
+        )).firstMatch.exists)
+        shot("v241-suoyang-object", app)
+    }
+
     @MainActor func testV240HouseholdRegisterLinksYuwenRongBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
