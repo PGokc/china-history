@@ -6607,6 +6607,100 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV272TaxValuationDistinguishesMoneyAndGoods() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("按省估折纳")
+        let result = app.buttons["search_event_v272_three_taxes"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和三年九月以后（808）"].exists)
+        shot("v272-tax-event", app)
+
+        let reading = app.buttons["eventObject_v272_obj_tax_valuation"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["裴垍议送使、留州与省估"].waitForExistence(timeout: 8))
+        let example = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "二百五十文就须四匹")).firstMatch
+        reach(example, in: app)
+        shot("v272-tax-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v271_t237"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v272-tax-sources", app)
+    }
+
+    @MainActor func testV272DirectCounselExamLinksToNiuSengruReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("牛僧孺等应直言")
+        let result = app.buttons["search_event_v272_exam_808"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和三年四月（808）"].exists)
+        shot("v272-exam-event", app)
+
+        let memorial = app.buttons["eventObject_v272_obj_exam_808"]
+        reach(memorial, in: app)
+        XCTAssertTrue(memorial.exists)
+        let examinee = app.buttons["explore_t_niusengru"]
+        reach(examinee, in: app)
+        examinee.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "牛僧孺")
+        shot("v272-niu-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["做县尉时又赴制举"]
+        reach(chapter, in: app)
+        shot("v272-niu-article", app)
+    }
+
+    @MainActor func testV272ChengdeSettlementLinksToAntiwarMemorial() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("复王承宗成德")
+        let result = app.buttons["search_event_v272_wang_restored"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和五年七月（810）"].exists)
+        shot("v272-chengde-event", app)
+
+        let reading = app.buttons["eventObject_v272_obj_stop_campaign"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["白居易《请罢兵第二状》"].waitForExistence(timeout: 8))
+        shot("v272-chengde-reading", app)
+    }
+
     @MainActor func testV271FiscalSurveyShowsCoverageAndSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

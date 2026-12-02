@@ -1,5 +1,5 @@
 {
-  "version": 245,
+  "version": 246,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3779,7 +3779,11 @@
         "v271_t237",
         "v271_gao",
         "v271_du",
-        "v269_qi"
+        "v269_qi",
+        "v272_pei",
+        "v272_lu",
+        "v272_wang",
+        "v272_t238"
       ],
       "dynasty": "tang"
     },
@@ -16771,7 +16775,10 @@
         "v60_tang_overview",
         "v271_t237",
         "v271_policy",
-        "v271_wheat"
+        "v271_wheat",
+        "v272_exam",
+        "v272_stop",
+        "v272_t238"
       ],
       "dynasty": "tang"
     },
@@ -28769,7 +28776,10 @@
         "v271_jifu",
         "v271_t237",
         "v269_t236",
-        "v43t_jts14"
+        "v43t_jts14",
+        "v272_pei",
+        "v272_niu",
+        "v272_exam"
       ]
     },
     {
@@ -28789,6 +28799,107 @@
         "v271_t237",
         "v271_jifu",
         "v269_qi"
+      ]
+    },
+    {
+      "id": "t_peiji",
+      "name": "裴垍",
+      "call": "由翰林复核制科答卷，入相后奏改折纳",
+      "summary": "曾在翰林任事，参与复核808年制科答卷，受到调职处置。同年出任宰相，建议统一送使与留州税物的官方估价，后来参与成德军政议论。",
+      "note": "垍读 jì。制科争议、财赋奏议和成德用兵的分歧分属不同事务。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_pei",
+        "v271_t237",
+        "v272_t238",
+        "v271_jifu",
+        "v272_exam",
+        "v272_wang",
+        "v272_jiang"
+      ]
+    },
+    {
+      "id": "t_lijiang",
+      "name": "李绛",
+      "call": "翰林学士，参与议赈济、进奉与成德用兵",
+      "summary": "早年由进士、宏辞科入仕，担任过御史。元和初入翰林，曾与白居易等主张减免租税，并就成德的分州、用兵与善后向宪宗进言。",
+      "note": "绛读 jiàng。这里主要叙元和初年任翰林时的任事。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_jiang",
+        "v271_t237",
+        "v272_t238",
+        "v272_pei",
+        "v43t_jts14",
+        "v272_wang"
+      ]
+    },
+    {
+      "id": "t_lutan",
+      "name": "卢坦",
+      "call": "由御史纠察进奉，出领宣歙时议粮价",
+      "summary": "曾在义成军任判官，元和初为御史中丞。弹劾地方官违赦进奉。调到宣歙后遇旱，担心强压粮价会妨碍外地米船来售。",
+      "note": "宣歙粮价见于史书所记个案，须结合当时地区需赖外地供粮的情形。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_lu",
+        "v271_t237",
+        "v272_t238",
+        "v272_exam"
+      ]
+    },
+    {
+      "id": "t_niusengru",
+      "name": "牛僧孺",
+      "call": "应直言极谏制举，评第之后一度未获调任",
+      "summary": "曾任伊阙县尉。808年与皇甫湜、李宗闵应制举，直陈时政。策卷受到肯定，复核程序与答卷内容又引发朝堂争议。",
+      "note": "后来的牛李党争是长期的政争过程，早期同科可作为观察人际与施政争论的一条线索。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_niu",
+        "v271_t237",
+        "v272_exam",
+        "v272_pei"
+      ]
+    },
+    {
+      "id": "t_wangchengzong",
+      "name": "王承宗",
+      "call": "承父镇成德，德棣分置与进讨后再获节度",
+      "summary": "王士真长子，原任副大使，父死后自为留后。805年以后朝廷推敲各镇任命方式，809年一度同意其领成德，又欲别置德棣，随后因受阻改用兵。810年罢兵后恢复其职。",
+      "note": "809年所议分置与810年复归德棣前后有别。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v272_wang",
+        "v271_t237",
+        "v272_t238",
+        "v272_stop",
+        "v272_pei"
       ]
     }
   ],
@@ -42106,6 +42217,54 @@
       "title": "白居易《观刈麦》",
       "url": "https://zh.wikisource.org/zh/觀刈麥",
       "note": "诗题下注时为盩厔县尉，记录麦收、拾穗及诗人对俸粮与赋税的反思。"
+    },
+    {
+      "id": "v272_t238",
+      "title": "《资治通鉴》卷二百三十八",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷238",
+      "note": "记成德分置德棣之议、诸道出兵与议和，另载敷水驿、义武交接等事。"
+    },
+    {
+      "id": "v272_pei",
+      "title": "《旧唐书》卷一百四十八·裴垍传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷148#裴垍",
+      "note": "记裴垍的制科、翰林和宰相经历，可与编年史核对复策及江淮赋法。"
+    },
+    {
+      "id": "v272_jiang",
+      "title": "《旧唐书》卷一百六十四·李绛传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷164#李絳",
+      "note": "记李绛由御史入翰林及议进奉、兵权、财赋等事。"
+    },
+    {
+      "id": "v272_lu",
+      "title": "《旧唐书》卷一百五十三·卢坦传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷153#盧坦",
+      "note": "记卢坦任御史、出领宣歙与后来掌盐铁、度支的官历。"
+    },
+    {
+      "id": "v272_niu",
+      "title": "《旧唐书》卷一百七十二·牛僧孺传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷172#牛僧孺",
+      "note": "保存早年应举、制科、候调及后来任官的叙述。"
+    },
+    {
+      "id": "v272_wang",
+      "title": "《旧唐书》卷一百四十二·王承宗传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷142#士真_子_承宗",
+      "note": "记王承宗的副大使职、德棣问题与征讨，可同《通鉴》对照。"
+    },
+    {
+      "id": "v272_exam",
+      "title": "白居易《论制科人状》",
+      "url": "https://zh.wikisource.org/zh/論制科人狀",
+      "note": "原奏既论考官的处境，也论求取直言与擢用人才的关系。"
+    },
+    {
+      "id": "v272_stop",
+      "title": "白居易《请罢兵第二状》",
+      "url": "https://zh.wikisource.org/zh-hans/請罷兵第二狀",
+      "note": "论河北用兵的军费、暑疫和军镇行为，同次年夏秋军情并读。"
     }
   ],
   "relations": [
@@ -143537,6 +143696,903 @@
         "v271_t237",
         "v271_gao"
       ]
+    },
+    {
+      "id": "v272_no_gifts",
+      "year": "元和三年正月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷禁地方长官入朝时额外进奉",
+      "body": "宪宗受尊号并颁赦，下令地方长官入朝不得进奉。裴垍、李绛又建议经急递传赦，不必另派内使赴各地。",
+      "impact": "诏令管进奉，急递管传达方式。两项措施一起减少使者往来时的需索。",
+      "people": [
+        "t_xianzong",
+        "t_peiji",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "颁赦时重申禁令",
+        "t_peiji": "请由急递传赦",
+        "t_lijiang": "与裴垍同议急递"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_pei",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v272_linjing",
+      "year": "元和三年春（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "泾原在临泾筑城，以备吐蕃来兵",
+      "body": "临泾地险，水草亦足。镇将郝泚向泾原节度使段祐建议修筑，段奏而行之。",
+      "impact": "此处有水源、草场及近边道路。筑城与年底将行原州置于临泾是不同阶段。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时准筑城"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v272_anxian_dies",
+      "year": "元和三年二月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "咸安大长公主卒于回鹘，唐廷后来遣祭",
+      "body": "德宗之女咸安公主在回鹘去世。《全唐文》有唐廷遣祭时所用祭文，以大长公主及可敦的身份追述她。",
+      "impact": "她于788年赴回鹘。和亲时的册命与二十年后的祭文可以互相对照。",
+      "people": [
+        "t_xianzong",
+        "t_xianan_princess"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时获知公主去世并遣祭",
+        "t_xianan_princess": "于回鹘去世"
+      },
+      "sources": [
+        "v271_t237",
+        "v266_sacrifice"
+      ],
+      "objects": [
+        "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v272_lan_gifts",
+      "year": "元和三年三月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "卢坦奏弹违赦进奉，财物交回有司",
+      "body": "卢坦奏柳晟、阎济美违赦进奉。宪宗原称已免个人罪责，卢坦则指出赦令已向天下公布。朝廷随后命将财物交给有司。",
+      "impact": "免处分与保留礼物是两件事。公开规则和对具体官员的处置可以分开。",
+      "people": [
+        "t_xianzong",
+        "t_lutan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命交进奉财物于有司",
+        "t_lutan": "奏弹违赦进奉者"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_lu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_exam_808",
+      "year": "元和三年四月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "牛僧孺等应直言极谏制举，答卷获评高第",
+      "body": "牛僧孺、皇甫湜、李宗闵应制举，批评时政。考策官杨於陵、韦贯之评卷，韦贯之列其为高第，朝廷先命中书从优处置。",
+      "impact": "此次应试科目为贤良方正直言极谏。应试、阅卷与后续任官应分读。",
+      "people": [
+        "t_xianzong",
+        "t_niusengru",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "策试并命优与处置",
+        "t_niusengru": "以伊阙尉应制举",
+        "t_peiji": "后来参与复核"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_niu",
+        "v272_pei"
+      ],
+      "objects": [
+        "v272_obj_exam_808",
+        "v271_obj_special_exam"
+      ]
+    },
+    {
+      "id": "v272_review_808",
+      "year": "元和三年四月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "制科复策引发争议，考官与复策官被调职",
+      "body": "李吉甫对策语及复核提出异议，指出复策官王涯与皇甫湜有亲而未先声明。裴垍、王涯失去学士任职，韦贯之等外调，牛僧孺等候调良久。",
+      "impact": "史书保留内容与程序两方面的指责，后来的政争还须依各自年代考察。",
+      "people": [
+        "t_xianzong",
+        "t_niusengru",
+        "t_lijifu",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "更换部分考策与复核官员",
+        "t_niusengru": "策第之后久未获调任",
+        "t_lijifu": "对策文和复核提出异议",
+        "t_peiji": "复策后改任户部侍郎"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_niu",
+        "v272_pei",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v272_obj_exam_808"
+      ]
+    },
+    {
+      "id": "v272_bai_exam_protest",
+      "year": "元和三年五月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "白居易上《论制科人状》，请保求直言之例",
+      "body": "白居易奏称，朝廷以直言极谏征士，评选或复策的官员却遭调职。若因答卷批评政治而处置考官，后来应试者可能不再直说。",
+      "impact": "这是一篇针对取士办法的奏议，也是对白居易所闻朝野议论的陈述。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi",
+        "t_niusengru",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时接收奏状",
+        "t_baijuyi": "上状请核明考官与考生遭遇",
+        "t_niusengru": "其策及任官方式引出议论",
+        "t_peiji": "为奏状中所论复策官"
+      },
+      "sources": [
+        "v272_exam",
+        "v271_t237"
+      ],
+      "objects": [
+        "v272_obj_exam_808"
+      ]
+    },
+    {
+      "id": "v272_shatuo",
+      "year": "元和三年六月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朱邪执宜率部至灵州，范希朝安置部众",
+      "body": "沙陀部分部众离开吐蕃控制下的地区，途中经历战斗。朱邪尽忠死后，其子朱邪执宜率余众到灵州。范希朝将部众安置盐州，给牛羊，朝廷另置阴山府。",
+      "impact": "跟随首领迁移者包括士兵和家庭。史籍人数宜看作记述的规模，部众安置与授军职也有区别。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时置阴山府安置来众"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v272_xuan_price",
+      "year": "元和三年秋（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "宣歙旱后谷贵，卢坦主张不要压低米价",
+      "body": "卢坦到宣歙时遇旱。有人建议压价，他认为当地粮食不够，须让远来米商愿意继续售粮。编年史此后记商旅携粮到来。",
+      "impact": "这是当地依靠外来粮的个案。购粮者能否负担、是否有赈济仍须查其他材料。",
+      "people": [
+        "t_xianzong",
+        "t_lutan"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时宣歙遇旱",
+        "t_lutan": "任宣歙观察使时处理粮市"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_lu"
+      ],
+      "objects": [
+        "v272_obj_xuan_grain",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v272_wang_e_gifts",
+      "year": "元和三年九月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "白居易反对以王锷进奉为由加宰相衔",
+      "body": "淮南节度使王锷入朝进奉，求加同平章事。白居易担心此例使各镇为求升迁加重向百姓征取，奏请不授。任命暂止。",
+      "impact": "此处争论的是额外进奉能否作为加官依据，与各州法定上供有别。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "未按此议授相衔",
+        "t_baijuyi": "奏反对因进奉加相衔"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_exam"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v272_pei_chancellor",
+      "year": "元和三年九月（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴垍入相，李吉甫出领淮南",
+      "body": "制科复核后，裴垍由翰林调户部。九月又入相，与李吉甫调任淮南相继发生。",
+      "impact": "同年被调离翰林与后来进入中书，是先后两次任命。可随裴垍的财赋奏议读新职。",
+      "people": [
+        "t_xianzong",
+        "t_peiji",
+        "t_lijifu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任裴垍为宰相",
+        "t_peiji": "由户部侍郎入相",
+        "t_lijifu": "出领淮南"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_pei",
+        "v271_jifu"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v272_three_taxes",
+      "year": "元和三年九月以后（808）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "裴垍请送使、留州税物按省估折纳",
+      "body": "两税中，地方有留州和送使等份额。裴垍请这两类税物统一照官定省估折纳，又议观察使先用治所州所税，不足再取所属州。",
+      "impact": "折纳标准影响一户用多少实物抵既定应纳钱额。州份额如何划转，则决定使府经费从哪里来。",
+      "people": [
+        "t_xianzong",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时听取赋法调整",
+        "t_peiji": "提出统一送使、留州折价"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_pei"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation",
+        "v262_obj_luzhi",
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v272_yuan_prefecture",
+      "year": "元和三年十二月（808—809）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷在临泾置行原州",
+      "body": "临泾此前筑城后，朝廷又在当地设置行原州，让原镇将郝泚任刺史。",
+      "impact": "先设守备据点，后置可办理州务的机构，是两个不同的调整。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下命置州并授官"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v272_yi_dies",
+      "year": "元和三年十二月（808—809）",
+      "sortYear": 808,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "异牟寻去世，阁劝继领南诏",
+      "body": "南诏王异牟寻去世，其子阁劝继位。《旧唐书》记唐廷次年遣使吊祭及册封。",
+      "impact": "会盟中出现的寻梦凑即阁劝。南诏继位和唐朝派使册命分属两道程序。",
+      "people": [
+        "t_xianzong",
+        "t_yimouxun"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时南诏更替，次年遣使",
+        "t_yimouxun": "去世后由儿子接任"
+      },
+      "sources": [
+        "v271_t237",
+        "v267_nanzhao_old"
+      ],
+      "objects": [
+        "v267_obj_diancang_oath"
+      ]
+    },
+    {
+      "id": "v272_southern_relief",
+      "year": "元和四年正月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "江淮、两浙等道旱饥，朝廷遣使宣慰赈恤",
+      "body": "南方旱饥，朝廷派郑敬等到江、淮、两浙、荆湖、襄鄂等地赈恤。宪宗临行要求使者认真察问，不得像先前潘孟阳那样只顾游宴。",
+      "impact": "出使受命和地方实际收到的救济须分别核对。潘孟阳去使职的前事亦有记载。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命郑敬等察灾赈恤"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_t236"
+      ],
+      "objects": [
+        "v272_obj_xuan_grain",
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v272_li_fan",
+      "year": "元和四年二月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴垍荐曾在制敕上批注异议的李藩入相",
+      "body": "给事中李藩遇不合意的制敕，曾直接在黄纸后批意见。裴垍荐其任事，朝廷让他接郑絪入相。",
+      "impact": "给事中参与复核，宰相负责中枢政事。两种职任可随其官历分读。",
+      "people": [
+        "t_xianzong",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任李藩同平章事",
+        "t_peiji": "向皇帝荐李藩"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_pei",
+        "v271_jifu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_wang_inherits",
+      "year": "元和四年三月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王士真去世，副大使王承宗自为成德留后",
+      "body": "成德节度使王士真去世，其长子王承宗原任副大使，随后主持留务。河朔部分军镇以父死后由原副使代领作为旧例。",
+      "impact": "军中推立并不能直接完成朝廷授节。德、棣是否析出，随后成为双方交涉的焦点。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时议如何任成德",
+        "t_wangchengzong": "由副大使自领留务"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_wang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_leap_relief",
+      "year": "元和四年闰三月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷因旱蠲税、减刑，并禁掠卖人口",
+      "body": "李绛、白居易请减租税、停额外进奉和节省宫中用度，又指出岭南、黔中、福建有人被掠卖为奴婢。朝廷闰三月颁诏，另有释放部分宫人的安排。",
+      "impact": "减税是救济办法，禁掠卖则针对侵害人身的做法。两者在同一次德音中公布，地方执行情况另须考证。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "于闰三月颁诏",
+        "t_lijiang": "提出蠲租税并禁掠卖等",
+        "t_baijuyi": "与李绛同议救济与禁令"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_jiang",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v262_obj_luzhi"
+      ]
+    },
+    {
+      "id": "v272_cheng_yi",
+      "year": "元和四年闰三月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李巽请起用程异，赴扬子办理财赋",
+      "body": "贬居郴州的程异先前受永贞政局牵连，原不得因赦转任。盐铁使李巽以其熟悉吏务为由，请其任扬子留后，宪宗批准。",
+      "impact": "旧谪处分与因财赋事务重新任用有各自诏命，账簿审检正是史书所记的专长。",
+      "people": [
+        "t_xianzong",
+        "t_lixun"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "批准改用程异",
+        "t_lixun": "荐程异赴扬子任事"
+      },
+      "sources": [
+        "v271_t237",
+        "v269_t236"
+      ],
+      "objects": [
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v272_tubo_recovers",
+      "year": "元和四年五月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "徐复使吐蕃，平凉失陷者家属请通和",
+      "body": "平凉会盟后路泌、郑叔矩留于吐蕃。路泌之子路随多次上表。吐蕃再请和时，裴垍等也劝允，宪宗遣徐复奉使。",
+      "impact": "平凉失陷在787年，这次通使已过二十余年。家属请见、遣使及后来归柩分别见于两卷史书。",
+      "people": [
+        "t_xianzong",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣徐复使吐蕃",
+        "t_peiji": "向皇帝建议通和"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_t238"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v272_shatuo_moves",
+      "year": "元和四年六月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "范希朝赴河东，沙陀部众随迁",
+      "body": "范希朝由灵盐改镇河东，朝廷命原在灵武附近的沙陀部众随之。范挑选一部分骑兵另设军职，其余人安置定襄川。",
+      "impact": "继808年安置盐州之后，部众又经历一次迁移。纳入军务与民户居处分开安排。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命迁往河东并调整部众安置"
+      },
+      "sources": [
+        "v271_t237",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v272_debate_chengde",
+      "year": "元和四年夏秋（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷议析德棣，李绛等劝慎处成德",
+      "body": "宪宗拟让王承宗继任，同时割德、棣另成一镇。李绛等以旧辖已久、邻镇担忧本镇也被分割为由劝慎，另议先经使节劝其纳赋、请官。",
+      "impact": "两税与官员任命可以经过交涉，划分辖地则需新帅实际到州。两类条件的履行不同。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "就分置与任命询翰林",
+        "t_lijiang": "分析河北邻镇联抗的可能",
+        "t_wangchengzong": "已掌成德留务"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_t238",
+        "v272_jiang",
+        "v272_wang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_de_di",
+      "year": "元和四年九月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷另设德棣保信军，薛昌朝未能接掌保信军",
+      "body": "朝廷授王承宗成德节度使，任薛昌朝为保信军节度，领德、棣。王承宗拘薛昌朝至真定，送节的使者到时新任者已被带走。",
+      "impact": "正式诏令已经发出，德、棣的分置无法按任命落地。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任王承宗及薛昌朝分领",
+        "t_wangchengzong": "拘留拟领保信军的薛昌朝",
+        "t_lijiang": "后来就裴武交涉一事进言"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_wang",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_li_yu",
+      "year": "元和四年秋（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "神策军吏借钱不还，京兆府坚持经办",
+      "body": "神策军吏李昱借长安居民钱财多年未还。京兆尹许孟容拘其限期偿还，神策军要求移交本军，许坚持由府县经办，皇帝最终准其处理。",
+      "impact": "同属长安的军吏和民户发生债务纠纷，受理权之争与借款本身各有依据。可同德宗时军民争讼的限制对读。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "最后同意京兆府办理"
+      },
+      "sources": [
+        "v272_t238",
+        "v43t_jts14"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_battle_commands",
+      "year": "元和四年十月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "宪宗命吐突承璀讨成德，朝议后改减职名",
+      "body": "王承宗不遣薛昌朝归州，宪宗削其官爵，起用左神策中尉吐突承璀率军。白居易等反对由内臣统诸道重兵。朝廷削减部分职名，战事仍开始。",
+      "impact": "官名调整、多个军镇接到诏令及诸军实际协同，分属不同环节。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "发讨成德诏，并调整主帅职名",
+        "t_wangchengzong": "被削夺官爵",
+        "t_baijuyi": "奏论主帅权责与选任方式"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_wang",
+        "v272_stop"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_wus_succession",
+      "year": "元和四年十一月（809）",
+      "sortYear": 809,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吴少诚去世，吴少阳自领淮西",
+      "body": "吴少诚病重时，吴少阳先主持淮西军务，并排除吴少诚之子。少诚去世后，少阳自领留后。",
+      "impact": "淮西换帅发生在朝廷向成德用兵之际，唐廷次年另有承认之举。",
+      "people": [
+        "t_xianzong",
+        "t_wushaocheng"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时淮西易人",
+        "t_wushaocheng": "去世前军务已由吴少阳掌握"
+      },
+      "sources": [
+        "v272_t238"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_deng_lights",
+      "year": "元和五年正月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "多道军会于定州，上元仍许张灯",
+      "body": "成德用兵期间，多道军到定州。军吏请因外来部队而取消张灯，张茂昭仍许居民照常出入，史书记三夜如平时。",
+      "impact": "这反映驻军进入城市后对节日秩序的处理选择，不能代表所有战区同样安定。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时定州为会兵地点"
+      },
+      "sources": [
+        "v272_t238",
+        "v43t_jts14"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_fushui",
+      "year": "元和五年春（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "敷水驿冲突后元稹被贬，白居易等进谏",
+      "body": "元稹任东台御史时擅令河南尹停务，受罚召回。过敷水驿时与内侍发生冲突并受伤，后又贬江陵士曹。李绛、白居易等对处置提出异议。",
+      "impact": "御史先前的处分和驿站冲突是两件事。白居易担心只处置御史会压缩日后依法办案和进言的空间。",
+      "people": [
+        "t_xianzong",
+        "t_lijiang",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定贬元稹",
+        "t_lijiang": "陈奏元稹不应因驿事获罪",
+        "t_baijuyi": "上言请查中使与御史不同处置"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_jiang"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v272_second_stop",
+      "year": "元和五年三月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "白居易再请罢河北兵，列举粮费与病患",
+      "body": "成德用兵拖延，白居易上状，列举钱粮损耗、部伍不和、暑天病患等，主张尽早撤军。此后他仍有同类奏议。",
+      "impact": "奏议中的部分风险是对继续出兵的估计，和已发生的战斗、七月罢兵要分别看。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "收到尽早撤军的奏议",
+        "t_baijuyi": "上《请罢兵第二状》",
+        "t_wangchengzong": "朝廷仍在用兵讨伐"
+      },
+      "sources": [
+        "v272_stop",
+        "v272_t238"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_lu_detained",
+      "year": "元和五年四月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷在行营拘卢从史，昭义另置主将",
+      "body": "《通鉴》记昭义卢从史外称讨成德、实际与王承宗往来。裴垍从昭义军将得报，劝宪宗采取处置。吐突承璀在行营拘卢从史，乌重胤约束其军。",
+      "impact": "战时拿下自己一方的主将与击败成德分属两事，军中交接仍要当地将领配合。",
+      "people": [
+        "t_xianzong",
+        "t_peiji",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准拘卢从史",
+        "t_peiji": "核取军情后建议处置",
+        "t_wangchengzong": "被史书指曾与卢从史往来"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_pei",
+        "v272_wang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_coffins",
+      "year": "元和五年五月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "吐蕃归还路泌、郑叔矩灵柩",
+      "body": "吐蕃使者来朝，同时归还在787年平凉会盟中被扣留的路泌、郑叔矩的灵柩。此前路随曾多次请唐廷与吐蕃复通。",
+      "impact": "这是一项延续数年的送归事项。归柩不同于生还，史籍留存家属陈请与使者往来的两个视角。",
+      "people": [
+        "t_xianzong",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时接收灵柩",
+        "t_peiji": "此前曾请同意通和"
+      },
+      "sources": [
+        "v271_t237",
+        "v272_t238"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v272_wang_restored",
+      "year": "元和五年七月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷复王承宗成德节度，罢诸道行营",
+      "body": "王承宗遣使自辩并请纳贡赋，邻镇也多次上表请求宽免。朝廷恢复其职，又把德、棣二州归还成德，令诸道行营撤兵。",
+      "impact": "809年试图分置的州重新归成德，讨伐并未改立新帅。朝廷另有犒劳参战将士的安排。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定复官、归州和撤军",
+        "t_wangchengzong": "请自新并获复成德职",
+        "t_baijuyi": "此前曾多次请罢兵"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_wang",
+        "v272_stop"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_tutu_demoted",
+      "year": "元和五年九月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吐突承璀还京，朝议后去神策中尉职",
+      "body": "成德撤军后，吐突承璀曾恢复左神策中尉。裴垍、李绛等分别奏论用兵劳费、主将责任，宪宗随后解除其神策中尉职，降为军器使。",
+      "impact": "成德已撤军，主将受到何种处分仍经朝议。任命与追责分属战前、战后。",
+      "people": [
+        "t_xianzong",
+        "t_peiji",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定去中尉职",
+        "t_peiji": "奏论战后应有处分",
+        "t_lijiang": "上言此案关系以后怎样责将"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_pei",
+        "v272_jiang"
+      ],
+      "objects": [
+        "v272_obj_stop_campaign"
+      ]
+    },
+    {
+      "id": "v272_yiding",
+      "year": "元和五年秋冬（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "义武交接再起兵变，任迪简安抚军士",
+      "body": "张茂昭请代入朝，交易、定簿籍与钥匙给任迪简。镇内两次作乱后，军士又推任主持。史书记府库空乏，任迪简与士卒同食粗饭，朝廷随后另赐布帛。",
+      "impact": "交接既涉及军权，也影响军士日常供给。地方簿书交付与朝廷拨给发生在不同阶段。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准张茂昭入朝，后命任迪简领镇"
+      },
+      "sources": [
+        "v272_t238",
+        "v43t_jts14"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
+    },
+    {
+      "id": "v272_pei_steps_down",
+      "year": "元和五年十一月（810）",
+      "sortYear": 810,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴垍因病辞相，改任兵部尚书",
+      "body": "裴垍任相时曾议税物折纳和成德用兵。患病后数次请免，朝廷将他改任兵部尚书。",
+      "impact": "离开宰相职位与解除所有官职有别。史书后续仍可按其履历读。",
+      "people": [
+        "t_xianzong",
+        "t_peiji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "准改兵部尚书",
+        "t_peiji": "病中去相位"
+      },
+      "sources": [
+        "v272_t238",
+        "v272_pei"
+      ],
+      "objects": [
+        "v272_obj_tax_valuation"
+      ]
     }
   ],
   "objects": [
@@ -152563,6 +153619,93 @@
         "v271_t237",
         "v271_gao",
         "v271_liu"
+      ]
+    },
+    {
+      "id": "v272_obj_exam_808",
+      "title": "白居易《论制科人状》",
+      "subtitle": "诏令求直言，为什么阅卷和复核官却受处分",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_baijuyi",
+        "t_peiji",
+        "t_niusengru",
+        "t_lijifu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从应举到处理结果\n\n元和三年，牛僧孺、皇甫湜、李宗闵参与贤良方正直言极谏制举，批评时政。考策官列其为高第，朝廷先命中书从优处置，后来又因策语和复核程序引发争论。\n\n为什么提到复核\n\n《通鉴》记李吉甫以王涯与皇甫湜有亲、复策前未声明为由提出异议。王涯、裴垍等相关官员受到调职或贬迁。卷中记的是事后争议，并未传下一份可逐项核对的阅卷记录。\n\n白居易反对什么\n\n白居易认为既以直言为考试名目，处置阅卷官和候选人就会影响以后谁还肯说实话。奏状同时指出当时流言真伪须辨，希望皇帝核明经过。可与806年白居易、元稹同科对策分读。",
+      "note": "据白居易奏状、《资治通鉴》及《旧唐书》相关传记。两次制科的科目、年份和参与者各有区别。",
+      "sources": [
+        "v272_exam",
+        "v271_t237",
+        "v272_niu",
+        "v272_pei"
+      ]
+    },
+    {
+      "id": "v272_obj_tax_valuation",
+      "title": "裴垍议送使、留州与省估",
+      "subtitle": "同样交一笔税，地方用什么价格折算",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_peiji",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "把税送到哪里\n\n编年史把地方征收依用途分为上供、送使、留州。三项分别对应向朝廷输纳、交给本道使府、本州留用。同一州征收的税，去处可以不同。\n\n省估为什么影响缴纳\n\n以钱额定税而征布帛等实物时，估价越低，折足钱额就要交越多实物。举个换算例子，应纳一千文时，布每匹估五百文须交两匹，估二百五十文就须四匹。裴垍请留州、送使的税物按统一的省估折纳，限制地方改用更低估价。\n\n使府从哪个州筹给\n\n裴垍还议观察使先取治所州份额，不足才及属州。这一意见管钱物来源，与统一折价是另一层。可同陆贽论两税和李吉甫统计供军分读。",
+      "note": "据《资治通鉴》元和三年裴垍入相条。省估为官定估值，具体税物与各地价格随时地变化。",
+      "sources": [
+        "v271_t237",
+        "v272_pei",
+        "v271_jifu"
+      ]
+    },
+    {
+      "id": "v272_obj_stop_campaign",
+      "title": "白居易《请罢兵第二状》",
+      "subtitle": "为什么战事迟一天，军粮和暑疫都值得算进去",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_baijuyi",
+        "t_wangchengzong",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "战事拖长负担会落给谁\n\n白居易说数路出兵久无成效，主张省下不断投入的钱物和粮草。他又担心朝廷拖延到各镇联名求免才收场，看起来反而由邻镇左右任免。\n\n前线士卒的生活条件\n\n奏状提到天气转热，行营士卒有饥渴、疲劳和患病之忧，也担心本就不习惯远征的部队离散。这里可读出军费以外的处境，其中若干项是他对继续作战的预警。\n\n从奏议读到诏令\n\n白居易后续仍请罢兵。元和五年七月，王承宗请赎过，诸镇也有人上表劝和，朝廷恢复其职、令诸道撤兵。奏状与最后诏令之间还隔有战局和外交的变化。",
+      "note": "这篇奏状以劝罢兵为目的。编年史另列诸军的战事与撤军时点。",
+      "sources": [
+        "v272_stop",
+        "v272_t238",
+        "v272_wang"
+      ]
+    },
+    {
+      "id": "v272_obj_xuan_grain",
+      "title": "宣歙旱年谷价与米船",
+      "subtitle": "依赖外运的州县，压低粮价会发生什么",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_lutan",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "本地为什么需要米船\n\n元和三年卢坦到宣歙，史书记当地遭旱，谷价升高。宣歙土地不多，部分粮食由外地贩来，本地粮市和水路贸易相连。\n\n当时为什么没有压价\n\n有人请压低粮价，卢坦担心运输和销售的成本仍在，价低时商人便少来。《通鉴》接着叙外来贩运者聚集、居民得粮。\n\n能否从这件事推出一条通则\n\n这一例聚焦当地粮源、舟运和售粮意愿，史书说法未逐户记录能否买得起。可对照陆贽此前议灾区减价售粮：两处粮食来源、经办者、已有库存与要应付的成本各不相同。",
+      "note": "据《资治通鉴》元和三年条及卢坦本传。",
+      "sources": [
+        "v271_t237",
+        "v272_lu"
       ]
     }
   ],
@@ -180450,7 +181593,11 @@
         "v271_t237",
         "v271_gao",
         "v271_du",
-        "v269_qi"
+        "v269_qi",
+        "v272_pei",
+        "v272_lu",
+        "v272_wang",
+        "v272_t238"
       ],
       "sections": [
         {
@@ -180611,6 +181758,49 @@
             "v271_t237",
             "v43t_jts14",
             "v269_qi"
+          ]
+        },
+        {
+          "id": "t_xianzong_v272_1",
+          "title": "财赋从账上折价落到实物",
+          "text": "制科争议过后，裴垍由户部入相，提出送使、留州的税物统一按省估折纳，并调整观察使先取哪一州供用。宣歙旱后又有卢坦议米船和谷价。把税额折物和市价买粮区分开，可以看出官府既在征收，也须判断灾地究竟能从何处获得粮。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_lutan",
+            "t_lijifu"
+          ],
+          "events": [
+            "v272_three_taxes",
+            "v272_xuan_price",
+            "v272_southern_relief"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_pei",
+            "v272_lu"
+          ]
+        },
+        {
+          "id": "t_xianzong_v272_2",
+          "title": "成德从分州议到复归两州",
+          "text": "为处理王士真死后的任命，朝廷先允王承宗领成德，又想把德棣析为保信军。薛昌朝未能到镇，随后诸道征讨。次年经有关各道与当事人的请求，王重新获职，德棣仍归成德。将最初改派的命令和最后奖惩放到一处，可以看出中间几次决定的不同根据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengzong",
+            "t_lijiang",
+            "t_peiji"
+          ],
+          "events": [
+            "v272_wang_inherits",
+            "v272_de_di",
+            "v272_battle_commands",
+            "v272_wang_restored"
+          ],
+          "sources": [
+            "v272_wang",
+            "v271_t237",
+            "v272_t238"
           ]
         }
       ]
@@ -258716,6 +259906,45 @@
             "v271_policy",
             "v271_wheat"
           ]
+        },
+        {
+          "id": "t_baijuyi_v272_1",
+          "title": "从应制举的人到为制科官进言",
+          "text": "白居易806年参加过制科。808年任谏官时又因牛僧孺等制举进言，要求核明考官被处置的情形，并维护朝廷已公布的求直言之意。前一次留下他对试题的作答，后一次留下他对任官程序的奏状，所处位置与需要说明的问题各有区别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niusengru",
+            "t_peiji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_exam_806",
+            "v272_exam_808",
+            "v272_bai_exam_protest"
+          ],
+          "sources": [
+            "v272_exam",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_baijuyi_v272_2",
+          "title": "出兵以后如何再评估军费",
+          "text": "成德战事未止，白居易数次请罢兵。其中一状同时谈钱粮、暑热病患和各军行止，也担心邻镇以朝廷拖延收场争取更大的权势。七月朝廷决定撤军时另有王承宗及诸镇上表。奏议和结果可一起阅读，两者之间仍有战局变化和重新交涉。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengzong",
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_second_stop",
+            "v272_wang_restored"
+          ],
+          "sources": [
+            "v272_stop",
+            "v272_t238"
+          ]
         }
       ],
       "sources": [
@@ -258723,7 +259952,10 @@
         "v60_tang_overview",
         "v271_t237",
         "v271_policy",
-        "v271_wheat"
+        "v271_wheat",
+        "v272_exam",
+        "v272_stop",
+        "v272_t238"
       ]
     },
     {
@@ -335507,13 +336739,37 @@
             "v271_jifu",
             "v271_t237"
           ]
+        },
+        {
+          "id": "t_lijifu_v272_1",
+          "title": "入相后来到制科复核争议",
+          "text": "元和三年李吉甫对制科答卷与复核提出异议，裴垍、王涯等调职。史书保存了对答卷直斥时政的反应，也记王涯同皇甫湜有亲而未先声明的指责。李吉甫、裴垍早先有举荐合作，同年后来裴垍入相、李吉甫出领淮南，意见与官历须分别看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_niusengru",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_review_808",
+            "v272_pei_chancellor"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_pei",
+            "v272_niu",
+            "v272_exam"
+          ]
         }
       ],
       "sources": [
         "v271_jifu",
         "v269_t236",
         "v271_t237",
-        "v43t_jts14"
+        "v43t_jts14",
+        "v272_pei",
+        "v272_niu",
+        "v272_exam"
       ]
     },
     {
@@ -335637,6 +336893,645 @@
         "v271_t237",
         "v271_jifu",
         "v269_qi"
+      ]
+    },
+    {
+      "person": "t_peiji",
+      "title": "裴垍从复策争议到元和财赋与军政",
+      "dek": "曾在翰林任事，参与复核808年制科答卷，受到调职处置。同年出任宰相，建议统一送使与留州税物的官方估价，后来参与成德军政议论。",
+      "sections": [
+        {
+          "id": "t_peiji_v272_1",
+          "title": "在翰林怎样参与审核奏文",
+          "text": "裴垍早年经进士、制科入仕，又曾参与翰林和制诰事务。807年李吉甫入相，《通鉴》记他向裴垍询问可以任用的官员。这个经历呈现不同层面的官员荐举：翰林公文和人事意见可能进入宰相议事，但荐举并不等于直接任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v271_jifu_chancellor",
+            "v272_review_808"
+          ],
+          "sources": [
+            "v272_pei",
+            "v271_t237",
+            "v271_jifu"
+          ]
+        },
+        {
+          "id": "t_peiji_v272_2",
+          "title": "复核制科与重新任相",
+          "text": "808年裴垍参与复核制举策卷。李吉甫指出复核官王涯同应试的皇甫湜有亲，并质疑处置。裴垍因此去翰林职，改户部侍郎。数月后朝廷又命他入相。两次任用之间有不同政务背景，808年九月的任命亦可单独查对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niusengru",
+            "t_lijifu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_review_808",
+            "v272_pei_chancellor"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_pei",
+            "v272_exam"
+          ]
+        },
+        {
+          "id": "t_peiji_v272_3",
+          "title": "统一估价如何改变折纳",
+          "text": "裴垍入相后，请送使、留州的税物都按省估。若同样应缴一笔钱，布帛估价下调，纳税人往往得多交布帛才能折足。为观察使筹集经费，他还建议先用治所州所收，不足再及属州。折价办法与使府经费来自何地是两项相连的改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v272_three_taxes",
+            "v271_census_807"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_pei",
+            "v271_jifu"
+          ]
+        },
+        {
+          "id": "t_peiji_v272_4",
+          "title": "成德换帅为什么不同于西川",
+          "text": "王士真死后，宪宗一度欲从朝廷另选主帅。裴垍以先前已允许李师道继淄青、王武俊旧有功劳为由，指出改换王承宗会引发关于用人准则的争议。随后还议析德棣。争论关乎如何对待各镇，因此不能把它只理解为是否愿意打仗。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v272_wang_inherits",
+            "v272_debate_chengde",
+            "v272_de_di"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_t238",
+            "v272_pei",
+            "v272_wang"
+          ]
+        },
+        {
+          "id": "t_peiji_v272_5",
+          "title": "前线军情为何牵涉自己的主将",
+          "text": "成德战事中，裴垍听前来奏事的昭义军将说明卢从史的往来与迟滞。朝廷准予处置后，出面拘卢的是行营的吐突承璀。核实军情、朝廷批准与前线实施由不同的人完成。即使处置了昭义主将，也仍需另行决定怎样结束与成德的战事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v272_lu_detained",
+            "v272_wang_restored"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_pei"
+          ]
+        },
+        {
+          "id": "t_peiji_v272_6",
+          "title": "罢兵之后仍要议将领责任",
+          "text": "成德撤军后，吐突承璀一度复任神策中尉，裴垍与李绛都主张应追究用兵结果。宪宗后来削去中尉职。裴垍在相位末段患病，十一月辞政改兵部尚书。由复策、折纳和战后议责几个环节可见，其职任涉及的决定并不相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_tutu_demoted",
+            "v272_pei_steps_down"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_pei",
+            "v272_jiang"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_pei",
+        "v271_t237",
+        "v271_jifu",
+        "v272_exam",
+        "v272_t238",
+        "v272_wang",
+        "v272_jiang"
+      ]
+    },
+    {
+      "person": "t_lijiang",
+      "title": "李绛如何在翰林议民生和兵权",
+      "dek": "早年由进士、宏辞科入仕，担任过御史。元和初入翰林，曾与白居易等主张减免租税，并就成德的分州、用兵与善后向宪宗进言。",
+      "sections": [
+        {
+          "id": "t_lijiang_v272_1",
+          "title": "由县尉和御史进入翰林",
+          "text": "李绛由进士、宏辞登科，早年任校书郎和渭南尉，贞元末任监察御史，元和二年入翰林。从御史到翰林，能接触的奏事场合有所改变。他随后同裴垍议传赦，又和白居易谈减税、宫廷开支与禁掠卖，官署经历有助于辨认他参与这些议题的渠道。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_baijuyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_no_gifts",
+            "v272_leap_relief"
+          ],
+          "sources": [
+            "v272_jiang",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lijiang_v272_2",
+          "title": "传赦如何避免沿途侵扰",
+          "text": "宪宗颁赦禁止长吏入朝进奉，内廷又有人希望另外派使到各道。李绛与裴垍劝由急递传诏，省掉另派使者一路停驻与需用。诏文所禁的是进奉，发送办法影响的是谁经手、沿途要付出多少。这件事从政策内容延伸到它如何送达地方。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_lutan",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_no_gifts",
+            "v272_lan_gifts"
+          ],
+          "sources": [
+            "v272_jiang",
+            "v271_t237",
+            "v272_pei"
+          ]
+        },
+        {
+          "id": "t_lijiang_v272_3",
+          "title": "旱年如何让减负落到居民",
+          "text": "李绛、白居易见久旱，提出应减租税、节宫廷费用并绝额外进奉。他们又把被掠卖的人身处境列为须禁止的事。闰三月有诏采纳多项主张。把奏议和诏令并读，可辨哪些起于官员进言，哪些已经公布，以及哪一环仍须地方材料来证明。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_southern_relief",
+            "v272_leap_relief"
+          ],
+          "sources": [
+            "v272_jiang",
+            "v271_t237",
+            "v43t_jts14"
+          ]
+        },
+        {
+          "id": "t_lijiang_v272_4",
+          "title": "议成德时为何提起邻镇",
+          "text": "宪宗问能否把德、棣析成一镇，同时令王承宗纳两税并请官吏。李绛等认为二州旧隶成德，还要估量别镇是否会因也怕被分割而相互支援。他们建议先由使者探问。此处所陈是开战前对财力和地缘的判断，之后使节遇到的情况可以用来对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_wangchengzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_debate_chengde",
+            "v272_de_di"
+          ],
+          "sources": [
+            "v272_jiang",
+            "v271_t237",
+            "v272_t238",
+            "v272_wang"
+          ]
+        },
+        {
+          "id": "t_lijiang_v272_5",
+          "title": "如何为受到责疑的使臣申辩",
+          "text": "德棣分置未成，围绕使者裴武报告的说法引起怀疑。李绛向宪宗说，节帅的态度会因邻镇行动而变化，不能只凭事后未能履约认定使者作伪。他也在敷水驿案中反对只处罚元稹。两次进言都要求查明所在环节、再决定谁应承担责任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_wangchengzong",
+            "t_baijuyi"
+          ],
+          "events": [
+            "v272_de_di",
+            "v272_fushui"
+          ],
+          "sources": [
+            "v272_jiang",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_lijiang_v272_6",
+          "title": "将领撤军后为何还要议责",
+          "text": "宪宗一度将吐突承璀重新任为神策中尉。李绛认为如本次只凭旧亲近予以免责，以后对其他败军之将就难以行用相同准则。宪宗后来解除中尉一职。是否继续出兵、是否恢复地方节帅、如何对朝廷任命的将领问责是几步不同的处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peiji",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v272_wang_restored",
+            "v272_tutu_demoted"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_jiang"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_jiang",
+        "v271_t237",
+        "v272_pei",
+        "v43t_jts14",
+        "v272_t238",
+        "v272_wang"
+      ]
+    },
+    {
+      "person": "t_lutan",
+      "title": "卢坦怎样处理进奉与宣歙谷价",
+      "dek": "曾在义成军任判官，元和初为御史中丞。弹劾地方官违赦进奉。调到宣歙后遇旱，担心强压粮价会妨碍外地米船来售。",
+      "sections": [
+        {
+          "id": "t_lutan_v272_1",
+          "title": "早年在义成军府经手文案",
+          "text": "卢坦出身河南洛阳，早年曾为义成军判官。节帅李复病重，监军欲布本部兵进府，军中不安，卢坦劝撤，之后护丧至东都。再后来他任寿安县令。由军府、县署到御史，不同场合各有官员和民户的关系，也能看到他如何处理传令和地方事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peiji"
+          ],
+          "events": [
+            "v272_lan_gifts"
+          ],
+          "sources": [
+            "v272_lu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lutan_v272_2",
+          "title": "为什么在赦令之后仍然弹奏",
+          "text": "朝廷已在元和三年禁止地方长官入朝额外进献。卢坦检举柳晟、阎济美违令。宪宗说已免其罪，卢坦指出天下都知道赦书之令，个人的准免不能改变公众所闻。最终交所进财物于有司，可分别看免某人罪和礼物如何处置的决定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_no_gifts",
+            "v272_lan_gifts"
+          ],
+          "sources": [
+            "v272_lu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_lutan_v272_3",
+          "title": "朝班争执留下什么线索",
+          "text": "本传记卢坦担任御史中丞时曾纠正右仆射裴均的站位。白居易《论制科人状》把卢坦被调职与其他直言、审卷官并录，但其中有不同起因。检举进奉、纠正礼位和制科评卷并非同一项职责。合看能辨认御史的职掌与白居易对人事变动的关切。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_baijuyi"
+          ],
+          "events": [
+            "v272_lan_gifts",
+            "v272_bai_exam_protest"
+          ],
+          "sources": [
+            "v272_lu",
+            "v271_t237",
+            "v272_exam"
+          ]
+        },
+        {
+          "id": "t_lutan_v272_4",
+          "title": "宣歙谷价取决于船上有没有粮",
+          "text": "卢坦赴宣歙，遇旱年谷贵。有人请下令压价，他考虑本地谷少，要靠外地商人运入。如果价格不足以抵途中所费，外米很可能减少。编年史写后来商旅聚集，当地能买到粮。这个个案提供了一种关于市场到货量的解释。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_xuan_price"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_lu"
+          ]
+        },
+        {
+          "id": "t_lutan_v272_5",
+          "title": "价格、运输和救济须放在当地看",
+          "text": "陆贽此前曾请水灾地区就地减价卖出留存粮食，卢坦在宣歙着眼于吸引外来米船。不同地方是否有粮可卖、运费谁负担，会改变同一个价格手段的效果。对于本地买不起的人，史书没有逐户说明能否另得赈粮。同年朝廷和地方的处置不可一概而论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_luzhi"
+          ],
+          "events": [
+            "v272_xuan_price",
+            "v267_local_grain",
+            "v272_southern_relief"
+          ],
+          "sources": [
+            "v271_t237",
+            "v272_lu"
+          ]
+        },
+        {
+          "id": "t_lutan_v272_6",
+          "title": "进财计部门之后仍会遇到两种价格",
+          "text": "卢坦后来任盐铁转运使并判度支，地方治理转向跨道税课和钱谷。早年在宣歙议的是市场中米商愿不愿意来，同期裴垍议的是地方税物如何按官价折纳。两者都涉及价格，但一是交易所得，一是抵纳税额，既有不同标准也各有承担者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_xuan_price",
+            "v272_three_taxes"
+          ],
+          "sources": [
+            "v272_lu",
+            "v271_t237"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_lu",
+        "v271_t237",
+        "v272_exam"
+      ]
+    },
+    {
+      "person": "t_niusengru",
+      "title": "牛僧孺的直言制科与早期任官",
+      "dek": "曾任伊阙县尉。808年与皇甫湜、李宗闵应制举，直陈时政。策卷受到肯定，复核程序与答卷内容又引发朝堂争议。",
+      "sections": [
+        {
+          "id": "t_niusengru_v272_1",
+          "title": "做县尉时又赴制举",
+          "text": "贞元末到元和初，朝廷曾多次设制举，按所设科目策问治道。牛僧孺以伊阙尉参加元和三年贤良方正直言极谏科。他有地方任职经历，参加这次考试仍须按题作答。与诗人元稹和白居易在806年应试的科目、时间都可对照查明。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_exam_808",
+            "v271_exam_806"
+          ],
+          "sources": [
+            "v272_niu",
+            "v271_t237",
+            "v272_exam"
+          ]
+        },
+        {
+          "id": "t_niusengru_v272_2",
+          "title": "同科者为什么一起被写进史书",
+          "text": "牛僧孺、皇甫湜、李宗闵都以答策直陈时政见于史载。韦贯之等给出较高评第，皇帝先命中书优加处置。高第只是本次评卷结果；随后是否获官、何时赴任还有程序。共用一个改革派之类的称呼，难以解释三人具体作答和任官的差别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peiji"
+          ],
+          "events": [
+            "v272_exam_808",
+            "v272_review_808"
+          ],
+          "sources": [
+            "v272_niu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_niusengru_v272_3",
+          "title": "有异议的是复策程序还是内容",
+          "text": "李吉甫提出答策直陈时政，并说复策王涯和皇甫湜有亲，未先说明。朝廷调整考策和复策官职位。现有记录能确定官员受处分；涉及评卷有无徇私，需要辨认这是李吉甫的指责。后人的记载也常从考生未被立即选任追述这场争论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_peiji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_review_808"
+          ],
+          "sources": [
+            "v272_niu",
+            "v271_t237",
+            "v272_pei"
+          ]
+        },
+        {
+          "id": "t_niusengru_v272_4",
+          "title": "白居易的奏状关心以后还敢不敢说",
+          "text": "白居易认为朝廷主动求取直言，却因策文及覆核调离官员，会令后来的人不敢尽言。他也请皇帝核明传闻。奏议谈的是谁还愿意说实话，和此次给哪些人授官属于相联的两件事。可以与朝廷公布的科名、阅卷和后续任命一起读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_peiji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_bai_exam_protest",
+            "v272_review_808"
+          ],
+          "sources": [
+            "v272_exam",
+            "v271_t237",
+            "v272_niu"
+          ]
+        },
+        {
+          "id": "t_niusengru_v272_5",
+          "title": "候调和另入幕府仍有先后",
+          "text": "《通鉴》称牛僧孺等久不调，后来各经军府征辟。《旧唐书》亦叙他在候调与地方任事之后逐步升迁。高第、待命、在他处任职不是同一时间。一场制科发生了争执，不能由此说他的早期仕途从此停住；许多后来任命有各自的原因。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_lijifu"
+          ],
+          "events": [
+            "v272_review_808",
+            "v272_bai_exam_protest"
+          ],
+          "sources": [
+            "v272_niu",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_niusengru_v272_6",
+          "title": "808年的交锋怎样放回长时段",
+          "text": "后来的史书有时借牛僧孺与李吉甫的策试争论解释牛李关系。元和三年能较清楚查到的，是同科人、复策官、任职改动和白居易的进言。后来的官员结交与政策冲突还有几十年的变化。先按808年材料看本次政争，才便于和后来牛李争议比较。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijifu",
+            "t_baijuyi",
+            "t_peiji"
+          ],
+          "events": [
+            "v272_exam_808",
+            "v272_review_808",
+            "v272_bai_exam_protest"
+          ],
+          "sources": [
+            "v272_niu",
+            "v271_t237",
+            "v272_exam"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_niu",
+        "v271_t237",
+        "v272_exam",
+        "v272_pei"
+      ]
+    },
+    {
+      "person": "t_wangchengzong",
+      "title": "王承宗从成德留后到战后复职",
+      "dek": "王士真长子，原任副大使，父死后自为留后。805年以后朝廷推敲各镇任命方式，809年一度同意其领成德，又欲别置德棣，随后因受阻改用兵。810年罢兵后恢复其职。",
+      "sections": [
+        {
+          "id": "t_wangchengzong_v272_1",
+          "title": "先有副大使，后有留务",
+          "text": "王承宗是王士真长子，父亲在世时已任成德军副大使，另有州府和军中职任。王士真去世后，王承宗接领军务。成德等河北军镇习惯以副大使接任，朝廷同时还要发正式诏敕。两套任职程序在此相遇，留下后来多月的交涉。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangwujun",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_wang_inherits",
+            "v272_debate_chengde"
+          ],
+          "sources": [
+            "v272_wang",
+            "v271_t237"
+          ]
+        },
+        {
+          "id": "t_wangchengzong_v272_2",
+          "title": "德棣是否分出，进京使者如何回报",
+          "text": "朝廷派裴武宣谕。史书说王承宗一度请出德、棣；宪宗随后命他领成德、另设薛昌朝领德棣保信军。愿受敕和新设军镇能真正接办地方事务之间还有一段距离，邻镇也在试图影响成德如何选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_debate_chengde",
+            "v272_de_di"
+          ],
+          "sources": [
+            "v272_wang",
+            "v272_t238"
+          ]
+        },
+        {
+          "id": "t_wangchengzong_v272_3",
+          "title": "新任保信节度为什么没有到镇",
+          "text": "得知朝廷改任后，王承宗遣兵拘薛昌朝。持节的使者经过魏博时有耽搁，抵达已来不及。朝廷又命放薛昌朝归镇，王不从。保信军虽然见于官命，州务和驻军仍未交给新任者。以地点、人物和时间读这几段，可见从析地到讨伐各有缘由。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_de_di",
+            "v272_battle_commands"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_wang"
+          ]
+        },
+        {
+          "id": "t_wangchengzong_v272_4",
+          "title": "几路用兵为什么同日难进",
+          "text": "宪宗削夺王承宗官爵，命吐突承璀率军。多道部队各从本镇调来，战果各在不同地方，并有进退不齐之处。白居易等论主帅权限及各路互相观望，也提出军费与暑疫之忧。成德没有很快改立新帅，朝廷只好在继续用兵和停兵之间重新选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_battle_commands",
+            "v272_second_stop"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_wang",
+            "v272_stop"
+          ]
+        },
+        {
+          "id": "t_wangchengzong_v272_5",
+          "title": "卢从史案为什么发生在官军一侧",
+          "text": "史书称原领昭义的卢从史起初倡议讨成德，后来与王承宗暗通。朝廷从昭义将领处了解情况，批准行营拘卢。《通鉴》把这一案同对王的征讨并叙，显示出兵者之间也有利益差别。拿下卢从史以后，王承宗仍掌成德。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peiji"
+          ],
+          "events": [
+            "v272_lu_detained",
+            "v272_wang_restored"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_wang",
+            "v272_pei"
+          ]
+        },
+        {
+          "id": "t_wangchengzong_v272_6",
+          "title": "复节度、归德棣与罢兵",
+          "text": "810年王承宗遣人向朝廷解释并请输赋，李师道等上表为他求解。唐廷恢复王的成德节度、把德棣归回并命撤兵。这次结局取消了先前的分置；对王本人、有关州县及参战部队都分别有安排。应同以后成德再起争论分段阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_baijuyi",
+            "t_lijiang"
+          ],
+          "events": [
+            "v272_de_di",
+            "v272_wang_restored"
+          ],
+          "sources": [
+            "v272_t238",
+            "v272_wang",
+            "v272_stop"
+          ]
+        }
+      ],
+      "sources": [
+        "v272_wang",
+        "v271_t237",
+        "v272_t238",
+        "v272_stop",
+        "v272_pei"
       ]
     }
   ],
@@ -371560,6 +373455,117 @@
         "v271_jifu",
         "v269_t236"
       ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_peiji",
+      "role": "复策后调职、又入相掌政的官员",
+      "inverse": "任他为相并接受赋法建议的皇帝",
+      "note": "808年裴垍入相后议省估。",
+      "period": "元和初年",
+      "sources": [
+        "v272_pei",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lijiang",
+      "role": "就进奉、赈济和成德向其进言的翰林",
+      "inverse": "接受李绛多次建议的皇帝",
+      "note": "元和初年李绛常参与翰林奏对。",
+      "period": "元和初年",
+      "sources": [
+        "v272_jiang",
+        "v271_t237",
+        "v272_t238"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lutan",
+      "role": "纠察进奉、后任宣歙观察使的御史中丞",
+      "inverse": "命交回进奉财物的皇帝",
+      "note": "808年卢坦奏纠察进奉，后出任宣歙。",
+      "period": "元和初年",
+      "sources": [
+        "v272_lu",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_niusengru",
+      "role": "应直言极谏制举的县尉",
+      "inverse": "举行制科、收到答卷和复策议论的皇帝",
+      "note": "808年策卷获高第，后久未赴调。",
+      "period": "元和初年",
+      "sources": [
+        "v272_niu",
+        "v271_t237"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_wangchengzong",
+      "role": "获任成德、被讨又复职的地方节帅",
+      "inverse": "分别决定任节度、征讨和撤军的皇帝",
+      "note": "809年分德棣未成，810年归还并罢兵。",
+      "period": "元和初年",
+      "sources": [
+        "v272_wang",
+        "v272_t238"
+      ]
+    },
+    {
+      "from": "t_lijifu",
+      "to": "t_peiji",
+      "role": "早年曾助访人才、后来因复策受调的翰林",
+      "inverse": "提出制科复核异议的宰相",
+      "note": "807年李吉甫曾向裴垍访贤，次年才有复策异议。",
+      "period": "元和初年",
+      "sources": [
+        "v272_pei",
+        "v271_t237",
+        "v271_jifu"
+      ]
+    },
+    {
+      "from": "t_baijuyi",
+      "to": "t_niusengru",
+      "role": "策对直言、被奏状引为例子的制科应试者",
+      "inverse": "上奏论本次制举后果的谏官",
+      "note": "两人在806与808年参加的制科不同。",
+      "period": "元和初年",
+      "sources": [
+        "v272_exam",
+        "v271_t237",
+        "v272_niu"
+      ]
+    },
+    {
+      "from": "t_baijuyi",
+      "to": "t_lijiang",
+      "role": "与他共陈旱后减税、禁掠卖的学士",
+      "inverse": "同为翰林、共同议旱后德音的同僚",
+      "note": "元和四年闰三月颁诏。",
+      "period": "元和初年",
+      "sources": [
+        "v271_t237",
+        "v272_jiang"
+      ]
+    },
+    {
+      "from": "t_baijuyi",
+      "to": "t_wangchengzong",
+      "role": "其领成德引起白居易数次论战与罢兵的节帅",
+      "inverse": "提出撤军建议的翰林",
+      "note": "810年白居易反复上奏早罢兵。",
+      "period": "元和初年",
+      "sources": [
+        "v272_t238",
+        "v272_stop"
+      ]
     }
   ],
   "dynasties": [
@@ -380411,7 +382417,12 @@
         "t_lijifu",
         "t_lixun",
         "t_shunzong",
-        "t_liqi"
+        "t_liqi",
+        "t_peiji",
+        "t_lijiang",
+        "t_lutan",
+        "t_niusengru",
+        "t_wangchengzong"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -380467,7 +382478,42 @@
         "v271_liqi_quota",
         "v271_bai_joins",
         "v271_census_807",
-        "v271_gao_leaves"
+        "v271_gao_leaves",
+        "v272_no_gifts",
+        "v272_linjing",
+        "v272_anxian_dies",
+        "v272_lan_gifts",
+        "v272_exam_808",
+        "v272_review_808",
+        "v272_bai_exam_protest",
+        "v272_shatuo",
+        "v272_xuan_price",
+        "v272_wang_e_gifts",
+        "v272_pei_chancellor",
+        "v272_three_taxes",
+        "v272_yuan_prefecture",
+        "v272_yi_dies",
+        "v272_southern_relief",
+        "v272_li_fan",
+        "v272_wang_inherits",
+        "v272_leap_relief",
+        "v272_cheng_yi",
+        "v272_tubo_recovers",
+        "v272_shatuo_moves",
+        "v272_debate_chengde",
+        "v272_de_di",
+        "v272_li_yu",
+        "v272_battle_commands",
+        "v272_wus_succession",
+        "v272_deng_lights",
+        "v272_fushui",
+        "v272_second_stop",
+        "v272_lu_detained",
+        "v272_coffins",
+        "v272_wang_restored",
+        "v272_tutu_demoted",
+        "v272_yiding",
+        "v272_pei_steps_down"
       ],
       "sources": [
         "v43t_jts14",
@@ -380489,7 +382535,15 @@
         "v271_xun",
         "v271_policy",
         "v271_yuan",
-        "v271_wheat"
+        "v271_wheat",
+        "v272_t238",
+        "v272_pei",
+        "v272_jiang",
+        "v272_lu",
+        "v272_niu",
+        "v272_wang",
+        "v272_exam",
+        "v272_stop"
       ],
       "note": ""
     },

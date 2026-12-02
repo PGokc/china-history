@@ -6188,3 +6188,29 @@ if d['version'] >= 245:
   item = items['v271_obj_' + key]
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
  print('V245 PASS: staged Sichuan campaigns, the Yuanhe boundary, direct exam texts, census coverage and five long readings verified')
+
+if d['version'] >= 246:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v272_')]
+ assert len(additions) >= 35 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ stages = [records['v272_' + key] for key in ('wang_inherits','de_di','battle_commands','second_stop','wang_restored','tutu_demoted')]
+ assert [row['sortYear'] for row in stages] == [809, 809, 809, 810, 810, 810]
+ assert '保信军' in stages[1]['title'] and '德、棣二州归还成德' in stages[4]['body']
+ assert all('v272_obj_stop_campaign' in row['objects'] for row in stages)
+ assert records['v272_leap_relief']['year'] == '元和四年闰三月（809）'
+ assert records['v272_exam_808']['objects'] == ['v272_obj_exam_808','v271_obj_special_exam']
+ assert '二百五十文就须四匹' in items['v272_obj_tax_valuation']['body']
+ assert any('v272_obj_xuan_grain' in row['objects'] for row in additions if row['id'] == 'v272_xuan_price')
+ for pid in ('t_peiji','t_lijiang','t_lutan','t_niusengru','t_wangchengzong'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v272_')]
+  assert len(sections) >= 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 515, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('exam_808','tax_valuation','stop_campaign','xuan_grain'):
+  item = items['v272_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+ print('V246 PASS: examination review, tax valuation, leap-month relief, staged Chengde settlement and five readings verified')
