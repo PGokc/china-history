@@ -1,5 +1,5 @@
 {
-  "version": 255,
+  "version": 256,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -29176,7 +29176,10 @@
         "v275_you",
         "v275_chron",
         "v273_cai",
-        "v275_su"
+        "v275_su",
+        "v282_you",
+        "v282_chron",
+        "v280_wen"
       ]
     },
     {
@@ -29503,7 +29506,10 @@
         "v43t_jts16",
         "v278_shi",
         "v273_wei",
-        "v278_li"
+        "v278_li",
+        "v282_he",
+        "v282_chron",
+        "v280_wen"
       ]
     },
     {
@@ -29771,7 +29777,9 @@
         "v279_chron",
         "v280_wen",
         "v281_yin",
-        "v281_wang"
+        "v281_wang",
+        "v282_chron",
+        "v282_bo"
       ]
     },
     {
@@ -29829,7 +29837,109 @@
         "v281_yin",
         "v279_chron",
         "v280_wen",
-        "v281_tong"
+        "v281_tong",
+        "v282_chron"
+      ]
+    },
+    {
+      "id": "t_guozhao_tang",
+      "name": "郭钊",
+      "call": "郭子仪之孙，以东川节度使兼理西川，参与对南诏交涉",
+      "summary": "郭钊为郭暧和升平公主之子。太和三年南诏入蜀，朝廷命他由东川改领西川并权东川，史书记他同南诏方面往返传书。",
+      "note": "西川、东川为两个军镇。郭钊本传对正式授镇的叙述次序与本纪有别。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v282_guo",
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_nz"
+      ]
+    },
+    {
+      "id": "t_boqi_tang",
+      "name": "柏耆",
+      "call": "奉命宣慰行营，接走已请降的李同捷，后获罪",
+      "summary": "曾奉使劝谕成德。横海用兵末期，以朝廷使臣身份到诸军，进沧州带走李同捷。杀降、诸将奏劾与后续处分各有记载。",
+      "note": "纪、传对带走李同捷前与李祐商议的叙法有异。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v282_bo",
+        "v282_chron",
+        "v281_tong",
+        "v280_wen",
+        "v275_pei",
+        "v281_yin"
+      ]
+    },
+    {
+      "id": "t_hejintao",
+      "name": "何进滔",
+      "call": "魏博牙将，军变后暂领，随后获唐廷任命",
+      "summary": "曾随田弘正攻淄青。太和三年魏博军杀史宪诚，军中推何进滔暂领。他拒李听入州，随后获授魏博节度使。",
+      "note": "本纪与编年所系正式授节月份不同，专题并列。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v282_he",
+        "v282_chron",
+        "v280_wen",
+        "v282_ting"
+      ]
+    },
+    {
+      "id": "t_duyuanying",
+      "name": "杜元颖",
+      "call": "曾为宰相，出镇西川，南诏入成都外郭后被贬",
+      "summary": "曾任翰林、知制诰，穆宗朝入相，后来出镇西川。太和三年南诏军进邛州、入成都外郭，朝廷改派郭钊并将杜元颖外贬。",
+      "note": "后出的史书和南诏呈文对边境纠纷带有各自立场。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v282_du",
+        "v282_chron",
+        "v280_wen",
+        "v282_nz",
+        "v282_guo"
+      ]
+    },
+    {
+      "id": "t_lusui",
+      "name": "路随",
+      "call": "由翰林入相，劝宰相分出度支财计职务",
+      "summary": "早年任职使府和翰林。韦处厚去世后，文宗任路随为相。太和三年提出宰相不宜兼管财计细务，后来又主持史书编修。",
+      "note": "就相职职责的意见与后来监修国史分别有据。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v282_lu",
+        "v282_chron",
+        "v280_wen",
+        "v279_chron",
+        "v275_pei",
+        "v281_yin"
       ]
     }
   ],
@@ -43591,6 +43701,60 @@
       "title": "《旧唐书》卷一百六十一·乌重胤传",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷161#烏重胤",
       "note": "记乌重胤历镇与晚年受命征横海。"
+    },
+    {
+      "id": "v282_chron",
+      "title": "《资治通鉴》卷二百四十四·太和三年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷244",
+      "note": "载横海收尾、魏博易帅、殷侑治沧州及唐与南诏事。"
+    },
+    {
+      "id": "v282_you",
+      "title": "《旧唐书》卷一百六十一·李祐传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷161#李祐",
+      "note": "同一传记李祐早年归李愬及晚年领横海、卒于太和三年。"
+    },
+    {
+      "id": "v282_guo",
+      "title": "《旧唐书》卷一百二十·郭钊传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷120#曖子_釗",
+      "note": "记郭钊家世、东川任职及与南诏交涉，兼述移任西川。"
+    },
+    {
+      "id": "v282_bo",
+      "title": "《旧唐书》卷一百五十四·柏耆传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷154#柏耆",
+      "note": "载柏耆历次宣慰及横海事后被贬。"
+    },
+    {
+      "id": "v282_he",
+      "title": "《旧唐书》卷一百八十一·史宪诚、何进滔传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷181#何進滔",
+      "note": "记魏博分镇、易帅与何氏后继。"
+    },
+    {
+      "id": "v282_du",
+      "title": "《旧唐书》卷一百六十三·杜元颖传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷163#杜元穎",
+      "note": "记杜元颖入翰林、出镇西川、南诏入蜀及贬官。"
+    },
+    {
+      "id": "v282_nz",
+      "title": "《新唐书》卷二百二十二中·南诏",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷222中#南詔_續",
+      "note": "载南诏入成都外郭及退出，记有另一组战事叙述。"
+    },
+    {
+      "id": "v282_lu",
+      "title": "《旧唐书》卷一百五十九·路随传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷159#路隨",
+      "note": "记路随的翰林、修史及入相经历。"
+    },
+    {
+      "id": "v282_ting",
+      "title": "《旧唐书》卷一百三十三·李听传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷133#子_聽",
+      "note": "用于核对李听在横海、魏博及此后的调任。"
     }
   ],
   "relations": [
@@ -153650,7 +153814,8 @@
       ],
       "objects": [
         "v281_obj_henghai",
-        "v281_obj_supplies"
+        "v281_obj_supplies",
+        "v282_obj_recovery"
       ]
     },
     {
@@ -153801,7 +153966,9 @@
         "v281_wang"
       ],
       "objects": [
-        "v281_obj_supplies"
+        "v281_obj_supplies",
+        "v282_obj_henghai_end",
+        "v282_obj_recovery"
       ]
     },
     {
@@ -153827,7 +153994,8 @@
         "v280_wen"
       ],
       "objects": [
-        "v281_obj_henghai"
+        "v281_obj_henghai",
+        "v282_obj_henghai_end"
       ]
     },
     {
@@ -153879,7 +154047,8 @@
       ],
       "objects": [
         "v281_obj_henghai",
-        "v281_obj_supplies"
+        "v281_obj_supplies",
+        "v282_obj_weibo"
       ]
     },
     {
@@ -153908,6 +154077,828 @@
         "v280_obj_handoff",
         "v281_obj_officers"
       ]
+    },
+    {
+      "id": "v282_qi_retreat",
+      "year": "太和三年正月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李听等击败亓志绍，魏博叛军分散",
+      "body": "亓志绍从魏博行营倒戈后遭李听、史唐等击败，一部分投成德，另有余众向昭义投降。",
+      "impact": "亓志绍冲突发生在横海围攻尚未结束时。后来魏州另有军变。",
+      "people": [
+        "t_wenzong",
+        "t_shixiancheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "诏调行营兵援救",
+        "t_shixiancheng": "在魏博告急"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_li_jiang_goes",
+      "year": "太和三年正月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李绛由太常卿出任兴元尹及山南西道节度",
+      "body": "本纪记李绛在正月授兴元尹、山南西道节度使。年底西川需援，山南西道是诏征对象之一。",
+      "impact": "初授兴元是官职变动；实际发援和回镇另有时序。",
+      "people": [
+        "t_wenzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "授山南西道节度",
+        "t_lijiang": "受命出镇"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_dezhou_moves",
+      "year": "太和三年二月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李祐领行营兵进攻德州",
+      "body": "编年记横海节度使李祐击李同捷后进攻德州。拔城和李同捷递请降书发生在后。",
+      "impact": "受命领横海与控制各州之间有一段实际征战。",
+      "people": [
+        "t_wenzong",
+        "t_liyou_cai",
+        "t_litongjie"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时行营进攻",
+        "t_liyou_cai": "率师进攻德州",
+        "t_litongjie": "所部抵抗"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_henghai_end"
+      ]
+    },
+    {
+      "id": "v282_shi_petition",
+      "year": "太和三年二月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "史宪诚遣史唐入朝，请所管听命",
+      "body": "史宪诚闻沧景将平，在其子史唐劝说下遣其奉表。史唐后来奏改名孝章。",
+      "impact": "奉表、朝廷改授与魏州事变是数月间的不同节点。",
+      "people": [
+        "t_wenzong",
+        "t_shixiancheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到奉表",
+        "t_shixiancheng": "遣子入朝"
+      },
+      "sources": [
+        "v282_chron",
+        "v282_he"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_court_music",
+      "year": "太和三年三月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "战事未息，教坊乐人暂停每日祗候",
+      "body": "本纪记文宗命教坊每日备召乐人权停，明载当时战事未止。",
+      "impact": "是暂缓日常当值，可与即位初教坊裁冗分读。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏暂停每日备召"
+      },
+      "sources": [
+        "v280_wen"
+      ],
+      "objects": [
+        "v281_obj_court"
+      ]
+    },
+    {
+      "id": "v282_shi_xiong_exile",
+      "year": "太和三年四月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王智兴表劾石雄，朝廷免死长流白州",
+      "body": "王智兴表告石雄动摇军情。朝廷未依请求处死，改判长流。编年还记石雄先出任壁州刺史。",
+      "impact": "军中指斥和最后处分分属不同文书。",
+      "people": [
+        "t_wenzong",
+        "t_wangzhixing"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "免死、长流",
+        "t_wangzhixing": "上表劾石雄"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_tong_request",
+      "year": "太和三年四月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李祐取德州，李同捷向他请降",
+      "body": "编年记李祐夺得德州。李同捷随后致书请降，李祐把来书上奏。卢龙李载义同时对沧州用兵。",
+      "impact": "请降书可以定位交涉双方。州城交接和押解仍有后续。",
+      "people": [
+        "t_wenzong",
+        "t_liyou_cai",
+        "t_lizaiyi",
+        "t_litongjie"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到请降书奏报",
+        "t_liyou_cai": "取德州并奏来书",
+        "t_lizaiyi": "攻沧州",
+        "t_litongjie": "向李祐请降"
+      },
+      "sources": [
+        "v282_chron",
+        "v281_tong",
+        "v282_you"
+      ],
+      "objects": [
+        "v282_obj_henghai_end"
+      ]
+    },
+    {
+      "id": "v282_bo_seizes",
+      "year": "太和三年四至五月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "柏耆入沧州带走李同捷，途中杀之",
+      "body": "李同捷请降后，奉使宣慰的柏耆入沧州带走他及家属，至将陵杀李同捷。柏耆入城前后如何同李祐交涉，各书叙法不同。",
+      "impact": "编年系于四月，文宗纪系于五月。请降、押送与正式接管各有记录。",
+      "people": [
+        "t_wenzong",
+        "t_boqi_tang",
+        "t_litongjie",
+        "t_liyou_cai"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时发生受降争议",
+        "t_boqi_tang": "入城并押送李同捷",
+        "t_litongjie": "押送途中被杀",
+        "t_liyou_cai": "受请降的行营主帅"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_bo",
+        "v281_tong"
+      ],
+      "objects": [
+        "v282_obj_henghai_end"
+      ]
+    },
+    {
+      "id": "v282_family_settlement",
+      "year": "太和三年五月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "李同捷的母、妻和儿子获宥，安置湖南",
+      "body": "京师收到沧州方面送来的李同捷亲属。文宗纪记其母、妻和儿子在获宥后被安置到湖南。",
+      "impact": "家属处置有专诏，与李同捷本人在押途中被杀分别记录。",
+      "people": [
+        "t_wenzong",
+        "t_litongjie",
+        "t_liyou_cai"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏宽宥与安置",
+        "t_litongjie": "亲属获宥",
+        "t_liyou_cai": "横海军送其亲属赴朝"
+      },
+      "sources": [
+        "v280_wen",
+        "v281_tong"
+      ],
+      "objects": [
+        "v282_obj_henghai_end",
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v282_bo_demoted",
+      "year": "太和三年五月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "诸将奏劾柏耆，柏耆和判官沈亚之均贬",
+      "body": "文宗纪记柏耆贬循州司户、沈亚之贬虔州南康尉。各镇对柏耆擅入沧州、带走李同捷有异议。",
+      "impact": "初贬官职与柏耆后来被赐死分属不同处分。",
+      "people": [
+        "t_wenzong",
+        "t_boqi_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下令贬官",
+        "t_boqi_tang": "由宣慰使被贬"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_bo"
+      ],
+      "objects": [
+        "v282_obj_henghai_end"
+      ]
+    },
+    {
+      "id": "v282_you_dies",
+      "year": "太和三年五月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李祐在横海事平后去世",
+      "body": "本纪和李祐本传都记李祐太和三年五月去世，朝廷另命傅毅领横海。",
+      "impact": "李祐早年是蔡州牙将。淮西归唐与此时的横海受降是相隔十余年的两段经历。",
+      "people": [
+        "t_wenzong",
+        "t_liyou_cai"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "随后另命横海节帅",
+        "t_liyou_cai": "去世"
+      },
+      "sources": [
+        "v280_wen",
+        "v282_you",
+        "v282_chron"
+      ],
+      "objects": [
+        "v282_obj_henghai_end",
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v282_withdraw",
+      "year": "太和三年六月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "唐廷令围成德各道军归本镇",
+      "body": "横海事平后，文宗下诏令镇州四面行营各归本道休整、守境。",
+      "impact": "撤行营是军事部署改变。成德主帅官爵另有恢复诏。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下令各军回本镇"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_weibo",
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v282_weibo_divide",
+      "year": "太和三年六月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "史宪诚改授河中，诏分相、卫、澶三州",
+      "body": "朝廷命史宪诚移河中，令李听兼魏博，分三州拟由曾名史唐的史孝章统领。",
+      "impact": "分镇有诏，实际接管受随后的魏州军变影响。",
+      "people": [
+        "t_wenzong",
+        "t_shixiancheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏改授并分三州",
+        "t_shixiancheng": "改授河中但未及赴任"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_he",
+        "v282_ting"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_coin",
+      "year": "太和三年六月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷调整铅锡钱交易禁令及告发赏钱",
+      "body": "文宗纪记改定以铅锡钱交易的处分和告发给赏办法，并回顾元和时一项禁令。",
+      "impact": "条文反映朝廷如何区别交易金额。各地真实流通量仍需其他材料。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "颁行新条文"
+      },
+      "sources": [
+        "v280_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v282_bo_final",
+      "year": "太和三年六月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "柏耆在初贬后再被处置",
+      "body": "《资治通鉴》系柏耆赐死于六月。《旧唐书》本传在贬循州之后又载长流爱州，再记赐死。",
+      "impact": "各史的中间步骤详略有别。可确认贬官在前、死令在后。",
+      "people": [
+        "t_wenzong",
+        "t_boqi_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "对柏耆下死令",
+        "t_boqi_tang": "再受处置"
+      },
+      "sources": [
+        "v282_chron",
+        "v282_bo"
+      ],
+      "objects": [
+        "v282_obj_henghai_end"
+      ]
+    },
+    {
+      "id": "v282_he_interim",
+      "year": "太和三年六月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "魏州军变，何进滔被推暂领魏博",
+      "body": "文宗纪七月载使者回报，六月末军中杀史宪诚，推何进滔为留后。李听未能入城。",
+      "impact": "事变发生和消息抵京有时间差。留后又早于正式朝命。",
+      "people": [
+        "t_wenzong",
+        "t_shixiancheng",
+        "t_hejintao"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "朝廷随后收到报告",
+        "t_shixiancheng": "魏州军变中遇害",
+        "t_hejintao": "由军众推为留后"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_he"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_ting_repelled",
+      "year": "太和三年七月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "何进滔拒李听入魏州，李听战败退走",
+      "body": "编年记何进滔在李听不能入城后，又与其军交战。李听退回滑州。",
+      "impact": "朝廷前月已任李听，实际未能接掌。三州是否归入魏博也在此后解决。",
+      "people": [
+        "t_wenzong",
+        "t_hejintao"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "任命未能在魏州落实",
+        "t_hejintao": "掌握魏州并击退李听"
+      },
+      "sources": [
+        "v282_chron",
+        "v282_he",
+        "v282_ting"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_he_appointed",
+      "year": "太和三年七至八月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷正式授何进滔魏博节度，三州复归魏博",
+      "body": "何进滔在军变后主持魏博。文宗纪接记七月授职，编年系八月，并记相、卫、澶三州复归魏博。",
+      "impact": "获任年月有异文。两书均在军中推举之后才记正式授节。",
+      "people": [
+        "t_wenzong",
+        "t_hejintao"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "改授魏博节度",
+        "t_hejintao": "获唐廷正式授职"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_he"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_yin_appointed",
+      "year": "太和三年七至八月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "殷侑在横海事平后获授齐德沧等州",
+      "body": "文宗纪列在七月，编年接记八月授殷侑。两书都将任命置于横海战事收尾之后。",
+      "impact": "任命、到镇招流民和购耕牛分属不同阶段。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "任殷侑治理战后州镇",
+        "t_yinyou_tang": "由卫尉卿出镇"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v281_yin"
+      ],
+      "objects": [
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v282_rehabilitate",
+      "year": "太和三年夏秋间（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "殷侑到镇招徕流散居民，劝复耕桑",
+      "body": "编年在太和三年殷侑获任之后记他招抚百姓、劝耕桑。其后请求为归来农户置办耕牛。",
+      "impact": "史书叙述延及到任后数年。不能把流民回乡和赋入恢复都系到初到任当月。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时任官恢复战后民生",
+        "t_yinyou_tang": "到镇后组织恢复生产"
+      },
+      "sources": [
+        "v282_chron",
+        "v281_yin"
+      ],
+      "objects": [
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v282_chengde_restore",
+      "year": "太和三年七至八月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷恢复成德王庭凑官爵",
+      "body": "王庭凑经邻道表达服从，朝廷赦其将士并恢复官爵。文宗纪与编年记录见于不同月次。",
+      "impact": "此前撤军不等于官爵即时复原，可分别核对。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "赦成德将士并复官爵"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_weibo"
+      ]
+    },
+    {
+      "id": "v282_field_damage",
+      "year": "太和三年秋（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "京畿数县旱损田，宋、亳另有水害",
+      "body": "文宗纪记京畿奉先等地旱损田，又载宋、亳因水伤稼。",
+      "impact": "同季不同地区有相反灾情，各条没有合计受灾户数。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收到各地灾情"
+      },
+      "sources": [
+        "v280_wen"
+      ],
+      "objects": [
+        "v281_obj_fields"
+      ]
+    },
+    {
+      "id": "v282_cloth",
+      "year": "太和三年九月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "文宗敕限两军、诸司和内官服用华细织物",
+      "body": "本纪记两军、诸司、内官不得服用若干纱縠绫罗。另有劝驸马少用华服的记载。",
+      "impact": "限制某些人服用和禁止外地进贡在不同月次。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下令限制宫内有关人员服饰"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_silk"
+      ]
+    },
+    {
+      "id": "v282_budget",
+      "year": "太和三年秋冬间（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "路随论宰相不宜兼财计细务，裴度辞度支",
+      "body": "路随认为宰相职任重，不宜兼管金谷细务。文宗采纳其议，许裴度辞度支。",
+      "impact": "本条涉及相臣分工。度支机构仍承担财计，个人辞兼职不等于撤销机构。",
+      "people": [
+        "t_wenzong",
+        "t_lusui",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "批准辞兼度支",
+        "t_lusui": "就相职分工提出意见",
+        "t_peidu": "辞去度支兼任"
+      },
+      "sources": [
+        "v282_chron",
+        "v282_lu",
+        "v275_pei"
+      ],
+      "objects": [
+        "v281_obj_court"
+      ]
+    },
+    {
+      "id": "v282_silk_tribute",
+      "year": "太和三年十一月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "南郊礼后，诏禁四方进献若干新样织品",
+      "body": "本纪载南郊礼后敕书限制进献新样织成的异常物品，并列花丝布、缭绫等，规定相关机杼处置。",
+      "impact": "文书说明限制对象和地方责任，未给出实际产量和执行统计。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在大赦节文中定贡织限制"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_silk"
+      ]
+    },
+    {
+      "id": "v282_nanzhao_moves",
+      "year": "太和三年十一月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "南诏进兵西川，攻至邛州",
+      "body": "西川杜元颖奏报南诏进兵。编年写巂、戎一带先有战事，继而南诏进邛州。",
+      "impact": "本次地方奏报在前，朝廷调援和成都外郭失守尚在后。",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到西川奏报",
+        "t_duyuanying": "任西川节度并上报"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_nz"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_relief_armies",
+      "year": "太和三年十一至十二月（829—830）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷先后调数道兵入蜀救援",
+      "body": "文宗命东川、兴元、荆南等道救西川，又命鄂岳、襄邓、陈许等继进。",
+      "impact": "诏命说明调兵对象。各路援军是否及时到达仍要逐道核对。",
+      "people": [
+        "t_wenzong",
+        "t_lijiang",
+        "t_duyuanying"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "令诸道出师",
+        "t_lijiang": "山南西道奉诏发兵",
+        "t_duyuanying": "当时尚领西川"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_chengdu",
+      "year": "太和三年十二月（829—830）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "南诏军进入成都外郭，杜元颖守牙城",
+      "body": "编年将成都城防分作外郭与牙城，记南诏入外郭，杜元颖率众守牙城。东川方面另报南诏入梓州西郭。",
+      "impact": "本纪概称成都府陷，编年保留不同城防层次，便于辨认哪些位置失守。",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收西川告急",
+        "t_duyuanying": "仍守牙城"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_nz"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_guo_takes",
+      "year": "太和三年十二月（829—830）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郭钊改任西川并权东川，杜元颖被贬",
+      "body": "朝廷改任东川节度使郭钊接管西川并权东川事。杜元颖先贬刺史，又贬循州司马。",
+      "impact": "改授人选、成都实际防守和敌军撤离应分开核时。",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying",
+        "t_guozhao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "改派两川主理者",
+        "t_duyuanying": "失去西川职任并被贬",
+        "t_guozhao_tang": "改任西川并权东川"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_guo"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_nanzhao_leaves",
+      "year": "太和三年十二月（829—830）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "南诏撤军，蜀地人口和工匠被掳",
+      "body": "编年记南诏撤出时掳走部分居民、工匠及财物。郭钊报告退兵，并与南诏约不相侵扰。",
+      "impact": "人口数字为史书概数，缺少实到名册。朝廷后来罢还部分赴援诸军。",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying",
+        "t_guozhao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收到撤兵奏报",
+        "t_duyuanying": "已被免西川职任",
+        "t_guozhao_tang": "报告撤兵并参与交涉"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_guo",
+        "v282_nz"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v282_deyu_transfers",
+      "year": "太和三年九月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李德裕由浙西入朝后，出任义成节度",
+      "body": "八月前后朝廷征李德裕为兵部侍郎，九月再改义成节度使。编年把裴度推荐和李宗闵入相都记在这一时段。",
+      "impact": "可定位几道任命的先后。对彼此任免动机的解释应保留史书记载的性质。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "先召入朝、后任义成节度",
+        "t_lideyu": "由中朝官改任义成",
+        "t_peidu": "曾荐李德裕"
+      },
+      "sources": [
+        "v282_chron",
+        "v280_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v282_ordination",
+      "year": "太和三年十月（829）",
+      "sortYear": 829,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "沈传师请设方等戒坛，朝廷以旧敕不许",
+      "body": "江西沈传师请在皇帝生月为僧尼起方等戒坛。文宗以此前不度僧尼的敕令为由责罚俸料。",
+      "impact": "这是一次针对地方奏请的答复。不能仅据该条推定所有寺院活动停止。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "驳回奏请并罚俸"
+      },
+      "sources": [
+        "v280_wen"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -164026,6 +165017,124 @@
         "v281_wang",
         "v281_yin",
         "v280_wen"
+      ]
+    },
+    {
+      "id": "v282_obj_henghai_end",
+      "title": "横海请降、接管与柏耆获罪",
+      "subtitle": "一封请降书送到之后，谁有权接管州城和俘将",
+      "people": [
+        "t_wenzong",
+        "t_litongjie",
+        "t_liyou_cai",
+        "t_boqi_tang",
+        "t_lizaiyi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "各路军先取得什么\n\n太和三年李载义进攻沧州一带，李祐破德州。李同捷向李祐请降，李祐上奏。决定是否受降、谁先接管沧州和如何押送，是相接的几道程序。\n\n史书怎样写柏耆入城\n\n《资治通鉴》写李祐先派万洪接管，柏耆随后入城带走李同捷；《旧唐书》柏耆传则写柏耆与李祐商议后进城。柏耆押行途中杀李同捷。编年系于四月，文宗纪记于五月。\n\n平定之后仍有什么争议\n\n诸将奏论柏耆擅行，柏耆及判官沈亚之获贬，柏耆后来被赐死。李同捷母、妻和儿子获宥，安置湖南。地方安置另见后续诏令，不能从战争收尾推断所有家属同罚。",
+      "note": "以编年、文宗纪和柏耆、李同捷两传并读。",
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_bo",
+        "v281_tong",
+        "v282_you"
+      ]
+    },
+    {
+      "id": "v282_obj_weibo",
+      "title": "魏博分三州与何进滔受节",
+      "subtitle": "三州一度拟另成一镇，唐廷的安排为何改变",
+      "people": [
+        "t_wenzong",
+        "t_shixiancheng",
+        "t_hejintao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "六月最初怎样安排\n\n唐廷令史宪诚移往河中，由李听兼魏博节度，又划相、卫、澶三州让史孝章统领。史孝章是史宪诚之子，曾名唐。中央同时尝试换帅和调整三州归属。\n\n魏州发生了什么\n\n军变中史宪诚被杀，魏博军推何进滔暂领，李听未能入城，后来战败退走。军中推举当时只说明谁控制魏州，中央的诏命尚未改变。\n\n何进滔何时获命\n\n文宗纪将朝廷授任接记于七月，编年系八月，并记三州复归魏博。两书都把军变置于正式授命前。接管魏州和划回三州属于不同处置，须分别查证。",
+      "note": "据《旧唐书》文宗纪与列传，对读《资治通鉴》太和三年。",
+      "sources": [
+        "v280_wen",
+        "v282_chron",
+        "v282_he",
+        "v282_ting"
+      ]
+    },
+    {
+      "id": "v282_obj_recovery",
+      "title": "殷侑与沧州战后复耕",
+      "subtitle": "流民如何重新耕作，驻军的钱粮何时能由当地承担",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang",
+        "t_litongjie"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先看战后情形\n\n横海战事停歇，沧州一带城野萧条。文宗命殷侑出镇，编年记他招徕流散者、劝种桑谷。户口数字是史书概述，未见完整的逐县战前战后户籍。\n\n耕牛和绫绢各是什么\n\n殷侑本传记回乡农户缺力，他请借牛三万，朝廷随后拨绫绢让度支买牛。一个数字是请求，一个数字是拨付物资；实际买牛及分给各地的数量仍须另查。\n\n钱粮怎样接续\n\n战后最初军粮取给度支，史书称殷侑到任后地方赋入渐能供军，后来才请罢中央给赐。本纪已在太和三年记其任命，本传在太和四年记其加官和任事。",
+      "note": "据《旧唐书》文宗纪、殷侑传与《资治通鉴》。",
+      "sources": [
+        "v282_chron",
+        "v281_yin",
+        "v280_wen"
+      ]
+    },
+    {
+      "id": "v282_obj_chengdu",
+      "title": "南诏军入成都外郭与东川交涉",
+      "subtitle": "祸及邛州、成都与梓州，进城、退兵和人员被掳各有记载",
+      "people": [
+        "t_duyuanying",
+        "t_guozhao_tang",
+        "t_wenzong",
+        "t_lijiang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么先看边州\n\n太和三年，《资治通鉴》先记南诏军进巂、戎及邛州，再记进入成都外郭。杜元颖仍守内侧的牙城。某些本纪只称陷成都府，结合编年可见外郭与牙城的分别。\n\n唐方援兵和东川交涉\n\n朝廷使郭钊兼权东西川事务，先后发数道兵援。《资治通鉴》记郭钊致书交涉，《旧唐书》杜元颖传强调郭钊御兵使敌退。两种叙述各有侧重，离境不是单一诏令当日发生。\n\n普通人受到了什么影响\n\n唐方史书均记人口、工匠与财物被掳，也留下大渡水边家园离别的叙述。具体人数是史书所传，缺少可相互校核的名册。南诏将领上表以唐边军扰境解释其行动，应读作当事方说法。",
+      "note": "据《资治通鉴》、文宗纪、杜元颖传及《新唐书》南诏条。",
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du",
+        "v282_guo",
+        "v282_nz"
+      ]
+    },
+    {
+      "id": "v282_obj_silk",
+      "title": "太和三年贡织限制与衣服敕令",
+      "subtitle": "宫中服料和地方进献，限制对象有什么不同",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying",
+        "t_lusui"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "九月限制的是谁穿什么\n\n文宗纪载两军、诸司及内官不得穿若干轻细华丽织物，编年另记文宗当面劝驸马改服。命令对象有范围。\n\n十一月改变的是谁进献什么\n\n南郊礼后大赦的节文限制四方制作和进献新样织品，列及花丝布、缭绫，还规定处理特定机杼。敕文涉及贡纳与制作两个环节，可与此前节礼折纳并读。\n\n从诏令还能看出什么\n\n珍异贡物的制作与征调会牵连地方工役，杜元颖传也以西川进奉记军民受累。禁令有明文，是否各地照办及民间纺织是否转产，还须别据地方记录。",
+      "note": "据《旧唐书》文宗纪、杜元颖传及《资治通鉴》。",
+      "sources": [
+        "v282_chron",
+        "v280_wen",
+        "v282_du"
       ]
     }
   ],
@@ -350172,13 +351281,37 @@
             "v275_chron",
             "v275_su"
           ]
+        },
+        {
+          "id": "t_liyou_cai_v282_1",
+          "title": "蔡州归唐之后为何又出现在横海",
+          "text": "蔡州旧将李祐早年助李愬入蔡州，后来历任禁军和地方节帅。太和初年受任横海并进攻德州，李同捷向他致书请降。李祐传将蔡州归唐与横海军事先后并载，可以核实是同一人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_litongjie",
+            "t_lisu"
+          ],
+          "events": [
+            "v282_dezhou_moves",
+            "v282_tong_request",
+            "v282_you_dies"
+          ],
+          "sources": [
+            "v282_you",
+            "v282_chron",
+            "v280_wen"
+          ]
         }
       ],
       "sources": [
         "v275_you",
         "v275_chron",
         "v273_cai",
-        "v275_su"
+        "v275_su",
+        "v282_you",
+        "v282_chron",
+        "v280_wen"
       ]
     },
     {
@@ -352410,6 +353543,27 @@
             "v43t_jts16",
             "v278_li"
           ]
+        },
+        {
+          "id": "t_shixiancheng_v282_1",
+          "title": "改授河中以后为何没有离开魏博",
+          "text": "史宪诚先遣子史唐入朝。唐廷六月决定改授河中，原领三州拟别立一镇。魏博军后来杀史宪诚，推何进滔暂领。文宗纪在七月记使者回报六月末事变，何进滔正式获授又是另一步。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_hejintao"
+          ],
+          "events": [
+            "v282_shi_petition",
+            "v282_weibo_divide",
+            "v282_he_interim",
+            "v282_he_appointed"
+          ],
+          "sources": [
+            "v282_he",
+            "v282_chron",
+            "v280_wen"
+          ]
         }
       ],
       "sources": [
@@ -352417,7 +353571,10 @@
         "v277_b",
         "v273_wei",
         "v43t_jts16",
-        "v278_li"
+        "v278_li",
+        "v282_he",
+        "v282_chron",
+        "v280_wen"
       ]
     },
     {
@@ -354159,6 +355316,28 @@
             "v279_chron",
             "v280_wen"
           ]
+        },
+        {
+          "id": "t_litongjie_v282_1",
+          "title": "向谁请降，最后谁实际进了沧州",
+          "text": "李同捷给李祐写请降书。编年与柏耆本传对谁先入城、是否经协商叙法有异，均记柏耆带走李同捷。各书所载遇害月次不一，后来有关母妻和子弟的诏令应分别读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyou_cai",
+            "t_boqi_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_tong_request",
+            "v282_bo_seizes",
+            "v282_family_settlement"
+          ],
+          "sources": [
+            "v281_tong",
+            "v282_chron",
+            "v280_wen",
+            "v282_bo"
+          ]
         }
       ],
       "sources": [
@@ -354166,7 +355345,9 @@
         "v279_chron",
         "v280_wen",
         "v281_yin",
-        "v281_wang"
+        "v281_wang",
+        "v282_chron",
+        "v282_bo"
       ]
     },
     {
@@ -354553,13 +355734,693 @@
             "v281_yin",
             "v281_tong"
           ]
+        },
+        {
+          "id": "t_yinyou_tang_v282_1",
+          "title": "从出任到田亩复业",
+          "text": "太和三年本纪与编年分别记录殷侑出镇。编年接叙战后城野人烟少、招流民后逐步恢复，本传再写购置耕牛与本地租赋。几段叙述所覆盖的时间不一，朝廷任命当月并不能包含此后数年的复业。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_litongjie"
+          ],
+          "events": [
+            "v282_yin_appointed",
+            "v282_rehabilitate"
+          ],
+          "sources": [
+            "v282_chron",
+            "v281_yin",
+            "v280_wen"
+          ]
         }
       ],
       "sources": [
         "v281_yin",
         "v279_chron",
         "v280_wen",
-        "v281_tong"
+        "v281_tong",
+        "v282_chron"
+      ]
+    },
+    {
+      "person": "t_guozhao_tang",
+      "title": "郭钊如何同时面对成都、梓州与南诏",
+      "dek": "郭钊为郭暧和升平公主之子。太和三年南诏入蜀，朝廷命他由东川改领西川并权东川，史书记他同南诏方面往返传书。",
+      "sections": [
+        {
+          "id": "t_guozhao_tang_v282_1",
+          "title": "郭钊属于郭家哪一支",
+          "text": "郭钊是郭子仪的孙子，父郭暧、母升平公主。懿安郭氏同出郭暧一家，后来随儿孙即位依次获尊号。郭钊本传也记其早期任事与穆宗朝外镇经历。家世能帮助读者辨人物，郭钊晚年在东川和西川如何用兵与交涉仍要按官书中的任职逐事查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guo_yian",
+            "t_guoziyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v280_three_palaces",
+            "v282_guo_takes"
+          ],
+          "sources": [
+            "v282_guo",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_guozhao_tang_v282_2",
+          "title": "为何会从东川改领西川",
+          "text": "唐在蜀地分别设东西川节度。太和三年冬成都告急，郭钊当时已任东川节度使。朝廷改变西川人选，命他由东川改领西川并暂权原东川事。诏命说明他兼理两镇怎样开始；本传强调其应对南诏获嘉奖，对正式任职将事情按另外次序叙述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyuanying",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_relief_armies",
+            "v282_guo_takes"
+          ],
+          "sources": [
+            "v282_guo",
+            "v282_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_guozhao_tang_v282_3",
+          "title": "梓州和成都各发生了什么",
+          "text": "文宗纪把西川上报成都和东川上报梓州分列。编年记南诏曾进成都外郭，又进梓州西郭，郭钊是东川相关交涉者之一。两座城有相近的城郭称呼，放入两川分治的背景才不易混淆。朝廷向数道发援兵和地方各自抵挡的情况也不相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyuanying",
+            "t_wenzong",
+            "t_lijiang"
+          ],
+          "events": [
+            "v282_relief_armies",
+            "v282_chengdu"
+          ],
+          "sources": [
+            "v282_guo",
+            "v282_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_guozhao_tang_v282_4",
+          "title": "唐方史书怎样写双方退兵",
+          "text": "编年记郭钊致书，南诏将领回书称此次进兵是在报复此前扰边，双方达成不再相侵的安排。杜元颖传同时突出郭钊在梓州御守使敌退。通信、退兵和撤援各有记载，需要保留军事实录与人事传记叙述的角度。对边境责任也应注明是何方声称。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duyuanying",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_guo_takes",
+            "v282_nanzhao_leaves"
+          ],
+          "sources": [
+            "v282_guo",
+            "v282_du",
+            "v282_chron",
+            "v282_nz"
+          ]
+        },
+        {
+          "id": "t_guozhao_tang_v282_5",
+          "title": "约定不相侵以后还有什么",
+          "text": "南诏军退出，唐廷命出援诸兵回归，并派人赐国信。已有被掳的居民和工匠并未因此有完整归还记录，西川日后仍要处理防务。次年郭钊因疾求代，李德裕接任西川，这在编年有明确的任免。交涉的结果和长期恢复须接着读下一年。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lideyu",
+            "t_wenzong",
+            "t_duyuanying"
+          ],
+          "events": [
+            "v282_nanzhao_leaves",
+            "v282_deyu_transfers"
+          ],
+          "sources": [
+            "v282_guo",
+            "v282_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_guozhao_tang_v282_6",
+          "title": "与李绛的援蜀经历怎样相接",
+          "text": "朝廷援蜀诏涉及兴元的李绛，同时命郭钊兼理两川。后续史书明载部分兴元援兵尚未到达，南诏已经退去，募来军士又涉及遣散。把发诏、兵至和战后解散分开看，可以辨识郭钊传的两川处置与兴元后来的问题如何关联。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_li_jiang_goes",
+            "v282_relief_armies",
+            "v282_nanzhao_leaves"
+          ],
+          "sources": [
+            "v282_guo",
+            "v282_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v282_guo",
+        "v280_wen",
+        "v282_chron",
+        "v282_du",
+        "v282_nz"
+      ]
+    },
+    {
+      "person": "t_boqi_tang",
+      "title": "柏耆为何从宣慰使变成被贬的官员",
+      "dek": "曾奉使劝谕成德。横海用兵末期，以朝廷使臣身份到诸军，进沧州带走李同捷。杀降、诸将奏劾与后续处分各有记载。",
+      "sections": [
+        {
+          "id": "t_boqi_tang_v282_1",
+          "title": "早年为何会奉命到成德",
+          "text": "柏耆是将军柏良器之子。元和后期唐廷还在处理成德问题，柏耆到行营向裴度陈说愿奉朝命劝谕王承宗，得授拾遗后出使。本传将成德送子入朝、献两郡与他的交涉相联。早年奉命劝谕和后来到横海行营，都是使事，现场权力却各有界限。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_wangchengzong"
+          ],
+          "events": [
+            "v282_tong_request",
+            "v282_bo_seizes"
+          ],
+          "sources": [
+            "v282_bo",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_boqi_tang_v282_2",
+          "title": "宣慰使到行营做什么",
+          "text": "太和初柏耆任谏议大夫，横海围攻经年，他再以使者身份到诸军宣慰。李祐当时任横海节度，李同捷给他的请降书由他奏报。朝廷使者、受降将领与请降一方职责并不相同，对谁先接收沧州，史书也有先后不同的记述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyou_cai",
+            "t_litongjie",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_dezhou_moves",
+            "v282_tong_request"
+          ],
+          "sources": [
+            "v282_bo",
+            "v282_chron",
+            "v281_tong"
+          ]
+        },
+        {
+          "id": "t_boqi_tang_v282_3",
+          "title": "柏耆是怎样进沧州的",
+          "text": "编年记李祐先遣将领万洪去接守，柏耆后来入城并带走李同捷及家属。《旧唐书》柏耆传的叙事把李祐和柏耆协商放在前面，记事重点与编年不同。共同可以确认的是柏耆入城带走李同捷，以及后来受诸将上表论告。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyou_cai",
+            "t_litongjie",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_tong_request",
+            "v282_bo_seizes",
+            "v282_bo_demoted"
+          ],
+          "sources": [
+            "v282_bo",
+            "v282_chron",
+            "v281_tong"
+          ]
+        },
+        {
+          "id": "t_boqi_tang_v282_4",
+          "title": "将陵的处置有哪些不同记录",
+          "text": "李同捷被带走后至将陵一带被杀。《资治通鉴》系于四月，文宗纪系于五月。史书还有担心成德来夺人的说法，属于事发时所闻，不能代替独立查实的命令。李同捷家属到京后获宥安置湖南，相关文书与其本人所受处置应分别阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_litongjie",
+            "t_liyou_cai",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_bo_seizes",
+            "v282_family_settlement"
+          ],
+          "sources": [
+            "v282_chron",
+            "v280_wen",
+            "v282_bo",
+            "v281_tong"
+          ]
+        },
+        {
+          "id": "t_boqi_tang_v282_5",
+          "title": "诸将的责难如何变为处分",
+          "text": "柏耆被诸军奏劾，文宗先贬他为循州司户，同来的判官沈亚之也被贬。柏耆本传还载再流爱州的中间处分，编年重点记录最后赐死。使者奉命宣慰并不自然拥有接管和处置俘将的权力，此案最值得分清朝命原本授何职以及之后争议所指。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyou_cai"
+          ],
+          "events": [
+            "v282_bo_demoted",
+            "v282_bo_final"
+          ],
+          "sources": [
+            "v282_bo",
+            "v282_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_boqi_tang_v282_6",
+          "title": "战事结束后谁继续治理",
+          "text": "柏耆押走李同捷后并未出掌横海。李祐短期入沧州后去世，朝廷又选新的横海主帅，另用殷侑治理战后沧州及邻近州。受降、官军进城和安置流散百姓需要的职掌各异。换看殷侑的奏请，可接着理解危城平定后如何重新生产。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyou_cai",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v282_you_dies",
+            "v282_yin_appointed",
+            "v282_rehabilitate"
+          ],
+          "sources": [
+            "v282_chron",
+            "v280_wen",
+            "v281_yin"
+          ]
+        }
+      ],
+      "sources": [
+        "v282_bo",
+        "v275_pei",
+        "v282_chron",
+        "v281_tong",
+        "v280_wen",
+        "v281_yin"
+      ]
+    },
+    {
+      "person": "t_hejintao",
+      "title": "何进滔如何从军中所推走到朝廷授节",
+      "dek": "曾随田弘正攻淄青。太和三年魏博军杀史宪诚，军中推何进滔暂领。他拒李听入州，随后获授魏博节度使。",
+      "sections": [
+        {
+          "id": "t_hejintao_v282_1",
+          "title": "何进滔怎样进入魏博军府",
+          "text": "何进滔出自灵武一带军人家庭，后来寄居于魏州，从田弘正部下任事。本传记他任衙内都知兵马使，曾随军讨李师道。这份履历与太和三年军众推举相关，彼时军中选择的是已在魏博军府带兵多年的将领。其早年军功与后来获唐廷旌节各有记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_shixiancheng",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_he_interim",
+            "v282_he_appointed"
+          ],
+          "sources": [
+            "v282_he",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_hejintao_v282_2",
+          "title": "朝廷最初准备把魏博交给谁",
+          "text": "太和三年横海将平时，史宪诚先遣史唐奉表。六月朝廷拟让史宪诚移河中，魏博改由李听兼领，三州另归史宪诚之子史孝章。史唐与史孝章是一人，前后称名在编年可以对证。这里是按诏确定的州镇分合，随后魏州局面发生变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shixiancheng",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_shi_petition",
+            "v282_weibo_divide"
+          ],
+          "sources": [
+            "v282_he",
+            "v282_chron",
+            "v280_wen",
+            "v282_ting"
+          ]
+        },
+        {
+          "id": "t_hejintao_v282_3",
+          "title": "六月军变和七月奏报如何区分",
+          "text": "文宗纪写使者七月回朝，报告六月二十六日魏博军杀史宪诚。何进滔由军中推为留后。史书从使者回京入笔，很容易把七月误读为事件本身的日期。此时李听虽有朝命，在魏州城外不能入。何进滔先取得军府支持，随后才有朝廷任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shixiancheng",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_weibo_divide",
+            "v282_he_interim"
+          ],
+          "sources": [
+            "v282_he",
+            "v282_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_hejintao_v282_4",
+          "title": "李听为什么并未接手魏州",
+          "text": "何进滔控制魏州后拒李听入城，编年又记翌月交兵，李听败走并退回滑州。朝命本拟让李听兼领魏博，直到失败后，他的任命已无法落实。魏州城内的留后与朝廷所拟的节度当时并存，局势到新任命发出后才在名义上发生改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_shixiancheng"
+          ],
+          "events": [
+            "v282_he_interim",
+            "v282_ting_repelled",
+            "v282_he_appointed"
+          ],
+          "sources": [
+            "v282_chron",
+            "v280_wen",
+            "v282_he",
+            "v282_ting"
+          ]
+        },
+        {
+          "id": "t_hejintao_v282_5",
+          "title": "正式受节月份为何要两列",
+          "text": "本纪把何进滔获任接记于七月，编年系于八月。编年还写相、卫、澶三州复归魏博，回应此前分州之诏。两书记日不同，但都支持先有军中暂领，再有朝廷承认。从分镇、拒帅到复合三州，可见太和三年政策因新的地方局面改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_shixiancheng"
+          ],
+          "events": [
+            "v282_weibo_divide",
+            "v282_ting_repelled",
+            "v282_he_appointed"
+          ],
+          "sources": [
+            "v282_chron",
+            "v280_wen",
+            "v282_he"
+          ]
+        },
+        {
+          "id": "t_hejintao_v282_6",
+          "title": "何氏后来如何继续掌魏博",
+          "text": "何进滔在魏博任职十余年，本传记卒后其子何弘敬继领。朝廷当时先遣人劝其回京等候安排，随后仍授节制，这段情形属于后续继承。何进滔本人在军变中获推和其子在父死后接任是两种场景，均须把军府内的安排与朝廷命令分开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shixiancheng",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_he_interim",
+            "v282_he_appointed"
+          ],
+          "sources": [
+            "v282_he"
+          ]
+        }
+      ],
+      "sources": [
+        "v282_he",
+        "v282_chron",
+        "v280_wen",
+        "v282_ting"
+      ]
+    },
+    {
+      "person": "t_duyuanying",
+      "title": "杜元颖怎样从中枢文臣走到西川失守",
+      "dek": "曾任翰林、知制诰，穆宗朝入相，后来出镇西川。太和三年南诏军进邛州、入成都外郭，朝廷改派郭钊并将杜元颖外贬。",
+      "sections": [
+        {
+          "id": "t_duyuanying_v282_1",
+          "title": "先前在朝中以什么受用",
+          "text": "杜元颖出自杜氏，贞元末登进士，先任使府属官，宪宗时入翰林及任知制诰。史传将他参与起草朝廷文书和淮西战后受赏相联。穆宗朝任户部侍郎并入相，文书职掌和宰辅任命是不同履历。后来出镇西川，面对的事务则变成军民供给与边地治理。",
+          "kind": "史实与解读",
+          "people": [
+            "t_jingzong",
+            "t_wenzong",
+            "t_guozhao_tang"
+          ],
+          "events": [
+            "v282_guo_takes",
+            "v282_nanzhao_moves"
+          ],
+          "sources": [
+            "v282_du",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_duyuanying_v282_2",
+          "title": "西川的进奉怎样牵连当地",
+          "text": "《旧唐书》杜元颖传记西川向敬宗朝进献蜀地珍异，同时描述地方工役与征敛带来的不满。太和三年又有贡织限制。前者是人物本传中的政绩批评，后者是文宗一次明确的敕令，两种材料可看出贡物的生产成本，但缺少可核算每户所付份额的簿册。",
+          "kind": "史实与解读",
+          "people": [
+            "t_jingzong",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_cloth",
+            "v282_silk_tribute",
+            "v282_nanzhao_moves"
+          ],
+          "sources": [
+            "v282_du",
+            "v280_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_duyuanying_v282_3",
+          "title": "关于开战原因，史书写的是谁的说法",
+          "text": "编年批评杜元颖削减戍卒衣粮、没有重视边州报告，杜元颖传保存南诏将领上表，称唐边军曾扰其境。南诏来文也是当事方解释，唐史对杜元颖的归责则带事后评断。可以确认太和三年成都受到进攻，争端的全部起因不可仅从单方表文定案。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guozhao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_nanzhao_moves",
+            "v282_chengdu"
+          ],
+          "sources": [
+            "v282_chron",
+            "v282_du",
+            "v282_nz"
+          ]
+        },
+        {
+          "id": "t_duyuanying_v282_4",
+          "title": "外郭和牙城的分别如何核对",
+          "text": "文宗纪记西川奏成都府陷，编年写南诏军进成都外郭、杜元颖等守牙城。把两个称谓分开读，可以知道城的外围区域失守，而掌节度府的一处内侧据点仍守。梓州西郭是东川另报的一处，不能同成都西郭合并成一个地名或同一天的奏报。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guozhao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_nanzhao_moves",
+            "v282_chengdu"
+          ],
+          "sources": [
+            "v282_chron",
+            "v280_wen",
+            "v282_du",
+            "v282_nz"
+          ]
+        },
+        {
+          "id": "t_duyuanying_v282_5",
+          "title": "转授郭钊以后杜元颖去了哪里",
+          "text": "朝廷命东川郭钊改领西川并权东川，杜元颖先被贬为刺史，后又贬循州司马。其属官中也有人获贬，处分见本传。郭钊的任命与其到成都并正式处理后续交涉并非同日。杜元颖长期在西川任职后的归责，有多份文书及史书叙述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guozhao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_guo_takes",
+            "v282_nanzhao_leaves"
+          ],
+          "sources": [
+            "v282_du",
+            "v282_guo",
+            "v280_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_duyuanying_v282_6",
+          "title": "城中居民留下了怎样的记录",
+          "text": "史书记唐军守牙城、双方通信之外，还有成都外郭的市肆、城中居民与工匠遭掳，以及撤退到大渡水一带的记载。人数的概数不能像现代名册一样相加。民众遭到离散是这场军事冲突的重要结果，阅读时可以把居民经历从各方主帅任免的记事中找出来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guozhao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_chengdu",
+            "v282_nanzhao_leaves"
+          ],
+          "sources": [
+            "v282_du",
+            "v282_chron",
+            "v282_nz"
+          ]
+        }
+      ],
+      "sources": [
+        "v282_du",
+        "v280_wen",
+        "v282_chron",
+        "v282_nz",
+        "v282_guo"
+      ]
+    },
+    {
+      "person": "t_lusui",
+      "title": "路随怎样议宰相职责，又怎样参与修史",
+      "dek": "早年任职使府和翰林。韦处厚去世后，文宗任路随为相。太和三年提出宰相不宜兼管财计细务，后来又主持史书编修。",
+      "sections": [
+        {
+          "id": "t_lusui_v282_1",
+          "title": "从家事与使府进入朝廷",
+          "text": "路随字南式。其父路泌在平凉会盟后陷于吐蕃，路随长成后曾请朝廷处理两方交聘及失陷人员归还。路随先由使府任事，随后转为中央官员，担任翰林起草文书。早年的对外请奏和后来的枢要职掌各有时间，不宜由其入相倒推他早年已有决策权。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v281_wei_dies",
+            "v282_budget"
+          ],
+          "sources": [
+            "v282_lu",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_lusui_v282_2",
+          "title": "草遗制时与执政时的地位有何分别",
+          "text": "敬宗遇害后，编年记有人令翰林路随起草交由绛王暂理的遗制。文宗正式受册后，另有当朝任官。又过两年韦处厚去世，路随才获任同平章事。文书起草者奉所传命令执笔，并不等于一项安排由执笔者自己决定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_jingzong",
+            "t_weichuhou"
+          ],
+          "events": [
+            "v280_jing_dies",
+            "v280_wen_ascends",
+            "v281_wei_dies"
+          ],
+          "sources": [
+            "v282_lu",
+            "v279_chron",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_lusui_v282_3",
+          "title": "他为什么请宰相放下财计细务",
+          "text": "太和三年路随向文宗表示，宰相职掌关乎大政，金谷出纳细务宜有自己的经办官。他列以往兼领者的事例，属于用来论证的规劝。文宗接受，裴度辞去所兼度支。财计如何运作没有因此中止，度支仍按其他诏令供军和拨付物资。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peidu",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v282_budget",
+            "v282_yin_appointed"
+          ],
+          "sources": [
+            "v282_chron",
+            "v282_lu",
+            "v275_pei",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_lusui_v282_4",
+          "title": "横海的支出能怎样帮助读懂这道意见",
+          "text": "战时东南调粮、报功给赏都牵涉财计，在横海停战后，沧州战区一开始仍仰度支。后来殷侑令地方慢慢恢复赋入，才奏请减少中央支援。路随针对的是宰相本人要不要兼度支，与州镇怎样上报费用各有职掌，不宜把几项不同政务看成同一改革。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peidu",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v282_budget",
+            "v282_withdraw",
+            "v282_rehabilitate"
+          ],
+          "sources": [
+            "v282_lu",
+            "v282_chron",
+            "v281_yin"
+          ]
+        },
+        {
+          "id": "t_lusui_v282_5",
+          "title": "路随后来以什么身份修史",
+          "text": "文宗时路随兼涉监修国史，旧传记有关《顺宗实录》的争论。他的奏议提到韩愈原文、史官亲属关系及谁应据材料改订的问题。诏命只令史官详正特定禁中记事，其他不要更修。读此争论可以看到监修、受命撰修和最后奉诏调整各是不同职事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_hanyu",
+            "t_peidu"
+          ],
+          "events": [
+            "v281_wei_dies",
+            "v282_budget"
+          ],
+          "sources": [
+            "v282_lu",
+            "v280_wen"
+          ]
+        },
+        {
+          "id": "t_lusui_v282_6",
+          "title": "修成实录与今人读到的引文",
+          "text": "《旧唐书》又记路随表上史官所修《宪宗实录》和《穆宗实录》。实录是依皇帝朝次编修的史书，奏上记事可确认著作曾成，传世史籍另有节引。考察路随如何修史宜分清本传所录奏议、官修实录与后人根据材料编出的本纪或编年。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_jingzong",
+            "t_hanyu"
+          ],
+          "events": [
+            "v281_wei_dies",
+            "v282_budget"
+          ],
+          "sources": [
+            "v282_lu",
+            "v280_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v282_lu",
+        "v280_wen",
+        "v279_chron",
+        "v282_chron",
+        "v275_pei",
+        "v281_yin"
       ]
     }
   ],
@@ -391856,6 +393717,105 @@
         "v279_chron",
         "v280_wen"
       ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_boqi_tang",
+      "role": "领宣慰使之命、后来被处分的使臣",
+      "inverse": "下宣慰命并作处分的皇帝",
+      "note": "柏耆入沧州后杀李同捷，诸将奏劾。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_bo",
+        "v282_chron",
+        "v280_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_hejintao",
+      "role": "军中暂领后得到正式任命的魏博节帅",
+      "inverse": "改变魏博任命的皇帝",
+      "note": "已任李听，后来转授何进滔。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_he",
+        "v282_chron",
+        "v280_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_duyuanying",
+      "role": "西川失守时被贬的节帅",
+      "inverse": "改派郭钊并贬杜元颖的皇帝",
+      "note": "初贬刺史，再贬循州司马。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_du",
+        "v282_chron",
+        "v280_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_guozhao_tang",
+      "role": "危急时改领西川并权东川的节帅",
+      "inverse": "下诏改领西川的皇帝",
+      "note": "史传亦载郭钊同南诏交涉。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_guo",
+        "v282_chron",
+        "v280_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_lusui",
+      "role": "就宰相兼度支上言的相臣",
+      "inverse": "听从其意见的皇帝",
+      "note": "裴度随后辞度支。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_lu",
+        "v282_chron"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_liyou_cai",
+      "role": "任横海、受李同捷请降书的节帅",
+      "inverse": "任命李祐的在位皇帝",
+      "note": "在横海事平后不久去世。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_you",
+        "v282_chron",
+        "v280_wen"
+      ]
+    },
+    {
+      "from": "t_guozhao_tang",
+      "to": "t_guo_yian",
+      "role": "同出郭暧一家的太皇太后",
+      "inverse": "同出郭暧一家的外戚",
+      "note": "郭暧女为懿安皇后，郭钊为郭暧子。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_guo"
+      ]
+    },
+    {
+      "from": "t_guozhao_tang",
+      "to": "t_guoziyi",
+      "role": "祖父",
+      "inverse": "孙子",
+      "note": "郭钊父郭暧为郭子仪之子。",
+      "period": "太和三年前后",
+      "sources": [
+        "v282_guo"
+      ]
     }
   ],
   "dynasties": [
@@ -401328,7 +403288,13 @@
         "t_lizaiyi",
         "t_shixiancheng",
         "t_baijuyi",
-        "t_wangbo"
+        "t_wangbo",
+        "t_boqi_tang",
+        "t_hejintao",
+        "t_duyuanying",
+        "t_guozhao_tang",
+        "t_lusui",
+        "t_liyou_cai"
       ],
       "events": [
         "v43t_jingzong_killed",
@@ -401381,7 +403347,39 @@
         "v281_heng_next",
         "v281_imperial_fire",
         "v281_weibo_mutiny",
-        "v281_wei_dies"
+        "v281_wei_dies",
+        "v282_qi_retreat",
+        "v282_li_jiang_goes",
+        "v282_dezhou_moves",
+        "v282_shi_petition",
+        "v282_court_music",
+        "v282_shi_xiong_exile",
+        "v282_tong_request",
+        "v282_bo_seizes",
+        "v282_family_settlement",
+        "v282_bo_demoted",
+        "v282_you_dies",
+        "v282_withdraw",
+        "v282_weibo_divide",
+        "v282_coin",
+        "v282_bo_final",
+        "v282_he_interim",
+        "v282_ting_repelled",
+        "v282_he_appointed",
+        "v282_yin_appointed",
+        "v282_rehabilitate",
+        "v282_chengde_restore",
+        "v282_field_damage",
+        "v282_cloth",
+        "v282_budget",
+        "v282_silk_tribute",
+        "v282_nanzhao_moves",
+        "v282_relief_armies",
+        "v282_chengdu",
+        "v282_guo_takes",
+        "v282_nanzhao_leaves",
+        "v282_deyu_transfers",
+        "v282_ordination"
       ],
       "sources": [
         "v43t_jts17a",
@@ -401410,7 +403408,16 @@
         "v281_gao",
         "v281_wang",
         "v281_yin",
-        "v281_wu"
+        "v281_wu",
+        "v282_chron",
+        "v282_you",
+        "v282_guo",
+        "v282_bo",
+        "v282_he",
+        "v282_du",
+        "v282_nz",
+        "v282_lu",
+        "v282_ting"
       ],
       "note": ""
     },

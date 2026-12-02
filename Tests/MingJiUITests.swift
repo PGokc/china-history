@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV282HenghaiSurrenderShowsDifferingDatesAndSources() {
+        let app = openSearchEvent("柏耆入沧州带走李同捷", id: "v282_bo_seizes")
+        XCTAssertTrue(app.staticTexts["太和三年四至五月（829）"].exists)
+        shot("v282-henghai-event", app)
+        let reading = app.buttons["eventObject_v282_obj_henghai_end"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["横海请降、接管与柏耆获罪"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "编年系于四月，文宗纪记于五月")).firstMatch, in: app)
+        shot("v282-henghai-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v282_chron"]
+        reach(chronicle, in: app)
+        XCTAssertLessThan(chronicle.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v282-henghai-sources", app)
+    }
+
+    @MainActor func testV282WeiboInterimAppointmentOpensHeBiography() {
+        let app = openSearchEvent("何进滔被推暂领魏博", id: "v282_he_interim")
+        XCTAssertTrue(app.staticTexts["太和三年六月（829）"].exists)
+        let person = app.buttons["explore_t_hejintao"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "何进滔")
+        shot("v282-weibo-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["何进滔怎样进入魏博军府"], in: app)
+        shot("v282-weibo-reading", app)
+    }
+
+    @MainActor func testV282ChengduDistinguishesOuterWallAndInnerStronghold() {
+        let app = openSearchEvent("南诏军进入成都外郭", id: "v282_chengdu")
+        XCTAssertTrue(app.staticTexts["太和三年十二月（829—830）"].exists)
+        shot("v282-chengdu-event", app)
+        let reading = app.buttons["eventObject_v282_obj_chengdu"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["南诏军入成都外郭与东川交涉"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "人口、工匠与财物被掳")).firstMatch, in: app)
+        shot("v282-chengdu-reading", app)
+    }
+
+    @MainActor func testV282CangzhouRecoverySeparatesCattleRequestFromFunds() {
+        let app = openSearchEvent("殷侑到镇招徕流散居民", id: "v282_rehabilitate")
+        let reading = app.buttons["eventObject_v282_obj_recovery"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["殷侑与沧州战后复耕"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "一个数字是请求")).firstMatch, in: app)
+        shot("v282-recovery-reading", app)
+    }
+
     @MainActor func testV281CourtCutsOpenDecreeAndSource() {
         let app = openSearchEvent("文宗诏遣放无职掌宫人", id: "v281_court_release")
         XCTAssertTrue(app.staticTexts["宝历二年十二月（826—827）"].exists)

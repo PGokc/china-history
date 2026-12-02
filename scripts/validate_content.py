@@ -6458,3 +6458,29 @@ if d['version'] >= 255:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V255 PASS: court decrees, Liu Fen examination, Henghai stages, rural irrigation and six readings verified')
+
+if d['version'] >= 256:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wenzong')
+ additions = [row for row in records.values() if row['id'].startswith('v282_')]
+ assert len(additions) == 32 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v282_bo_seizes']['year'] == '太和三年四至五月（829）'
+ assert '编年系于四月，文宗纪记于五月' in items['v282_obj_henghai_end']['body']
+ assert records['v282_he_interim']['year'] != records['v282_he_appointed']['year']
+ assert all(fragment in items['v282_obj_weibo']['body'] for fragment in ('相、卫、澶三州','三州复归魏博'))
+ assert '外郭' in records['v282_chengdu']['body'] and '守牙城' in records['v282_chengdu']['body']
+ assert '实际买牛及分给各地的数量仍须另查' in items['v282_obj_recovery']['body']
+ assert 'v282_obj_henghai_end' in records['v281_heng_next']['objects']
+ for pid in ('t_boqi_tang','t_hejintao','t_duyuanying','t_guozhao_tang','t_lusui'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v282_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('henghai_end','weibo','recovery','chengdu','silk'):
+  item = items['v282_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V256 PASS: distinct surrender dates, Wei-Bo appointments, Cangzhou recovery, Chengdu and five readings verified')
