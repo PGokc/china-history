@@ -6103,3 +6103,30 @@ if d['version'] >= 242:
   item = items['v268_obj_' + key]
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
  print('V242 PASS: garrison successions, disputed records, intercalary month, market chronology and five six-part readings verified')
+
+if d['version'] >= 243:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ additions = [row for row in records.values() if row['id'].startswith('v269_')]
+ assert len(additions) >= 30 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ stages = [records['v269_' + key] for key in ('han_command','guangliyuan','wulou','chenzhou','wu_pardon','han_returns')]
+ assert [row['sortYear'] for row in stages] == [800, 800, 800, 800, 800, 801]
+ assert '二月' in stages[0]['year'] and '正月' in stages[0]['impact']
+ assert '闰正月' in stages[-1]['year']
+ assert records['v269_pyu_arrival']['year'] == '贞元十八年正月（802）'
+ assert '贞元十七年' in records['v269_pyu_arrival']['impact']
+ assert records['v269_pyu_arrival']['objects'] == ['v269_obj_pyu_music','v269_obj_pyu_poem','v269_obj_pyu_cities']
+ assert items['v269_obj_pyu_cities']['symbol'] == 'building.columns'
+ assert 'v269_unesco' in items['v269_obj_pyu_cities']['sources']
+ assert '未攻下' in records['v269_weizhou_relief']['title']
+ assert all('v269_obj_xuzhou_letter' in records['v269_' + key]['objects']
+            for key in ('xuzhou_mutiny','xuzhou_envoy','xusi_split','zhang_confirm'))
+ for pid in ('t_wushaocheng','t_hanquanyi','t_hanhong','t_liyong_ambassador','t_liqi'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v269_')]
+  assert len(sections) >= 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_dezong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ print('V243 PASS: distinct Huaixi battles, Xuzhou appointments, siege results and three Pyu reading paths verified')

@@ -6607,6 +6607,97 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV269PyuMusicLinksToInstrumentsAndWorldHeritage() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("骠国使团经南诏")
+        let result = app.buttons["search_event_v269_pyu_arrival"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十八年正月（802）"].exists)
+        shot("v269-pyu-event", app)
+
+        let instruments = app.buttons["eventObject_v269_obj_pyu_music"]
+        reach(instruments, in: app)
+        XCTAssertTrue(instruments.exists)
+        let cities = app.buttons["eventObject_v269_obj_pyu_cities"]
+        reach(cities, in: app)
+        cities.tap()
+        XCTAssertTrue(app.staticTexts["骠国古城遗址群"].waitForExistence(timeout: 8))
+        shot("v269-pyu-cities", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v269_unesco"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v269-pyu-sources", app)
+    }
+
+    @MainActor func testV269XuzhouEnvoyLinksToBiographicalReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李鄘赴徐州宣慰")
+        let result = app.buttons["search_event_v269_xuzhou_envoy"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十六年夏（800）"].exists)
+        shot("v269-xuzhou-event", app)
+
+        let reading = app.buttons["eventObject_v269_obj_xuzhou_letter"]
+        reach(reading, in: app)
+        XCTAssertTrue(reading.exists)
+        let envoy = app.buttons["explore_t_liyong_ambassador"]
+        reach(envoy, in: app)
+        envoy.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李鄘")
+        shot("v269-liyong-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["早年从朔方幕府入官"]
+        reach(chapter, in: app)
+        shot("v269-liyong-article", app)
+    }
+
+    @MainActor func testV269HuaixiAppointmentPreservesDisputedMonth() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("韩全义任招讨使")
+        let result = app.buttons["search_event_v269_han_command"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十六年二月（800）"].exists)
+        let note = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "系任命于正月")).firstMatch
+        reach(note, in: app)
+        shot("v269-huaixi-date", app)
+    }
+
     @MainActor func testV268PalaceMarketLinksToLiteratureAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
