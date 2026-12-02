@@ -6607,6 +6607,72 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV247ChangshanLinksLaterDraftAndOfficial() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("常山粮尽")
+        let event = app.buttons["search_event_v247_fall"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["天宝十五载正月（756）"].exists)
+        shot("v247-changshan", app)
+
+        let draft = app.buttons["eventObject_v247_obj_ji_zhi"]
+        reach(draft, in: app)
+        draft.tap()
+        XCTAssertTrue(app.staticTexts["祭侄文稿"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["颜真卿于758年起草，追悼常山事变中罹难的颜季明"].exists)
+        let image = app.images["artifactImage"]
+        XCTAssertTrue(image.exists)
+        XCTAssertLessThan(image.frame.height, 200)
+        shot("v247-draft", app)
+
+        let official = app.buttons["explore_t_yangaoqing"]
+        reach(official, in: app)
+        official.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "颜杲卿")
+        openArticle(in: app)
+        XCTAssertTrue(app.buttons["articleContents"].waitForExistence(timeout: 8))
+        shot("v247-yangaoqing", app)
+    }
+
+    @MainActor func testV247TongguanWithdrawalShowsSourcesAboveTabs() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("退保潼关")
+        let event = app.buttons["search_event_v247_retreat"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["天宝十四载十二月（756）"].exists)
+        shot("v247-tongguan", app)
+
+        let sourceList = app.buttons["资料与出处"]
+        reach(sourceList, in: app)
+        sourceList.tap()
+        let history = app.buttons["source_v245_gao"]
+        reach(history, in: app)
+        XCTAssertLessThan(history.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v247-tongguan-sources", app)
+    }
+
     @MainActor func testV246NanzhaoBattleLinksLaterInscriptionAndRuler() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

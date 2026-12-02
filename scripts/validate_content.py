@@ -5685,3 +5685,22 @@ if d['version']>=220:
  assert ('t_geluofeng','t_piluoge','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_geluofeng','t_geshuhan','t_fengchangqing'))
  print('V220 PASS: distinct campaigns, Nanzhao succession, inscriptions and post provisioning connected')
+
+if d['version']>=221:
+ records={row['id']:row for row in d['events']}
+ assert records['v43t_anlushan']['sortYear']==755
+ assert [records['v247_'+key]['sortYear'] for key in ('luoyang','retreat','execution','command','fall','memorial')]==[756,756,756,756,756,758]
+ assert records['v247_retreat']['year'].startswith('天宝十四载')
+ assert records['v247_fall']['year'].startswith('天宝十五载')
+ assert records['v247_fall']['objects']==records['v247_memorial']['objects']==['v247_obj_ji_zhi']
+ assert {'t_yangaoqing','t_yuanlvqian','t_yanjiming'}<=set(records['v247_fall']['people'])
+ contexts={row['person']:row for row in d['reignContexts']}
+ assert {row['id'] for row in d['events'] if row['id'].startswith('v247_') and row['sortYear']==756}<=set(contexts['t_xuanzong']['events'])
+ assert 'v247_memorial' in contexts['t_suzong']['events'] and 'v247_memorial' not in contexts['t_xuanzong']['events']
+ assert 't_liguangbi' in records['v247_fodder']['people']
+ draft=next(row for row in d['objects'] if row['id']=='v247_obj_ji_zhi')
+ assert 'v247_draft' in draft['sources'] and 'CC BY 4.0' in draft['note']
+ Image.open(image_path(draft['image'])).verify()
+ assert ('t_yanjiming','t_yangaoqing','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_yangaoqing','t_yuanlvqian','t_liguangbi','t_yanzhenqing'))
+ print('V221 PASS: rebellion opening, phased Tongguan defense, Changshan supply and separately dated memorial linked')

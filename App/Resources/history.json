@@ -1,5 +1,5 @@
 {
-  "version": 220,
+  "version": 221,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3600,7 +3600,8 @@
         "v245_dunhuang",
         "v246_t217",
         "v246_t216",
-        "v246_horse"
+        "v246_horse",
+        "v245_gao"
       ],
       "dynasty": "tang",
       "image": "portrait_t_xuanzong_npm"
@@ -3971,7 +3972,9 @@
         "v43t_jts200a",
         "v242_t214",
         "v244_t215",
-        "v246_t216"
+        "v246_t216",
+        "v246_t217",
+        "v247_changshan"
       ],
       "dynasty": "tang"
     },
@@ -3987,7 +3990,8 @@
       "note": "生平据正史相关列传，官职与政治评价分开理解。",
       "parent": null,
       "sources": [
-        "v43t_jts120"
+        "v43t_jts120",
+        "v246_t217"
       ],
       "dynasty": "tang"
     },
@@ -16540,7 +16544,11 @@
       "note": "书法史评价、碑刻实物与忠臣传记相互关联，但不能互相替代。",
       "parent": null,
       "sources": [
-        "v60_jts128"
+        "v60_jts128",
+        "v60_tang_overview",
+        "v246_t217",
+        "v247_draft",
+        "v247_changshan"
       ],
       "dynasty": "tang"
     },
@@ -26467,7 +26475,9 @@
       "sources": [
         "v245_gao",
         "v244_t215",
-        "v246_t216"
+        "v246_t216",
+        "v246_t217",
+        "v43t_jts9"
       ]
     },
     {
@@ -26563,6 +26573,80 @@
       "sources": [
         "v245_gao",
         "v246_t216",
+        "v246_t217"
+      ]
+    },
+    {
+      "id": "t_yangaoqing",
+      "name": "颜杲卿",
+      "call": "常山太守",
+      "summary": "与袁履谦等夺取井陉通道，联络河北诸郡响应唐廷。756年常山失陷后，与袁履谦被押往洛阳杀害。",
+      "note": "与平原太守颜真卿为堂兄弟，分别在两郡组织抵抗。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐玄宗天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v247_changshan",
+        "v246_t217",
+        "v247_draft",
+        "v60_jts128"
+      ]
+    },
+    {
+      "id": "t_yuanlvqian",
+      "name": "袁履谦",
+      "call": "常山长史",
+      "summary": "在常山协助颜杲卿议定起兵，参与解除井陉口守军。唐廷有任其为常山太守的记载，城破后与颜杲卿一同遇害。",
+      "note": "长史、太守是史书所记的不同阶段，授命和实际接任须分别核对。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐玄宗天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v247_changshan",
+        "v246_t217",
+        "v247_draft"
+      ]
+    },
+    {
+      "id": "t_liguangbi",
+      "name": "李光弼",
+      "call": "由朔方分兵出井陉的唐将",
+      "summary": "早年任王忠嗣幕府军职。安史乱起，经郭子仪推荐领兵出井陉，在常山和史思明交战，后转守太原。",
+      "note": "井陉是河北平原通往太行山以西的通道；两军争常山时，粮路仍有反复。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐玄宗天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v247_li",
+        "v246_t217",
+        "v43t_jts120",
+        "v247_changshan"
+      ]
+    },
+    {
+      "id": "t_yanjiming",
+      "name": "颜季明",
+      "call": "颜杲卿之子",
+      "summary": "安史之乱初年在常山事变中罹难。758年，颜真卿写下祭文悼念这位侄辈，草稿即今存《祭侄文稿》。",
+      "note": "祭文记他曾携讯往来平原与常山。不同材料详略有别，生年与遇害经过难以细考。",
+      "parent": "t_yangaoqing",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐玄宗天宝年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v247_draft",
+        "v247_changshan",
         "v246_t217"
       ]
     }
@@ -38675,6 +38759,24 @@
       "title": "中国航海博物馆｜主要航海人物与事件",
       "url": "https://digital.shmmc.com.cn/frqs/780.jhtml",
       "note": "介绍鉴真最后一次渡海的出航与抵日进程。"
+    },
+    {
+      "id": "v247_changshan",
+      "title": "《旧唐书》卷一百八十七下·颜杲卿传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷187下",
+      "note": "载常山起兵、太原扣留使者、常山失陷及颜泉明战后寻访亲属。并载张巡守雍丘事。"
+    },
+    {
+      "id": "v247_li",
+      "title": "《旧唐书》卷一百一十·李光弼传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷110",
+      "note": "载李光弼任边职、出井陉与转守太原的经过。"
+    },
+    {
+      "id": "v247_draft",
+      "title": "台北故宫博物院｜祭侄文稿",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/3?dep=P",
+      "note": "馆藏编号故书00006000000，可查本幅、引首、拖尾分件尺寸、原件影像与祭文释文。"
     }
   ],
   "relations": [
@@ -44989,21 +45091,29 @@
     },
     {
       "id": "v43t_anlushan",
-      "year": "755年",
+      "year": "天宝十四载十一月（755）",
       "title": "安禄山起兵",
-      "body": "身兼多镇节度使的安禄山在范阳起兵南下，河北及洛阳局势迅速恶化。",
-      "impact": "中央与边镇之间的兵力、财政和用人问题在战争中集中暴露。",
+      "body": "安禄山在范阳调发所部兵及同罗、奚、契丹、室韦等部众，以奉命入朝讨杨国忠为名南下。留贾循守范阳、吕知诲守平卢、高秀岩守大同。",
+      "impact": "范阳、平卢、河东三镇的兵权集中在此前逐步形成。史书记载的实际兵力与军中号称的数字不同。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
-        "t_xuanzong",
         "t_anlushan",
-        "t_guoziyi",
-        "t_dufu"
+        "t_xuanzong",
+        "t_yangguozhong"
       ],
       "sources": [
-        "v43t_jts9"
-      ]
+        "v246_t217",
+        "v43t_jts9",
+        "v43t_jts200a"
+      ],
+      "sortYear": 755,
+      "peopleRoles": {
+        "t_anlushan": "从范阳发兵",
+        "t_xuanzong": "接报后调兵应对",
+        "t_yangguozhong": "被用作出兵名义"
+      },
+      "objects": []
     },
     {
       "id": "v43t_mawei_lingwu",
@@ -73062,27 +73172,31 @@
     },
     {
       "id": "v60t_m02",
-      "year": "755—756年",
+      "year": "天宝十四载至十五载（755—756）",
       "sortYear": 755,
       "title": "颜真卿在河北组织抵抗",
-      "body": "安禄山起兵后，平原太守颜真卿联络河北郡县组织防守，其兄颜杲卿也在常山响应。地方官、城防与交通网络成为朝廷正规军之外的重要抵抗力量。",
-      "impact": "河北抵抗没有立即扭转战争，却牵制叛军并留下地方动员经验；忠义叙事不能抹去军民承受的围城与杀戮。",
+      "body": "平原太守颜真卿加固城壕、清点可动员人丁并储粮。安禄山起兵后，他派人取间道向朝廷报信，也与饶阳、清河、常山等地联络。",
+      "impact": "平原与常山分处河北不同位置。两处的联络、调兵、备粮和临敌形势各可追查。",
       "people": [
-        "t_xuanzong",
         "t_yanzhenqing",
-        "t_anlushan"
+        "t_yangaoqing",
+        "t_xuanzong"
       ],
       "sources": [
+        "v246_t217",
         "v60_jts128",
-        "v43t_jts9"
+        "v247_changshan"
       ],
-      "kind": "地方抵抗",
+      "kind": "历史事件",
       "category": "军事",
       "peopleRoles": {
-        "t_xuanzong": "在位皇帝",
-        "t_yanzhenqing": "相关人物",
-        "t_anlushan": "相关人物"
-      }
+        "t_yanzhenqing": "在平原组织守备与联络",
+        "t_yangaoqing": "在常山谋求响应",
+        "t_xuanzong": "收到平原报讯"
+      },
+      "objects": [
+        "v247_obj_ji_zhi"
+      ]
     },
     {
       "id": "v60t_m03",
@@ -123938,6 +124052,393 @@
       "objects": [
         "v246_obj_horse"
       ]
+    },
+    {
+      "id": "v247_taiyuan",
+      "title": "太原急报，朝廷数日后确认起兵",
+      "year": "天宝十四载十一月（755）",
+      "sortYear": 755,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "何千年、高邈预先借献射手为名到太原，劫走北京副留守杨光翽。太原与东受降城随后上报。玄宗一度怀疑报讯是出于与安禄山的嫌隙，确认后才召宰相议事。",
+      "impact": "北京在这里指唐代太原。急报已经抵达和朝廷判断消息可信，是先后发生的两件事。",
+      "people": [
+        "t_xuanzong",
+        "t_anlushan",
+        "t_yangguozhong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "先疑，后召宰相议事",
+        "t_anlushan": "遣人赴太原截取副留守",
+        "t_yangguozhong": "判断叛军将很快溃散"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts9"
+      ]
+    },
+    {
+      "id": "v247_recruit",
+      "title": "两京募兵，内府钱帛用于京师招募",
+      "year": "天宝十四载十一月（755）",
+      "sortYear": 755,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "封常清请赴东京洛阳募兵，随后赴任。长安一面动用内府钱帛另募天武军，一面让荣王李琬与高仙芝领军东征。高仙芝实际东行时，所领还包括禁军和在京边兵。",
+      "impact": "募集人数、随后能出征的人数、实际受训程度，各须分别看待。",
+      "people": [
+        "t_xuanzong",
+        "t_fengchangqing",
+        "t_gaoxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "发内府钱帛募兵",
+        "t_fengchangqing": "赴洛阳招募",
+        "t_gaoxianzhi": "领诸军自长安东出"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts9",
+        "v245_gao"
+      ]
+    },
+    {
+      "id": "v247_cross",
+      "title": "安禄山军从灵昌过河，陈留与荥阳相继失守",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "安禄山军从灵昌渡黄河，逼近陈留。新任河南节度使张介然至陈留不久，尚未完成布防，太守郭纳降城。荥阳太守崔无诐拒守，仍未挡住南下的军队。",
+      "impact": "由河北过黄河、夺取陈留与荥阳、抵达洛阳，各是行军途中不同节点。",
+      "people": [
+        "t_anlushan",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_anlushan": "渡河并向洛阳进兵",
+        "t_xuanzong": "此前已任命河南节度使"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts9",
+        "v43t_jts200a"
+      ]
+    },
+    {
+      "id": "v247_luoyang",
+      "title": "封常清败退，洛阳失陷",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "封常清在武牢用新募军迎战，失利后在洛阳城内多处继续抵抗，最终率余部西退。东都留守李憕、御史中丞卢奕、采访判官蒋清被俘杀。",
+      "impact": "洛阳失陷在天宝十四载十二月，已接近唐历岁末；安禄山随后于唐历正月在此称帝。",
+      "people": [
+        "t_fengchangqing",
+        "t_anlushan",
+        "t_yanzhenqing"
+      ],
+      "peopleRoles": {
+        "t_fengchangqing": "率新募军抵抗后西退",
+        "t_anlushan": "占领洛阳",
+        "t_yanzhenqing": "后在平原收殓遇害官员"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts9",
+        "v245_gao"
+      ]
+    },
+    {
+      "id": "v247_retreat",
+      "title": "封常清与高仙芝退保潼关",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "封常清退至陕郡，建议高仙芝移兵潼关。唐军西撤时遭追，队伍混乱，伤亡甚众。部队到关后增修守备，追兵未能入关。",
+      "impact": "这次主动退入潼关在同年夏季潼关失守之前。两次事件的主将和行动方向各不相同。",
+      "people": [
+        "t_fengchangqing",
+        "t_gaoxianzhi",
+        "t_anlushan"
+      ],
+      "peopleRoles": {
+        "t_fengchangqing": "建议先据潼关",
+        "t_gaoxianzhi": "从陕郡率军西撤",
+        "t_anlushan": "遣兵追至关前"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v245_gao",
+        "v43t_jts9"
+      ]
+    },
+    {
+      "id": "v247_execution",
+      "title": "封常清、高仙芝在潼关军中被处死",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "监军边令诚入朝奏报战败与弃陕，并指高仙芝克扣军粮。玄宗遣他持诏到军中处死两将。《通鉴》记封常清有遗表，高仙芝承认退军，却否认克扣粮赐。",
+      "impact": "问责过程影响潼关的指挥交接。监军指控、将领辩白、实际撤退经过都在史书中留下了各自的记录。",
+      "people": [
+        "t_xuanzong",
+        "t_gaoxianzhi",
+        "t_fengchangqing"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "命监军执行诏令",
+        "t_gaoxianzhi": "被指弃陕与减粮，辩称粮赐之事受诬",
+        "t_fengchangqing": "留下遗表"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v245_gao",
+        "v43t_jts9"
+      ]
+    },
+    {
+      "id": "v247_command",
+      "title": "哥舒翰受命接掌潼关",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "唐廷召病中的哥舒翰接掌潼关，将新调兵力与高仙芝旧部合在一处。史书记哥舒翰将许多军务交行军司马田良丘处理，王思礼和李承光分别统骑兵、步兵。",
+      "impact": "部队同驻一关，仍涉及多次编合、分兵及指挥权划分。夏季出关的决定发生在此后。",
+      "people": [
+        "t_xuanzong",
+        "t_geshuhan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "召哥舒翰领军",
+        "t_geshuhan": "领军并委田良丘分担军政"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v245_gao"
+      ]
+    },
+    {
+      "id": "v247_pass",
+      "title": "颜杲卿与袁履谦夺取井陉口",
+      "year": "天宝十四载十二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "颜杲卿与袁履谦趁井陉口守将入郡，除掉守将并遣散所部，继而捕获高邈和何千年。常山发檄称唐军将由太行通道东进，河北多郡响应。",
+      "impact": "《旧唐书》与《通鉴》对守将姓名、响应范围的数字有差异，均记常山先设法解除守军，随后向各郡传檄。",
+      "people": [
+        "t_yangaoqing",
+        "t_yuanlvqian",
+        "t_yanzhenqing",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_yangaoqing": "主持常山举兵",
+        "t_yuanlvqian": "奉命行动并参与调度",
+        "t_yanzhenqing": "从平原遣人联络",
+        "t_xuanzong": "在位时诸郡响应"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v247_changshan"
+      ]
+    },
+    {
+      "id": "v247_yan_court",
+      "title": "安禄山在洛阳称帝，建国号燕",
+      "year": "天宝十五载正月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "安禄山在洛阳自称大燕皇帝，改元圣武，以达奚珣为侍中，张通儒为中书令，并授高尚、严庄中书侍郎之职。",
+      "impact": "范阳发兵时以讨杨国忠为名，据洛阳后建立了公开与唐对立的政权。",
+      "people": [
+        "t_anlushan",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_anlushan": "在洛阳称帝",
+        "t_xuanzong": "当时仍在位"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts9",
+        "v43t_jts200a"
+      ]
+    },
+    {
+      "id": "v247_fall",
+      "title": "常山粮尽矢竭，颜杲卿与袁履谦被擒",
+      "year": "天宝十五载正月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "史思明、蔡希德率军围常山。颜杲卿向太原告急，援军未至。城破后，颜杲卿、袁履谦等被送到洛阳杀害，颜季明亦在这场事变中罹难。",
+      "impact": "北宋编年史和唐史列传都记常山求援与城陷。颜真卿两年后写下祭文，留下颜氏亲历这段战事的另一种记录。",
+      "people": [
+        "t_yangaoqing",
+        "t_yuanlvqian",
+        "t_yanjiming",
+        "t_yanzhenqing",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_yangaoqing": "守常山，城陷后遇害",
+        "t_yuanlvqian": "协守常山，和颜杲卿同被俘",
+        "t_yanjiming": "在常山事变中罹难",
+        "t_yanzhenqing": "两年后作祭文",
+        "t_xuanzong": "在位时常山陷落"
+      },
+      "objects": [
+        "v247_obj_ji_zhi"
+      ],
+      "sources": [
+        "v246_t217",
+        "v247_changshan",
+        "v247_draft"
+      ]
+    },
+    {
+      "id": "v247_recover",
+      "title": "李光弼出井陉，唐军复入常山",
+      "year": "天宝十五载正月至二月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "郭子仪荐李光弼领兵出井陉。李光弼到常山时，地方团练反正，将安思义交给唐军。史思明从饶阳撤围来攻，双方又在常山周边相持。",
+      "impact": "正月失城、二月复入及此后粮道被截，显示获得城池和维持供给是两件事。",
+      "people": [
+        "t_guoziyi",
+        "t_liguangbi",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_guoziyi": "推荐李光弼分兵东进",
+        "t_liguangbi": "出井陉入常山",
+        "t_xuanzong": "命其领河东军务"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts120",
+        "v247_li",
+        "v247_changshan"
+      ]
+    },
+    {
+      "id": "v247_supply",
+      "title": "清河以仓储、兵器和人力向平原求援",
+      "year": "天宝十五载春（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "清河人李萼赴平原见颜真卿，称清河储有布帛、军粮和武器，可与平原共同守御。颜真卿最终派兵，与清河、博平兵会合，于堂邑击败来军，进取魏郡。",
+      "impact": "库储数字出自史书所载李萼说辞，能说明商议中怎样衡量物力，数量仍待账簿等材料印证。",
+      "people": [
+        "t_yanzhenqing",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_yanzhenqing": "借兵给清河并派将策应",
+        "t_xuanzong": "在位时诸郡借重地方仓储"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v60_jts128"
+      ]
+    },
+    {
+      "id": "v247_fodder",
+      "title": "常山粮道被截，李光弼从石邑取马料",
+      "year": "天宝十五载春（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "史思明军截断常山粮道，城中马匹缺少草料。李光弼派数百乘车到石邑取草，由披甲人员和弩手护运。蔡希德另率军攻石邑，驻军守住该处。",
+      "impact": "石邑仍有唐军驻守，才能运回草料。保住城外通道与邻近驻点，和保住郡城一样关系到军需。",
+      "people": [
+        "t_liguangbi",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "组织取草与护运",
+        "t_xuanzong": "在位时常山粮道被截"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v247_li"
+      ]
+    },
+    {
+      "id": "v247_villages",
+      "title": "河朔居民屯结自保，赵郡居民领回被掠财物",
+      "year": "天宝十五载四月（756）",
+      "sortYear": 756,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》记郭子仪、李光弼军进入河北前后，当地居民结营抵御侵扰，也有人支援唐军。唐军攻下赵郡后有人掠夺，李光弼在城门收缴所得并归还居民。",
+      "impact": "结营自保、协助军队和被军人夺取财物，是同一战区中各自可见的民间处境。",
+      "people": [
+        "t_guoziyi",
+        "t_liguangbi",
+        "t_xuanzong"
+      ],
+      "peopleRoles": {
+        "t_guoziyi": "与李光弼合兵进攻赵郡",
+        "t_liguangbi": "收缴并归还被掠财物",
+        "t_xuanzong": "在位时河北居民结营"
+      },
+      "objects": [],
+      "sources": [
+        "v246_t217",
+        "v43t_jts120",
+        "v247_li"
+      ]
+    },
+    {
+      "id": "v247_memorial",
+      "title": "颜真卿撰《祭侄文稿》追悼颜季明",
+      "year": "乾元元年九月三日（758）",
+      "sortYear": 758,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "战事发生两年后，颜真卿为侄辈颜季明起草祭文，追叙常山孤城失守与颜氏亲人罹难。今存手卷上的删改和墨色变化仍清晰可见。",
+      "impact": "从756年的事件读到758年的纪念，可以分辨战时报告、正史记载与祭文的不同用途。",
+      "people": [
+        "t_yanzhenqing",
+        "t_yanjiming",
+        "t_yangaoqing",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_yanzhenqing": "写祭文悼念季明",
+        "t_yanjiming": "受祭者",
+        "t_yangaoqing": "祭文追叙其困守常山",
+        "t_suzong": "乾元纪年的在位皇帝"
+      },
+      "objects": [
+        "v247_obj_ji_zhi"
+      ],
+      "sources": [
+        "v247_draft",
+        "v247_changshan"
+      ]
     }
   ],
   "objects": [
@@ -131612,6 +132113,28 @@
         "tang"
       ],
       "symbol": "doc.text"
+    },
+    {
+      "id": "v247_obj_ji_zhi",
+      "title": "祭侄文稿",
+      "subtitle": "颜真卿于758年起草，追悼常山事变中罹难的颜季明",
+      "body": "一件手卷的两个年份\n\n756年常山失陷，颜真卿的堂兄颜杲卿及其子颜季明在事变中罹难。758年颜真卿写下祭文，回述亲人因战事分离和常山失援。这两年分别是事发和撰写时间。\n\n从删改读这份稿子\n\n台北故宫博物院所藏纸本手卷的正文部分高28.2厘米、宽77厘米。图中可见涂抹、补字和重新蘸墨后的笔色变化。馆方典藏页提供全卷影像与释文。可以先看文字说了什么，再看哪些地方经历了修改。\n\n和史书对照常山\n\n祭文交代为什么要祭祀季明，列传则着重记常山兵事、向太原求援和城破后的善后。两种材料各有重点。有关季明生命最后几日的细节，传世材料仍有缺环。",
+      "note": "唐乾元元年，纸本手卷。图为正文局部，来自台北故宫博物院《唐颜真卿祭侄文稿》卷（CC BY 4.0）。",
+      "image": "heritage_t_ji_zhi_npm",
+      "people": [
+        "t_yanzhenqing",
+        "t_yanjiming",
+        "t_yangaoqing"
+      ],
+      "sources": [
+        "v247_draft",
+        "v247_changshan",
+        "v246_t217"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "symbol": "doc.text"
     }
   ],
   "sequence": [
@@ -139034,6 +139557,15 @@
       "sources": [
         "v244_nanzhao",
         "v246_t216"
+      ]
+    },
+    {
+      "from": "t_yanjiming",
+      "to": "t_yangaoqing",
+      "kind": "father",
+      "note": "祭文中的亡侄季明是颜杲卿之子。",
+      "sources": [
+        "v247_draft"
       ]
     }
   ],
@@ -157037,7 +157569,8 @@
         "v245_dunhuang",
         "v246_t217",
         "v246_t216",
-        "v246_horse"
+        "v246_horse",
+        "v245_gao"
       ],
       "sections": [
         {
@@ -157631,6 +158164,30 @@
             "v246_store",
             "v246_coins",
             "v246_horses"
+          ]
+        },
+        {
+          "id": "t_xuanzong_v247_1",
+          "title": "从边镇告急到更换潼关主将",
+          "text": "最初送到的有太原和东受降城的急报。随后朝廷从内府发钱帛募兵，并遣封常清、高仙芝分赴洛阳和陕郡。关前换将时，监军在朝廷追究败退责任的过程中发挥了直接作用。比对报讯、募兵、退守和处死几个节点，可以看清朝廷的判断与守将所遇局势如何变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_anlushan",
+            "t_gaoxianzhi",
+            "t_fengchangqing",
+            "t_geshuhan"
+          ],
+          "sources": [
+            "v246_t217",
+            "v43t_jts9",
+            "v245_gao"
+          ],
+          "events": [
+            "v247_taiyuan",
+            "v247_recruit",
+            "v247_retreat",
+            "v247_execution",
+            "v247_command"
           ]
         }
       ]
@@ -159927,13 +160484,36 @@
             "v245_fanyang",
             "v246_three_commands"
           ]
+        },
+        {
+          "id": "t_anlushan_v247_1",
+          "title": "留军守后路后自范阳南下",
+          "text": "安禄山掌握范阳、平卢、河东节度后，南下时仍在范阳、平卢与大同留人驻守。前线渡过黄河进入河南，常山与平原则在河北联系各郡，试图切断往返回路。安禄山据洛阳称帝后，仍须拨兵攻常山、饶阳等地。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v246_t217",
+            "v43t_jts200a",
+            "v247_changshan"
+          ],
+          "events": [
+            "v43t_anlushan",
+            "v247_cross",
+            "v247_yan_court",
+            "v247_fall"
+          ]
         }
       ],
       "sources": [
         "v43t_jts200a",
         "v242_t214",
         "v244_t215",
-        "v246_t216"
+        "v246_t216",
+        "v246_t217",
+        "v247_changshan"
       ]
     },
     {
@@ -159996,10 +160576,28 @@
           "events": [
             "v43t_rebellion_end"
           ]
+        },
+        {
+          "id": "t_guoziyi_v247_1",
+          "title": "由朔方出兵，与李光弼分合",
+          "text": "安禄山起兵后，郭子仪接任朔方节度使，在振武、静边、云中等处作战。玄宗要求分兵走井陉，郭子仪推荐李光弼。李光弼在常山遇断粮，郭子仪随后率军出井陉会合，再与史思明交战。这是收复两京以前，朔方军在太行两侧的一轮行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v246_t217",
+            "v43t_jts120"
+          ],
+          "events": [
+            "v247_recover",
+            "v247_villages"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts120"
+        "v43t_jts120",
+        "v246_t217"
       ]
     },
     {
@@ -235152,11 +235750,66 @@
             "t_daizong",
             "t_anlushan"
           ]
+        },
+        {
+          "id": "t_yanzhenqing_v247_1",
+          "title": "用城壕和粮仓为平原争取时间",
+          "text": "天宝末年，颜真卿在平原借防雨修城和疏浚城壕，核计可调的人丁、充实仓廪。安禄山起兵后，他遣人经小路报信，并联络其他郡县。从这些行动可以读出，抵抗能否开始，还取决于城防、贮粮与信息能否及时送出。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_anlushan"
+          ],
+          "sources": [
+            "v246_t217",
+            "v60_jts128"
+          ],
+          "events": [
+            "v60t_m02"
+          ]
+        },
+        {
+          "id": "t_yanzhenqing_v247_2",
+          "title": "清河借兵与联合供给",
+          "text": "清河人李萼游说颜真卿时，把清河的仓储、钱帛和军器列为合作条件。平原于是出兵与清河、博平会合，继而取魏郡。这场地方调度发生在玄宗仍在位、常山方面已失守之后。李萼所列数目来自史书保存的陈说，能看出军粮和库藏怎样进入决策，难据此还原清河各仓实际库存。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_yangaoqing"
+          ],
+          "sources": [
+            "v246_t217",
+            "v60_jts128"
+          ],
+          "events": [
+            "v247_supply"
+          ]
+        },
+        {
+          "id": "t_yanzhenqing_v247_3",
+          "title": "从常山失陷到写下祭文",
+          "text": "堂兄颜杲卿在常山失陷后遭杀害，季明也在事变中罹难。颜泉明承担战后的寻亲与收殓。乾元元年颜真卿作祭文，保留了亲人往来和救援中断的记忆。今天读到的纸本还有多处删改，可以从字句与笔迹同时接近那次书写。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanjiming"
+          ],
+          "sources": [
+            "v247_draft",
+            "v247_changshan"
+          ],
+          "events": [
+            "v247_fall",
+            "v247_memorial"
+          ]
         }
       ],
       "sources": [
         "v60_jts128",
-        "v60_tang_overview"
+        "v60_tang_overview",
+        "v246_t217",
+        "v247_draft",
+        "v247_changshan"
       ]
     },
     {
@@ -299263,12 +299916,34 @@
             "v246_shiguo",
             "v246_talas"
           ]
+        },
+        {
+          "id": "t_gaoxianzhi_v247_1",
+          "title": "两京募兵之后转守潼关",
+          "text": "安禄山起兵后，玄宗命高仙芝副荣王统军。到陕郡时，封常清从洛阳带余众来，建议先占据潼关以防叛军直趋关中。军队西撤途中发生践踏，到关后重整防御。边令诚随后入朝论罪，玄宗下诏，高仙芝与封常清均死于军中。",
+          "kind": "史实与解读",
+          "people": [
+            "t_fengchangqing",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v246_t217",
+            "v245_gao",
+            "v43t_jts9"
+          ],
+          "events": [
+            "v247_recruit",
+            "v247_retreat",
+            "v247_execution"
+          ]
         }
       ],
       "sources": [
         "v245_gao",
         "v244_t215",
-        "v246_t216"
+        "v246_t216",
+        "v246_t217",
+        "v43t_jts9"
       ]
     },
     {
@@ -299844,11 +300519,472 @@
           "events": [
             "v43t_anlushan"
           ]
+        },
+        {
+          "id": "t_fengchangqing_v247_1",
+          "title": "从洛阳城内的抵抗到潼关遗表",
+          "text": "受命赴洛阳后，封常清迅速召到新兵。武牢失利后，他沿洛阳城内数处退守，最终西走至陕郡。高仙芝采纳了他退守潼关的建议。《通鉴》记他此前多次把敌情写成奏报，朝廷未见，处死时又将遗表交给监军上呈。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaoxianzhi",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v246_t217",
+            "v245_gao"
+          ],
+          "events": [
+            "v247_luoyang",
+            "v247_retreat",
+            "v247_execution"
+          ]
         }
       ],
       "sources": [
         "v245_gao",
         "v246_t216",
+        "v246_t217"
+      ]
+    },
+    {
+      "person": "t_yangaoqing",
+      "title": "颜杲卿：常山太守",
+      "dek": "与袁履谦等夺取井陉通道，联络河北诸郡响应唐廷。756年常山失陷后，与袁履谦被押往洛阳杀害。",
+      "sections": [
+        {
+          "id": "t_yangaoqing_v247_1",
+          "title": "从魏州办事到摄常山太守",
+          "text": "《旧唐书》记颜杲卿凭门荫起家，在开元年间做过魏州录事参军，后来进入范阳幕府，天宝末摄常山太守。安禄山曾荐举他，常山也在安禄山任采访使时的辖区内。看懂这种关系，才能明白为什么安禄山南下时先留下他守郡，并另外派人在井陉口驻兵。",
+          "kind": "史实与解读",
+          "people": [
+            "t_anlushan"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v43t_anlushan"
+          ]
+        },
+        {
+          "id": "t_yangaoqing_v247_2",
+          "title": "平原和常山为何分头行动",
+          "text": "颜真卿任平原太守，颜杲卿任常山太守，两人是堂兄弟，分别把持城防、动员属吏和联络近郡。平原靠近下游河道，常山可通太行山口。颜真卿派人传递消息，希望合力阻断范阳军的后路。按史料所记的往返路线看，两人并没有把部队集中到同一座城。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217",
+            "v60_jts128"
+          ],
+          "events": [
+            "v60t_m02",
+            "v247_pass"
+          ]
+        },
+        {
+          "id": "t_yangaoqing_v247_3",
+          "title": "常山先从井陉口打开局面",
+          "text": "颜杲卿与长史袁履谦等召来驻守井陉口的将领，杀其将、散其众，随后捕获高邈和何千年。常山发檄声称朝廷援军即将由此东下，一度使饶阳解围、多郡响应。列传和编年史对首名守将的姓、归附郡数各有不同，具体数字宜与记载来源一起阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yuanlvqian"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_pass"
+          ]
+        },
+        {
+          "id": "t_yangaoqing_v247_4",
+          "title": "从常山发出的战报在太原遇阻",
+          "text": "颜杲卿派儿子颜泉明等带着俘将以及奏报西行，经过太原。史书说太原方面扣留人使后另行奏报，王承业把功劳归给自己。太原是战报与援军可能经过的一站。战报如何转呈，以及后来围城时太原是否发兵，有各自的记载。",
+          "kind": "史实与解读",
+          "people": [],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_pass",
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_yangaoqing_v247_5",
+          "title": "守备耗尽后被押到洛阳",
+          "text": "史思明等围城时，常山举兵未久，能用于守城的兵力与储备有限。颜杲卿向太原求援，援军没有到达。城陷后颜杲卿和袁履谦被押送洛阳，安禄山以此前荐举之事责问颜杲卿。列传记他表明效忠唐廷，随后遇害。城破也使亲属和当地居民遭遇不同程度的离散。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yuanlvqian",
+            "t_anlushan",
+            "t_yanjiming"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217",
+            "v247_draft"
+          ],
+          "events": [
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_yangaoqing_v247_6",
+          "title": "城破之后还有多年善后",
+          "text": "唐军后来重新进入常山。收复两京后，颜泉明受颜真卿所托，走访流散亲友，寻找父亲和袁履谦遗骸。列传记不少相关人员随他回到蒲州，暂由颜真卿供给。758年的《祭侄文稿》专为季明而作，宜和列传的战后善后部分一起读，分别辨认亲属和日期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yanzhenqing",
+            "t_yuanlvqian",
+            "t_yanjiming"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v247_draft",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_recover",
+            "v247_memorial"
+          ]
+        }
+      ],
+      "sources": [
+        "v247_changshan",
+        "v246_t217",
+        "v60_jts128",
+        "v247_draft"
+      ]
+    },
+    {
+      "person": "t_yuanlvqian",
+      "title": "袁履谦：常山长史",
+      "dek": "在常山协助颜杲卿议定起兵，参与解除井陉口守军。唐廷有任其为常山太守的记载，城破后与颜杲卿一同遇害。",
+      "sections": [
+        {
+          "id": "t_yuanlvqian_v247_1",
+          "title": "常山军府里的长史",
+          "text": "安禄山派兵南下时，袁履谦任常山长史，陪同太守颜杲卿出迎。史书把两人随后密议抵抗系在这次会见之后。现存传记很少交代袁履谦的早年，能细查的履历主要从常山长史开始。这个官职让他参与郡府内部办事，也直接卷入守备决策。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_anlushan"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_pass"
+          ]
+        },
+        {
+          "id": "t_yuanlvqian_v247_2",
+          "title": "解除井陉守军的具体分工",
+          "text": "井陉口驻军防备太行山以西的唐军。颜杲卿以郡府名义召其守将来郡，袁履谦与冯虔等参与行动，解除其部众。其后另有人在驿站擒住高邈、何千年。按列传与编年史的记述，可区分袁履谦参与的行动和同日由其他属吏执行的任务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_pass"
+          ]
+        },
+        {
+          "id": "t_yuanlvqian_v247_3",
+          "title": "朝廷授职之前和之后",
+          "text": "颜杲卿派人送俘和战报入京，经过太原时被留。《旧唐书》记玄宗后来知情，擢颜杲卿并以袁履谦为常山太守。编年史说有关朝命未至，城已陷落。读到长史和太守两个称呼时，可依起兵时的实职、朝廷授命与后来有无机会履任分别理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_yuanlvqian_v247_4",
+          "title": "与常山守军一起被围",
+          "text": "起兵后形势逆转，史思明、蔡希德围常山。史书记守城者缺乏粮食和箭矢，太原援兵未至。颜杲卿与袁履谦被押到洛阳，先后在这场政治与军事冲突中遇害。他们此前在郡府共事，临城失守时仍在同一处，列传因而把两人的结局合在一段记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_yuanlvqian_v247_5",
+          "title": "家属经历了什么",
+          "text": "《旧唐书》说李光弼再入常山后让此前受拘禁的家属出狱。又记两京收复后，颜泉明在河北寻找颜、袁两家与旧属的亲眷，带一部分人到蒲州，颜真卿为他们供食并资送。城池易手只能标出战役界线，寻找亲人和安顿流散者仍延续到此后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v246_t217"
+          ],
+          "events": [
+            "v247_recover"
+          ]
+        },
+        {
+          "id": "t_yuanlvqian_v247_6",
+          "title": "一同收殓如何见于列传",
+          "text": "传记还写颜泉明在洛阳寻获颜杲卿和袁履谦遗骸，分别装殓并扶送长安。袁履谦之妻开棺，看到殓衣和颜杲卿相同。史官用这个场景写颜泉明怎样对待父亲的同僚家属。它与颜真卿祭季明所留下的文字，同属于值得分别追读的战争善后记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v247_changshan",
+            "v247_draft"
+          ],
+          "events": [
+            "v247_memorial"
+          ]
+        }
+      ],
+      "sources": [
+        "v247_changshan",
+        "v246_t217",
+        "v247_draft"
+      ]
+    },
+    {
+      "person": "t_liguangbi",
+      "title": "李光弼：由朔方分兵出井陉的唐将",
+      "dek": "早年任王忠嗣幕府军职。安史乱起，经郭子仪推荐领兵出井陉，在常山和史思明交战，后转守太原。",
+      "sections": [
+        {
+          "id": "t_liguangbi_v247_1",
+          "title": "从朔方到王忠嗣幕下",
+          "text": "《旧唐书》称李光弼家出营州柳城，父亲李楷洛曾在朔方任职。他本人也从军，天宝年间曾在朔方、河西等边军担任军职。王忠嗣补他为兵马使，领赤水军。安史之乱爆发以前，他已在多处边镇任事，战时才从这里转入河北战场。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangzhongsi"
+          ],
+          "sources": [
+            "v247_li"
+          ],
+          "events": [
+            "v245_four"
+          ]
+        },
+        {
+          "id": "t_liguangbi_v247_2",
+          "title": "郭子仪推荐后从太行西侧出兵",
+          "text": "起兵消息传到朔方后，唐军先在振武、静边、大同附近行动。玄宗要求分一军由井陉进入河北，郭子仪举荐李光弼。李光弼奉命经太行山口到常山，恰逢当地团练反正。列传和编年史所记调发人数有出入，都能看出朔方兵和地方力量一同进入战局。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v246_t217",
+            "v247_li",
+            "v43t_jts120"
+          ],
+          "events": [
+            "v247_recover"
+          ]
+        },
+        {
+          "id": "t_liguangbi_v247_3",
+          "title": "城已经收回，粮道还未稳固",
+          "text": "史思明从饶阳撤围转攻常山，继而截断常山的粮道。军马缺草料时，李光弼派车到仍有唐军驻守的石邑取草，以部队护送。郭子仪随后从井陉与他会兵。两人进战前的这一段僵持，说明控制常山之后仍得维持山口、城池和邻县之间的运输。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi"
+          ],
+          "sources": [
+            "v246_t217",
+            "v247_li"
+          ],
+          "events": [
+            "v247_recover",
+            "v247_fodder"
+          ]
+        },
+        {
+          "id": "t_liguangbi_v247_4",
+          "title": "攻下赵郡后的军纪",
+          "text": "郭子仪与李光弼会兵后，在常山附近打退史思明并攻入赵郡。《通鉴》说有唐军士卒夺取财物，李光弼在城门收回并发还居民。列传另记他祭奠战争死者，释放此前受拘者。几条记载合看，可以分别看到官军入城、军纪问题和战后安置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi"
+          ],
+          "sources": [
+            "v246_t217",
+            "v247_li",
+            "v247_changshan"
+          ],
+          "events": [
+            "v247_villages"
+          ]
+        },
+        {
+          "id": "t_liguangbi_v247_5",
+          "title": "从常山战场回到太原",
+          "text": "潼关失守促使朝廷调整河北战线。肃宗在灵武召将，李光弼随后以太原尹、北京留守等身份回到太原。列传记次年史思明等来围，李光弼组织军民整治城防并守住太原。从太行东侧的进军到转任太原，牵动的是两地兵源和各方的防守安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong"
+          ],
+          "sources": [
+            "v247_li"
+          ],
+          "events": [
+            "v43t_mawei_lingwu"
+          ]
+        },
+        {
+          "id": "t_liguangbi_v247_6",
+          "title": "九节度联军与接任东线统帅",
+          "text": "唐军收复两京后战争仍在继续。诸军围安庆绪于相州，史思明来援，各路向后撤离。列传强调李光弼所部仍能收束队伍。随后朝廷将东线军务交给李光弼，让他接掌朔方节度。这里的统兵关系已经不同于战争初年受郭子仪推荐时的两路配合。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi"
+          ],
+          "sources": [
+            "v247_li",
+            "v43t_jts120"
+          ],
+          "events": [
+            "v43t_anye"
+          ]
+        }
+      ],
+      "sources": [
+        "v247_li",
+        "v246_t217",
+        "v43t_jts120",
+        "v247_changshan"
+      ]
+    },
+    {
+      "person": "t_yanjiming",
+      "title": "颜季明：颜杲卿之子",
+      "dek": "安史之乱初年在常山事变中罹难。758年，颜真卿写下祭文悼念这位侄辈，草稿即今存《祭侄文稿》。",
+      "sections": [
+        {
+          "id": "t_yanjiming_v247_1",
+          "title": "季明的名字从哪里来",
+          "text": "颜季明是常山太守颜杲卿之子。能够直接读到他姓名的材料是颜真卿亲笔祭文，文中称他为亡侄。颜真卿是颜杲卿的堂弟，祭稿中的叔侄称呼由此而来。祭文还记季明身后获赠赞善大夫；这个称号不宜作为他生前任职的依据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v247_draft",
+            "v247_changshan"
+          ],
+          "events": [
+            "v247_memorial"
+          ]
+        },
+        {
+          "id": "t_yanjiming_v247_2",
+          "title": "在常山和平原之间传讯",
+          "text": "祭文把父子与两处郡城一起写进叙述。颜杲卿守常山，颜真卿在平原，季明受命往来传言。常山随后打开通往太行山一侧的土门，诸郡形势一度发生变化。列传还记颜真卿遣人向颜杲卿联络，所记使者不止一人，难据现存材料逐一对定出行和返程日期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing"
+          ],
+          "sources": [
+            "v247_draft",
+            "v246_t217",
+            "v247_changshan"
+          ],
+          "events": [
+            "v60t_m02",
+            "v247_pass"
+          ]
+        },
+        {
+          "id": "t_yanjiming_v247_3",
+          "title": "把围城的经过和个人行迹分开",
+          "text": "常山起兵不久，史思明、蔡希德来攻，太原援军没有到达。史书详记了颜杲卿和袁履谦被擒送往洛阳；祭文确认季明也在这场事变中遇害。现有两类记录的详略不同，尚不能用父亲的结局推定季明在最后几日的具体行踪。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yuanlvqian"
+          ],
+          "sources": [
+            "v247_draft",
+            "v246_t217",
+            "v247_changshan"
+          ],
+          "events": [
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_yanjiming_v247_4",
+          "title": "两京收复以后寻找亲人",
+          "text": "两京收复后，颜泉明受托寻找颜氏亲属、旧属及流散家眷。祭文说他带回季明遗骸，颜真卿为此准备安葬。列传另详记颜泉明寻找父亲和袁履谦遗骸、照料流散者的经过。两种材料合起来，可以看到城池收复以后，受难者的家人仍要多年奔走。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangaoqing",
+            "t_yanzhenqing",
+            "t_yuanlvqian"
+          ],
+          "sources": [
+            "v247_draft",
+            "v247_changshan"
+          ],
+          "events": [
+            "v43t_two_capitals",
+            "v247_memorial"
+          ]
+        },
+        {
+          "id": "t_yanjiming_v247_5",
+          "title": "草稿的删改留下了什么",
+          "text": "颜真卿在乾元元年九月起草祭文，写下对亲属的称呼、常山告急和季明遗骸归还。馆方释文也标出了被划去的字句。将手卷与释文放在一起看，读者可以辨认颜真卿怎样修改传讯、告急与收殓的表述。季明生年未见于这些资料，所能读到的是亲友留存的战时经历。手卷开头写有乾元元年九月三日，可据此核对祭文的纪年。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yanzhenqing",
+            "t_yangaoqing"
+          ],
+          "sources": [
+            "v247_draft"
+          ],
+          "events": [
+            "v247_memorial",
+            "v247_fall"
+          ]
+        }
+      ],
+      "sources": [
+        "v247_draft",
+        "v247_changshan",
         "v246_t217"
       ]
     }
@@ -333438,6 +334574,76 @@
         "v246_t217",
         "v245_gao"
       ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_liguangbi",
+      "role": "分兵出井陉的将领",
+      "inverse": "命其领河东军务的皇帝",
+      "note": "玄宗采纳郭子仪的举荐，令李光弼率军进入河北。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_li",
+        "v246_t217"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_yangaoqing",
+      "role": "在常山起兵的太守",
+      "inverse": "起兵时的唐朝皇帝",
+      "note": "颜杲卿向唐廷报功，获授卫尉卿。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_changshan",
+        "v246_t217"
+      ]
+    },
+    {
+      "from": "t_xuanzong",
+      "to": "t_yuanlvqian",
+      "role": "常山守臣",
+      "inverse": "下诏授职的唐朝皇帝",
+      "note": "列传记玄宗下诏授袁履谦为常山太守。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_changshan"
+      ]
+    },
+    {
+      "from": "t_yanzhenqing",
+      "to": "t_yangaoqing",
+      "role": "堂兄、常山太守",
+      "inverse": "堂弟、平原太守",
+      "note": "两人分守平原、常山并相互传讯。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_changshan",
+        "v246_t217"
+      ]
+    },
+    {
+      "from": "t_yangaoqing",
+      "to": "t_yuanlvqian",
+      "role": "共守常山的长史",
+      "inverse": "共守常山的太守",
+      "note": "二人在常山一同起兵，城陷后均遇害。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_changshan",
+        "v246_t217"
+      ]
+    },
+    {
+      "from": "t_yanzhenqing",
+      "to": "t_yanjiming",
+      "role": "祭文所悼念的侄辈",
+      "inverse": "写祭文悼念他的叔辈",
+      "note": "颜真卿于乾元元年作祭文悼念颜季明。",
+      "period": "安史之乱初期及战后寻亲",
+      "sources": [
+        "v247_draft"
+      ]
     }
   ],
   "dynasties": [
@@ -334271,7 +335477,12 @@
         {
           "id": "tang-transformation",
           "title": "安史以后是结构转型，不是一百五十年连续衰败",
-          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。"
+          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。\n\n乱起之初，可以同时读洛阳、潼关与河北。安禄山军渡河攻下洛阳，唐军退到潼关重整。河北的常山与平原分头举兵，争夺穿越太行的井陉通道；清河地方仓库也卷入调粮和募兵。常山在756年陷落，颜真卿于758年写下《祭侄文稿》，留下家族如何记住这场战事的手迹。",
+          "sources": [
+            "v246_t217",
+            "v247_changshan",
+            "v247_draft"
+          ]
         }
       ],
       "sources": [
@@ -334382,7 +335593,9 @@
         "v246_t216",
         "v246_t217",
         "v246_stele",
-        "v246_horse"
+        "v246_horse",
+        "v247_changshan",
+        "v247_draft"
       ]
     },
     {
@@ -340887,7 +342100,10 @@
         "t_yangshenjing",
         "t_geluofeng",
         "t_geshuhan",
-        "t_fengchangqing"
+        "t_fengchangqing",
+        "t_yangaoqing",
+        "t_yuanlvqian",
+        "t_liguangbi"
       ],
       "events": [
         "v43t_ruizong_abdication",
@@ -341138,7 +342354,22 @@
         "v246_shence",
         "v246_weijiansu",
         "v246_rain",
-        "v246_horses"
+        "v246_horses",
+        "v247_taiyuan",
+        "v247_recruit",
+        "v247_cross",
+        "v247_luoyang",
+        "v247_retreat",
+        "v247_execution",
+        "v247_command",
+        "v60t_m02",
+        "v247_pass",
+        "v247_yan_court",
+        "v247_fall",
+        "v247_recover",
+        "v247_supply",
+        "v247_fodder",
+        "v247_villages"
       ],
       "sources": [
         "v43t_jts8",
@@ -341197,7 +342428,8 @@
         "v246_t216",
         "v246_t217",
         "v246_stele",
-        "v246_horse"
+        "v246_horse",
+        "v247_changshan"
       ],
       "note": ""
     },
@@ -341225,14 +342457,16 @@
         "v43t_salt_monopoly",
         "v43t_anye",
         "v43t_libai_yongwang",
-        "v60t_c05"
+        "v60t_c05",
+        "v247_memorial"
       ],
       "sources": [
         "v43t_jts10",
         "v43t_jts190b",
         "v43t_xts202",
         "v60_jts130",
-        "v60_jts128"
+        "v60_jts128",
+        "v247_draft"
       ],
       "note": ""
     },

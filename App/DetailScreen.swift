@@ -47,7 +47,13 @@ struct DetailScreen: View {
     func objectContent(_ o: Artifact) -> some View {
         Group {
             title(o.collectionCategory.title, o.title)
-            if let image = o.image { LocalImage(name: image).frame(maxWidth: .infinity).frame(height: 290).accessibilityLabel(o.title) }
+            if let image = o.image {
+                LocalImage(name: image)
+                    .frame(maxHeight: 290)
+                    .frame(maxWidth: .infinity)
+                    .accessibilityLabel(o.title)
+                    .accessibilityIdentifier("artifactImage")
+            }
             Text(o.subtitle).font(.headline).foregroundStyle(Theme.muted)
             Text(o.body).lineSpacing(6)
             block(o.collectionCategory.detailNoteTitle, o.note)
