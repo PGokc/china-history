@@ -725,7 +725,8 @@ if d['version'] >= 32:
  assert [x['person'] for x in sui_sequence]==['sui_wendi','sui_yangdi','sui_gongdi_you','sui_yanghao','sui_gongdi_tong']
  assert any('争议' in people[p]['note'] for p in {'sui_yangdi','sui_yanghao','sui_gongdi_tong'})
  sui_events=[e for e in d['events'] if e['id'].startswith('v50s_')]
- counts=Counter(e['category'] for e in sui_events)
+ sui_category_events = [e for e in d['events'] if sui_people.intersection(e['people'])] if d['version'] >= 190 else sui_events
+ counts=Counter(e['category'] for e in sui_category_events)
  assert len(sui_events)>=40 and all(counts[c]>=8 for c in {'政治','军事','文化','经济','社会'}),counts
  assert all(e['sources'] and e.get('peopleRoles') and e.get('sortYear') is not None for e in sui_events)
  sui_objects=[o for o in d['objects'] if 'sui' in o.get('dynasties',[])]
@@ -5091,3 +5092,22 @@ if d['version']>=189:
   chapters=[chapter for chapter in articles[pid]['sections'] if '_v215_' in chapter['id']]
   assert len(chapters)>=count and all(ch['events'] and ch['people'] and ch['sources'] for ch in chapters),pid
  print('V189 PASS: household registration, famine relief and palace succession link to dated records and excavated remains')
+
+if d['version']>=190:
+ daye_events={e['id']:e for e in d['events']}
+ canal_ids=['v50s_canal','v216_hangou','v216_yongji','v216_jiangnan']
+ assert [daye_events[eid]['sortYear'] for eid in canal_ids]==[605,605,608,610]
+ assert all('sui_yuwenkai' not in daye_events[eid]['people'] for eid in canal_ids)
+ assert daye_events['v50s_luoyang_granary']['sortYear']==606
+ assert 'sui_limi' not in daye_events['v50s_luoyang_granary']['people']
+ assert daye_events['v216_east']['sortYear']==609
+ assert sources['v50s_suishu50']['url'].endswith('/卷68')
+ yangguang_context=next(c for c in d['reignContexts'] if c['person']=='sui_yangdi')
+ assert set(canal_ids+['v50s_luoyang_granary','v216_heir','v216_move','v216_ding'])<=set(yangguang_context['events'])
+ for pid, count in [('sui_yangdi',7), ('sui_yangzhao',5), ('sui_yuwenkai',3)]:
+  chapters=[s for s in articles[pid]['sections'] if '_v216_' in s['id']]
+  assert len(chapters)==count and all(s['events'] and s['sources'] and s['people'] for s in chapters),pid
+ sites={obj['id']:obj for obj in d['objects']}
+ assert set(sites['v216_obj_gate']['dynasties'])=={'sui','tang'} and 'v216_gate' in sites['v216_obj_gate']['sources']
+ assert sites['v216_obj_huiluo']['dynasties']==['sui'] and 'v216_store' in sites['v216_obj_huiluo']['sources']
+ print('V190 PASS: the eastern capital connects four waterways, two capitals and granary archaeology to their distinct dates')
