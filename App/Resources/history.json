@@ -1,5 +1,5 @@
 {
-  "version": 226,
+  "version": 227,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3639,7 +3639,9 @@
         "v251_xian",
         "v251_qi",
         "v43t_jts48",
-        "v252_t"
+        "v252_t",
+        "v253_t",
+        "v253_queen"
       ],
       "dynasty": "tang"
     },
@@ -3657,7 +3659,10 @@
       "sources": [
         "v43t_jts11",
         "v43t_jts10",
-        "v250_t220"
+        "v250_t220",
+        "v253_t",
+        "v253_queen",
+        "v253_fu"
       ],
       "dynasty": "tang"
     },
@@ -4043,7 +4048,9 @@
       "note": "生平据正史及相关作品；史家褒贬与后世传说须分别理解。",
       "parent": null,
       "sources": [
-        "v43t_jts123"
+        "v43t_jts123",
+        "v252_t",
+        "v253_t"
       ],
       "dynasty": "tang"
     },
@@ -26902,7 +26909,8 @@
         "v249_t219",
         "v247_li",
         "v43t_jts10",
-        "v252_t"
+        "v252_t",
+        "v253_t"
       ]
     },
     {
@@ -26960,6 +26968,84 @@
         "v252_t",
         "v252_yu",
         "v252_new_yu"
+      ]
+    },
+    {
+      "id": "t_lifuguo",
+      "name": "李辅国",
+      "call": "由东宫近侍掌禁兵，参与代宗即位",
+      "summary": "安史之乱中随李亨赴灵武，从传诏、经手文书逐渐掌握禁兵。参与迁玄宗至西内及肃宗死前后的宫廷政变。",
+      "note": "他先后掌管的文书、禁兵与宰相职任有不同的起止时间。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v252_t",
+        "v253_t",
+        "v253_fu",
+        "v253_queen",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "id": "t_suzong_zhang",
+      "name": "张皇后",
+      "call": "唐肃宗皇后，参与战时宫廷政治",
+      "summary": "安史之乱中随李亨赴灵武，后来被册为皇后。她曾与李辅国合作，肃宗病重时两方冲突，张氏在政变中被杀。",
+      "note": "史书以姓氏记载她，张氏的亲生子与肃宗太子李豫应区分。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v253_queen",
+        "v252_t",
+        "v253_t",
+        "v43t_jts10",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "id": "t_puguhuaien",
+      "name": "仆固怀恩",
+      "call": "朔方将领，多次联络回纥",
+      "summary": "铁勒仆骨部出身，随郭子仪、李光弼作战，曾奉命统回纥援军。邙山前与李光弼意见不合，后参与平定安史之乱。",
+      "note": "仆固是复姓，正史也用仆骨指其早期部落。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v253_pugu",
+        "v252_t",
+        "v253_t",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "id": "t_shichaoyi",
+      "name": "史朝义",
+      "call": "继父掌燕，难以调动各镇旧将",
+      "summary": "史思明之子，曾为燕怀王。部将发动政变杀史思明后，他于洛阳称帝。其部将相继归唐后，燕政权瓦解。",
+      "note": "正史对他最后如何死亡存在不同记载。",
+      "parent": "t_shisiming",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "安史之乱前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v251_shi",
+        "v253_t",
+        "v43t_jts11",
+        "v252_t"
       ]
     }
   ],
@@ -39251,6 +39337,60 @@
       "title": "《全唐诗》卷二百一十七·《石壕吏》",
       "url": "https://zh.wikisource.org/wiki/全唐詩/卷217#石壕吏",
       "note": "收录诗歌全文，注文提到陕县石壕镇。同卷还可查《新安吏》《潼关吏》等篇。"
+    },
+    {
+      "id": "v253_t",
+      "title": "《资治通鉴》卷二百二十二",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷222",
+      "note": "记761—762年的邙山战事、江淮财政、岁首调整和宫廷交接。"
+    },
+    {
+      "id": "v253_siku",
+      "title": "四库全书本《资治通鉴》卷二百二十二",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑_(四庫全書本)/卷222",
+      "note": "胡三省注解释762年仍按建寅月列在岁首，又载白著发生于建寅月。"
+    },
+    {
+      "id": "v253_fu",
+      "title": "《旧唐书》卷一百八十四·李辅国传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷184#李輔國",
+      "note": "可核内侍职任、灵武从驾、禁兵、两朝任免及史书记载的死亡经过。"
+    },
+    {
+      "id": "v253_queen",
+      "title": "《旧唐书》卷五十二·肃宗张皇后",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷52#肅宗張皇后",
+      "note": "载张氏随李亨转往灵武、册后、诸子及肃宗末年宫变。"
+    },
+    {
+      "id": "v253_pugu",
+      "title": "《旧唐书》卷一百二十一·仆固怀恩传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷121#仆固懷恩",
+      "note": "记录其朔方军职、铁勒家世、与回纥的婚姻关系和战后变化。"
+    },
+    {
+      "id": "v253_museum",
+      "title": "无锡博物院｜泉流四海·历代金属货币展",
+      "url": "https://www.wxmuseum.cn/Wap/Exhibition/TemporaryDetails/2aae009e-4a25-4cd7-ba6a-234a23778667",
+      "note": "展览将得壹元宝和顺天元宝同列，注明为安史之乱期间史思明所铸。"
+    },
+    {
+      "id": "v253_gd",
+      "title": "广东省博物馆｜馆藏钱币名录",
+      "url": "https://www.gdmuseum.org.cn/cn/col73/list_23",
+      "note": "名录第1107、1108项分别登记顺天元宝、得壹元宝两种铜钱。"
+    },
+    {
+      "id": "v253_photo",
+      "title": "Scott Semans World Coins｜顺天元宝正反面",
+      "url": "https://commons.wikimedia.org/wiki/File:Shun_Tian_Yuan_Bao_(順天元寶)_-_Great_Yan_Dynasty_-_Scott_Semans.jpg",
+      "note": "图中为一枚钱的正反面，背面穿孔上方有纹。来源页列有图像作者及许可。"
+    },
+    {
+      "id": "v253_license",
+      "title": "Creative Commons｜署名 3.0 许可",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "顺天元宝照片的再使用许可。"
     }
   ],
   "relations": [
@@ -125248,19 +125388,25 @@
         "t_suzong",
         "t_duhongjian",
         "t_peimian",
-        "t_litan"
+        "t_litan",
+        "t_lifuguo",
+        "t_suzong_zhang"
       ],
       "peopleRoles": {
         "t_suzong": "在灵武即位",
         "t_duhongjian": "参与拟礼与劝进",
         "t_peimian": "劝进并于即位后拜相",
-        "t_litan": "随行至灵武"
+        "t_litan": "随行至灵武",
+        "t_lifuguo": "从李亨赴灵武，参与行在政务",
+        "t_suzong_zhang": "随李亨赴灵武"
       },
       "sources": [
         "v248_t",
         "v43t_jts10",
         "v248_du",
-        "v248_pei"
+        "v248_pei",
+        "v253_fu",
+        "v253_queen"
       ],
       "objects": []
     },
@@ -126099,20 +126245,23 @@
         "t_daizong",
         "t_guoziyi",
         "t_suzong",
-        "t_lisiye"
+        "t_lisiye",
+        "t_puguhuaien"
       ],
       "peopleRoles": {
         "t_daizong": "总领诸军",
         "t_guoziyi": "领中军",
         "t_suzong": "遣元帅领兵收复长安",
-        "t_lisiye": "随官军在香积寺北迎战燕军"
+        "t_lisiye": "随官军在香积寺北迎战燕军",
+        "t_puguhuaien": "随朔方诸军参与收复长安"
       },
       "sources": [
         "v250_t220",
         "v43t_jts10",
         "v43t_jts11",
         "v43t_jts120",
-        "v252_li"
+        "v252_li",
+        "v253_pugu"
       ],
       "objects": []
     },
@@ -126778,14 +126927,18 @@
       "impact": "收复两京后的援兵属于新一轮动员。唐军、回纥部队和燕军在河北还有新的交战，各军去向可分时段追索。",
       "people": [
         "t_suzong",
-        "t_anqingxu"
+        "t_anqingxu",
+        "t_puguhuaien"
       ],
       "peopleRoles": {
         "t_suzong": "命仆固怀恩统领援军",
-        "t_anqingxu": "燕军主要对手"
+        "t_anqingxu": "燕军主要对手",
+        "t_puguhuaien": "奉命统回纥援军"
       },
       "sources": [
-        "v250_t220"
+        "v250_t220",
+        "v253_pugu",
+        "v252_t"
       ],
       "objects": []
     },
@@ -127023,11 +127176,13 @@
       "impact": "他在本年正月于魏州自称大圣燕王。燕王、兼并安庆绪所部、燕帝三阶段相继发生。",
       "people": [
         "t_shisiming",
-        "t_anqingxu"
+        "t_anqingxu",
+        "t_shichaoyi"
       ],
       "peopleRoles": {
         "t_shisiming": "称帝并重新安排朝廷职任",
-        "t_anqingxu": "前一月被杀"
+        "t_anqingxu": "前一月被杀",
+        "t_shichaoyi": "受封怀王"
       },
       "sources": [
         "v252_t",
@@ -127048,18 +127203,21 @@
         "t_suzong",
         "t_guoziyi",
         "t_liguangbi",
-        "t_yuchaoen"
+        "t_yuchaoen",
+        "t_puguhuaien"
       ],
       "peopleRoles": {
         "t_suzong": "召回郭子仪并任命新帅",
         "t_guoziyi": "还京交出军权",
         "t_liguangbi": "代掌朔方并管行营",
-        "t_yuchaoen": "向肃宗指责郭子仪"
+        "t_yuchaoen": "向肃宗指责郭子仪",
+        "t_puguhuaien": "劝同僚听从换帅诏命"
       },
       "sources": [
         "v252_t",
         "v252_yu",
-        "v43t_jts10"
+        "v43t_jts10",
+        "v253_pugu"
       ],
       "objects": []
     },
@@ -127166,15 +127324,18 @@
       "impact": "河阳各城、河中的沙洲及连接道路可以相互支应。守住它们使燕军难以把取得洛阳的成果继续向北或向西扩大。",
       "people": [
         "t_liguangbi",
-        "t_shisiming"
+        "t_shisiming",
+        "t_puguhuaien"
       ],
       "peopleRoles": {
         "t_liguangbi": "调度诸城守军并指挥反击",
-        "t_shisiming": "领燕军攻河阳"
+        "t_shisiming": "领燕军攻河阳",
+        "t_puguhuaien": "随李光弼参加河阳作战"
       },
       "sources": [
         "v252_t",
-        "v251_shi"
+        "v251_shi",
+        "v253_pugu"
       ],
       "objects": []
     },
@@ -127224,6 +127385,666 @@
       "objects": [
         "v251_obj_qianyuan"
       ]
+    },
+    {
+      "id": "v253_queen",
+      "title": "肃宗册张氏为皇后",
+      "year": "乾元元年四月（758）",
+      "sortYear": 758,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "据《旧唐书》后妃传，张氏随李亨北行灵武后受封，至乾元元年四月正式册为皇后。她所生的李佋、李侗与肃宗后来册立的太子李豫属于不同母系。",
+      "impact": "册后确立张氏在宫中的名位。她后来与李辅国合作又决裂，此后参与的宫中事务还可分年阅读。",
+      "people": [
+        "t_suzong_zhang",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong_zhang": "获册为皇后",
+        "t_suzong": "册立张氏"
+      },
+      "sources": [
+        "v253_queen",
+        "v43t_jts10"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_decrees",
+      "title": "李岘要求制敕归中书，肃宗限制口敕追索",
+      "year": "乾元二年四月（759）",
+      "sortYear": 759,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李辅国通过内侍与禁军干预部分奏令、追索和审案。李岘入相后，要求制敕由中书发出。肃宗随后下诏，未经正式宣发不得执行有关处分，并命各司归办其事。",
+      "impact": "诏书限制的是特定口敕和案件处理方式。李辅国仍在朝中担任军务，后来还推动迁玄宗居西内。",
+      "people": [
+        "t_lifuguo",
+        "t_lixian_qianyuan",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_lifuguo": "所设察事与部分处分受到限制",
+        "t_lixian_qianyuan": "要求制敕由中书出",
+        "t_suzong": "颁令限制口敕执行"
+      },
+      "sources": [
+        "v252_t",
+        "v253_fu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_qinyang",
+      "title": "李光弼在沁水击退怀州援军",
+      "year": "乾元三年二月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "李光弼围攻怀州，史思明来援，李光弼率部迎击于沁水。围城并未随援军退去而立即结束，随后仍有怀州城下与河阳附近的战事。",
+      "impact": "河阳守军由防御黄河渡桥转为争取河北一侧的据点，围城、迎击援军和最终攻克各有日期。",
+      "people": [
+        "t_liguangbi",
+        "t_shisiming"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "围怀州并迎战",
+        "t_shisiming": "发兵救援怀州"
+      },
+      "sources": [
+        "v252_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_wucheng",
+      "title": "肃宗改元上元，追谥姜太公为武成王",
+      "year": "乾元三年闰四月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "颁赦改元时，朝廷追谥太公望为武成王，选择历代名将配享。诏令同时停办若干中祀、下祀及杂祀。",
+      "impact": "祭典一边调整常设祭祀，一边提高太公望在国家礼制中的地位。此前武庙已有制度基础，此次重点在追号与配享。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "颁布改元及祭典调整"
+      },
+      "sources": [
+        "v252_t",
+        "v43t_jts10"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_liu",
+      "title": "刘晏由京兆尹转掌度支、铸钱与盐铁",
+      "year": "上元元年五月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "朝廷以京兆尹刘晏为户部侍郎，兼充度支、铸钱、盐铁等使。此时军费尚重，乾元钱和旧钱并行，地方仍要维持物资收运。",
+      "impact": "这是刘晏在肃宗朝的财计任用。后来外调以及代宗朝复任，应依任命时间区分。",
+      "people": [
+        "t_liuyan",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "以户部侍郎领财计使职",
+        "t_suzong": "任用刘晏"
+      },
+      "sources": [
+        "v252_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_discount",
+      "title": "唐廷先改京畿钱价，再推重轮当三十",
+      "year": "上元元年六月至七月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "饥荒与私铸并见，单靠缉捕难以抑止私铸。朝廷六月令京畿开元钱与乾元小钱同以十计，重轮钱以三十计。七月又令各地重轮钱依京畿折值。",
+      "impact": "在六月京畿诏中，重轮对开元为三比一。七月敕令着重推行重轮折值，市面实际如何交易仍有地域差异。",
+      "people": [
+        "t_suzong",
+        "t_liuyan"
+      ],
+      "peopleRoles": {
+        "t_suzong": "先后颁京畿与诸州敕令",
+        "t_liuyan": "同期掌铸钱等财计使职"
+      },
+      "sources": [
+        "v252_t",
+        "v43t_jts48"
+      ],
+      "objects": [
+        "v251_obj_qianyuan"
+      ]
+    },
+    {
+      "id": "v253_yan_coin",
+      "title": "洛阳战时铸钱，史思明所铸大钱以一当百",
+      "year": "上元元年（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "史思明占有洛阳期间发行得壹元宝、顺天元宝。《资治通鉴》在760年的叙事中记两钱规定一枚抵百枚开元钱，无锡博物院也将二者列为史思明所铸。",
+      "impact": "一当百是史书记载的折算办法。钱面、钱背可由实物核对，各钱确切开铸月份和长期购买力难由钱币本身判断。",
+      "people": [
+        "t_shisiming"
+      ],
+      "peopleRoles": {
+        "t_shisiming": "其政权铸行两种元宝钱"
+      },
+      "sources": [
+        "v252_t",
+        "v253_museum",
+        "v253_gd"
+      ],
+      "objects": [
+        "v253_obj_shuntian"
+      ]
+    },
+    {
+      "id": "v253_move",
+      "title": "李辅国率禁兵迫使玄宗由兴庆宫迁西内",
+      "year": "上元元年七月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李辅国称奉肃宗之命，借出游引太上皇玄宗进入西内，并用骑兵遮道，迫其改居太极宫甘露殿。高力士随行交涉。事后李辅国等向肃宗请罪，肃宗安抚诸将。",
+      "impact": "兴庆宫接近坊市，玄宗从成都返回后曾在此接见旧臣。西内的卫士与陪侍人员随后更换，原有往来受到限制。",
+      "people": [
+        "t_xuanzong",
+        "t_lifuguo",
+        "t_gaolishi",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "被迫迁入西内",
+        "t_lifuguo": "以禁骑推动迁宫",
+        "t_gaolishi": "在途中随侍玄宗并交涉",
+        "t_suzong": "事后接见并安抚诸将"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t",
+        "v253_fu"
+      ],
+      "objects": [
+        "v239_obj_xingqing"
+      ]
+    },
+    {
+      "id": "v253_attendants",
+      "title": "高力士流巫州，玄宗旧日陪侍陆续离开",
+      "year": "上元元年七月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "玄宗迁宫后，高力士流放巫州，王承恩、魏悦也被遣往外州，陈玄礼致仕，玉真公主移居道观。肃宗另派宫人及两位公主照料太上皇饮食起居。",
+      "impact": "判流、致仕、迁居各有不同身份与含义。把这些人员去向与宫殿地理并读，可以看见迁宫怎样改变太上皇的日常生活。",
+      "people": [
+        "t_xuanzong",
+        "t_gaolishi",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "原有陪侍陆续离开",
+        "t_gaolishi": "被流放巫州",
+        "t_suzong": "另派宫人与公主照料"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t",
+        "v253_fu"
+      ],
+      "objects": [
+        "v239_obj_xingqing"
+      ]
+    },
+    {
+      "id": "v253_jiangling",
+      "title": "荆州升江陵府，朝廷置南都",
+      "year": "上元元年九月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "荆南节度使吕諲建议在荆州设置南都。朝廷采纳，改荆州为江陵府，并设永平军团练兵。",
+      "impact": "江陵连接长江上下游，也是战时州镇布防的一处据点。南都名号在761年撤去，次年又恢复。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "采纳吕諲建议设置南都"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_liu_zhan",
+      "title": "刘展持印赴任，江淮旧将奉密令拒战",
+      "year": "上元元年十一月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "肃宗表面上任刘展为江淮方面的都统，同时密令旧任李峘、邓景山设法拘捕他。刘展取得印节，带宋州兵赴任。两边交战并互指对方反叛，州县难辨该听谁。",
+      "impact": "公开任命与秘密命令并行，使本应负责租赋和军务的地区陷入战争。李峘是李岘的兄长，两人在肃宗朝的职任不同。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "发任命书并密令旧将拘捕"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_huaizhou",
+      "title": "怀州围城百余日，李光弼擒安太清",
+      "year": "上元元年十一月（760）",
+      "sortYear": 760,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "唐军经历此前数次争夺后攻下怀州，俘获领燕军守城的安太清。《通鉴》另记这段围城经历百余日。",
+      "impact": "此役使唐军在河阳以北得到据点。次年邙山战败后，唐军又相继失去河阳和怀州。",
+      "people": [
+        "t_liguangbi",
+        "t_shisiming"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "指挥围攻并擒守将",
+        "t_shisiming": "所部失去怀州"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_jianghuai",
+      "title": "刘展兵败，平卢军在江淮剽掠",
+      "year": "上元二年正月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "刘展占据广陵、润州等地后，田神功等分道渡江，刘展战败被杀，余部陆续被击破。《通鉴》记平卢军入境后剽掠持续多日。",
+      "impact": "江淮原是北方军粮和税赋的重要来源，战事同时伤及地方居民和供运秩序。平乱与其后军队行为需分开看。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "在位时唐军平刘展"
+      },
+      "sources": [
+        "v252_t",
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_mang",
+      "title": "邙山之败后，唐军失河阳与怀州",
+      "year": "上元二年二月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "鱼朝恩与仆固怀恩主张急取东都，李光弼认为燕军尚强。出师后，李光弼拟依险列阵，仆固怀恩令所部列于平地。燕军乘阵未定进攻，唐军败退。",
+      "impact": "李光弼、仆固怀恩退至闻喜，鱼朝恩、卫伯玉退回陕州，李抱玉也撤离河阳。此役与762年联军在邙山击败史朝义是两次战事。",
+      "people": [
+        "t_liguangbi",
+        "t_puguhuaien",
+        "t_yuchaoen",
+        "t_shisiming"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "反对急进并主张依险列阵",
+        "t_puguhuaien": "主张进军，列阵平地",
+        "t_yuchaoen": "多次向朝廷力主攻洛阳",
+        "t_shisiming": "乘对手未布置妥当进攻"
+      },
+      "sources": [
+        "v253_t",
+        "v253_pugu",
+        "v252_yu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_yan_transfer",
+      "title": "史思明遇害，史朝义继位改元显圣",
+      "year": "上元二年三月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "史思明东线虽获胜，西向用兵时却与史朝义部发生冲突。骆悦等拘禁并杀死史思明，史朝义在洛阳继位，改元显圣。随后范阳也出现争斗。",
+      "impact": "史朝义继承了燕的帝号。各镇多由父辈旧将统治，史书同时指出他很难召集各镇兵力。不同史书对范阳争斗中的人名与细节有出入。",
+      "people": [
+        "t_shisiming",
+        "t_shichaoyi"
+      ],
+      "peopleRoles": {
+        "t_shisiming": "被史朝义部将拘禁并杀害",
+        "t_shichaoyi": "继位并改元显圣"
+      },
+      "sources": [
+        "v253_t",
+        "v251_shi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_linhuai",
+      "title": "李光弼再领行营，出镇临淮",
+      "year": "上元二年五月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "邙山失利后，李光弼上表自请贬降，先领河中。数月后朝廷复任他为河南副元帅，出镇临淮，统领河南、淮南等处行营。",
+      "impact": "改任使他的职责从河阳渡河线伸向徐州、宋州与淮河方向。《通鉴》列八道，《旧唐书·肃宗纪》记五道，两者均记此次出镇临淮。",
+      "people": [
+        "t_liguangbi",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_liguangbi": "重新受命统领多道行营",
+        "t_suzong": "改授职任并令其出镇"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_eclipse",
+      "title": "唐历七月朔记日全食",
+      "year": "上元二年七月1日（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "《通鉴》记这次日食达到全食，天上可见大星。七月朔是当月第一日，史书还以癸未记日干支。",
+      "impact": "编年史中的天象时常精确到哪一日，可作为校对日序的线索。古历七月初一和现代公历七月一日属于不同历法。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "在位期间出现该天象"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_calendar",
+      "title": "唐廷去上元年号，改以建子月为岁首",
+      "year": "上元二年九月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "肃宗下诏停用上元年号，此后只称元年，以建子月为岁首，改用地支称月。同时撤去四京与南都的名号。",
+      "impact": "建子约当旧制十一月，次年建巳约当原来的四月。宝应元年又恢复建寅为正月，史籍在这几年可见不同纪月写法。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "改纪年、岁首与都城名号"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_famine",
+      "title": "江淮大饥，战后仓库支出又遭追验",
+      "year": "上元二年九月至十月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "编年史记江淮严重饥荒。此前急募军队曾动用州县仓库，后来财计官请求核验支出。因仓促发放和物资散失，有将领变卖产业补偿。",
+      "impact": "居民缺粮与军中追账分别有记载。两者同处江淮战后，不能据此把饥荒单纯归于一项政策。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "在位时江淮发生严重饥荒"
+      },
+      "sources": [
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_finance",
+      "title": "刘晏出为通州刺史，元载接掌财计",
+      "year": "无年号元年十一月（761）",
+      "sortYear": 761,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "京师追查与燕军接触的指控，牵涉严庄，刘晏也被弹劾并贬为通州刺史。元载继任度支、铸钱、盐铁等使，兼经办江淮转运。",
+      "impact": "从刘晏到元载，财政机构继续负责盐、钱与运输。该月史籍称建子月，约当旧制十一月。",
+      "people": [
+        "t_liuyan",
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_liuyan": "由京师出任通州刺史",
+        "t_suzong": "改用元载掌财计"
+      },
+      "sources": [
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_tax",
+      "title": "元载在江淮追征积欠，民间称为白著",
+      "year": "无年号元年正月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "元载按籍追查多年租调欠纳和逃户，令县吏督收。《通鉴》称执行中常依现有粟帛取财，有人相聚山泽，地方官难以禁制。",
+      "impact": "旧账中的欠纳与现实家产被混同，加重兵荒后的家庭压力。旧史记录的是强征情形，个别比例不能当作普遍税率。四库全书本《通鉴》记为建寅月。",
+      "people": [
+        "t_suzong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "在位时江淮按旧籍追征"
+      },
+      "sources": [
+        "v253_t",
+        "v253_siku"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_mutiny",
+      "title": "绛州粮饷不足，军士哗变，朝廷发米布",
+      "year": "无年号元年二月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "绛州没有足够存粮，又逢民间饥饿，行营将士粮赐不足。李国贞多次上报尚无回音。王元振借修都统住宅的传言发动兵变，李国贞被杀。",
+      "impact": "朝廷担心绛州与太原乱军串联，命郭子仪出面，并从京师发绢、布和米供军。绛州催缴也受到当地饥荒的限制。",
+      "people": [
+        "t_suzong",
+        "t_guoziyi"
+      ],
+      "peopleRoles": {
+        "t_suzong": "重新任用郭子仪并发物资",
+        "t_guoziyi": "受命赴河东整顿军队"
+      },
+      "sources": [
+        "v253_t"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_xu_death",
+      "title": "玄宗在太极宫去世，肃宗病中发哀",
+      "year": "无年号元年四月5日（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "建巳月甲寅，玄宗在太极宫神龙殿去世。肃宗病中在内殿发哀，群臣在太极殿行礼。朝廷命苗晋卿主持相关事务。",
+      "impact": "史籍的建巳月对应旧制四月，甲寅为月内第五日。肃宗随后命太子监国，改元与继位各有次序。",
+      "people": [
+        "t_xuanzong",
+        "t_suzong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong": "去世于神龙殿",
+        "t_suzong": "病中主持举哀并安排监国",
+        "t_daizong": "受命参与监国"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10",
+        "v43t_jts9"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_baoying",
+      "title": "改元宝应，恢复以建寅为正月",
+      "year": "宝应元年四月15日（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "建巳月甲子，肃宗颁制改元宝应，并恢复以建寅为正月和旧的月数。诏书同时宣布赦免。",
+      "impact": "改元日期据《通鉴》。《旧唐书·肃宗纪》将改元与次日的监国诏并记。两书都载肃宗去世前改元，代宗继位后沿用。",
+      "people": [
+        "t_suzong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_suzong": "颁制改元并恢复旧月序",
+        "t_daizong": "即位后沿用宝应年号"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_palace",
+      "title": "肃宗病危，张皇后与李辅国争夺宫门",
+      "year": "宝应元年四月16日至18日（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "张皇后先邀太子李豫对付李辅国，太子未从，她改与越王李系策划。程元振得知后与李辅国调禁兵，拦住太子并拘捕李系等人。肃宗去世后，张皇后与李系等被杀。",
+      "impact": "宫变的胜负取决于可动员的禁兵以及谁控制宫门。张皇后曾与李辅国合作，双方后来决裂。太子正式即位在两天后。",
+      "people": [
+        "t_suzong_zhang",
+        "t_lifuguo",
+        "t_suzong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_suzong_zhang": "联络越王李系，后被杀",
+        "t_lifuguo": "与程元振调兵控制宫门",
+        "t_suzong": "病危后去世",
+        "t_daizong": "入宫途中被带到飞龙厩"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts10",
+        "v43t_jts11",
+        "v253_queen",
+        "v253_fu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_accession",
+      "title": "宣遗诏后，太子李豫即位",
+      "year": "宝应元年四月20日（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "按《通鉴》记载，肃宗去世后的次日，朝廷在两仪殿发丧并宣遗诏。再下一日，李豫即皇帝位，是为唐代宗。",
+      "impact": "监国、宫廷冲突、宣遗诏和即位各有时点。新朝仍要应对史朝义控制的地区及参与拥立的近侍。",
+      "people": [
+        "t_daizong",
+        "t_lifuguo"
+      ],
+      "peopleRoles": {
+        "t_daizong": "继位为唐代宗",
+        "t_lifuguo": "此前以禁兵参与接班过程"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v253_par",
+      "title": "代宗诏乾元大小钱皆一当一",
+      "year": "宝应元年五月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "代宗即位后不久，下令乾元大小钱均按一枚计。此前唐廷曾铸当十钱与重轮当五十钱。《旧唐书·代宗纪》还记五月一度按二、三折算重棱小钱和大钱，随后乾元大小钱改为一当一。",
+      "impact": "朝廷逐步改变大钱折算，最终让不同面额的乾元钱按同一枚数计。实物的尺寸、钱文与背面版式仍各有差异。",
+      "people": [
+        "t_daizong",
+        "t_diwuqi"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时统一乾元钱折值",
+        "t_diwuqi": "曾推动铸乾元新钱"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts48",
+        "v43t_jts11"
+      ],
+      "objects": [
+        "v251_obj_qianyuan"
+      ]
+    },
+    {
+      "id": "v253_disarm",
+      "title": "代宗解除李辅国军职，程元振接任",
+      "year": "宝应元年六月（762）",
+      "sortYear": 762,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李辅国在代宗即位后号尚父，五月又领中书令。六月代宗解除他的元帅行军司马和兵部尚书职，以程元振代掌元帅府事务，令李辅国出居外第，随后停其兼中书令。",
+      "impact": "这几次任免分开解除军务和相位。李辅国退出宫中，并未使近侍掌握军权的做法立即结束。",
+      "people": [
+        "t_daizong",
+        "t_lifuguo"
+      ],
+      "peopleRoles": {
+        "t_daizong": "分步骤收回李辅国军政职任",
+        "t_lifuguo": "交出军职与相位"
+      },
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v253_fu"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -135026,6 +135847,28 @@
         "v252_shihao",
         "v252_t"
       ]
+    },
+    {
+      "id": "v253_obj_shuntian",
+      "title": "顺天元宝",
+      "subtitle": "洛阳战时钱币的正反两面",
+      "image": "heritage_t_shuntian",
+      "symbol": "circle.grid.cross",
+      "people": [
+        "t_shisiming"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从钱面的字看起\n\n圆钱中有方穿，正面四字为顺天元宝。照片右侧为同一枚钱的背面，穿孔上方有月形纹。广东省博物馆的藏品名录将顺天元宝与得壹元宝分别登记，两种钱文可以对读。\n\n一枚当一百是什么规定\n\n《资治通鉴》记史思明所铸两种钱，一枚按百枚开元钱计。这里说的是政权规定的折算。市场若缺粮、商路中断或人们怀疑大钱的实际价值，钱上规定与成交会有距离。\n\n放在同一时期比较\n\n唐廷也铸乾元重宝，并多次改变当十钱、重轮钱的折值。两边的钱币实物可以比较钱文、背纹和版式。是否在同一州县同时使用、当地按何价成交，需要有地点和时间的实物出土记录或文书另证。",
+      "note": "照片由 Scott Semans World Coins（CoinCoin.com）提供，采用 CC BY 3.0 许可，保留原图。铸行的确切月份难以确定。",
+      "sources": [
+        "v253_museum",
+        "v253_gd",
+        "v252_t",
+        "v253_photo",
+        "v253_license"
+      ]
     }
   ],
   "sequence": [
@@ -142485,6 +143328,26 @@
         "v43t_jts200a"
       ],
       "note": "安庆绪是安禄山之子，曾在燕政权中取代父亲。"
+    },
+    {
+      "from": "t_shichaoyi",
+      "to": "t_shisiming",
+      "kind": "father",
+      "note": "史朝义是史思明之子，曾受封怀王。",
+      "sources": [
+        "v251_shi",
+        "v253_t"
+      ]
+    },
+    {
+      "from": "t_suzong_zhang",
+      "to": "t_suzong",
+      "kind": "spouse",
+      "note": "张氏为肃宗册立的皇后，李豫的生母为吴氏。",
+      "sources": [
+        "v253_queen",
+        "v43t_jts10"
+      ]
     }
   ],
   "articles": [
@@ -161179,7 +162042,9 @@
         "v251_xian",
         "v251_qi",
         "v43t_jts48",
-        "v252_t"
+        "v252_t",
+        "v253_t",
+        "v253_queen"
       ],
       "sections": [
         {
@@ -161538,6 +162403,73 @@
             "v252_coin",
             "v252_devalue"
           ]
+        },
+        {
+          "id": "t_suzong_v253_1",
+          "title": "从夺怀州到失河阳",
+          "text": "河阳作战之后，李光弼围攻怀州，先在沁水迎击援军，后来才拔城擒安太清。761年唐军想乘势取洛阳，主将却未能一致部署，邙山大败，河阳和怀州再度易手。朝廷后来让李光弼统河南等多道行营出镇临淮。河桥和军府的归属变化，与唐军反复调整的指挥安排互相牵连。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liguangbi",
+            "t_puguhuaien",
+            "t_yuchaoen"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_t"
+          ],
+          "events": [
+            "v253_qinyang",
+            "v253_huaizhou",
+            "v253_mang",
+            "v253_linhuai"
+          ]
+        },
+        {
+          "id": "t_suzong_v253_2",
+          "title": "江淮如何从粮源变为战场",
+          "text": "江淮原是北方转运与筹饷的重地。唐廷一面给刘展印节，一面密令旧将捕取，双方交战。刘展败亡后仍有军队剽掠，饥荒之际政府又核验州县发给军队的物资。刘晏去任后，元载接手转运与财计，并加强催征多年积欠。几组记载可分别读为战事、地方仓库和家庭负担。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuyan",
+            "t_lifuguo"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_t"
+          ],
+          "events": [
+            "v253_liu_zhan",
+            "v253_jianghuai",
+            "v253_famine",
+            "v253_finance",
+            "v253_tax"
+          ]
+        },
+        {
+          "id": "t_suzong_v253_3",
+          "title": "两次改历与四月的接班",
+          "text": "肃宗晚年曾去上元年号，以建子月为岁首。762年四月，玄宗先去世，病中的肃宗命太子监国，又改元宝应恢复旧月序。其后张皇后与李辅国争夺宫门，肃宗去世，李豫在宣读遗诏后即位。年号、监国、丧礼与即位记在相邻日子，逐项核对有助于读清两朝交接。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_daizong",
+            "t_suzong_zhang",
+            "t_lifuguo"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts10",
+            "v43t_jts11",
+            "v253_queen"
+          ],
+          "events": [
+            "v253_calendar",
+            "v253_xu_death",
+            "v253_baoying",
+            "v253_palace",
+            "v253_accession"
+          ]
         }
       ]
     },
@@ -161548,7 +162480,10 @@
       "sources": [
         "v43t_jts10",
         "v43t_jts11",
-        "v250_t220"
+        "v250_t220",
+        "v253_t",
+        "v253_queen",
+        "v253_fu"
       ],
       "sections": [
         {
@@ -161654,6 +162589,30 @@
             "v250_uye",
             "v250_agreement",
             "v250_silk"
+          ]
+        },
+        {
+          "id": "t_daizong_v253_1",
+          "title": "从受命监国到两仪殿宣诏",
+          "text": "玄宗去世时，肃宗已病重，命太子李豫监国。张皇后和李辅国在皇帝弥留时各自调动宫中人员，太子一度被带到飞龙厩。肃宗死后，先发丧并宣遗诏，再由太子正式即位。肃宗所改宝应年号继续使用，新朝不久开始分步骤解除李辅国的军职和相位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_suzong_zhang",
+            "t_lifuguo"
+          ],
+          "sources": [
+            "v253_t",
+            "v43t_jts11",
+            "v253_queen",
+            "v253_fu"
+          ],
+          "events": [
+            "v253_xu_death",
+            "v253_baoying",
+            "v253_palace",
+            "v253_accession",
+            "v253_disarm"
           ]
         }
       ]
@@ -163941,10 +164900,33 @@
           "events": [
             "v43t_two_tax"
           ]
+        },
+        {
+          "id": "t_liuyan_v253_1",
+          "title": "肃宗末年第一次掌财计",
+          "text": "760年刘晏从京兆尹转任户部侍郎，负责度支、铸钱与盐铁。随后唐廷一再改变乾元钱比价，江淮也卷入军事冲突。761年底，刘晏因严庄案所起的弹劾被外调，元载接办财计及江淮转运。代宗即位后刘晏再度回到朝廷任职，两次领使时间应分别辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_diwuqi",
+            "t_daizong"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_t"
+          ],
+          "events": [
+            "v253_liu",
+            "v253_discount",
+            "v253_finance",
+            "v253_par"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts123"
+        "v43t_jts123",
+        "v252_t",
+        "v253_t"
       ]
     },
     {
@@ -305545,6 +306527,24 @@
             "v252_exodus",
             "v252_heyang"
           ]
+        },
+        {
+          "id": "t_shisiming_v253_1",
+          "title": "邙山取胜后失去宿卫支持",
+          "text": "唐军出兵洛阳时，史思明乘其布阵未定取胜，燕军随后重占河阳和怀州。史思明接着向西进兵，行旅中与史朝义及部将的冲突激化，最终被对方拘禁杀死。其子在洛阳以显圣为年号，范阳也发生流血冲突。燕军赢下一场战役，随后却遇到内部的指挥与继承危机。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shichaoyi",
+            "t_liguangbi"
+          ],
+          "sources": [
+            "v251_shi",
+            "v253_t"
+          ],
+          "events": [
+            "v253_mang",
+            "v253_yan_transfer"
+          ]
         }
       ],
       "sources": [
@@ -305553,7 +306553,8 @@
         "v247_li",
         "v250_t220",
         "v43t_jts10",
-        "v252_t"
+        "v252_t",
+        "v253_t"
       ]
     },
     {
@@ -305856,6 +306857,419 @@
         "v252_new_yu",
         "v250_t220",
         "v252_t"
+      ]
+    },
+    {
+      "person": "t_lifuguo",
+      "title": "李辅国：由东宫近侍掌禁兵，参与代宗即位",
+      "dek": "安史之乱中随李亨赴灵武，从传诏、经手文书逐渐掌握禁兵。参与迁玄宗至西内及肃宗死前后的宫廷政变。",
+      "sections": [
+        {
+          "id": "t_lifuguo_v253_1",
+          "title": "东宫近侍为什么能进入军务",
+          "text": "李辅国原名静忠，早年曾在宫廷马厩供事，后来进东宫。安史之乱中，李亨从马嵬北行至灵武，他随行并受到任用。肃宗的行在需要传递军号、诏命和各地奏报。史书把李辅国的兴起同这一套手续联系起来，也记他掌管印信符契。掌握传递渠道，使他能接触朝臣难以经常取得的消息和命令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong"
+          ],
+          "sources": [
+            "v253_fu",
+            "v252_t"
+          ],
+          "events": [
+            "v248_enthrone"
+          ]
+        },
+        {
+          "id": "t_lifuguo_v253_2",
+          "title": "从传诏走到军政与审案",
+          "text": "回到长安以后，李辅国掌部分禁兵，还可经手中外奏事。李岘入相后要求制敕出自中书，并指责内侍干预司法，朝廷一度罢李辅国所设的察事人员，限制口敕追索和处分囚徒。史书后来仍记李辅国在朝中推动人事更替。前一项命令规定了哪些事应交还官署，却未解除他的兵权。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lixian_qianyuan",
+            "t_suzong"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_fu"
+          ],
+          "events": [
+            "v253_decrees",
+            "v253_move"
+          ]
+        },
+        {
+          "id": "t_lifuguo_v253_3",
+          "title": "兴庆宫与西内",
+          "text": "玄宗从成都回来后住兴庆宫，仍与旧臣和陪侍人员来往。李辅国以六军不安等理由提出迁居，后来带禁骑在宫门附近拦住太上皇。玄宗迁西内后，陪侍分批离去。《通鉴》记肃宗事后慰劳将领，也记张皇后曾与李辅国合谋迁宫，这不等于能确定所有命令是肃宗亲授。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong",
+            "t_gaolishi",
+            "t_suzong_zhang"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_t",
+            "v253_fu"
+          ],
+          "events": [
+            "v253_move",
+            "v253_attendants"
+          ]
+        },
+        {
+          "id": "t_lifuguo_v253_4",
+          "title": "宫门中的最后冲突",
+          "text": "原来合作的张皇后与李辅国晚年生隙。肃宗病危，张氏联络太子未果，又召越王李系筹谋。程元振向李辅国告知情况，带兵阻止太子入宫，并拘捕越王及其同谋。肃宗死后张氏等被杀。监国和即位都有诏令与仪式。宫门能否通行、护卫听谁调遣，也影响了这次交接。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_suzong_zhang",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v253_fu",
+            "v253_queen"
+          ],
+          "events": [
+            "v253_palace",
+            "v253_accession"
+          ]
+        },
+        {
+          "id": "t_lifuguo_v253_5",
+          "title": "尚父、宰相与出居外第",
+          "text": "代宗即位后一度尊李辅国为尚父，随后任他为司空兼中书令。程元振后来谋取其军权，代宗分步解去李辅国的行军司马、兵部尚书和兼中书令，并让他搬出宫内。李辅国之后遇害，朝廷又下诏追恤。职务解除的先后可以确指，幕后如何授意在史书中有不同说法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_t",
+            "v253_fu",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v253_accession",
+            "v253_disarm"
+          ]
+        }
+      ],
+      "sources": [
+        "v253_fu",
+        "v252_t",
+        "v253_t",
+        "v253_queen",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "person": "t_suzong_zhang",
+      "title": "张皇后：唐肃宗皇后，参与战时宫廷政治",
+      "dek": "安史之乱中随李亨赴灵武，后来被册为皇后。她曾与李辅国合作，肃宗病重时两方冲突，张氏在政变中被杀。",
+      "sections": [
+        {
+          "id": "t_suzong_zhang_v253_1",
+          "title": "从东宫到灵武",
+          "text": "张氏原在李亨东宫。《旧唐书》记马嵬之后，她随李亨离开玄宗的入蜀队伍并北上灵武，行旅中接近行营。列传保留她在危急时随驾的叙述，也用传记作者的褒贬形容她的性格。理解张氏后来在宫中的位置，可以先看她如何与肃宗一起经历行在迁徙、即位和重建宫禁。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_xuanzong"
+          ],
+          "sources": [
+            "v253_queen",
+            "v43t_jts10"
+          ],
+          "events": [
+            "v248_enthrone"
+          ]
+        },
+        {
+          "id": "t_suzong_zhang_v253_2",
+          "title": "册后与储位牵涉哪些人",
+          "text": "肃宗回到长安后，张氏正式册为皇后。她的儿子有李佋和李侗，李豫的生母则是吴氏。李豫先以广平王身份领兵收复两京，后在乾元元年册为太子。编年史还记760年兴王李佋去世。皇后、亲生子与已有军功的太子分别处于不同制度位置，不能把储位变动当作单靠母子身份决定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_queen",
+            "v252_t"
+          ],
+          "events": [
+            "v253_queen",
+            "v251_heir"
+          ]
+        },
+        {
+          "id": "t_suzong_zhang_v253_3",
+          "title": "合作并不限于宫中起居",
+          "text": "肃宗朝，张皇后和李辅国都能接触宫廷消息并影响人事。《通鉴》把两人联系到迁玄宗于西内的谋议。此事在宫门外由李辅国率骑实行，事后又有太上皇陪侍人员的调离。张氏如何参与，可以从本传和编年记事互证，具体每一步如何议定已无法还原。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lifuguo",
+            "t_xuanzong",
+            "t_gaolishi"
+          ],
+          "sources": [
+            "v253_queen",
+            "v252_t",
+            "v253_t"
+          ],
+          "events": [
+            "v253_move",
+            "v253_attendants"
+          ]
+        },
+        {
+          "id": "t_suzong_zhang_v253_4",
+          "title": "为何转向越王李系",
+          "text": "肃宗病重后，张皇后向太子提出先除李辅国、程元振。太子拒绝在皇帝危病时处死旧臣。皇后转而召见越王李系，李系使人召集有勇力的宦官备甲。李系参与宫变并非张皇后亲子的另一种写法，史籍把他与李佋、李侗分开记载。双方能动员哪些人，直接决定了宫门的局面。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lifuguo",
+            "t_daizong",
+            "t_suzong"
+          ],
+          "sources": [
+            "v253_queen",
+            "v253_t"
+          ],
+          "events": [
+            "v253_palace"
+          ]
+        },
+        {
+          "id": "t_suzong_zhang_v253_5",
+          "title": "宫变如何结束",
+          "text": "程元振得知谋划，先阻太子入宫，再和李辅国出兵拿下越王等人。张皇后被迁往别殿，肃宗死后被杀。随后朝廷宣读遗诏，李豫正式即位。《旧唐书·肃宗纪》把宣遗诏记在肃宗去世当日，《通鉴》系于次日。代宗本纪记即位为己巳，与《通鉴》相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lifuguo",
+            "t_daizong"
+          ],
+          "sources": [
+            "v253_queen",
+            "v253_t",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v253_palace",
+            "v253_accession"
+          ]
+        }
+      ],
+      "sources": [
+        "v253_queen",
+        "v43t_jts10",
+        "v252_t",
+        "v253_t",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "person": "t_puguhuaien",
+      "title": "仆固怀恩：朔方将领，多次联络回纥",
+      "dek": "铁勒仆骨部出身，随郭子仪、李光弼作战，曾奉命统回纥援军。邙山前与李光弼意见不合，后参与平定安史之乱。",
+      "sections": [
+        {
+          "id": "t_puguhuaien_v253_1",
+          "title": "仆骨家族怎样进入边军",
+          "text": "《旧唐书》将仆固怀恩的祖先追溯到铁勒仆骨部，并记其家族世袭都督。他在天宝年间历事王忠嗣、安思顺。家族拥有世职，他本人也在边军逐步任职。把部落名称、官号和实际驻军分开读，才能看出唐朝如何使用熟悉塞上语言、人员和军事事务的将领。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi"
+          ],
+          "sources": [
+            "v253_pugu"
+          ],
+          "events": [
+            "v247_fall"
+          ]
+        },
+        {
+          "id": "t_puguhuaien_v253_2",
+          "title": "郭子仪旧部与回纥援军",
+          "text": "安史之乱中，仆固怀恩随郭子仪作战，多次担任前锋。收复两京以后，回纥再次派骑兵协助唐廷攻安庆绪，肃宗命仆固怀恩统领。他家后来也同回纥可汗建立姻亲关系。边军将领既要指挥士卒，又在不同军队间传话和协调，军事协同背后常有长期人际联系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi",
+            "t_suzong"
+          ],
+          "sources": [
+            "v253_pugu",
+            "v252_t",
+            "v253_t"
+          ],
+          "events": [
+            "v250_xiangji",
+            "v252_uighur"
+          ]
+        },
+        {
+          "id": "t_puguhuaien_v253_3",
+          "title": "换帅时劝止兵变",
+          "text": "相州之后朝廷召回郭子仪，以李光弼接掌朔方。部分军将不服，张用济等谋带兵驱走李光弼、迎回郭子仪。仆固怀恩劝阻，认为以兵强请旧帅等于抗拒朝命。后来他也在河阳受李光弼指挥。这个阶段两人确有协同，后来的邙山争议要依各次作战分别考察。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liguangbi",
+            "t_guoziyi"
+          ],
+          "sources": [
+            "v252_t",
+            "v253_pugu"
+          ],
+          "events": [
+            "v252_recall",
+            "v252_heyang"
+          ]
+        },
+        {
+          "id": "t_puguhuaien_v253_4",
+          "title": "邙山进退争议",
+          "text": "761年李光弼主张先守河阳，鱼朝恩和仆固怀恩赞成向洛阳进兵。唐军到邙山后，诸将对依险还是列阵平地意见不一，史思明乘隙击破唐军。唐军退却又失河阳、怀州。史书对将帅的性情有评价，战役还牵涉朝廷催促、诸军布阵和谁能令其他军队改动部署。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liguangbi",
+            "t_yuchaoen",
+            "t_shisiming"
+          ],
+          "sources": [
+            "v253_t",
+            "v253_pugu"
+          ],
+          "events": [
+            "v253_mang"
+          ]
+        },
+        {
+          "id": "t_puguhuaien_v253_5",
+          "title": "代宗初再与回纥交涉",
+          "text": "762年回纥接受史朝义方面传来的说辞，出兵后却仍与唐廷协商。登里可汗要求见岳父仆固怀恩，朝廷便让他前去说明唐与回纥的旧好。回纥最后助唐攻燕，仆固怀恩参加作战。两次邙山交战的胜负和参战构成不同，他在战后又以军功介入河北州镇的处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_shichaoyi"
+          ],
+          "sources": [
+            "v253_t",
+            "v253_pugu",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v253_mang",
+            "v253_accession"
+          ]
+        }
+      ],
+      "sources": [
+        "v253_pugu",
+        "v252_t",
+        "v253_t",
+        "v43t_jts11"
+      ]
+    },
+    {
+      "person": "t_shichaoyi",
+      "title": "史朝义：继父掌燕，难以调动各镇旧将",
+      "dek": "史思明之子，曾为燕怀王。部将发动政变杀史思明后，他于洛阳称帝。其部将相继归唐后，燕政权瓦解。",
+      "sections": [
+        {
+          "id": "t_shichaoyi_v253_1",
+          "title": "从相州留守到燕怀王",
+          "text": "安庆绪死后，史思明接收邺城军府，留下儿子史朝义守相州。史思明随后称帝，封他为怀王。史朝义于是先参与掌握地方驻军，再在燕廷获得王号。史思明攻取洛阳时，还让儿子分路渡河。史朝义的权力由军府而来，可以从据点、领兵任务和朝廷名号几个方面理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming"
+          ],
+          "sources": [
+            "v252_t",
+            "v251_shi"
+          ],
+          "events": [
+            "v252_end_yan",
+            "v252_yan_emperor"
+          ]
+        },
+        {
+          "id": "t_shichaoyi_v253_2",
+          "title": "邙山胜后，燕军内部生变",
+          "text": "761年史思明击败进攻东都的唐军，继续向西进兵。史朝义与其部将遭到斥责并担忧受罚。编年史记骆悦等同宿卫将领合谋，先拘禁史思明，又将他杀死。史朝义的王号使部将能借其名发动政变，控制行军中的宿卫和随从也是成败所在。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming",
+            "t_liguangbi"
+          ],
+          "sources": [
+            "v253_t",
+            "v251_shi"
+          ],
+          "events": [
+            "v253_mang",
+            "v253_yan_transfer"
+          ]
+        },
+        {
+          "id": "t_shichaoyi_v253_3",
+          "title": "范阳和洛阳各有一套人马",
+          "text": "史朝义在洛阳即位，改元显圣，又派人处置范阳的竞争对手。不同史书对范阳冲突的主事者和经过写法不一，都记有内部战斗。洛阳周边州县久经战火，而各地节度使多为安禄山旧将。史朝义向他们下令时有人不来，燕廷的号令已经很难直接变为齐集的兵力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shisiming"
+          ],
+          "sources": [
+            "v253_t",
+            "v251_shi"
+          ],
+          "events": [
+            "v253_yan_transfer"
+          ]
+        },
+        {
+          "id": "t_shichaoyi_v253_4",
+          "title": "用财政和战线理解衰势",
+          "text": "史朝义承接的是史思明遗下的驻地和军府，也接手了长期作战后受损的城市与供给。迫近762年时，唐军已分路攻取燕军部分县城，李光弼也在河南、淮北再度布兵。《通鉴》记洛阳附近州县受毁的范围极广，具体人口和长期粮价仍须依其他资料考察。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liguangbi"
+          ],
+          "sources": [
+            "v253_t",
+            "v251_shi"
+          ],
+          "events": [
+            "v253_yan_transfer",
+            "v253_linhuai"
+          ]
+        },
+        {
+          "id": "t_shichaoyi_v253_5",
+          "title": "燕政权的终点还有记载差别",
+          "text": "代宗即位后，唐军与回纥再次攻取洛阳，史朝义退往河北，原部将陆续改奉唐廷。关于他的末路，《通鉴》记在追兵压力下自缢，《旧唐书》相关列传另作被生擒后枭首。不同记载均指向他失去范阳凭借，余部各自归附。其死亡细节需要保留出处差异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_puguhuaien"
+          ],
+          "sources": [
+            "v253_t",
+            "v251_shi",
+            "v43t_jts11"
+          ],
+          "events": [
+            "v253_accession"
+          ]
+        }
+      ],
+      "sources": [
+        "v252_t",
+        "v251_shi",
+        "v253_t",
+        "v43t_jts11"
       ]
     }
   ],
@@ -339817,6 +341231,94 @@
         "v252_t",
         "v43t_jts200a"
       ]
+    },
+    {
+      "from": "t_suzong",
+      "to": "t_lifuguo",
+      "role": "经手诏令并掌部分禁兵的近臣",
+      "inverse": "由东宫时起就事奉的皇帝",
+      "note": "肃宗在灵武及归京后委李辅国经手诏奏和军务。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v252_t",
+        "v253_t",
+        "v253_fu"
+      ]
+    },
+    {
+      "from": "t_suzong",
+      "to": "t_suzong_zhang",
+      "role": "在长安受册的皇后",
+      "inverse": "随行至灵武的皇帝",
+      "note": "张氏从驾赴灵武，后受册为皇后。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_queen",
+        "v43t_jts10"
+      ]
+    },
+    {
+      "from": "t_suzong",
+      "to": "t_puguhuaien",
+      "role": "奉命统回纥援军的朔方将领",
+      "inverse": "命他统领部分回纥援军的皇帝",
+      "note": "乾元元年朝廷命仆固怀恩统领来援的回纥骑兵。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_pugu",
+        "v252_t"
+      ]
+    },
+    {
+      "from": "t_suzong",
+      "to": "t_shichaoyi",
+      "role": "杀父继位的燕主",
+      "inverse": "史朝义称帝时在位的唐帝",
+      "note": "肃宗末年，史朝义继史思明掌燕并继续与唐军交战。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_t",
+        "v251_shi"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_lifuguo",
+      "role": "参与拥立又被收去军职的近臣",
+      "inverse": "即位后分步罢去他职任的皇帝",
+      "note": "李辅国在宫变中调动禁军，代宗即位后先尊礼，后收其军权。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v253_fu"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_shichaoyi",
+      "role": "试图争取回纥援助的对手",
+      "inverse": "联合回纥攻燕的唐帝",
+      "note": "代宗朝唐与回纥再度合作攻燕，史朝义退出洛阳。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_t",
+        "v43t_jts11",
+        "v251_shi"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_puguhuaien",
+      "role": "代宗朝参与联络回纥的将领",
+      "inverse": "遣他见登里可汗的皇帝",
+      "note": "宝应元年，代宗命仆固怀恩与登里可汗商谈助唐攻燕。",
+      "period": "肃宗末年至代宗初",
+      "sources": [
+        "v253_t",
+        "v253_pugu",
+        "v43t_jts11"
+      ]
     }
   ],
   "dynasties": [
@@ -340650,7 +342152,7 @@
         {
           "id": "tang-transformation",
           "title": "安史以后是结构转型，不是一百五十年连续衰败",
-          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。\n\n乱起之初，可以同时读洛阳、潼关与河北。安禄山军渡河攻下洛阳，唐军退到潼关重整。河北的常山与平原分头举兵，争夺穿越太行的井陉通道；清河地方仓库也卷入调粮和募兵。常山在756年陷落，颜真卿于758年写下《祭侄文稿》，留下家族如何记住这场战事的手迹。\n\n756年夏，潼关守军转为出关迎战，在灵宝败退，关门随后失守。玄宗和太子在马嵬分途，一方经蜀道去成都，一方借朔方的兵马和粮储在灵武立朝。秋间由蜡丸传递赦书、由成都使者奉送册宝，各地依据不同途径得知新朝的诏令。\n\n756年冬至次年春，彭原和凤翔逐步接入江淮供给，但唐军在陈涛斜、清渠两度未能进取长安。同一时期，永王军与朝廷在长江下游交兵，河北城池相继易手，困在长安的杜甫写下《春望》。\n\n757年唐军会回纥等部先后收复长安和洛阳，需要同时筹军粮与处理盟军报偿。同年睢阳久围，粮食与外援断绝，守城军民承受饥荒与暴力。两京重归唐廷时，安庆绪已转向邺郡重新聚众。\n\n两京收复后，朝廷处理曾任燕官者并停止在长安坊市追查库物。河北的史思明一度降唐，却仍掌范阳兵力。乾元初的免租庸和铸乾元重宝，可以与此前江淮转运、榷盐合读，观察战时怎样筹钱粮以及措施怎样进入市场。\n\n759年相州战事牵涉江淮与并汾的粮路。围军退败后，安庆绪被史思明所杀，唐军也经历换帅与洛阳撤守。杜甫《石壕吏》让读者从一个村落和一户人家的视角观察同一时期的征役与离散。",
+          "text": "755年安禄山起兵后，长安、洛阳多次失守，唐廷借朔方军、回纥援军及地方力量作战，763年主要叛乱结束，但河北安排、吐蕃进逼、人口流散和户籍失真留下长期后果。中央财政逐渐依赖江淮漕运、盐利和刘晏等人的转运体系，780年两税法按资产与土地等因素夏秋征收，改变了税役结构，却没有让旧役和地方加派立刻消失。节度使权力普遍增强，但河朔世袭、中央直接控制、忠于朝廷和时叛时服的藩镇并不相同；宦官掌神策军也不等于每项政令都由宦官决定。中晚唐仍有城市商业、宗教、文学和地方治理创新。黄巢战争摧毁两京与交通网络，地方军将借镇压扩张，朱温控制皇帝并迁都，907年受禅才终结唐号；五代格局由此承接的正是唐后期区域军政网络。\n\n乱起之初，可以同时读洛阳、潼关与河北。安禄山军渡河攻下洛阳，唐军退到潼关重整。河北的常山与平原分头举兵，争夺穿越太行的井陉通道；清河地方仓库也卷入调粮和募兵。常山在756年陷落，颜真卿于758年写下《祭侄文稿》，留下家族如何记住这场战事的手迹。\n\n756年夏，潼关守军转为出关迎战，在灵宝败退，关门随后失守。玄宗和太子在马嵬分途，一方经蜀道去成都，一方借朔方的兵马和粮储在灵武立朝。秋间由蜡丸传递赦书、由成都使者奉送册宝，各地依据不同途径得知新朝的诏令。\n\n756年冬至次年春，彭原和凤翔逐步接入江淮供给，但唐军在陈涛斜、清渠两度未能进取长安。同一时期，永王军与朝廷在长江下游交兵，河北城池相继易手，困在长安的杜甫写下《春望》。\n\n757年唐军会回纥等部先后收复长安和洛阳，需要同时筹军粮与处理盟军报偿。同年睢阳久围，粮食与外援断绝，守城军民承受饥荒与暴力。两京重归唐廷时，安庆绪已转向邺郡重新聚众。\n\n两京收复后，朝廷处理曾任燕官者并停止在长安坊市追查库物。河北的史思明一度降唐，却仍掌范阳兵力。乾元初的免租庸和铸乾元重宝，可以与此前江淮转运、榷盐合读，观察战时怎样筹钱粮以及措施怎样进入市场。\n\n759年相州战事牵涉江淮与并汾的粮路。围军退败后，安庆绪被史思明所杀，唐军也经历换帅与洛阳撤守。杜甫《石壕吏》让读者从一个村落和一户人家的视角观察同一时期的征役与离散。\n\n肃宗末年，江淮从供运重地卷入地方战事，唐廷还多次调低乾元钱的折值。洛阳流通的顺天元宝留下了燕军筹财的实物线索。762年，玄宗、肃宗相继去世，代宗在宫廷争夺中继位，战争仍未结束。",
           "sources": [
             "v246_t217",
             "v247_changshan",
@@ -340670,7 +342172,9 @@
             "v43t_jts48",
             "v251_coin",
             "v252_t",
-            "v252_shihao"
+            "v252_shihao",
+            "v253_t",
+            "v253_museum"
           ]
         }
       ],
@@ -340798,7 +342302,9 @@
         "v251_qi",
         "v251_coin",
         "v252_t",
-        "v252_shihao"
+        "v252_shihao",
+        "v253_t",
+        "v253_museum"
       ]
     },
     {
@@ -347679,7 +349185,11 @@
         "t_shisiming",
         "t_anqingxu",
         "t_lisiye",
-        "t_yuchaoen"
+        "t_yuchaoen",
+        "t_lifuguo",
+        "t_suzong_zhang",
+        "t_puguhuaien",
+        "t_shichaoyi"
       ],
       "events": [
         "v43t_two_capitals",
@@ -347769,7 +349279,32 @@
         "v252_coin",
         "v252_heyang",
         "v252_jing",
-        "v252_devalue"
+        "v252_devalue",
+        "v253_queen",
+        "v253_decrees",
+        "v253_qinyang",
+        "v253_wucheng",
+        "v253_liu",
+        "v253_discount",
+        "v253_yan_coin",
+        "v253_move",
+        "v253_attendants",
+        "v253_jiangling",
+        "v253_liu_zhan",
+        "v253_huaizhou",
+        "v253_jianghuai",
+        "v253_mang",
+        "v253_yan_transfer",
+        "v253_linhuai",
+        "v253_eclipse",
+        "v253_calendar",
+        "v253_famine",
+        "v253_finance",
+        "v253_tax",
+        "v253_mutiny",
+        "v253_xu_death",
+        "v253_baoying",
+        "v253_palace"
       ],
       "sources": [
         "v43t_jts10",
@@ -347797,7 +349332,11 @@
         "v252_t",
         "v252_li",
         "v252_yu",
-        "v252_shihao"
+        "v252_shihao",
+        "v253_t",
+        "v253_fu",
+        "v253_queen",
+        "v253_pugu"
       ],
       "note": ""
     },
@@ -347817,7 +349356,10 @@
         "t_libi",
         "t_yanzhenqing",
         "t_duyou",
-        "t_luyu"
+        "t_luyu",
+        "t_lifuguo",
+        "t_shichaoyi",
+        "t_puguhuaien"
       ],
       "events": [
         "v43t_rebellion_end",
@@ -347825,7 +349367,10 @@
         "v43t_grain_transport",
         "v91t_post_rebellion_households",
         "v60t_p06",
-        "v60t_c01"
+        "v60t_c01",
+        "v253_accession",
+        "v253_par",
+        "v253_disarm"
       ],
       "sources": [
         "v43t_jts11",
@@ -347836,7 +349381,9 @@
         "v43t_jts48",
         "v43t_jts49",
         "v60_nopss_tax",
-        "v60_dpm_yan"
+        "v60_dpm_yan",
+        "v253_t",
+        "v253_fu"
       ],
       "note": ""
     },

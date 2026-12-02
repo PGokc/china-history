@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV253PalaceTransitionConnectsZhangToReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("争夺宫门")
+        let event = app.buttons["search_event_v253_palace"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["宝应元年四月16日至18日（762）"].exists)
+        shot("v253-palace", app)
+
+        let person = app.buttons["explore_t_suzong_zhang"]
+        reach(person, in: app)
+        person.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "张皇后")
+        openArticle(in: app)
+        shot("v253-empress-zhang", app)
+    }
+
+    @MainActor func testV253YanMoneyShowsBothFacesAndMuseumSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("大钱以一当百")
+        let event = app.buttons["search_event_v253_yan_coin"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+
+        let coin = app.buttons["eventObject_v253_obj_shuntian"]
+        reach(coin, in: app)
+        coin.tap()
+        XCTAssertTrue(app.images["artifactImage"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["洛阳战时钱币的正反两面"].exists)
+        shot("v253-shuntian", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v253_museum"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v253-shuntian-sources", app)
+    }
+
     @MainActor func testV252BattleOfYeConnectsToAnQingxu() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

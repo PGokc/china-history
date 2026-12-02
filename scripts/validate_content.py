@@ -5788,3 +5788,25 @@ if d['version']>=226:
  assert '暮投石壕村' in poem['body'] and 'v252_shihao' in poem['sources']
  assert records['v252_shihao']['objects']==[poem['id']]
  print('V226 PASS: siege dates, distinct Luoyang movements, household testimony, new currency and linked biographies verified')
+
+if d['version']>=227:
+ records={row['id']:row for row in d['events']}
+ contexts={row['person']:row for row in d['reignContexts']}
+ assert records['v253_wucheng']['year']=='乾元三年闰四月（760）'
+ assert records['v253_mang']['year']=='上元二年二月（761）'
+ assert records['v253_xu_death']['year']=='无年号元年四月5日（762）'
+ assert [records['v253_'+k]['year'] for k in ('baoying','palace','accession')]==[
+  '宝应元年四月15日（762）','宝应元年四月16日至18日（762）','宝应元年四月20日（762）']
+ assert {'v253_xu_death','v253_palace','v253_tax'}<=set(contexts['t_suzong']['events'])
+ assert 'v253_accession' in contexts['t_daizong']['events'] and 'v253_accession' not in contexts['t_suzong']['events']
+ assert records['v253_discount']['objects']==records['v253_par']['objects']==['v251_obj_qianyuan']
+ assert records['v253_yan_coin']['objects']==['v253_obj_shuntian']
+ assert ('t_shichaoyi','t_shisiming','father') in {(l['from'],l['to'],l['kind']) for l in d['familyLinks']}
+ assert ('t_suzong_zhang','t_suzong','spouse') in {(l['from'],l['to'],l['kind']) for l in d['familyLinks']}
+ assert all(len(articles[pid]['sections'])>=5 and sum(len(sec['text']) for sec in articles[pid]['sections'])>=500
+            for pid in ('t_lifuguo','t_suzong_zhang','t_shichaoyi','t_puguhuaien'))
+ shuntian=next(row for row in d['objects'] if row['id']=='v253_obj_shuntian')
+ assert {'v253_museum','v253_gd','v253_photo','v253_license'}<=set(shuntian['sources'])
+ assert 'CC BY 3.0' in shuntian['note']
+ assert hashlib.sha1(image_path(shuntian['image']).read_bytes()).hexdigest()=='217c6605b61f369259053b300c96b55936c20707'
+ print('V227 PASS: calendrical transition, separate accessions, comparative coin evidence and four full biographies verified')
