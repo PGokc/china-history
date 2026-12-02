@@ -5474,3 +5474,22 @@ if d['version']>=207:
  assert all(len(articles[pid]['sections'])>=6 for pid in figures)
  assert {'v233_di_case','v43t_four_garrisons','v233_copper','v233_rebuild'}<=set(context['events'])
  print('V207 PASS: appointments, reviews, garrison records and Luoyang building stages are distinct')
+
+if d['version']>=208:
+ yingzhou_events={row['id']:row for row in d['events']}
+ expected={'songshan':696,'relief':696,'yingzhou':696,'valley':696,'succession':696,
+           'east_valley':697,'six_prefectures':697,'end':697,'pacify':697,
+           'return':698,'marriage':698,'harvest':698,'yao':698}
+ assert all(yingzhou_events['v234_'+key]['sortYear']==year for key,year in expected.items())
+ assert yingzhou_events['v43t_lai_executed']['sortYear']==697
+ assert yingzhou_events['v43t_heir_return']['sortYear']==698
+ assert '三月' in yingzhou_events['v234_return']['year'] and '九月' in yingzhou_events['v43t_heir_return']['year']
+ assert yingzhou_events['v234_songshan']['objects']==['v234_obj_songshan_altar']
+ assert {'t_li_jinzhong','t_sunwanrong'}<=set(yingzhou_events['v234_yingzhou']['people'])
+ assert 't_li_jinzhong' not in yingzhou_events['v234_east_valley']['people']
+ assert {'t_sunwanrong','t_mochuo'}<=set(yingzhou_events['v234_end']['people'])
+ ctx=next(row for row in d['reignContexts'] if row['person']=='t_wuzetian')
+ figures={'t_li_jinzhong','t_sunwanrong','t_mochuo'}
+ assert figures<=set(ctx['people']) and not figures&emperors
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ print('V208 PASS: Yingzhou chronology, postwar households and Li Xian’s summons and designation have distinct records')

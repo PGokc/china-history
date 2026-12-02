@@ -6607,6 +6607,65 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV234YingzhouLinksSunWanrongBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("孙万荣攻陷营州")
+        let result = app.buttons["search_event_v234_yingzhou"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v234-yingzhou", app)
+
+        let person = app.buttons["explore_t_sunwanrong"]
+        reach(person, in: app)
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["李尽忠死后领众"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李尽忠在696年秋季去世"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v234-sun-wanrong", app)
+    }
+
+    @MainActor func testV234SongshanRiteLinksProtectedSite() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("武则天封嵩岳")
+        let result = app.buttons["search_event_v234_songshan"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let site = app.buttons["eventObject_v234_obj_songshan_altar"]
+        reach(site, in: app)
+        site.tap()
+        XCTAssertTrue(app.staticTexts["登封大周封祀坛遗址"].firstMatch.waitForExistence(timeout: 5))
+        shot("v234-songshan-altar", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v234_altar"], in: app)
+        let museum = app.buttons["source_v234_song"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v234-songshan-sources", app)
+    }
+
     @MainActor func testV233DiCaseLinksContemporaryBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
