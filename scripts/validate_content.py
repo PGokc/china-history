@@ -5493,3 +5493,26 @@ if d['version']>=208:
  assert figures<=set(ctx['people']) and not figures&emperors
  assert all(len(articles[pid]['sections'])>=6 for pid in figures)
  print('V208 PASS: Yingzhou chronology, postwar households and Li Xian’s summons and designation have distinct records')
+
+if d['version']>=209:
+ late_zhou={row['id']:row for row in d['events']}
+ expected={'control':699,'goushan':699,'oath':699,'gold':700,'yongtai':701,
+           'liangzhou':701,'military_exam':702,'beiting':702,'wei_case':703,
+           'local_office':704,'statue':704,'jianzhi':704,'enthrone':705,'restore':705}
+ assert all(late_zhou['v235_'+key]['sortYear']==year for key,year in expected.items())
+ assert {late_zhou['v235_'+key]['category'] for key in expected}=={'政治','军事','文化','经济','社会'}
+ assert late_zhou['v43t_shenlong']['sortYear']==705 and '正月' in late_zhou['v43t_shenlong']['year']
+ assert '正月' in late_zhou['v235_enthrone']['year'] and '二月' in late_zhou['v235_restore']['year']
+ for key,object_id in {'gold':'v43t_gold_tablet','goushan':'v235_obj_shengxian',
+                       'yongtai':'v235_obj_yongtai_lines','beiting':'v235_obj_beiting'}.items():
+  assert object_id in late_zhou['v235_'+key]['objects']
+ assert any((row['from'],row['to'],row['kind'])==('t_lixianhui','t_zhongzong','father')
+            for row in d['familyLinks'])
+ context=next(row for row in d['reignContexts'] if row['person']=='t_wuzetian')
+ figures={'t_zhangjianzhi','t_zhangchangzong','t_lixianhui','t_guoyuanzhen'}
+ assert figures<=set(context['people']) and not figures&emperors
+ for person_id in figures:
+  sections=articles[person_id]['sections']
+  assert len(sections)>=6 and sum(len(re.findall(r'[\u4e00-\u9fff]',part['text'])) for part in sections)>=500
+  assert all(part['sources'] and part['events'] for part in sections)
+ print('V209 PASS: late Zhou events, the two stages of restoration, family and documentary objects are linked')
