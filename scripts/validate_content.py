@@ -5637,3 +5637,18 @@ if d['version']>=216:
  assert records['v242_rite']['objects']==['v242_obj_ritual']
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_peiyaoqing','t_peiguangting','t_hanxiu'))
  print('V216 PASS: Chiling diplomacy, civil-service selection and staged grain transfer linked to sources')
+
+if d['version']>=217:
+ records={row['id']:row for row in d['events']}
+ assert [records['v243_'+key]['sortYear'] for key in ('old_heir','protest','three','heir','investiture')]==[715,736,737,738,738]
+ assert records['v243_heir']['year']!=records['v243_investiture']['year']
+ assert [records['v243_'+key]['sortYear'] for key in ('cabinet','jingzhou')]==[736,737]
+ assert {'t_li_ying','t_li_yao','t_li_ju'}<=set(records['v243_three']['people'])
+ links={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {(pid,'t_xuanzong','father') for pid in ('t_li_ying','t_li_yao','t_li_ju','t_li_mao')}<=links
+ assert ('t_li_mao','t_wuhuifei','mother') in links
+ assert records['v243_death']['objects']==records['v243_burial']['objects']==['v243_obj_jingling']
+ assert records['v243_code']['objects']==['v243_obj_liudian']
+ assert records['v243_code']['year'].endswith('（738—739）')
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_wuhuifei','t_li_ying','t_lilinfu','t_niuxianke'))
+ print('V217 PASS: succession, named brothers, differentiated appointments, burial and institutional compilation connected')

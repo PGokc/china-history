@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV243ThreePrincesCaseLinksLiYingReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("太子李瑛")
+        let result = app.buttons["search_event_v243_three"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["开元二十五年四月（737）"].exists)
+        shot("v243-three-princes", app)
+        let heir = app.buttons["explore_t_li_ying"]
+        reach(heir, in: app)
+        heir.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["三位皇子的母亲各是谁"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "皇甫德仪"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v243-li-ying-maternal-lines", app)
+    }
+
+    @MainActor func testV243JinglingBurialLinksStoneCoffinAndMuseum() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("葬于敬陵")
+        let result = app.buttons["search_event_v243_burial"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["开元二十六年二月（738）"].exists)
+        let artifact = app.buttons["eventObject_v243_obj_jingling"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["武惠妃敬陵石椁"].firstMatch.waitForExistence(timeout: 5))
+        shot("v243-jingling-artifact", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v243_coffin"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v243-jingling-museum", app)
+    }
+
     @MainActor func testV242GrainWarehouseArtifactOpensEmperorOverview() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
