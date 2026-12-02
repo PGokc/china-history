@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV222JiuchengEventOpensRubbingAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("九成宫醴泉铭")
+        let result = app.buttons["search_event_v222_stele"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let object = app.buttons["eventObject_v222_obj_jiucheng"]
+        reach(object, in: app)
+        shot("v222-jiucheng-event-links", app)
+        object.tap()
+        XCTAssertTrue(app.images["《九成宫醴泉铭》拓本"].waitForExistence(timeout: 5))
+        shot("v222-jiucheng-rubbing", app)
+        let versionNote = app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "清顺治十三年翻刻本"
+        )).firstMatch
+        reach(versionNote, in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v222_npm"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v222-jiucheng-rubbing-sources", app)
+    }
+
+    @MainActor func testV222ChengqianLinksBothParents() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李承乾")
+        let result = app.buttons["search_person_t_lichengqian"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        if !app.buttons["category_relationships"].exists {
+            let hero = app.buttons["personHero"]
+            reach(hero, in: app)
+            hero.tap()
+        }
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        let father = app.buttons["parent_t_taizong"]
+        let mother = app.buttons["parent_t_changsun_empress"]
+        XCTAssertTrue(father.waitForExistence(timeout: 5))
+        XCTAssertTrue(father.label.contains("父亲"))
+        XCTAssertTrue(mother.label.contains("母亲"))
+        shot("v222-chengqian-family", app)
+    }
+
     @MainActor func testV221DaiZhouGranaryChapterAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

@@ -1,5 +1,5 @@
 {
-  "version": 195,
+  "version": 196,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3335,7 +3335,9 @@
         "v220_t190",
         "v220_liu",
         "v220_t191",
-        "v220_epitaph"
+        "v220_epitaph",
+        "v222_t194",
+        "v222_cheng"
       ],
       "dynasty": "tang",
       "image": "portrait_t_gaozu_npm"
@@ -3362,7 +3364,12 @@
         "v221_turk",
         "v221_t193",
         "v221_wang_dai",
-        "v221_shuofang"
+        "v221_shuofang",
+        "v222_t194",
+        "v222_inscription",
+        "v222_npm",
+        "v222_tuyuhun",
+        "v219_jing"
       ],
       "dynasty": "tang",
       "image": "portrait_t_taizong_npm"
@@ -3730,7 +3737,12 @@
         "v220_t190",
         "v220_t191",
         "v221_t192",
-        "v43t_jts48"
+        "v43t_jts48",
+        "v221_turk",
+        "v221_t193",
+        "v222_inscription",
+        "v222_npm",
+        "v222_t194"
       ],
       "dynasty": "tang"
     },
@@ -16210,7 +16222,10 @@
       "note": "正史保存的言行带有后妃典范书写，具体话语不能都视为现场实录。",
       "parent": null,
       "sources": [
-        "v60_jts51"
+        "v60_jts51",
+        "v60_tang_overview",
+        "v222_inscription",
+        "v222_npm"
       ],
       "dynasty": "tang"
     },
@@ -24144,7 +24159,10 @@
       "sources": [
         "v219_jing",
         "v43t_jts1",
-        "v219_south"
+        "v219_south",
+        "v221_t193",
+        "v222_t194",
+        "v222_tuyuhun"
       ]
     },
     {
@@ -24299,6 +24317,66 @@
         "v221_t192",
         "v43t_jts2",
         "v221_t193"
+      ]
+    },
+    {
+      "id": "t_ouyangxun",
+      "name": "欧阳询",
+      "call": "弘文馆学士",
+      "era": "陈、隋至初唐",
+      "temple": "",
+      "reign": "",
+      "kind": "人物",
+      "summary": "参与编纂《艺文类聚》，贞观年间任弘文馆学士，奉敕为《九成宫醴泉铭》书丹。",
+      "note": "后世所称欧体是书法史上的归纳；具体作品应区分原石、拓本、翻刻与临写。",
+      "parent": null,
+      "dynasty": "tang",
+      "sources": [
+        "v222_ou",
+        "v222_lei",
+        "v221_t192",
+        "v222_inscription",
+        "v222_npm",
+        "v222_dpm"
+      ]
+    },
+    {
+      "id": "t_lichengqian",
+      "name": "李承乾",
+      "call": "唐太宗长子",
+      "era": "武德至贞观",
+      "temple": "",
+      "reign": "",
+      "kind": "人物",
+      "summary": "626年被立为皇太子，太宗守丧及出行时在东宫听断政事，643年因案被废。",
+      "note": "长孙皇后所生。储君监国、支持者的活动与失位是三个阶段。",
+      "parent": "t_taizong",
+      "dynasty": "tang",
+      "sources": [
+        "v221_t192",
+        "v43t_jts2",
+        "v222_cheng",
+        "v60_jts51",
+        "v222_teacher",
+        "v222_t194",
+        "v43t_jts3"
+      ]
+    },
+    {
+      "id": "t_murongshun",
+      "name": "慕容顺",
+      "call": "吐谷浑可汗",
+      "era": "隋大业至唐贞观",
+      "temple": "",
+      "reign": "",
+      "kind": "人物",
+      "summary": "伏允嫡子，曾在隋廷为侍子。635年请降并受唐册封，同年被部下所杀。",
+      "note": "唐授西平郡王及可汗名号；此事反映唐与吐谷浑之间的关系变化。",
+      "parent": null,
+      "dynasty": "tang",
+      "sources": [
+        "v222_tuyuhun",
+        "v222_t194"
       ]
     }
   ],
@@ -35180,6 +35258,60 @@
       "title": "《旧唐书》卷一九四上·突厥上",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷194上",
       "note": "可与本纪、编年史对读，核对颉利进退、被俘及入唐后的安排。"
+    },
+    {
+      "id": "v222_t194",
+      "title": "《资治通鉴》卷一百九十四·唐纪十",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷194",
+      "note": "贞观六年至九年的封禅之议、焉耆通道、巡察与吐谷浑战事。"
+    },
+    {
+      "id": "v222_tuyuhun",
+      "title": "《旧唐书》卷一九八·吐谷浑传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷198#吐谷渾",
+      "note": "吐谷浑的地理与生计、伏允和慕容顺事迹及唐封顺诏书。"
+    },
+    {
+      "id": "v222_ou",
+      "title": "《旧唐书》卷一八九上·欧阳询传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷189上#歐陽詢",
+      "note": "欧阳询的隋唐仕历、类书编纂、书名与弘文馆任职。"
+    },
+    {
+      "id": "v222_lei",
+      "title": "欧阳询《艺文类聚序》",
+      "url": "https://zh.wikisource.org/zh-hans/藝文類聚",
+      "note": "可核对类书如何按事类组织文献，并将相关诗文附于其后。"
+    },
+    {
+      "id": "v222_cheng",
+      "title": "《旧唐书》卷七十六·恒山王承乾传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷76#恆山王承乾",
+      "note": "可核对立储、监国、东宫属官进谏以及被废后的处置。"
+    },
+    {
+      "id": "v222_teacher",
+      "title": "《旧唐书》卷六十二·李纲传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷62#李綱",
+      "note": "载李纲历任太子属官，以及在太宗朝辅导李承乾的情形。"
+    },
+    {
+      "id": "v222_dpm",
+      "title": "故宫博物院｜宋拓唐九成宫醴泉铭",
+      "url": "https://www.dpm.org.cn/collection/impres/234546.html",
+      "note": "馆藏号新00044517。可辨北宋拓本与唐碑；其释文说明一处作贞观七年，出泉系年可依拓本正文校为六年。"
+    },
+    {
+      "id": "v222_npm",
+      "title": "台北故宫博物院｜《九成宫醴泉铭》册",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1999?dep=P",
+      "note": "故帖000075，藏品页附释文、题跋和图像。配图为首开低阶图像（CC0）。"
+    },
+    {
+      "id": "v222_inscription",
+      "title": "魏徵《九成宫醴泉碑铭》",
+      "url": "https://zh.wikisource.org/wiki/九成宮醴泉碑銘",
+      "note": "碑文记贞观六年四月太宗与皇后游观发现泉水，后段将出泉解释为祥瑞，并申戒满之意。"
     }
   ],
   "relations": [
@@ -108073,14 +108205,17 @@
       "body": "太宗在弘文殿聚书，在殿旁设弘文馆，召虞世南、欧阳询等人兼任学士，轮流宿直，讲论史事和政务。馆内学生可以从三品以上官员子孙中选取。",
       "impact": "弘文馆把宫廷藏书、讲论和高官子弟教育接在一起。从入学身份也可看到，它的受教范围与一般州县学校有别。",
       "people": [
-        "t_taizong"
+        "t_taizong",
+        "t_ouyangxun"
       ],
       "peopleRoles": {
-        "t_taizong": "置馆并召学士讲论"
+        "t_taizong": "置馆并召学士讲论",
+        "t_ouyangxun": "任弘文馆学士"
       },
       "sources": [
         "v221_t192",
-        "v43t_jts2"
+        "v43t_jts2",
+        "v222_ou"
       ]
     },
     {
@@ -108328,6 +108463,332 @@
       "sources": [
         "v221_wang_dai",
         "v43t_jts50"
+      ]
+    },
+    {
+      "id": "v222_crown_son",
+      "kind": "历史事件",
+      "title": "李承乾被立为太子",
+      "year": "武德九年十月（626）",
+      "sortYear": 626,
+      "category": "政治",
+      "body": "李世民八月即位后，十月立中山王李承乾为太子。李承乾是太宗与长孙皇后的长子，当时年少。",
+      "impact": "六月李世民受立为高祖的太子，十月李承乾受立为太宗的太子。同一年两次立储，所继承的皇位不同。",
+      "people": [
+        "t_taizong",
+        "t_lichengqian",
+        "t_changsun_empress"
+      ],
+      "peopleRoles": {
+        "t_taizong": "立李承乾为太子",
+        "t_lichengqian": "由中山王立为皇太子",
+        "t_changsun_empress": "太子的生母"
+      },
+      "sources": [
+        "v221_t192",
+        "v43t_jts2",
+        "v222_cheng",
+        "v60_jts51"
+      ]
+    },
+    {
+      "id": "v222_title",
+      "kind": "历史事件",
+      "title": "西北君长请称唐太宗为天可汗",
+      "year": "贞观四年三月（630）",
+      "sortYear": 630,
+      "category": "政治",
+      "body": "唐大败颉利所部后，《通鉴》记有君长到朝廷请唐太宗称天可汗。此后唐廷发给西北君长的文书，有用此称号者。",
+      "impact": "同一位君主在不同政治关系中使用不同名号。称号的传播与部落归附、官署设置要分别考察，不能由名称画出一条固定边界。",
+      "people": [
+        "t_taizong"
+      ],
+      "peopleRoles": {
+        "t_taizong": "受天可汗称号"
+      },
+      "sources": [
+        "v221_t193",
+        "v43t_jts2"
+      ]
+    },
+    {
+      "id": "v222_settlement",
+      "kind": "历史事件",
+      "title": "唐廷议定东突厥部众的安置",
+      "year": "贞观四年春夏（630）",
+      "sortYear": 630,
+      "category": "社会",
+      "body": "东突厥败后，一部分部众投向薛延陀或西域，一部分归唐。温彦博建议保全部落，安置在边塞；魏徵主张遣还故地，反对内徙。太宗采纳温彦博的建议，并在相关地区置都督府。",
+      "impact": "战败后的去向各异。唐廷既要给归附者生计，又希望他们成为边防力量，如何保留原有部落组织是争论的核心。",
+      "people": [
+        "t_taizong",
+        "t_weizheng",
+        "t_jieliqaghan"
+      ],
+      "peopleRoles": {
+        "t_taizong": "采用温彦博的方案",
+        "t_weizheng": "主张遣还故地",
+        "t_jieliqaghan": "其旧部有一部分受安置"
+      },
+      "sources": [
+        "v221_t193",
+        "v221_turk"
+      ]
+    },
+    {
+      "id": "v222_ransom",
+      "kind": "历史事件",
+      "title": "赎回滞留在突厥的隋末流散者",
+      "year": "贞观五年五月（631年奏报）",
+      "sortYear": 631,
+      "category": "社会",
+      "body": "隋末一些人口流散在突厥。东突厥败后，太宗遣使携金帛赎回。贞观五年五月，有司奏报赎回人数。",
+      "impact": "626年会盟后的归还被掳者是另一次交涉。631年的奏报涉及隋末流散者，史书记有数目，缺少名籍可逐人核对。",
+      "people": [
+        "t_taizong"
+      ],
+      "peopleRoles": {
+        "t_taizong": "遣使持金帛赎回流散者"
+      },
+      "sources": [
+        "v221_t193",
+        "v43t_jts2"
+      ]
+    },
+    {
+      "id": "v222_three_reviews",
+      "kind": "历史事件",
+      "title": "张蕴古案后，下令死刑三覆奏",
+      "year": "贞观五年（631年系年）",
+      "sortYear": 631,
+      "category": "政治",
+      "body": "大理丞张蕴古审理李好德案，被御史奏称徇私，太宗一怒之下下令处死，随后悔悟。诏书规定，即使奉命立即处决，也要复奏三次再行刑。",
+      "impact": "反复奏报给纠正成命留下时间。朝廷后来又调整京城与外地覆奏次数，具体规定应按年代区分。",
+      "people": [
+        "t_taizong"
+      ],
+      "peopleRoles": {
+        "t_taizong": "处决张蕴古后下诏增设复奏"
+      },
+      "sources": [
+        "v221_t193",
+        "v43t_jts50"
+      ]
+    },
+    {
+      "id": "v222_palace",
+      "kind": "历史事件",
+      "title": "修隋仁寿宫，改名九成宫",
+      "year": "贞观五年九月（631）",
+      "sortYear": 631,
+      "category": "经济",
+      "body": "《通鉴》记太宗修仁寿宫并改名九成宫。同一段也记戴胄就洛阳宫修造提出异议，指出战后户口衰弱、府库难以承受持续营建。",
+      "impact": "隋唐叠筑的殿基、魏徵关于改修的铭文和戴胄针对另一宫殿的奏言，分别记录工程遗存、宫廷表述与赋役压力。",
+      "people": [
+        "t_taizong",
+        "t_daizhou"
+      ],
+      "peopleRoles": {
+        "t_taizong": "修仁寿宫并改名",
+        "t_daizhou": "就洛阳宫修造提出异议"
+      },
+      "sources": [
+        "v221_t193",
+        "v215_arch",
+        "v222_inscription",
+        "v221_wang_dai"
+      ],
+      "objects": [
+        "v215_obj_renshou",
+        "v222_obj_jiucheng"
+      ]
+    },
+    {
+      "id": "v222_rites",
+      "kind": "历史事件",
+      "title": "魏徵以户口和仓储反对封禅",
+      "year": "贞观六年（632）",
+      "sortYear": 632,
+      "category": "经济",
+      "body": "群臣再请封禅，魏徵指出隋末战争后户口尚未恢复、仓廪未足，御驾、随从及赏赐皆需地方供应。河南、河北数州后来发生水灾，封禅之议搁置。",
+      "impact": "一项礼仪牵涉沿途粮草、接待和差役。魏徵的理由留下了治世叙述之外关于地区恢复程度的判断。",
+      "people": [
+        "t_taizong",
+        "t_weizheng"
+      ],
+      "peopleRoles": {
+        "t_taizong": "参与封禅之议",
+        "t_weizheng": "以供顿费役劝止"
+      },
+      "sources": [
+        "v222_t194",
+        "v43t_jts71"
+      ]
+    },
+    {
+      "id": "v222_stele",
+      "kind": "历史事件",
+      "title": "《九成宫醴泉铭》刻石",
+      "year": "贞观六年（632）",
+      "sortYear": 632,
+      "category": "文化",
+      "body": "碑文记四月太宗与皇后游观九成宫时发现泉水，引流成渠。魏徵奉敕撰文，以泉为瑞，又提醒居位者戒盈。欧阳询奉敕书写，碑额用篆书，正文为楷书。",
+      "impact": "铭文可用来读宫廷如何描述旧宫改修和节俭。这里的祥瑞是唐人的政治解释。要看具体字形，可对照原碑的早期拓本与后代翻刻拓本。",
+      "people": [
+        "t_taizong",
+        "t_changsun_empress",
+        "t_weizheng",
+        "t_ouyangxun"
+      ],
+      "peopleRoles": {
+        "t_taizong": "赴九成宫避暑",
+        "t_changsun_empress": "碑文所记同游的中宫",
+        "t_weizheng": "奉敕撰铭",
+        "t_ouyangxun": "奉敕书丹"
+      },
+      "sources": [
+        "v222_inscription",
+        "v222_npm",
+        "v222_dpm"
+      ],
+      "objects": [
+        "v222_obj_jiucheng",
+        "v215_obj_renshou"
+      ]
+    },
+    {
+      "id": "v222_yanqi",
+      "kind": "历史事件",
+      "title": "焉耆请复开碛路，高昌出兵",
+      "year": "贞观六年七月（632）",
+      "sortYear": 632,
+      "category": "经济",
+      "body": "焉耆使者请求恢复直通唐的沙碛旧道。该道隋末闭塞，来往改经高昌。唐同意后，高昌发兵袭击焉耆。",
+      "impact": "交通路线改变会影响沿路城国与使者、商队的关系。史籍能确认复开道路的请求和高昌的军事反应，未提供各段通行量。",
+      "people": [
+        "t_taizong"
+      ],
+      "peopleRoles": {
+        "t_taizong": "允焉耆复通旧路"
+      },
+      "sources": [
+        "v222_t194",
+        "v222_tuyuhun"
+      ]
+    },
+    {
+      "id": "v222_inspect",
+      "kind": "历史事件",
+      "title": "分遣使者察地方吏治与民间疾苦",
+      "year": "贞观八年正月（634）",
+      "sortYear": 634,
+      "category": "政治",
+      "body": "太宗遣李靖、萧瑀等十三人分赴各地。任务包括考察长吏、访问民间疾苦、赈济贫乏，以及访求未获任用的人才。",
+      "impact": "这是一项把监察与赈恤放在一起的巡行任务。使者能把地方情形带回朝廷，巡察诏令本身不能覆盖所有基层事务。",
+      "people": [
+        "t_taizong",
+        "t_lijing"
+      ],
+      "peopleRoles": {
+        "t_taizong": "分遣巡察使",
+        "t_lijing": "出使巡察的官员之一"
+      },
+      "sources": [
+        "v222_t194",
+        "v43t_jts2"
+      ]
+    },
+    {
+      "id": "v222_tuyuhun_war",
+      "kind": "历史事件",
+      "title": "李靖督诸军进击吐谷浑",
+      "year": "贞观八年末—九年（634—635）",
+      "sortYear": 635,
+      "category": "军事",
+      "body": "634年唐、吐谷浑交涉未果，段志玄等先出兵。年底唐再以李靖统诸军，次年在库山等地作战后分南北道深入。史籍记驻军与行军中缺水草、遇霜雪，补给十分困难。",
+      "impact": "从一轮边地出兵到多路进军，唐方调动的范围扩大。各路战功在本传与编年史中的分配有所不同，应对照阅读。",
+      "people": [
+        "t_taizong",
+        "t_lijing",
+        "t_murongshun"
+      ],
+      "peopleRoles": {
+        "t_taizong": "任命李靖总领诸军",
+        "t_lijing": "督诸军进击吐谷浑",
+        "t_murongshun": "战后请降的伏允之子"
+      },
+      "sources": [
+        "v222_t194",
+        "v222_tuyuhun",
+        "v219_jing",
+        "v43t_jts2"
+      ]
+    },
+    {
+      "id": "v222_tuyuhun_succession",
+      "kind": "历史事件",
+      "title": "唐册慕容顺为可汗，吐谷浑再换首领",
+      "year": "贞观九年五月至冬（635）",
+      "sortYear": 635,
+      "category": "政治",
+      "body": "唐军进逼后，慕容顺杀天柱王并率众请降。伏允逃亡后身死。唐封慕容顺为西平郡王和可汗，命李大亮留兵支援。慕容顺很快被部下所杀，其子诺曷钵继立。",
+      "impact": "这是册封和留军声援之下的政权续立。关于伏允死亡，《通鉴》说被左右所杀，《旧唐书》说自缢，此处保留两说。",
+      "people": [
+        "t_taizong",
+        "t_murongshun"
+      ],
+      "peopleRoles": {
+        "t_taizong": "对慕容顺授爵册命",
+        "t_murongshun": "受册后不久被杀"
+      },
+      "sources": [
+        "v222_t194",
+        "v222_tuyuhun"
+      ]
+    },
+    {
+      "id": "v222_estate",
+      "kind": "历史事件",
+      "title": "诏将民户资产分等由三等改为九等",
+      "year": "贞观九年三月（635）",
+      "sortYear": 635,
+      "category": "经济",
+      "body": "贞观九年诏称原按资产将民户分为三等未够详尽，命改分为九等。官府借户等区分财产状况，为赋役、征纳等提供依据。",
+      "impact": "户等依据是资产，与户籍所登记的年龄、丁口不能直接等同。诏书可核对分等变化，具体评估和各地负担仍需地方材料。",
+      "people": [
+        "t_taizong"
+      ],
+      "peopleRoles": {
+        "t_taizong": "诏改民户资产分等"
+      },
+      "sources": [
+        "v222_t194",
+        "v43t_jts48"
+      ]
+    },
+    {
+      "id": "v222_regency",
+      "kind": "历史事件",
+      "title": "高祖去世，承乾在东宫处理庶政",
+      "year": "贞观九年五月至六月（635）",
+      "sortYear": 635,
+      "category": "政治",
+      "body": "李渊去世后，太宗暂未接受群臣请他处理军国事务的建议，并命太子李承乾在东宫听断。六月太宗允复听政，部分日常事务仍交太子。",
+      "impact": "守丧中分理政务使储君获得办理事务的机会。太宗复听政与太子保留部分职务可以同时发生。",
+      "people": [
+        "t_taizong",
+        "t_gaozu",
+        "t_lichengqian"
+      ],
+      "peopleRoles": {
+        "t_taizong": "守丧时命太子处理庶政",
+        "t_gaozu": "去世的太上皇",
+        "t_lichengqian": "在东宫听断"
+      },
+      "sources": [
+        "v222_t194",
+        "v43t_jts2",
+        "v222_cheng"
       ]
     }
   ],
@@ -115064,6 +115525,29 @@
         "v220_epitaph",
         "v43t_jts64",
         "v220_t191"
+      ]
+    },
+    {
+      "id": "v222_obj_jiucheng",
+      "title": "《九成宫醴泉铭》拓本",
+      "subtitle": "唐贞观六年刻石，图为清翻刻本拓页",
+      "symbol": "doc.text",
+      "image": "tang_jiucheng_rubbing_npm",
+      "dynasties": [
+        "tang"
+      ],
+      "people": [
+        "t_ouyangxun",
+        "t_weizheng",
+        "t_taizong",
+        "t_changsun_empress"
+      ],
+      "body": "贞观六年（632），魏徵奉敕撰铭，欧阳询奉敕书丹。拓页从右向左读，首开写着铭名、撰者官衔与贞观六年纪年。全文先写隋仁寿宫改为唐九成宫，再记出泉及引水，末尾借祥瑞提醒处尊位者戒盈。",
+      "note": "故宫博物院藏有北宋拓本。图示为台北故宫博物院藏《九成宫醴泉铭》册首开，出自清顺治十三年翻刻本，与唐原碑和北宋拓本分别著录。图像为馆方开放的 CC0 低阶图档。",
+      "sources": [
+        "v222_npm",
+        "v222_dpm",
+        "v222_inscription"
       ]
     }
   ],
@@ -122163,6 +122647,25 @@
       "note": "太穆皇后所生。",
       "from": "t_pingyang",
       "to": "t_gaozu"
+    },
+    {
+      "kind": "father",
+      "note": "长子，626年立为太子。",
+      "sources": [
+        "v222_cheng",
+        "v221_t192"
+      ],
+      "from": "t_lichengqian",
+      "to": "t_taizong"
+    },
+    {
+      "kind": "mother",
+      "note": "长孙皇后所生。",
+      "sources": [
+        "v60_jts51"
+      ],
+      "from": "t_lichengqian",
+      "to": "t_changsun_empress"
     }
   ],
   "articles": [
@@ -137678,7 +138181,9 @@
         "v220_t190",
         "v220_liu",
         "v220_t191",
-        "v220_epitaph"
+        "v220_epitaph",
+        "v222_t194",
+        "v222_cheng"
       ],
       "sections": [
         {
@@ -137984,6 +138489,25 @@
             "t_lijiancheng",
             "t_weizheng"
           ]
+        },
+        {
+          "id": "t_gaozu_v222_1",
+          "title": "635年去世，东宫再次承担政务",
+          "text": "唐高祖退位以后以太上皇身份生活。贞观九年五月，李渊在垂拱殿去世。李世民在守丧期间令李承乾于东宫处理庶政，六月才同意复听政，部分日常事务仍留给太子。626年高祖传位、新君登基，与635年高祖去世、储君暂时参与政务，涉及两次不同的权力安排。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v43t_jts2",
+            "v222_cheng"
+          ],
+          "events": [
+            "v222_regency",
+            "v220_abdication"
+          ],
+          "people": [
+            "t_taizong",
+            "t_lichengqian"
+          ]
         }
       ]
     },
@@ -138002,7 +138526,12 @@
         "v221_turk",
         "v221_t193",
         "v221_wang_dai",
-        "v221_shuofang"
+        "v221_shuofang",
+        "v222_t194",
+        "v222_inscription",
+        "v222_npm",
+        "v222_tuyuhun",
+        "v219_jing"
       ],
       "sections": [
         {
@@ -138240,6 +138769,67 @@
             "t_liangshidu",
             "t_jieliqaghan",
             "t_lijing"
+          ]
+        },
+        {
+          "id": "t_taizong_v222_1",
+          "title": "天可汗称号与安置降众是两件事",
+          "text": "630年唐军击败东突厥，西北部分君长请李世民称天可汗。与此同时，不同部众选择向北、西迁或归唐。唐廷讨论归附者的住地及原有组织能否保留，最后采用温彦博的建议，沿边安置并设都督府。称号用于与君长往来，安置则涉及成群的人如何生活和受谁管辖。次年另有赎回隋末流散者的官府奏报。",
+          "kind": "史实与解读",
+          "sources": [
+            "v221_t193",
+            "v221_turk",
+            "v43t_jts2"
+          ],
+          "events": [
+            "v222_title",
+            "v222_settlement",
+            "v222_ransom"
+          ],
+          "people": [
+            "t_weizheng",
+            "t_jieliqaghan"
+          ]
+        },
+        {
+          "id": "t_taizong_v222_2",
+          "title": "九成宫的铭文与封禅的费用",
+          "text": "太宗修隋代仁寿宫，改名九成宫。次年魏徵奉敕作铭，把旧宫整修、发现泉水与戒盈写在一起。也是这一年，魏徵以战后户口、仓储和供顿尚难负担为由，反对举行封禅。把铭文和议政记载并读，可看到宫廷如何以节俭自许，也能具体追问什么样的工程和仪式会消耗地方粮草与劳力。",
+          "kind": "史实与解读",
+          "sources": [
+            "v221_t193",
+            "v222_t194",
+            "v222_inscription",
+            "v222_npm"
+          ],
+          "events": [
+            "v222_palace",
+            "v222_stele",
+            "v222_rites"
+          ],
+          "people": [
+            "t_weizheng",
+            "t_ouyangxun",
+            "t_daizhou"
+          ]
+        },
+        {
+          "id": "t_taizong_v222_3",
+          "title": "西边战事之后仍要处理继承",
+          "text": "634年唐与吐谷浑先有交涉、继有出兵。李靖次年率诸军深入后，慕容顺杀天柱王、率众请降。唐授他可汗之号，又令李大亮留兵声援，仍未能阻止慕容顺被杀。伏允、慕容顺、诺曷钵在很短时间内接连更替，用一场战役的起止无法交代青海一带接下来由谁统治。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_tuyuhun",
+            "v219_jing"
+          ],
+          "events": [
+            "v222_tuyuhun_war",
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_lijing",
+            "t_murongshun"
           ]
         }
       ]
@@ -140586,6 +141176,43 @@
           "people": [
             "t_taizong"
           ]
+        },
+        {
+          "id": "t_weizheng_v222_1",
+          "title": "对边部去向，与温彦博意见不同",
+          "text": "唐军击败颉利以后，温彦博希望让归唐者保留部落组织，居塞下，作为守边力量。魏徵主张让他们返回原住地，反对将其留在唐境。朝廷最后采用温彦博的方案，同时授若干部落首领官爵。史书详载在朝大臣的利害判断，对于迁居者如何看待这几种方案，留存的直接声音很少。",
+          "kind": "史实与解读",
+          "sources": [
+            "v221_turk",
+            "v221_t193"
+          ],
+          "events": [
+            "v222_settlement"
+          ],
+          "people": [
+            "t_taizong",
+            "t_jieliqaghan"
+          ]
+        },
+        {
+          "id": "t_weizheng_v222_2",
+          "title": "宫廷颂文也能留下劝戒",
+          "text": "贞观六年魏徵奉敕撰《九成宫醴泉铭》，该文称旧宫可以因地修补，也用祥瑞语言赞颂太宗。文章最后从赞颂转入告诫，提醒处在尊位更需谨慎。同年他就封禅指出百姓和仓储的负担。这两件事留下不同场合的文字：一是奉命铭刻，一是就将要办理的活动作具体劝议。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_inscription",
+            "v222_npm",
+            "v222_t194",
+            "v43t_jts71"
+          ],
+          "events": [
+            "v222_stele",
+            "v222_rites"
+          ],
+          "people": [
+            "t_taizong",
+            "t_ouyangxun"
+          ]
         }
       ],
       "sources": [
@@ -140594,7 +141221,12 @@
         "v220_t190",
         "v220_t191",
         "v221_t192",
-        "v43t_jts48"
+        "v43t_jts48",
+        "v221_turk",
+        "v221_t193",
+        "v222_inscription",
+        "v222_npm",
+        "v222_t194"
       ]
     },
     {
@@ -214932,11 +215564,33 @@
             "t_taizong",
             "t_zhangsunwuji"
           ]
+        },
+        {
+          "id": "t_changsun_empress_v222_1",
+          "title": "《醴泉铭》里的中宫",
+          "text": "贞观六年铭文记皇帝与中宫在九成宫游观时发现水源。长孙皇后是当时的中宫，也是李承乾的生母。铭文对同行和出泉的记录可与太宗朝宫廷活动并读，后文把出泉解释为祥瑞，则是唐人借自然景象表达政治评价的写法。读拓本还应分辨唐代的碑文与后来的摹拓年代。",
+          "kind": "史实与解读",
+          "sources": [
+            "v60_jts51",
+            "v222_inscription",
+            "v222_npm"
+          ],
+          "events": [
+            "v222_stele",
+            "v222_crown_son"
+          ],
+          "people": [
+            "t_taizong",
+            "t_lichengqian",
+            "t_weizheng"
+          ]
         }
       ],
       "sources": [
         "v60_jts51",
-        "v60_tang_overview"
+        "v60_tang_overview",
+        "v222_inscription",
+        "v222_npm"
       ]
     },
     {
@@ -266909,12 +267563,56 @@
             "t_taizong",
             "sui_xiaohou"
           ]
+        },
+        {
+          "id": "t_lijing_v222_1",
+          "title": "从630年北征转到635年西征",
+          "text": "李靖630年攻东突厥，634年又与萧瑀等奉命分行地方。年末朝廷命他统诸军讨吐谷浑。第二年在库山等地交战后分南北道前进，艰难之处也在水草、霜雪与粮食。两场战争发生在不同方向，李靖的任事之间还有巡察，足以分辨传记里的数次差遣。",
+          "kind": "史实与解读",
+          "sources": [
+            "v221_t193",
+            "v222_t194",
+            "v219_jing",
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v222_inspect",
+            "v222_tuyuhun_war",
+            "v43t_eastturk"
+          ],
+          "people": [
+            "t_taizong",
+            "t_jieliqaghan",
+            "t_murongshun"
+          ]
+        },
+        {
+          "id": "t_lijing_v222_2",
+          "title": "战胜后，续立可汗由朝廷决定",
+          "text": "唐军进展使伏允失势，慕容顺利用国内矛盾杀天柱王，请降后受封。李靖上报战果，唐廷决定延续吐谷浑的统治谱系，并由李大亮留兵支援新可汗。军队的报告、朝廷的册命和部众是否接受新领袖，各有不同的结果，慕容顺的迅速遇害尤其说明了这一点。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_tuyuhun",
+            "v219_jing"
+          ],
+          "events": [
+            "v222_tuyuhun_war",
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_taizong",
+            "t_murongshun"
+          ]
         }
       ],
       "sources": [
         "v219_jing",
         "v43t_jts1",
-        "v219_south"
+        "v219_south",
+        "v221_t193",
+        "v222_t194",
+        "v222_tuyuhun"
       ]
     },
     {
@@ -267757,6 +268455,311 @@
         "v221_t192",
         "v43t_jts2",
         "v221_t193"
+      ]
+    },
+    {
+      "person": "t_ouyangxun",
+      "title": "欧阳询",
+      "dek": "参与编纂《艺文类聚》，贞观年间任弘文馆学士，奉敕为《九成宫醴泉铭》书丹。",
+      "sections": [
+        {
+          "id": "t_ouyangxun_v222_1",
+          "title": "从陈末家变到隋代太常博士",
+          "text": "欧阳询是南朝陈大司空欧阳頠之孙，父亲欧阳纥获罪后，他由与父亲有旧的江总收养。列传记他在隋朝曾任太常博士，唐建国后又历任给事中等职。成年后在朝廷经手的工作包括典籍与书写，他的名声虽以后世碑帖最显，官职却提供了认识其职业生活的另一条线索。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_ou"
+          ],
+          "events": [
+            "v221_school"
+          ],
+          "people": [
+            "t_gaozu"
+          ]
+        },
+        {
+          "id": "t_ouyangxun_v222_2",
+          "title": "《艺文类聚》怎样把旧书材料重新编排",
+          "text": "唐高祖朝，欧阳询与裴矩、陈叔达等奉敕编纂《艺文类聚》。欧阳询在序中谈到，单收文章和只记典故都不便同读，于是按主题排列材料，把相关赋、诗等作品附在其后。今日还可以用此书寻找早期作品的片段，但读到的是经过摘引的材料，仍应留意原书上下文有多少保存下来。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_ou",
+            "v222_lei"
+          ],
+          "events": [
+            "v221_school"
+          ],
+          "people": [
+            "t_gaozu",
+            "sui_peiju"
+          ]
+        },
+        {
+          "id": "t_ouyangxun_v222_3",
+          "title": "弘文馆学士不只承担书写",
+          "text": "太宗即位后在弘文殿旁置馆，选欧阳询、虞世南等以本官兼学士。诸人轮流宿直，有机会参加在内殿进行的讲论。馆内藏书与讲议相连，也有面向高官子弟的教育职能。欧阳询的学士经历和他奉敕书碑相隔数年，各自可以看到唐廷何时因典籍、何时因文字形制用人。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_ou",
+            "v221_t192"
+          ],
+          "events": [
+            "v221_school",
+            "v222_stele"
+          ],
+          "people": [
+            "t_taizong"
+          ]
+        },
+        {
+          "id": "t_ouyangxun_v222_4",
+          "title": "谁写文章，谁把文章写到碑上",
+          "text": "贞观六年，魏徵为九成宫出泉撰铭，欧阳询奉敕书丹，即书写供刻石的字样。拓本开头可辨撰文者衔名，文末列书写者。正文是楷书，碑额为篆书。把碑的文字内容与书体分别观察，能从同一件遗珍同时认识官员如何用文字劝戒，以及公家碑刻如何由几种工作完成。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_inscription",
+            "v222_npm",
+            "v222_dpm",
+            "v222_ou"
+          ],
+          "events": [
+            "v222_stele",
+            "v222_palace"
+          ],
+          "people": [
+            "t_weizheng",
+            "t_taizong"
+          ]
+        },
+        {
+          "id": "t_ouyangxun_v222_5",
+          "title": "从碑石到纸，用拓本认识传写",
+          "text": "碑刻长期传拓会有损泐，后人也曾依旧本再刻。故宫博物院藏有北宋拓本，台北故宫所藏另一册可见翻刻本的传写。比较版本时，可留意字在版面上的位置、笔画完整程度与拓边。看到相近的字形，并不能立刻断定是同一块石头在同一时期拓出。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_npm",
+            "v222_dpm"
+          ],
+          "events": [
+            "v222_stele"
+          ],
+          "people": [
+            "t_weizheng"
+          ]
+        }
+      ],
+      "sources": [
+        "v222_ou",
+        "v222_lei",
+        "v221_t192",
+        "v222_inscription",
+        "v222_npm",
+        "v222_dpm"
+      ]
+    },
+    {
+      "person": "t_lichengqian",
+      "title": "李承乾",
+      "dek": "626年被立为皇太子，太宗守丧及出行时在东宫听断政事，643年因案被废。",
+      "sections": [
+        {
+          "id": "t_lichengqian_v222_1",
+          "title": "626年十月，被立为太宗的太子",
+          "text": "李承乾是唐太宗与长孙皇后的长子。列传记他在武德年间先后受封恒山王、中山王。父亲于626年八月登基，他在十月被立为太子。那年六月刚刚经历高祖改立李世民的事变。两次立储容易因年代相同而混合，前者连接高祖和太宗，后者开启太宗本人的东宫安排。",
+          "kind": "史实与解读",
+          "sources": [
+            "v221_t192",
+            "v43t_jts2",
+            "v222_cheng",
+            "v60_jts51"
+          ],
+          "events": [
+            "v222_crown_son",
+            "v220_crown"
+          ],
+          "people": [
+            "t_taizong",
+            "t_changsun_empress",
+            "t_gaozu"
+          ]
+        },
+        {
+          "id": "t_lichengqian_v222_2",
+          "title": "东宫官员如何陪他习政",
+          "text": "贞观四年，李纲任太子少师，年龄已高，太宗准其乘步舆出入。李承乾在殿上礼见李纲，听讲君臣父子和日常礼节。《旧唐书》还记承乾亲自处理政务时，房玄龄、王珪与李纲可在座。东宫的课程连着政务实践，参与者也有不同官职与经历。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_teacher",
+            "v222_cheng"
+          ],
+          "events": [
+            "v222_crown_son",
+            "v222_regency"
+          ],
+          "people": [
+            "t_taizong",
+            "t_fangxuanling",
+            "t_wanggui"
+          ]
+        },
+        {
+          "id": "t_lichengqian_v222_3",
+          "title": "高祖去世后，在东宫听断",
+          "text": "635年李渊去世，李世民守丧，命李承乾在东宫处理庶政。群臣再次请太宗听政后，仍有细务交太子办理。列传记后来太宗外出也常令承乾居守监国。临时主持事务使储君熟悉官员与政务，同时仍需要分清哪些事由太子办理、哪些事由皇帝决定。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_cheng",
+            "v43t_jts2"
+          ],
+          "events": [
+            "v222_regency"
+          ],
+          "people": [
+            "t_gaozu",
+            "t_taizong"
+          ]
+        },
+        {
+          "id": "t_lichengqian_v222_4",
+          "title": "储位之争扩大后，朝廷审理东宫案",
+          "text": "年长以后，李承乾和魏王李泰各自聚集支持者。列传记于志宁、孔颖达等人先后劝诫承乾，贞观十七年又因纥干承基告发，朝廷命长孙无忌、房玄龄等参鞫，承乾最终被废并徙黔州。有关宫中私生活的描写来自后修正史，辨认此案首先应核对告发、审理与后续人事处置。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_cheng",
+            "v43t_jts3"
+          ],
+          "events": [
+            "v222_crown_son",
+            "v222_regency"
+          ],
+          "people": [
+            "t_taizong",
+            "t_zhangsunwuji",
+            "t_fangxuanling"
+          ]
+        },
+        {
+          "id": "t_lichengqian_v222_5",
+          "title": "监国经历与后来失位须分别阅读",
+          "text": "李承乾任储君多年，父亲在635年的授权可从诏令层面核对，643年废为庶人也有列传与本纪互证。他在徙所去世，史书称以国公礼葬。用后来的结局回看早年，容易压缩他曾处理政务的经历；顺着封王、立储、居守、审案和废黜的次序读，更容易看清东宫究竟何时有什么权限。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_cheng",
+            "v43t_jts3",
+            "v222_t194"
+          ],
+          "events": [
+            "v222_crown_son",
+            "v222_regency"
+          ],
+          "people": [
+            "t_taizong",
+            "t_changsun_empress"
+          ]
+        }
+      ],
+      "sources": [
+        "v221_t192",
+        "v43t_jts2",
+        "v222_cheng",
+        "v60_jts51",
+        "v222_teacher",
+        "v222_t194",
+        "v43t_jts3"
+      ]
+    },
+    {
+      "person": "t_murongshun",
+      "title": "慕容顺",
+      "dek": "伏允嫡子，曾在隋廷为侍子。635年请降并受唐册封，同年被部下所杀。",
+      "sections": [
+        {
+          "id": "t_murongshun_v222_1",
+          "title": "隋朝侍子的身份牵连继承",
+          "text": "慕容顺是吐谷浑可汗伏允的嫡子，也是隋氏的外甥。隋朝进兵吐谷浑前后，他长期作为侍子留在隋境。《旧唐书》记隋廷一度想送顺回去统领余众，旋即召回；其父后来另立太子。可汗之子的来去同时受两方决定，长期留在外边也影响了他在本国的继承地位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v50s_tuyuhun",
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_gaozu"
+          ]
+        },
+        {
+          "id": "t_murongshun_v222_2",
+          "title": "从江都到长安，再返吐谷浑",
+          "text": "唐高祖即位后，慕容顺从江都来到长安。当时李轨占据河西，唐与伏允交涉，希望其出兵对付李轨，并以遣还慕容顺为条件。伏允与李轨在库门交兵，双方各自退去。此后伏允又多次遣使求其归还，唐最后遣顺返回。慕容顺的行程连接了隋唐朝廷交替、河西战局与草原一方的储位问题。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v222_tuyuhun_war"
+          ],
+          "people": [
+            "t_gaozu"
+          ]
+        },
+        {
+          "id": "t_murongshun_v222_3",
+          "title": "唐军进逼后，慕容顺利用内部矛盾",
+          "text": "唐军深入以后，伏允所部遭到冲击。慕容顺利用部众对天柱王的怨恨，杀天柱王并向唐请降。伏允逃亡后身死，关于其死因《旧唐书》和《通鉴》叙述不同。慕容顺出面交涉的原因既有眼前战况，也与此前长期未能取得继承地位有关。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v222_tuyuhun_war",
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_taizong",
+            "t_lijing"
+          ]
+        },
+        {
+          "id": "t_murongshun_v222_4",
+          "title": "册封、声援和实际掌权",
+          "text": "唐授顺西平郡王与可汗名号，决定保存吐谷浑政权的延续，又因担心他控制不了局势，令李大亮留军声援。诏书向外公布授官与册封，史书则记当地有人不服。将唐朝文书和顺在当地的短暂统治分开，可以看出此时新可汗仍要取得部众支持。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_taizong",
+            "t_lijing"
+          ]
+        },
+        {
+          "id": "t_murongshun_v222_5",
+          "title": "儿子诺曷钵接续汗位",
+          "text": "慕容顺在受封当年即被部下所杀，燕王诺曷钵继立。诺曷钵年少，大臣争权，唐廷再命侯君集等准备援助并先遣使劝谕。635年唐军的胜利改变了力量对比，却留下了如何维持新可汗地位的问题，唐与吐谷浑此后的互动也要接着这次继承看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v222_t194",
+            "v222_tuyuhun"
+          ],
+          "events": [
+            "v222_tuyuhun_succession"
+          ],
+          "people": [
+            "t_taizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v222_tuyuhun",
+        "v222_t194"
       ]
     }
   ],
@@ -299461,6 +300464,44 @@
       ],
       "from": "t_taizong",
       "to": "t_jieliqaghan"
+    },
+    {
+      "role": "奉敕书碑的学士",
+      "inverse": "任用他的皇帝",
+      "note": "任弘文馆学士，632年书《九成宫醴泉铭》。",
+      "period": "贞观前期",
+      "sources": [
+        "v222_ou",
+        "v222_dpm",
+        "v222_npm"
+      ],
+      "from": "t_taizong",
+      "to": "t_ouyangxun"
+    },
+    {
+      "role": "在东宫听断的长子",
+      "inverse": "授他处理庶政的父亲",
+      "note": "626年立为太子，635年守丧期间受命处理庶政。",
+      "period": "贞观前期",
+      "sources": [
+        "v222_cheng",
+        "v221_t192",
+        "v222_t194"
+      ],
+      "from": "t_taizong",
+      "to": "t_lichengqian"
+    },
+    {
+      "role": "受唐册封的吐谷浑可汗",
+      "inverse": "授爵册命的唐代皇帝",
+      "note": "635年受封为西平郡王、可汗，同年被部下所杀。",
+      "period": "贞观前期",
+      "sources": [
+        "v222_tuyuhun",
+        "v222_t194"
+      ],
+      "from": "t_taizong",
+      "to": "t_murongshun"
     }
   ],
   "dynasties": [
@@ -300163,7 +301204,13 @@
         {
           "id": "tang-government",
           "title": "律令、土地、赋役和科举都有执行边界",
-          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。"
+          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。",
+          "sources": [
+            "v221_t193",
+            "v222_t194",
+            "v222_tuyuhun",
+            "v43t_jts48"
+          ]
         },
         {
           "id": "tang-wuzhou",
@@ -300206,7 +301253,9 @@
         "v220_t191",
         "v220_epitaph",
         "v221_t192",
-        "v221_t193"
+        "v221_t193",
+        "v222_t194",
+        "v222_tuyuhun"
       ]
     },
     {
@@ -305995,7 +307044,10 @@
         "t_wanggui",
         "t_daizhou",
         "t_liangshidu",
-        "t_jieliqaghan"
+        "t_jieliqaghan",
+        "t_ouyangxun",
+        "t_lichengqian",
+        "t_murongshun"
       ],
       "events": [
         "v43t_eastturk",
@@ -306022,7 +307074,21 @@
         "v221_fang_du",
         "v221_review",
         "v221_granary",
-        "v221_knife"
+        "v221_knife",
+        "v222_crown_son",
+        "v222_title",
+        "v222_settlement",
+        "v222_ransom",
+        "v222_three_reviews",
+        "v222_palace",
+        "v222_rites",
+        "v222_stele",
+        "v222_yanqi",
+        "v222_inspect",
+        "v222_tuyuhun_war",
+        "v222_tuyuhun_succession",
+        "v222_estate",
+        "v222_regency"
       ],
       "sources": [
         "v43t_jts2",
@@ -306040,7 +307106,13 @@
         "v43t_jts66",
         "v221_wang_dai",
         "v221_shuofang",
-        "v221_turk"
+        "v221_turk",
+        "v222_t194",
+        "v222_tuyuhun",
+        "v222_cheng",
+        "v222_npm",
+        "v222_dpm",
+        "v222_inscription"
       ],
       "note": ""
     },

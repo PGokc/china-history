@@ -79,6 +79,7 @@ struct HistoryEvent: Codable, Identifiable {
     let category: String?
     let people, sources: [String]
     let peopleRoles: [String: String]?
+    let objects: [String]?
 }
 enum MajorEventCategory: String, CaseIterable, Hashable, Identifiable {
     case politics = "政治"

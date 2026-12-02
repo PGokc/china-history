@@ -28,6 +28,17 @@ struct DetailScreen: View {
             title(e.year, e.title)
             block("发生了什么", e.body)
             block("改变与影响", e.impact)
+            if let objectIDs = e.objects, !objectIDs.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    sectionTitle("相关遗珍")
+                    ForEach(objectIDs, id: \.self) { id in
+                        if let object = store.content.objects.first(where: { $0.id == id }) {
+                            NavigationRow(title: object.title, subtitle: object.subtitle, symbol: object.symbol,
+                                          route: .object(id), identifier: "eventObject_\(id)")
+                        }
+                    }
+                }
+            }
             linkedPeople(e.people, roles: e.peopleRoles)
             ForEach(e.people, id: \.self) { id in if let a = store.article(id) { NavigationLink("延伸阅读　\(a.title)", value: DetailRoute.article(id)).font(.subheadline).frame(minHeight: 44) } }
             SourcesView(store: store, ids: e.sources)

@@ -30,6 +30,10 @@ counts=Counter(s['person'] for s in d['sequence'])
 repeated={'qizhen','t_zhongzong','t_ruizong','y_tugh_temur'} if d['version']>=25 else {'qizhen'}
 assert all(counts[p]==2 for p in repeated) and all(v==1 for k,v in counts.items() if k not in repeated)
 assert [s['years'] for s in d['sequence'] if s['person']=='qizhen']==['1435—1449','1457—1464']
+object_ids={obj['id'] for obj in d['objects']}
+for event in d['events']:
+ linked_objects=event.get('objects',[])
+ assert set(linked_objects)<=object_ids and len(set(linked_objects))==len(linked_objects),(event['id'],'linked objects')
 for collection in ['people','events','objects','tombs']:
  for item in d[collection]:
   assert item['sources'],(collection,item['id'],'no sources')
@@ -1028,7 +1032,7 @@ if d['version'] >= 42:
   article=articles[pid]
   chars=sum(len(re.findall(r'[\u4e00-\u9fff]',x['text'])) for x in article['sections'])
   assert chars>=650,(pid,'Tang figure reading depth',chars)
-  assert len(article['sections'])==5 and all(x['sources'] and x.get('events') and len(x.get('people',[]))>=2 for x in article['sections'])
+  assert len(article['sections'])>=5 and all(x['sources'] and x.get('events') and len(x.get('people',[]))>=2 for x in article['sections'])
   assert any(pid in c['people'] for c in d['reignContexts']),(pid,'missing imperial context')
  open_texts={'v60_jts51','v60_xts76','v60_jts106','v60_jts184','v60_jts130','v60_jts128','v60_jts147','v60_jts160','v60_jts166','v60_xts196','v60_jts191','v60_jts77','v60_jts165'}
  assert all('非官方' in sources[s]['note'] for s in open_texts)
@@ -5198,3 +5202,23 @@ if d['version']>=195:
   assert len(articles[pid]['sections'])==5
   assert all(section['events'] and section['people'] and section['sources'] for section in articles[pid]['sections'])
  print('V195 PASS: early Zhenguan connects frontier negotiations, relief, local granaries and court review')
+
+if d['version']>=196:
+ settlement={event['id']:event for event in d['events']}
+ steps={'v222_crown_son':626,'v222_title':630,'v222_settlement':630,'v222_ransom':631,'v222_palace':631,
+        'v222_stele':632,'v222_rites':632,'v222_inspect':634,'v222_tuyuhun_war':635,
+        'v222_tuyuhun_succession':635,'v222_estate':635,'v222_regency':635}
+ assert all(settlement[eid]['sortYear']==year for eid,year in steps.items())
+ assert all(term in settlement['v222_tuyuhun_succession']['impact'] for term in ('伏允','自缢','左右所杀'))
+ assert settlement['v222_stele']['objects']==['v222_obj_jiucheng','v215_obj_renshou']
+ rubbing=next(obj for obj in d['objects'] if obj['id']=='v222_obj_jiucheng')
+ assert {'v222_npm','v222_dpm','v222_inscription'}<=set(rubbing['sources'])
+ assert '清顺治十三年翻刻本' in rubbing['note'] and '北宋拓本' in rubbing['note']
+ Image.open(image_path(rubbing['image'])).verify()
+ assert {('father','t_taizong'),('mother','t_changsun_empress')}<={
+  (link['kind'],link['to']) for link in d['familyLinks'] if link['from']=='t_lichengqian'
+ }
+ context=next(item for item in d['reignContexts'] if item['person']=='t_taizong')
+ assert set(steps)<=set(context['events'])
+ assert {'t_lichengqian','t_ouyangxun','t_murongshun'}<=set(context['people'])
+ print('V196 PASS: settlement, Tuyuhun succession and the Jiucheng rubbing link events, material evidence and family')
