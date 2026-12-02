@@ -1,5 +1,5 @@
 {
-  "version": 233,
+  "version": 234,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3677,7 +3677,9 @@
         "v252_yu",
         "v259_rates",
         "v259_han",
-        "v259_li_jian"
+        "v259_li_jian",
+        "v260_t225",
+        "v260_linghu"
       ],
       "dynasty": "tang"
     },
@@ -27140,7 +27142,9 @@
         "v254_tian",
         "v253_t",
         "v254_siku",
-        "v254_xue"
+        "v254_xue",
+        "v260_t225",
+        "v260_tao"
       ]
     },
     {
@@ -27357,7 +27361,8 @@
         "v257_cui",
         "v256_next",
         "v256_yan",
-        "v256_guoy"
+        "v256_guoy",
+        "v260_t225"
       ]
     },
     {
@@ -27523,7 +27528,8 @@
       "sources": [
         "v259_li",
         "v256_next",
-        "v259_local"
+        "v259_local",
+        "v260_linghu"
       ]
     },
     {
@@ -27543,6 +27549,85 @@
         "v256_next",
         "v259_ox_museum",
         "v259_ox_study"
+      ]
+    },
+    {
+      "id": "t_zhuci",
+      "name": "朱泚",
+      "call": "由卢龙入朝，后在泾原兵变中被推为首",
+      "summary": "在幽州从军，参与杀李怀仙。朱希彩死后由军中拥立，唐廷授卢龙节度。774年带兵入朝并留下，在关中领防务。德宗朝泾原兵变后，被乱军迎立。",
+      "note": "泚读 cǐ。774年入朝与783年受乱军拥立，属于两段不同的政治经历。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_next",
+        "v260_t225",
+        "v260_ci",
+        "v260_tao",
+        "v258_lulong"
+      ]
+    },
+    {
+      "id": "t_zhutao",
+      "name": "朱滔",
+      "call": "朱泚之弟，曾率兵赴泾州，后掌卢龙",
+      "summary": "早年掌幽州牙兵，帮助兄长朱泚取得军镇。先率卢龙军赴泾州防秋，775年任留后，参加合兵讨魏博。德宗朝又转而与田悦、王武俊等结盟。",
+      "note": "兄弟在大历年间分掌关中行营和幽州事务，之后的结盟与军职仍有变化。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_next",
+        "v260_t225",
+        "v260_tao",
+        "v260_ci"
+      ]
+    },
+    {
+      "id": "t_linghuzhang",
+      "name": "令狐彰",
+      "call": "由滑州归唐，临终封存军府财物并请朝廷选帅",
+      "summary": "原在安史军中任职，后以滑州归唐。代宗朝领滑亳、永平军，组织屯储和防秋。去世前向朝廷推荐刘晏或李勉，并安排儿子离开军府。",
+      "note": "遗表见《资治通鉴》与本传。军中曾试图拥立其子，朝廷最终让李勉接任。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_next",
+        "v260_linghu",
+        "v259_li",
+        "v260_t225"
+      ]
+    },
+    {
+      "id": "t_bukong",
+      "name": "不空",
+      "call": "参与唐代密教译经，长住大兴善寺",
+      "summary": "曾从金刚智受学，又渡海求法并携梵本回唐。玄宗至代宗朝从事译经、传法，代宗时获准在大兴善寺营办道场。774年去世。",
+      "note": "关于出生地和早年行迹，僧传、碑文及后人考证有不同说法。表制集可核对部分在唐活动。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v260_t225",
+        "v260_monk",
+        "v260_letters",
+        "v260_manuscript",
+        "v260_stele_text",
+        "v260_stele"
       ]
     }
   ],
@@ -40278,6 +40363,60 @@
       "title": "Wikimedia Commons｜《五牛图》画心图像",
       "url": "https://commons.wikimedia.org/wiki/File:Wuniutu.jpg",
       "note": "公有领域作品的二维翻拍，图中可见五牛的姿态和部分后世题跋、印鉴。"
+    },
+    {
+      "id": "v260_t225",
+      "title": "《资治通鉴》卷二百二十五",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷225",
+      "note": "载朱泚入朝、昭义与魏博冲突、多镇合兵及年底禁盐争议。"
+    },
+    {
+      "id": "v260_linghu",
+      "title": "《旧唐书》卷一百二十四·令狐彰传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷124#令狐彰",
+      "note": "记令狐彰由安史军中归唐、领滑亳及临终安排军镇的经过。"
+    },
+    {
+      "id": "v260_ci",
+      "title": "《旧唐书》卷二百下·朱泚传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷200下#朱泚",
+      "note": "记朱泚在卢龙、奉天与德宗朝泾原兵变中的经历。"
+    },
+    {
+      "id": "v260_tao",
+      "title": "《新唐书》卷二百一十二·朱滔传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷212#朱滔",
+      "note": "载朱滔在卢龙拥立朱泚、领兵西援及德宗时联盟的变化。"
+    },
+    {
+      "id": "v260_monk",
+      "title": "《宋高僧传》卷一·不空传",
+      "url": "https://zh.wikisource.org/wiki/宋高僧傳/卷01",
+      "note": "记师承、出海求法、在大兴善寺译经并设道场，成书晚于唐代。"
+    },
+    {
+      "id": "v260_letters",
+      "title": "《不空三藏表制集》｜《大正藏》本",
+      "url": "https://web.ss.ncu.edu.tw/~calin/scripture/t52/T52n2120.pdf",
+      "note": "收不空奏表、朝廷制文和纪念文字，按文书逐条阅读。"
+    },
+    {
+      "id": "v260_manuscript",
+      "title": "东京国立博物馆｜《不空三藏表制集》卷子",
+      "url": "https://emuseum.nich.go.jp/detail?content_base_id=100368&content_part_id=000&content_pict_id=0&langId=zh&webView=",
+      "note": "馆方图录介绍圆照编纂、抄本流传与馆藏本的纸张、装帧和石山寺旧藏印。"
+    },
+    {
+      "id": "v260_stele",
+      "title": "故宫博物院｜兴善寺三藏和尚碑拓本",
+      "url": "https://www.dpm.org.cn/collection/impres/234178.html",
+      "note": "载严郢撰、徐浩书，馆藏为拓本，原碑在西安碑林。"
+    },
+    {
+      "id": "v260_stele_text",
+      "title": "严郢《大唐兴善寺大广智不空三藏和尚碑铭》",
+      "url": "https://zh.wikisource.org/wiki/大唐興善寺大廣智不空三藏和尚碑銘（並序）",
+      "note": "《全唐文》所收碑文，可与僧传、表制集及故宫拓本著录互读。"
     }
   ],
   "relations": [
@@ -74850,19 +74989,23 @@
       "people": [
         "t_dezong",
         "t_libi",
-        "t_guoziyi"
+        "t_guoziyi",
+        "t_zhuci"
       ],
       "sources": [
         "v43t_jts12",
         "v43t_jts13",
-        "v60_jts130"
+        "v60_jts130",
+        "v260_ci",
+        "v260_tao"
       ],
       "kind": "兵变与防守",
       "category": "军事",
       "peopleRoles": {
         "t_dezong": "在位皇帝",
         "t_libi": "相关人物",
-        "t_guoziyi": "相关人物"
+        "t_guoziyi": "相关人物",
+        "t_zhuci": "泾原兵变后受乱军迎立"
       }
     },
     {
@@ -131385,16 +131528,22 @@
       "people": [
         "t_zhuxicai",
         "t_lihuaixian",
-        "t_libaochen"
+        "t_libaochen",
+        "t_zhuci",
+        "t_zhutao"
       ],
       "peopleRoles": {
         "t_zhuxicai": "参与杀李怀仙并自称留后",
         "t_lihuaixian": "在幽州军变中遇害",
-        "t_libaochen": "遣将讨朱希彩未克"
+        "t_libaochen": "遣将讨朱希彩未克",
+        "t_zhuci": "与朱希彩、弟朱滔共同参与军变",
+        "t_zhutao": "与朱希彩、兄朱泚共同参与军变"
       },
       "sources": [
         "v256_next",
-        "v258_lulong"
+        "v258_lulong",
+        "v260_ci",
+        "v260_tao"
       ],
       "objects": []
     },
@@ -132150,14 +132299,20 @@
       "body": "孔目官乘军中不满杀朱希彩。《通鉴》称其为李怀瑗，《旧唐书》作李瑗。朱泚在城北驻军，弟弟朱滔掌牙兵并使人推举朱泚，朱泚先权知留后。",
       "impact": "768年朱希彩取得军权，四年后军府又一次从内部更换主帅。孔目官杀人、朱滔促成拥立、朱泚取得留后职任是连续的三步。",
       "people": [
-        "t_zhuxicai"
+        "t_zhuxicai",
+        "t_zhuci",
+        "t_zhutao"
       ],
       "peopleRoles": {
-        "t_zhuxicai": "在卢龙军变中被杀"
+        "t_zhuxicai": "在卢龙军变中被杀",
+        "t_zhuci": "获卢龙军推为留后",
+        "t_zhutao": "掌牙兵并推动拥立朱泚"
       },
       "sources": [
         "v256_next",
-        "v258_lulong"
+        "v258_lulong",
+        "v260_ci",
+        "v260_tao"
       ],
       "objects": []
     },
@@ -132171,14 +132326,18 @@
       "body": "朱希彩死后，朱泚先由当地推为留后，派使报朝。十月朝廷授朱泚幽州、卢龙节度使。",
       "impact": "部众拥立和朝廷正式委任分属两步。后来朱泚入朝、朱滔留在卢龙，又有新的职任转移。",
       "people": [
-        "t_daizong"
+        "t_daizong",
+        "t_zhuci"
       ],
       "peopleRoles": {
-        "t_daizong": "正式委任朱泚"
+        "t_daizong": "正式委任朱泚",
+        "t_zhuci": "获唐廷正式授卢龙节度使"
       },
       "sources": [
         "v256_next",
-        "v258_lulong"
+        "v258_lulong",
+        "v260_ci",
+        "v260_tao"
       ],
       "objects": []
     },
@@ -132202,6 +132361,536 @@
       "sources": [
         "v256_next",
         "v259_li"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_zhaoyi_succession",
+      "title": "薛嵩去世，薛萼暂领昭义",
+      "year": "大历八年正月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "薛嵩死后，军士试图拥立其子薛平。当时薛平年少，随后让位于叔父薛萼，夜里奉父丧离开。朝廷命薛萼知留后。",
+      "impact": "军士推举、薛氏内部推让与朝廷授留后分属三步。两年以后魏博借昭义再生兵变进兵。",
+      "people": [
+        "t_xuesong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_xuesong": "在相州去世",
+        "t_daizong": "命薛萼知留后"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_green",
+      "title": "青苗、地头钱调整为每亩十五文",
+      "year": "大历八年正月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "《旧唐书·食货志》记大历八年正月下敕，青苗、地头钱天下每亩十五文。此前有各地税额不同、京兆另定数额的记载。",
+      "impact": "这里的十五文是按亩计的钱额。京兆府另有按季与田等收取的谷物地税，可与770年的定额放在一起读。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时颁定新钱额"
+      },
+      "sources": [
+        "v259_rates"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_estate_sealed",
+      "title": "令狐彰临终封籍，请朝廷另任永平节帅",
+      "year": "大历八年二月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "令狐彰临终听取齐映建议，清点并封记仓库和畜牧，在遗表举刘晏或李勉接任，安排儿子离开军府。他死后，军士欲推其子令狐建，令狐建拒绝。",
+      "impact": "事先清点军府财物说明交接还涉及粮储、军需与属吏。朝廷正式选择继任者发生在次月。",
+      "people": [
+        "t_linghuzhang",
+        "t_daizong",
+        "t_limian",
+        "t_liuyan"
+      ],
+      "peopleRoles": {
+        "t_linghuzhang": "临终封籍并上遗表",
+        "t_daizong": "收到交接建议",
+        "t_limian": "与刘晏同被列为推荐人选",
+        "t_liuyan": "与李勉同被列为推荐人选"
+      },
+      "sources": [
+        "v256_next",
+        "v260_linghu"
+      ],
+      "objects": [
+        "v260_obj_yongping_memorial"
+      ]
+    },
+    {
+      "id": "v260_limian_appoint",
+      "title": "朝廷任李勉接掌永平军",
+      "year": "大历八年三月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "令狐彰死后，代宗命李勉领永平节度。史书同时留下令狐彰之子拒受军中拥立的叙述。",
+      "impact": "永平军先在滑州设置。此次就任及前任家人的离开，与后来昭义部分将领靠军变改换主帅形成对照。",
+      "people": [
+        "t_limian",
+        "t_daizong",
+        "t_linghuzhang"
+      ],
+      "peopleRoles": {
+        "t_limian": "受命接掌永平军",
+        "t_daizong": "任命李勉",
+        "t_linghuzhang": "生前曾推荐李勉"
+      },
+      "sources": [
+        "v256_next",
+        "v260_linghu",
+        "v259_li"
+      ],
+      "objects": [
+        "v260_obj_yongping_memorial"
+      ]
+    },
+    {
+      "id": "v260_inspection",
+      "title": "御史台劾奏官员虚报任职资历",
+      "year": "大历八年三月至五月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "徐浩为姻亲谋职，请杜济以经办驿务虚报考绩，又由薛邕拟任长安尉。李栖筠到御史台后劾奏，复核官员援引赦令，代宗仍贬数人。",
+      "impact": "前两年代宗另任李栖筠为御史大夫。这起案件使铨选中的资历、复核与监察可以落到同一个故事里。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时命复核并贬官"
+      },
+      "sources": [
+        "v256_next",
+        "v259_li_jian"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_huihe_buy",
+      "title": "回纥使者求市万马，唐廷决定购买六千",
+      "year": "大历八年八月至十一月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "回纥使者赤心带马来，请与唐交易。有司建议只买一千，郭子仪提出以一年俸禄相助，代宗没有接受，十一月命购六千匹。",
+      "impact": "使者所带、经办官员拟购、朝廷最后下令三项数额各有含义。此前萧昕和董晋已在使团里回应过回纥追问马价。",
+      "people": [
+        "t_daizong",
+        "t_guoziyi"
+      ],
+      "peopleRoles": {
+        "t_daizong": "下令购马六千匹",
+        "t_guoziyi": "曾请以一年俸禄相助"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_fields_trampled",
+      "title": "灵武秋稼受损，卢龙调兵赴泾州",
+      "year": "大历八年八月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》记吐蕃骑兵进入灵武，踏损秋庄稼后离开。同月朱泚派朱滔率卢龙军去泾州协助秋季防务。",
+      "impact": "田地受损有独立记载。军队赴泾州协防与抢救灵武收成是不同的事，史书也没有列出该地收成的具体损失。",
+      "people": [
+        "t_zhuci",
+        "t_zhutao",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_zhuci": "派朱滔领卢龙军赴泾州",
+        "t_zhutao": "领军赴泾州防秋",
+        "t_daizong": "在位时接纳卢龙援军"
+      },
+      "sources": [
+        "v256_next",
+        "v260_tao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_yilu",
+      "title": "宜禄作战失利，居民遭掳",
+      "year": "大历八年十月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "郭子仪派朔方兵马使浑瑊迎敌。浑瑊主张占山地设拒马，部分将领擅自撤去，随后出战失利。当地又有居民被掳。",
+      "impact": "战中将领指挥、士卒损失和居民被掳，在编年史中同时有记载。接下来泾原盐仓还有另一场交战。",
+      "people": [
+        "t_guoziyi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_guoziyi": "遣浑瑊带兵抵御",
+        "t_daizong": "在位时京西军应战"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_yancang",
+      "title": "马璘兵败隔在城外，段秀实出队接应",
+      "year": "大历八年十月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "马璘在盐仓与吐蕃交战失利，退兵拥进城，主将留在城外。段秀实重整兵力出城布阵并收拢散兵，马璘在夜间得归。",
+      "impact": "盐仓交战与宜禄失利相接。事后郭子仪重新派浑瑊出兵，另有李国臣和马璘部参与后续行动。",
+      "people": [
+        "t_malin",
+        "t_duanxiushi",
+        "t_guoziyi"
+      ],
+      "peopleRoles": {
+        "t_malin": "盐仓兵败，夜间得归",
+        "t_duanxiushi": "收拢散卒并接应主将",
+        "t_guoziyi": "随后整顿部署，重新派兵"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_guangzhou_start",
+      "title": "哥舒晃据广州，朝廷命路嗣恭赴岭南",
+      "year": "大历八年九月至十月（773）",
+      "sortYear": 773,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "循州刺史哥舒晃杀岭南节度使吕崇贲。代宗随后让江西观察使路嗣恭兼领岭南节度，负责平乱。",
+      "impact": "此前李勉与王翃合作已平息另一轮岭南战事。哥舒晃起事属于后来一次军镇冲突，广州直到775年才重归唐军。",
+      "people": [
+        "t_daizong",
+        "t_wanghong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时命路嗣恭赴岭南",
+        "t_wanghong": "此前领容管，后遣部将协助"
+      },
+      "sources": [
+        "v256_next",
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_capital_drought",
+      "title": "京师久旱，黎干祈雨，代宗减膳",
+      "year": "大历九年夏至七月（774）",
+      "sortYear": 774,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "京兆尹黎干在久旱时制造土龙祈雨，后又祭祷文宣王。代宗命撤土龙并减膳节用，编年史在七月记下雨。",
+      "impact": "祈雨礼和减少宫中开支是当时的应对办法。雨期有记载，仪式与降雨之间没有可证的因果联系。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "命撤土龙、减膳节用"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_monk_death",
+      "title": "译经僧不空在长安大兴善寺去世",
+      "year": "大历九年六月（774）",
+      "sortYear": 774,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "不空在唐朝从事译经、传法和道场事务。774年在大兴善寺去世，朝廷追赠。其后弟子圆照编辑表制集，收存其奏表、制文等。",
+      "impact": "去世年月见编年史。表制集中又有更早的译经、道场和寺院事务，可从具体文书理解不空与朝廷的来往。",
+      "people": [
+        "t_bukong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_bukong": "在大兴善寺去世",
+        "t_daizong": "下诏追赠"
+      },
+      "sources": [
+        "v260_t225",
+        "v260_monk",
+        "v260_manuscript",
+        "v260_letters"
+      ],
+      "objects": [
+        "v260_obj_bukong_letters",
+        "v260_obj_bukong_stele"
+      ]
+    },
+    {
+      "id": "v260_court_visit",
+      "title": "朱泚率卢龙兵入朝，代宗在长安犒劳",
+      "year": "大历九年六月至九月（774）",
+      "sortYear": 774,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朱泚先遣朱滔奉表，请自己带兵参加防秋。代宗同意。九月朱泚到长安，唐廷在延英殿宴劳军士，又命他与郭子仪、李抱玉、马璘分统各路防秋兵。",
+      "impact": "上一年是朱滔领兵赴泾州，这次是朱泚本人到京。次年奏准留京、交朱滔掌卢龙，发生在这次朝见之后。",
+      "people": [
+        "t_zhuci",
+        "t_zhutao",
+        "t_daizong",
+        "t_guoziyi",
+        "t_malin"
+      ],
+      "peopleRoles": {
+        "t_zhuci": "本人带兵赴长安",
+        "t_zhutao": "先代兄长奉表",
+        "t_daizong": "许入朝并犒军",
+        "t_guoziyi": "受诏分统防秋兵",
+        "t_malin": "受诏分统防秋兵"
+      },
+      "sources": [
+        "v260_t225",
+        "v260_ci",
+        "v260_tao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_lulong_tao",
+      "title": "朱泚留在关中，朱滔接掌卢龙留后",
+      "year": "大历十年正月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朱泚上表请留在朝廷近处，把幽州、卢龙的留后事务交给弟弟朱滔。代宗准奏。",
+      "impact": "这个月朱滔获授留后，朱泚仍在关中奉命领兵。军府实际指挥、节度使名号和防秋任命各有记录。",
+      "people": [
+        "t_zhuci",
+        "t_zhutao",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_zhuci": "奏请留京",
+        "t_zhutao": "受命知幽州、卢龙留后",
+        "t_daizong": "准兄弟分掌职任"
+      },
+      "sources": [
+        "v260_t225",
+        "v260_ci",
+        "v260_tao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_west_sichuan",
+      "title": "崔宁奏报在剑南西山击破吐蕃军",
+      "year": "大历十年正月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "崔宁由西川向朝廷报告在西山与吐蕃交战并获胜。编年史保留了奏报所列伤亡与俘虏数。",
+      "impact": "这里依据的是西川方面奏报。剑南西山与京西泾原各有守军与粮道，需要分别追踪。",
+      "people": [
+        "t_cuining",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_cuining": "以西川节度使身份奏报战况",
+        "t_daizong": "在位时收到西川奏报"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_weibo_seizes",
+      "title": "田承嗣借昭义军变进兵，占据相、卫等州",
+      "year": "大历十年正月至二月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "裴志清逐薛萼后归魏博。田承嗣借救援名义出兵，先夺相州，后进取邻州、改置官吏，把一部分兵马转往魏州。",
+      "impact": "薛萼受任之后已有两年。今回争夺涉及军帅、州县任官和边界，朝廷随后调多镇出兵干预。",
+      "people": [
+        "t_tianchengsi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_tianchengsi": "乘昭义军变出兵",
+        "t_daizong": "曾遣使要求各守边界"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_heyang_shaan",
+      "title": "河阳、陕州先后兵变并发生抢掠",
+      "year": "大历十年二月至三月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "河阳防秋兵回镇后与城内兵合谋，逐走主帅，城中遭掠。次月陕州士卒驱逐兵马使并抢库物，朝廷命途经的李忠臣处置。",
+      "impact": "河阳与陕州是两处不同军变。一个由归来的部众与城内合谋，一个波及州库和财物处置。归营军士如何领赏、编管和驻扎，也会影响地方秩序。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时派员分别处置"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_coalition",
+      "title": "朝廷调诸镇进兵魏博",
+      "year": "大历十年四月至六月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "唐廷要求田承嗣退让，并调河东、成德、幽州、淄青等军压向魏博。朱滔、李宝臣参加北线，李正己等参加南线。随后磁州归唐，淄青攻取德州，冀州一线再战。",
+      "impact": "朝廷调度需要地方各军协作，进退仍受各自辖境、军士赏赐及邻镇关系左右。战局下半年转变。",
+      "people": [
+        "t_daizong",
+        "t_zhutao",
+        "t_tianchengsi",
+        "t_libaochen",
+        "t_lizhengji"
+      ],
+      "peopleRoles": {
+        "t_daizong": "调诸镇进兵",
+        "t_zhutao": "在北线参战",
+        "t_tianchengsi": "据魏博抵御诸路兵",
+        "t_libaochen": "与卢龙共同参战",
+        "t_lizhengji": "参加南线并取德州"
+      },
+      "sources": [
+        "v260_t225",
+        "v260_tao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_beizhou",
+      "title": "贝州围军因犒赏差异出现怨言",
+      "year": "大历十年九月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "成德军与平卢军并围贝州。各军分别犒劳，成德赏较厚，平卢士卒抱怨本军赏薄。李正己担忧军中生变，先退兵，李宝臣也离开。",
+      "impact": "同一围城中的两支军队各自筹办犒赏，士卒可以直接比较。这场退兵展示了合围如何受军费和分配影响。",
+      "people": [
+        "t_libaochen",
+        "t_lizhengji",
+        "t_tianchengsi"
+      ],
+      "peopleRoles": {
+        "t_libaochen": "率成德军参加围城",
+        "t_lizhengji": "在士卒抱怨后引军退走",
+        "t_tianchengsi": "以魏博兵援贝州"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_waqiao",
+      "title": "成德转攻卢龙，朱滔在瓦桥失利",
+      "year": "大历十年冬（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "魏博以沧州等利益拉拢李宝臣，成德军由与卢龙合围转为袭击朱滔。朱滔败后命刘怦守幽州，李宝臣没有再进逼州城。",
+      "impact": "《通鉴》还记田承嗣用符谶作说辞。这里按史书叙述看政治游说，判断战局要看军队改变方向和各镇调度。",
+      "people": [
+        "t_libaochen",
+        "t_zhutao",
+        "t_tianchengsi"
+      ],
+      "peopleRoles": {
+        "t_libaochen": "改从合兵转为袭击卢龙",
+        "t_zhutao": "在瓦桥受袭",
+        "t_tianchengsi": "设法瓦解各镇联盟"
+      },
+      "sources": [
+        "v260_t225",
+        "v260_tao"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_guangzhou_end",
+      "title": "路嗣恭收复广州，容州同时遇袭",
+      "year": "大历十年十一月（775）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "路嗣恭所派将领攻入广州，哥舒晃败亡。王翃此前派容管兵协助，另有地方首领取空袭容州，王翃设兵将其擒获。",
+      "impact": "广州与容州两处战事相互牵动。编年史写到战后杀戮，具体人数来自传世叙述。",
+      "people": [
+        "t_wanghong",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_wanghong": "派兵支援广州，随后在容州应战",
+        "t_daizong": "在位时唐军收复广州"
+      },
+      "sources": [
+        "v260_t225"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v260_salt",
+      "title": "魏州盐价上涨，代宗拒绝断绝盐路",
+      "year": "大历十年冬（775—776）",
+      "sortYear": 775,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "元载、王缙见魏州盐价已高，提出禁盐进入魏州以困田承嗣。代宗没有批准，指出限制盐路也会连累普通居民。",
+      "impact": "这是战时禁运之议和对其后果的争论。《通鉴》将事记在大历十年十二月前后，这里保留冬季精度。",
+      "people": [
+        "t_yuanzai",
+        "t_wangjin",
+        "t_daizong",
+        "t_tianchengsi"
+      ],
+      "peopleRoles": {
+        "t_yuanzai": "建议禁止运盐",
+        "t_wangjin": "参与奏请",
+        "t_daizong": "没有批准禁盐建议",
+        "t_tianchengsi": "魏博军政主帅"
+      },
+      "sources": [
+        "v260_t225"
       ],
       "objects": []
     }
@@ -140382,6 +141071,70 @@
       "sources": [
         "v259_tax",
         "v259_rates"
+      ]
+    },
+    {
+      "id": "v260_obj_yongping_memorial",
+      "title": "令狐彰遗表",
+      "subtitle": "从仓库、畜牧和属吏读永平军交接",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_linghuzhang",
+        "t_limian",
+        "t_daizong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "一份交接文书\n\n令狐彰病重时在遗表交代军镇仍按原有秩序办事，仓库和畜牧已清点封记。他提出可由刘晏或李勉接任，又安排自己的儿子离开军府。遗表交代了人事，也交代新帅接手前怎样管理物资。\n\n谁接了军府\n\n史书记载令狐彰死后，驻军一度想推举令狐建，他没有接受。唐廷随后任李勉为节度使。读遗表要和后面的任命放在一起，前者是交接建议，后者才确定人选。\n\n怎样对读另一次交接\n\n几乎同时，昭义军也想拥立薛嵩年少的儿子，朝廷后来先任薛萼知留后。军中意愿、家人安排和唐廷任命彼此作用，各镇走出的结果不同。",
+      "note": "传世文书据《资治通鉴》及《旧唐书》本传。",
+      "sources": [
+        "v256_next",
+        "v260_linghu",
+        "v259_li"
+      ]
+    },
+    {
+      "id": "v260_obj_bukong_letters",
+      "title": "《不空三藏表制集》",
+      "subtitle": "从奏表与制文读唐代译经和寺院事务",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_bukong",
+        "t_daizong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "这里收了什么\n\n不空去世后，弟子圆照编成表制集。集里有上呈皇帝的奏表，也有朝廷回应的制文，还有祭文、碑铭等。翻读时可以分清发文者、对方和文书在做什么。\n\n一件寺院事务怎样办理\n\n集中保留大兴善寺设置大德名额等议题。译经或举办法会涉及人员、场所和供给。奏表说明僧团的请求，批答可帮助判断哪些得到朝廷同意。\n\n唐代原编怎样流传\n\n东京国立博物馆介绍，其藏卷曾为日本石山寺旧藏，卷上仍留寺印。传世还有其他抄本。唐人的编纂、后来抄写的纸卷与今天通行的整理本有不同的年代。",
+      "note": "馆藏出处可看卷子图像，《大正藏》本可查阅各篇文书。",
+      "sources": [
+        "v260_letters",
+        "v260_manuscript",
+        "v260_monk"
+      ]
+    },
+    {
+      "id": "v260_obj_bukong_stele",
+      "title": "兴善寺三藏和尚碑",
+      "subtitle": "从严郢碑文与徐浩书迹看后世纪念",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_bukong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "碑是在何时刻的\n\n不空在774年去世，这通碑在德宗建中二年（781）立。严郢撰文，徐浩书写。碑文叙及师承、译经和寺院活动，属于在不空身后整理的纪念性记载。\n\n原石与拓本\n\n故宫目录中的藏品是拓本，原碑现藏西安碑林。看拓本可观察字的结体和排列；读古籍则可通读文字，也能对比传抄中的异字。\n\n碑和文书各能证明什么\n\n碑铭以纪念为重，僧传也较晚成书。表制集保留多篇按事提出的奏状与批答。兼读这几类材料，才能分清在世时具体办过的事与去世后怎样记述其生平。",
+      "note": "故宫藏品页附其所藏近拓图像。",
+      "sources": [
+        "v260_stele",
+        "v260_stele_text",
+        "v260_monk",
+        "v260_manuscript"
       ]
     }
   ],
@@ -167024,7 +167777,9 @@
         "v252_yu",
         "v259_rates",
         "v259_han",
-        "v259_li_jian"
+        "v259_li_jian",
+        "v260_t225",
+        "v260_linghu"
       ],
       "sections": [
         {
@@ -167383,6 +168138,31 @@
             "v259_han",
             "v256_next",
             "v259_li_jian"
+          ]
+        },
+        {
+          "id": "t_daizong_v260_1",
+          "title": "同一时期的军镇交接与设防",
+          "text": "令狐彰封籍请代，朝廷另任李勉。朱泚入朝后留在关中，朱滔知卢龙留后。魏博进据昭义辖区之后，各镇又依朝命合兵，随后因犒赏和地方利害重新分合。年底朝廷没有采纳限制魏州盐路的请求。军镇冲突由此影响朝廷用人、边地防守与日常供给。",
+          "kind": "史实与解读",
+          "people": [
+            "t_linghuzhang",
+            "t_limian",
+            "t_zhuci",
+            "t_zhutao",
+            "t_tianchengsi"
+          ],
+          "events": [
+            "v260_estate_sealed",
+            "v260_limian_appoint",
+            "v260_lulong_tao",
+            "v260_coalition",
+            "v260_salt"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_t225",
+            "v260_linghu"
           ]
         }
       ]
@@ -312664,13 +313444,36 @@
             "v254_districts",
             "v254_weibo"
           ]
+        },
+        {
+          "id": "t_tianchengsi_v260_1",
+          "title": "占昭义州地后怎样拆散围军",
+          "text": "田承嗣介入昭义兵变，取相、卫等州，引来各镇进兵。他向李正己示好，又用沧州和范阳利益劝说李宝臣。李宝臣转攻朱滔，淄青军也不再推进。除了攻守战事，编年史保存了给各镇使者的不同待遇，以及陈列户口、兵甲和谷帛账目的叙事，正可与战局并读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libaochen",
+            "t_lizhengji",
+            "t_zhutao"
+          ],
+          "events": [
+            "v260_weibo_seizes",
+            "v260_beizhou",
+            "v260_waqiao",
+            "v260_salt"
+          ],
+          "sources": [
+            "v260_t225",
+            "v260_tao"
+          ]
         }
       ],
       "sources": [
         "v254_tian",
         "v253_t",
         "v254_siku",
-        "v254_xue"
+        "v254_xue",
+        "v260_t225",
+        "v260_tao"
       ]
     },
     {
@@ -313822,13 +314625,30 @@
             "v257_cui",
             "v256_next"
           ]
+        },
+        {
+          "id": "t_cuining_v260_1",
+          "title": "剑南和京西同时有边防事务",
+          "text": "大历十年正月，西川向朝廷奏报在西山击破吐蕃军。当地的战事与京西诸军秋季面对的压力处在不同地段。编年史中的敌军及获俘数字是奏报所称，用于判断各地调兵与奏报的时序，比用来精确计算战争规模更合适。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "events": [
+            "v257_two_circuits",
+            "v260_west_sichuan"
+          ],
+          "sources": [
+            "v260_t225"
+          ]
         }
       ],
       "sources": [
         "v257_cui",
         "v256_yan",
         "v256_next",
-        "v256_guoy"
+        "v256_guoy",
+        "v260_t225"
       ]
     },
     {
@@ -314724,12 +315544,33 @@
             "v259_li",
             "v256_next"
           ]
+        },
+        {
+          "id": "t_limian_v260_1",
+          "title": "永平新帅接手哪些事务",
+          "text": "令狐彰病重时已封存仓库、牲畜账籍，把接任人选报给唐廷。朝廷正式任李勉领永平军前，令狐建拒绝军士拥立。由广州到滑州是李勉任职的变化，也涉及新帅如何接收一套现成的军粮、地方属官与驻军秩序。交接遗表和正式委任可以对照阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_linghuzhang",
+            "t_liuyan",
+            "t_daizong"
+          ],
+          "events": [
+            "v260_estate_sealed",
+            "v260_limian_appoint"
+          ],
+          "sources": [
+            "v256_next",
+            "v259_li",
+            "v260_linghu"
+          ]
         }
       ],
       "sources": [
         "v259_li",
         "v256_next",
-        "v259_local"
+        "v259_local",
+        "v260_linghu"
       ]
     },
     {
@@ -314829,6 +315670,418 @@
         "v256_next",
         "v259_ox_museum",
         "v259_ox_study"
+      ]
+    },
+    {
+      "person": "t_linghuzhang",
+      "title": "令狐彰怎样交接军府",
+      "dek": "原在安史军中任职，后以滑州归唐。代宗朝领滑亳、永平军，组织屯储和防秋。去世前向朝廷推荐刘晏或李勉，并安排儿子离开军府。",
+      "sections": [
+        {
+          "id": "t_linghuzhang_v260_1",
+          "title": "从安史军中转向唐廷",
+          "text": "令狐彰因军功在安禄山部下升迁，后来掌滑州军事。安史之乱中，他向唐廷陈明归附之意，受到肃宗任用。曾在叛军中任职、改奉唐朝的将领并不少，令狐彰这个例子可以从归降前后所领州地与后来的军队调遣看出。他由地方军将转为唐朝授命的节度使，其所属军队和州县也随之改奉号令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_suzong"
+          ],
+          "events": [
+            "v254_appointments"
+          ],
+          "sources": [
+            "v260_linghu",
+            "v256_next"
+          ]
+        },
+        {
+          "id": "t_linghuzhang_v260_2",
+          "title": "滑、亳战后怎样筹备粮储",
+          "text": "《通鉴》记滑、亳经历战乱后，令狐彰治军、劝农，府中仓储逐渐充实。他仍向唐廷交纳贡赋，也按年派部众赴京西参加防秋，并由本镇供应粮食。军队沿途物资从哪里出，直接关系到居民负担。他所统军队自备粮、少取道路供馈的做法，有编年史和本传可对读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "events": [
+            "v259_yongping",
+            "v260_estate_sealed"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_linghu"
+          ]
+        },
+        {
+          "id": "t_linghuzhang_v260_3",
+          "title": "齐映建议死后怎样安排",
+          "text": "令狐彰病重，找负责军府文书的掌书记齐映商量。齐映建议请朝廷另选继任者，让令狐家人回私第。遗表写明仓库畜牧已清点封存，州县官吏及军士照旧待命，又提出刘晏或李勉可接任。储备和人事一并交代，让后任能接手现有的财物与军府工作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_liuyan",
+            "t_limian"
+          ],
+          "events": [
+            "v260_estate_sealed"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_linghu"
+          ]
+        },
+        {
+          "id": "t_linghuzhang_v260_4",
+          "title": "军中想立令狐建",
+          "text": "令狐彰死后，军士一度想让令狐建掌权。令狐建拒绝，并带家人离去。代宗次月正式任李勉为永平节度使。父亲的遗表没有直接完成任命，令狐建的选择和朝廷发出的任命同样重要。与先皇时期相比，此时朝廷面对军镇沿用旧将还是另派长官，已有多种处理方式。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_limian"
+          ],
+          "events": [
+            "v260_estate_sealed",
+            "v260_limian_appoint"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_linghu",
+            "v259_li"
+          ]
+        },
+        {
+          "id": "t_linghuzhang_v260_5",
+          "title": "对读昭义和卢龙的继任",
+          "text": "同时期昭义军曾拥立薛嵩年少的儿子，随后薛萼知留后。卢龙则由军中先推朱泚，朝廷再正式授职。永平的不同处可以从令狐彰主动封籍、儿子拒绝与朝廷选帅三件事核实。三处都受军中意见影响，旧帅家属和新任命在各处产生的结果各有不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuesong",
+            "t_zhuci",
+            "t_daizong"
+          ],
+          "events": [
+            "v260_zhaoyi_succession",
+            "v260_limian_appoint",
+            "v259_zhuci_confirm"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_t225",
+            "v260_linghu"
+          ]
+        }
+      ],
+      "sources": [
+        "v260_linghu",
+        "v256_next",
+        "v259_li",
+        "v260_t225"
+      ]
+    },
+    {
+      "person": "t_zhuci",
+      "title": "朱泚从卢龙到奉天",
+      "dek": "在幽州从军，参与杀李怀仙。朱希彩死后由军中拥立，唐廷授卢龙节度。774年带兵入朝并留下，在关中领防务。德宗朝泾原兵变后，被乱军迎立。",
+      "sections": [
+        {
+          "id": "t_zhuci_v260_1",
+          "title": "在卢龙军中与弟弟共事",
+          "text": "朱泚来自幽州昌平，早年和弟弟朱滔同在李怀仙属下。768年两人参与朱希彩发动的军变，李怀仙遇害，朱希彩先握军权。卢龙军在安史之乱后仍保有当地部众和各级军职。两兄弟一开始是这座军府中的将领，与之后入长安受朝廷任命的身份有先后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_zhuxicai"
+          ],
+          "events": [
+            "v258_youzhou_coup"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_ci",
+            "v260_tao"
+          ]
+        },
+        {
+          "id": "t_zhuci_v260_2",
+          "title": "从留后到取得正式任命",
+          "text": "朱希彩在772年被属官杀死，当时朱泚在城北，朱滔掌近身牙兵。朱滔使人推动军中拥立，朱泚先权知留后，向长安报明经过。十月朝廷正式授幽州、卢龙节度使。军士先提出人选，朝廷再发委任，经过与王缙此前只到幽州劳军而未掌当地军队的情况可以互相参照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_daizong"
+          ],
+          "events": [
+            "v259_zhuxicai_end",
+            "v259_zhuci_confirm"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_ci",
+            "v260_tao",
+            "v258_lulong"
+          ]
+        },
+        {
+          "id": "t_zhuci_v260_3",
+          "title": "入朝怎样一步步发生",
+          "text": "773年朱泚先派朱滔带兵到泾州参加防秋。次年六月又让朱滔奉表，自己请领兵进京。代宗允许，朱泚途中患病仍继续向前，九月到长安。唐廷在延英殿宴劳军士，又令朱泚与郭子仪、李抱玉、马璘分领其他镇调来的防秋兵。出兵、到京、朝见后领兵是不同的行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_daizong",
+            "t_guoziyi"
+          ],
+          "events": [
+            "v260_fields_trampled",
+            "v260_court_visit"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_t225",
+            "v260_ci"
+          ]
+        },
+        {
+          "id": "t_zhuci_v260_4",
+          "title": "为什么与朱滔分处两地",
+          "text": "775年正月，朱泚奏请留京，让朱滔知卢龙留后。朝廷准许。此后朱滔在幽州参与魏博战事，朱泚主要在关中承担防务，又奉命出镇奉天行营。两地部众与官署各有职责，朱泚仍持有卢龙方面官号一段时间。阅读事件时需分别看实际在哪带兵和当时保留什么名号。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhutao",
+            "t_daizong"
+          ],
+          "events": [
+            "v260_lulong_tao",
+            "v260_coalition"
+          ],
+          "sources": [
+            "v260_t225",
+            "v260_ci",
+            "v260_tao"
+          ]
+        },
+        {
+          "id": "t_zhuci_v260_5",
+          "title": "德宗朝的泾原兵变",
+          "text": "数年以后，泾原军在长安兵变，唐德宗出城避往奉天。乱军迎朱泚领头，朱泚后来称帝，并攻打奉天。唐军重取长安后，他西逃，最终被部下所杀。这一阶段的朱泚和先前率军赴朝的朱泚是同一人，两段经历之间隔着多次职任调整，以及朱滔在北方的另一路政治选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_zhutao"
+          ],
+          "events": [
+            "v60t_m05"
+          ],
+          "sources": [
+            "v260_ci",
+            "v260_tao"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_next",
+        "v260_ci",
+        "v260_tao",
+        "v258_lulong",
+        "v260_t225"
+      ]
+    },
+    {
+      "person": "t_zhutao",
+      "title": "朱滔与卢龙军",
+      "dek": "早年掌幽州牙兵，帮助兄长朱泚取得军镇。先率卢龙军赴泾州防秋，775年任留后，参加合兵讨魏博。德宗朝又转而与田悦、王武俊等结盟。",
+      "sections": [
+        {
+          "id": "t_zhutao_v260_1",
+          "title": "幽州牙兵的将领",
+          "text": "朱滔是朱泚的弟弟，和兄长都在李怀仙军中事过职。参与杀李怀仙后，朱希彩领卢龙，朱滔得到信任并掌亲兵。朱希彩后来被孔目官所杀，《通鉴》记朱滔利用所掌部众拥立朱泚。军府亲兵和城外驻军分别由谁指挥，是这次更换军帅的重要条件。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhuci",
+            "t_zhuxicai"
+          ],
+          "events": [
+            "v258_youzhou_coup",
+            "v259_zhuxicai_end"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_tao",
+            "v260_ci"
+          ]
+        },
+        {
+          "id": "t_zhutao_v260_2",
+          "title": "从幽州带兵到泾州",
+          "text": "朱泚掌卢龙后，派朱滔带领本镇部队西行，赴泾州参加秋季防务。朝廷给予奖劳。过了一年，朱滔又替朱泚向长安奉表，朝廷准许兄长亲自入朝。前一次朱滔参与的是军队赴边，后一次首先承担的是沟通与送表，两条记载同样反映卢龙与长安恢复直接往来的过程。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhuci",
+            "t_daizong"
+          ],
+          "events": [
+            "v260_fields_trampled",
+            "v260_court_visit"
+          ],
+          "sources": [
+            "v256_next",
+            "v260_t225",
+            "v260_tao"
+          ]
+        },
+        {
+          "id": "t_zhutao_v260_3",
+          "title": "以留后身份参加讨魏博",
+          "text": "朱泚留在关中后，朱滔获朝廷任命知卢龙留后。775年田承嗣夺取昭义部分辖地，朝廷号令诸镇出兵。朱滔与李宝臣等从北面进兵，李正己等从南面进攻。调兵的诏命和各军直接协作同时存在，进军能否持续还取决于各镇的关系、利益与军费。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhuci",
+            "t_libaochen",
+            "t_tianchengsi"
+          ],
+          "events": [
+            "v260_lulong_tao",
+            "v260_weibo_seizes",
+            "v260_coalition"
+          ],
+          "sources": [
+            "v260_t225",
+            "v260_tao"
+          ]
+        },
+        {
+          "id": "t_zhutao_v260_4",
+          "title": "瓦桥之战为何发生在盟军之间",
+          "text": "入冬后，田承嗣拉拢李宝臣，成德军转而袭击朱滔。朱滔在瓦桥败退，随后让刘怦防守幽州。李宝臣没有继续深入。《通鉴》所记符谶和画相属于叙事中的布置与游说，战局发生转折可由成德改向、田承嗣退军和卢龙另设防守来辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libaochen",
+            "t_tianchengsi"
+          ],
+          "events": [
+            "v260_coalition",
+            "v260_waqiao"
+          ],
+          "sources": [
+            "v260_t225",
+            "v260_tao"
+          ]
+        },
+        {
+          "id": "t_zhutao_v260_5",
+          "title": "到德宗朝如何重新结盟",
+          "text": "德宗时，朱滔曾与其他唐军合兵处置成德继任问题。后来对州县归属与犒赏分配不满，转而与田悦、王武俊等连兵，对抗朝廷军队。联盟中朱滔称冀王，王武俊称赵王，田悦称魏王。朱滔后来增兵南下，败后退回幽州。775年与李宝臣从同盟变敌对，在数年后的河北还有新的结盟变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libaochen"
+          ],
+          "events": [
+            "v260_waqiao",
+            "v60t_m05"
+          ],
+          "sources": [
+            "v260_tao"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_next",
+        "v260_tao",
+        "v260_ci",
+        "v260_t225"
+      ]
+    },
+    {
+      "person": "t_bukong",
+      "title": "不空在长安译经",
+      "dek": "曾从金刚智受学，又渡海求法并携梵本回唐。玄宗至代宗朝从事译经、传法，代宗时获准在大兴善寺营办道场。774年去世。",
+      "sections": [
+        {
+          "id": "t_bukong_v260_1",
+          "title": "传世材料怎样写他的早年",
+          "text": "不空的早年在僧传和碑文中并不完全一致。两类材料都把他的学法、旅行放在跨越南亚与唐朝的僧侣往来中，也都记他随金刚智学习。金刚智去世后，不空渡海前往师子国等地求法，返唐携带梵本。具体出生地点与最早路线很难只依据一部晚出传记确定。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v260_monk_death"
+          ],
+          "sources": [
+            "v260_monk",
+            "v260_stele_text"
+          ]
+        },
+        {
+          "id": "t_bukong_v260_2",
+          "title": "梵本怎样进入唐代译经",
+          "text": "传记把不空归国后的活动与译经相连。表制集保存请求译传和进呈经文的材料。梵本、汉译和正式进呈各有阶段，译经还需要记录、校阅、抄写及保存。看不空的事迹时，可以先从他带来的经本与传世译著入手，再用署名奏表和朝廷回应核对参与者与场所。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v260_monk_death"
+          ],
+          "sources": [
+            "v260_monk",
+            "v260_letters",
+            "v260_manuscript"
+          ]
+        },
+        {
+          "id": "t_bukong_v260_3",
+          "title": "大兴善寺有哪些具体事务",
+          "text": "代宗朝不空在长安大兴善寺设道场，僧传记朝廷赐予物品和道场斋粮。表制集又保存奏请设大德员额等相关文书。寺院宗教活动也需要日常安置人员和筹备物资。读请示和制文可以看到僧团怎样把事项呈到朝廷，以及皇帝、内使和寺院分别怎样参与。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "events": [
+            "v260_monk_death",
+            "v258_temple_open"
+          ],
+          "sources": [
+            "v260_monk",
+            "v260_letters"
+          ]
+        },
+        {
+          "id": "t_bukong_v260_4",
+          "title": "朝廷礼遇与身后的纪念",
+          "text": "大历九年六月不空在大兴善寺去世，《通鉴》载朝廷追赠。僧传还记录去世之后的仪式。严郢所撰碑铭由徐浩书，德宗时立石。生前礼遇、去世时追赠以及后来刻碑属于几个时间节点。读碑文时可与较具体的官文书分开观照，辨认当时收到的朝命与身后荣典。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong",
+            "t_dezong"
+          ],
+          "events": [
+            "v260_monk_death"
+          ],
+          "sources": [
+            "v260_t225",
+            "v260_monk",
+            "v260_stele",
+            "v260_stele_text"
+          ]
+        },
+        {
+          "id": "t_bukong_v260_5",
+          "title": "从唐人编纂到后世抄本",
+          "text": "弟子圆照整理上表、制文、祭文和碑铭，形成《不空三藏表制集》。东京国立博物馆藏卷带有石山寺印，说明这一抄本曾在日本寺院保存。唐代文书、后人编集及多地抄写构成一个流传过程。除了单篇所记事务，纸张、卷子装和印记也能帮助判断所见是哪一种传本。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v260_monk_death"
+          ],
+          "sources": [
+            "v260_letters",
+            "v260_manuscript"
+          ]
+        }
+      ],
+      "sources": [
+        "v260_monk",
+        "v260_stele_text",
+        "v260_letters",
+        "v260_manuscript",
+        "v260_t225",
+        "v260_stele"
       ]
     }
   ],
@@ -349338,6 +350591,81 @@
         "v259_poems",
         "v259_du_response"
       ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_zhuci",
+      "role": "受其允许率军入朝的卢龙节度使",
+      "inverse": "接纳他入京并委以关中军务的皇帝",
+      "note": "774年朱泚到长安，代宗犒劳其军，后来允许他留京。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v260_t225",
+        "v260_ci"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_zhutao",
+      "role": "获任卢龙留后的将领",
+      "inverse": "任其知卢龙留后的皇帝",
+      "note": "775年，唐廷准许朱滔代领幽州军府事务。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v260_t225",
+        "v260_tao"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_linghuzhang",
+      "role": "临终请朝廷另任继任者的永平节度使",
+      "inverse": "收到交接遗表的皇帝",
+      "note": "令狐彰封籍后推荐刘晏或李勉，代宗随后任李勉。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v256_next",
+        "v260_linghu"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_bukong",
+      "role": "在大兴善寺译经和营办道场的僧人",
+      "inverse": "批复寺院奏表并在其卒后追赠的皇帝",
+      "note": "表制集收有不空与朝廷往来的多篇文书。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v260_t225",
+        "v260_letters",
+        "v260_manuscript"
+      ]
+    },
+    {
+      "from": "t_zhuci",
+      "to": "t_zhutao",
+      "role": "代领卢龙军府的弟弟",
+      "inverse": "入朝后留在关中的兄长",
+      "note": "774年朱泚入朝，775年唐廷准朱滔知卢龙留后。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v260_t225",
+        "v260_ci",
+        "v260_tao"
+      ]
+    },
+    {
+      "from": "t_linghuzhang",
+      "to": "t_limian",
+      "role": "遗表举荐的永平继任人选之一",
+      "inverse": "临终举荐自己的前任节度使",
+      "note": "令狐彰与刘晏、李勉有关的安排载于遗表，代宗后来用李勉。",
+      "period": "大历八年至十年",
+      "sources": [
+        "v256_next",
+        "v260_linghu",
+        "v259_li"
+      ]
     }
   ],
   "dynasties": [
@@ -357421,7 +358749,11 @@
         "t_yuanjie",
         "t_wanghong",
         "t_limian",
-        "t_hanhuang"
+        "t_hanhuang",
+        "t_linghuzhang",
+        "t_zhuci",
+        "t_zhutao",
+        "t_bukong"
       ],
       "events": [
         "v43t_rebellion_end",
@@ -357566,7 +358898,29 @@
         "v259_huihe_winter",
         "v259_zhuxicai_end",
         "v259_zhuci_confirm",
-        "v259_yongping"
+        "v259_yongping",
+        "v260_zhaoyi_succession",
+        "v260_green",
+        "v260_estate_sealed",
+        "v260_limian_appoint",
+        "v260_inspection",
+        "v260_huihe_buy",
+        "v260_fields_trampled",
+        "v260_yilu",
+        "v260_yancang",
+        "v260_guangzhou_start",
+        "v260_capital_drought",
+        "v260_monk_death",
+        "v260_court_visit",
+        "v260_lulong_tao",
+        "v260_west_sichuan",
+        "v260_weibo_seizes",
+        "v260_heyang_shaan",
+        "v260_coalition",
+        "v260_beizhou",
+        "v260_waqiao",
+        "v260_guangzhou_end",
+        "v260_salt"
       ],
       "sources": [
         "v43t_jts11",
@@ -357618,7 +358972,13 @@
         "v259_han",
         "v259_tax",
         "v259_rates",
-        "v259_wuxi_rub"
+        "v259_wuxi_rub",
+        "v260_t225",
+        "v260_linghu",
+        "v260_ci",
+        "v260_tao",
+        "v260_letters",
+        "v260_manuscript"
       ],
       "note": ""
     },

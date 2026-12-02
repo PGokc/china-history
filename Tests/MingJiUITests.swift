@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV260YongpingMemorialLinksFromEventToBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("令狐彰临终封籍")
+        let event = app.buttons["search_event_v260_estate_sealed"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历八年二月（773）"].exists)
+        shot("v260-yongping-event", app)
+
+        let memorial = app.buttons["eventObject_v260_obj_yongping_memorial"]
+        reach(memorial, in: app)
+        memorial.tap()
+        XCTAssertTrue(app.staticTexts["从仓库、畜牧和属吏读永平军交接"].waitForExistence(timeout: 8))
+        shot("v260-yongping-memorial", app)
+
+        let official = app.buttons["explore_t_linghuzhang"]
+        reach(official, in: app)
+        official.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "令狐彰")
+        openArticle(in: app)
+        shot("v260-linghu-reading", app)
+    }
+
+    @MainActor func testV260BukongRecordsShowManuscriptAndEditedTextSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("不空在长安大兴善寺去世")
+        let event = app.buttons["search_event_v260_monk_death"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历九年六月（774）"].exists)
+        shot("v260-bukong-event", app)
+
+        let records = app.buttons["eventObject_v260_obj_bukong_letters"]
+        reach(records, in: app)
+        records.tap()
+        XCTAssertTrue(app.staticTexts["从奏表与制文读唐代译经和寺院事务"].waitForExistence(timeout: 8))
+        shot("v260-bukong-records", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v260_manuscript"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v260-bukong-sources", app)
+    }
+
     @MainActor func testV259WuxiInscriptionShowsCliffAndRubbingSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

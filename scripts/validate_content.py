@@ -5922,3 +5922,19 @@ if d['version'] >= 233:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v259_')]
   assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
  print('V233 PASS: separate household and grain taxes, southern government, Lulong succession and two licensed heritage images verified')
+
+if d['version'] >= 234:
+ records = {row['id']: row for row in d['events']}
+ assert records['v260_zhaoyi_succession']['year'] == '大历八年正月（773）'
+ assert records['v260_estate_sealed']['year'] == '大历八年二月（773）'
+ assert records['v260_limian_appoint']['year'] == '大历八年三月（773）'
+ assert records['v260_estate_sealed']['objects'] == records['v260_limian_appoint']['objects'] == ['v260_obj_yongping_memorial']
+ assert records['v260_court_visit']['sortYear'] == 774 and records['v260_lulong_tao']['sortYear'] == 775
+ assert {'t_zhuci', 't_zhutao'} <= set(records['v258_youzhou_coup']['people'])
+ assert records['v260_monk_death']['objects'] == ['v260_obj_bukong_letters', 'v260_obj_bukong_stele']
+ assert records['v260_guangzhou_start']['sortYear'] == 773 and records['v260_guangzhou_end']['sortYear'] == 775
+ assert records['v260_beizhou']['category'] == records['v260_salt']['category'] == '经济'
+ for pid in ('t_linghuzhang', 't_zhuci', 't_zhutao', 't_bukong'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v260_')]
+  assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
+ print('V234 PASS: contrasting garrison successions, split Lulong leadership, supply pressures and Buddhist records verified')
