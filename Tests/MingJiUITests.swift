@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV229WhiteRiverLinksBaekjeRestorationBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("白江口水战")
+        let result = app.buttons["search_event_v229_baekgang"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["白江口水战与周留城陷落"].firstMatch.waitForExistence(timeout: 5))
+        shot("v229-baekgang", app)
+
+        let prince = app.buttons["explore_t_buyeopung"]
+        reach(prince, in: app)
+        prince.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["两位百济王子，各有去向"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "扶余隆则曾随义慈王降唐"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v229-buyeopung-biography", app)
+    }
+
+    @MainActor func testV229CoinWithdrawalLinksMuseumAndLaterNamesake() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("乾封泉宝停用")
+        let result = app.buttons["search_event_v229_withdraw_coin"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["乾封泉宝停用，原有钱制恢复"].firstMatch.waitForExistence(timeout: 5))
+
+        let object = app.buttons["eventObject_v229_obj_qianfeng"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["唐乾封泉宝"].firstMatch.waitForExistence(timeout: 5))
+        shot("v229-qianfeng-coin", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let original = app.buttons["source_v229_coin"]
+        reach(original, in: app)
+        let namesake = app.buttons["source_v229_chu_coin"]
+        reach(namesake, in: app)
+        XCTAssertLessThan(namesake.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v229-qianfeng-sources", app)
+    }
+
     @MainActor func testV228SuccessiveHeirsLinkLiHongWithoutAccession() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

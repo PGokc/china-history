@@ -5366,3 +5366,25 @@ if d['version']>=202:
  assert {('t_lihong','t_gaozong','father'),('t_lihong','t_wuzetian','mother'),('t_lizhong','t_gaozong','father')}<=family
  assert ('t_lizhong','t_wang_empress','mother') not in family
  print('V202 PASS: Xianqing separates court ceremony, succession, capture, frontier administration and the Eastern Capital')
+
+if d['version']>=203:
+ east_events={row['id']:row for row in d['events']}
+ expected={'baekje_fall':660,'revival':661,'siege':661,'withdraw':662,'shipyards':663,
+           'baekgang':663,'imjon':663,'recovery':663,'taizi':663,'shangguan_case':664,
+           'oath':665,'taishan':666,'mint':666,'namsaeng':666,'withdraw_coin':667,'andong':668}
+ assert all(east_events['v229_'+key]['sortYear']==year for key,year in expected.items())
+ assert east_events['v43t_goguryeo_fall']['sortYear']==668
+ assert len({east_events['v229_'+key]['category'] for key in expected})==5
+ assert {'v229_t201','v229_silla6','v229_nihon'}<=set(east_events['v229_baekgang']['sources'])
+ assert east_events['v60t_p02']['sortYear']==696
+ assert east_events['v229_baekje_fall']['objects']==['v229_obj_jeongnimsa']
+ assert east_events['v229_mint']['objects']==east_events['v229_withdraw_coin']['objects']==['v229_obj_qianfeng']
+ assert east_events['v229_andong']['objects']==['v229_obj_namsaeng_rubbing']
+ context=next(row for row in d['reignContexts'] if row['person']=='t_gaozong')
+ assert {'v229_'+key for key in expected}|{'v43t_goguryeo_fall'}<=set(context['events'])
+ figures={'t_liurengui','t_kimbeopmin','t_buyeopung','t_heukchisangji','t_yeonnamsaeng'}
+ assert figures<=set(context['people']) and not figures&emperors
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert any(row['from']=='t_yeonnamsaeng' and row['to']=='t_yeongaesomun' and row['kind']=='father'
+            for row in d['familyLinks'])
+ print('V203 PASS: East Asian war dates, regional chronicles, domestic policy and linked heritage are distinct')
