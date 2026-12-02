@@ -6076,3 +6076,30 @@ if d['version'] >= 241:
   item = items['v267_obj_' + key]
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
  print('V241 PASS: staged Nanzhao diplomacy, fiscal chronology, evidence links and five six-part biographies verified')
+
+if d['version'] >= 242:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ additions = [row for row in records.values() if row['id'].startswith('v268_')]
+ assert len(additions) >= 30 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ stages = [records['v268_' + key] for key in
+           ('formal_commands','dong_arrives','lu_joins','dong_dies','mourning_cloth','quanliang_command','quanliang_dies')]
+ assert [row['sortYear'] for row in stages] == [795, 796, 796, 799, 799, 799, 799]
+ assert '九月' in stages[-1]['year'] and '二月' in stages[-1]['impact']
+ assert {'t_wucou','t_dezong'} <= set(records['v268_wu_market']['people'])
+ assert records['v268_zhang_market']['sortYear'] < records['v268_wu_market']['sortYear']
+ assert records['v268_changwu']['year'] == '贞元十四年闰五月（798）'
+ assert {'v268_zhaosheng','v267_t235'} <= set(records['v268_fangqu_water']['sources'])
+ assert 'v268_obj_fangqu_well' in records['v267_yanzhou']['objects']
+ for pid in ('t_dongjin','t_luchangyuan','t_yangzhaosheng','t_wucou','t_liuquanliang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v268_')]
+  assert len(sections) >= 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 525, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_dezong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('dong_report','fangqu_well','market','debate'):
+  item = items['v268_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+ print('V242 PASS: garrison successions, disputed records, intercalary month, market chronology and five six-part readings verified')

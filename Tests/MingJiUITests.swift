@@ -6607,6 +6607,100 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV268PalaceMarketLinksToLiteratureAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("宫市采购交回")
+        let result = app.buttons["search_event_v268_wu_market"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十四年八月（798）"].exists)
+        shot("v268-market-event", app)
+
+        let reading = app.buttons["eventObject_v268_obj_market"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《卖炭翁》与长安宫市"].waitForExistence(timeout: 8))
+        shot("v268-market-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v268_coal"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v268-market-sources", app)
+    }
+
+    @MainActor func testV268FangquWaterKeepsBothHistoricalAccounts() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("方渠筑城求水")
+        let result = app.buttons["search_event_v268_fangqu_water"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十三年二月至三月（797）"].exists)
+        shot("v268-fangqu-event", app)
+
+        let reading = app.buttons["eventObject_v268_obj_fangqu_well"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["方渠故井与边地筑城"].waitForExistence(timeout: 8))
+        let passage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "青蛇引出泉水")).firstMatch
+        reach(passage, in: app)
+        shot("v268-fangqu-reading", app)
+    }
+
+    @MainActor func testV268MilitaryHandoverLinksToDongJinBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("董晋轻装赴任")
+        let result = app.buttons["search_event_v268_dong_arrives"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十二年七月（796）"].exists)
+        shot("v268-dong-event", app)
+
+        let report = app.buttons["eventObject_v268_obj_dong_report"]
+        reach(report, in: app)
+        XCTAssertTrue(report.exists)
+        let official = app.buttons["explore_t_dongjin"]
+        reach(official, in: app)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "董晋")
+        shot("v268-dong-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["明经出身，曾随使团去回纥"]
+        reach(chapter, in: app)
+        shot("v268-dong-article", app)
+    }
+
     @MainActor func testV267DiancangAccordLinksToDocumentsAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

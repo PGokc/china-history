@@ -1,5 +1,5 @@
 {
-  "version": 241,
+  "version": 242,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3722,7 +3722,11 @@
         "v267_t234",
         "v267_t235",
         "v267_nanzhao",
-        "v267_pei"
+        "v267_pei",
+        "v268_dong",
+        "v268_xingzhuang",
+        "v268_wu",
+        "v268_coal"
       ],
       "dynasty": "tang"
     },
@@ -28228,7 +28232,8 @@
         "v266_t233",
         "v43t_jts13",
         "v265_libi",
-        "v267_t235"
+        "v267_t235",
+        "v268_debate"
       ]
     },
     {
@@ -28365,6 +28370,100 @@
         "v267_t235",
         "v263_zhi",
         "v266_yang"
+      ]
+    },
+    {
+      "id": "t_dongjin",
+      "name": "董晋",
+      "call": "从朝廷议政到宣武换帅时入汴安军",
+      "summary": "明经出身，历仕肃宗、代宗、德宗。贞元五年与窦参入相，后来出任东都留守。796年宣武主帅李万荣病重，董晋奉命率少量随员赴汴州接任。",
+      "note": "韩愈曾在董晋幕府任职，所撰行状可同两《唐书》及编年史对照。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v268_dong",
+        "v268_xingzhuang",
+        "v267_t235",
+        "v266_t233",
+        "v267_t234"
+      ]
+    },
+    {
+      "id": "t_luchangyuan",
+      "name": "陆长源",
+      "call": "由转运副使到宣武行军司马，继任时死于军变",
+      "summary": "曾在韩滉主管江淮转运时任副使，后任汝州刺史。796年辅佐董晋，董晋去世后暂领宣武。军中为整顿军纪与丧服折给等事积怨，起兵杀陆长源。",
+      "note": "董晋在任时的幕府分工与董晋去世后的短暂交接是两个阶段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v268_dong",
+        "v267_t235",
+        "v268_xingzhuang"
+      ]
+    },
+    {
+      "id": "t_yangzhaosheng",
+      "name": "杨朝晟",
+      "call": "朔方军出身，领邠宁后分兵筑城",
+      "summary": "早年从朔方军，曾随军参加泾州和徐州方向战事，随后守木波。796年继镇邠宁，次年调本镇兵修方渠、合道、木波，之后又筑马岭。",
+      "note": "晟读 shèng。史书对方渠获得水源的过程有不同叙述。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v268_zhaosheng",
+        "v267_t235",
+        "v267_t234"
+      ]
+    },
+    {
+      "id": "t_wucou",
+      "name": "吴凑",
+      "call": "德宗的舅父，任京兆尹时奏议宫市与杂役",
+      "summary": "曾任福建观察使、陕虢观察使。朝廷一度拟派他接掌宣武，未成。贞元十四年任京兆尹，建议在保证宫廷物资供应的同时，把采购交回府县。",
+      "note": "这里的宫市指宫中派人到市面购取物品的做法。建言及其执行情况可分读纪传和编年史。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v268_wu",
+        "v266_t233",
+        "v267_t234",
+        "v267_t235",
+        "v268_coal"
+      ]
+    },
+    {
+      "id": "t_liuquanliang",
+      "name": "刘全谅",
+      "call": "本名刘逸准，从宋州入汴平定799年军乱",
+      "summary": "随刘玄佐在宣武效力，后来任宋州刺史。董晋死后汴州起兵杀陆长源，监军与诸将从宋州召他入汴。他继领宣武，获赐名全谅。",
+      "note": "《旧唐书》本传在卒月上与《通鉴》不同。此处依《通鉴》分列春天接任和秋天去世。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v268_dong",
+        "v267_t234",
+        "v267_t235"
       ]
     }
   ],
@@ -41514,6 +41613,48 @@
       "title": "陆贽《请减京东水运取脚价于沿边州镇储蓄军粮事宜状》",
       "url": "https://www.shidianguji.com/book/NA02114/chapter/1m54mjdx50x0y",
       "note": "《叠山批点陆宣公奏议》卷九收录。可对照《资治通鉴》节录读购粮、运费与赈灾的政策建议。"
+    },
+    {
+      "id": "v268_dong",
+      "title": "《旧唐书》卷一百四十五·董晋、陆长源、刘全谅等传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷145#董晋",
+      "note": "记宣武诸任节度使及汴州军变，并载董晋、陆长源与刘全谅的早年经历。"
+    },
+    {
+      "id": "v268_zhaosheng",
+      "title": "《旧唐书》卷一百四十四·杨朝晟传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷144#杨朝晟",
+      "note": "记杨朝晟由朔方从军、驻木波、领邠宁及筑城。叙方渠得水时带有祥瑞色彩。"
+    },
+    {
+      "id": "v268_wu",
+      "title": "《旧唐书》卷一百八十三·吴溆附吴凑传",
+      "url": "https://www.shidianguji.com/book/LS0016/chapter/LS0016_889",
+      "note": "记德宗生母之弟吴凑的官历、宫市进言，以及减省京师杂役的意见。"
+    },
+    {
+      "id": "v268_xingzhuang",
+      "title": "韩愈《赠太傅董公行状》",
+      "url": "https://zh.wikisource.org/zh-hans/贈太傅董公行狀",
+      "note": "董晋故吏韩愈为议谥、史馆记录所作，保存多项履历和就镇细节，文中也有褒扬。"
+    },
+    {
+      "id": "v268_debate",
+      "title": "韩愈《争臣论》",
+      "url": "https://zh.wikisource.org/zh-hans/爭臣論",
+      "note": "以阳城为例讨论谏官的职责。宜与史传所载后来伏阁进谏分读。"
+    },
+    {
+      "id": "v268_coal",
+      "title": "白居易《卖炭翁》",
+      "url": "https://zh.wikisource.org/zh-hans/賣炭翁",
+      "note": "诗题下注‘苦宫市也’。诗作在德宗之后写成，以人物和场景呈现宫市的强买。"
+    },
+    {
+      "id": "v268_exam",
+      "title": "《资治通鉴考异》卷十九",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑考異/卷19",
+      "note": "记《通鉴》修纂时对盐州和方渠筑城、阳城赴道州等编年的取舍。"
     }
   ],
   "relations": [
@@ -48153,11 +48294,20 @@
       "category": "社会",
       "people": [
         "t_dezong",
-        "t_hanyu"
+        "t_hanyu",
+        "t_wucou"
       ],
       "sources": [
         "v43t_jts135",
-        "v43t_jts14"
+        "v43t_jts14",
+        "v268_wu",
+        "v267_t235"
+      ],
+      "peopleRoles": {
+        "t_wucou": "奏请由京兆府县办理宫中采购"
+      },
+      "objects": [
+        "v268_obj_market"
       ]
     },
     {
@@ -138521,19 +138671,25 @@
       "people": [
         "t_doucan",
         "t_libi",
-        "t_dezong"
+        "t_dezong",
+        "t_dongjin"
       ],
       "peopleRoles": {
         "t_doucan": "入相并兼理财赋",
         "t_libi": "荐举二人",
-        "t_dezong": "任命二人"
+        "t_dezong": "任命二人",
+        "t_dongjin": "同窦参入中书门下议政"
       },
       "sources": [
         "v266_t233",
         "v43t_jts13",
-        "v266_dou"
+        "v266_dou",
+        "v268_dong",
+        "v268_xingzhuang"
       ],
-      "objects": []
+      "objects": [
+        "v268_obj_dong_report"
+      ]
     },
     {
       "id": "v266_li_dies",
@@ -138841,19 +138997,24 @@
       "people": [
         "t_liuxuanzuo",
         "t_dezong",
-        "t_luzhi"
+        "t_luzhi",
+        "t_wucou"
       ],
       "peopleRoles": {
         "t_liuxuanzuo": "去世后军权出现空缺",
         "t_dezong": "决定如何处理本镇拥立",
-        "t_luzhi": "入相后继续处理宣武军人事"
+        "t_luzhi": "入相后继续处理宣武军人事",
+        "t_wucou": "朝廷一度拟命他接掌宣武"
       },
       "sources": [
         "v267_t234",
-        "v43t_jts13"
+        "v43t_jts13",
+        "v268_dong",
+        "v268_wu"
       ],
       "objects": [
-        "v265_obj_sanmen_road"
+        "v265_obj_sanmen_road",
+        "v268_obj_dong_report"
       ]
     },
     {
@@ -139039,20 +139200,24 @@
       "people": [
         "t_dezong",
         "t_weigao",
-        "t_liuchang"
+        "t_liuchang",
+        "t_yangzhaosheng"
       ],
       "peopleRoles": {
         "t_dezong": "发兵修城并分道策应",
         "t_weigao": "所辖剑南奉诏出兵",
-        "t_liuchang": "所在泾原奉诏出兵"
+        "t_liuchang": "所在泾原奉诏出兵",
+        "t_yangzhaosheng": "分统兵马驻守木波堡"
       },
       "sources": [
         "v267_t234",
         "v43t_jts13",
-        "v265_wei"
+        "v265_wei",
+        "v268_zhaosheng"
       ],
       "objects": [
-        "v267_obj_frontier_grain"
+        "v267_obj_frontier_grain",
+        "v268_obj_fangqu_well"
       ]
     },
     {
@@ -139278,17 +139443,21 @@
       "body": "李万荣遣部分亲兵赴京西防秋，军中将领引其作乱。乱被平定，多人逃往宋州，李万荣随后诛杀乱者妻子儿女。",
       "impact": "《通鉴》记载处置范围波及多户。人事交接、跨境调兵与家属连坐，是汴州战乱中不同层面的后果。",
       "people": [
-        "t_dezong"
+        "t_dezong",
+        "t_liuquanliang"
       ],
       "peopleRoles": {
-        "t_dezong": "在位朝廷处置宣武后续人事"
+        "t_dezong": "在位朝廷处置宣武后续人事",
+        "t_liuquanliang": "任宋州刺史，收抚逃来的士卒"
       },
       "sources": [
         "v267_t234",
-        "v43t_jts13"
+        "v43t_jts13",
+        "v268_dong"
       ],
       "objects": [
-        "v265_obj_sanmen_road"
+        "v265_obj_sanmen_road",
+        "v268_obj_dong_report"
       ]
     },
     {
@@ -139465,6 +139634,756 @@
       ],
       "objects": [
         "v266_obj_xianan"
+      ]
+    },
+    {
+      "id": "v268_formal_commands",
+      "year": "贞元十一年五月（795）",
+      "sortYear": 795,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李万荣、王虔休由留后正式授节",
+      "body": "朝廷任宣武留后李万荣、昭义留后王虔休为节度使。两人在各自军镇已经权掌事务，至此取得正式任命。",
+      "impact": "留后可以先维持军府运行。就这两次交接而言，取得军镇实际控制与得到朝命之间均有时间差。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "正式任命两镇节度使"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_hedong_seal",
+      "year": "贞元十一年五月（795）",
+      "sortYear": 795,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李说接掌河东，监军王定远获铸印",
+      "body": "李自良去世后，监军王定远请以行军司马李说知留后。李说接任以后请求为王定远铸监军印，朝廷同意。",
+      "impact": "《通鉴》在这里特记监军有印由此开始。印信使某一职任有了更明确的用印形式，后来两人在军政上发生冲突。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "认可李说暂领河东并许铸监军印"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_school",
+      "year": "贞元十一年七月（795）",
+      "sortYear": 795,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "阳城由谏官改任国子司业",
+      "body": "阳城曾同诸谏官为陆贽等申辩，后来转任国子司业，参与国子监教学事务。韩愈较早以阳城为例，在《争臣论》中追问谏官何时应进言。",
+      "impact": "较早的论说、伏阁进谏、转任和后来对学生的处置有各自的背景。",
+      "people": [
+        "t_yangcheng",
+        "t_hanyu",
+        "t_luzhi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangcheng": "由谏议大夫转任学官",
+        "t_hanyu": "此前以阳城为例讨论谏官职责",
+        "t_luzhi": "此前遭贬，阳城曾申辩",
+        "t_dezong": "在位时调整阳城职任"
+      },
+      "sources": [
+        "v267_t235",
+        "v266_yang",
+        "v268_debate"
+      ],
+      "objects": [
+        "v268_obj_debate"
+      ]
+    },
+    {
+      "id": "v268_hedong_false",
+      "year": "贞元十一年秋（795）",
+      "sortYear": 795,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王定远争夺河东军政，军将识破假敕",
+      "body": "王定远与李说因更换将领等事冲突。王试图以一箱文书声称朝廷命李说赴京，另令李景略掌事。马良辅查看后发现文书是王自己的敕与告身，招呼诸将勿受。",
+      "impact": "监军获印与伪称朝命是两件事。军中查认文书是此次争夺失败的直接一环。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时河东节度与监军发生排斥"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_mingzhou_move",
+      "year": "贞元十二年正月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "洺州冲突后，军士与家属奔魏州",
+      "body": "昭义内部的争斗持续到新年，元谊、石定蕃带士兵和家眷离开洺州，投奔魏州。朝廷让魏博节度使田绪安抚。",
+      "impact": "军队移动也带走眷属，需要到另一军镇重新安置。史书所载人数只能作规模参考。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "令田绪安抚来奔的部众"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_salt_to_binning",
+      "year": "贞元十二年五月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "张献甫去世，杨朝晟接领邠宁",
+      "body": "邠宁节度使张献甫去世，监军杨明议请都虞候杨朝晟权知留后。朝廷随后正式授杨朝晟节度使。",
+      "impact": "杨朝晟此前曾在修盐州时分兵守木波。从守一处堡寨到调用全镇兵员，他的职责发生变化。",
+      "people": [
+        "t_yangzhaosheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangzhaosheng": "因张献甫去世主持邠宁，随后获正式任命",
+        "t_dezong": "任杨朝晟为节度使"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_zhaosheng"
+      ],
+      "objects": [
+        "v268_obj_fangqu_well"
+      ]
+    },
+    {
+      "id": "v268_incoming_gifts",
+      "year": "贞元十二年夏（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "地方进奉增多，常赋、吏禄也可能被挪作供献",
+      "body": "宣歙观察使刘赞去世后，掌留务的严绶以府库财物进奉，获召入朝。《通鉴》还列举其他州镇有按月、按日贡献的作法。",
+      "impact": "进奉号称额外所得，史书称有的取自常赋、加征或扣减吏禄。不同地区的进奉来源不可一概而论。",
+      "people": [
+        "t_dezong",
+        "t_weigao"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时地方以进奉供奉宫中",
+        "t_weigao": "西川有定期进奉的记载"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13",
+        "v265_wei"
+      ],
+      "objects": [
+        "v264_obj_treasury"
+      ]
+    },
+    {
+      "id": "v268_li_nai",
+      "year": "贞元十二年夏秋（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李万荣病重，宣武将领扣押其子李乃",
+      "body": "朝廷命刘沐任行军司马。李万荣之子李乃斥逐部分将领，军中有人杀害军府人员。都虞候邓惟恭与监军俱文珍扣押李乃，送往京师。",
+      "impact": "李乃虽为兵马使，却未继任其父。军中各方的争斗与唐廷任董晋先后相接。",
+      "people": [
+        "t_dezong",
+        "t_dongjin"
+      ],
+      "peopleRoles": {
+        "t_dezong": "派使宣慰并另议主帅",
+        "t_dongjin": "危机后受命接任"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong",
+        "v268_xingzhuang"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_dong_arrives",
+      "year": "贞元十二年七月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "董晋轻装赴任，宣武暂缓换帅冲突",
+      "body": "东都留守董晋获任宣武节度使，仅带十余随员赴汴州。邓惟恭最初不遣人迎接，待董晋近城才率将出迎，入城后董晋仍委他管军。",
+      "impact": "减少卫兵和继续任用邓惟恭，使交接没有立即变成武力冲突。随后军府仍另有整顿与人事变动。",
+      "people": [
+        "t_dongjin",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dongjin": "奉诏赴汴，暂留邓惟恭主持军政",
+        "t_dezong": "由东都调董晋到宣武"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong",
+        "v268_xingzhuang"
+      ],
+      "objects": [
+        "v268_obj_dong_report",
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v268_lu_joins",
+      "year": "贞元十二年八月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "陆长源入宣武为行军司马，董晋掌最后裁决",
+      "body": "唐廷从汝州调陆长源入宣武辅佐董晋。陆多次拟更张旧事，董晋有时让他先办文案，等手续齐备又暂止。",
+      "impact": "此前陆长源曾在江淮管理转运。眼下他办理的是军府规制，与全镇主帅的最终决定有区别。",
+      "people": [
+        "t_luchangyuan",
+        "t_dongjin",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_luchangyuan": "由汝州入宣武辅佐",
+        "t_dongjin": "主镇并裁决更张措施",
+        "t_dezong": "任陆长源辅佐董晋"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong",
+        "v268_xingzhuang"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_fengzhou_supply",
+      "year": "贞元十二年九月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "李景略赴丰州，整顿边镇储备",
+      "body": "李景略从河东行军司马调赴丰州都防御使。当地寒冷，耕种条件有限。《通鉴》称两年后储备较前充实。",
+      "impact": "丰州地近北方边路。任命为贞元十二年，整顿成效是编年史所载的后来情况。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "任李景略镇守丰州"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v268_pei_dies",
+      "year": "贞元十二年九月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "裴延龄去世，贞元度支争论告一段落",
+      "body": "仍判度支的户部尚书裴延龄去世。史书特记当时朝中评价与德宗对他的态度截然不同。",
+      "impact": "裴曾上奏设别库，陆贽与太府官员曾请查账。人事结束无法反证原有的库藏账目，具体争点仍须看奏议和史传。",
+      "people": [
+        "t_peiyanling",
+        "t_dezong",
+        "t_luzhi"
+      ],
+      "peopleRoles": {
+        "t_peiyanling": "去世前仍掌度支",
+        "t_dezong": "在位时裴延龄去世",
+        "t_luzhi": "此前对度支账目进言"
+      },
+      "sources": [
+        "v267_t235",
+        "v267_t234"
+      ],
+      "objects": [
+        "v262_obj_luzhi"
+      ]
+    },
+    {
+      "id": "v268_deng_plot",
+      "year": "贞元十二年十一月（796）",
+      "sortYear": 796,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "邓惟恭谋变，董晋拘送京师",
+      "body": "先前在宣武权掌军务的邓惟恭私下联合军士，图谋作乱。董晋捕其党、械送邓惟恭。朝廷免邓死罪，令往汀州安置。",
+      "impact": "董晋先保留邓的军中职务，得知谋变后才处置，一前一后反映接任与稳定军府的不同考虑。",
+      "people": [
+        "t_dongjin",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dongjin": "查出谋变并送邓赴京",
+        "t_dezong": "下令免死并安置汀州"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_three_forts",
+      "year": "贞元十三年二月至三月（797）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "杨朝晟分兵筑方渠、合道、木波",
+      "body": "杨朝晟提出只调所部，让三处同时施工。按《通鉴》，二月分兵开工，三月城成，后在马岭再筑城。",
+      "impact": "新城能否驻军，还要考虑水井和草粮补运。《通鉴考异》引用《邠志》贞元十三年载事作为编年依据。",
+      "people": [
+        "t_yangzhaosheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangzhaosheng": "以邠宁本镇兵分修三城",
+        "t_dezong": "批准本镇用兵修城"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_zhaosheng",
+        "v267_t234",
+        "v268_exam"
+      ],
+      "objects": [
+        "v268_obj_fangqu_well",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v268_fangqu_water",
+      "year": "贞元十三年二月至三月（797）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "方渠筑城求水，史书留下两种叙述",
+      "body": "方渠工地缺水。《通鉴》称孟子周按旧聚落推知应有井，浚井后得水。《旧唐书》称先见青蛇而后发现泉水，上报并获诏立祠。",
+      "impact": "两书记的水源取得过程不同，呈现筑城中的实际用水问题和唐代传记中的祥瑞叙事。",
+      "people": [
+        "t_yangzhaosheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangzhaosheng": "驻军筑城的主将",
+        "t_dezong": "在位时组织方渠等边城工程"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_zhaosheng"
+      ],
+      "objects": [
+        "v268_obj_fangqu_well"
+      ]
+    },
+    {
+      "id": "v268_taideng_defense",
+      "year": "贞元十三年六月（797）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "韦皋奏报巂州守军于台登击退吐蕃",
+      "body": "吐蕃军进入剑南方向，巂州刺史曹高仕在台登城下交战。西川节度使韦皋向朝廷奏报战果。",
+      "impact": "点苍盟誓使唐与南诏恢复往来，巂州等地仍有驻军和交锋。战报可同此前台登谷一战区别阅读。",
+      "people": [
+        "t_weigao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_weigao": "奏报巂州守军战果",
+        "t_dezong": "收到边地军报"
+      },
+      "sources": [
+        "v267_t235",
+        "v265_wei"
+      ],
+      "objects": [
+        "v267_obj_diancang_oath"
+      ]
+    },
+    {
+      "id": "v268_marriage_ritual",
+      "year": "贞元十三年八月（797）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "义章公主下嫁，朝臣争论婚礼与服丧",
+      "body": "张茂宗原定与义章公主成婚，母亲去世后，朝廷依其母遗表仍准完婚。左拾遗蒋乂和太常博士等认为服丧期间婚礼不合礼制，德宗仍命举行。",
+      "impact": "争议在于平日家礼、皇室婚礼和奉诏起复能否使用同一套例外。史书记载的朝议留下了相反立场。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "准张茂宗依遗表成婚，未从群臣进谏"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_wushao_canal",
+      "year": "贞元十三年十月（797）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "淮西开刀沟入汝，受朝廷责问后停工",
+      "body": "吴少诚在淮西自行开刀沟通向汝水。中使传命停工无效后，唐廷又派兵部郎中卢群诘问，吴少诚这才罢役。",
+      "impact": "吴少诚称开水道有益于民，卢群追问地方能否绕过朝命。史书没有足够记载说明新沟预期受益人户。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "两次遣使要求停工"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_zhang_market",
+      "year": "贞元十三年十二月（797—798）",
+      "sortYear": 797,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "张建封入朝，奏说长安宫市强买",
+      "body": "张建封入朝向德宗说明宫市之弊。《通鉴》记宫中派人购货时压低价格，改以旧衣或布帛抵钱，有时还向卖者索取搬运等费用。",
+      "impact": "本条日期属于奏议，所叙商贩遭遇发生在不同时间。度支官苏弁为制度辩护，唐廷未因此改行。",
+      "people": [
+        "t_zhangjianfeng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_zhangjianfeng": "以徐州节度使入朝奏陈宫市",
+        "t_dezong": "令度支官回答，未改采买办法"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_wu",
+        "v268_coal"
+      ],
+      "objects": [
+        "v268_obj_market"
+      ]
+    },
+    {
+      "id": "v268_jingshi_drought",
+      "year": "贞元十四年春夏（798）",
+      "sortYear": 798,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "京兆春夏旱，谷价上涨并出现人口流亡",
+      "body": "《旧唐书》记关中一带春夏旱，粮价上涨，有居民出走；京兆行政受到朝廷责问，吴凑获任京兆尹。",
+      "impact": "这次灾情也构成吴凑奏减杂役、论宫市的背景。史传没有留下足以重建各县灾情的数字。",
+      "people": [
+        "t_wucou",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_wucou": "在灾年接掌京兆府",
+        "t_dezong": "任吴凑为京兆尹"
+      },
+      "sources": [
+        "v268_wu",
+        "v267_t235"
+      ],
+      "objects": [
+        "v268_obj_market"
+      ]
+    },
+    {
+      "id": "v268_changwu",
+      "year": "贞元十四年闰五月（798）",
+      "sortYear": 798,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "长武驻军拒迁夏州，高崇文平乱",
+      "body": "韩全义获授夏、绥、银、宥节度使，奉诏带兵从长武赴镇。士卒因盛夏迁防及夏州地瘠不愿启行，起乱杀将。高崇文平乱，随后获命领长武部队。",
+      "impact": "朝廷调兵与基层戍卒的预期并不总相合。调防地点、季节和驻地条件同时进入这次冲突。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "调驻军赴夏州，又命高崇文管长武兵"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": [
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v268_shence",
+      "year": "贞元十四年八月（798）",
+      "sortYear": 798,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "新设左右神策统军，部分边军遥隶神策",
+      "body": "唐廷设置左、右神策统军。边地将领因禁军部队所受供应较厚，多请所部列为神策行营，由京师的神策中尉统领。",
+      "impact": "遥隶改变军籍和上级关系，部队可继续驻在原地。军队规模是史籍估计，应同实际驻防分开理解。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时增设神策统军"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_wu_market",
+      "year": "贞元十四年八月（798）",
+      "sortYear": 798,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "吴凑请将宫市采购交回京兆府县",
+      "body": "京兆尹吴凑屡奏采购压价扰民，请由府县供应宫中所需，也提出改选谨慎宫官承办的办法。宦官把进言与两名金吾官联系起来，二人遭流放。",
+      "impact": "吴凑同时进言省减杂供手力资课。按不同史籍，不宜把朝廷对若干事项的答复理解成全面废止宫市。",
+      "people": [
+        "t_wucou",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_wucou": "提出由府县管理采购等方案",
+        "t_dezong": "听取吴凑奏议"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_wu"
+      ],
+      "objects": [
+        "v268_obj_market"
+      ]
+    },
+    {
+      "id": "v268_yang_daozhou",
+      "year": "贞元十四年九月（798）",
+      "sortYear": 798,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "阳城因送太学生薛约别京，出任道州刺史",
+      "body": "薛约因言事迁连州，曾为其师的阳城到郊外送别，德宗以为袒护罪人，将阳城降任道州刺史。",
+      "impact": "史书接着记阳城在道州因赋税未达额受到督责。学生去处为连州，阳城任官在道州。",
+      "people": [
+        "t_yangcheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yangcheng": "送学生后转任道州",
+        "t_dezong": "以送别被贬学生为由调整阳城职务"
+      },
+      "sources": [
+        "v267_t235",
+        "v266_yang"
+      ],
+      "objects": [
+        "v268_obj_debate",
+        "v262_obj_luzhi"
+      ]
+    },
+    {
+      "id": "v268_dong_dies",
+      "year": "贞元十五年二月（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "董晋卒于宣武任上，陆长源暂领军务",
+      "body": "董晋去世，陆长源以行军司马主持留后。韩愈在行状中写董晋病中曾请求朝廷及早议定后任，未获允。",
+      "impact": "病中请示出自旧属写的行状。陆长源暂领和随后朝廷正式授节应分别看。",
+      "people": [
+        "t_dongjin",
+        "t_luchangyuan",
+        "t_hanyu",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dongjin": "任上去世",
+        "t_luchangyuan": "以行军司马权掌军府",
+        "t_hanyu": "撰行状记临终请求",
+        "t_dezong": "在位时宣武再次交接"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong",
+        "v268_xingzhuang"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_mourning_cloth",
+      "year": "贞元十五年二月（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "宣武丧服料以盐折给，争议引发军变",
+      "body": "董晋死后，旧例给士卒布帛制作丧服。陆长源与判官孟叔度改为折给。布被低估、盐被高估，每人收到的盐所值远低于军士原来预期，军中起兵杀二人。",
+      "impact": "史书同时提到裁抑军纪、士卒赏赐和幕僚与兵士长期不和。折给是眼前争点，可与地方和籴以他物折价互相参读。",
+      "people": [
+        "t_luchangyuan",
+        "t_dongjin",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_luchangyuan": "负责交接并处理丧服给付，后遇害",
+        "t_dongjin": "去世后触发军府服丧例",
+        "t_dezong": "任命抵达前后宣武再乱"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong",
+        "v268_xingzhuang"
+      ],
+      "objects": [
+        "v268_obj_dong_report",
+        "v266_obj_he_di"
+      ]
+    },
+    {
+      "id": "v268_quanliang_command",
+      "year": "贞元十五年春（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘逸准从宋州入汴平乱，授节并赐名",
+      "body": "汴州军变后，监军俱文珍等召宋州刺史刘逸准入城，军中随后安定。唐廷授他宣武节度使，赐名全谅。",
+      "impact": "新主帅此前久在宣武任事，又在辖下宋州，得以较快接管汴州。刘逸准和刘全谅是同一人。",
+      "people": [
+        "t_liuquanliang",
+        "t_luchangyuan",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuquanliang": "从宋州赴汴平乱，获任并赐名",
+        "t_luchangyuan": "遇害后宣武重新择帅",
+        "t_dezong": "正式任命并赐名"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
+      ]
+    },
+    {
+      "id": "v268_nanzhao_delay",
+      "year": "贞元十五年夏（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "南诏约攻吐蕃，韦皋以兵粮未集请缓",
+      "body": "异牟寻遣使联络韦皋，商议共同对吐蕃用兵。韦皋认为兵员和粮草尚未到齐，提出以后再行动。",
+      "impact": "会盟提供协作渠道，是否开战仍取决于补给、驻军和各自判断。",
+      "people": [
+        "t_yimouxun",
+        "t_weigao"
+      ],
+      "peopleRoles": {
+        "t_yimouxun": "遣使约共同出兵",
+        "t_weigao": "以军粮及兵力未集请缓"
+      },
+      "sources": [
+        "v267_t235",
+        "v267_nanzhao",
+        "v265_wei"
+      ],
+      "objects": [
+        "v267_obj_diancang_oath",
+        "v267_obj_frontier_grain"
+      ]
+    },
+    {
+      "id": "v268_xuchang_siege",
+      "year": "贞元十五年秋（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "吴少诚围许州，刘昌裔守城并出击",
+      "body": "陈许节度使曲环去世后，吴少诚遣军攻陈许，又围许州。陈许营田副使刘昌裔劝主将上官涗守城，择机率兵出击解围。",
+      "impact": "近年若干军镇在首长更替时发生危机。许州同时受到外军袭击，城内守备和官员更替互相影响。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时任上官涗领陈许，后诏诸道讨淮西"
+      },
+      "sources": [
+        "v267_t235",
+        "v43t_jts13"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v268_quanliang_dies",
+      "year": "贞元十五年九月（799）",
+      "sortYear": 799,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘全谅去世，宣武军推韩弘领留后",
+      "body": "宣武军中推举刘玄佐的外甥韩弘继领军务，朝廷随后授节。韩弘拒绝淮西吴少诚此前向宣武提出的联合攻陈许安排。",
+      "impact": "此处按《通鉴》系于贞元十五年九月；《旧唐书》刘全谅本传记作二月。春天受命、军镇入秋再易手的编排从《通鉴》。",
+      "people": [
+        "t_liuquanliang",
+        "t_liuxuanzuo",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuquanliang": "去世后宣武另推主帅",
+        "t_liuxuanzuo": "旧部所怀念的前任，韩弘为其甥",
+        "t_dezong": "正式任命韩弘"
+      },
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ],
+      "objects": [
+        "v268_obj_dong_report"
       ]
     }
   ],
@@ -148170,6 +149089,93 @@
         "v267_t234",
         "v43t_jts48",
         "v262_luzhi"
+      ]
+    },
+    {
+      "id": "v268_obj_dong_report",
+      "title": "韩愈《赠太傅董公行状》",
+      "subtitle": "董晋赴汴州，为什么只带十余名随员",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dongjin",
+        "t_hanyu",
+        "t_luchangyuan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "行状写给谁读\n\n董晋死后，曾在其幕中任职的韩愈撰写行状，陈述官历和行事，以供议谥并请史馆编录。记有行程、家世和幕府官员，也包含颂扬及当时人视为祥瑞的内容。\n\n汴州城外的一次接任\n\n朝廷拟任吴凑未成，随后刘士宁被逐、李万荣病重，宣武多次争夺继任。董晋奉诏到任，郑州无人迎接仍继续前行，快到汴州时邓惟恭才出来接候。此前由邓暂掌军政，董晋入城后并未立刻更换他。\n\n行状如何解释董晋任内的安定\n\n韩愈强调董晋撤去过去武装守卫官署的亲兵，让军府恢复日常秩序。正史又记几个月后邓惟恭谋变，董晋治罪；董晋死后，陆长源接办军务又遭军乱。数条材料可对读，以理解缓和接任与改造军镇需要不同时间。",
+      "note": "行状由旧属撰写，军中异议须参考《旧唐书》和《资治通鉴》。",
+      "sources": [
+        "v268_xingzhuang",
+        "v268_dong",
+        "v267_t235"
+      ]
+    },
+    {
+      "id": "v268_obj_fangqu_well",
+      "title": "方渠故井与边地筑城",
+      "subtitle": "开挖旧井如何影响三座边城的驻防",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_yangzhaosheng",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么不用外镇兵\n\n盐州工事曾动员多镇。杨朝晟此时主张由邠宁本镇兵先行，缩短准备时间，避免消息传开后吐蕃集结。方渠、合道、木波是路口和驻守要处，三个工地分别开工。\n\n方渠饮水有两种说法\n\n《通鉴》载孟子周认为旧日方渠聚落有人居住，应有旧井，掘浚后得水。《旧唐书》记青蛇引出泉水并上报立祠，带有祥瑞叙事。古籍共同说军队在方渠得到水源，具体经过有分歧。\n\n城成以后仍需物资\n\n《通鉴》还记方案考虑留兵、草料和之后补运刍粮。水源影响能否动工与屯住；长期驻守另需通畅的运输和补给。这是读同一则筑城故事时容易被略过的另一半。",
+      "note": "这是古籍中的水源和工事记载。遗井的位置及遗存现状没有据这两篇史料确定。",
+      "sources": [
+        "v267_t235",
+        "v268_zhaosheng",
+        "v267_t234"
+      ]
+    },
+    {
+      "id": "v268_obj_market",
+      "title": "《卖炭翁》与长安宫市",
+      "subtitle": "货物被压价以后，送货和费用怎样又落到商贩身上",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_wucou",
+        "t_zhangjianfeng",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "市面上的宫廷采购\n\n德宗后期宫中让宦官在京师市面采购。《通鉴》记有人估低货价，给布帛折偿，并向商贩加索入门及搬运费用。一些卖家听说采买使者到了便关门避开。\n\n诗中的卖炭人\n\n白居易把宫市写成一位卖炭老人的遭遇：他烧炭、冒雪运进城，货被宫使拉走，只得少量绢绫。诗写于之后，藉人物、衣食与对价表现制度造成的困境；不宜把它与史书中驾驴负柴者的个案合为一人。\n\n朝廷里有人怎样提议\n\n张建封入朝时奏说宫市，京兆尹吴凑后来建议由府县负责供给，或改选年高谨慎的宫官承办。意见集中在谁核价、谁监督，能否使交易不再依赖采买人员的临时声称。",
+      "note": "白居易《卖炭翁》是文学见证；贞元宫市及相关进谏见《资治通鉴》与《旧唐书》。",
+      "sources": [
+        "v268_coal",
+        "v267_t235",
+        "v268_wu"
+      ]
+    },
+    {
+      "id": "v268_obj_debate",
+      "title": "韩愈《争臣论》",
+      "subtitle": "知道有弊而迟迟不说，谏官是否尽了职",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_hanyu",
+        "t_yangcheng",
+        "t_luzhi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "批评指向什么\n\n韩愈以担任谏议大夫的阳城为例，认为处在谏官之位就有进言责任。一个人在乡里有名望，进入朝廷后的职责另有衡量。文章用问答展开，重心在职位和责任。\n\n后来有过怎样的进谏\n\n陆贽等外贬后，阳城会同其他谏官到延英门前申辩，后改任国子司业。两件事同《争臣论》的批评应分别读，不宜把韩愈的文章解释成对后来伏阁的评论。\n\n如何读立论文字\n\n论说文为说明道理选择事例，史书也会在数年经历中取舍。此篇与阳城传记可以并读，讨论不同场合如何考验官员的判断和担当。",
+      "note": "《争臣论》写作不系到某一日。阳城伏阁谏与转国子司业见《资治通鉴》。",
+      "sources": [
+        "v268_debate",
+        "v266_yang",
+        "v267_t235"
       ]
     }
   ],
@@ -175290,7 +176296,11 @@
         "v267_t234",
         "v267_t235",
         "v267_nanzhao",
-        "v267_pei"
+        "v267_pei",
+        "v268_dong",
+        "v268_xingzhuang",
+        "v268_wu",
+        "v268_coal"
       ],
       "sections": [
         {
@@ -175723,6 +176733,48 @@
             "v267_t234",
             "v267_t235",
             "v267_pei"
+          ]
+        },
+        {
+          "id": "t_dezong_v268_1",
+          "title": "同是接任，汴州有几种走法",
+          "text": "从刘士宁被逐、李万荣得节，到董晋少从入汴，再到陆长源身亡与刘全谅接管，朝廷遇到不同的军内形势。预先指定行军司马、从外地选帅和事后承认留后都用过。形式上每次都有朝命，真正交接时仍要看原镇出兵、幕府人手和士卒待遇。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_luchangyuan",
+            "t_liuquanliang"
+          ],
+          "events": [
+            "v268_formal_commands",
+            "v268_dong_arrives",
+            "v268_mourning_cloth",
+            "v268_quanliang_command"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_dong",
+            "v268_xingzhuang"
+          ]
+        },
+        {
+          "id": "t_dezong_v268_2",
+          "title": "买货和征力为什么同时上奏",
+          "text": "张建封奏宫市害民，吴凑后来又请府县经办，并建议减去部分增设的人力差费。宫中需要货，军府和苑囿需要工，承担者会在估价、运输和出力时遇到不同负担。对于一项措施获准到何种程度，要比照当时的奏议和编年记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wucou",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v268_zhang_market",
+            "v268_wu_market",
+            "v268_jingshi_drought"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_wu",
+            "v268_coal"
           ]
         }
       ]
@@ -327379,13 +328431,35 @@
             "v267_t235",
             "v266_yang"
           ]
+        },
+        {
+          "id": "t_yangcheng_v268_1",
+          "title": "谏官转任国子司业之后",
+          "text": "陆贽等被贬时阳城曾在延英门前进言，随后转任国子司业。韩愈先前的《争臣论》用他的名声和谏职来谈职守。数年后，阳城又因送被迁的弟子薛约而出任道州刺史。用一篇文章或一回进谏来概括他全部经历，都容易忽略身份改变后的职责。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_luzhi",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_school",
+            "v268_yang_daozhou",
+            "v267_zhongzhou"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_debate",
+            "v266_yang"
+          ]
         }
       ],
       "sources": [
         "v266_yang",
         "v266_t233",
         "v265_libi",
-        "v267_t235"
+        "v267_t235",
+        "v268_debate"
       ]
     },
     {
@@ -328248,6 +329322,629 @@
         "v267_t235",
         "v263_zhi",
         "v266_yang"
+      ]
+    },
+    {
+      "person": "t_dongjin",
+      "title": "董晋如何接掌反复易帅的宣武军",
+      "dek": "明经出身，历仕肃宗、代宗、德宗。贞元五年与窦参入相，后来出任东都留守。796年宣武主帅李万荣病重，董晋奉命率少量随员赴汴州接任。",
+      "sections": [
+        {
+          "id": "t_dongjin_v268_1",
+          "title": "明经出身，曾随使团去回纥",
+          "text": "董晋从明经入仕，肃宗时由上书入朝，后来也到州郡和幕府任职。代宗时，李涵护送崇徽公主赴回纥，董晋任判官。韩愈的行状记他们还交涉过拖欠的马价。办使团事务要掌握礼节、旧账及对方要求，和后来在京任职分属不同经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors"
+          ],
+          "sources": [
+            "v268_dong",
+            "v268_xingzhuang"
+          ]
+        },
+        {
+          "id": "t_dongjin_v268_2",
+          "title": "与窦参同相时怎样分工",
+          "text": "贞元五年，李泌去世前向德宗荐董晋、窦参，二人同入相。窦参兼财计，能以钱粮转运事务面奏。董晋以礼学见于史传，留下过衣冠与朝仪的议论。两人同列宰相，所处理事务和面见皇帝的机会仍有差别。董晋后来以礼部尚书出政事堂。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_doucan",
+            "t_libi"
+          ],
+          "events": [
+            "v266_new_chancellors",
+            "v267_luzhi_appointment"
+          ],
+          "sources": [
+            "v268_dong",
+            "v268_xingzhuang",
+            "v266_t233"
+          ]
+        },
+        {
+          "id": "t_dongjin_v268_3",
+          "title": "汴州为什么难以接管",
+          "text": "刘玄佐死后，本军拥立其子刘士宁，朝廷原拟任吴凑而未成。李万荣随后驱逐士宁，又在病重时面临其子争权。邓惟恭扣押李乃后实际掌军，唐廷却从东都调董晋。接任者须经过郑州进入汴州，既面对朝命，也面对已掌握城内军队的将领。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_wucou",
+            "t_liuxuanzuo"
+          ],
+          "events": [
+            "v267_xuanwu",
+            "v267_xuanwu_ousting",
+            "v268_li_nai"
+          ],
+          "sources": [
+            "v267_t235",
+            "v267_t234",
+            "v268_dong"
+          ]
+        },
+        {
+          "id": "t_dongjin_v268_4",
+          "title": "少带人到城外，再把事情交下去",
+          "text": "董晋只带少量随员，郑州没见迎接者仍继续前行。邓惟恭近城出迎，入城后暂留协理军务。韩愈又称董晋撤去军府近旁长期设立的武装亲兵。记录明确的是接管的顺序，这有助于说明为什么朝廷任命没有在城门处立即变成武力冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_luchangyuan"
+          ],
+          "events": [
+            "v268_dong_arrives"
+          ],
+          "sources": [
+            "v268_xingzhuang",
+            "v267_t235",
+            "v268_dong"
+          ]
+        },
+        {
+          "id": "t_dongjin_v268_5",
+          "title": "节度使与行军司马谁作决定",
+          "text": "陆长源被派来辅佐董晋，拟变更多项军府旧规。董晋往往同意先拟文案，后来再暂止。原先维持军务的邓惟恭私下结人谋变，则被查办送京。对旧规则暂缓变更和对阴谋作案处置，是同一任期里两种不同的选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luchangyuan",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_lu_joins",
+            "v268_deng_plot"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_dong",
+            "v268_xingzhuang"
+          ]
+        },
+        {
+          "id": "t_dongjin_v268_6",
+          "title": "由行状回看未定的交接",
+          "text": "董晋有病时屡请入朝，主张趁自己还在先定接任安排。旧属韩愈把这写进行状。董晋死后，陆长源暂领军务，几天内局势即变。行状称道董晋识见；若要理解宣武军变，还应对看军士待遇、丧服给付、常例和朝廷任命分别怎样改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_luchangyuan",
+            "t_liuquanliang"
+          ],
+          "events": [
+            "v268_dong_dies",
+            "v268_mourning_cloth",
+            "v268_quanliang_command"
+          ],
+          "sources": [
+            "v268_xingzhuang",
+            "v268_dong",
+            "v267_t235"
+          ]
+        }
+      ],
+      "sources": [
+        "v268_dong",
+        "v268_xingzhuang",
+        "v266_t233",
+        "v267_t235",
+        "v267_t234"
+      ]
+    },
+    {
+      "person": "t_luchangyuan",
+      "title": "陆长源从江淮转运到宣武军变",
+      "dek": "曾在韩滉主管江淮转运时任副使，后任汝州刺史。796年辅佐董晋，董晋去世后暂领宣武。军中为整顿军纪与丧服折给等事积怨，起兵杀陆长源。",
+      "sections": [
+        {
+          "id": "t_luchangyuan_v268_1",
+          "title": "由州县与幕府积累履历",
+          "text": "《旧唐书》记陆长源熟习典籍，历任建州、信州刺史，后来也任万年县令和汝州刺史。他前半生的官历主要见于州县、幕府和转运。这样的经历能帮助理解朝廷为何从外郡调他辅佐宣武，以及他办军务时为什么会从更动规程、严格执行着手。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_dongjin"
+          ],
+          "events": [
+            "v268_lu_joins"
+          ],
+          "sources": [
+            "v268_dong",
+            "v268_xingzhuang"
+          ]
+        },
+        {
+          "id": "t_luchangyuan_v268_2",
+          "title": "在韩滉手下办理江淮转运",
+          "text": "韩滉领江淮转运时曾荐陆长源为转运副使。钱谷运输同仓廪、船路和地方供给有关。后来陆长源入宣武，汴州本在东西漕运通道上，但行军司马与转运副使职掌不同。两段官历都涉及行政钱粮，手中可以决定的事却并不相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v268_lu_joins",
+            "v267_local_grain"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_luchangyuan_v268_3",
+          "title": "整顿旧事时为什么先写再搁",
+          "text": "陆长源796年入汴，董晋起初答应几项调整，案牍写成后又令暂止。史书将两人的处事风格作对照，更具体的区别在于提议与批准由不同人负责。长源任司马时并不单独控制全镇，旧规继续维持也让军士的既有待遇没有马上改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_lu_joins"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235",
+            "v268_xingzhuang"
+          ]
+        },
+        {
+          "id": "t_luchangyuan_v268_4",
+          "title": "董晋死后，职任变了吗",
+          "text": "董晋死后陆长源权掌军府，朝廷又下正式任命。其间他表示要用军法整顿，担忧旧例使人靠赏钱取得军府支持，因而不愿增加对军士的赏给。史书用这段争议说明服从、旧例和军府开支之间已有裂缝。正式受命不保证军中立即服从。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_dong_dies",
+            "v268_mourning_cloth"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_luchangyuan_v268_5",
+          "title": "丧服布为什么折成盐",
+          "text": "旧例主帅死后发布制丧服。陆长源和孟叔度改给折价，估价使军士只能得到少量盐。以物折给要先问谁定价、原来可领什么，再算实际所得。史书把怨愤与积久的军纪之争合写，可见一条看似细小的支付规则在交接期也会扩大冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_mourning_cloth",
+            "v266_grain_purchase"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_luchangyuan_v268_6",
+          "title": "陆长源之后又如何选择主帅",
+          "text": "军变中陆长源和孟叔度遇害，监军召宋州刺史刘逸准赴汴，后者入城后乱事平息。刘逸准此前在本镇军中任职多年。朝廷确认新主帅并赐名全谅，数月后又有下一次更替。连续看三次人事变化，能辨认朝廷命令、军内推举与地方接任各自的分量。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuquanliang",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_mourning_cloth",
+            "v268_quanliang_command",
+            "v268_quanliang_dies"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235"
+          ]
+        }
+      ],
+      "sources": [
+        "v268_dong",
+        "v268_xingzhuang",
+        "v267_t235"
+      ]
+    },
+    {
+      "person": "t_yangzhaosheng",
+      "title": "杨朝晟如何让边地三城同时开工",
+      "dek": "早年从朔方军，曾随军参加泾州和徐州方向战事，随后守木波。796年继镇邠宁，次年调本镇兵修方渠、合道、木波，之后又筑马岭。",
+      "sections": [
+        {
+          "id": "t_yangzhaosheng_v268_1",
+          "title": "从朔方军的前锋做起",
+          "text": "杨朝晟是夏州朔方人，早年在朔方从军。建中初随李怀光赴泾州讨刘文喜，又随军处理徐州一带李纳的进兵。昔日在具体战事中任前锋，后来在邠宁作全镇主帅，关注点增至何处设防、调哪支队伍和粮饷能否随军到达。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihuaiguang",
+            "t_dezong"
+          ],
+          "events": [
+            "v267_yanzhou",
+            "v268_salt_to_binning"
+          ],
+          "sources": [
+            "v268_zhaosheng",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_yangzhaosheng_v268_2",
+          "title": "盐州重筑时守的是木波",
+          "text": "793年唐廷命诸道兵互相牵制，另调军修盐州。杨朝晟在其中分兵守木波，与杜彦光守盐州城是不同任务。796年张献甫死后，朝晟先被请主持邠宁，再正式获授节度使。前次木波守备经验帮助理解他后来为何重视这条通路。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_liuchang"
+          ],
+          "events": [
+            "v267_yanzhou",
+            "v268_salt_to_binning"
+          ],
+          "sources": [
+            "v268_zhaosheng",
+            "v267_t234",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_yangzhaosheng_v268_3",
+          "title": "本镇兵先到，三处分别开工",
+          "text": "德宗以旧修盐州需数镇出力，问此次三城为何可以少调兵。杨朝晟判断大规模调兵会使对方有时间先来阻截，主张用邠宁本镇兵迅速到达，分别修方渠、合道、木波。其办法依赖路程、工期和吐蕃兵到达时间，并不等于各处筑城都能采用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_liuchang"
+          ],
+          "events": [
+            "v268_three_forts"
+          ],
+          "sources": [
+            "v268_zhaosheng",
+            "v267_t235",
+            "v267_t234"
+          ]
+        },
+        {
+          "id": "t_yangzhaosheng_v268_4",
+          "title": "旧聚落如何帮助找水",
+          "text": "史书记方渠营地缺水。《通鉴》说判官孟子周从旧日曾有人家聚居推想此地有井，掘浚后果然得水；《旧唐书》用青蛇引泉的故事叙述得水。两说可以并读，现有材料支持水源对军队的重要性，不能据祥瑞文字认定水文过程。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_weigao"
+          ],
+          "events": [
+            "v268_fangqu_water",
+            "v268_three_forts"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_zhaosheng"
+          ]
+        },
+        {
+          "id": "t_yangzhaosheng_v268_5",
+          "title": "筑完城仍要调刍粮",
+          "text": "建筑只解决驻守地点。按照编年史所记的计划，附近草料会用完，不便长期维持大军，待敌退后还要补运粮草。陆贽此前谈边储不足，强调就近收粮和选择仓储地点。两则记载相距数年，合读能看出从施工到持续驻守实际要做哪些事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luzhi",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_three_forts",
+            "v267_local_grain"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_zhaosheng",
+            "v267_t234"
+          ]
+        },
+        {
+          "id": "t_yangzhaosheng_v268_6",
+          "title": "在马岭继续留出守备支点",
+          "text": "三城完成后，杨朝晟率军行至马岭，吐蕃军追来。史书对双方相持时间的叙述不同。《通鉴》又记随后修马岭。盐州、木波、方渠、马岭分别承担道路守备、兵粮到达与驻军等事务；工程不宜被概括成在同一个地点打赢一战。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_weigao"
+          ],
+          "events": [
+            "v268_three_forts",
+            "v267_yanzhou"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_zhaosheng"
+          ]
+        }
+      ],
+      "sources": [
+        "v268_zhaosheng",
+        "v267_t235",
+        "v267_t234"
+      ]
+    },
+    {
+      "person": "t_wucou",
+      "title": "吴凑怎样面对长安宫市与京兆杂役",
+      "dek": "曾任福建观察使、陕虢观察使。朝廷一度拟派他接掌宣武，未成。贞元十四年任京兆尹，建议在保证宫廷物资供应的同时，把采购交回府县。",
+      "sections": [
+        {
+          "id": "t_wucou_v268_1",
+          "title": "德宗舅父如何进入地方政务",
+          "text": "吴凑是德宗生母章敬皇后之弟，以外戚入仕。《旧唐书》同时记录他处理军府、州县和宫廷交涉。亲属身份说明进入高位的一条途径，具体办事仍须看诏令、奏议和地方处置。其官历中福建、陕虢、京兆三地的职责变化尤其明显。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_dongjin"
+          ],
+          "events": [
+            "v267_xuanwu",
+            "v268_wu_market"
+          ],
+          "sources": [
+            "v268_wu",
+            "v266_t233",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_wucou_v268_2",
+          "title": "曾被考虑派往汴州",
+          "text": "吴凑从福建召还后出任陕虢观察使。刘玄佐去世，德宗曾拟让吴凑代任宣武。军镇中另有一批人拥立刘士宁，朝廷转而授节，吴凑没有接掌汴州。后来董晋由东都赴宣武，则是又一次由外镇调任的实际结果，不能把两个事件合在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_liuxuanzuo",
+            "t_dongjin"
+          ],
+          "events": [
+            "v267_xuanwu",
+            "v268_dong_arrives"
+          ],
+          "sources": [
+            "v268_wu",
+            "v266_t233",
+            "v267_t234",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_wucou_v268_3",
+          "title": "长安遇旱时来到京兆府",
+          "text": "《旧唐书》记贞元十四年春夏旱、谷贵，京兆出现流亡。吴凑接任京兆尹后负责京师行政。他面对的是城中交易、人口出走和多部门取用人力等具体事务，与此前任福建或陕虢地方长官不同。宫市在当年又因他的奏议进入朝廷讨论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v268_jingshi_drought",
+            "v268_wu_market"
+          ],
+          "sources": [
+            "v268_wu",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_wucou_v268_4",
+          "title": "请由府县采购，也给出另一办法",
+          "text": "吴凑向德宗说，宫内所需可以责成京兆府供应。他又说若皇帝不愿府县预闻内廷用度，可以选年长谨慎的内官办理。两项都是试图解决强买时核价与约束经办者的问题；前一案改变管辖，后一案仍保留宫廷自己选人的安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v268_zhang_market",
+            "v268_wu_market"
+          ],
+          "sources": [
+            "v268_wu",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_wucou_v268_5",
+          "title": "宫市意见之外还有杂役",
+          "text": "吴凑还建议削减禁军、苑囿等处杂供的手力资课；传中另记他对厚葬征工妨农进言。采购、杂供和丧葬用工分别向居民索取不同资源。读他的几项意见，能看见京兆尹怎样在官署、宫廷和百姓之间处理钱、货与劳力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_luzhi"
+          ],
+          "events": [
+            "v268_jingshi_drought",
+            "v268_wu_market"
+          ],
+          "sources": [
+            "v268_wu",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_wucou_v268_6",
+          "title": "读白居易如何写入普通人的成本",
+          "text": "《卖炭翁》以需要卖炭换衣食的人为叙述中心。吴凑传记以官府如何供货、如何约束经办者为重心。两类文字分别呈现强买发生时卖家所失和官员能够提出的办法。白居易写诗在后，不必把诗中老人等同于任何一则史书个案。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_zhangjianfeng"
+          ],
+          "events": [
+            "v268_zhang_market",
+            "v268_wu_market"
+          ],
+          "sources": [
+            "v268_wu",
+            "v267_t235",
+            "v268_coal"
+          ]
+        }
+      ],
+      "sources": [
+        "v268_wu",
+        "v266_t233",
+        "v267_t235",
+        "v267_t234",
+        "v268_coal"
+      ]
+    },
+    {
+      "person": "t_liuquanliang",
+      "title": "刘全谅从宋州进入汴州的短任",
+      "dek": "随刘玄佐在宣武效力，后来任宋州刺史。董晋死后汴州起兵杀陆长源，监军与诸将从宋州召他入汴。他继领宣武，获赐名全谅。",
+      "sections": [
+        {
+          "id": "t_liuquanliang_v268_1",
+          "title": "史书先记的是刘逸准",
+          "text": "刘全谅本名刘逸准。其父早年从军，后赐名刘正臣。刘逸准以父勋得官，后来被刘玄佐召入军中。《旧唐书》称刘玄佐以宗侄相待，逐步升用。由宋州到汴州的经历发生在赐名以前，所以早年的史书通常仍用刘逸准。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuxuanzuo",
+            "t_dezong"
+          ],
+          "events": [
+            "v267_xuanwu",
+            "v267_xuanwu_families"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t234"
+          ]
+        },
+        {
+          "id": "t_liuquanliang_v268_2",
+          "title": "宋州与汴州有什么联系",
+          "text": "刘玄佐死后，刘士宁自行改宋州刺史，以逸准代前任。过后李万荣击败作乱亲兵，有人逃往宋州，逸准予以安抚。作为同一军镇辖下的两州，汴州的变动会影响宋州驻军和接收逃兵；宋州也会在下一次汴州换帅时提供现成的人选。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuxuanzuo",
+            "t_luchangyuan"
+          ],
+          "events": [
+            "v267_xuanwu_families",
+            "v268_quanliang_command"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t234",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_liuquanliang_v268_3",
+          "title": "董晋死后由谁先入汴",
+          "text": "799年董晋死后，陆长源暂掌大军。他与孟叔度在军变中先后遇害。监军俱文珍等召逸准从宋州驰往汴州，乱众随后平息。朝廷后续任命使事实上的接管获得授权。若把所有步骤都写成一次诏命，便看不出军府为什么接受他。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dongjin",
+            "t_luchangyuan",
+            "t_dezong"
+          ],
+          "events": [
+            "v268_dong_dies",
+            "v268_mourning_cloth",
+            "v268_quanliang_command"
+          ],
+          "sources": [
+            "v268_dong",
+            "v267_t235"
+          ]
+        },
+        {
+          "id": "t_liuquanliang_v268_4",
+          "title": "接任后固有矛盾没有消失",
+          "text": "汴州、宋州的紧张缓解后，淮西的吴少诚与陈许发生冲突。《通鉴》又记吴少诚曾与刘全谅通使，想合攻陈许。接任宣武使他必须在京师、邻镇和本镇之间再作判断。使节往返见于史料，联军在这一阶段并未按原约出动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_luchangyuan"
+          ],
+          "events": [
+            "v268_quanliang_command",
+            "v268_xuchang_siege",
+            "v268_quanliang_dies"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_dong"
+          ]
+        },
+        {
+          "id": "t_liuquanliang_v268_5",
+          "title": "春天任命和去世月份的出入",
+          "text": "《旧唐书》本传记刘全谅贞元十五年二月卒，《通鉴》则在春天记他受命，九月再记去世。古籍在月份上未完全相合，此处按编年史的连续记录叙事，并保留本传异文。这能说明唐史中的年月也需要把事件顺序和不同记载并起来判断。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_dongjin"
+          ],
+          "events": [
+            "v268_quanliang_command",
+            "v268_quanliang_dies"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_dong"
+          ]
+        },
+        {
+          "id": "t_liuquanliang_v268_6",
+          "title": "韩弘进城后的一个新决定",
+          "text": "刘全谅死后，宣武军推举刘玄佐外甥韩弘为留后。此前淮西使者尚在馆舍，韩弘拒绝吴少诚的提议，改派兵与朝廷诸军协同攻淮西。继承了军镇职位，未必继承上一任的对外安排。刘全谅的短任正好处在这次选择的前面。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_liuxuanzuo"
+          ],
+          "events": [
+            "v268_quanliang_dies",
+            "v268_xuchang_siege"
+          ],
+          "sources": [
+            "v267_t235",
+            "v268_dong"
+          ]
+        }
+      ],
+      "sources": [
+        "v268_dong",
+        "v267_t234",
+        "v267_t235"
       ]
     }
   ],
@@ -363608,6 +365305,115 @@
         "v267_t234",
         "v262_luzhi"
       ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_dongjin",
+      "role": "曾任宰相、后奉诏接掌宣武的外任大臣",
+      "inverse": "任命他入相并出镇汴州的皇帝",
+      "note": "789年入相；796年改镇宣武。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_dong",
+        "v267_t235",
+        "v268_xingzhuang"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_luchangyuan",
+      "role": "由汝州调到宣武军府的行军司马",
+      "inverse": "任其辅佐董晋并授宣武节度使的皇帝",
+      "note": "796年命其辅佐董晋，799年改任节度。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_dong",
+        "v267_t235"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_yangzhaosheng",
+      "role": "接掌邠宁、奉准修筑三城的将领",
+      "inverse": "准由邠宁本镇出兵修三城的皇帝",
+      "note": "796年任节度；次年修城。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_zhaosheng",
+        "v267_t235"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_wucou",
+      "role": "任京兆尹、奏陈宫市的舅父",
+      "inverse": "接受其京兆府奏议的外甥",
+      "note": "吴凑是章敬皇后之弟，任京兆尹时谏宫市。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_wu",
+        "v267_t235"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_liuquanliang",
+      "role": "由宋州调入宣武并获赐名的节度使",
+      "inverse": "命其节度并赐名全谅的皇帝",
+      "note": "799年由宋州入汴。",
+      "period": "贞元中后期",
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ]
+    },
+    {
+      "from": "t_dongjin",
+      "to": "t_luchangyuan",
+      "role": "奉调辅佐宣武、后暂领军务的行军司马",
+      "inverse": "在任时掌军府最终决定的上司",
+      "note": "陆长源先辅佐董晋，董晋卒后权领。",
+      "period": "贞元中后期",
+      "sources": [
+        "v267_t235",
+        "v268_dong"
+      ]
+    },
+    {
+      "from": "t_dongjin",
+      "to": "t_hanyu",
+      "role": "曾在军府任职并为其撰行状的文士",
+      "inverse": "韩愈曾经入幕任职的宣武主帅",
+      "note": "《赠太傅董公行状》由韩愈撰写。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_xingzhuang",
+        "v268_dong"
+      ]
+    },
+    {
+      "from": "t_liuxuanzuo",
+      "to": "t_liuquanliang",
+      "role": "入宣武后曾召用的宗侄",
+      "inverse": "召他进入宣武军并逐步升用的前任主帅",
+      "note": "刘玄佐厚遇刘逸准，后者即获赐名的刘全谅。",
+      "period": "贞元中后期",
+      "sources": [
+        "v268_dong",
+        "v267_t234"
+      ]
+    },
+    {
+      "from": "t_zhangjianfeng",
+      "to": "t_wucou",
+      "role": "后来建议由京兆府县承办宫市的地方官",
+      "inverse": "此前入朝进言宫市的徐州节度使",
+      "note": "二人先后进言，职任和所提出的办法各有区别。",
+      "period": "贞元中后期",
+      "sources": [
+        "v267_t235",
+        "v268_wu"
+      ]
     }
   ],
   "dynasties": [
@@ -372008,7 +373814,12 @@
         "t_zhenghui",
         "t_cuizuoshi",
         "t_zhangpang",
-        "t_peiyanling"
+        "t_peiyanling",
+        "t_dongjin",
+        "t_luchangyuan",
+        "t_yangzhaosheng",
+        "t_wucou",
+        "t_liuquanliang"
       ],
       "events": [
         "v43t_two_tax",
@@ -372204,7 +374015,37 @@
         "v267_luzhi_leaves",
         "v267_zhongzhou",
         "v267_huaixin",
-        "v60t_e02"
+        "v60t_e02",
+        "v268_formal_commands",
+        "v268_hedong_seal",
+        "v268_school",
+        "v268_hedong_false",
+        "v268_mingzhou_move",
+        "v268_salt_to_binning",
+        "v268_incoming_gifts",
+        "v268_li_nai",
+        "v268_dong_arrives",
+        "v268_lu_joins",
+        "v268_fengzhou_supply",
+        "v268_pei_dies",
+        "v268_deng_plot",
+        "v268_three_forts",
+        "v268_fangqu_water",
+        "v268_taideng_defense",
+        "v268_marriage_ritual",
+        "v268_wushao_canal",
+        "v268_zhang_market",
+        "v268_jingshi_drought",
+        "v268_changwu",
+        "v268_shence",
+        "v268_wu_market",
+        "v268_yang_daozhou",
+        "v268_dong_dies",
+        "v268_mourning_cloth",
+        "v268_quanliang_command",
+        "v268_nanzhao_delay",
+        "v268_xuchang_siege",
+        "v268_quanliang_dies"
       ],
       "sources": [
         "v43t_jts12",
@@ -372269,7 +374110,14 @@
         "v267_nanzhao",
         "v267_nanzhao_old",
         "v267_pei",
-        "v267_grain"
+        "v267_grain",
+        "v268_dong",
+        "v268_zhaosheng",
+        "v268_wu",
+        "v268_xingzhuang",
+        "v268_debate",
+        "v268_coal",
+        "v268_exam"
       ],
       "note": ""
     },
