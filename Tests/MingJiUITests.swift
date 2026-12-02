@@ -6607,6 +6607,98 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV275HuaixiReliefDistinguishesRecipients() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("淮西百姓给复二年")
+        let result = app.buttons["search_event_v275_civil_relief"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和十二年十月（817）"].exists)
+        shot("v275-relief-event", app)
+
+        let reading = app.buttons["eventObject_v275_obj_relief"]
+        reach(reading, in: app)
+        XCTAssertLessThan(reading.frame.midY, app.tabBars.firstMatch.frame.minY)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["蔡州战后的给复与衣粮"].waitForExistence(timeout: 8))
+        let recipients = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "给其家衣粮五年")).firstMatch
+        reach(recipients, in: app)
+        shot("v275-relief-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v275_chron"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v275-relief-sources", app)
+    }
+
+    @MainActor func testV275CaiSettlementLinksToMaZong() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("马总先入蔡州")
+        let result = app.buttons["search_event_v275_ma_first"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v275-ma-commission", app)
+
+        let official = app.buttons["explore_t_mazong"]
+        app.swipeUp()
+        reach(official, in: app)
+        XCTAssertLessThan(official.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "马总")
+        shot("v275-ma-person", app)
+
+        openArticle(in: app)
+        reach(app.staticTexts["从州县官到刑部侍郎"], in: app)
+        shot("v275-ma-reading", app)
+    }
+
+    @MainActor func testV275SteleReadingExplainsRewriting() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("吴元济随后被擒")
+        let result = app.buttons["search_event_v275_cai_take"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v275-cai-event", app)
+        let reading = app.buttons["eventObject_v275_obj_stele"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["韩愈《平淮西碑》与段文昌重撰"].waitForExistence(timeout: 8))
+        let rewritten = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "令段文昌重撰勒石")).firstMatch
+        reach(rewritten, in: app)
+        shot("v275-stele-reading", app)
+    }
+
     @MainActor func testV274HuaixiGrainRouteFromTransferDepot() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

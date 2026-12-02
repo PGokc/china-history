@@ -6271,3 +6271,31 @@ if d['version'] >= 248:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V248 PASS: distinct campaign reports and inquests, Jiangzhou chronology, four long readings and five documents verified')
+
+if d['version'] >= 249:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_xianzong')
+ additions = [row for row in records.values() if row['id'].startswith('v275_')]
+ assert len(additions) >= 30 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] and row['sortYear'] == 817 for row in additions)
+ assert records['v275_jianghuai_return']['year'] == '元和十二年闰五月（817）'
+ assert records['v275_yuanji_plea']['year'] == '元和十二年六月（817）'
+ assert records['v275_cai_take']['year'] == '元和十二年十月（817）'
+ assert records['v275_yuanji_trial']['year'] == '元和十二年十一月（817）'
+ relief = items['v275_obj_relief']['body']
+ assert all(phrase in relief for phrase in ('给复二年','邻近战事的四州','衣粮五年','伤残者','行县'))
+ assert '南海进蚶菜' in items['v275_obj_mingzhou']['note']
+ assert '段文昌重撰' in items['v275_obj_stele']['title']
+ for pid in ('t_lisu','t_liyou_cai','t_mazong','t_kongkui','t_chengyi'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v275_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_xianzong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('relief','jianghuai','mingzhou','stele','cottage'):
+  item = items['v275_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V249 PASS: intercalary fiscal return, surrender stages, civilian and military relief, five biographies and five documents verified')

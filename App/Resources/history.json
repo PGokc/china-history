@@ -1,5 +1,5 @@
 {
-  "version": 248,
+  "version": 249,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3788,7 +3788,9 @@
         "v273_wei",
         "v273_cai",
         "v274_han",
-        "v274_wu"
+        "v274_wu",
+        "v275_chron",
+        "v275_pei"
       ],
       "dynasty": "tang"
     },
@@ -4156,7 +4158,10 @@
         "v43t_jts170",
         "v273_b",
         "v274_ln",
-        "v274_wu"
+        "v274_wu",
+        "v275_chron",
+        "v275_pei",
+        "v275_ma"
       ],
       "dynasty": "tang"
     },
@@ -4182,7 +4187,10 @@
         "v272_t238",
         "v273_law",
         "v274_han",
-        "v273_b"
+        "v273_b",
+        "v275_chron",
+        "v275_han",
+        "v275_stele"
       ],
       "dynasty": "tang"
     },
@@ -16795,7 +16803,8 @@
         "v272_t238",
         "v274_pipa",
         "v274_bai",
-        "v273_b"
+        "v273_b",
+        "v275_cottage"
       ],
       "dynasty": "tang"
     },
@@ -28996,7 +29005,10 @@
         "v272_t238",
         "v273_b",
         "v273_cai",
-        "v273_geo"
+        "v273_geo",
+        "v275_chron",
+        "v275_su",
+        "v275_ma"
       ]
     },
     {
@@ -29068,6 +29080,104 @@
         "v273_b",
         "v274_ly",
         "v274_wu"
+      ]
+    },
+    {
+      "id": "t_lisu",
+      "name": "李愬",
+      "call": "接掌唐州方面军务，817年率军入蔡州",
+      "summary": "李晟之子。袁滋去职后接办唐州一线军务，安抚败后士卒，起用归附人员。817年率军入蔡，吴元济随后被擒。",
+      "note": "愬读 sù。同一场战事还有李光颜、乌重胤与裴度分头任事。",
+      "parent": "t_lisheng",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v275_su",
+        "v275_chron",
+        "v275_pei",
+        "v275_cheng",
+        "v275_you",
+        "v273_cai",
+        "v275_ma",
+        "v275_han",
+        "v275_stele"
+      ]
+    },
+    {
+      "id": "t_liyou_cai",
+      "name": "李祐",
+      "call": "本为蔡州牙将，获宥后随李愬入蔡州",
+      "summary": "先在吴元济军中任将。被李愬部擒获后，李愬为他向朝廷求免，获准后任用他。蔡州平定后朝廷授他神武将军。",
+      "note": "祐读 yòu，为蔡州军将，和唐太宗之子齐王李祐同名。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v275_you",
+        "v275_chron",
+        "v273_cai",
+        "v275_su"
+      ]
+    },
+    {
+      "id": "t_mazong",
+      "name": "马总",
+      "call": "随裴度赴淮西，先入蔡州慰抚并继领当地",
+      "summary": "以刑部侍郎出任淮西宣慰副使。吴元济被擒后，受裴度命先入蔡州慰抚。裴度还朝前留他主持军务，后获正式节度任命。",
+      "note": "慰抚、留任和正式授节度出现在几个先后相接的阶段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v275_ma",
+        "v275_chron",
+        "v275_pei"
+      ]
+    },
+    {
+      "id": "t_kongkui",
+      "name": "孔戣",
+      "call": "奏请停明州海产岁贡，后来出领岭南",
+      "summary": "曾任国子祭酒、华州刺史。见明州蚶、蛤等贡物递运劳费，上疏请求停贡。817年朝廷择岭南节帅，宪宗提起此事，命孔戣出任。",
+      "note": "戣读 kuí。明州约在今浙江宁波一带，岁贡与盐铁税赋各有制度。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v275_kong",
+        "v275_chron",
+        "v275_cheng"
+      ]
+    },
+    {
+      "id": "t_chengyi",
+      "name": "程异",
+      "call": "以盐铁转运官督办江淮财赋，回报供军额",
+      "summary": "此前已有盐铁、钱谷任事经历。淮西用兵时奉命到江淮督财赋，817年闰月返报所筹军费。其官历显示外地转运怎样支撑前线。",
+      "note": "文献所记为筹得的供军钱额，不能直接当作江淮各户承担的数目。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐宪宗元和年间",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v275_cheng",
+        "v275_chron",
+        "v273_b",
+        "v275_kong"
       ]
     }
   ],
@@ -42511,6 +42621,66 @@
       "title": "白居易《琵琶行》并序",
       "url": "https://zh.wikisource.org/wiki/琵琶行",
       "note": "序自记外贬及次年秋的写作缘起，正文有音乐描写与江上送别。"
+    },
+    {
+      "id": "v275_chron",
+      "title": "《资治通鉴》卷二百四十",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷240",
+      "note": "记元和十二年淮西流民、各路军情、蔡州交接与赈恤，并及江淮财赋和明州贡物。"
+    },
+    {
+      "id": "v275_su",
+      "title": "《旧唐书》卷一百三十三·李愬传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷133#子_愬",
+      "note": "李晟传附李愬传，记任唐州、蔡州用兵及后来的调任。"
+    },
+    {
+      "id": "v275_you",
+      "title": "《旧唐书》卷一百六十一·李祐、董重质传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷161",
+      "note": "分别记李祐获宥后受任和董重质战后处置，两人均出淮西，官历有别。"
+    },
+    {
+      "id": "v275_ma",
+      "title": "《旧唐书》卷一百五十七·马总传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷157",
+      "note": "记马总由朝官任宣慰副使及接领淮西。"
+    },
+    {
+      "id": "v275_kong",
+      "title": "《旧唐书》卷一百五十四·孔戣传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷154",
+      "note": "记孔戣奏罢明州海产贡物及出领岭南后的施政。"
+    },
+    {
+      "id": "v275_cheng",
+      "title": "《旧唐书》卷一百三十五·程异传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷135",
+      "note": "记程异的盐铁转运经历，以及淮西用兵期间督办江淮财赋。"
+    },
+    {
+      "id": "v275_pei",
+      "title": "《旧唐书》卷一百七十·裴度传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷170",
+      "note": "记裴度赴行营、任彰义节度和蔡州战后处置。"
+    },
+    {
+      "id": "v275_han",
+      "title": "《旧唐书》卷一百六十·韩愈传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷160#韓愈",
+      "note": "记韩愈以行军司马随裴度及受诏撰碑，另记重撰缘由。"
+    },
+    {
+      "id": "v275_stele",
+      "title": "韩愈《平淮西碑》",
+      "url": "https://zh.wikisource.org/wiki/平淮西碑",
+      "note": "敕撰碑文，叙唐廷决策、诸军参战和战后处置，再以铭辞总述。"
+    },
+    {
+      "id": "v275_cottage",
+      "title": "白居易《庐山草堂记》",
+      "url": "https://zh.wikisource.org/wiki/廬山草堂記",
+      "note": "记元和十一年秋初见其地、翌年春草堂建成及当年所作记文。"
     }
   ],
   "relations": [
@@ -146403,6 +146573,863 @@
         "v273_b"
       ],
       "objects": []
+    },
+    {
+      "id": "v275_su_tangzhou",
+      "year": "元和十二年正月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李愬接掌唐州军务，照料败后伤病士卒",
+      "body": "袁滋被调离后，李愬至唐州接手淮西一线。军中经历败仗，士卒惮战。编年记李愬亲查军中伤病并存恤。",
+      "impact": "从此前铁城失利和将领轮换接读，可以看到接任首先面对的是军心和人手。",
+      "people": [
+        "t_xianzong",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "调李愬接办",
+        "t_lisu": "到唐州接掌并照料伤病部众"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_cheng_enroute",
+      "year": "元和十二年正月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷遣程异到江淮督办财赋",
+      "body": "盐铁转运副使程异奉命到江淮查办供军财赋。河阴多年承担江淮财物中转，朝廷还须对照财源和行营支出。",
+      "impact": "赴江淮筹办在先，闰月回报所得数额在后。此条是任事经过。",
+      "people": [
+        "t_xianzong",
+        "t_chengyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣使督财赋",
+        "t_chengyi": "以盐铁转运副使赴江淮"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_cheng"
+      ],
+      "objects": [
+        "v275_obj_jianghuai",
+        "v274_obj_heyin"
+      ]
+    },
+    {
+      "id": "v275_uyghur_cost",
+      "year": "元和十二年二月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "中原仍在用兵，朝廷暂缓回鹘请婚",
+      "body": "回鹘数次请尚唐公主，有司估算所需费用。当时战事尚未结束，唐廷暂缓答应，遣李诚赴回鹘说明。",
+      "impact": "有司所列为预计花费，尚未实际拨出。军费与外交开支在此时均须筹措。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "派使说明暂缓"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v275_obj_jianghuai"
+      ]
+    },
+    {
+      "id": "v275_cai_hunger",
+      "year": "元和十二年二月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "淮西连年兵事，缺粮家庭陆续离开",
+      "body": "编年说淮西仓廪多供军士，居民缺粮，曾采菱芡、渔猎求食，食源渐竭，许多家庭转入官军一边。",
+      "impact": "这是编年叙述的战争影响。逃出者按户统计，人数和在原地仍有多少居民缺粮无法由此推算。",
+      "people": [
+        "t_xianzong",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时淮西居民转出",
+        "t_wuyuanji": "其辖地因多年用兵出现粮缺"
+      },
+      "sources": [
+        "v275_chron",
+        "v273_cai"
+      ],
+      "objects": [
+        "v275_obj_relief",
+        "v274_obj_petition"
+      ]
+    },
+    {
+      "id": "v275_mobile_county",
+      "year": "元和十二年二月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷置行县安置离开淮西的民户",
+      "body": "淮西有不少居民逃至官军所控地区。朝廷命设临时性的行县，选县令安抚管理，并置兵保护。",
+      "impact": "行县在蔡州尚未收取时已设。十月给复与抚恤属于战后措施。",
+      "people": [
+        "t_xianzong",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下诏设行县",
+        "t_wuyuanji": "原辖区部分百姓迁出"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_dingshiliang",
+      "year": "元和十二年二月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "丁士良获释后受李愬任用",
+      "body": "丁士良原为吴元济军将，遭官军擒获。李愬询问其经历后释之，并安排他在己方军中任事。",
+      "impact": "丁士良本曾从安州服役，后来转归吴氏。史书在淮西末期依次写到多名军人的阵营转变。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时行营起用归附将领",
+        "t_lisu": "释而用之",
+        "t_wuyuanji": "丁此前任军将"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v275_wencheng",
+      "year": "元和十二年春（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "吴秀琳以文城栅降，部分家口迁至唐州",
+      "body": "文城栅的吴秀琳率众归降。李愬入其城，将有关妇女移往唐州。编年又写有人因家有父母获给粟帛遣归。",
+      "impact": "将领投降以后还涉及留营者、家属和可以归乡者的安置。其规模据编年所记。",
+      "people": [
+        "t_xianzong",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时文城归附",
+        "t_lisu": "受降并安置随军和家口"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_yancheng_battle",
+      "year": "元和十二年三月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李光颜在郾城一带击败淮西军",
+      "body": "各路官军相继进至殷水、郾城附近。三月李光颜报击败淮西军，郾城守军另在稍后归降。",
+      "impact": "打败野战军与接管县城分属不同记载，可与数月前陵云栅各次报捷对照。",
+      "people": [
+        "t_xianzong",
+        "t_liguangyan",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时接收战报",
+        "t_liguangyan": "领军在郾城一带交战",
+        "t_wuyuanji": "其部与官军交锋"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v275_you_pardoned",
+      "year": "元和十二年春夏间（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "淮西牙将李祐被擒，李愬奏请赦用",
+      "body": "李祐被官军擒获后，有士卒因旧战伤亡而反对赦免他。李愬将他送往京师并上表求免，朝廷准许，送还李愬军中任用。",
+      "impact": "从生擒到皇帝免罪及回营任事，有几次处理。李祐日后参与入蔡。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_liyou_cai",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "特许免罪并遣还",
+        "t_lisu": "上表求免并起用",
+        "t_liyou_cai": "由淮西军转入唐军",
+        "t_wuyuanji": "李祐原为其军将"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su",
+        "v275_you"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v275_yancheng_surrender",
+      "year": "元和十二年四月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "郾城归降，守城者顾虑蔡州家属",
+      "body": "董昌龄、邓怀金在官军进迫时举郾城归降李光颜。邓预先向官军陈述，城中多人的父母妻子在蔡州，担忧他们受到追究。",
+      "impact": "传记保存守军谈判时对亲属安危的顾虑。此前李光颜军报与后来官军入据县城须分别读。",
+      "people": [
+        "t_xianzong",
+        "t_liguangyan",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时郾城归附",
+        "t_liguangyan": "接纳归降并入据县城",
+        "t_wuyuanji": "吴元济原遣人守郾城"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_north_stops",
+      "year": "元和十二年五月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "唐廷罢河北行营，停向成德继续进兵",
+      "body": "六镇各出部队进讨成德，史书写相距较远、难以协同，饷运和牲畜损耗也大。宪宗最终命河北行营撤销，各军还镇。",
+      "impact": "接续816年两线用兵。此时淮西战事仍在，关于成德的政治处置尚未终结。",
+      "people": [
+        "t_xianzong",
+        "t_wangchengzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命各军还镇",
+        "t_wangchengzong": "仍领成德"
+      },
+      "sources": [
+        "v275_chron",
+        "v273_b"
+      ],
+      "objects": [
+        "v275_obj_jianghuai",
+        "v274_obj_petition"
+      ]
+    },
+    {
+      "id": "v275_jianghuai_return",
+      "year": "元和十二年闰五月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "程异回报江淮所得供军钱",
+      "body": "程异自江淮返回，编年所记供军钱为一百八十五万缗。另有列传记他的盐铁、转运经历。",
+      "impact": "此为当时记载的筹办总额。钱财从江淮征收、转运及行营领用，过程并不相同。",
+      "people": [
+        "t_xianzong",
+        "t_chengyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "接收供军钱额回报",
+        "t_chengyi": "自江淮返报所得"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_cheng"
+      ],
+      "objects": [
+        "v275_obj_jianghuai",
+        "v274_obj_heyin",
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v275_yuanji_plea",
+      "year": "元和十二年六月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吴元济一度请自行归朝，最终未能出镇",
+      "body": "吴元济上表谢罪，希望入朝处置。皇帝遣使允他不死。编年记他受左右和董重质牵制，终于未能离开。",
+      "impact": "六月的许免有关当时自行归朝之请，十月城破被擒与十一月送京处置则是后续阶段。",
+      "people": [
+        "t_xianzong",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣使答允不死",
+        "t_wuyuanji": "上表但未出镇"
+      },
+      "sources": [
+        "v275_chron",
+        "v273_cai"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_flood",
+      "year": "元和十二年七月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷所辖地区发生大水，编年记有水深处",
+      "body": "《资治通鉴》在当年七月记大水，称有平地水深二丈处。原条没有列出所有受灾州县。",
+      "impact": "数字是史书对局部水深的叙述。用来读当年的水情时，仍须与各地另见的灾记录对照。",
+      "people": [
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时有大水"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v275_kong_to_lingnan",
+      "year": "元和十二年七月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "孔戣曾奏罢明州海产贡，后获任岭南节度",
+      "body": "明州曾逐年贡蚶、蛤、淡菜。孔戣指出水陆递夫承担劳费，上疏请罢。817年岭南缺任，宪宗因记得他的进言而命其出镇。",
+      "impact": "七月是出任岭南的时点。停贡为编年在此追叙的前事。",
+      "people": [
+        "t_xianzong",
+        "t_kongkui"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "念及奏罢贡物，命其领岭南",
+        "t_kongkui": "曾请停贡，此时出领岭南"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_kong"
+      ],
+      "objects": [
+        "v275_obj_mingzhou"
+      ]
+    },
+    {
+      "id": "v275_pei_selected",
+      "year": "元和十二年七月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴度请赴淮西，马总与韩愈分任行营职",
+      "body": "多路围攻未决，裴度请亲去行营，获任宣慰处置使。马总为副，韩愈为彰义行军司马。韩弘仍有都统名号。",
+      "impact": "裴度的任命、随行职务和此前都统安排各有职分。正式出京在八月。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_mazong",
+        "t_hanyu",
+        "t_hanhong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "任裴度等赴淮西",
+        "t_peidu": "自请督战并荐副使与司马",
+        "t_mazong": "获任宣慰副使",
+        "t_hanyu": "获任行军司马",
+        "t_hanhong": "仍领都统名号"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei",
+        "v275_ma",
+        "v275_han"
+      ],
+      "objects": [
+        "v275_obj_stele"
+      ]
+    },
+    {
+      "id": "v275_pei_arrives",
+      "year": "元和十二年八月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "裴度抵郾城，请撤各路临阵监军",
+      "body": "裴度至郾城后，奏请撤去在各路临阵监督进退的中使。编年记此后主将能自行处理更多军务。",
+      "impact": "裴度此前在长安主持朝议，这时到前线；韩弘的都统身份与行营的实际指挥仍须分开。",
+      "people": [
+        "t_xianzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时收到裴度奏请",
+        "t_peidu": "到郾城并奏撤临阵中使"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei"
+      ],
+      "objects": [
+        "v275_obj_stele",
+        "v274_obj_petition"
+      ]
+    },
+    {
+      "id": "v275_jiadian",
+      "year": "元和十二年八月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李光颜、乌重胤在贾店作战失利",
+      "body": "入秋以后，李光颜和乌重胤仍在淮西外围并力，编年记二将在贾店失利。",
+      "impact": "郾城曾有降事，外围仍有胜负变化。蔡州在十月才由另一方向进入。",
+      "people": [
+        "t_xianzong",
+        "t_liguangyan",
+        "t_wuchongyin",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时诸军仍围淮西",
+        "t_liguangyan": "在贾店参战",
+        "t_wuchongyin": "在贾店参战",
+        "t_wuyuanji": "所领军迎战"
+      },
+      "sources": [
+        "v275_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v275_cai_take",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李愬入蔡州，吴元济随后被擒",
+      "body": "李愬所部于大雪中抵蔡州，李祐等参与入城。吴元济起初仍在城内，唐军继续攻其军府，吴随后请降，被送往京师。",
+      "impact": "入城与最终接收州府不是同一个时点。申、光州和诸镇的归附也在随后发生。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_liyou_cai",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时官军取蔡州",
+        "t_lisu": "率军入蔡",
+        "t_liyou_cai": "奉李愬命参与入城",
+        "t_wuyuanji": "守军府失利后被擒"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su",
+        "v275_you",
+        "v273_cai"
+      ],
+      "objects": [
+        "v275_obj_stele",
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_subprefectures",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "申、光二州及诸镇在蔡州易手后归附",
+      "body": "蔡州失守、吴元济被送京后，申、光二州及多处军镇接连归附。李愬暂留蔡州等待裴度。",
+      "impact": "彰义军原辖多州。蔡州易手后的诸州归附说明辖地接收还须分处办理。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时多州归朝",
+        "t_lisu": "在蔡州等待裴度",
+        "t_wuyuanji": "原辖州镇随后归附"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_relief",
+        "v275_obj_stele"
+      ]
+    },
+    {
+      "id": "v275_retained_staff",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "蔡州旧吏、军府杂役获准暂时续任",
+      "body": "《通鉴》记吴元济被擒后，李愬安排原军府官吏及部分帐下、厨厩人员继续当值。裴度到后又用蔡州士卒充任近卫。",
+      "impact": "接管军府包括文书、仓储与日常当值。原有人员续任是战后安置之一，不能概括后续全部处分。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时蔡州接收旧役",
+        "t_lisu": "令原有属员继续任事",
+        "t_peidu": "入蔡后使用本地军士"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_su",
+        "v275_pei"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_ma_first",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴度派马总先入蔡州慰抚",
+      "body": "吴元济被擒后，裴度先遣马总入蔡州安抚，再以彰义节度使身份入城。李愬此时仍在蔡州。",
+      "impact": "马总先是主持慰抚的副使。其后留领军务，再奉正式节度任命。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_mazong",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时蔡州改行朝命",
+        "t_peidu": "命马总先入",
+        "t_mazong": "先入蔡州慰抚",
+        "t_lisu": "已在蔡州接收军务"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_ma",
+        "v275_pei"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_civil_life",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "裴度更改蔡州夜间灯火与往来禁限",
+      "body": "史书记吴氏掌蔡时严限夜间灯火和聚谈往来。裴度入州后解除旧限，仍禁止盗窃、暴力等事。",
+      "impact": "居民何时可出门、能否相互往来，是战后管理可以具体看见的变化。史家对新旧的评价与当地生活细节可一并查读。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_mazong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时蔡州变更管束",
+        "t_peidu": "入蔡后放宽旧日禁限",
+        "t_mazong": "参与蔡州慰抚"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei",
+        "v275_ma"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_civil_relief",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "淮西百姓给复二年，邻近四州另免次年夏税",
+      "body": "朝廷给淮西州县居民两年给复，另免邻近战事四州来年夏税。同诏要求条列平蔡及来降将士功状。",
+      "impact": "给复与免夏税的对象和期限分别记载。驻军接管、地方恢复与核定战功同时办理。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_hanhong",
+        "t_mazong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "下诏规定两项减免",
+        "t_peidu": "与韩弘受命条列军功",
+        "t_hanhong": "参与条列军功",
+        "t_mazong": "其后接管淮西"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei",
+        "v275_ma"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_soldier_pensions",
+      "year": "元和十二年十月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷令收葬阵亡者，给其家衣粮五年",
+      "body": "平蔡后诏令官军战亡者予以收葬，给其家衣粮五年；因战而伤残者，已有的衣粮不停止。",
+      "impact": "诏令分别处理阵亡者家庭和受伤仍在的军士。这里的五年是一项衣粮给付期限。",
+      "people": [
+        "t_xianzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "颁布收葬与衣粮诏令",
+        "t_peidu": "在淮西督军后受命核功"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_yuanji_trial",
+      "year": "元和十二年十一月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吴元济被送至京师并处死",
+      "body": "吴元济从蔡州被押送到长安。编年记宪宗在兴安门受俘，随后依令处死。",
+      "impact": "须分开六月请自归、十月被擒与十一月处置。对原属人员还另有留任、论功、减刑等决定。",
+      "people": [
+        "t_xianzong",
+        "t_wuyuanji",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "受俘并处置",
+        "t_wuyuanji": "被押至京师后处死",
+        "t_lisu": "其部在蔡州擒获吴元济"
+      },
+      "sources": [
+        "v275_chron",
+        "v273_cai",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_stele",
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_you_office",
+      "year": "元和十二年十一月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李祐以平蔡军功授神武将军",
+      "body": "李祐在蔡州用兵后，朝廷授其神武将军、知军事。此前他已由李愬上奏获宥并归唐军。",
+      "impact": "获宥与授功官相隔数月，后者与其参与入蔡有关。",
+      "people": [
+        "t_xianzong",
+        "t_liyou_cai",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "授李祐神武将军",
+        "t_liyou_cai": "获军功任命",
+        "t_lisu": "曾奏免李祐并委任"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_you",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_stele"
+      ]
+    },
+    {
+      "id": "v275_pei_sentences",
+      "year": "元和十二年十一月（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴度重到蔡州，对吴元济旧将量罪施刑",
+      "body": "裴度原已离蔡州，遇到奉诏处置旧将的梁守谦，随后一同回蔡州。裴度按情节分别处置，并上疏说明。",
+      "impact": "攻下城后部分人员曾暂时照旧任事，之后另有审量责任。不同人员的经历不可一概而论。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_mazong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "遣人至蔡州处置旧将",
+        "t_peidu": "重返蔡州并上疏",
+        "t_mazong": "此时留在蔡州主持镇务"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_pei",
+        "v275_ma"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_ma_appointed",
+      "year": "元和十二年十二月（817—818）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴度还朝任事，马总正式领淮西",
+      "body": "朝廷加裴度爵并令还朝知政事，又任马总为淮西节度使。此前马总曾作为副使先入慰抚，随后留镇。",
+      "impact": "马总的赴任包括入蔡、留镇与正式授节三个阶段。作为参照，战时已有设行县的地方安置安排。",
+      "people": [
+        "t_xianzong",
+        "t_peidu",
+        "t_mazong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "授马总节度，召裴度回朝",
+        "t_peidu": "归朝知政事",
+        "t_mazong": "由留镇转授节度"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_ma",
+        "v275_pei"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_dong_exiled",
+      "year": "元和十二年十二月（817—818）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "淮西降将董重质获免死，贬春州",
+      "body": "董重质原为淮西军将。唐廷原拟重处，李愬奏先前已许其不死。朝廷终贬董为春州司户。",
+      "impact": "不杀的承诺与之后的贬职可以同时发生。此案与吴元济本人刑罚和蔡州原吏续任各有差别。",
+      "people": [
+        "t_xianzong",
+        "t_lisu",
+        "t_wuyuanji"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "决定贬董重质",
+        "t_lisu": "奏说先许其不死",
+        "t_wuyuanji": "董此前为其军将"
+      },
+      "sources": [
+        "v275_chron",
+        "v275_you",
+        "v275_su"
+      ],
+      "objects": [
+        "v275_obj_relief"
+      ]
+    },
+    {
+      "id": "v275_stele_commission",
+      "year": "蔡州平定后（817年起）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "韩愈奉命撰《平淮西碑》，后有重撰",
+      "body": "蔡州平定后，朝廷令曾随裴度赴行营的韩愈撰碑。按本传记，碑文功次受到异议，朝廷后来命段文昌重撰。",
+      "impact": "碑文出自战后官方纪功，并有不同撰本。817年是平蔡与韩愈受命的起点，重撰另在其后。",
+      "people": [
+        "t_xianzong",
+        "t_hanyu",
+        "t_peidu",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "命撰纪功文",
+        "t_hanyu": "奉诏撰碑",
+        "t_peidu": "碑文所叙督军者",
+        "t_lisu": "碑文所叙入蔡者"
+      },
+      "sources": [
+        "v275_stele",
+        "v275_han",
+        "v275_chron"
+      ],
+      "objects": [
+        "v275_obj_stele"
+      ]
+    },
+    {
+      "id": "v275_bai_cottage",
+      "year": "元和十二年春（817）",
+      "sortYear": 817,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "白居易庐山草堂建成",
+      "body": "白居易在江州任司马时，于香炉峰和遗爱寺之间择地经营草堂。依自作《草堂记》，前一年秋初见其地，次年春草堂成。",
+      "impact": "记文写建筑朝向、山水与居住体验。它为白居易的江州生活留下另一份自述，可同《琵琶行》读。",
+      "people": [
+        "t_xianzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "在位时江州司马白居易营草堂",
+        "t_baijuyi": "自择草堂处并作记"
+      },
+      "sources": [
+        "v275_cottage",
+        "v274_pipa"
+      ],
+      "objects": [
+        "v275_obj_cottage",
+        "v274_obj_pipa"
+      ]
     }
   ],
   "objects": [
@@ -155704,6 +156731,111 @@
         "v273_b",
         "v274_wu",
         "v274_ly"
+      ]
+    },
+    {
+      "id": "v275_obj_relief",
+      "title": "蔡州战后的给复与衣粮",
+      "subtitle": "当地住户、近边州县、阵亡者家属各得到什么安排",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_mazong",
+        "t_peidu",
+        "t_xianzong",
+        "t_lisu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先辨清给谁\n\n817年朝廷下诏，淮西州县百姓给复二年，邻近战事的四州另免来年夏税。前一项给予淮西居民一定期限的赋役减免，后一项以邻近四州的下一期夏税为对象。阅读时可分别留意适用地区、项目和期限。\n\n军属和伤残士卒分别怎样办\n\n诏令又要求收葬作战阵亡者，给其家衣粮五年；因战伤残者的衣粮则不停止。淮西居民、阵亡者家属与仍在册的伤残者，分别有不同的处理。相关条文给出了赈恤的对象，还须细查各地如何拨付。\n\n诏令之外还有什么\n\n战事期间已有逃出淮西的家庭被安置于行县。攻下蔡州以后，部分原任吏员和士卒获准继续任事，马总先入慰抚，稍后接领军镇。把暂置县、旧吏续任和赈恤分开读，能看到恢复生活所需的几项具体工作。",
+      "note": "据《资治通鉴》元和十二年二月和十月条。诏定减免、抚恤范围可核，各户领取情形仍须地方材料。",
+      "sources": [
+        "v275_chron",
+        "v275_ma",
+        "v275_pei"
+      ]
+    },
+    {
+      "id": "v275_obj_jianghuai",
+      "title": "程异督江淮财赋与供军钱",
+      "subtitle": "江淮筹饷、行营支出与民间转输负担怎样区分",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_chengyi",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "何人在何处筹钱\n\n817年，朝廷遣盐铁转运副使程异督财赋于江淮。《通鉴》在闰月记他回来，称所得供军钱一百八十五万缗。钱额属于这次汇报，可以回看815年河阴仓储受损时，朝廷为何重视江淮物资。\n\n筹得的钱要办哪些事\n\n供军要购粮草、供养士卒，也会用到远程转运。编年说河北行营路远，运畜损耗较多，淮西战区附近也有居民耕作受影响的记述。筹款额和送达前线实际领用的物资，属于两个环节。\n\n传记怎样看程异\n\n程异本传将江淮财赋同其个人才能联系起来。可把传记评价和编年的任命、回报并读；原条没有逐州逐户的加征账册，难凭总额判明某一地居民多负担多少。",
+      "note": "据《资治通鉴》及《旧唐书》程异传。缗是当时计钱单位。",
+      "sources": [
+        "v275_chron",
+        "v275_cheng"
+      ]
+    },
+    {
+      "id": "v275_obj_mingzhou",
+      "title": "明州海产岁贡与递运",
+      "subtitle": "几样地方海产如何变成水陆递夫的差役",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_kongkui",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "贡单写的是哪几样\n\n编年提到明州每年贡蚶、蛤、淡菜。朝廷看到的是所贡物品，地方还要准备货物，并有人将它分段运往接收地点。孔戣进言，将注意力放在路上的水递、陆递和人力消耗。\n\n为什么按年送会累积负担\n\n水路、陆路需要不同人员接续，潮候、路程和运输方式都可能影响交付。史书写的是递夫劳费，本案没有留下逐段人名与成本账册。可把这事同江淮财赋并读，区分供给宫廷的贡品与供军款项。\n\n停贡与选任发生在何时\n\n孔戣先就贡物上疏。817年岭南节帅缺任，宪宗提到这道进言，任他出领岭南。《通鉴》把前事作为选官缘由，行文未单列停贡的确切年月。",
+      "note": "《通鉴》明记明州。《旧唐书》在任命对答中用“南海进蚶菜”的表述。此处的贡地依编年。",
+      "sources": [
+        "v275_chron",
+        "v275_kong"
+      ]
+    },
+    {
+      "id": "v275_obj_stele",
+      "title": "韩愈《平淮西碑》与段文昌重撰",
+      "subtitle": "平定淮西后，碑文怎样分述君臣与诸军功劳",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_hanyu",
+        "t_peidu",
+        "t_lisu",
+        "t_xianzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "谁奉诏写碑\n\n韩愈曾作为裴度的行军司马赴淮西。战后奉命撰《平淮西碑》，叙宪宗决定继续用兵、裴度督军、李愬入蔡州及诸军相继任事。碑文再用铭辞归纳战功，其中有史事，也有颂赞。\n\n为什么另写一篇\n\n据《旧唐书》韩愈传，原碑较多叙裴度，李愬一方认为未充分反映其首先入蔡的行动，抱怨传至宫中。朝廷命去原文，令段文昌重撰勒石。这是传记所记的碑文争议，不宜把其中一方的评语直接当作功次档案。\n\n怎样把碑文和编年并读\n\n先看不同人在哪些环节受诏、出兵或接管，再回头看碑文把哪些活动放在开头和结尾。韩愈文字仍能从传本读到。阅读流传的文章，与考辨当时立碑、改刻的物证，是不同的工作。",
+      "note": "据韩愈《平淮西碑》及《旧唐书》韩愈传。本文导读指向传世文本。",
+      "sources": [
+        "v275_stele",
+        "v275_han",
+        "v275_chron"
+      ]
+    },
+    {
+      "id": "v275_obj_cottage",
+      "title": "白居易《庐山草堂记》",
+      "subtitle": "在江州任职时，白居易怎样选择和使用一处草堂",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_baijuyi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从初见山中到次年春入住\n\n白居易写元和十一年秋见庐山香炉峰与遗爱寺之间的地方，愿在此建草堂。文章接着记次年春建成，并在当年写记，时序可同前一年江上送别对照。\n\n记文为什么细写窗、水和山路\n\n他从居住者的位置记朝向、开窗、飞泉、花木和由眼耳所感的景物，也列起居、读书所用的陈设。草堂可以读作一处经过选择的生活空间。写什么、不写什么，则由文章体裁和作者趣味决定。\n\n如何理解贬居中的选择\n\n作者由江州向山中往来，既保留官职，也另外经营结交友人、读书和休息的空间。草堂记写舒适与留恋，琵琶行写相逢和迁谪感。两篇各自留下一个场景，可并读，但不必据任一文本推定他在江州的全部生活。",
+      "note": "据白居易《庐山草堂记》，以作者所记年代与地点为线索。传世记文与现地遗迹各须单独考察。",
+      "sources": [
+        "v275_cottage",
+        "v274_pipa"
       ]
     }
   ],
@@ -183600,7 +184732,9 @@
         "v273_wei",
         "v273_cai",
         "v274_han",
-        "v274_wu"
+        "v274_wu",
+        "v275_chron",
+        "v275_pei"
       ],
       "sections": [
         {
@@ -183871,6 +185005,29 @@
             "v273_b",
             "v274_han",
             "v274_wu"
+          ]
+        },
+        {
+          "id": "t_xianzong_v275_1",
+          "title": "停成德一路后，淮西怎样收尾",
+          "text": "817年朝廷先撤河北行营，令诸军还镇。吴元济后来一度请归，未能出蔡。裴度赴行营后，李愬最终率军入城，各州镇随后归附。诏书又分别处置接收旧吏、减税与军属给付。与去年同时两线出兵并读，可见收尾也包括决定哪一处先止。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuyuanji",
+            "t_peidu",
+            "t_lisu",
+            "t_mazong"
+          ],
+          "events": [
+            "v275_north_stops",
+            "v275_yuanji_plea",
+            "v275_cai_take",
+            "v275_civil_relief"
+          ],
+          "sources": [
+            "v275_chron",
+            "v273_cai",
+            "v275_pei"
           ]
         }
       ]
@@ -186078,13 +187235,39 @@
             "v274_ln",
             "v274_wu"
           ]
+        },
+        {
+          "id": "t_peidu_v275_1",
+          "title": "入蔡以后转入地方交接",
+          "text": "裴度赴郾城时主要协调各路，李愬入蔡后，他先派马总慰抚，再依节度职入州。编年记调整出入的旧限、用当地军士近卫，另有关于旧将量罪的争执与奏报。裴度还朝以前让马总留镇，把临时行营的任务交回到常设军镇。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_mazong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_pei_arrives",
+            "v275_ma_first",
+            "v275_civil_life",
+            "v275_pei_sentences",
+            "v275_ma_appointed"
+          ],
+          "sources": [
+            "v275_chron",
+            "v275_pei",
+            "v275_ma"
+          ]
         }
       ],
       "sources": [
         "v43t_jts170",
         "v273_b",
         "v274_ln",
-        "v274_wu"
+        "v274_wu",
+        "v275_chron",
+        "v275_pei",
+        "v275_ma"
       ]
     },
     {
@@ -186201,6 +187384,27 @@
             "v274_han",
             "v273_b"
           ]
+        },
+        {
+          "id": "t_hanyu_v275_1",
+          "title": "从议军费到亲随行营和奉诏撰碑",
+          "text": "韩愈早先奏议淮西行营供给，817年以彰义行军司马随裴度赴淮西。战后奉命撰碑，通过散叙与铭辞写君臣、统帅和诸军怎样任事。传记随后记碑文被要求重写。用奏议、官历和碑文对照，能看到他在朝、在军与在文书中的位置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_lisu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v274_campaign_petition",
+            "v275_pei_selected",
+            "v275_stele_commission"
+          ],
+          "sources": [
+            "v275_chron",
+            "v275_han",
+            "v275_stele"
+          ]
         }
       ],
       "sources": [
@@ -186214,7 +187418,10 @@
         "v272_t238",
         "v273_law",
         "v274_han",
-        "v273_b"
+        "v273_b",
+        "v275_chron",
+        "v275_han",
+        "v275_stele"
       ]
     },
     {
@@ -262121,6 +263328,24 @@
             "v274_bai",
             "v273_b"
           ]
+        },
+        {
+          "id": "t_baijuyi_v275_1",
+          "title": "江上送别与庐山起居",
+          "text": "《琵琶行》序写元和十一年秋江州送客，同一时期白居易也初见庐山草堂所在。次年春新堂建成，他在记文中清楚记录入居和会友的日子。两篇文本分别把水上转徙与山间停留写给后来读者，可以看到同一位作者在江州的两种生活场景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_hanyu"
+          ],
+          "events": [
+            "v274_pipa",
+            "v275_bai_cottage"
+          ],
+          "sources": [
+            "v275_cottage",
+            "v274_pipa"
+          ]
         }
       ],
       "sources": [
@@ -262134,7 +263359,8 @@
         "v272_t238",
         "v274_pipa",
         "v274_bai",
-        "v273_b"
+        "v273_b",
+        "v275_cottage"
       ]
     },
     {
@@ -340296,13 +341522,59 @@
             "v273_cai",
             "v273_b"
           ]
+        },
+        {
+          "id": "t_wuyuanji_v275_1",
+          "title": "从六月请归到十月被擒",
+          "text": "淮西各处逐渐有人降唐，吴元济六月上表请自行归朝，宪宗答应不杀。编年记他受左右与董重质牵制，始终未能离蔡。十月军府受攻后，他被擒并押送京师，十一月处死。事件按先后保留了条件不同的许诺和最终处置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lisu",
+            "t_liyou_cai"
+          ],
+          "events": [
+            "v275_yuanji_plea",
+            "v275_cai_take",
+            "v275_yuanji_trial"
+          ],
+          "sources": [
+            "v275_chron",
+            "v273_cai",
+            "v275_su"
+          ]
+        },
+        {
+          "id": "t_wuyuanji_v275_2",
+          "title": "军府终结以后，各州县怎样接办",
+          "text": "吴元济被擒后，申、光与诸镇相继归附。军府部分旧人暂仍执事，唐廷从朝中另定减税和军属照顾。朝廷稍后还对部分旧将重新量罪。不同人员继续任事与被贬的结果并存，可以从原来的军镇怎样变为新管理来读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_peidu",
+            "t_mazong"
+          ],
+          "events": [
+            "v275_subprefectures",
+            "v275_retained_staff",
+            "v275_civil_relief",
+            "v275_dong_exiled"
+          ],
+          "sources": [
+            "v275_chron",
+            "v273_cai",
+            "v275_ma"
+          ]
         }
       ],
       "sources": [
         "v273_cai",
         "v272_t238",
         "v273_b",
-        "v273_geo"
+        "v273_geo",
+        "v275_chron",
+        "v275_su",
+        "v275_ma"
       ]
     },
     {
@@ -340812,6 +342084,655 @@
         "v274_ly",
         "v273_b",
         "v274_wu"
+      ]
+    },
+    {
+      "person": "t_lisu",
+      "title": "李愬如何从接掌败军走到收取蔡州",
+      "dek": "李晟之子。袁滋去职后接办唐州一线军务，安抚败后士卒，起用归附人员。817年率军入蔡，吴元济随后被擒。",
+      "sections": [
+        {
+          "id": "t_lisu_v275_1",
+          "title": "父辈履历和本人到唐州的经过",
+          "text": "李愬是李晟之子，早年以家世入仕，父亲的经历常出现在同卷传记。到元和十二年，朝廷在高霞寓、袁滋之后重新指派唐州军务，李愬受命赴镇。军中此前连受挫折，他开始先询问士卒伤病和供用。读这段应区分李晟时代的京城战事与李愬接手的淮西一线。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisheng",
+            "t_xianzong",
+            "t_wuyuanji"
+          ],
+          "events": [
+            "v274_tiecheng",
+            "v274_yuanzi",
+            "v275_su_tangzhou"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_lisu_v275_2",
+          "title": "为什么开始先照料士卒",
+          "text": "李愬所接军队此前遭败，编年说士卒惮于再战。到镇后他亲自巡看伤病者，先给存恤。这个场景能补足后来只讲雪夜入蔡时看不见的一段经历。要了解前线力量如何延续，还可以结合程异督军费和后来战亡、伤残者衣粮的诏令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_chengyi"
+          ],
+          "events": [
+            "v275_su_tangzhou",
+            "v275_cheng_enroute",
+            "v275_soldier_pensions"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_chron",
+            "v275_cheng"
+          ]
+        },
+        {
+          "id": "t_lisu_v275_3",
+          "title": "如何起用从对方归来的人",
+          "text": "李愬先后接收丁士良、吴秀琳等人，也奉诏起用李祐。李祐曾在原军中对官军造成伤亡，原有士卒忧他再变或要求惩处。李愬将他送往朝廷并密表请宥，由皇帝下诏遣回。这一步既涉及李愬的判断，也经过朝廷和军中的争论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyou_cai",
+            "t_wuyuanji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_dingshiliang",
+            "v275_wencheng",
+            "v275_you_pardoned"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_you",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_lisu_v275_4",
+          "title": "十月入蔡后为何还未结束",
+          "text": "大雪中官军进入蔡州，李祐等人参与。吴元济仍在军府处拒守，后来才降。编年把入城、擒吴元济和申光等州归附逐步记下。若只用一个破城日期概括，便会漏掉城内军务与多个辖地的接收。后续还有把主犯送京与暂令部分旧吏续任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyou_cai",
+            "t_wuyuanji",
+            "t_peidu"
+          ],
+          "events": [
+            "v275_cai_take",
+            "v275_subprefectures",
+            "v275_retained_staff"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_chron",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_lisu_v275_5",
+          "title": "把蔡州交给谁接着管理",
+          "text": "李愬入蔡后暂用旧人任事，等待裴度到州。裴度先派马总慰抚，才以彰义节度身份入城。马总之后留镇接管。李愬也曾为董重质说明此前的免死承诺。由破城到移交，再到分别量罪，几项任务有不同经办人，也各有时间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_mazong",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_ma_first",
+            "v275_retained_staff",
+            "v275_dong_exiled"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_chron",
+            "v275_ma",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_lisu_v275_6",
+          "title": "为什么碑文还要重新撰写",
+          "text": "朝廷让曾随裴度赴军的韩愈撰文记功。传记称李愬一方对碑中怎样分述裴度统筹和李愬入蔡有异议，其后段文昌另作。李愬的行动能从传记和编年互证；碑文如何为君臣叙功，则需要读原文及改撰的经过。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_cai_take",
+            "v275_stele_commission"
+          ],
+          "sources": [
+            "v275_su",
+            "v275_han",
+            "v275_stele",
+            "v275_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_su",
+        "v275_chron",
+        "v275_cheng",
+        "v275_you",
+        "v273_cai",
+        "v275_ma",
+        "v275_pei",
+        "v275_han",
+        "v275_stele"
+      ]
+    },
+    {
+      "person": "t_liyou_cai",
+      "title": "李祐如何从蔡州将领成为李愬部将",
+      "dek": "先在吴元济军中任将。被李愬部擒获后，李愬为他向朝廷求免，获准后任用他。蔡州平定后朝廷授他神武将军。",
+      "sections": [
+        {
+          "id": "t_liyou_cai_v275_1",
+          "title": "先在蔡州军中担任什么",
+          "text": "李祐原为蔡州牙将，在吴元济一方任行营军职。朝廷从数路围攻淮西时，史书说他多次与官军交锋，熟悉军镇周边。唐代也有齐王李祐，与这位元和年间任军职的人同名。阅读时可用所处年代、归属军镇和后来获授的官职辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuyuanji",
+            "t_lisu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_you_pardoned",
+            "v275_cai_take"
+          ],
+          "sources": [
+            "v275_you",
+            "v275_chron",
+            "v273_cai"
+          ]
+        },
+        {
+          "id": "t_liyou_cai_v275_2",
+          "title": "被俘后为何没有即刻留营",
+          "text": "李祐被李愬部所擒，营中不少人因过去交战伤亡反对赦免他。李愬看重他的能力，却也不能单凭一面说法使部众接受。李祐于是被送京，由李愬向朝廷奏请。将领个人判断、军中旧怨和中央的赦免，是这个转变的三个条件。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuyuanji",
+            "t_lisu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_you_pardoned"
+          ],
+          "sources": [
+            "v275_you",
+            "v275_su",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_liyou_cai_v275_3",
+          "title": "朝廷的免罪改变了什么",
+          "text": "宪宗准许宽宥并将李祐还给李愬。李愬另命他在部下领兵。此时李祐虽已获赦，原来军中的互疑仍可能延续。编年记录的争论让人看到，改换阵营和正式取得可以履行的军职需要分别办理，也让后来的功官有了可查的前期背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_you_pardoned",
+            "v275_you_office"
+          ],
+          "sources": [
+            "v275_you",
+            "v275_chron",
+            "v275_su"
+          ]
+        },
+        {
+          "id": "t_liyou_cai_v275_4",
+          "title": "参与入蔡和攻下军府是两个环节",
+          "text": "十月李祐随李愬所部进入蔡州。吴元济仍在军府拒守，随后才被擒。李祐是首先入城的军将之一，李愬负其部整体军务，蔡州接收另有裴度与马总。人物彼此相关，所负责的事却不尽相同，宜把几条记录放在一处按先后查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_wuyuanji",
+            "t_mazong"
+          ],
+          "events": [
+            "v275_cai_take",
+            "v275_retained_staff",
+            "v275_ma_first"
+          ],
+          "sources": [
+            "v275_chron",
+            "v275_you",
+            "v275_su"
+          ]
+        },
+        {
+          "id": "t_liyou_cai_v275_5",
+          "title": "神武将军的任命意味着什么",
+          "text": "蔡州平定后，李祐获授神武将军、知军事。较早的赦免处理他从对方军中转入的问题，这次授官则认定平蔡过程中的任事。后来的履历还可见别镇任职。攻击进展、战后叙功、将领的日常职务各有记载，不需要合在一个头衔之下理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_you_pardoned",
+            "v275_you_office"
+          ],
+          "sources": [
+            "v275_you",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_liyou_cai_v275_6",
+          "title": "同出淮西者为何处置各异",
+          "text": "董重质同样出自淮西，但史书所记是战末离洄曲归唐。后来朝廷要处置他时，李愬提出先许不死，其结果为贬春州。李祐在围攻期间就已获朝廷特宥，入蔡又获军功。将两人的时间与诏令分开，可以看出归降只是各类任用和处置的起点。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_wuyuanji",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_you_office",
+            "v275_pei_sentences",
+            "v275_dong_exiled"
+          ],
+          "sources": [
+            "v275_you",
+            "v275_chron",
+            "v275_su"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_you",
+        "v275_chron",
+        "v273_cai",
+        "v275_su"
+      ]
+    },
+    {
+      "person": "t_mazong",
+      "title": "马总怎样从宣慰副使接手战后的蔡州",
+      "dek": "以刑部侍郎出任淮西宣慰副使。吴元济被擒后，受裴度命先入蔡州慰抚。裴度还朝前留他主持军务，后获正式节度任命。",
+      "sections": [
+        {
+          "id": "t_mazong_v275_1",
+          "title": "从州县官到刑部侍郎",
+          "text": "马总早年在滑台幕府和州县任事，曾因姚南仲与监军不合而遭贬。元和年间先后出任虔州及岭南、桂管官职，后入朝为刑部侍郎。817年裴度请他作宣慰副使。地方经历和出军前的官职，可以从本传追溯到明确的任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_pei_selected",
+            "v275_ma_first"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_mazong_v275_2",
+          "title": "宣慰副使在行营负责什么",
+          "text": "元和十二年七月，裴度请去淮西督军，举荐马总为副使、韩愈为行军司马。三人同在行营，任命各有职责。此时唐廷尚未接收蔡州，马总的任务也未等同节度使。读其后履历，才能看到临时军务怎样转为对地方的长期管领。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_hanyu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_pei_selected",
+            "v275_pei_arrives"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_mazong_v275_3",
+          "title": "为什么要先派人进蔡安抚",
+          "text": "李愬入蔡后暂留等候，裴度命马总先去慰抚，再以彰义节度身份到州。上一批官吏和军府人员有人继续任事，当地居民也在等待新规。马总的到来接在军事行动之后，他要面对的是军府、州县如何继续办理事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_retained_staff",
+            "v275_ma_first",
+            "v275_civil_life"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_mazong_v275_4",
+          "title": "留镇和正式授节相隔多久",
+          "text": "裴度离开蔡州时先留马总主持军镇。十二月朝廷召裴度还朝，另授马总淮西节度使。马总从奉遣入蔡、暂领军务直到接到正式任命，各有一条记录。把三个环节串接起来，便能知道战后新的负责官署在何时确定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_ma_first",
+            "v275_pei_sentences",
+            "v275_ma_appointed"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_mazong_v275_5",
+          "title": "对旧吏、旧将如何分别处理",
+          "text": "史书先记李愬允许原军府人员续任，裴度以蔡卒充近卫。稍后朝廷另派梁守谦处置旧将，裴度回蔡按情节论刑，董重质的贬职也有单独经过。马总留州期间，既要让地方机构运作，又处在原人员经朝廷处分的阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisu",
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_retained_staff",
+            "v275_pei_sentences",
+            "v275_dong_exiled"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron",
+            "v275_pei"
+          ]
+        },
+        {
+          "id": "t_mazong_v275_6",
+          "title": "战后日常可以从哪几条诏书读起",
+          "text": "朝廷宣布淮西百姓给复二年，邻近四州另免来年夏税；还令给阵亡者家庭衣粮、持续供给伤残士卒。马总任镇是在这些措施之后，可从此观察接管如何延到地方日常。诏文能明确受惠项目，实际发给过程和州县落实细节仍有待别的账册补足。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_civil_relief",
+            "v275_soldier_pensions",
+            "v275_ma_appointed"
+          ],
+          "sources": [
+            "v275_ma",
+            "v275_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_ma",
+        "v275_chron",
+        "v275_pei"
+      ]
+    },
+    {
+      "person": "t_kongkui",
+      "title": "孔戣为什么会为明州几样海产上疏",
+      "dek": "曾任国子祭酒、华州刺史。见明州蚶、蛤等贡物递运劳费，上疏请求停贡。817年朝廷择岭南节帅，宪宗提起此事，命孔戣出任。",
+      "sections": [
+        {
+          "id": "t_kongkui_v275_1",
+          "title": "从地方幕府走到朝中言职",
+          "text": "孔戣登进士第，先在郑滑节度幕府任事，后入朝作御史，元和初领谏议职。本传说他曾处理官员上疏，也对未经法司机构核查的案件进言。其经历有地方文书，也有朝会奏对。后来的奏请能留意到运输者的劳费，与他先后办理的政务可以一并理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v275_kong_to_lingnan"
+          ],
+          "sources": [
+            "v275_kong",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_kongkui_v275_2",
+          "title": "贡品为何牵动不在贡单上的人",
+          "text": "《资治通鉴》记明州岁贡蚶、蛤、淡菜，孔戣注意到水陆递夫所付出的劳力和费用。府中看到的是一项贡物，水陆沿线参与筹办、递送的人虽然不在贡单上，却要承担按年送达的差遣。其进言把这部分纳入朝廷讨论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_chengyi"
+          ],
+          "events": [
+            "v275_kong_to_lingnan",
+            "v275_cheng_enroute"
+          ],
+          "sources": [
+            "v275_chron",
+            "v275_kong"
+          ]
+        },
+        {
+          "id": "t_kongkui_v275_3",
+          "title": "停贡为什么不写在七月同一天",
+          "text": "编年在817年七月岭南择帅时先追叙贡物，交代宪宗提起曾有官员劝停。因而七月可核的是岭南任命，奏罢发生更早。《旧唐书》对话写作南海进蚶菜，编年则明确写明州。两处能互证因贡物进言而受注意，地点表述可保留差异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v275_kong_to_lingnan"
+          ],
+          "sources": [
+            "v275_chron",
+            "v275_kong"
+          ]
+        },
+        {
+          "id": "t_kongkui_v275_4",
+          "title": "从国子祭酒到广州履职",
+          "text": "岭南节度使崔咏去世后，朝廷一时未定人选，宪宗问起曾上疏谈海产进贡的人。裴度找出所奏，随即任孔戣为广州刺史、岭南节度使。一次文书内容被回想起来，成为选任的凭据；此前的国子祭酒和新领地方军政的位置各异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v275_kong_to_lingnan",
+            "v275_pei_selected"
+          ],
+          "sources": [
+            "v275_kong",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_kongkui_v275_5",
+          "title": "任岭南以后怎样看额外取索",
+          "text": "本传说孔戣到岭南后请限制正式俸给之外的取索，也拒绝替京城权势家购买当地人为奴婢，并禁止交易女口。这些政令属岭南任上，可同早前的贡物奏疏分开阅读。与节帅的例规相比，书中所言关乎具体的一些人如何免受役使与交易。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_chengyi"
+          ],
+          "events": [
+            "v275_kong_to_lingnan"
+          ],
+          "sources": [
+            "v275_kong",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_kongkui_v275_6",
+          "title": "把进贡和筹军费放在一起看",
+          "text": "皇帝任孔戣领岭南时，程异正因督江淮财赋返报朝廷，供军款另有出处和用途。两件事都涉及地方付出，明州海产是按年递送的贡物，江淮筹得的是用于行营的钱额。由这两条记录可以分辨宫廷收受、州县递运和官军购粮的负担。",
+          "kind": "史实与解读",
+          "people": [
+            "t_chengyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_kong_to_lingnan",
+            "v275_jianghuai_return"
+          ],
+          "sources": [
+            "v275_kong",
+            "v275_chron",
+            "v275_cheng"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_kong",
+        "v275_chron",
+        "v275_cheng"
+      ]
+    },
+    {
+      "person": "t_chengyi",
+      "title": "程异如何把江淮财赋接到淮西军费",
+      "dek": "此前已有盐铁、钱谷任事经历。淮西用兵时奉命到江淮督财赋，817年闰月返报所筹军费。其官历显示外地转运怎样支撑前线。",
+      "sections": [
+        {
+          "id": "t_chengyi_v275_1",
+          "title": "怎样从县职进入盐铁转运",
+          "text": "程异早年明经及第，做过海陵主簿和郑县尉。后在御史、盐铁转运任事，参与扬子院事务。县职是地方文书与行政的起点，转运则涉及更大的区域和物资交拨。看其后军费经历之前，可先知道他为何此前已经熟悉江淮财赋。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshuwen",
+            "t_xianzong"
+          ],
+          "events": [
+            "v270_fiscal_transfer",
+            "v275_cheng_enroute"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_chengyi_v275_2",
+          "title": "永贞贬官后为何复用于财计",
+          "text": "程异曾在王叔文用事时被引用，后随政治变化遭贬。元和初盐铁使李巽举荐他晓达钱谷，再任扬子院留后等职。本传把政治牵连和专业荐举同时记下。赴江淮督供军之前，他已有任盐铁官和办理地方两税的经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshuwen",
+            "t_lixun",
+            "t_xianzong"
+          ],
+          "events": [
+            "v270_two_wangs",
+            "v275_cheng_enroute"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_chengyi_v275_3",
+          "title": "淮西尚未平，朝廷为什么派人赴江淮",
+          "text": "815年河阴转运院曾损失江淮财物，之后淮西仍用兵。817年朝廷命程异到江淮督办财赋。行营需要的军粮、赏给和运输都要筹措，远处税物可能先过转运节点才能投入前线。程异的工作在筹办环节，尚须同运输和各军实际支出区别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_wuyuanji"
+          ],
+          "events": [
+            "v275_cheng_enroute",
+            "v274_heyin"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_chengyi_v275_4",
+          "title": "闰月的数字说明什么",
+          "text": "编年在闰月记程异回来，所获供军钱为一百八十五万缗。缗是计钱单位，原条给总额，没有逐州来源，也没写明每军最后领到多少。可从早年《国计簿》统计与此次筹饷读出文书各有用途：一份汇录供军负担，一条记当次督办所得。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_lijifu"
+          ],
+          "events": [
+            "v275_jianghuai_return",
+            "v271_census_807"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron"
+          ]
+        },
+        {
+          "id": "t_chengyi_v275_5",
+          "title": "北面撤军怎样改变供给问题",
+          "text": "816年朝廷对淮西和成德同时用兵。817年河北行营因为远道转输等问题撤去，江淮督财赋仍为淮西供用。从仓储和财计角度看，撤去的北面行营、继续的南面军费与战后衣粮都必须分别拨付，应逐项查对账目和诏令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_wangchengzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v275_north_stops",
+            "v275_jianghuai_return",
+            "v275_civil_relief"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron",
+            "v273_b"
+          ]
+        },
+        {
+          "id": "t_chengyi_v275_6",
+          "title": "本传的好评可以用到哪里",
+          "text": "《旧唐书》说程异调赋时顾及地方，并记其后来正式掌盐铁。这是传记对官员的评价。若要知道一州一县究竟多交多少或是否免征，还得寻找更细的资料。与孔戣争取减贡的事相比，同一年里朝廷一面筹措供军，也会听见对额外递运劳费的陈述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kongkui",
+            "t_xianzong"
+          ],
+          "events": [
+            "v275_jianghuai_return",
+            "v275_kong_to_lingnan"
+          ],
+          "sources": [
+            "v275_cheng",
+            "v275_chron",
+            "v275_kong"
+          ]
+        }
+      ],
+      "sources": [
+        "v275_cheng",
+        "v275_chron",
+        "v273_b",
+        "v275_kong"
       ]
     }
   ],
@@ -377082,6 +379003,127 @@
         "v274_wu",
         "v273_b"
       ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_lisu",
+      "role": "奉诏接唐州并率军入蔡的将领",
+      "inverse": "调他到唐州接办军务的皇帝",
+      "note": "十月入蔡州，吴元济随后被擒。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_chron",
+        "v275_su"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_liyou_cai",
+      "role": "由蔡州军转入李愬军、获宥任用的将领",
+      "inverse": "接纳李愬奏请并赦还李祐的皇帝",
+      "note": "平蔡后授神武将军。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_chron",
+        "v275_you"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_mazong",
+      "role": "随裴度赴军、战后正式领淮西的朝官",
+      "inverse": "任命他在蔡州接领淮西的皇帝",
+      "note": "先入慰抚，后留镇并授节。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_chron",
+        "v275_ma"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_kongkui",
+      "role": "因论地方贡物劳费而获任岭南的官员",
+      "inverse": "回想其进言、命领岭南的皇帝",
+      "note": "元和十二年出镇。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_chron",
+        "v275_kong"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_chengyi",
+      "role": "赴江淮督办供军财赋的转运官",
+      "inverse": "命他前往江淮、接收供军回报的皇帝",
+      "note": "闰月程异自江淮还。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_chron",
+        "v275_cheng"
+      ]
+    },
+    {
+      "from": "t_lisheng",
+      "to": "t_lisu",
+      "role": "后来领唐州并入蔡州的儿子",
+      "inverse": "唐德宗时领军收复长安的父亲",
+      "note": "《旧唐书》在李晟传中附记李愬。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_su"
+      ]
+    },
+    {
+      "from": "t_lisu",
+      "to": "t_liyou_cai",
+      "role": "奏请获宥后领兵从征的将领",
+      "inverse": "上表请宥并重新任用自己的将领",
+      "note": "李祐此前为蔡州牙将。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_su",
+        "v275_you",
+        "v275_chron"
+      ]
+    },
+    {
+      "from": "t_peidu",
+      "to": "t_mazong",
+      "role": "任宣慰副使并先遣入蔡的同僚",
+      "inverse": "荐任副使、到蔡后留他主持军镇的宰相",
+      "note": "十二月朝廷改马总正式领淮西。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_pei",
+        "v275_chron",
+        "v275_ma"
+      ]
+    },
+    {
+      "from": "t_peidu",
+      "to": "t_hanyu",
+      "role": "奏任行军司马的文臣",
+      "inverse": "请他随赴行营的宰相",
+      "note": "韩愈参与淮西行营并奉命撰碑。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_pei",
+        "v275_chron",
+        "v275_han"
+      ]
+    },
+    {
+      "from": "t_lixun",
+      "to": "t_chengyi",
+      "role": "建议重新起用的钱谷官",
+      "inverse": "荐他再入盐铁任事的使臣",
+      "note": "元和初复为扬子留后。",
+      "period": "元和十二年",
+      "sources": [
+        "v275_cheng"
+      ]
     }
   ],
   "dynasties": [
@@ -385946,7 +387988,12 @@
         "t_wuyuanheng",
         "t_liguangyan",
         "t_wuchongyin",
-        "t_lvyuanying"
+        "t_lvyuanying",
+        "t_lisu",
+        "t_liyou_cai",
+        "t_mazong",
+        "t_kongkui",
+        "t_chengyi"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -386096,7 +388143,39 @@
         "v274_rao_flood",
         "v274_lingyun_autumn",
         "v274_war_supplies",
-        "v274_yiding"
+        "v274_yiding",
+        "v275_su_tangzhou",
+        "v275_cheng_enroute",
+        "v275_uyghur_cost",
+        "v275_cai_hunger",
+        "v275_mobile_county",
+        "v275_dingshiliang",
+        "v275_wencheng",
+        "v275_yancheng_battle",
+        "v275_you_pardoned",
+        "v275_yancheng_surrender",
+        "v275_north_stops",
+        "v275_jianghuai_return",
+        "v275_yuanji_plea",
+        "v275_flood",
+        "v275_kong_to_lingnan",
+        "v275_pei_selected",
+        "v275_pei_arrives",
+        "v275_jiadian",
+        "v275_cai_take",
+        "v275_subprefectures",
+        "v275_retained_staff",
+        "v275_ma_first",
+        "v275_civil_life",
+        "v275_civil_relief",
+        "v275_soldier_pensions",
+        "v275_yuanji_trial",
+        "v275_you_office",
+        "v275_pei_sentences",
+        "v275_ma_appointed",
+        "v275_dong_exiled",
+        "v275_stele_commission",
+        "v275_bai_cottage"
       ],
       "sources": [
         "v43t_jts14",
@@ -386139,7 +388218,17 @@
         "v274_han",
         "v274_plant",
         "v274_liu",
-        "v274_pipa"
+        "v274_pipa",
+        "v275_chron",
+        "v275_su",
+        "v275_you",
+        "v275_ma",
+        "v275_kong",
+        "v275_cheng",
+        "v275_pei",
+        "v275_han",
+        "v275_stele",
+        "v275_cottage"
       ],
       "note": ""
     },
