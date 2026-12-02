@@ -6327,3 +6327,30 @@ if d['version'] >= 250:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V250 PASS: staged Ziqing transfer, inquest uncertainty, tax and relic links, five readings and five documents verified')
+
+if d['version'] >= 251:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ additions = [row for row in records.values() if row['id'].startswith('v277_')]
+ assert len(additions) >= 34 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(contexts['t_muzong']['events'])
+ assert records['v277_xian_dies']['year'] == '元和十五年正月（820）'
+ assert records['v277_mu_ascends']['year'] == '元和十五年闰正月（820）'
+ assert records['v277_changqing_year']['year'] == '长庆元年正月（821）'
+ assert {'v277_xian_dies','v277_mu_ascends'} <= set(contexts['t_xianzong']['events'])
+ assert '具体致死经过仍难' in items['v277_obj_court']['body']
+ assert records['v277_wang_transfer']['sortYear'] < records['v277_tian_killed']['sortYear']
+ assert {'t_wangtingcou','t_tianhongzheng'} <= set(records['v277_tian_killed']['people'])
+ assert all(f'{y}年' in items['v277_obj_treaty']['body'] for y in (821, 822, 823))
+ assert any(row['from'] == 't_muzong' and row['to'] == 't_guo_yian' and row['kind'] == 'mother' for row in d['familyLinks'])
+ for pid in ('t_guo_yian','t_taihe_princess','t_wangchengyuan','t_wangtingcou','t_zhukerong','t_yuanzhen'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v277_')]
+  assert len(sections) == 6 and pid in contexts['t_muzong']['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('court','hebei','tea','examination','treaty'):
+  item = items['v277_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V251 PASS: succession dates, disputed reports, Hebei provisioning, three alliance dates and six readings verified')

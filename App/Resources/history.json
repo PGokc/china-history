@@ -1,5 +1,5 @@
 {
-  "version": 250,
+  "version": 251,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3792,7 +3792,10 @@
         "v275_chron",
         "v275_pei",
         "v276_b",
-        "v276_yang"
+        "v276_yang",
+        "v277_xian",
+        "v277_new",
+        "v43t_jts16"
       ],
       "dynasty": "tang"
     },
@@ -3808,7 +3811,15 @@
       "note": "接手元和胜局后，河北控制迅速反复；军事供给、将帅更换和朝廷判断共同影响长庆政局。",
       "parent": "t_xianzong",
       "sources": [
-        "v43t_jts16"
+        "v43t_jts16",
+        "v276_b",
+        "v277_guo",
+        "v277_xian",
+        "v277_b",
+        "v277_wang",
+        "v277_zhu",
+        "v277_hui",
+        "v277_tibet"
       ],
       "dynasty": "tang"
     },
@@ -28957,7 +28968,9 @@
         "v271_jifu",
         "v276_b",
         "v276_yang",
-        "v276_liu"
+        "v276_liu",
+        "v277_b",
+        "v277_wang"
       ]
     },
     {
@@ -29283,6 +29296,119 @@
         "v275_chron",
         "v276_b",
         "v275_cheng"
+      ]
+    },
+    {
+      "id": "t_guo_yian",
+      "name": "郭氏",
+      "call": "宪宗贵妃、穆宗生母，穆宗即位后尊皇太后",
+      "summary": "郭子仪孙女，父郭暧，母升平公主。早年为广陵王李纯的妃，后为宪宗贵妃，李恒即位后尊为皇太后。",
+      "note": "懿安为身后称号。宪宗在世时未册立她为皇后。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v277_guo",
+        "v276_b",
+        "v43t_jts16",
+        "v277_hui"
+      ]
+    },
+    {
+      "id": "t_taihe_princess",
+      "name": "太和公主",
+      "call": "宪宗之女，长庆元年赴回鹘和亲",
+      "summary": "穆宗即位后唐廷推进和亲。821年原可汗去世，唐廷另册继任者，回鹘遣使迎公主，当年她自长安启行。",
+      "note": "史籍也写作太和长公主。此篇先叙和亲过程。",
+      "parent": "t_xianzong",
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_hui"
+      ]
+    },
+    {
+      "id": "t_wangchengyuan",
+      "name": "王承元",
+      "call": "王承宗之弟，暂摄成德以后请朝廷另命主帅",
+      "summary": "王承宗死后，成德将士推他掌军。王承元密请唐廷命帅，获授义成后离镇。田弘正接领成德。",
+      "note": "早期暂摄军务与正式授节度有别。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_b",
+        "v277_wang",
+        "v273_wei",
+        "v277_b"
+      ]
+    },
+    {
+      "id": "t_wangtingcou",
+      "name": "王廷凑",
+      "call": "成德军将，田弘正遇害后自领军务",
+      "summary": "又作王庭凑。821年成德牙军兵变，田弘正及其家属、属员多遇害，王廷凑自称留后。朝廷另命牛元翼任节度，深州随后受围。",
+      "note": "本篇写至长庆元年，822年赦授需另依后续纪年读。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v277_b",
+        "v277_wang",
+        "v273_wei",
+        "v276_b",
+        "v277_zhu"
+      ]
+    },
+    {
+      "id": "t_zhukerong",
+      "name": "朱克融",
+      "call": "朱滔孙，卢龙兵变中被拥为留后",
+      "summary": "刘总归朝前把朱克融等旧将送往京师，后又遣还。821年卢龙牙军囚张弘靖，拥朱克融主持军镇。",
+      "note": "军中拥立与朝廷后来的授节不在同一时点。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_zhu",
+        "v277_wang"
+      ]
+    },
+    {
+      "id": "t_yuanzhen",
+      "name": "元稹",
+      "call": "制科出身，诗作传入东宫，穆宗朝知制诰",
+      "summary": "曾与白居易同应制科，任御史时因敷水驿冲突受贬。诗篇传入东宫，穆宗即位后擢任知制诰。",
+      "note": "稹读 zhěn。此篇先叙元和初至长庆元年的经历。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐宪宗、穆宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v276_b",
+        "v43t_jts16",
+        "v60_jts166"
       ]
     }
   ],
@@ -42834,6 +42960,60 @@
       "title": "韩愈《祭鳄鱼文》",
       "url": "https://zh.wikisource.org/wiki/祭鱷魚文",
       "note": "潮州任内告谕鳄鱼的祭文，反映官员如何书写地方生计与祭告。"
+    },
+    {
+      "id": "v277_b",
+      "title": "《资治通鉴》卷二百四十二",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷242",
+      "note": "卷首载卢龙兵变、成德兵变及当年长安与吐蕃盟誓。"
+    },
+    {
+      "id": "v277_xian",
+      "title": "《旧唐书》卷十五·宪宗纪",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷15",
+      "note": "卷末记服药不豫、中和殿暴崩以及当时所传弑逆说。"
+    },
+    {
+      "id": "v277_new",
+      "title": "《新唐书》卷七·宪宗纪",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷007",
+      "note": "本纪将陈弘志等反与宪宗之崩并记，表述与《旧唐书》《通鉴》有别。"
+    },
+    {
+      "id": "v277_guo",
+      "title": "《旧唐书》卷五十二·懿安皇后郭氏",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷52",
+      "note": "记郭氏家世、为广陵王妃及贵妃、穆宗即位后尊皇太后。"
+    },
+    {
+      "id": "v277_wang",
+      "title": "《旧唐书》卷一百四十二·王承元、王庭凑",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷142",
+      "note": "记王承元移镇与王庭凑起于成德牙军，记其名作王庭凑。"
+    },
+    {
+      "id": "v277_zhu",
+      "title": "《旧唐书》卷一百四十三·朱克融",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷143",
+      "note": "记朱克融在卢龙军中与赴京求官、被拥为留后的经过。"
+    },
+    {
+      "id": "v277_hui",
+      "title": "《旧唐书》卷一百九十五·回纥传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷195",
+      "note": "记回鹘请婚、可汗更替及太和公主出塞。"
+    },
+    {
+      "id": "v277_inscription",
+      "title": "拉萨市人民政府·唐蕃会盟碑",
+      "url": "https://www.lasa.gov.cn/lasa/lsyw/202108/b5e4ab7bdc9443b882b03f124d579036.shtml",
+      "note": "记大昭寺前会盟碑的823年纪年及汉、藏两种文字。"
+    },
+    {
+      "id": "v277_tibet",
+      "title": "《旧唐书》卷一百九十六下·吐蕃传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
+      "note": "记刘元鼎出使、长庆年间两地盟誓和盟文。"
     }
   ],
   "relations": [
@@ -148478,6 +148658,902 @@
         "v276_b"
       ],
       "objects": []
+    },
+    {
+      "id": "v277_xian_dies",
+      "year": "元和十五年正月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宪宗在中和殿暴崩，死因记载有异",
+      "body": "《旧唐书》记宪宗服药后不豫，正月突卒于中和殿，时人多称陈弘志弑逆。《通鉴》又记宫中对外只称药发。",
+      "impact": "身体不适、当时传言与宫中说法有不同来源。具体致死经过无法确证。",
+      "people": [
+        "t_xianzong",
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_xianzong": "卒于中和殿",
+        "t_muzong": "时为皇太子"
+      },
+      "sources": [
+        "v276_b",
+        "v277_xian",
+        "v277_new"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_eunuch_transfer",
+      "year": "元和十五年正月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宫中拥立太子，吐突承璀与澧王恽被杀",
+      "body": "编年记梁守谦等拥太子李恒，杀吐突承璀和澧王恽。此前承璀曾主张立恽，宪宗没有同意。",
+      "impact": "这次宫中处置发生于正式即位前。史书所载拥立与宪宗死亡原因须各自判断。",
+      "people": [
+        "t_muzong",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "获拥立",
+        "t_xianzong": "此前未准改立"
+      },
+      "sources": [
+        "v276_b",
+        "v277_xian",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_guard_awards",
+      "year": "元和十五年正月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "拥立后京军获赏，神策与其他军额不同",
+      "body": "编年称神策军每人赐钱五十缗，六军、威远及金吾等另有不同额度。",
+      "impact": "此次赏给的对象与数额分开。年底边军曾拿赏钱和本部常额衣资相比较。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "拥立时京军获赏"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court",
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_mu_ascends",
+      "year": "元和十五年闰正月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李恒在太极殿正式即位",
+      "body": "宪宗正月去世后，太子李恒于闰月在太极殿东序即位，随后召段文昌、薛放、丁公著等议事。",
+      "impact": "820年即位仍用元和纪年。到次年正月才改元长庆。",
+      "people": [
+        "t_muzong",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "于太极殿即位",
+        "t_xianzong": "此前卒于中和殿"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16",
+        "v277_xian"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_huang_exile",
+      "year": "元和十五年闰正月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "穆宗即位后贬皇甫镈为崖州司户",
+      "body": "先前兼宰相与度支使的皇甫镈被贬。元和末年的财计任命与长庆前夕的人事处置相接。",
+      "impact": "贬调本身见于编年。对其施政的评价另须核对具体奏疏与给赐记录。",
+      "people": [
+        "t_muzong",
+        "t_huangfubo"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时皇甫镈被贬",
+        "t_huangfubo": "贬任崖州司户"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_guo_dowager",
+      "year": "元和十五年二月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "穆宗尊生母郭氏为皇太后",
+      "body": "穆宗即位后，尊此前为宪宗贵妃的郭氏为皇太后。",
+      "impact": "王妃、贵妃与皇太后是她在不同阶段的身份，懿安为身后谥号。",
+      "people": [
+        "t_muzong",
+        "t_guo_yian",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "尊母为皇太后",
+        "t_guo_yian": "由贵妃受尊号",
+        "t_xianzong": "在位时郭氏为贵妃"
+      },
+      "sources": [
+        "v276_b",
+        "v277_guo",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_yuan_poems",
+      "year": "元和十五年五月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "宫中流传元稹诗，穆宗擢元稹知制诰",
+      "body": "编年记李恒在东宫曾闻人诵元稹诗，即位后又有人将诗篇进献。五月元稹转任祠部郎中并知制诰。",
+      "impact": "诗篇在宫中流传与授官是相接的事件，任命也引起同僚议论。",
+      "people": [
+        "t_muzong",
+        "t_yuanzhen"
+      ],
+      "peopleRoles": {
+        "t_muzong": "擢元稹知制诰",
+        "t_yuanzhen": "诗入宫后升任知制诰"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16",
+        "v60_jts166"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v277_jingling",
+      "year": "元和十五年五月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "唐廷葬宪宗于景陵",
+      "body": "宪宗去世数月后下葬景陵，朝廷所上庙号为宪宗。",
+      "impact": "死亡、入葬和加上庙谥各有时间。正月中和殿事不宜与五月葬礼并成同一天。",
+      "people": [
+        "t_muzong",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时葬先帝",
+        "t_xianzong": "葬于景陵"
+      },
+      "sources": [
+        "v276_b",
+        "v277_xian",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_wang_dies",
+      "year": "元和十五年十月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王承宗死，王承元暂理成德军务",
+      "body": "成德主帅王承宗去世，其子当时在京。军中推其弟王承元暂理军务，他不肯按旧例自居留后，密请唐廷命帅。",
+      "impact": "一时主持与正式承袭分别办理。朝廷另调田弘正入镇。",
+      "people": [
+        "t_muzong",
+        "t_wangchengzong",
+        "t_wangchengyuan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时成德择帅",
+        "t_wangchengzong": "在镇去世",
+        "t_wangchengyuan": "暂摄并密表请帅"
+      },
+      "sources": [
+        "v276_b",
+        "v277_wang"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_wang_transfer",
+      "year": "元和十五年冬（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "田弘正入镇州，王承元移任义成",
+      "body": "唐廷任田弘正领成德、王承元领义成，刘悟与李愬也相继移镇。王承元在反对声中宣诏，另有赏给，离镇前令财物留在旧军府。",
+      "impact": "军镇交接涉及原部队、财用与主帅能否真正离镇。新帅入镇后仍需处理这些问题。",
+      "people": [
+        "t_muzong",
+        "t_wangchengyuan",
+        "t_tianhongzheng",
+        "t_liuwu_zq",
+        "t_lisu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下诏交替诸镇",
+        "t_wangchengyuan": "奉诏赴滑州",
+        "t_tianhongzheng": "由魏博调成德",
+        "t_liuwu_zq": "由义成调昭义",
+        "t_lisu": "受命领魏博"
+      },
+      "sources": [
+        "v276_b",
+        "v277_wang",
+        "v273_wei"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_border_pay",
+      "year": "元和十五年冬（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "邠宁军士比较京军赐钱与本部衣资",
+      "body": "泾州告急，李光颜调邠宁兵前往。士卒抱怨神策获赏丰厚，本部常额衣资却未足，李光颜安抚后部众出发。",
+      "impact": "京军的即位赏与边镇日常衣资来源不同。军士在服役时会直接比较实得的给付。",
+      "people": [
+        "t_muzong",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时泾州求援",
+        "t_liguangyan": "安抚军士并领兵前往"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v276_obj_cloth",
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_changqing_year",
+      "year": "长庆元年正月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "穆宗改元长庆，诏河北各道均定两税",
+      "body": "朝廷行郊祀、赦天下并改元长庆，下令河北各道均定两税。",
+      "impact": "改元在820年即位之后。诏书提出均定，两税在各州如何落地另须地方证据。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "改元并下诏均定两税"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v271_obj_census"
+      ]
+    },
+    {
+      "id": "v277_liu_zong",
+      "year": "长庆元年春（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘总请离卢龙，朝廷另任张弘靖",
+      "body": "刘总请退，并建议分辖州县、安置将士。朝廷令张弘靖领卢龙，另以卢士玫领瀛莫，其余仍属卢龙。",
+      "impact": "刘总所请与实际分置有差别。朱克融等送往京师，又被遣还原军。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "任张弘靖并分瀛莫",
+        "t_zhukerong": "原被刘总送京候用"
+      },
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_lul_servants",
+      "year": "长庆元年三月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "卢龙交接时，诏给民户复免、另赏军士",
+      "body": "朝廷令卢龙百姓给复一年，并记赐将士钱一百万缗。张弘靖随后到镇，编年又记他留一部分供军府杂用。",
+      "impact": "诏令的发放总额和士卒实得须分开。居民复免亦针对不同对象。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时发下赏给与给复",
+        "t_zhukerong": "所属军镇处于交接"
+      },
+      "sources": [
+        "v276_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_zhu_returns",
+      "year": "长庆元年春夏间（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朱克融等赴京未获官，后来被遣返卢龙",
+      "body": "刘总送若干旧将到长安，希望朝廷量才录用。朱克融等久留而衣食困难，未获职位，随张弘靖出领安排被令回原军。",
+      "impact": "京师安置与地方任用是两步。未获职即遣还，让一些旧将在地方军中继续聚集。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时遣还卢龙旧将",
+        "t_zhukerong": "赴京求官未成后返回"
+      },
+      "sources": [
+        "v276_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_exam_recheck",
+      "year": "长庆元年春夏间（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "钱徽掌贡举后遭指请托，朝廷命复试",
+      "body": "钱徽等掌贡举，发榜后有人指责录取不公。皇帝询问翰林，再命王起等复试。部分已录取者被黜，钱徽等遭贬。",
+      "impact": "请托信、榜单、复试和贬调是不同证据。本案提供后来政争的一条线索。",
+      "people": [
+        "t_muzong",
+        "t_lideyu",
+        "t_yuanzhen",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命复试并调整有关官职",
+        "t_lideyu": "受询并答复",
+        "t_yuanzhen": "受询并答复",
+        "t_peidu": "其子在原榜名单"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_examination"
+      ]
+    },
+    {
+      "id": "v277_hui_new",
+      "year": "长庆元年春夏间（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "回鹘可汗去世，唐廷另册继任者",
+      "body": "唐廷筹办和亲期间回鹘保义可汗去世，朝廷随后册继任者为崇德可汗。",
+      "impact": "册立用于确认继任者身份。其后才有大批迎亲人员到唐及公主离京。",
+      "people": [
+        "t_muzong",
+        "t_taihe_princess"
+      ],
+      "peopleRoles": {
+        "t_muzong": "遣使册继任者",
+        "t_taihe_princess": "和亲安排正办理"
+      },
+      "sources": [
+        "v276_b",
+        "v277_hui"
+      ],
+      "objects": [
+        "v277_obj_treaty"
+      ]
+    },
+    {
+      "id": "v277_tea_rise",
+      "year": "长庆元年五月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "王播奏增榷茶课，李珏等谏而未从",
+      "body": "编年记盐铁使王播请在榷茶额上每百钱加税五十。李珏等请求战后减轻额外财赋，朝廷未采纳。",
+      "impact": "增课针对当时茶课的计算。产地和市场如何承受须结合更多州县账目。",
+      "people": [
+        "t_muzong",
+        "t_wangbo"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时批准增课",
+        "t_wangbo": "奏请增加茶课"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_tea"
+      ]
+    },
+    {
+      "id": "v277_hui_envoys",
+      "year": "长庆元年五月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "回鹘派都督、宰相等来迎太和公主",
+      "body": "回鹘遣都督、宰相等组成迎亲使团，唐廷接待。公主七月才自长安启程。",
+      "impact": "使团到来与公主出发分别记日。典礼需使节、朝廷和公主随行人员配合。",
+      "people": [
+        "t_muzong",
+        "t_taihe_princess"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时接待迎亲使团",
+        "t_taihe_princess": "作为此次和亲公主"
+      },
+      "sources": [
+        "v276_b",
+        "v277_hui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v277_lul_mutiny",
+      "year": "长庆元年七月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "卢龙兵变，张弘靖被囚，朱克融被推为留后",
+      "body": "张弘靖到镇后，军士因给赐、幕僚督责等问题不满。一次军将与幕僚的冲突后发生兵变，张弘靖被囚，几名幕僚被杀，朱克融被推主持军府。",
+      "impact": "驻军先拥立，朝廷随后再议授权。旧将的留用和新帅能否实际办事均受影响。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到卢龙乱报",
+        "t_zhukerong": "被军士推为留后"
+      },
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_liu_refuses",
+      "year": "长庆元年七月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷一度命刘悟领卢龙，随后仍令领昭义",
+      "body": "朝廷先提出以刘悟代张弘靖。刘悟认为朱克融势强，上奏暂授朱节钺、以后再议，自己随后仍留昭义。",
+      "impact": "拟改任的诏命与刘悟实际没有赴卢龙应分读。",
+      "people": [
+        "t_muzong",
+        "t_liuwu_zq",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下命后调整任职",
+        "t_liuwu_zq": "奏陈而仍领昭义",
+        "t_zhukerong": "在卢龙掌军"
+      },
+      "sources": [
+        "v277_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_tai_depart",
+      "year": "长庆元年七月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "太和公主自长安启行赴回鹘",
+      "body": "五月回鹘遣使迎亲，七月太和公主离开长安，随人员赴回鹘。",
+      "impact": "离京日期见于编年。此前请婚、可汗继立和迎亲是相接的几个阶段。",
+      "people": [
+        "t_muzong",
+        "t_taihe_princess"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时送公主出塞",
+        "t_taihe_princess": "离京赴回鹘"
+      },
+      "sources": [
+        "v277_b",
+        "v277_hui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v277_wei_soldiers",
+      "year": "长庆元年夏秋间（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "田弘正请给随行魏兵粮赐，未获度支核拨",
+      "body": "田弘正在成德留部分魏兵自卫，数次请度支供给粮赐。账务官员以魏、镇各有兵额为由未准，弘正遣回这批军士。",
+      "impact": "驻地、兵籍归属与粮饷渠道未能配合。朝廷另赐成德军钱也未及时到达。",
+      "people": [
+        "t_muzong",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时度支未给",
+        "t_tianhongzheng": "请给粮赐未获准而遣返魏兵"
+      },
+      "sources": [
+        "v277_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_tian_killed",
+      "year": "长庆元年七月末（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "成德牙军兵变，田弘正及属员家属遇害",
+      "body": "田弘正遣回部分魏兵后，王廷凑结牙军作乱。田弘正及府中属员、随行将吏与家属多人死去。乱军逼监军上奏请授节。",
+      "impact": "魏兵粮饷、成德未至的赏钱和军中旧怨均见史书叙述，仍须区分兵变组织者及受害人。",
+      "people": [
+        "t_muzong",
+        "t_tianhongzheng",
+        "t_wangtingcou"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时成德军乱",
+        "t_tianhongzheng": "在镇州遇害",
+        "t_wangtingcou": "发动军变并自领"
+      },
+      "sources": [
+        "v277_b",
+        "v273_wei",
+        "v277_wang"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_mo_family",
+      "year": "长庆元年八月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "莫州进兵，瀛莫士卒家属多在幽州",
+      "body": "原卢龙辖下的瀛、莫两州已经析出。编年记当地军士家属多在幽州。朱克融兵进入莫州，另有瀛州军乱。",
+      "impact": "州道重新划分后，士卒和亲属未必同迁。原有家庭联系成为地方交接的重要背景。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到瀛莫变动",
+        "t_zhukerong": "所部进莫州"
+      },
+      "sources": [
+        "v277_b",
+        "v277_zhu"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_niu_appointed",
+      "year": "长庆元年八月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷任牛元翼领深冀，王廷凑围深州",
+      "body": "田弘正遇害后，唐廷擢深州刺史牛元翼领深冀。王廷凑随后围深州。",
+      "impact": "深州有单独的守备与朝廷任命，成德军府自领并未使各州同时服从。",
+      "people": [
+        "t_muzong",
+        "t_wangtingcou"
+      ],
+      "peopleRoles": {
+        "t_muzong": "任牛元翼领深冀",
+        "t_wangtingcou": "领兵围深州"
+      },
+      "sources": [
+        "v277_b",
+        "v277_wang"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_tian_bu",
+      "year": "长庆元年八月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "田布领魏博，自售旧产颁给军士",
+      "body": "李愬患病后，朝廷起复田布领魏博。史书称田布不取本任俸钱，又售旧产颁给士卒。",
+      "impact": "个人出资与朝廷向各路发放军饷有别。此时魏博军士同时处于服丧与出兵的过渡。",
+      "people": [
+        "t_muzong",
+        "t_lisu",
+        "t_tianhongzheng"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命田布接魏博",
+        "t_lisu": "病中去任",
+        "t_tianhongzheng": "其子田布因父遇害而服丧任事"
+      },
+      "sources": [
+        "v277_b",
+        "v273_wei"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_tibet_request",
+      "year": "长庆元年九月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "吐蕃遣使请盟，唐廷命刘元鼎为会盟使",
+      "body": "吐蕃使臣论讷罗来请盟。唐廷任大理卿刘元鼎为会盟使，准备两地议盟。",
+      "impact": "使节任命在盟誓之前，西北各处的具体边报仍须分别查读。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "任刘元鼎为会盟使"
+      },
+      "sources": [
+        "v277_b",
+        "v277_tibet"
+      ],
+      "objects": [
+        "v277_obj_treaty"
+      ]
+    },
+    {
+      "id": "v277_tibet_pledge",
+      "year": "长庆元年十月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "唐与吐蕃在长安城西盟誓",
+      "body": "宰相及大臣在长安城西与吐蕃使者论讷罗盟誓，随后遣刘元鼎与使者同赴吐蕃。",
+      "impact": "长安盟誓在821年，逻些重盟和碑石刻立先后在822、823年。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时唐蕃盟于城西"
+      },
+      "sources": [
+        "v277_b",
+        "v277_tibet",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_treaty"
+      ]
+    },
+    {
+      "id": "v277_guo_court",
+      "year": "元和十五年夏秋间（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "郭太后居兴庆宫，穆宗率百官按朔望上寿",
+      "body": "编年记郭太后居兴庆宫，穆宗在朔望率百官前往上寿。",
+      "impact": "朔、望为月初与月中。宫中定期行礼和二月受尊号属于不同阶段。",
+      "people": [
+        "t_muzong",
+        "t_guo_yian"
+      ],
+      "peopleRoles": {
+        "t_muzong": "率百官上寿",
+        "t_guo_yian": "居兴庆宫受礼"
+      },
+      "sources": [
+        "v276_b",
+        "v277_guo",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_linghu_workers",
+      "year": "元和十五年七月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "景陵工人欠佣，山陵使令狐楚被外调",
+      "body": "编年记修建山陵过程有部吏盗取官物，工人又没有领到佣直。令狐楚任山陵使，因而被调离相位。",
+      "impact": "山陵用工有应发的工钱。史书还记相关钱被作为羡余进献，说明收入的名目与工人的实际所得可能不一致。",
+      "people": [
+        "t_muzong",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时处置山陵使",
+        "t_xianzong": "山陵所葬先帝"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v277_palace_pond",
+      "year": "元和十五年八月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷发神策军士疏浚鱼藻池",
+      "body": "唐廷发神策士卒疏浚鱼藻池。编年记所发二千人。",
+      "impact": "此处的军士调动用于宫廷工程。与他们领取的拥立赏钱及边地军役须分别记。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命军士参与疏浚"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_court"
+      ]
+    },
+    {
+      "id": "v277_tai_expense",
+      "year": "元和十五年三月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "穆宗遣回鹘使臣归国，和亲继续办理",
+      "body": "宪宗早年因中原用兵暂缓请婚，末年又允回鹘之请。穆宗即位后三月遣合达干归国。和亲随后经可汗更替、使团来迎等阶段。",
+      "impact": "元和十二年的估议不可当成长庆实际支出。和亲是否允准及成行分属几次交涉。",
+      "people": [
+        "t_muzong",
+        "t_taihe_princess",
+        "t_xianzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "遣合达干回国",
+        "t_taihe_princess": "后来获命出塞",
+        "t_xianzong": "先缓后允请婚"
+      },
+      "sources": [
+        "v276_b",
+        "v277_hui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v277_hebei_command",
+      "year": "长庆元年十月（821）",
+      "sortYear": 821,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "裴度领镇州行营，牛元翼获任成德节度",
+      "body": "深州受到围困时，朝廷命裴度领镇州四面行营，并任牛元翼为成德节度使。王廷凑仍在镇州自领军务。",
+      "impact": "正式任命与地方实控出现分离。深州、镇州与卢龙的军情也有不同时间线。",
+      "people": [
+        "t_muzong",
+        "t_peidu",
+        "t_wangtingcou"
+      ],
+      "peopleRoles": {
+        "t_muzong": "任行营主官及成德节度",
+        "t_peidu": "任镇州行营主官",
+        "t_wangtingcou": "仍据镇州"
+      },
+      "sources": [
+        "v277_b",
+        "v277_wang"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v277_liu_calligraphy",
+      "year": "元和十五年三月（820）",
+      "sortYear": 820,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "穆宗见柳公权书迹，召为翰林侍书学士",
+      "body": "穆宗见柳公权的书迹后，授他右拾遗、翰林侍书学士。史书记问及书法时，柳公权借用笔提醒皇帝修身。",
+      "impact": "柳公权的任命可以按官历核对，问答则具体见于编年史的记述。",
+      "people": [
+        "t_muzong",
+        "t_liugongquan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "因见书迹而授官",
+        "t_liugongquan": "获任侍书学士"
+      },
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -157996,6 +159072,118 @@
         "v276_croc",
         "v275_han"
       ]
+    },
+    {
+      "id": "v277_obj_court",
+      "title": "宪宗暴崩和穆宗即位的史籍记载",
+      "subtitle": "读服药不豫、弑逆传言与正式即位的先后",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_xianzong",
+        "t_muzong",
+        "t_guo_yian"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "能确认的时间线\n\n820年正月，史籍记宪宗服药后不豫，随后在中和殿突然去世。太子李恒在闰正月正式即位。宪宗去世、京师宫廷处置和太极殿即位各有记日。\n\n不同书怎样写死因\n\n《旧唐书》写当时皆言陈弘志弑逆，并说史氏有所避讳。《新唐书》将陈弘志等反与帝崩相接记载。《资治通鉴》同时记录弑逆之说和宫中对外所称药发，并说外人不能明。服药与身体不适有记载，具体致死经过仍难靠这些文字坐实。\n\n宫中权力怎样过渡\n\n编年记梁守谦等拥太子，杀吐突承璀及澧王恽，又向京军发赏。起初的动向发生在正式即位之前。李恒即位后，二月尊生母郭氏为皇太后，属典礼和名位的另一步。",
+      "note": "参读《旧唐书》宪宗、穆宗纪、《新唐书》宪宗纪与《资治通鉴》。",
+      "sources": [
+        "v276_b",
+        "v277_xian",
+        "v277_new",
+        "v43t_jts16",
+        "v277_guo"
+      ]
+    },
+    {
+      "id": "v277_obj_hebei",
+      "title": "成德与卢龙的接任安排",
+      "subtitle": "同样请朝廷派人，州县、军士与新帅如何交接",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_muzong",
+        "t_wangchengyuan",
+        "t_wangtingcou",
+        "t_tianhongzheng",
+        "t_zhukerong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "成德先由谁暂管\n\n820年王承宗去世后，王承元暂理军务并密请朝廷命帅。唐廷任田弘正领成德、王承元去义成。军中反对移任，经历劝谕、赏给和处置后，王承元才离镇。他命原州军府财用留在镇州。\n\n卢龙怎样安排旧将与州县\n\n刘总请交出卢龙，又建议分置若干州，并将朱克融等旧将送京留用。朝廷采用部分建议，令张弘靖领卢龙、卢士玫另领瀛莫；朱克融一行未在京获职，后遣回。张弘靖与部众关系又因给赐和督责恶化。\n\n长庆元年两处怎样再变\n\n卢龙囚张弘靖并推朱克融留后；成德王廷凑所领牙军杀田弘正。两处都要看军士供用和地方关系，也有各自的换帅、调任和冲突经过。朝廷一纸任命与新帅在镇能否办事，是两个问题。",
+      "note": "据《资治通鉴》卷二百四十一、二百四十二与《旧唐书》相关列传。",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_wang",
+        "v273_wei",
+        "v277_zhu"
+      ]
+    },
+    {
+      "id": "v277_obj_tea",
+      "title": "王播请增榷茶课",
+      "subtitle": "每百钱加税五十的条文，能说明哪一种负担",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_muzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "增税条文的说法\n\n长庆元年王播以盐铁转运使身份提出增茶课，编年写在原榷茶额基础上每百钱加税五十。这里的比例对应当时的课额，无从推出全国茶叶的市价同时上升多少。\n\n谏官担忧什么\n\n李珏等说此前多事才设此类茶课，战事缓和以后应该减轻横敛。朝廷没有采纳。奏疏问百姓何时能减负，可从产地、商人、运输与卖茶者之间的关系理解，也要区分奏疏立场和实际账目。\n\n怎样和前代纪录相接\n\n德宗朝已有茶税和地方茶商活动的纪录。长庆的争论是既有榷茶制度上加课。税额由谁收到，如何透过交易转到人身上，仍须从产茶地区与征收方式分别查。",
+      "note": "据《资治通鉴》长庆元年五月条。原文为税课调整和谏议。",
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "id": "v277_obj_examination",
+      "title": "长庆元年贡举复试",
+      "subtitle": "贡举、请托、复试和官员贬迁各发生在哪一步",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_muzong",
+        "t_peidu",
+        "t_lideyu",
+        "t_yuanzhen"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "最初如何取士\n\n钱徽等掌贡举时，有同僚写信推荐熟悉考生。榜出后，有人向皇帝指责考试不公，理由包括录取者和官员的亲缘。被指为有请托的考生、写推荐信的人、负责取舍的主考，须分别查证。\n\n复试与处分\n\n皇帝询问翰林后，命王起等复试，随后黜去部分原录取者，钱徽等遭贬。《通鉴》叙推荐信及钱徽不愿出示私书，不能凭这一段核对每名考生的答卷表现。\n\n为什么后人会把它和党争并读\n\n编年随后用牛李分党解释长期政争。复试与人事争执可按长庆元年查证，后来多次分合及政策争论要分别考察，从这一次考试仍不能推出此后所有官员的立场。",
+      "note": "据《资治通鉴》长庆元年三、四月条与穆宗本纪。",
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "id": "v277_obj_treaty",
+      "title": "长庆唐蕃会盟与会盟碑",
+      "subtitle": "长安盟誓、逻些再盟和拉萨立碑分别是哪一年",
+      "symbol": "doc.text",
+      "image": null,
+      "people": [
+        "t_muzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先在长安商议\n\n821年吐蕃使者论讷罗到唐请盟，唐廷任刘元鼎为使。十月双方在长安城西盟誓。盟誓涉及停止冲突与相互往来，当年的边地战事仍需结合具体军报分别理解。\n\n次年赴逻些重盟\n\n刘元鼎一行随吐蕃使者归去，822年在逻些一方再盟，两地有各自的与盟官员和仪节。行程和盟文可结合《旧唐书》吐蕃传核查。\n\n碑在何处，记录什么\n\n823年在今拉萨大昭寺前刻立的会盟碑，以汉文和藏文记两方约定。碑是后续刻立的条约见证，821年长安仪式、822年逻些再盟、823年碑文纪年需要分开。此处以传世碑文与史书互参。",
+      "note": "据《资治通鉴》《旧唐书》吐蕃传及拉萨市政府有关会盟碑的资料。",
+      "sources": [
+        "v277_b",
+        "v277_tibet",
+        "v43t_jts16",
+        "v277_inscription"
+      ]
     }
   ],
   "sequence": [
@@ -165519,6 +166707,35 @@
         "v266_uyghur_new",
         "v266_sacrifice"
       ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_guo_yian",
+      "kind": "mother",
+      "sources": [
+        "v277_guo",
+        "v43t_jts16"
+      ],
+      "note": "穆宗李恒生母。"
+    },
+    {
+      "from": "t_guo_yian",
+      "to": "t_xianzong",
+      "kind": "spouse",
+      "sources": [
+        "v277_guo"
+      ],
+      "note": "李纯为广陵王时的王妃，后册贵妃。"
+    },
+    {
+      "from": "t_taihe_princess",
+      "to": "t_xianzong",
+      "kind": "father",
+      "sources": [
+        "v277_hui",
+        "v277_b"
+      ],
+      "note": "太和公主为宪宗之女。"
     }
   ],
   "articles": [
@@ -185895,7 +187112,10 @@
         "v275_chron",
         "v275_pei",
         "v276_b",
-        "v276_yang"
+        "v276_yang",
+        "v277_xian",
+        "v277_new",
+        "v43t_jts16"
       ],
       "sections": [
         {
@@ -186213,6 +187433,28 @@
             "v276_b",
             "v276_yang"
           ]
+        },
+        {
+          "id": "t_xianzong_v277_1",
+          "title": "正月暴崩的记载如何区分",
+          "text": "元和十五年宪宗服药后不豫，正月在中和殿突然去世。《旧唐书》记时人传陈弘志弑逆，《新唐书》把陈弘志等反与帝崩并记。《通鉴》还记录宫中所说药发，并说明外人无法得知。到闰正月，太子在太极殿正式即位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_guo_yian"
+          ],
+          "events": [
+            "v277_xian_dies",
+            "v277_eunuch_transfer",
+            "v277_mu_ascends",
+            "v277_jingling"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_xian",
+            "v277_new",
+            "v43t_jts16"
+          ]
         }
       ]
     },
@@ -186221,7 +187463,15 @@
       "title": "李恒：穆宗",
       "dek": "接手元和胜局后，河北控制迅速反复；军事供给、将帅更换和朝廷判断共同影响长庆政局。",
       "sources": [
-        "v43t_jts16"
+        "v43t_jts16",
+        "v276_b",
+        "v277_guo",
+        "v277_xian",
+        "v277_b",
+        "v277_wang",
+        "v277_zhu",
+        "v277_hui",
+        "v277_tibet"
       ],
       "sections": [
         {
@@ -186303,6 +187553,76 @@
           "events": [
             "v43t_hebei_reversal",
             "v43t_changqing_peace"
+          ]
+        },
+        {
+          "id": "t_muzong_v277_1",
+          "title": "即位次年才改元",
+          "text": "820年正月宪宗卒，李恒在闰正月于太极殿即位，二月尊生母郭氏为皇太后。翌年正月改元长庆。旧帝去世、宫中拥立、新帝受礼与改元各有日期。用元和十五年和长庆元年照看，可以读出这段过渡中宫廷与州道的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_guo_yian"
+          ],
+          "events": [
+            "v277_xian_dies",
+            "v277_mu_ascends",
+            "v277_guo_dowager",
+            "v277_changqing_year"
+          ],
+          "sources": [
+            "v276_b",
+            "v43t_jts16",
+            "v277_guo",
+            "v277_xian"
+          ]
+        },
+        {
+          "id": "t_muzong_v277_2",
+          "title": "从朝廷任命到河北军府实际交接",
+          "text": "成德王承元请朝廷派帅，田弘正接领后难获随军魏兵粮饷。卢龙刘总请退，朝廷又未能在长安安置朱克融等人。821年两地先后兵变。应沿各地人员、供给和州县归属查看，才能看出为什么中央任命有时未能落实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengyuan",
+            "t_tianhongzheng",
+            "t_wangtingcou",
+            "t_zhukerong"
+          ],
+          "events": [
+            "v277_wang_transfer",
+            "v277_zhu_returns",
+            "v277_lul_mutiny",
+            "v277_wei_soldiers",
+            "v277_tian_killed"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_wang",
+            "v277_zhu"
+          ]
+        },
+        {
+          "id": "t_muzong_v277_3",
+          "title": "同一年还要看税政、贡举和外交",
+          "text": "长庆元年王播请增茶课，谏官没有劝止。钱徽等掌贡举后又有复试。同年太和公主出塞，唐廷与吐蕃在长安盟誓。这些事务各有办理者，能与河北军事并列阅读。史书保留了朝廷在财政、选官和对外关系上分别留下的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_taihe_princess",
+            "t_yuanzhen",
+            "t_peidu"
+          ],
+          "events": [
+            "v277_tea_rise",
+            "v277_exam_recheck",
+            "v277_tai_depart",
+            "v277_tibet_pledge"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_hui",
+            "v277_tibet"
           ]
         }
       ]
@@ -342352,6 +343672,28 @@
             "v276_yang",
             "v276_liu"
           ]
+        },
+        {
+          "id": "t_tianhongzheng_v277_1",
+          "title": "从魏博赴成德为何需要另请军粮",
+          "text": "田弘正奉调成德时从魏博带兵随行。他担心镇州当地军士怀旧怨，请度支负责随军粮赐，反复申请没有获准，后来遣还魏兵。成德牙军不久发动兵变，田弘正及家属、属员多遇害。旧镇军籍和新驻地职责发生冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengyuan",
+            "t_wangtingcou",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_wang_transfer",
+            "v277_wei_soldiers",
+            "v277_tian_killed"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v273_wei",
+            "v277_wang"
+          ]
         }
       ],
       "sources": [
@@ -342362,7 +343704,9 @@
         "v271_jifu",
         "v276_b",
         "v276_yang",
-        "v276_liu"
+        "v276_liu",
+        "v277_b",
+        "v277_wang"
       ]
     },
     {
@@ -344642,6 +345986,773 @@
         "v275_chron",
         "v275_cheng",
         "v276_b"
+      ]
+    },
+    {
+      "person": "t_guo_yian",
+      "title": "郭氏怎样从广陵王妃到皇太后",
+      "dek": "郭子仪孙女，父郭暧，母升平公主。早年为广陵王李纯的妃，后为宪宗贵妃，李恒即位后尊为皇太后。",
+      "sections": [
+        {
+          "id": "t_guo_yian_v277_1",
+          "title": "从汾阳郭氏到广陵王妃",
+          "text": "郭氏祖父为郭子仪，父郭暧，母为升平公主。宪宗李纯尚为广陵王时，她成为王妃。史书从婚家和王府官名叙其早年。把郭氏亲缘、郭子仪的军功和后来李恒继位分别考察，可以避免把宫廷名位直接理解为前代军功的延续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guoziyi",
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_guo_dowager"
+          ],
+          "sources": [
+            "v277_guo",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_guo_yian_v277_2",
+          "title": "贵妃与皇后为何须分称",
+          "text": "李纯即位以后郭氏册为贵妃。正史载群臣曾请立后，宪宗没有举行册立。后人因其在穆宗朝的皇太后尊位或身后谥号而称皇后，写宪宗在位时仍宜依当时名号。王妃、贵妃、皇太后分别用于三个阶段，便于按史事查她当时的位置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_guo_dowager",
+            "v277_xian_dies"
+          ],
+          "sources": [
+            "v277_guo",
+            "v276_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_guo_yian_v277_3",
+          "title": "李恒的出生与储位",
+          "text": "郭氏生李恒。皇太子李宁去世后，李恒获立太子。宪宗晚年另有关于澧王的议论，史料称支持者包括吐突承璀。关于太子与其他皇子的安排，须从朝廷设立储位和宫廷变动分别读。史书提及太子曾咨询母舅郭钊，未载郭氏介入谋立。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_eunuch_transfer",
+            "v277_mu_ascends"
+          ],
+          "sources": [
+            "v277_guo",
+            "v276_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_guo_yian_v277_4",
+          "title": "在即位之后受尊为皇太后",
+          "text": "820年宪宗去世，李恒闰正月即位，二月尊郭氏皇太后。她以新帝生母身份受尊。此前临终与拥立有不同史料叙述，不能用她随后获皇太后称号倒推她参与那些事情。观察礼制宜先查尊号所在日期和当事人的家庭关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_xian_dies",
+            "v277_mu_ascends",
+            "v277_guo_dowager"
+          ],
+          "sources": [
+            "v277_guo",
+            "v276_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_guo_yian_v277_5",
+          "title": "兴庆宫礼仪怎样按月举行",
+          "text": "编年写郭太后住兴庆宫，穆宗朔望率百官到宫上寿。朔、望分别是每月起首和月圆时的日期。与授尊号时的仪节相比，这里是定期的朝廷礼仪。史家对供养奢侈有评价，具体支出多少仍要逐项核对。此外行礼也牵涉百官时间与宫廷动员。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_guo_dowager",
+            "v277_guo_court"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_guo",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_guo_yian_v277_6",
+          "title": "与公主和亲材料怎样并读",
+          "text": "穆宗朝的宫廷另有太和公主赴回鹘。她与郭氏同属宪宗家庭，但是新朝两条不同的礼仪线索：皇太后尊位与对外议亲分别安排。把公主册命、太后位号及穆宗在朝的任命合读，可以看见亲属身份如何按不同的政治场景落实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_taihe_princess",
+            "t_xianzong"
+          ],
+          "events": [
+            "v277_guo_court",
+            "v277_hui_envoys",
+            "v277_tai_depart"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_guo",
+            "v277_hui"
+          ]
+        }
+      ],
+      "sources": [
+        "v277_guo",
+        "v43t_jts16",
+        "v276_b",
+        "v277_hui"
+      ]
+    },
+    {
+      "person": "t_taihe_princess",
+      "title": "太和公主出塞之前，两方办了哪些礼仪",
+      "dek": "穆宗即位后唐廷推进和亲。821年原可汗去世，唐廷另册继任者，回鹘遣使迎公主，当年她自长安启行。",
+      "sections": [
+        {
+          "id": "t_taihe_princess_v277_1",
+          "title": "皇女的身份怎样进入和亲记录",
+          "text": "太和公主是宪宗之女、穆宗的姐妹。正史叙其和亲，将身份与唐廷遣使、回鹘可汗册立等事相接。不能凭和亲记载推定她的生母或日常生活全貌。先分清他人所称公主身份、朝廷决定出婚以及她随后实际出发三类事实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v277_tai_expense",
+            "v277_tai_depart"
+          ],
+          "sources": [
+            "v277_hui",
+            "v276_b",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_taihe_princess_v277_2",
+          "title": "宪宗时为什么未马上决定",
+          "text": "回鹘此前已多次请尚唐公主。元和用兵之际，有司估算和亲费用，宪宗先令使臣告以暂缓。史书所列金额属于当时估计。后来成行还要重办册使、迎亲和交通，不能把之前的估算直接写成公主出行的各项实付。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v275_uyghur_cost",
+            "v277_tai_expense"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_hui"
+          ]
+        },
+        {
+          "id": "t_taihe_princess_v277_3",
+          "title": "可汗更替带来一次新的册立",
+          "text": "长庆元年和亲办理中，回鹘保义可汗去世。唐廷派使给继任者授崇德可汗称号。册立和迎亲有各自的使节、诏命与时间。只有把继任者先辨认清楚，才能知道太和公主离京时，回鹘一方由哪位可汗主持接待。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_hui_new",
+            "v277_hui_envoys"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_hui"
+          ]
+        },
+        {
+          "id": "t_taihe_princess_v277_4",
+          "title": "回鹘使团先到，公主后来离开",
+          "text": "五月回鹘都督、宰相等来迎，七月太和公主从长安出发。受册、使团到京、女方启程并非同一日。史书所记出行牵涉接待、护送及路程。将各环节串接，可以看懂为什么和亲在编年中连续记了数个月，也能和回鹘本传相互核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v277_hui_new",
+            "v277_hui_envoys",
+            "v277_tai_depart"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_hui"
+          ]
+        },
+        {
+          "id": "t_taihe_princess_v277_5",
+          "title": "和亲与西北别处议盟各有对象",
+          "text": "同年唐廷还与吐蕃商议会盟，长安城西盟誓在十月。参加盟誓的使团另有身份与职责。太和公主所赴是回鹘，不能化为同吐蕃议盟的一部分。按不同的对象和行程分读，有助于理解穆宗朝北方、西方各路关系同时变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v277_tai_depart",
+            "v277_tibet_request",
+            "v277_tibet_pledge"
+          ],
+          "sources": [
+            "v277_b",
+            "v276_b",
+            "v277_hui"
+          ]
+        },
+        {
+          "id": "t_taihe_princess_v277_6",
+          "title": "启程以后哪些事仍需往后查",
+          "text": "长庆元年可靠纪日可见于回鹘使团与公主启行。出塞途中、到回鹘以后，以及后来居留的变化，史传另有记录，应按后续年份查证。这组材料首先解释她如何进入两方交涉。特定外交仪节和当事人在当地的长期处境，须各自理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_xianzong"
+          ],
+          "events": [
+            "v277_hui_new",
+            "v277_hui_envoys",
+            "v277_tai_depart"
+          ],
+          "sources": [
+            "v277_b",
+            "v276_b",
+            "v277_hui"
+          ]
+        }
+      ],
+      "sources": [
+        "v277_hui",
+        "v276_b",
+        "v277_b"
+      ]
+    },
+    {
+      "person": "t_wangchengyuan",
+      "title": "王承元为何请唐廷另派成德主帅",
+      "dek": "王承宗死后，成德将士推他掌军。王承元密请唐廷命帅，获授义成后离镇。田弘正接领成德。",
+      "sections": [
+        {
+          "id": "t_wangchengyuan_v277_1",
+          "title": "王承宗去世后军中为何推他",
+          "text": "王承元是王承宗弟，后者去世时子辈在长安。成德军中的人商量继任，王承元在部众劝请下暂理事务。他随后密表唐廷请另派主帅。军府保持运作与继承节度使是两步。阅读本传时要留意权知之类记载并不等于已经获授。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengzong",
+            "t_muzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_wang_dies",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangchengyuan_v277_2",
+          "title": "为何不愿按旧例称留后",
+          "text": "编年说王承元要求身边人勿以留后相称，又借参佐办理镇务。他请朝廷安排新帅。此举与818年以后成德恢复官爵相接，在地方交接仍会遇到军士对旧家庭的预期。行文称他暂理军务，是为了交代这段过渡中的办事范围。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v276_chengde_restored",
+            "v277_wang_dies"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangchengyuan_v277_3",
+          "title": "四个军镇同时换任怎么办",
+          "text": "唐廷调田弘正领成德、王承元去义成，又令刘悟转昭义、李愬领魏博。原有几处主帅就此换防。诏令让王承元能依官命离开，却要满足将士、幕僚和原军府经办事务的需要。成德交接耗时，也不能只按一张任命名册来理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_tianhongzheng",
+            "t_liuwu_zq",
+            "t_lisu"
+          ],
+          "events": [
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_wang",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_wangchengyuan_v277_4",
+          "title": "军士不放他走时如何交接",
+          "text": "诏命下后有将士反对他离镇。编年记王承元遣人宣读诏意，发家财并擢有劳者，还一度处置坚持阻拦的人，终于赴滑州。史书叙其处理经过，可从劝说、物资和惩处三方面分读。没有每名军士的记录，无法知道反对者是否出于同样原因。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_wang_dies",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangchengyuan_v277_5",
+          "title": "什么财用跟随主帅，什么留下",
+          "text": "王承元赴义成前，有将吏拟将镇州器用财货随他带走，他令留在当地。军府财用如何转接是一项实际问题。若维持旧军府当值与物资，仍须等待田弘正处理驻军和给付。后来度支拒给随行魏兵，也是不同名册与粮饷之间出现冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_tianhongzheng",
+            "t_wangtingcou"
+          ],
+          "events": [
+            "v277_wang_transfer",
+            "v277_wei_soldiers"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangchengyuan_v277_6",
+          "title": "与刘悟的移镇有什么相似处",
+          "text": "同样从旧军镇离开，刘悟是因归朝后被任义成，王承元是因先暂摄成德、再受诏接任义成。两人办事缘起并不相同。对照看，他们都要应付原部队与新辖区的关系；新地方能否进入稳定管理，则需继续看当地兵员供给和官员任事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuwu_zq",
+            "t_tianhongzheng",
+            "t_muzong"
+          ],
+          "events": [
+            "v276_liu_reassigned",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_wang"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_b",
+        "v277_wang",
+        "v273_wei",
+        "v277_b"
+      ]
+    },
+    {
+      "person": "t_wangtingcou",
+      "title": "王廷凑为何能从成德军将变成留后",
+      "dek": "又作王庭凑。821年成德牙军兵变，田弘正及其家属、属员多遇害，王廷凑自称留后。朝廷另命牛元翼任节度，深州随后受围。",
+      "sections": [
+        {
+          "id": "t_wangtingcou_v277_1",
+          "title": "在田弘正之前成德怎样换帅",
+          "text": "王承宗去世后，王承元暂理成德并请朝廷派人。唐廷派田弘正领镇，成德旧军仍在当地。王廷凑本是成德军将，是田弘正到镇后所遇部众的一员。按成德自己的时间线读，可以看清朝廷正式任命与军队内部的权力关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangchengzong",
+            "t_wangchengyuan",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_wang_dies",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangtingcou_v277_2",
+          "title": "食粮和军籍为什么要特别请拨",
+          "text": "田弘正从魏博调成德，留一批旧魏兵自卫，请度支供给。度支以魏、镇兵各有定额为由不准。数次上表后，田弘正遣还魏兵。编年又记成德应得的赏钱迟未送到。原有成德兵、随来的魏兵分属不同账目，给赐不能互相代替。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_wei_soldiers",
+            "v277_tian_killed"
+          ],
+          "sources": [
+            "v277_b",
+            "v273_wei",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangtingcou_v277_3",
+          "title": "兵变怎样牵连府内与家属",
+          "text": "七月王廷凑结牙军作乱，田弘正及同在军府的属员、家属多人遇害。王廷凑自称留后，迫监军代奏。编年将待遇与旧怨列为不满的背景，直接组织行动仍有具体的人。死难人数见于史传估记，不能由此逐户列出受害家口。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_muzong",
+            "t_wangchengyuan"
+          ],
+          "events": [
+            "v277_tian_killed"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_wang",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_wangtingcou_v277_4",
+          "title": "镇州自领与深州任命为何并存",
+          "text": "成德兵变没有让各州立即转而服从王廷凑。牛元翼在深州得到正式任命。王廷凑又围深州，朝廷另派行营处置。以各驻地分读，可以理解为何朝廷在一处任官、又要应对另一处自行领军；称号和能否进入州府分属不同事实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_peidu",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_tian_killed",
+            "v277_niu_appointed",
+            "v277_hebei_command"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangtingcou_v277_5",
+          "title": "田氏家人怎样应对变故",
+          "text": "田弘正之子田布后来受诏领魏博。史书写他在丧中到镇，又出售旧产颁给士卒。田布在魏博处理父丧和军心的方式，与成德府内王廷凑自领的情况不同。将两地事件放在同一时间看，更能看见士卒家庭和旧主关系如何影响任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_lisu",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_tian_killed",
+            "v277_tian_bu",
+            "v277_niu_appointed"
+          ],
+          "sources": [
+            "v277_b",
+            "v273_wei",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_wangtingcou_v277_6",
+          "title": "成德与卢龙都是如何进入朝议",
+          "text": "王廷凑在镇州自领，朱克融在卢龙被拥为留后，唐廷需要恢复对两处州县的联系。史书记下刘悟未赴幽州及裴度受命主持镇州行营，都能核对八月以后朝廷实际采取的办法。两处后续赦授和深州局势仍需按长庆二年查读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhukerong",
+            "t_muzong",
+            "t_peidu"
+          ],
+          "events": [
+            "v277_liu_refuses",
+            "v277_niu_appointed",
+            "v277_hebei_command"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_wang",
+            "v277_zhu"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_wang",
+        "v273_wei",
+        "v277_zhu"
+      ]
+    },
+    {
+      "person": "t_zhukerong",
+      "title": "朱克融如何从赴京求官回到卢龙领军",
+      "dek": "刘总归朝前把朱克融等旧将送往京师，后又遣还。821年卢龙牙军囚张弘靖，拥朱克融主持军镇。",
+      "sections": [
+        {
+          "id": "t_zhukerong_v277_1",
+          "title": "朱滔孙怎样在卢龙任军将",
+          "text": "朱克融是朱滔之孙，早先在刘总所领卢龙任军将。刘总决定离镇时将若干旧将送到长安，希望任用以安置人心。朱克融在这批人中。家族与本地经历能说明他为何在军中容易被认识，朝廷后来是否授节仍须另看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liuwu_zq",
+            "t_zhutao"
+          ],
+          "events": [
+            "v277_liu_zong",
+            "v277_zhu_returns"
+          ],
+          "sources": [
+            "v277_zhu",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_zhukerong_v277_2",
+          "title": "长安没有安排这些人的职事",
+          "text": "刘总送朱克融等赴京，并没有使他们直接取得官职。史书说一行人久居京师，衣食一度困难。他们后来被命回原军。返回各自旧单位和被派往其他地方任用，结果不同。此处可观察诏书上的安置意向怎样到了生活所需的地步。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liuwu_zq"
+          ],
+          "events": [
+            "v277_zhu_returns",
+            "v277_lul_servants"
+          ],
+          "sources": [
+            "v277_zhu",
+            "v276_b"
+          ]
+        },
+        {
+          "id": "t_zhukerong_v277_3",
+          "title": "军士所盼的赏给与实际领到的差别",
+          "text": "卢龙交接时诏给军士赏钱、民户给复，张弘靖到任后留部分钱作军府杂用。编年还载幕僚裁减粮赐、对军士督责过严。士卒对待他们的新帅并非只看官职，多项给付与管理方式共同影响军中关系。这里要区分诏定总额与分发。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_lul_servants",
+            "v277_lul_mutiny"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_zhu"
+          ]
+        },
+        {
+          "id": "t_zhukerong_v277_4",
+          "title": "朱克融怎样被军中推为留后",
+          "text": "兵变囚张弘靖并杀部分幕僚后，士卒起初曾请求其继续主持。其父朱洄因病辞谢，军中遂推朱克融暂领。这个过程先在卢龙内部发生，朝廷获报后才再议人选。军府有临时负责人，不能据此直接写成当日已获中央节度任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liuwu_zq"
+          ],
+          "events": [
+            "v277_lul_mutiny",
+            "v277_liu_refuses"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_zhu"
+          ]
+        },
+        {
+          "id": "t_zhukerong_v277_5",
+          "title": "瀛莫为何仍受幽州影响",
+          "text": "朝廷另划瀛莫给卢士玫，但史书称瀛莫将士之家多在幽州。朱克融的部队进入莫州，随后瀛州另有兵变。原来的军队、家属和州界不一定同时变化。读分置诏命还须对照旧有家庭与任职联系，才能解释辖地何以仍会受别州影响。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_wangtingcou"
+          ],
+          "events": [
+            "v277_liu_zong",
+            "v277_mo_family"
+          ],
+          "sources": [
+            "v276_b",
+            "v277_b",
+            "v277_zhu"
+          ]
+        },
+        {
+          "id": "t_zhukerong_v277_6",
+          "title": "拒赴卢龙的刘悟说明什么",
+          "text": "唐廷一度安排刘悟领卢龙。刘悟因朱克融已掌军，建议暂授朱节钺，自己仍领昭义。此次调任没有实施。与成德先请朝命后移镇的做法相对，卢龙在兵变后先由军中推帅，中央如何承认局面尚有后续变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuwu_zq",
+            "t_wangchengyuan",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_liu_refuses",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_zhu",
+            "v277_wang"
+          ]
+        }
+      ],
+      "sources": [
+        "v277_zhu",
+        "v276_b",
+        "v277_b",
+        "v277_wang"
+      ]
+    },
+    {
+      "person": "t_yuanzhen",
+      "title": "元稹的诗如何传到穆宗东宫",
+      "dek": "曾与白居易同应制科，任御史时因敷水驿冲突受贬。诗篇传入东宫，穆宗即位后擢任知制诰。",
+      "sections": [
+        {
+          "id": "t_yuanzhen_v277_1",
+          "title": "与白居易同应制科",
+          "text": "元稹曾与白居易同应806年制科。两人策对后先后任官，也保持诗文往来。制科资料适合了解如何被选任，后来诗篇流传入宫属于另一种经历。将较早应试和穆宗朝的知制诰分别查读，可见文人在不同的场合以不同方式进入朝政。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_xianzong",
+            "t_muzong"
+          ],
+          "events": [
+            "v271_exam_806",
+            "v277_yuan_poems"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166"
+          ]
+        },
+        {
+          "id": "t_yuanzhen_v277_2",
+          "title": "御史出使与驿站冲突",
+          "text": "元稹在宪宗朝曾任御史、出使地方。敷水驿发生与内官的冲突后，受到贬调。白居易和他人就处置进言。驿站是公务往来落脚之所，该案也与御史出行和宫中人员的关系有关。此事不同于他后来因诗受到赏识的途径，可按任官时间分别查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_xianzong"
+          ],
+          "events": [
+            "v272_fushui",
+            "v277_yuan_poems"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166"
+          ]
+        },
+        {
+          "id": "t_yuanzhen_v277_3",
+          "title": "诗作通过什么途径传到东宫",
+          "text": "编年写穆宗在东宫曾听到有人诵元稹的诗，后来又由过去与元稹相识的崔潭峻献诗篇给皇帝。由完成一首诗到有人传播、再到进献上闻，是三个过程。史书记录的篇数是它所叙这次进献的规模，不能概括元稹全部作品。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_baijuyi"
+          ],
+          "events": [
+            "v277_mu_ascends",
+            "v277_yuan_poems"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166"
+          ]
+        },
+        {
+          "id": "t_yuanzhen_v277_4",
+          "title": "知制诰和诗文传播有什么关系",
+          "text": "820年元稹擢祠部郎中、知制诰。诏命草拟与个人写诗并非同一职责；编年记因诗被注意，随后有正式任命，也有同朝人议论。地方任职和中央办理制诰的差异，使他后来可以出现在皇帝向翰林询问选举问题的场合。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v277_yuan_poems",
+            "v277_exam_recheck"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166"
+          ]
+        },
+        {
+          "id": "t_yuanzhen_v277_5",
+          "title": "长庆贡举案中他说了什么",
+          "text": "821年有人指责钱徽所取贡举不公，穆宗问翰林学士。编年记元稹与李德裕等赞同质疑，朝廷随后组织复试。答复、复试任命和宋人编年所称牛李党争各有层次，不能凭这一案推定他和同僚在此后一切决策中的关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v277_exam_recheck"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_yuanzhen_v277_6",
+          "title": "两代帝王间的履历怎样接续",
+          "text": "元和年间元稹经历制科、御史任事和贬调；穆宗即位后，诗被进献而后知制诰。两段可以从朝廷如何取士选官连着读，也可以从诗歌怎样传播观察。只从宫中爱读他的诗，不能解释其更早的行政经历；只从官历也难见其文章为什么被听到。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_muzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v271_exam_806",
+            "v272_fushui",
+            "v277_yuan_poems",
+            "v277_exam_recheck"
+          ],
+          "sources": [
+            "v276_b",
+            "v60_jts166"
+          ]
+        }
+      ],
+      "sources": [
+        "v276_b",
+        "v60_jts166",
+        "v43t_jts16"
       ]
     }
   ],
@@ -381147,6 +383258,240 @@
         "v276_b",
         "v276_huang"
       ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_guo_yian",
+      "role": "其即位后受尊为皇太后的生母",
+      "inverse": "即位后尊她为皇太后的儿子",
+      "note": "郭氏在宪宗朝为贵妃。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_guo",
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_taihe_princess",
+      "role": "在长庆元年出塞和亲的姐妹",
+      "inverse": "在位时送她赴回鹘的兄弟",
+      "note": "先接待迎亲使团，七月公主离京。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_hui"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_wangchengyuan",
+      "role": "暂摄成德后请求朝廷另命主帅的节帅",
+      "inverse": "任他由成德移往义成的皇帝",
+      "note": "王承元后赴滑州。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_wangtingcou",
+      "role": "在成德兵变后自领军务的军将",
+      "inverse": "在位时成德再变、另命牛元翼任事的皇帝",
+      "note": "田弘正遇害后围深州。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_b",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_zhukerong",
+      "role": "卢龙兵变后被军中推为留后的旧将",
+      "inverse": "命张弘靖赴镇、获报兵变的皇帝",
+      "note": "刘悟随后未曾赴幽州。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_zhu"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_yuanzhen",
+      "role": "即位后擢为知制诰的诗人",
+      "inverse": "闻诗后授其知制诰的皇帝",
+      "note": "821年又在贡举议论中受询。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v43t_jts16",
+        "v60_jts166"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_tianhongzheng",
+      "role": "由魏博调往成德、在镇州遇害的节帅",
+      "inverse": "任他由魏博移镇成德的皇帝",
+      "note": "随行魏兵的军饷请拨未获允。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_liuwu_zq",
+      "role": "由义成调昭义、后来未赴卢龙的节帅",
+      "inverse": "改授其昭义并一度议移卢龙的皇帝",
+      "note": "刘悟奏论卢龙形势，仍领昭义。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_b",
+        "v277_zhu"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_lisu",
+      "role": "改领魏博、病中未及出兵的将领",
+      "inverse": "在成德交接时命他领魏博的皇帝",
+      "note": "田布后接魏博。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_b"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_liguangyan",
+      "role": "泾州求援时安抚邠宁部众的节帅",
+      "inverse": "在位时命边军应援泾州的皇帝",
+      "note": "士卒曾议京军赏与日常衣资的差别。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_wangchengzong",
+      "role": "在镇州去世、其弟暂摄军务的成德节帅",
+      "inverse": "其在位初年受报成德换帅的皇帝",
+      "note": "王承元暂摄后密请命帅。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_huangfubo",
+      "role": "在他即位后被贬的财计官",
+      "inverse": "即位之初贬他为崖州司户的皇帝",
+      "note": "此前皇甫镈兼相掌度支。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_wangbo",
+      "role": "任盐铁转运使、奏增榷茶课的官员",
+      "inverse": "在其奏议后未采谏官意见的皇帝",
+      "note": "长庆元年五月增加茶课。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_guo_yian",
+      "role": "由王妃册为贵妃的配偶",
+      "inverse": "其任王妃与贵妃期间的皇帝",
+      "note": "郭氏在宪宗在世时未册立皇后。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_guo",
+        "v276_b"
+      ]
+    },
+    {
+      "from": "t_xianzong",
+      "to": "t_taihe_princess",
+      "role": "其去世后赴回鹘和亲的女儿",
+      "inverse": "其父、元和朝皇帝",
+      "note": "长庆元年离京。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_hui",
+        "v277_b"
+      ]
+    },
+    {
+      "from": "t_guoziyi",
+      "to": "t_guo_yian",
+      "role": "郭暧之女、后来获尊皇太后的孙女",
+      "inverse": "父亲郭暧的父亲",
+      "note": "《旧唐书》以后妃传记其家世。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_guo"
+      ]
+    },
+    {
+      "from": "t_wangchengzong",
+      "to": "t_wangchengyuan",
+      "role": "自己去世后暂主成德军务的弟弟",
+      "inverse": "其去世后暂理镇务的兄长",
+      "note": "其后王承元密请朝廷命帅。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v276_b",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_tianhongzheng",
+      "to": "t_wangtingcou",
+      "role": "在成德领牙军、后来发动兵变的军将",
+      "inverse": "自己兵变时遇害的成德节度使",
+      "note": "821年成德府中多人遇害。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_b",
+        "v273_wei",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_zhukerong",
+      "to": "t_liuwu_zq",
+      "role": "朝廷拟派代任卢龙但未赴镇的节帅",
+      "inverse": "留在卢龙自领军务的旧将",
+      "note": "刘悟仍任昭义节度。",
+      "period": "元和末与长庆初",
+      "sources": [
+        "v277_b",
+        "v277_zhu"
+      ]
     }
   ],
   "dynasties": [
@@ -390021,7 +392366,9 @@
         "t_liuwu_zq",
         "t_yangyuling",
         "t_libo_yuanhe",
-        "t_huangfubo"
+        "t_huangfubo",
+        "t_guo_yian",
+        "t_taihe_princess"
       ],
       "events": [
         "v43t_shunzong_transfer",
@@ -390237,7 +392584,10 @@
         "v276_caohua",
         "v276_border_pay_819",
         "v276_liao_memorial",
-        "v276_southern_debate"
+        "v276_southern_debate",
+        "v277_xian_dies",
+        "v277_eunuch_transfer",
+        "v277_mu_ascends"
       ],
       "sources": [
         "v43t_jts14",
@@ -390299,7 +392649,10 @@
         "v276_bo",
         "v276_huang",
         "v276_relic",
-        "v276_croc"
+        "v276_croc",
+        "v277_xian",
+        "v277_new",
+        "v277_guo"
       ],
       "note": ""
     },
@@ -390316,17 +392669,77 @@
         "t_peidu",
         "t_lideyu",
         "t_baijuyi",
-        "t_liugongquan"
+        "t_liugongquan",
+        "t_guo_yian",
+        "t_taihe_princess",
+        "t_wangchengyuan",
+        "t_wangtingcou",
+        "t_zhukerong",
+        "t_yuanzhen",
+        "t_tianhongzheng",
+        "t_liuwu_zq",
+        "t_lisu",
+        "t_liguangyan",
+        "t_wangchengzong",
+        "t_huangfubo",
+        "t_wangbo"
       ],
       "events": [
         "v43t_hebei_reversal",
         "v43t_changqing_peace",
-        "v61t_e02"
+        "v61t_e02",
+        "v277_xian_dies",
+        "v277_eunuch_transfer",
+        "v277_guard_awards",
+        "v277_mu_ascends",
+        "v277_huang_exile",
+        "v277_guo_dowager",
+        "v277_yuan_poems",
+        "v277_jingling",
+        "v277_wang_dies",
+        "v277_wang_transfer",
+        "v277_border_pay",
+        "v277_changqing_year",
+        "v277_liu_zong",
+        "v277_lul_servants",
+        "v277_zhu_returns",
+        "v277_exam_recheck",
+        "v277_hui_new",
+        "v277_tea_rise",
+        "v277_hui_envoys",
+        "v277_lul_mutiny",
+        "v277_liu_refuses",
+        "v277_tai_depart",
+        "v277_wei_soldiers",
+        "v277_tian_killed",
+        "v277_mo_family",
+        "v277_niu_appointed",
+        "v277_tian_bu",
+        "v277_tibet_request",
+        "v277_tibet_pledge",
+        "v277_guo_court",
+        "v277_linghu_workers",
+        "v277_palace_pond",
+        "v277_tai_expense",
+        "v277_hebei_command",
+        "v277_liu_calligraphy"
       ],
       "sources": [
         "v43t_jts16",
         "v60_jts166",
-        "v60_jts165"
+        "v60_jts165",
+        "v276_b",
+        "v273_wei",
+        "v276_yang",
+        "v277_b",
+        "v277_xian",
+        "v277_new",
+        "v277_guo",
+        "v277_wang",
+        "v277_zhu",
+        "v277_hui",
+        "v277_inscription",
+        "v277_tibet"
       ],
       "note": ""
     },

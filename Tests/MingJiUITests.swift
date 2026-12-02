@@ -6607,6 +6607,111 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV277MuzongSequenceLeadsToEarlyReignReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let sequence = app.tabBars.buttons["帝序"]
+        XCTAssertTrue(sequence.waitForExistence(timeout: 10))
+        sequence.tap()
+        let reign = app.buttons["succession_t_15"]
+        reachReadingLink(reign, in: app)
+        reign.tap()
+        let hero = app.buttons["personHero"]
+        XCTAssertTrue(hero.waitForExistence(timeout: 8))
+        hero.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李恒")
+        shot("v277-muzong-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["即位次年才改元"], in: app, attempts: 16)
+        shot("v277-muzong-reading", app)
+    }
+
+    @MainActor func testV277SuccessionKeepsCauseOfDeathUncertain() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("死因记载有异")
+        let result = app.buttons["search_event_v277_xian_dies"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["元和十五年正月（820）"].exists)
+        shot("v277-succession-event", app)
+        let reading = app.buttons["eventObject_v277_obj_court"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["宪宗暴崩和穆宗即位的史籍记载"].waitForExistence(timeout: 8))
+        let differing = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "具体致死经过仍难")).firstMatch
+        reach(differing, in: app)
+        shot("v277-succession-reading", app)
+    }
+
+    @MainActor func testV277ChengdeChangesLeadToComparativeReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("王承元移任义成")
+        let result = app.buttons["search_event_v277_wang_transfer"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v277-transfer-event", app)
+        let reading = app.buttons["eventObject_v277_obj_hebei"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["成德与卢龙的接任安排"].waitForExistence(timeout: 8))
+        let provisioning = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "原州军府财用留在镇州")).firstMatch
+        reach(provisioning, in: app)
+        shot("v277-transfer-reading", app)
+    }
+
+    @MainActor func testV277ChangqingTreatyDistinguishesThreeDates() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("在长安城西盟誓")
+        let result = app.buttons["search_event_v277_tibet_pledge"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["长庆元年十月（821）"].exists)
+        let reading = app.buttons["eventObject_v277_obj_treaty"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["长庆唐蕃会盟与会盟碑"].waitForExistence(timeout: 8))
+        let dates = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "823年碑文纪年")).firstMatch
+        reach(dates, in: app)
+        shot("v277-treaty-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let monument = app.buttons["source_v277_inscription"]
+        reach(monument, in: app)
+        XCTAssertLessThan(monument.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v277-treaty-sources", app)
+    }
+
     @MainActor func testV276ZiqingDivisionAndAppointment() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
