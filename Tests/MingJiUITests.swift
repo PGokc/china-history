@@ -6607,6 +6607,118 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV279JingzongAccessionDistinguishesTwoCeremonies() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李湛柩前承统")
+        let result = app.buttons["search_event_v279_jing_accession"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["长庆四年正月（824）"].exists)
+        shot("v279-accession-event", app)
+        let reading = app.buttons["eventObject_v279_obj_accession"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["敬宗受册与两宫尊号"].waitForExistence(timeout: 8))
+        let ceremonies = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "丙子宝册礼毕")).firstMatch
+        reach(ceremonies, in: app)
+        shot("v279-accession-reading", app)
+    }
+
+    @MainActor func testV279JingzongMotherLinksToWangReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("尊生母王氏为皇太后")
+        let result = app.buttons["search_event_v279_mother_dowager"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v279-dowager-event", app)
+
+        let mother = app.buttons["explore_t_wang_gongxi"]
+        app.swipeUp()
+        reach(mother, in: app)
+        XCTAssertLessThan(mother.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        mother.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "王氏")
+        shot("v279-wang-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["早年如何进入太子宫"], in: app)
+        shot("v279-wang-reading", app)
+    }
+
+    @MainActor func testV279OfficeDisputeSeparatesAppointments() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("韩愈和李绅官职")
+        let result = app.buttons["search_event_v279_two_transfers"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let reading = app.buttons["eventObject_v279_obj_office"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["韩愈与李绅的台参与职事争论"].waitForExistence(timeout: 8))
+        let later = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "翌年端州之贬另有所指")).firstMatch
+        reach(later, in: app)
+        shot("v279-office-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let biography = app.buttons["source_v279_shen"]
+        reach(biography, in: app)
+        XCTAssertLessThan(biography.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v279-office-sources", app)
+    }
+
+    @MainActor func testV279PalaceMaterialsLeadsToLaborReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("木石改供山陵")
+        let result = app.buttons["search_event_v279_timber"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v279-timber-event", app)
+        let reading = app.buttons["eventObject_v279_obj_materials"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["别殿木石、山陵和地方役工"].waitForExistence(timeout: 8))
+        let labor = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "难以通行的山地也需要人力")).firstMatch
+        reach(labor, in: app)
+        shot("v279-timber-reading", app)
+    }
+
     @MainActor func testV278ShenzhouAppointmentAndSiegeReadSeparately() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

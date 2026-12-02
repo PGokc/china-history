@@ -6379,3 +6379,29 @@ if d['version'] >= 252:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V252 PASS: Hebei relief stages, salt proposals, investigative limits, Hangzhou chronology and five readings verified')
+
+if d['version'] >= 253:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ additions = [row for row in records.values() if row['id'].startswith('v279_')]
+ assert len(additions) >= 37 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(contexts['t_muzong']['events']) | set(contexts['t_jingzong']['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert {'v279_monitoring','v279_mu_death','v279_jing_accession','v279_burial'} <= set(contexts['t_muzong']['events']) & set(contexts['t_jingzong']['events'])
+ assert '癸酉柩前即位' in items['v279_obj_accession']['body'] and '丙子宝册礼毕' in items['v279_obj_accession']['body']
+ assert records['v279_grand_dowager']['people'] == ['t_jingzong','t_guo_yian']
+ assert records['v279_mother_dowager']['people'] == ['t_jingzong','t_wang_gongxi']
+ assert any(row['from'] == 't_jingzong' and row['to'] == 't_wang_gongxi' and row['kind'] == 'mother' for row in d['familyLinks'])
+ assert records['v279_taican']['sortYear'] < records['v279_li_demoted']['sortYear']
+ assert 'v278_obj_lake' in records['v279_lake_record']['objects']
+ for pid in ('t_wang_gongxi','t_lishen_tang','t_liugongchuo','t_wangshoucheng','t_licheng_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v279_')]
+  assert len(sections) == 6 and pid in set(contexts['t_muzong']['people']) | set(contexts['t_jingzong']['people'])
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('accession','office','materials','ordination','audience'):
+  item = items['v279_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V253 PASS: separate accession and investiture, two dowagers, distinct office disputes and five readings verified')
