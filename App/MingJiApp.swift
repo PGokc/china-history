@@ -1,7 +1,16 @@
 import SwiftUI
+import OSLog
 
 @main struct MingJiApp: App {
-    private let result = Result { try HistoryStore() }
+    private let result = Result {
+        do {
+            return try HistoryStore()
+        } catch {
+            Logger(subsystem: "com.huangxianchao.mingji", category: "Content")
+                .error("Could not load bundled history: \(String(describing: error), privacy: .public)")
+            throw error
+        }
+    }
     var body: some Scene {
         WindowGroup {
             switch result {

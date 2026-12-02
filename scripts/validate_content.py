@@ -5,6 +5,8 @@ from collections import Counter
 from PIL import Image
 R=Path(__file__).resolve().parents[1];d=json.loads((R/'App/Resources/history.json').read_text())
 people={p['id']:p for p in d['people']};sources={s['id']:s for s in d['sources']}
+for record in (*d['people'], *d['associations']):
+ assert isinstance(record.get('note'),str),('missing required note',record.get('id',record.get('from')))
 def image_path(name):
  for extension in ['jpg','png']:
   path=R/'App/Resources'/f'{name}.{extension}'
@@ -5012,7 +5014,28 @@ if d['version'] >= 185:
  }
  for pid, path_events in wei_division_paths.items():
   sections=articles[pid]['sections']
-  assert len(sections)>=6 and all('_v211_' in section['id'] for section in sections)
-  assert set(path_events)<={eid for section in sections for eid in section['events']},pid
+  division_sections=[section for section in sections if '_v211_' in section['id']]
+  assert len(division_sections)>=6
+  assert set(path_events)<={eid for section in division_sections for eid in section['events']},pid
   assert all(section['sources'] and section['people'] and section['events'] for section in sections),pid
  print('V185 PASS: the two Wei courts connect the military commands to migration, provisioning and new capitals')
+
+if d['version'] >= 186:
+ qi_zhou_events={event['id']:event for event in d['events'] if event['id'].startswith('v212_')}
+ assert len(qi_zhou_events)==15
+ assert {event['category'] for event in qi_zhou_events.values()}=={'政治','军事','文化','经济','社会'}
+ assert qi_zhou_events['v212_six']['sortYear']==556
+ yubi=next(event for event in d['events'] if event['id']=='v53ns_m10')
+ assert yubi['peopleRoles']['ns_wei_xiaokuan']=='玉壁守将'
+ qi_zhou_paths={
+  'ns_su_chuo': {'v212_levies','v212_grain','v212_six'},
+  'ns_wei_xiaokuan': {'v53ns_m10','v212_road','v208_s06'},
+  'ns_qiwenxuan': {'v212_succession','v53ns_p19','v212_coin'},
+  'ns_zhou_xiaomin': {'v212_six','v53ns_p20','v212_market','v212_relief','v212_deposed'},
+ }
+ for pid, required_events in qi_zhou_paths.items():
+  sections=articles[pid]['sections']
+  assert len(sections)>=6 and all('_v212_' in section['id'] for section in sections)
+  assert required_events<={eid for section in sections for eid in section['events']},pid
+  assert all(section['people'] and section['sources'] and section['events'] for section in sections),pid
+ print('V186 PASS: Yubi, the Six Articles and the dynastic transfers link military and civil institutions to their sources')

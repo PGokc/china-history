@@ -6607,6 +6607,33 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV212YubiDefenderDistinguishesRumorFromHistory() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("韦孝宽")
+        let defender = app.buttons["search_person_ns_wei_xiaokuan"]
+        XCTAssertTrue(defender.waitForExistence(timeout: 5))
+        defender.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["高欢遇伤的传闻为何需要另读"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "编年史把它写作讹传"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v212-yubi-defender-reading", app)
+        openChapterSources("ns_wei_xiaokuan_v212_3", in: app)
+        XCTAssertTrue(app.buttons["source_v212_wei"].waitForExistence(timeout: 5))
+        shot("v212-yubi-defender-sources", app)
+    }
+
     @MainActor func testV211EasternWeiRelocationShowsBothCommunities() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
