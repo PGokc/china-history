@@ -6607,6 +6607,66 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV246NanzhaoBattleLinksLaterInscriptionAndRuler() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("仲通兵败西洱河")
+        let result = app.buttons["search_event_v246_first_nanzhao"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["天宝十载四月（751）"].exists)
+        shot("v246-nanzhao-battle", app)
+
+        let artifact = app.buttons["eventObject_v246_obj_dehua"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["南诏德化碑"].firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["766年太和城所立，回述天宝年间的战事"].exists)
+        shot("v246-dehua-stele", app)
+        let ruler = app.buttons["explore_t_geluofeng"]
+        reach(ruler, in: app)
+        ruler.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "阁罗凤")
+        shot("v246-geluofeng", app)
+    }
+
+    @MainActor func testV246HorseFodderLedgerShowsExcavationEvidence() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("驿馆马料账")
+        let result = app.buttons["search_event_v246_horses"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let artifact = app.buttons["eventObject_v246_obj_horse"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["交河郡长行坊支贮马料文卷"].firstMatch.waitForExistence(timeout: 5))
+        shot("v246-horse-ledger", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let study = app.buttons["source_v246_horse"]
+        reach(study, in: app)
+        XCTAssertLessThan(study.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v246-horse-source", app)
+    }
+
     @MainActor func testV245WeiJianCaseLinksHuangfuBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

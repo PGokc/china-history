@@ -5673,3 +5673,15 @@ if d['version']>=219:
  assert records['v245_huaqing']['objects']==['v245_obj_huaqing']
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_gaoxianzhi','t_huangfuweiming','t_yangshenjing'))
  print('V219 PASS: dated Tianbao proceedings, household evidence and palace archaeology linked')
+
+if d['version']>=220:
+ records={row['id']:row for row in d['events']}
+ assert [records['v246_'+key]['sortYear'] for key in ('ge_succeeds','yunnan','first_nanzhao','tibet_alliance','second_nanzhao')]==[748,750,751,752,754]
+ assert records['v246_first_nanzhao']['objects']==['v246_obj_dehua']
+ assert {'v246_obj_dehua','v244_obj_taihe'}<=set(records['v246_second_nanzhao']['objects'])
+ assert records['v246_horses']['objects']==['v246_obj_horse']
+ assert records['v244_suyab']['sortYear']==739 and records['v246_talas']['sortYear']==751
+ assert records['v246_shenwu']['sortYear']==749 and records['v246_shence']['sortYear']==754
+ assert ('t_geluofeng','t_piluoge','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_geluofeng','t_geshuhan','t_fengchangqing'))
+ print('V220 PASS: distinct campaigns, Nanzhao succession, inscriptions and post provisioning connected')
