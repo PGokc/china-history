@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV237RuizongRestorationLinksLiuYouqiuBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("睿宗再即帝位")
+        let result = app.buttons["search_event_v237_restore"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["唐隆元年六月24日（710）"].exists)
+        shot("v237-ruizong-restoration", app)
+
+        let adviser = app.buttons["explore_t_liuyouqiu"]
+        reach(adviser, in: app)
+        adviser.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["少帝让位前的劝进"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李重茂暂仍在位"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v237-liu-youqiu", app)
+    }
+
+    @MainActor func testV237JingyunBellLinksObjectAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("景龙观铸景云钟")
+        let result = app.buttons["search_event_v237_bell"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let bell = app.buttons["eventObject_v237_obj_jingyun_bell"]
+        reach(bell, in: app)
+        bell.tap()
+        XCTAssertTrue(app.staticTexts["景云钟"].firstMatch.waitForExistence(timeout: 5))
+        shot("v237-jingyun-bell", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v237_bell"], in: app)
+        let records = app.buttons["source_v237_dao"]
+        reach(records, in: app)
+        XCTAssertLessThan(records.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v237-jingyun-sources", app)
+    }
+
     @MainActor func testV236JinchengBetrothalLinksPrincessBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

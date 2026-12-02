@@ -7,7 +7,7 @@ enum EventChronology {
         let month = #"(?:正|冬|腊|臘|十[一二]?|[一二三四五六七八九]|[0-9]{1,2})"#
         let year = #"^(?:([0-9]{3,4})年|[^0-9年月—–至－-]+年)"#
         return try! NSRegularExpression(
-            pattern: year + #"[春夏秋冬]?\s*([闰閏]?)(\#(month))(?:月|[—–至－-][闰閏]?\#(month)月)"#
+            pattern: year + #"[春夏秋冬]?\s*([闰閏]?)(\#(month))(?:月(?:([0-9]{1,2})日)?|[—–至－-][闰閏]?\#(month)月)"#
         )
     }()
     private static let monthNumbers = [
@@ -29,16 +29,16 @@ enum EventChronology {
         let b = year(rhs, placement: right) ?? Int.max
         guard a == b else { return a < b }
         if a != Int.max {
-            let leftMonth = monthOrder(lhs, in: a) ?? Int.max
-            let rightMonth = monthOrder(rhs, in: b) ?? Int.max
-            if leftMonth != rightMonth { return leftMonth < rightMonth }
+            let leftDate = dateOrder(lhs, in: a) ?? Int.max
+            let rightDate = dateOrder(rhs, in: b) ?? Int.max
+            if leftDate != rightDate { return leftDate < rightDate }
         }
         return leftID < rightID
     }
 
-    /// Use the start month of a dated range. Undated entries keep their ID order
-    /// after dated entries in the same year, and intercalary months follow regular months.
-    private static func monthOrder(_ label: String, in year: Int) -> Int? {
+    /// Use the start month of a dated range and honor days when explicitly recorded.
+    /// Intercalary months follow regular months, and imprecise entries follow dated ones.
+    private static func dateOrder(_ label: String, in year: Int) -> Int? {
         let input = label as NSString
         guard let match = recordedMonth.firstMatch(in: label, range: NSRange(location: 0, length: input.length)) else {
             return nil
@@ -51,6 +51,10 @@ enum EventChronology {
         }
         let month = input.substring(with: match.range(at: 3))
         guard let number = Int(month) ?? monthNumbers[month], (1...12).contains(number) else { return nil }
-        return number * 2 + (match.range(at: 2).length > 0 ? 1 : 0)
+        let monthOrder = number * 2 + (match.range(at: 2).length > 0 ? 1 : 0)
+        let dayRange = match.range(at: 4)
+        let day = dayRange.location == NSNotFound ? nil : Int(input.substring(with: dayRange))
+        let dayOrder = day.flatMap { (1...31).contains($0) ? $0 : nil } ?? 32
+        return monthOrder * 32 + dayOrder
     }
 }

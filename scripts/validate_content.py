@@ -5543,3 +5543,22 @@ if d['version']>=210:
  assert figures<=set(ctx['people']) and all(len(articles[pid]['sections'])>=6 for pid in figures)
  assert {'v236_'+key for key in relevant}<=set(ctx['events'])
  print('V210 PASS: Zhongzong chronology, distinct appointments, grain, burial evidence and princess lineage verified')
+
+if d['version']>=211:
+ transition={row['id']:row for row in d['events']}
+ june=('v237_death','v43t_tanglong_accession','v43t_tanglong_coup','v237_restore','v237_prince')
+ assert [re.search(r'六月(\d+)日',transition[eid]['year'])[1] for eid in june]==['2','7','20','24','27']
+ assert all(transition[eid]['sortYear']==710 for eid in june)
+ assert '七月3日' in transition['v43t_xiantian']['year'] and '七月4日' in transition['v237_return']['year']
+ expected={'luoyang':710,'cancel':710,'dig':710,'yaozhou':710,'mon':711,'reopen':711,
+           'downgrade':711,'dao':711,'circuit':711,'bell':711,'lengxing':712,'exile':712,
+           'balhae':713,'farm':713,'return':713}
+ assert all(transition['v237_'+key]['sortYear']==year for key,year in expected.items())
+ assert {transition['v237_'+key]['category'] for key in expected}=={'政治','军事','文化','经济','社会'}
+ assert transition['v237_bell']['objects']==['v237_obj_jingyun_bell']
+ assert transition['v43t_tanglong_coup']['objects']==['v60_obj_shangguan']
+ ctx=next(row for row in d['reignContexts'] if row['person']=='t_ruizong')
+ figures={'t_liuyouqiu','t_songjing','t_li_chongfu'}
+ assert figures<=set(ctx['people']) and all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert any((r['from'],r['to'],r['kind'])==('t_li_chongfu','t_zhongzong','father') for r in d['familyLinks'])
+ print('V211 PASS: Tanglong days, regency, Jingyun institutions and the transfer of reserved powers verified')
