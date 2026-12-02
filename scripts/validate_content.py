@@ -5975,3 +5975,21 @@ if d['version'] >= 236:
   assert pid in contexts['t_dezong']['people']
   assert len([row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v262_')]) >= 5
  print('V236 PASS: Jianzhong fiscal stages, succession records, parentage and article links verified')
+
+if d['version'] >= 237:
+ records = {row['id']: row for row in d['events']}
+ objects = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ era_boundary = records['v263_xilie_title']
+ assert (era_boundary['lunarYear'], era_boundary['sortYear']) == (782, 783)
+ assert records['v263_hengzhou']['year'] == '建中三年闰正月（782）'
+ assert records['v43t_jingyuan']['year'] == '建中四年十月3日（783）'
+ assert records['v263_taxes']['objects'] == ['v263_obj_levies']
+ assert records['v263_qingshui']['objects'] == ['v263_obj_qingshui']
+ assert records['v263_luzhi_words']['objects'] == ['v263_obj_move']
+ assert 't_luzhi' in objects['v262_obj_luzhi']['people']
+ assert 't_guoziyi' not in records['v263_feng_guard']['people'] and 't_hunjian' in records['v263_feng_guard']['people']
+ for pid in ('t_wangwujun', 't_zhangxiaozhong', 't_luqi', 't_hunjian', 't_luzhi'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v263_')]
+  assert pid in ctx['people'] and len(sections) >= 6
+ print('V237 PASS: calendar boundary, regional divisions, fiscal measures, siege chronology and linked readings verified')

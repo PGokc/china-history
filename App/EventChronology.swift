@@ -7,7 +7,7 @@ enum EventChronology {
         let month = #"(?:正|冬|腊|臘|十[一二]?|[一二三四五六七八九]|[0-9]{1,2})"#
         let year = #"^(?:([0-9]{3,4})年|[^0-9年月载載—–－-]+[年载載])"#
         return try! NSRegularExpression(
-            pattern: year + #"[春夏秋冬]?\s*([闰閏]?)(\#(month))(?:月(?:([0-9]{1,2})日)?|[—–至－-][闰閏]?\#(month)月)"#
+            pattern: year + #"[春夏秋冬]?\s*([闰閏]?)(\#(month))(?:月(?:([0-9]{1,2})(?:[—–至－-][0-9]{1,2})?日)?|[—–至－-][闰閏]?\#(month)月)"#
         )
     }()
     private static let monthNumbers = [

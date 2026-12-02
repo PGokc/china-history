@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV263EmergencyLeviesDisplayReadingAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("朝廷开征间架税")
+        let result = app.buttons["search_event_v263_taxes"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["建中四年六月5日（783）"].exists)
+        shot("v263-levies-event", app)
+
+        let reading = app.buttons["eventObject_v263_obj_levies"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["屋子怎样计税，买卖怎样扣钱"].waitForExistence(timeout: 8))
+        shot("v263-levies-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v263_t228"]
+        reach(chronicle, in: app)
+        XCTAssertLessThan(chronicle.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v263-levies-sources", app)
+    }
+
+    @MainActor func testV263FengtianDefenceLinksToHunJianLongRead() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("浑瑊到奉天")
+        let result = app.buttons["search_event_v263_feng_guard"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["建中四年十月5至13日（783）"].exists)
+        shot("v263-fengtian-event", app)
+
+        let person = app.buttons["explore_t_hunjian"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "浑瑊")
+        shot("v263-hun-jian", app)
+
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["浑瑊怎样接手奉天防务"].exists)
+        shot("v263-hun-jian-reader", app)
+    }
+
     @MainActor func testV262TwoTaxEventLinksToReformAndMemorial() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
