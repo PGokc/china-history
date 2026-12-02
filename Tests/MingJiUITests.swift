@@ -6607,6 +6607,60 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV221DaiZhouGranaryChapterAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("戴胄")
+        let result = app.buttons["search_person_t_daizhou"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["建议义仓把粮食留在地方"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "是否备足粮食仍取决于收成"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v221-daizhou-granary", app)
+        openChapterSources("t_daizhou_v221_5", in: app)
+        XCTAssertTrue(app.buttons["source_v221_wang_dai"].waitForExistence(timeout: 5))
+        shot("v221-daizhou-granary-sources", app)
+    }
+
+    @MainActor func testV221GuanzhongReliefEventAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("关内旱饥")
+        let result = app.buttons["search_event_v221_relief"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "从御府拿出金帛赎回"
+        )).firstMatch.waitForExistence(timeout: 5))
+        let sourceButton = app.buttons["资料与出处"]
+        reach(sourceButton, in: app)
+        sourceButton.tap()
+        let chronicle = app.buttons["source_v221_t192"]
+        reach(chronicle, in: app)
+        XCTAssertLessThan(chronicle.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v221-relief-event-sources", app)
+    }
+
     @MainActor func testV220JianchengChapterDistinguishesCaptureFromCommand() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

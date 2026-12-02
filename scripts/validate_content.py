@@ -5177,3 +5177,24 @@ if d['version']>=194:
  ep=next(obj for obj in d['objects'] if obj['id']=='v220_obj_jiancheng')
  assert {'v220_epitaph','v220_catalog'}<=set(ep['sources']) and 't_lijiancheng' in ep['people']
  print('V194 PASS: late Wude distinguishes two campaigns, three succession steps and the physical epitaph')
+
+if d['version']>=195:
+ early_zhenguan={event['id']:event for event in d['events']}
+ steps={'v221_bridge':626,'v221_return':626,'v221_silk':626,'v221_remonstrance':627,
+        'v221_daizhou':627,'v221_relief':628,'v221_granary':628,'v221_shuofang':628,
+        'v221_music':628,'v221_fang_du':629,'v221_review':629,'v43t_eastturk':630}
+ assert all(early_zhenguan[eid]['sortYear']==year for eid,year in steps.items())
+ assert '拒绝署敕' in early_zhenguan['v221_recruit']['peopleRoles']['t_weizheng']
+ assert '流刑' in early_zhenguan['v221_daizhou']['peopleRoles']['t_daizhou']
+ assert '就地征储' in early_zhenguan['v221_granary']['peopleRoles']['t_daizhou']
+ assert '御府出金帛' in early_zhenguan['v221_relief']['peopleRoles']['t_taizong']
+ assert '张宝相' in early_zhenguan['v43t_eastturk']['body']
+ early_court=next(context for context in d['reignContexts'] if context['person']=='t_taizong')
+ assert set(steps)<=set(early_court['events'])
+ new_people={'t_duruhui','t_wanggui','t_daizhou','t_liangshidu','t_jieliqaghan'}
+ assert new_people<=set(early_court['people'])
+ assert new_people<={link['to'] for link in d['associations'] if link['from']=='t_taizong'}
+ for pid in new_people:
+  assert len(articles[pid]['sections'])==5
+  assert all(section['events'] and section['people'] and section['sources'] for section in articles[pid]['sections'])
+ print('V195 PASS: early Zhenguan connects frontier negotiations, relief, local granaries and court review')
