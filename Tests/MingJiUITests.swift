@@ -6607,6 +6607,67 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV245WeiJianCaseLinksHuangfuBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("皇甫惟明受审")
+        let result = app.buttons["search_event_v245_arrest"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["天宝五载正月（746）"].exists)
+        shot("v245-weijian-case", app)
+
+        let envoy = app.buttons["explore_t_huangfuweiming"]
+        reach(envoy, in: app)
+        envoy.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["被贬以后另有追命"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "天宝六载正月"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v245-huangfu-reading", app)
+    }
+
+    @MainActor func testV245HuaqingRenamingLinksBathArchaeology() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("改称华清宫")
+        let result = app.buttons["search_event_v245_huaqing"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["天宝六载十月（747）"].exists)
+        let artifact = app.buttons["eventObject_v245_obj_huaqing"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["唐华清宫汤池遗址"].firstMatch.waitForExistence(timeout: 5))
+        shot("v245-huaqing-site", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let gazetteer = app.buttons["source_v245_huaqing"]
+        reach(gazetteer, in: app)
+        XCTAssertLessThan(gazetteer.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v245-huaqing-sources", app)
+    }
+
     @MainActor func testV244TaiheChronologyLinksArchaeologyAndRuler() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

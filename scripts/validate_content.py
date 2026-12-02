@@ -5663,3 +5663,13 @@ if d['version']>=218:
  assert [records['v244_'+key]['sortYear'] for key in ('nanping','census','canal','wei_job','pond')]==[741,742,742,742,743]
  assert all(len(articles[pid]['sections'])>=6 for pid in ('t_piluoge','t_weijian','t_wangzhongsi','t_gaijiayun'))
  print('V218 PASS: Taihe chronology, local registration, official totals, and separate grain-transfer works linked')
+
+if d['version']>=219:
+ records={row['id']:row for row in d['events']}
+ assert [records['v245_'+key]['sortYear'] for key in ('arrest','divorce','du','sentences','boatmen')]==[746,746,746,747,747]
+ assert 't_huangfuweiming' in records['v242_envoy']['people']
+ assert 't_huangfuweiming' in records['v245_arrest']['people']
+ assert records['v245_ding']['objects']==records['v245_longle']['objects']==['v245_obj_longle']
+ assert records['v245_huaqing']['objects']==['v245_obj_huaqing']
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_gaoxianzhi','t_huangfuweiming','t_yangshenjing'))
+ print('V219 PASS: dated Tianbao proceedings, household evidence and palace archaeology linked')
