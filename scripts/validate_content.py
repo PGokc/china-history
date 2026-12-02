@@ -5342,3 +5342,27 @@ if d['version']>=201:
  assert {('t_gaozong','t_wang_empress','spouse'),('t_gaoyang','t_fangyiai','spouse'),
          ('t_like','t_taizong','father'),('t_fangyiai','t_fangxuanling','father')}<=family
  print('V201 PASS: Yonghui separates code revision, commentary, case outcomes and the physical transmission of the law')
+
+if d['version']>=202:
+ xianqing={row['id']:row for row in d['events']}
+ expected={'granaries':655,'chu_exile':655,'depose':655,'heir':656,'history':656,
+           'march':657,'protect':657,'eastern':657,'anxi':658,'pardon':658,
+           'investigation':659,'death':659,'surname':659,'marriage':659,'regent':659}
+ assert all(xianqing['v228_'+key]['sortYear']==year for key,year in expected.items())
+ assert '十月' in xianqing['v228_depose']['year'] and '十一月' in xianqing['v43t_wu_empress']['year']
+ assert 't_lizhong' in xianqing['v227_heir']['people'] and 't_lihong' in xianqing['v228_regent']['people']
+ assert xianqing['v43t_westturk']['sortYear']==657 and xianqing['v228_pardon']['sortYear']==658
+ assert xianqing['v228_eastern']['objects']==['v228_obj_dingding']
+ dingding=next(row for row in d['objects'] if row['id']=='v228_obj_dingding')
+ assert 'v228_unesco' in dingding['sources'] and 'v226_unesco' not in dingding['sources']
+ assert xianqing['v228_history']['objects']==['v228_obj_five_treatises','v223_obj_five_histories']
+ context=next(row for row in d['reignContexts'] if row['person']=='t_gaozong')
+ assert {'v228_'+key for key in expected}<=set(context['events'])
+ figures={'t_lizhong','t_lihong','t_sudingfang','t_ashinahelu','t_xujingzong'}
+ assert figures<=set(context['people'])
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert 't_lihong' not in emperors and 't_lizhong' not in emperors
+ family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {('t_lihong','t_gaozong','father'),('t_lihong','t_wuzetian','mother'),('t_lizhong','t_gaozong','father')}<=family
+ assert ('t_lizhong','t_wang_empress','mother') not in family
+ print('V202 PASS: Xianqing separates court ceremony, succession, capture, frontier administration and the Eastern Capital')

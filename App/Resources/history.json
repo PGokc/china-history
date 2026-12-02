@@ -1,5 +1,5 @@
 {
-  "version": 201,
+  "version": 202,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3422,7 +3422,11 @@
         "v226_cien_site",
         "v227_trialtext",
         "v226_fang",
-        "v227_ke"
+        "v227_ke",
+        "v228_t200",
+        "v228_sons",
+        "v228_dingding",
+        "v228_luoyang"
       ],
       "dynasty": "tang"
     },
@@ -3472,7 +3476,13 @@
       "parent": null,
       "sources": [
         "v43t_jts6",
-        "v43t_jts7"
+        "v43t_jts7",
+        "v43t_jts4",
+        "v43t_jts5",
+        "v43t_jts50",
+        "v60_jts51",
+        "v228_t200",
+        "v228_sons"
       ],
       "dynasty": "tang"
     },
@@ -4010,7 +4020,9 @@
         "v227_trialtext",
         "v226_t199",
         "v227_ke",
-        "v226_fang"
+        "v226_fang",
+        "v228_t200",
+        "v228_xu"
       ],
       "dynasty": "tang"
     },
@@ -24890,6 +24902,100 @@
         "v43t_jts50",
         "v227_trialtext"
       ]
+    },
+    {
+      "id": "t_lizhong",
+      "name": "李忠",
+      "call": "由陈王立储，后降为梁王",
+      "summary": "高宗长子，生母刘氏。652年受立为太子，656年储位转给李弘。",
+      "note": "燕王是身后追封。其生母和支持他受立的王皇后是两个人。",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "parent": "t_gaozong",
+      "kind": "人物",
+      "dynasty": "tang",
+      "sources": [
+        "v228_sons",
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "id": "t_lihong",
+      "name": "李弘",
+      "call": "唐高宗与武皇后之子，显庆太子",
+      "summary": "原封代王，656年受立为太子，659年一度留京监国。",
+      "note": "后来获追尊孝敬皇帝。他生前未登基。",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "parent": "t_gaozong",
+      "kind": "人物",
+      "dynasty": "tang",
+      "sources": [
+        "v228_sons",
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "id": "t_sudingfang",
+      "name": "苏定方",
+      "call": "名烈，字定方",
+      "summary": "曾随李靖出征，显庆时率唐军北道攻阿史那贺鲁，后来领军渡海赴百济。",
+      "note": "战事中的回纥、石国和西突厥各部有各自的作用。",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "sources": [
+        "v228_su",
+        "v228_helu",
+        "v228_t200",
+        "v43t_jts4"
+      ]
+    },
+    {
+      "id": "t_ashinahelu",
+      "name": "阿史那贺鲁",
+      "call": "西突厥沙钵罗可汗",
+      "summary": "曾获唐授瑶池都督，后自号可汗。兵败奔石国，到唐后获免死。",
+      "note": "沙钵罗可汗是史书所载称号。他与车鼻可汗为不同人物。",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "sources": [
+        "v228_helu",
+        "v43t_jts4",
+        "v228_t200",
+        "v43t_jts3"
+      ]
+    },
+    {
+      "id": "t_xujingzong",
+      "name": "许敬宗",
+      "call": "参与修史、主张立武氏的宰臣",
+      "summary": "参与唐初修史，永徽末支持立武氏，显庆时升任中书令，审理并扩展长孙无忌案。",
+      "note": "任免与参修书目可并证。史书对其品行的评价与其真实任职须分开看。",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "sources": [
+        "v228_xu",
+        "v43t_jts4",
+        "v228_t200",
+        "v228_sons",
+        "v43t_jts65"
+      ]
     }
   ],
   "sources": [
@@ -36124,6 +36230,60 @@
       "title": "《新唐书》卷八十·郁林王恪传",
       "url": "https://zh.wikisource.org/zh-hant/新唐書/卷080",
       "note": "记吴王恪、永徽获罪与神龙初赠司空、改葬。"
+    },
+    {
+      "id": "v228_t200",
+      "title": "《资治通鉴》卷二百·唐纪十六",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷200",
+      "note": "载永徽末废立、改元显庆、两路攻贺鲁、安西移治、长孙无忌案与限婚。"
+    },
+    {
+      "id": "v228_sons",
+      "title": "《旧唐书》卷八十六·高宗诸子",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+      "note": "可核对李忠、李弘母系、册立、监国与身后称号。"
+    },
+    {
+      "id": "v228_su",
+      "title": "《旧唐书》卷八十三·苏定方传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷83",
+      "note": "记早年从李靖、显庆攻贺鲁与后来赴百济。编年和列传记法可对读。"
+    },
+    {
+      "id": "v228_helu",
+      "title": "《旧唐书》卷一九四下·西突厥传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷194下",
+      "note": "载贺鲁归唐、袭取部众、被石国方面交付唐军和战后分置。"
+    },
+    {
+      "id": "v228_xu",
+      "title": "《旧唐书》卷八十二·许敬宗、李义府传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷82",
+      "note": "记废立中的奏议、朝廷任免及监修国史。列传褒贬须与本纪分读。"
+    },
+    {
+      "id": "v228_dingding",
+      "title": "中国丝绸博物馆｜隋唐洛阳城定鼎门遗址",
+      "url": "https://iidos.cn/SilkRoadHeritage/info.aspx?itemid=8940&lcid=19",
+      "note": "列出外郭城南门与里坊、道路等遗址组成。"
+    },
+    {
+      "id": "v228_luoyang",
+      "title": "国家发展改革委｜隋唐洛阳城遗址",
+      "url": "https://www.ndrc.gov.cn/xwdt/ztzl/dyhgjwhgy/202209/t20220921_1335875_ext.html",
+      "note": "介绍605年营建、都城格局和不同历史时期的称呼。"
+    },
+    {
+      "id": "v228_suishu",
+      "title": "《隋书》卷六至三十五·十志",
+      "url": "https://zh.wikisource.org/wiki/隋書#志",
+      "note": "总目分别列礼仪、音乐、食货、刑法、百官等十类三十卷。"
+    },
+    {
+      "id": "v228_unesco",
+      "title": "联合国教科文组织｜丝绸之路：长安—天山廊道的路网",
+      "url": "https://whc.unesco.org/en/list/1442/",
+      "note": "定鼎门遗址是这项跨国系列遗产的组成部分，可在遗产点名录与地图查阅。"
     }
   ],
   "relations": [
@@ -41923,36 +42083,53 @@
     },
     {
       "id": "v43t_wu_empress",
-      "year": "655年",
-      "title": "武氏立为皇后",
-      "body": "高宗废王皇后，立武氏为后，朝廷重臣对废立意见分歧。此后武后逐渐参与更多政务。",
-      "impact": "后位变化牵动政治联盟，但不能把高宗此后全部行动都归于皇后。",
+      "year": "永徽六年十一月（655）",
+      "title": "李勣、于志宁奉命册武皇后",
+      "body": "十月诏立武氏后，十一月朔，高宗临轩，遣司空李勣、左仆射于志宁行册礼。百官等在肃义门行朝见礼，皇后随后见于庙。",
+      "impact": "应区分作出废立决定与新皇后的公开册礼。次年正月另有储君更替，其诏令与册后分属两件事。",
       "kind": "历史事件",
       "category": "政治",
       "people": [
         "t_gaozong",
         "t_wuzetian",
-        "t_zhangsunwuji"
+        "t_lishiji"
       ],
       "sources": [
         "v43t_jts4",
-        "v43t_jts6"
-      ]
+        "v228_t200"
+      ],
+      "sortYear": 655,
+      "peopleRoles": {
+        "t_gaozong": "命大臣行册礼",
+        "t_wuzetian": "受册为皇后",
+        "t_lishiji": "奉命主持册礼"
+      }
     },
     {
       "id": "v43t_westturk",
-      "year": "657年",
+      "year": "显庆二年冬（657）",
       "title": "唐军击败阿史那贺鲁",
-      "body": "苏定方等率唐军与盟军击败阿史那贺鲁，朝廷在西突厥故地安排都护及羁縻机构。",
-      "impact": "西域政治版图改变，行政设置与有效控制仍需区别。",
+      "body": "苏定方等击败贺鲁所领军队。贺鲁逃往石国方向，在苏咄城被拘执，后来由石国方面交给萧嗣业。",
+      "impact": "战败、逃亡和被交付先后发生。关于如何出城诱捕，史书记载有细节差异。此后唐另给各部设置名号和官职。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
-        "t_gaozong"
+        "t_gaozong",
+        "t_sudingfang",
+        "t_ashinahelu"
       ],
       "sources": [
-        "v43t_jts4"
-      ]
+        "v43t_jts4",
+        "v228_t200",
+        "v228_helu",
+        "v228_su"
+      ],
+      "sortYear": 657,
+      "peopleRoles": {
+        "t_gaozong": "在位时对西突厥用兵",
+        "t_sudingfang": "率北道军进击",
+        "t_ashinahelu": "兵败后被拘执"
+      }
     },
     {
       "id": "v43t_goguryeo_fall",
@@ -111139,14 +111316,17 @@
       "body": "阿史那贺鲁进攻庭州方面，金岭城、蒲类县失守。唐以梁建方、契苾何力等为弓月道将领，组织府兵与回纥兵应对。",
       "impact": "永徽初的军事应对和657年苏定方后来击败贺鲁属于不同阶段。此处可看到回纥兵参与唐的西北用兵。",
       "people": [
-        "t_gaozong"
+        "t_gaozong",
+        "t_ashinahelu"
       ],
       "peopleRoles": {
-        "t_gaozong": "发军应对贺鲁"
+        "t_gaozong": "发军应对贺鲁",
+        "t_ashinahelu": "攻金岭城、蒲类县"
       },
       "sources": [
         "v43t_jts4",
-        "v226_t199"
+        "v226_t199",
+        "v228_helu"
       ]
     },
     {
@@ -111212,17 +111392,20 @@
       "people": [
         "t_gaozong",
         "t_wang_empress",
-        "t_zhangsunwuji"
+        "t_zhangsunwuji",
+        "t_lizhong"
       ],
       "peopleRoles": {
         "t_gaozong": "立李忠为太子",
         "t_wang_empress": "史传记其支持立储",
-        "t_zhangsunwuji": "参与奏请立储"
+        "t_zhangsunwuji": "参与奏请立储",
+        "t_lizhong": "由陈王立为太子"
       },
       "sources": [
         "v43t_jts4",
         "v226_t199",
-        "v60_jts51"
+        "v60_jts51",
+        "v228_sons"
       ]
     },
     {
@@ -111488,6 +111671,367 @@
       },
       "sources": [
         "v43t_jts4"
+      ]
+    },
+    {
+      "id": "v228_granaries",
+      "title": "长安米贵，官仓出粮并设常平仓",
+      "year": "永徽六年八月（655）",
+      "sortYear": 655,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "连日大雨造成道路不通，京师米价上涨。朝廷出仓粮粜卖，又在长安东市、西市置常平仓。",
+      "impact": "出粜是在市场出售仓粮。因这次价格上涨而作的处置，与651年给受灾贫户赈贷的用途有别。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时出仓粮并设仓"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "id": "v228_chu_exile",
+      "title": "褚遂良因反对改立皇后出任潭州",
+      "year": "永徽六年九月（655）",
+      "sortYear": 655,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗议立武昭仪为皇后，褚遂良反对。九月诏出褚遂良为潭州都督，次月才宣告废王氏、立武氏。",
+      "impact": "褚遂良离开中枢在废立诏令之前，其他反对者的调任多见于显庆年间。",
+      "people": [
+        "t_gaozong",
+        "t_chusuiliang"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "命褚遂良出任潭州",
+        "t_chusuiliang": "因进谏离开中枢"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v227_chu",
+        "v228_t200"
+      ]
+    },
+    {
+      "id": "v228_depose",
+      "title": "王皇后被废，诏立武氏",
+      "year": "永徽六年十月（655）",
+      "sortYear": 655,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗下诏，废王皇后与萧氏为庶人，立原昭仪武氏为皇后。许敬宗等赞成改立。",
+      "impact": "诏书与本纪能定位废立。宫中谈话和两位被废者的死因在传记中写法不同。十一月仍有正式册礼。",
+      "people": [
+        "t_gaozong",
+        "t_wang_empress",
+        "t_wuzetian",
+        "t_xujingzong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令废立",
+        "t_wang_empress": "被废为庶人",
+        "t_wuzetian": "由昭仪获立",
+        "t_xujingzong": "支持更立皇后"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v60_jts51",
+        "v228_t200",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_heir",
+      "title": "改封李忠为梁王，立李弘为太子",
+      "year": "显庆元年正月（656）",
+      "sortYear": 656,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗命原太子李忠降为梁王，立代王李弘为太子，随即改元显庆。此前许敬宗曾上疏讨论储位。",
+      "impact": "李忠的生母是刘氏，李弘的生母是武皇后。王氏改废与太子更换相隔数月。",
+      "people": [
+        "t_gaozong",
+        "t_lizhong",
+        "t_lihong",
+        "t_wuzetian",
+        "t_xujingzong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令易储并改元",
+        "t_lizhong": "由皇太子降为梁王",
+        "t_lihong": "由代王入东宫",
+        "t_wuzetian": "新太子生母",
+        "t_xujingzong": "曾上疏主张换储"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200",
+        "v228_sons",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_history",
+      "title": "史官进呈《五代史志》",
+      "year": "显庆元年五月（656）",
+      "sortYear": 656,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "长孙无忌进呈史官所修三十卷《五代史志》，记梁、陈、北齐、北周、隋的制度。传行本编入《隋书》的十志。",
+      "impact": "贞观时五史的本纪、列传与显庆进呈的志书属于不同的编纂阶段。这里的五代指隋及更早四朝。",
+      "people": [
+        "t_gaozong",
+        "t_zhangsunwuji"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "接收史官进呈",
+        "t_zhangsunwuji": "进呈《五代史志》"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v43t_jts3",
+        "v228_xu"
+      ],
+      "objects": [
+        "v228_obj_five_treatises",
+        "v223_obj_five_histories"
+      ]
+    },
+    {
+      "id": "v228_march",
+      "title": "苏定方与弥射、步真分道出兵",
+      "year": "显庆二年初（657）",
+      "sortYear": 657,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "唐使苏定方率任雅相、萧嗣业等会同回纥兵自北道进军。阿史那弥射、阿史那步真从南道招集旧部。",
+      "impact": "北路有唐与回纥兵，南路倚重原西突厥首领。高宗本纪与《通鉴》对任命月次所记有异，此处合记年初。",
+      "people": [
+        "t_gaozong",
+        "t_sudingfang",
+        "t_ashinahelu"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "遣将分道出兵",
+        "t_sudingfang": "统北道军",
+        "t_ashinahelu": "西突厥一方的可汗"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200",
+        "v228_helu",
+        "v228_su"
+      ]
+    },
+    {
+      "id": "v228_protect",
+      "title": "西突厥战后设置昆陵、濛池都护府",
+      "year": "显庆二年十二月（657）",
+      "sortYear": 657,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "唐廷分设昆陵、濛池，以阿史那弥射统五咄陆、阿史那步真统五弩失毕，并分别授可汗名号与都护职。",
+      "impact": "这次设置是对部分西突厥部众的组织安排。各首领仍有原有部众关系，名义设置与实际控制需要分别核对。",
+      "people": [
+        "t_gaozong",
+        "t_ashinahelu"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "任命都护并授可汗名号",
+        "t_ashinahelu": "原有部众在战败后被重新安排"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200",
+        "v228_helu"
+      ]
+    },
+    {
+      "id": "v228_eastern",
+      "title": "洛阳宫改号东都",
+      "year": "显庆二年十二月（657）",
+      "sortYear": 657,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗下诏以洛阳宫为东都，洛州官员员额与品秩依雍州，并调整若干州县隶属。",
+      "impact": "659年高宗自长安往东都，曾留太子在京监国。东都的设立、皇帝驻跸和两地分理政务可以分别查证。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下敕改号并更定官制"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200",
+        "v228_luoyang"
+      ],
+      "objects": [
+        "v228_obj_dingding"
+      ]
+    },
+    {
+      "id": "v228_anxi",
+      "title": "安西都护府移治龟兹",
+      "year": "显庆三年五月（658）",
+      "sortYear": 658,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《通鉴》系安西都护府从高昌故地迁至龟兹于显庆三年五月，旧治仍设西州都督府。",
+      "impact": "移治涉及官署驻地。高昌设治、龟兹被攻取及之后调整，各有日期，不能将移治日当作唐进入龟兹的日期。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时改置安西驻地"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "id": "v228_pardon",
+      "title": "贺鲁至唐，被献于昭陵后免死",
+      "year": "显庆三年十一月（658）",
+      "sortYear": 658,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "贺鲁被送到唐，朝廷将其献于昭陵，下诏免死。《旧唐书》西突厥传另提到太庙。",
+      "impact": "俘虏到京与上一年战败、石国交付不同。免死诏改变个人的结局，并未撤销此前关于各部的安排。",
+      "people": [
+        "t_gaozong",
+        "t_ashinahelu"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下诏免死",
+        "t_ashinahelu": "被送至唐，获免死"
+      },
+      "sources": [
+        "v228_t200",
+        "v228_helu"
+      ]
+    },
+    {
+      "id": "v228_investigation",
+      "title": "许敬宗奏案后，长孙无忌被置黔州",
+      "year": "显庆四年四月（659）",
+      "sortYear": 659,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "朝廷令许敬宗与辛茂将查韦季方等被告结党一事。许敬宗奏称牵涉长孙无忌谋反。高宗下诏削去长孙无忌太尉等，置于黔州。",
+      "impact": "《通鉴》明确记当时未召长孙无忌当面讯问。奏称、贬逐与后来的复按是不同环节。",
+      "people": [
+        "t_gaozong",
+        "t_xujingzong",
+        "t_zhangsunwuji"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下诏令赴黔州",
+        "t_xujingzong": "奉命查问并上奏",
+        "t_zhangsunwuji": "被指涉案并安置黔州"
+      },
+      "sources": [
+        "v228_t200",
+        "v43t_jts4",
+        "v43t_jts65",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_death",
+      "title": "长孙无忌在黔州被迫自尽",
+      "year": "显庆四年七月（659）",
+      "sortYear": 659,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷命大臣覆按。许敬宗遣袁公瑜等至黔州重问，史书记长孙无忌被迫自尽。柳奭在流所被杀，韩瑗已死，家属另受籍没、流徙等处分。",
+      "impact": "史书所记执行经过可以比较。案卷未存，无法由后人的叙述逐项复原长孙无忌的证言和各人具体责任。",
+      "people": [
+        "t_gaozong",
+        "t_xujingzong",
+        "t_zhangsunwuji"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位期间遣使覆按",
+        "t_xujingzong": "参与覆按并派人至黔州",
+        "t_zhangsunwuji": "被迫自尽"
+      },
+      "sources": [
+        "v228_t200",
+        "v43t_jts65",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_surname",
+      "title": "重修姓氏排序，改名《姓氏录》",
+      "year": "显庆四年（659）",
+      "sortYear": 659,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷命重修贞观《氏族志》，按唐朝官品等重新定等，皇后家族列在首等。以军功获五品官者也可入录。",
+      "impact": "官修分类改变与地方婚姻声望不同步。十月另颁婚姻与聘财限制，史书仍记有人绕过禁令。",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian",
+        "t_xujingzong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "命重修旧书",
+        "t_wuzetian": "后族列首等",
+        "t_xujingzong": "参与改修提议"
+      },
+      "sources": [
+        "v228_t200",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_marriage",
+      "title": "诏限部分旧族通婚并规定聘财",
+      "year": "显庆四年十月（659）",
+      "sortYear": 659,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷指定若干旧族支系不得相互结婚，并规定嫁女受财的数额与陪门财限制。",
+      "impact": "诏令试图干预门第联姻与财物往来。《通鉴》仍记私下送女成婚等做法，诏文不能代表所有家庭的实际选择。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "颁行婚姻与聘财限制"
+      },
+      "sources": [
+        "v228_t200",
+        "v228_xu"
+      ]
+    },
+    {
+      "id": "v228_regent",
+      "title": "高宗赴东都，李弘留京监国",
+      "year": "显庆四年闰十月（659）",
+      "sortYear": 659,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗离开长安赴东都，诏太子李弘监国。《通鉴》还记高宗后来召李弘赴行在。",
+      "impact": "监国是受命暂理政事。李弘是太子，未即皇帝位。",
+      "people": [
+        "t_gaozong",
+        "t_lihong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "命太子监国",
+        "t_lihong": "奉诏留京监国"
+      },
+      "sources": [
+        "v43t_jts4",
+        "v228_t200",
+        "v228_sons"
       ]
     }
   ],
@@ -118394,6 +118938,50 @@
         "v227_dpm",
         "v227_cuhk",
         "v225_beilin"
+      ]
+    },
+    {
+      "id": "v228_obj_dingding",
+      "title": "洛阳定鼎门遗址",
+      "subtitle": "从外郭南门进入东都",
+      "symbol": "building.columns",
+      "people": [
+        "t_gaozong",
+        "sui_yangdi"
+      ],
+      "dynasties": [
+        "tang",
+        "sui"
+      ],
+      "body": "门、路与坊\n\n定鼎门是隋唐洛阳城外郭城南门。遗址包括门道和城墙等，也能连到天街南段及周边里坊。由南向北，可以从城门进入主街，并辨认城市道路与居住街坊的关系。\n\n城址比东都诏令早\n\n隋大业初开始营建此城。657年高宗以洛阳宫为东都时，新定官署也利用了既有城市空间。城门遗迹可以说明都城格局的延续，官制和置都的日期则要从本纪与编年核对。\n\n遗址和展示建筑\n\n现场可见的保护展示建筑是现代建设。门道、台基等遗址与复原形制要分别观察。定鼎门及周边遗存列入长安—天山廊道路网世界遗产。",
+      "note": "城门遗存、保护展示建筑与657年东都诏令各有证据。",
+      "sources": [
+        "v228_dingding",
+        "v228_luoyang",
+        "v228_unesco",
+        "v43t_jts4"
+      ]
+    },
+    {
+      "id": "v228_obj_five_treatises",
+      "title": "显庆《五代史志》",
+      "subtitle": "今见于《隋书》的十志",
+      "symbol": "book.closed",
+      "people": [
+        "t_gaozong",
+        "t_zhangsunwuji",
+        "t_linghudefen"
+      ],
+      "dynasties": [
+        "tang",
+        "sui"
+      ],
+      "body": "贞观十年进呈梁、陈、北齐、北周、隋五史纪传。656年，朝廷又收到史官所修《五代史志》三十卷。此书后来并入《隋书》，可按卷六至卷三十五查读。\n\n十类志书包含礼仪、音乐、律历、天文、五行、食货、刑法、百官、地理、经籍。读〈食货〉可以顺次比较各代制度，读〈百官〉可以看到同一官名怎样随时代变化。尽管编入《隋书》，内容仍涉及梁、陈、北齐、北周与隋。\n\n志书的材料选取反映唐代史官的制度关切。读其中的征税、仓粮或官品条文，还需与文书、实物及各代纪传相参。",
+      "note": "三十卷为十类制度志书。五代在此指五部前朝史的对象。",
+      "sources": [
+        "v43t_jts4",
+        "v223_huiyao",
+        "v228_suishu"
       ]
     }
   ],
@@ -125600,6 +126188,33 @@
       ],
       "from": "t_fangyiai",
       "to": "t_fangxuanling"
+    },
+    {
+      "kind": "father",
+      "note": "唐高宗长子，生母为刘氏。",
+      "sources": [
+        "v228_sons"
+      ],
+      "from": "t_lizhong",
+      "to": "t_gaozong"
+    },
+    {
+      "kind": "father",
+      "note": "唐高宗与武氏所生。",
+      "sources": [
+        "v228_sons"
+      ],
+      "from": "t_lihong",
+      "to": "t_gaozong"
+    },
+    {
+      "kind": "mother",
+      "note": "武皇后所生，母子关系见高宗诸子传。",
+      "sources": [
+        "v228_sons"
+      ],
+      "from": "t_lihong",
+      "to": "t_wuzetian"
     }
   ],
   "articles": [
@@ -142067,7 +142682,11 @@
         "v226_cien_site",
         "v227_trialtext",
         "v226_fang",
-        "v227_ke"
+        "v227_ke",
+        "v228_t200",
+        "v228_sons",
+        "v228_dingding",
+        "v228_luoyang"
       ],
       "sections": [
         {
@@ -142328,6 +142947,48 @@
             "v226_fang",
             "v227_ke"
           ]
+        },
+        {
+          "id": "t_gaozong_v228_1",
+          "title": "废立诏、册礼和换储",
+          "text": "永徽六年九月褚遂良出任潭州，十月高宗宣布废王氏、立武氏，十一月遣大臣行册礼。次年正月，才令李忠出为梁王，立李弘为太子。各项任免与礼仪有自己的文书，顺次阅读可以看清后位与储位如何分别变动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wang_empress",
+            "t_wuzetian",
+            "t_lizhong",
+            "t_lihong"
+          ],
+          "events": [
+            "v228_chu_exile",
+            "v228_depose",
+            "v43t_wu_empress",
+            "v228_heir"
+          ],
+          "sources": [
+            "v43t_jts4",
+            "v228_t200",
+            "v228_sons"
+          ]
+        },
+        {
+          "id": "t_gaozong_v228_2",
+          "title": "东都与两地政务",
+          "text": "657年高宗改洛阳宫为东都，将洛州官员员品比照雍州。两年后赴洛阳时，命太子留长安监国。诏书记录东都官制，定鼎门遗存可以帮助看城郭、道路与里坊格局。二者分别说明国家任官与当时使用的城市空间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihong"
+          ],
+          "events": [
+            "v228_eastern",
+            "v228_regent"
+          ],
+          "sources": [
+            "v43t_jts4",
+            "v228_t200",
+            "v228_dingding",
+            "v228_luoyang"
+          ]
         }
       ]
     },
@@ -142340,7 +143001,10 @@
         "v43t_jts5",
         "v43t_jts6",
         "v43t_jts7",
-        "v43t_jts50"
+        "v43t_jts50",
+        "v60_jts51",
+        "v228_t200",
+        "v228_sons"
       ],
       "sections": [
         {
@@ -142461,6 +143125,28 @@
           "people": [
             "t_gaozong",
             "t_zhongzong"
+          ]
+        },
+        {
+          "id": "t_wuzetian_v228_1",
+          "title": "由昭仪到册为皇后",
+          "text": "高宗十月发废立诏，十一月临轩遣李勣、于志宁行册礼。武氏还须以皇后身份受朝见、见于太庙。次年才立其子李弘为太子。诏令与礼仪可以按纪年互核，后妃传里宫中谈话和死因细节仍有不同叙述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wang_empress",
+            "t_lihong"
+          ],
+          "events": [
+            "v228_depose",
+            "v43t_wu_empress",
+            "v228_heir"
+          ],
+          "sources": [
+            "v43t_jts4",
+            "v60_jts51",
+            "v228_t200",
+            "v228_sons"
           ]
         }
       ]
@@ -145555,6 +146241,27 @@
             "v227_ke",
             "v226_fang"
           ]
+        },
+        {
+          "id": "t_zhangsunwuji_v228_1",
+          "title": "从进史志到被置黔州",
+          "text": "656年长孙无忌参与进呈《五代史志》，659年被许敬宗奏称涉反。四月安置黔州，七月复按时被迫自尽。《通鉴》记高宗在第一次处置前没有召他当面受问。把两步分开，既能核对史书所记流程，也能明确有关罪证的限度。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_xujingzong"
+          ],
+          "events": [
+            "v228_history",
+            "v228_investigation",
+            "v228_death"
+          ],
+          "sources": [
+            "v43t_jts4",
+            "v228_t200",
+            "v43t_jts65",
+            "v228_xu"
+          ]
         }
       ],
       "sources": [
@@ -145566,7 +146273,9 @@
         "v227_trialtext",
         "v226_t199",
         "v227_ke",
-        "v226_fang"
+        "v226_fang",
+        "v228_t200",
+        "v228_xu"
       ]
     },
     {
@@ -274994,6 +275703,627 @@
         "v43t_jts50",
         "v227_trialtext"
       ]
+    },
+    {
+      "person": "t_lizhong",
+      "title": "李忠",
+      "dek": "高宗长子，生母刘氏。652年受立为太子，656年储位转给李弘。",
+      "sections": [
+        {
+          "id": "t_lizhong_v228_1",
+          "title": "生母刘氏，先封陈王",
+          "text": "李忠是唐高宗长子。史书列高宗诸子及生母，明确李忠出自后宫刘氏。他在高宗仍为太子时出生，贞观二十年封陈王，永徽元年任雍州牧。到652年，陈王才受立为皇太子。封王、任官和入东宫属于三种任命，要按各自的诏令辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wang_empress"
+          ],
+          "events": [
+            "v227_heir",
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_lizhong_v228_2",
+          "title": "王皇后支持他立储",
+          "text": "652年王皇后没有亲生子，列传称其舅柳奭劝后支持李忠，再由朝臣奏请。高宗正式下令立陈王为储，另设师保。王后支持李忠，不能改变他的亲生母系。史书记下的动机是后来整理的叙述，立储和师保的任命可以另由本纪核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wang_empress",
+            "t_zhangsunwuji"
+          ],
+          "events": [
+            "v227_queen",
+            "v227_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_lizhong_v228_3",
+          "title": "加元服时仍在东宫",
+          "text": "永徽六年二月，太子李忠加元服，朝廷同时颁布赦令并举行宴饮。一年之中他先以太子身份参加礼仪，之后宫中才发生废后、册后。把冠礼与两次册立放在同一时间线上，可以看出当时太子地位并未随某一场礼仪自动得到长期保证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wang_empress",
+            "t_lihong"
+          ],
+          "events": [
+            "v227_heir",
+            "v228_depose",
+            "v43t_wu_empress"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_lizhong_v228_4",
+          "title": "换储之后改称梁王",
+          "text": "656年正月高宗让李忠离开东宫，改封梁王，另立代王李弘为太子。李忠出就地方，先领梁州，后任房州刺史。诏令中的王爵、地方职务与朝廷给予的实封分别记在本纪和本传。李忠离开东宫与李弘受立记在同一天。两人的生母、先前所封王爵在列传中也有记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong",
+            "t_xujingzong"
+          ],
+          "events": [
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_lizhong_v228_5",
+          "title": "离京多年后才被赐死",
+          "text": "本传载李忠在显庆五年被废为庶人，迁往黔州。麟德元年，李忠又在上官仪等案中被指涉案，处死于徙所。这一结局并未与656年换储同时发生。列传对牵连提出异议，存世材料不足以复原全部案情，仍可明确从梁王到庶人再到赐死的次序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong"
+          ],
+          "events": [
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons"
+          ]
+        },
+        {
+          "id": "t_lizhong_v228_6",
+          "title": "燕王是身后追封",
+          "text": "李忠死后，史书载太子李弘上请收葬。神龙初，朝廷又追封李忠为燕王并赠官。篇名写燕王，是身后名号。若以燕王作为查找入口，仍要把陈王、皇太子、梁王、庶人放回各自的年代，才不会把几道诏令和不同阶段混为一事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong"
+          ],
+          "events": [
+            "v227_heir",
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_sons",
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "person": "t_lihong",
+      "title": "李弘",
+      "dek": "原封代王，656年受立为太子，659年一度留京监国。",
+      "sections": [
+        {
+          "id": "t_lihong_v228_1",
+          "title": "代王李弘与父母",
+          "text": "李弘是高宗与武氏所生。永徽六年正月封代王，武氏当时尚未受册为皇后。当年秋冬高宗废王氏，后行武氏册礼。读父母身份时须按当时名分辨认。代王的册封与武氏后来成为皇后，各有不同诏令与礼仪。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_lizhong"
+          ],
+          "events": [
+            "v228_depose",
+            "v43t_wu_empress",
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_lihong_v228_2",
+          "title": "显庆改元前后进入东宫",
+          "text": "656年正月，朝廷将李忠降为梁王，立李弘为太子，紧接着改元显庆。许敬宗曾上疏，主张按新皇后之子的身份来调整储位。这是有立场的奏议，须与高宗实际发布的命令并读。此时被称为代王的李弘才由王府进入东宫。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lizhong",
+            "t_xujingzong"
+          ],
+          "events": [
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_lihong_v228_3",
+          "title": "闰十月受命监国",
+          "text": "659年高宗赴东都，命李弘在长安监国。《通鉴》还记皇帝不久召太子赴行在。史书所见是皇帝离京时的临时政务安排。监国并不把皇位转给太子，且实际由哪些东宫属官参与处理政务，须另见任官及具体事务记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v228_eastern",
+            "v228_regent"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_lihong_v228_4",
+          "title": "同一帝室里两条不同履历",
+          "text": "李忠与李弘为同父异母兄弟，先后担任皇太子，相隔四年。公元656年对应李忠离开储位和李弘入储。后来的传记又写李弘请求收葬李忠。前一事件是朝廷更换继承安排，后一件是身后请葬，不能由一段关系概括二人全部经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhong",
+            "t_gaozong"
+          ],
+          "events": [
+            "v227_heir",
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_lihong_v228_5",
+          "title": "身后获追尊，生前未即位",
+          "text": "李弘生前终为太子，身后被追尊为孝敬皇帝。官修史会以追尊号作为篇名，陵寝和祭祀也使用身后称号。皇位继承次序要依据正式即位的记载。读到孝敬皇帝时，可以回查太子监国和生前任事，分清称号为何出现。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_lizhong"
+          ],
+          "events": [
+            "v228_heir",
+            "v228_regent"
+          ],
+          "sources": [
+            "v228_sons"
+          ]
+        },
+        {
+          "id": "t_lihong_v228_6",
+          "title": "两地之间的东宫职责",
+          "text": "显庆二年改洛阳宫为东都。659年高宗再去洛阳时，长安的太子和东都的皇帝曾分处两地。太子受命暂处京师，随后又被召赴行在。把东都设置与监国命令连起来读，可以看到东宫岗位如何随皇帝所在而改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v228_eastern",
+            "v228_regent"
+          ],
+          "sources": [
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_sons",
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "person": "t_sudingfang",
+      "title": "苏定方",
+      "dek": "曾随李靖出征，显庆时率唐军北道攻阿史那贺鲁，后来领军渡海赴百济。",
+      "sections": [
+        {
+          "id": "t_sudingfang_v228_1",
+          "title": "随李靖出征与后来独领一军",
+          "text": "苏定方名烈，以字行。列传记他在贞观初随李靖袭击颉利，后来在高宗朝任军职。显庆二年再征西突厥时，苏定方已担任北道行军总管。两段经历分别对应东突厥颉利与西突厥贺鲁，边地政权、作战方向和他的职掌都不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lijing",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v43t_eastturk",
+            "v228_march"
+          ],
+          "sources": [
+            "v228_su"
+          ]
+        },
+        {
+          "id": "t_sudingfang_v228_2",
+          "title": "北道与南道各有人马",
+          "text": "苏定方一路有任雅相、萧嗣业等，并有回纥力量参加。南路由阿史那弥射和步真招集旧众。两人本为西突厥首领，各有部众基础。唐军的进路与草原内的关系重组交织，虽有主帅，却不能把各支兵与各处的交涉全归于一人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v228_march",
+            "v43t_westturk"
+          ],
+          "sources": [
+            "v228_su",
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_sudingfang_v228_3",
+          "title": "击败敌军之后还要继续追索",
+          "text": "苏定方由北道推进，经过与贺鲁军接战、收降和追赶等阶段。贺鲁逃到石国附近，并在苏咄城被拘执，交给萧嗣业。这些事不同于主战场的胜负。唐朝编年和列传都写石国参与，具体如何拘捕、何人交接则有不同详略。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v43t_westturk",
+            "v228_pardon"
+          ],
+          "sources": [
+            "v228_su",
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_sudingfang_v228_4",
+          "title": "战后命令涉及各部首领",
+          "text": "贺鲁败后，唐授阿史那弥射昆陵都护、授阿史那步真濛池都护，并分别给可汗名号。北路领兵的苏定方与承接部众的首领地位不同。用兵、授官与安置各部发生在相邻时期，能够查到新任命，但当地各部如何服从仍须继续追踪。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v43t_westturk",
+            "v228_protect",
+            "v228_anxi"
+          ],
+          "sources": [
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_sudingfang_v228_5",
+          "title": "西陲经历之后转向百济",
+          "text": "苏定方后来领军赴百济。其本传把这些功绩列在同一人履历中，可是对贺鲁的行动主要依托草原兵路，百济战事则涉及渡海与新罗合作。高宗初期任用将领的连续性，要和各地兵粮交通、所面对的政权变化分开理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v228_march",
+            "v43t_westturk"
+          ],
+          "sources": [
+            "v228_su",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_sudingfang_v228_6",
+          "title": "战果数字要回到体例中理解",
+          "text": "本传和编年分别记将领、进兵方向、投降与斩获。编年便于核对先后，列传重在勾画一人履历。若要判断事件的影响，可先比对哪些首领归附、何时获授官号。史书所报兵数和人口多有叙述目的，不能直接当作可复算的名册。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_ashinahelu"
+          ],
+          "events": [
+            "v228_march",
+            "v43t_westturk",
+            "v228_protect"
+          ],
+          "sources": [
+            "v228_su",
+            "v228_helu",
+            "v228_t200"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_su",
+        "v228_helu",
+        "v228_t200",
+        "v43t_jts4"
+      ]
+    },
+    {
+      "person": "t_ashinahelu",
+      "title": "阿史那贺鲁",
+      "dek": "曾获唐授瑶池都督，后自号可汗。兵败奔石国，到唐后获免死。",
+      "sections": [
+        {
+          "id": "t_ashinahelu_v228_1",
+          "title": "早年受唐置瑶池都督府",
+          "text": "阿史那贺鲁原参与西突厥内部争夺。贞观末有归附并获唐官的过程，649年高宗尚未即位，唐已置瑶池都督府、以贺鲁为都督。官号可以用来定位他与唐的关系，却不能据此认定原有西突厥诸部都已放弃各自首领。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_taizong"
+          ],
+          "events": [
+            "v226_death",
+            "v227_border"
+          ],
+          "sources": [
+            "v228_helu",
+            "v43t_jts3"
+          ]
+        },
+        {
+          "id": "t_ashinahelu_v228_2",
+          "title": "攻金岭与蒲类发生在永徽",
+          "text": "高宗即位后，贺鲁收纳旧部并自号沙钵罗可汗。651年所领军队攻入金岭城、蒲类县。唐遣梁建方、契苾何力等应战。这轮出兵与数年后苏定方领北道军不是同一行动。两条史事之间还有唐与回纥等诸部关系的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_sudingfang"
+          ],
+          "events": [
+            "v227_border",
+            "v228_march"
+          ],
+          "sources": [
+            "v228_helu",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_ashinahelu_v228_3",
+          "title": "五咄陆和五弩失毕各有首领",
+          "text": "十姓各部并非在所有时期都听同一个可汗。列传写贺鲁聚集部众，又写阿史那弥射、步真各自有号召力。657年唐发北路军，南道另派弥射、步真招旧部。这也是为何战后任新的都护时，还要分别按原有部众组织分配职任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_sudingfang",
+            "t_gaozong"
+          ],
+          "events": [
+            "v228_march",
+            "v43t_westturk",
+            "v228_protect"
+          ],
+          "sources": [
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_ashinahelu_v228_4",
+          "title": "苏咄城与石国的交付",
+          "text": "贺鲁战败渡河，向石国方面奔走，在苏咄城被拘执。史书提及人马疲乏及诱捕经过，细节在两书间不完全一致。西突厥传与编年都记萧嗣业后来接收贺鲁，因而可以理解战败、被当地拘执、被唐军接收的先后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_sudingfang",
+            "t_gaozong"
+          ],
+          "events": [
+            "v43t_westturk",
+            "v228_pardon"
+          ],
+          "sources": [
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_ashinahelu_v228_5",
+          "title": "到唐后免死",
+          "text": "转送到唐廷之后，贺鲁在昭陵受到献俘礼的处置，史书载高宗特许免死。旧唐书西突厥传也写太庙，并把去世系于显庆四年。败军领袖的个人结局，与唐廷对原有部众的新安排是不同问题，书中都留有线索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_sudingfang"
+          ],
+          "events": [
+            "v228_pardon",
+            "v228_protect"
+          ],
+          "sources": [
+            "v228_helu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_ashinahelu_v228_6",
+          "title": "西突厥战后和安西驻地",
+          "text": "唐战后授弥射、步真新官号，又在若干部落设置府州。龟兹的安西都护府移治见于次年。府州名目和移治文书能说明唐廷怎样规划辖区，但不能据此推定所有道路、城镇和人口均由唐直接编管。不同地方的首领地位仍需另查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_sudingfang"
+          ],
+          "events": [
+            "v228_protect",
+            "v228_anxi"
+          ],
+          "sources": [
+            "v228_helu",
+            "v228_t200"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_helu",
+        "v43t_jts3",
+        "v43t_jts4",
+        "v228_t200"
+      ]
+    },
+    {
+      "person": "t_xujingzong",
+      "title": "许敬宗",
+      "dek": "参与唐初修史，永徽末支持立武氏，显庆时升任中书令，审理并扩展长孙无忌案。",
+      "sections": [
+        {
+          "id": "t_xujingzong_v228_1",
+          "title": "早年文臣到监修国史",
+          "text": "许敬宗早年在唐廷任文职，历任著作和礼部等职。永徽三年列传记其以卫尉卿加弘文馆学士，兼修国史。他参与的政务既有典礼，也有撰述。列传列出经手的多部著作，监修官是组织、审议等事务的负责人，不能被当作各书唯一作者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_zhangsunwuji"
+          ],
+          "events": [
+            "v228_history"
+          ],
+          "sources": [
+            "v228_xu",
+            "v43t_jts4"
+          ]
+        },
+        {
+          "id": "t_xujingzong_v228_2",
+          "title": "支持改立武氏",
+          "text": "655年高宗打算废王皇后而立武昭仪。许敬宗与李义府等支持，褚遂良等反对。九月褚遂良已出任潭州，十月朝廷宣布废立，十一月才有正式册礼。许敬宗支持改立是一项政治选择，他并非册礼中奉命授册的李勣、于志宁。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_chusuiliang"
+          ],
+          "events": [
+            "v228_chu_exile",
+            "v228_depose",
+            "v43t_wu_empress"
+          ],
+          "sources": [
+            "v228_xu",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_xujingzong_v228_3",
+          "title": "换储时以母位论继承",
+          "text": "高宗诸子列传保留许敬宗关于太子名分的奏疏。其主张以新任皇后的生子李弘入东宫，原太子李忠则出为藩王。这是一种有明确目的的论证。官修史显示高宗后来采纳其建议，但奏章的措辞不能代替对两位太子任命日期的核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lizhong",
+            "t_lihong"
+          ],
+          "events": [
+            "v228_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v228_xu",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_xujingzong_v228_4",
+          "title": "从审问韦季方到奏劾长孙无忌",
+          "text": "659年许敬宗与辛茂将奉命查问韦季方等案，随后奏称牵涉长孙无忌。高宗罢免长孙无忌并置黔州，编年史说未召其当面讯问。复按发生在几个月后，许敬宗又遣人往黔州问案。现存叙述多出自后代编纂，无法重建每一句证词。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_zhangsunwuji"
+          ],
+          "events": [
+            "v228_investigation",
+            "v228_death"
+          ],
+          "sources": [
+            "v228_xu",
+            "v43t_jts65",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_xujingzong_v228_5",
+          "title": "修国史时也有立场问题",
+          "text": "《旧唐书》批评许敬宗监修国史时受自身好恶影响，也列出其参与组织的史书和制度汇编。批评提示文书可能经过删改，不能仅据人物评价就否认所有材料。核查高宗朝的任免与案件，可以把本纪、列传、编年所写的条目分别比较。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_zhangsunwuji"
+          ],
+          "events": [
+            "v228_history",
+            "v228_investigation"
+          ],
+          "sources": [
+            "v228_xu",
+            "v43t_jts4",
+            "v228_t200"
+          ]
+        },
+        {
+          "id": "t_xujingzong_v228_6",
+          "title": "改修族姓和现实联姻",
+          "text": "659年前后，修订贞观《氏族志》的建议得到采纳。官品成为新录分等的重要依据，后族列首等。同年另有针对部分旧族的通婚限制，史书又记录实际婚姻并未尽按诏书行。官修的等级、新诏令及地方婚姻各自需要不同证据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v228_surname",
+            "v228_marriage"
+          ],
+          "sources": [
+            "v228_xu",
+            "v228_t200"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_xu",
+        "v43t_jts4",
+        "v228_t200",
+        "v228_sons",
+        "v43t_jts65"
+      ]
     }
   ],
   "portraits": [
@@ -307200,6 +308530,93 @@
       ],
       "from": "t_like",
       "to": "t_zhangsunwuji"
+    },
+    {
+      "role": "永徽年间册立的太子",
+      "inverse": "先立后废他的父亲",
+      "note": "652年立储，656年改封梁王。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v43t_jts4",
+        "v228_sons"
+      ],
+      "from": "t_gaozong",
+      "to": "t_lizhong"
+    },
+    {
+      "role": "显庆年间册立的太子",
+      "inverse": "立其为太子的父亲",
+      "note": "656年受立，659年奉命监国。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v43t_jts4",
+        "v228_sons"
+      ],
+      "from": "t_gaozong",
+      "to": "t_lihong"
+    },
+    {
+      "role": "征贺鲁北道主将",
+      "inverse": "委派其出兵的唐帝",
+      "note": "657年从北路率军推进。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v228_su",
+        "v43t_jts4",
+        "v228_t200"
+      ],
+      "from": "t_gaozong",
+      "to": "t_sudingfang"
+    },
+    {
+      "role": "遭唐军俘获的西突厥可汗",
+      "inverse": "在其到唐后下令免死的唐帝",
+      "note": "657年战败，658年到唐。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v228_helu",
+        "v228_t200"
+      ],
+      "from": "t_gaozong",
+      "to": "t_ashinahelu"
+    },
+    {
+      "role": "支持易后、易储的宰臣",
+      "inverse": "任其参与政务的唐帝",
+      "note": "后任中书令并奉命查问长孙无忌案。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v228_xu",
+        "v43t_jts4",
+        "v228_t200"
+      ],
+      "from": "t_gaozong",
+      "to": "t_xujingzong"
+    },
+    {
+      "role": "继自己受立的异母弟弟",
+      "inverse": "此前受立为太子的异母兄长",
+      "note": "同父，李忠母刘氏，李弘母武氏。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v228_sons",
+        "v43t_jts4"
+      ],
+      "from": "t_lizhong",
+      "to": "t_lihong"
+    },
+    {
+      "role": "西突厥战事中的对手",
+      "inverse": "受唐廷委任的北道主将",
+      "note": "贺鲁败后被石国方面送交唐军。",
+      "period": "永徽末至显庆",
+      "sources": [
+        "v228_su",
+        "v228_helu",
+        "v228_t200"
+      ],
+      "from": "t_sudingfang",
+      "to": "t_ashinahelu"
     }
   ],
   "dynasties": [
@@ -307902,7 +309319,7 @@
         {
           "id": "tang-government",
           "title": "律令、土地、赋役和科举都有执行边界",
-          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。",
+          "text": "《唐律疏议》、令格式和三省六部提供中央治理框架，省部寺监的名称、职权与实际协作不断变化，不能当作现代部委；州县胥吏、里正、村落和家户才使文书、税役与司法落地。田令列出永业田、口分田等授受标准，不等于各地每个丁口实际获得足额土地；敦煌吐鲁番户籍反而显示地区、家庭和占田差异。租庸调按丁身和户籍组织名义负担，逃户、荫附、灾害与地方催科会改变实际征收。科举增加通过考试进入官场的路径，却与学校、门荫、荐举、铨选和家族网络长期并存，进士录取人数有限，不能直接等同现代公平考试。唐律中的户婚、家产和身份规定也不是家庭生活的全貌，墓志、契约和文书才让妇女、客户、部曲、奴婢与普通农户的行动逐渐可见。\n\n630年败东突厥之后，唐廷辩论降附部众在何处安置、是否保留原有组织。632年魏徵又因户口未复、沿途供顿费役而反对封禅。到635年，吐谷浑战后册封和民户资产九等之制也先后见于史籍。军功、安置与基层负担有各自的证据，可以同看一朝如何运转。\n\n贞观十年进呈五部前朝纪传，次年颁行修定的律令格式，贞观十二年又颁《氏族志》。修史、定律与校谱所用材料各有不同。宗室及功臣世袭刺史的诏令则在两年后撤回，地方职务能否由子孙接掌，一度是朝中争论。\n\n642年李泰主持编纂的《括地志》进呈。次年东宫案发，太宗废李承乾、另立李治，魏王李泰随后降封。王府延揽学士和师保议论留下文化与制度线索，皇位次序之外还可追看储君如何被选定。\n\n贞观末年，漠北各部首领受授都督、刺史，仍以原有部众为基础。辽东用兵的造船和征调却远及江南、剑南。读太宗末年的章节，可以对照各部官号怎样设立、运送军粮的人力怎样组织，以及李治怎样从听政走到即位。\n\n高宗永徽初年先修律令格式，继而编疏、颁疏。律疏能说明司法规则，房遗爱案能看到具体处置与史书所记异议。赈贷、户籍奏报和长安外郭施工，则把目光从宫廷移向州县与居民日常。\n\n永徽末更立皇后后，朝廷又改换太子。显庆二年洛阳宫改号东都，此后高宗在长安、洛阳之间往还时，太子一度留在长安监国。同一时期，西突厥战后另行设置昆陵、濛池，安西随后移治龟兹。具体任官与两地政务须按年代阅读。",
           "sources": [
             "v221_t193",
             "v222_t194",
@@ -307918,7 +309335,10 @@
             "v225_t198",
             "v226_t199",
             "v43t_jts4",
-            "v43t_jts50"
+            "v43t_jts50",
+            "v228_t200",
+            "v228_sons",
+            "v228_helu"
           ]
         },
         {
@@ -307992,7 +309412,10 @@
         "v43t_cien6",
         "v226_t199",
         "v43t_jts4",
-        "v43t_jts50"
+        "v43t_jts50",
+        "v228_t200",
+        "v228_sons",
+        "v228_helu"
       ]
     },
     {
@@ -313960,7 +315383,12 @@
         "t_wang_empress",
         "t_like",
         "t_gaoyang",
-        "t_fangyiai"
+        "t_fangyiai",
+        "t_lizhong",
+        "t_lihong",
+        "t_sudingfang",
+        "t_ashinahelu",
+        "t_xujingzong"
       ],
       "events": [
         "v43t_yonghui_shuyi",
@@ -313991,7 +315419,22 @@
         "v227_rebellion",
         "v227_yanta",
         "v227_flood",
-        "v227_wall"
+        "v227_wall",
+        "v228_granaries",
+        "v228_chu_exile",
+        "v228_depose",
+        "v228_heir",
+        "v228_history",
+        "v228_march",
+        "v228_protect",
+        "v228_eastern",
+        "v228_anxi",
+        "v228_pardon",
+        "v228_investigation",
+        "v228_death",
+        "v228_surname",
+        "v228_marriage",
+        "v228_regent"
       ],
       "sources": [
         "v43t_jts4",
@@ -314007,7 +315450,12 @@
         "v43t_jts50",
         "v227_chu",
         "v227_ke",
-        "v226_fang"
+        "v226_fang",
+        "v228_t200",
+        "v228_sons",
+        "v228_su",
+        "v228_helu",
+        "v228_xu"
       ],
       "note": ""
     },

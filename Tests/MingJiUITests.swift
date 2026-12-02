@@ -6607,6 +6607,68 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV228SuccessiveHeirsLinkLiHongWithoutAccession() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("改封李忠为梁王")
+        let event = app.buttons["search_event_v228_heir"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李忠的生母是刘氏，李弘的生母是武皇后"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v228-heir-succession", app)
+        let prince = app.buttons["explore_t_lihong"]
+        reach(prince, in: app)
+        prince.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["身后获追尊，生前未即位"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李弘生前终为太子"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v228-li-hong-article", app)
+    }
+
+    @MainActor func testV228EasternCapitalLinksDingdingGateSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("洛阳宫改号东都")
+        let event = app.buttons["search_event_v228_eastern"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        let gate = app.buttons["eventObject_v228_obj_dingding"]
+        reach(gate, in: app)
+        gate.tap()
+        XCTAssertTrue(app.staticTexts["洛阳定鼎门遗址"].firstMatch.waitForExistence(timeout: 5))
+        shot("v228-dingding-gate", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let entry = app.buttons["source_v228_dingding"]
+        reach(entry, in: app)
+        let lastSource = app.buttons["source_v43t_jts4"]
+        reach(lastSource, in: app)
+        XCTAssertLessThan(lastSource.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v228-dingding-sources", app)
+    }
+
     @MainActor func testV227YonghuiCodeLinksDatedManuscript() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
