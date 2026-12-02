@@ -6607,6 +6607,97 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV265PingliangAccordsKeepIntercalaryDateAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("平凉会盟遇袭")
+        let result = app.buttons["search_event_v60t_m06"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元三年闰五月（787）"].exists)
+        shot("v265-pingliang-event", app)
+
+        let reading = app.buttons["eventObject_v265_obj_pingliang"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["从议定地点和礼节读787年的平凉遇袭"].waitForExistence(timeout: 8))
+        shot("v265-pingliang-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v265_pingliang"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v265-pingliang-sources", app)
+    }
+
+    @MainActor func testV265SanmenRoadLinksToGrainTransportReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("开凿十八里车道")
+        let result = app.buttons["search_event_v265_sanmen"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元二年二月（786）"].exists)
+        shot("v265-sanmen-event", app)
+
+        let reading = app.buttons["eventObject_v265_obj_sanmen_road"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["漕船遇到峡谷险段，粮食怎样换车再上船"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        shot("v265-sanmen-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v265_libi"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v265-sanmen-sources", app)
+    }
+
+    @MainActor func testV265LuoYuanguangFindsLiYuanliangReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("骆元光")
+        let result = app.buttons["search_person_t_liyuanliang"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李元谅")
+        shot("v265-li-yuanliang", app)
+
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["骆元光与李元谅的关中经历"].exists)
+        shot("v265-li-yuanliang-reader", app)
+    }
+
     @MainActor func testV264XingyuanAmnestyLinksToProclamationAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

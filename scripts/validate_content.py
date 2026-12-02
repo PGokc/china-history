@@ -6010,3 +6010,22 @@ if d['version'] >= 238:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v264_')]
   assert pid in ctx['people'] and len(sections) >= 6
  print('V238 PASS: relief, amnesty, expiry of temporary levies, distinct recovery dates and linked readings verified')
+
+if d['version'] >= 239:
+ records = {row['id']: row for row in d['events']}
+ objects = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ assert (records['v265_han_transport']['lunarYear'], records['v265_han_transport']['sortYear']) == (784, 785)
+ assert records['v265_yan_end']['year'] == '兴元至贞元初（784—785）'
+ assert {'v265_epitaph', 'v60_jts128', 'v265_dpm', 'v265_xu'} <= set(objects['v265_obj_yan_epitaph']['sources'])
+ assert records['v265_sanmen']['year'] == '贞元二年二月（786）'
+ assert objects['v265_obj_sanmen_road']['symbol'] == 'building.columns'
+ assert records['v265_fiscal_reform']['year'] != records['v265_fiscal_reverse']['year']
+ assert records['v60t_m06']['year'] == '贞元三年闰五月（787）'
+ assert records['v60t_m06']['objects'] == ['v265_obj_pingliang', 'v263_obj_qingshui']
+ assert 't_liyuanliang' in records['v60t_m06']['people'] and 't_libi' not in records['v60t_m06']['people']
+ assert 't_libi' in records['v265_ma_recalled']['people']
+ for pid in ('t_yuangao','t_cuizao','t_weigao','t_liyuanliang','t_liuxuanzuo'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v265_')]
+  assert pid in ctx['people'] and len(sections) >= 6
+ print('V239 PASS: Zhenyuan famine, fiscal reversals, leap-month diplomacy, names and disputed death date verified')

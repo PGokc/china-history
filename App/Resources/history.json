@@ -1,5 +1,5 @@
 {
-  "version": 238,
+  "version": 239,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3715,7 +3715,9 @@
         "v263_t229",
         "v264_amnesty",
         "v264_t230",
-        "v264_t231"
+        "v264_t231",
+        "v265_t232",
+        "v265_libi"
       ],
       "dynasty": "tang"
     },
@@ -16633,7 +16635,10 @@
         "v60_tang_overview",
         "v248_t",
         "v43t_jts10",
-        "v248_sons"
+        "v248_sons",
+        "v265_libi",
+        "v265_t232",
+        "v43t_jts12"
       ],
       "dynasty": "tang"
     },
@@ -16664,7 +16669,11 @@
         "v43t_jts12",
         "v263_lu",
         "v263_t228",
-        "v262_huaixi"
+        "v262_huaixi",
+        "v265_epitaph",
+        "v265_xu",
+        "v265_dpm",
+        "v264_t231"
       ],
       "dynasty": "tang"
     },
@@ -27580,7 +27589,11 @@
         "v259_han",
         "v256_next",
         "v259_ox_museum",
-        "v259_ox_study"
+        "v259_ox_study",
+        "v264_t231",
+        "v265_t232",
+        "v43t_jts12",
+        "v265_cuizao"
       ]
     },
     {
@@ -27973,7 +27986,8 @@
         "v263_lu",
         "v263_zhi",
         "v264_han",
-        "v43t_jts12"
+        "v43t_jts12",
+        "v265_t232"
       ]
     },
     {
@@ -28038,6 +28052,106 @@
         "v264_t230",
         "v263_lu",
         "v263_zhi"
+      ]
+    },
+    {
+      "id": "t_yuangao",
+      "name": "袁高",
+      "call": "给事中，阻止卢杞复任饶州刺史",
+      "summary": "唐德宗时任给事中。785年德宗拟令卢杞为饶州刺史，袁高拒绝草制，继而封还制书、当廷进言。",
+      "note": "赦令减免过去的处分，重新授予地方职任还须另议。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v265_yuan",
+        "v264_t231",
+        "v43t_jts12",
+        "v263_lu"
+      ]
+    },
+    {
+      "id": "t_cuizao",
+      "name": "崔造",
+      "call": "入相后改变地方输税及财赋使职",
+      "summary": "早年在江南活动，与刘晏交好。786年入相，主张按尚书省六曹分判财计，由州道组织输税到京。年底朝廷重新启用财赋使职。",
+      "note": "同年曾与元琇分办财计。可按改制、执行和撤回的先后读其仕历。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v265_cuizao",
+        "v265_t232",
+        "v43t_jts12",
+        "v265_libi"
+      ]
+    },
+    {
+      "id": "t_weigao",
+      "name": "韦皋",
+      "call": "由陇州事起，后任西川节度使",
+      "summary": "泾原兵变后在陇州拒绝附朱泚。785年受命镇西川，随后经边地各部与南诏接触，尝试改变西南的军事关系。",
+      "note": "787年前后的往来是交涉之初，南诏正式与唐重新结盟是此后的事。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v265_wei",
+        "v265_t232",
+        "v43t_jts12",
+        "v263_t228",
+        "v264_t231"
+      ]
+    },
+    {
+      "id": "t_liyuanliang",
+      "name": "李元谅",
+      "call": "原称骆元光，收京时领镇国军，后援平凉使团",
+      "summary": "早年守潼关，泾原兵变后据华州，参与收复长安。787年唐蕃平凉议盟遇袭，接应逃脱的浑瑊并收拢散兵。同年获赐姓名李元谅。",
+      "note": "史书早年事迹使用骆元光，贞元三年七月后才使用赐名。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v264_han",
+        "v264_t231",
+        "v265_t232",
+        "v43t_jts12",
+        "v264_sheng",
+        "v261_ma",
+        "v263_hun"
+      ]
+    },
+    {
+      "id": "t_liuxuanzuo",
+      "name": "刘玄佐",
+      "call": "本名刘洽，领宣武军，收复汴州",
+      "summary": "永平军出身。李希烈据汴州后，刘洽在宋州应战，后来收复汴州。785年赐名玄佐，次年经韩滉劝说入朝。",
+      "note": "收复汴州时史籍多称刘洽；赐名后的刘玄佐即同一人。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐德宗贞元初年",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v265_liu",
+        "v264_t231",
+        "v265_t232",
+        "v43t_jts12",
+        "v262_huaixi"
       ]
     }
   ],
@@ -41019,6 +41133,66 @@
       "title": "于公异《收复京城奏捷露布》",
       "url": "https://zh.wikisource.org/wiki/收復京城奏捷露布",
       "note": "《全唐文》收录的奏捷文书，可与李晟本传和《通鉴》所记交战、留守、还京对读。"
+    },
+    {
+      "id": "v265_t232",
+      "title": "《资治通鉴》卷二百三十二",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷232",
+      "note": "记河中战事收尾、贞元初年粮运财计、淮西交接、唐蕃交涉和平凉遇袭。"
+    },
+    {
+      "id": "v265_yuan",
+      "title": "《旧唐书》卷一百五十三·袁高传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷153",
+      "note": "载袁高历官及拒下卢杞任刺史的制书。"
+    },
+    {
+      "id": "v265_cuizao",
+      "title": "《旧唐书》卷一百三十·崔造传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷130#崔造",
+      "note": "载崔造由地方入中枢、分判六曹、改钱谷使职及后来去相。"
+    },
+    {
+      "id": "v265_wei",
+      "title": "《旧唐书》卷一百四十·韦皋传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷140",
+      "note": "记韦皋在陇州、剑南的经历及与南诏的交涉。"
+    },
+    {
+      "id": "v265_liu",
+      "title": "《旧唐书》卷一百四十五·刘玄佐传",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷145#刘玄佐",
+      "note": "载刘洽获赐名玄佐、军中任职、收复汴州与入朝。"
+    },
+    {
+      "id": "v265_libi",
+      "title": "《新唐书》卷一百三十九·李泌传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷139#李泌",
+      "note": "可与编年史核对李泌的地方任职、陕州开车道和入相。"
+    },
+    {
+      "id": "v265_epitaph",
+      "title": "令狐亘《颜真卿墓志铭》",
+      "url": "https://zh.wikisource.org/wiki/光祿大夫太子太師上柱國魯郡開國公顏真卿墓誌銘",
+      "note": "《全唐文》保存的墓志录文，记遇害在兴元元年八月三日，贞元二年归葬。"
+    },
+    {
+      "id": "v265_xu",
+      "title": "徐邦达｜《颜真卿〈裴将军北伐诗卷〉伪！》",
+      "url": "https://shufa.pku.edu.cn/xwzx/65982sfw1357674.htm",
+      "note": "文章注释以令狐亘墓志为据，辨析传统所记颜真卿卒年。"
+    },
+    {
+      "id": "v265_dpm",
+      "title": "故宫博物院｜颜真卿",
+      "url": "https://www.dpm.org.cn/lemmas/243885.html",
+      "note": "馆方人物释文采用709—785年，可与墓志录文及编年记载对读。"
+    },
+    {
+      "id": "v265_pingliang",
+      "title": "甘肃省地方史志办公室｜《平凉市志》",
+      "url": "https://www.gsdfszw.org.cn/gssz_58/dyl_69/pls_225/202406/P020240606435962235815.pdf#page=10",
+      "note": "大事记载唐蕃于清水和平凉两次会盟，以及平凉会上使团遭袭。"
     }
   ],
   "relations": [
@@ -75678,25 +75852,41 @@
     },
     {
       "id": "v60t_m06",
-      "year": "787年",
+      "year": "贞元三年闰五月（787）",
       "sortYear": 787,
-      "title": "平凉会盟失败与边防互信",
-      "body": "唐蕃在平凉会盟时发生冲突，唐方人员被俘杀，边境互信进一步受损。德宗朝随后仍需在战争、结盟和财政承受力之间选择。",
-      "impact": "边疆关系既有和亲、会盟，也有反复战争；一次失败不能证明所有外交无效，却显示仪式缺少可靠安全机制时的风险。",
+      "title": "平凉会盟遇袭，浑瑊脱出",
+      "body": "唐蕃于平凉川将盟，浑瑊等进入幕中更衣时，吐蕃军发动突袭。浑瑊逃到骆元光所部，崔汉衡等被俘，韩游瑰方面也出兵接应。",
+      "impact": "唐廷此后重整边防，调整部分将领职任。此次是787年议盟遇袭，早在783年举行的清水会盟是另一件事。",
       "people": [
         "t_dezong",
-        "t_libi"
+        "t_hunjian",
+        "t_liyuanliang",
+        "t_hanyougui",
+        "t_masui",
+        "t_lisheng"
       ],
       "sources": [
-        "v43t_jts13",
-        "v60_jts130"
+        "v265_t232",
+        "v43t_jts12",
+        "v263_hun",
+        "v264_han",
+        "v261_ma",
+        "v265_pingliang"
       ],
-      "kind": "边疆会盟",
+      "kind": "历史事件",
       "category": "军事",
       "peopleRoles": {
-        "t_dezong": "在位皇帝",
-        "t_libi": "相关人物"
-      }
+        "t_dezong": "遣使参加会盟",
+        "t_hunjian": "主盟，遇袭后脱出",
+        "t_liyuanliang": "接应浑瑊和散兵",
+        "t_hanyougui": "遣部将接应",
+        "t_masui": "此前推动议和",
+        "t_lisheng": "曾提醒防备"
+      },
+      "objects": [
+        "v265_obj_pingliang",
+        "v263_obj_qingshui"
+      ]
     },
     {
       "id": "v60t_c01",
@@ -135006,17 +135196,20 @@
       "people": [
         "t_lina",
         "t_tianyue",
-        "t_dezong"
+        "t_dezong",
+        "t_liuxuanzuo"
       ],
       "peopleRoles": {
         "t_lina": "调淄青军围攻徐州",
         "t_tianyue": "属下魏博军参与围城",
-        "t_dezong": "调军援徐州"
+        "t_dezong": "调军援徐州",
+        "t_liuxuanzuo": "率宣武军参与救徐州"
       },
       "sources": [
         "v262_t227",
         "v43t_jts12",
-        "v256_li"
+        "v256_li",
+        "v265_liu"
       ],
       "objects": []
     },
@@ -135951,18 +136144,22 @@
       "people": [
         "t_lixilie",
         "t_limian",
-        "t_dezong"
+        "t_dezong",
+        "t_liuxuanzuo"
       ],
       "peopleRoles": {
         "t_lixilie": "攻取汴州",
         "t_limian": "撤往宋州",
-        "t_dezong": "接到李勉请罪奏报"
+        "t_dezong": "接到李勉请罪奏报",
+        "t_liuxuanzuo": "在宋州方向调军应对"
       },
       "sources": [
         "v263_t229",
         "v43t_jts12",
         "v262_huaixi",
-        "v263_calendar"
+        "v263_calendar",
+        "v265_liu",
+        "v264_t231"
       ],
       "objects": [],
       "lunarYear": 783
@@ -136382,14 +136579,16 @@
         "t_zhuci",
         "t_hunjian",
         "t_hanyougui",
-        "t_dezong"
+        "t_dezong",
+        "t_liyuanliang"
       ],
       "peopleRoles": {
         "t_lisheng": "率军收复长安",
         "t_zhuci": "退出长安",
         "t_hunjian": "同日参与收复咸阳",
         "t_hanyougui": "参与收复咸阳",
-        "t_dezong": "仍在梁州行在"
+        "t_dezong": "仍在梁州行在",
+        "t_liyuanliang": "领镇国军与李晟等进军"
       },
       "sources": [
         "v264_t231",
@@ -136491,19 +136690,22 @@
         "t_dezong",
         "t_lisheng",
         "t_hunjian",
-        "t_hanyougui"
+        "t_hanyougui",
+        "t_liyuanliang"
       ],
       "peopleRoles": {
         "t_dezong": "回到长安",
         "t_lisheng": "率军奉迎",
         "t_hunjian": "扈从还都",
-        "t_hanyougui": "扈从还都"
+        "t_hanyougui": "扈从还都",
+        "t_liyuanliang": "率军奉迎"
       },
       "sources": [
         "v264_t231",
         "v43t_jts12",
         "v264_sheng",
-        "v263_calendar"
+        "v263_calendar",
+        "v264_han"
       ],
       "objects": [
         "v264_obj_dispatch"
@@ -136553,6 +136755,846 @@
         "v43t_jts12",
         "v264_huai",
         "v263_calendar"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_yan_end",
+      "title": "颜真卿在蔡州遇害，卒年记载有异",
+      "year": "兴元至贞元初（784—785）",
+      "sortYear": 784,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "颜真卿奉诏赴许州后遭李希烈拘留，后被杀。令狐亘墓志记兴元元年八月三日遇害，《旧唐书》本传记贞元元年。两种说法分别对应784、785年。",
+      "impact": "《通鉴》在785年正月另记追赠。遇害、褒赠、归葬各有记载与礼仪语境。",
+      "people": [
+        "t_yanzhenqing",
+        "t_lixilie"
+      ],
+      "peopleRoles": {
+        "t_yanzhenqing": "被李希烈方面杀害",
+        "t_lixilie": "据蔡州期间命人处置颜真卿"
+      },
+      "sources": [
+        "v265_epitaph",
+        "v60_jts128",
+        "v264_t231",
+        "v265_xu",
+        "v265_dpm"
+      ],
+      "objects": [
+        "v265_obj_yan_epitaph"
+      ]
+    },
+    {
+      "id": "v265_winter_clothes",
+      "title": "唐廷为李怀光所部士卒另贮冬衣",
+      "year": "兴元元年十月（784）",
+      "sortYear": 784,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "度支原拟停给仍在李怀光军中的将士冬衣。德宗认为部分士兵受军帅控制，命为他们另存冬衣与赏钱，路通后再发。",
+      "impact": "河中对峙影响冬衣的实际领取。朝廷也在用给养把士卒的处境同主帅的决定分别对待。",
+      "people": [
+        "t_dezong",
+        "t_lihuaiguang"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命预存冬衣和赏钱",
+        "t_lihuaiguang": "其军中士卒仍受阻隔"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_shen_ce",
+      "title": "窦文场等开始分掌神策军",
+      "year": "兴元元年十月（784）",
+      "sortYear": 784,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "清理宿卫、恢复都城后，德宗使宦官窦文场与王希迁分掌神策左右厢的监军事务。",
+      "impact": "这是兴元还都后禁军指挥的变化。以后神策军使职继续演变，不能把后来的完整官制放到此时。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "使宦官分掌神策军"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_bian_recovered",
+      "title": "刘洽收复汴州，李希烈方面退走",
+      "year": "兴元元年十一月（784）",
+      "sortYear": 784,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "此前李希烈攻取汴州，李勉退往宋州。刘洽后来在东面抵挡李希烈部，并推进收复汴州。",
+      "impact": "汴州与江淮漕粮转输密切相关。关中刚恢复都城，东南粮道仍须等待这类节点恢复后才能较顺畅。",
+      "people": [
+        "t_liuxuanzuo",
+        "t_lixilie",
+        "t_limian"
+      ],
+      "peopleRoles": {
+        "t_liuxuanzuo": "率军收复汴州",
+        "t_lixilie": "所部退出汴州",
+        "t_limian": "此前失汴退宋州"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12",
+        "v265_liu",
+        "v262_huaixi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_famine_784",
+      "title": "蝗害之后多处饥馑",
+      "year": "兴元元年岁内（784）",
+      "sortYear": 784,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》在兴元元年末概记蝗害与饥荒，称许多草木受损、道路有饿死者。史书记载遍及多处，受灾程度因地而异。",
+      "impact": "还长安、恢复漕运和居民渡过饥荒是同一时期的任务。次年关中谷价仍高，军中也缺粮。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "还都当年灾情延续"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_han_transport",
+      "title": "陈少游去世后，韩滉兼江淮转运使",
+      "year": "兴元元年十二月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "淮南节度使陈少游死后，有部将试图自任留后。镇海节度使韩滉出言制止，唐廷随后加其同平章事及江淮转运使。",
+      "impact": "据《通鉴》，韩滉随后多次运江淮粮帛入京。该任命在兴元岁末，按公元纪年已到785年。",
+      "people": [
+        "t_hanhuang",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hanhuang": "调任并主持江淮转输",
+        "t_dezong": "加韩滉财赋使职"
+      },
+      "sources": [
+        "v264_t231",
+        "v263_calendar"
+      ],
+      "objects": [
+        "v259_obj_oxen"
+      ],
+      "lunarYear": 784
+    },
+    {
+      "id": "v265_lu_rejected",
+      "title": "袁高封还制书，卢杞未任饶州刺史",
+      "year": "贞元元年正月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "卢杞先遇赦改官。德宗拟任他为饶州刺史，袁高不肯草制，制成后又拒绝下发。陈京等也上奏，李勉向德宗陈说后果。",
+      "impact": "德宗最后改授卢杞澧州别驾。给事中可以对命令提出异议，这次异议改变了最后任命。",
+      "people": [
+        "t_yuangao",
+        "t_luqi",
+        "t_limian",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yuangao": "拒草制并封还",
+        "t_luqi": "拟任刺史，最后任澧州别驾",
+        "t_limian": "向德宗陈说重新起用的影响",
+        "t_dezong": "调整原拟任命"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12",
+        "v265_yuan",
+        "v263_lu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_yan_posthumous",
+      "title": "朝廷追赠颜真卿司徒",
+      "year": "贞元元年正月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "《通鉴》记贞元元年正月追赠颜真卿司徒、谥文忠。关于他何时遇害，墓志和正史本传记载不同。",
+      "impact": "谥号与赠官有各自的礼制作用。读生卒年需再检查记录遇害的文字。",
+      "people": [
+        "t_yanzhenqing",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_yanzhenqing": "获赠司徒，谥文忠",
+        "t_dezong": "在位时颁行追赠"
+      },
+      "sources": [
+        "v264_t231",
+        "v265_epitaph",
+        "v60_jts128"
+      ],
+      "objects": [
+        "v265_obj_yan_epitaph"
+      ]
+    },
+    {
+      "id": "v265_taocheng",
+      "title": "马燧、浑瑊连破河中军，逼近长春宫",
+      "year": "贞元元年三月至四月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "马燧先在陶城击败李怀光所部，随后与浑瑊合兵，在长春宫南再次取胜，围攻宫城。一些河中将领先后归唐。",
+      "impact": "长春宫是渡河与进逼河中地区的重要军事据点。此后还有招抚投降和最终接收河中的过程。",
+      "people": [
+        "t_masui",
+        "t_hunjian",
+        "t_lihuaiguang"
+      ],
+      "peopleRoles": {
+        "t_masui": "与浑瑊合兵逼长春宫",
+        "t_hunjian": "参加围攻",
+        "t_lihuaiguang": "所属军队失利"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12",
+        "v264_huai",
+        "v261_ma"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_liu_name",
+      "title": "唐廷赐刘洽名玄佐",
+      "year": "贞元元年五月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "《通鉴》记刘洽在五月改名玄佐。此前他已参与汴宋方向的战事，后续继续领宣武军。",
+      "impact": "同一名将有前后两个名字，战事和文书仍应照各时期常用称谓阅读。",
+      "people": [
+        "t_liuxuanzuo",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liuxuanzuo": "获赐新名",
+        "t_dezong": "赐名"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12",
+        "v265_liu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_wei_governor",
+      "title": "韦皋受命镇西川",
+      "year": "贞元元年六月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "此前在陇州拒附朱泚的韦皋，由京职出任剑南西川节度使，治成都。",
+      "impact": "韦皋此后管西川军政，可以通过边地各部与南诏方面接触。任命与实际形成互信各有阶段。",
+      "people": [
+        "t_weigao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_weigao": "出镇西川",
+        "t_dezong": "授其西川节度职任"
+      },
+      "sources": [
+        "v264_t231",
+        "v43t_jts12",
+        "v265_wei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_zhu_tao_death",
+      "title": "朱滔去世，刘怦掌卢龙军务",
+      "year": "贞元元年六月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "朱滔败归幽州后仍掌卢龙。785年去世，将士拥刘怦主持军务。刘怦其后病重，又有新的任命。",
+      "impact": "卢龙内部接掌和唐廷认可仍有先后。朱滔在河北的事迹延续到这一年，晚于其兄朱泚在关中被杀。",
+      "people": [
+        "t_zhutao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_zhutao": "在幽州去世",
+        "t_dezong": "在位时卢龙军府更替"
+      },
+      "sources": [
+        "v264_t231",
+        "v265_t232",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_hezhong_falls",
+      "title": "河中守军陆续归唐，李怀光自缢",
+      "year": "贞元元年八月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "马燧同浑瑊、韩游瑰等催兵迫河中，长春宫守军归降。李怀光发号召集各营未获响应，最终自缢；尚有大量士兵出降。",
+      "impact": "奉天解围、退据河中和最终失去军队，分属三个阶段。唐廷令其余部由浑瑊等接收。",
+      "people": [
+        "t_masui",
+        "t_hunjian",
+        "t_hanyougui",
+        "t_lihuaiguang",
+        "t_liyuanliang"
+      ],
+      "peopleRoles": {
+        "t_masui": "进围、招降",
+        "t_hunjian": "合兵后接领河中",
+        "t_hanyougui": "参与进军",
+        "t_lihuaiguang": "失去部众后自缢",
+        "t_liyuanliang": "在长春宫外招降"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v264_huai",
+        "v261_ma",
+        "v263_hun",
+        "v264_han"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_post_hezhong",
+      "title": "陆贽劝缓攻淮西，朝廷命诸道先守边界",
+      "year": "贞元元年八月（785）",
+      "sortYear": 785,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "河中平定后，有继续发兵淮西的议论。陆贽认为新近归顺的军镇也在观察朝廷是否守兴元赦令，主张暂缓。朝廷令接壤的各道守界，许李希烈来降免死。",
+      "impact": "这道命令承接兴元诏书的招抚条件。次年淮西更换主帅又推动局势变化。",
+      "people": [
+        "t_luzhi",
+        "t_dezong",
+        "t_lixilie"
+      ],
+      "peopleRoles": {
+        "t_luzhi": "建议暂缓进讨",
+        "t_dezong": "令接壤诸道先守封疆",
+        "t_lixilie": "被许归降免死"
+      },
+      "sources": [
+        "v265_t232",
+        "v263_zhi"
+      ],
+      "objects": [
+        "v264_obj_amnesty"
+      ]
+    },
+    {
+      "id": "v265_fiscal_reform",
+      "title": "崔造改钱谷分工，请州道直接输税到京",
+      "year": "贞元二年正月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "崔造等入相后分判六曹，令观察使、刺史派员把所收两税送到京师，并停部分专门办理水陆转运与财赋的使职。",
+      "impact": "这是改变税收由谁征送和统筹，夏秋两期的两税制度仍在。朝廷后来恢复财赋使职。",
+      "people": [
+        "t_cuizao",
+        "t_dezong",
+        "t_limian"
+      ],
+      "peopleRoles": {
+        "t_cuizao": "提出改财赋分工",
+        "t_dezong": "批准新办法",
+        "t_limian": "分判刑部"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v265_cuizao"
+      ],
+      "objects": [
+        "v262_obj_two_tax"
+      ]
+    },
+    {
+      "id": "v265_ration_court",
+      "title": "岁饥之下，德宗停元会、减御膳用度",
+      "year": "贞元二年正月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "年初关中饥荒仍重。朝廷取消元旦大朝会，减半御膳费用，也压低宫人供应和御马的粮料支出。",
+      "impact": "削减宫中用度能节省一部分粮钱。军众与居民的缺粮还要靠复运、收粮与新麦收成逐步缓解。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "下令减支"
+      },
+      "sources": [
+        "v43t_jts12",
+        "v265_t232"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_sanmen",
+      "title": "李泌自集津至三门开凿十八里车道",
+      "year": "贞元二年二月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "陕州水陆运使李泌报告，集津到三门开成一段绕砥柱险水的车道。粮可由这段陆路转运。",
+      "impact": "减少险水航行有助于粮料向关中转送。此前唐廷已有若干分段漕运办法，此次修整的是其中一段陆路。",
+      "people": [
+        "t_libi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_libi": "主持开车道并上报",
+        "t_dezong": "接到水陆运使奏报"
+      },
+      "sources": [
+        "v265_t232",
+        "v265_libi"
+      ],
+      "objects": [
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v265_xilie_killed",
+      "title": "陈仙奇杀李希烈，淮西向唐廷请降",
+      "year": "贞元二年四月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李希烈病中，部将陈仙奇使医者下药将其杀害，又诛其亲属，率众归降。朝廷任陈仙奇领淮西。",
+      "impact": "淮西军府没有就此解体。数月内，吴少诚又杀陈仙奇，军权再度集中在本部将领手中。",
+      "people": [
+        "t_lixilie",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_lixilie": "病中为部下所害",
+        "t_dezong": "授陈仙奇淮西节度使"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v262_huaixi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_rice_shan",
+      "title": "韩滉运米到陕，军中得知粮路恢复",
+      "year": "贞元二年四月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "关中仓储告罄，军士公开诉说无粮。韩滉所运米到陕州后，李泌奏报，德宗遣人告知军中。",
+      "impact": "粮到陕州是转输途中一站。新麦后来收成，情况才逐渐缓解。编年史也记饥饿后乍饱仍有死者。",
+      "people": [
+        "t_hanhuang",
+        "t_libi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hanhuang": "组织运米至陕",
+        "t_libi": "将到粮情形上报",
+        "t_dezong": "命告知军士"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v265_libi"
+      ],
+      "objects": [
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v265_huaixi_change",
+      "title": "吴少诚杀陈仙奇，自领淮西军务",
+      "year": "贞元二年七月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "陈仙奇受授淮西节度使数月后，兵马使吴少诚杀陈，自任留后。朝廷以亲王遥领，仍任吴少诚留后。",
+      "impact": "任命受军府实际控制约束。李希烈覆亡之后，唐廷与淮西关系仍需重新安排。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "以亲王遥领并授吴少诚留后"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v262_huaixi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_tubo_return",
+      "title": "吐蕃进攻泾、陇等地，盐州随后失守",
+      "year": "贞元二年八月至冬（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "尚结赞率军进攻泾、陇、邠、宁等地，掠人畜、毁禾稼。浑瑊、骆元光受命屯咸阳；冬季吐蕃又进据盐州、夏州。",
+      "impact": "受冲击的有人口、秋收和州城供给。盐、夏二州的归还成为次年再议会盟的条件之一。",
+      "people": [
+        "t_hunjian",
+        "t_liyuanliang",
+        "t_lisheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hunjian": "奉命屯兵备边",
+        "t_liyuanliang": "助守咸阳方向",
+        "t_lisheng": "在凤翔方向应对进兵",
+        "t_dezong": "调军备边"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v264_han"
+      ],
+      "objects": [
+        "v263_obj_qingshui"
+      ]
+    },
+    {
+      "id": "v265_yan_burial",
+      "title": "颜真卿灵柩归葬万年县",
+      "year": "贞元二年十一月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "据令狐亘墓志，蔡州局势改变后，颜真卿之子颜硕在贞元二年冬奉丧，归葬万年县旧原。",
+      "impact": "遇害的系年有分歧。此处记录墓志里的归葬时点和家属的参与。",
+      "people": [
+        "t_yanzhenqing"
+      ],
+      "peopleRoles": {
+        "t_yanzhenqing": "据墓志归葬万年祖茔"
+      },
+      "sources": [
+        "v265_epitaph",
+        "v265_t232"
+      ],
+      "objects": [
+        "v265_obj_yan_epitaph"
+      ]
+    },
+    {
+      "id": "v265_fiscal_reverse",
+      "title": "朝廷复用财赋使职，由韩滉兼领",
+      "year": "贞元二年十二月（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "崔造所议的财赋分工执行受阻，江淮运米大至后，朝廷让韩滉兼掌度支、盐铁、转运。正月裁去的若干专职随之恢复。",
+      "impact": "撤使与复使是同一年两个决定。韩滉依托江淮财赋和既有运输机构得到任用。",
+      "people": [
+        "t_hanhuang",
+        "t_cuizao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hanhuang": "兼掌财计和转运",
+        "t_cuizao": "所议办法被撤回",
+        "t_dezong": "恢复专职使官"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v265_cuizao"
+      ],
+      "objects": [
+        "v265_obj_sanmen_road"
+      ]
+    },
+    {
+      "id": "v265_liu_court",
+      "title": "韩滉过汴劝刘玄佐入朝",
+      "year": "贞元二年冬（786）",
+      "sortYear": 786,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "刘玄佐在汴州久未入朝。韩滉过汴后拜见其母，并以钱助置行装。随后刘玄佐与曲环一起入朝。",
+      "impact": "军镇主帅入朝仍需筹措经费、安排本镇军务。韩滉同时借助私下交往与朝廷任命来维持合作。",
+      "people": [
+        "t_liuxuanzuo",
+        "t_hanhuang"
+      ],
+      "peopleRoles": {
+        "t_liuxuanzuo": "受劝后与曲环入朝",
+        "t_hanhuang": "劝行并助备行装"
+      },
+      "sources": [
+        "v265_t232",
+        "v265_liu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_han_dies",
+      "title": "韩滉去世，浙东、浙西随后另授",
+      "year": "贞元三年二月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "韩滉兼领镇海和财计使职时去世。朝廷随后分设浙西、浙东、宣歙池三道，分别设置观察使。这里采《通鉴》二月条。",
+      "impact": "江淮转运及地方军政此前集中于韩滉一身，他死后朝廷需要重新分派。",
+      "people": [
+        "t_hanhuang",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_hanhuang": "去世",
+        "t_dezong": "另授两浙职任"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12"
+      ],
+      "objects": [
+        "v259_obj_oxen"
+      ]
+    },
+    {
+      "id": "v265_sheng_recalled",
+      "title": "李晟留京为太尉，卸凤翔节度",
+      "year": "贞元三年三月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "唐蕃交涉之际，李晟由外镇军职改太尉兼中书令，凤翔等军务另行安排。李晟原先主张谨慎看待边地议和。",
+      "impact": "官衔升尊与实际兵权变化同时发生。应结合朝中用人与此前凤翔争议阅读。",
+      "people": [
+        "t_lisheng",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_lisheng": "改太尉，卸外镇兵权",
+        "t_dezong": "调整李晟职任"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v264_sheng"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_terms",
+      "title": "唐蕃商谈再盟，地点改至平凉川",
+      "year": "贞元三年三月至五月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "吐蕃通过马燧等传来求和意向。唐廷派浑瑊及崔汉衡出使，先议清水，后谈土梨树，最终改平凉川，并讨论如何归还盐、夏。",
+      "impact": "马燧主张接受议和，李晟提醒使团严为准备。议定会址并不等于已经交换州城或完成盟誓。",
+      "people": [
+        "t_dezong",
+        "t_masui",
+        "t_lisheng",
+        "t_hunjian"
+      ],
+      "peopleRoles": {
+        "t_dezong": "命浑瑊出使并同意改会址",
+        "t_masui": "为再盟说项",
+        "t_lisheng": "主张加强使团戒备",
+        "t_hunjian": "任会盟使"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v261_ma",
+        "v263_hun",
+        "v265_pingliang"
+      ],
+      "objects": [
+        "v263_obj_qingshui",
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v265_office_cuts",
+      "title": "朝廷裁州县官员，拟以所省俸料供军",
+      "year": "贞元三年闰五月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "张延赏建议裁并一批地方官额，用节省的俸料供边地军费。朝廷按州县等第调整员额。",
+      "impact": "有些新任官员已经携家就道，俸禄未领。七月朝廷撤回减员命令，说明节支也有安置成本。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "颁行裁并官额的命令"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_ma_recalled",
+      "title": "马燧失河东兵权，李泌入相",
+      "year": "贞元三年六月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "平凉遇袭后，朝廷罢马燧的河东节度、副元帅等职，仍任司徒兼侍中。李泌从陕虢观察使入朝任相。",
+      "impact": "马燧的荣衔与军权有不同安排。李泌此前负责陕州粮运，此后进入中枢讨论边务。",
+      "people": [
+        "t_masui",
+        "t_libi",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_masui": "保留荣衔，失去兵权",
+        "t_libi": "入相",
+        "t_dezong": "改授二人职任"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v261_ma",
+        "v265_libi"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v265_salt_city",
+      "title": "吐蕃军撤离盐、夏，居民被驱迁",
+      "year": "贞元三年六月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》记驻在盐州和夏州的吐蕃部队给养不继。援骑接应撤走，部队毁坏城与房舍，并驱走当地居民。",
+      "impact": "州城重新有人分兵驻守，与居民能否返回、原有生产能否恢复，是不同的问题。",
+      "people": [
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_dezong": "在位时盐、夏驻军撤离、居民被迁"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v265_restore_offices",
+      "title": "州县裁官令撤回，原员额恢复",
+      "year": "贞元三年七月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "唐廷获知一些新任官已扶老携幼赴任，未领俸又无处安置。德宗下诏，令此前减去的官员名额依旧。",
+      "impact": "五月裁员为了筹军费，七月恢复则考虑已出发官员的安置。两道命令相隔不久，影响了不同地方的日常办事。",
+      "people": [
+        "t_dezong",
+        "t_libi"
+      ],
+      "peopleRoles": {
+        "t_dezong": "下诏撤回减员",
+        "t_libi": "新入相后参与重新议处"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v265_libi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v265_luo_name",
+      "title": "骆元光获赐姓名李元谅",
+      "year": "贞元三年七月（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "守潼关和华州、参与收京并在平凉接应使团的骆元光，获朝廷赐姓名李元谅。",
+      "impact": "平凉遇袭的叙事保留当时使用的名字，人物页可沿同一人查阅赐名后经历。",
+      "people": [
+        "t_liyuanliang",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_liyuanliang": "获赐国姓并更名",
+        "t_dezong": "赐姓名"
+      },
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v264_han"
+      ],
+      "objects": [
+        "v265_obj_pingliang"
+      ]
+    },
+    {
+      "id": "v265_wei_envoys",
+      "title": "韦皋由边地各部与南诏展开往来",
+      "year": "贞元三年上半年（787）",
+      "sortYear": 787,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "韦皋出镇西川后，尝试经边地各部与南诏联系。史书记大相郑回劝异牟寻改变对吐蕃的依附，韦皋奉命先用书信探询。",
+      "impact": "成都方面的接触同唐蕃在西北的交涉并行。此时仍属互通消息、研究条件的阶段。",
+      "people": [
+        "t_weigao",
+        "t_dezong"
+      ],
+      "peopleRoles": {
+        "t_weigao": "致书试探南诏方面",
+        "t_dezong": "准以边将书信联系"
+      },
+      "sources": [
+        "v265_t232",
+        "v265_wei"
       ],
       "objects": []
     }
@@ -145053,6 +146095,77 @@
         "v264_dispatch",
         "v264_t231",
         "v264_sheng"
+      ]
+    },
+    {
+      "id": "v265_obj_yan_epitaph",
+      "title": "令狐亘《颜真卿墓志铭》",
+      "subtitle": "遇害、追赠和归葬为什么要分开看",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_yanzhenqing",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "传世的墓志文字\n\n唐人令狐亘为颜真卿撰写的墓志铭，今可从《全唐文》的录文阅读。志文回顾颜氏的家世、平原守御和之后的仕历，记颜真卿在蔡州遇害。\n\n两种卒年从哪里来\n\n志文明确写兴元元年八月三日，也就是784年。《旧唐书》颜真卿本传将遇害系于贞元元年，故宫博物院人物释文采用785年。徐邦达据墓志采用784年。\n\n怎样核对不同记载\n\n《通鉴》记贞元元年正月追赠，志文则还另记贞元二年冬归葬万年旧原。追赠记录和归葬记录各自反映礼仪事项。确定遇害日期时，应优先比对直接记录遇害的文字。",
+      "note": "此处展示传世录文的导读，系年分歧见所列史料。",
+      "sources": [
+        "v265_epitaph",
+        "v265_xu",
+        "v265_dpm",
+        "v60_jts128",
+        "v264_t231"
+      ]
+    },
+    {
+      "id": "v265_obj_sanmen_road",
+      "title": "三门十八里车道",
+      "subtitle": "漕船遇到峡谷险段，粮食怎样换车再上船",
+      "image": null,
+      "symbol": "building.columns",
+      "people": [
+        "t_libi",
+        "t_dezong",
+        "t_hanhuang"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么绕开砥柱\n\n黄河三门一带河道急险，逆水运粮容易遇险。唐代更早已设置仓场和分段运输，陆路接驳与水运可以同时使用。\n\n李泌修了哪段路\n\n贞元二年二月，陕州水陆运使李泌上报，自集津到三门凿山修车道十八里，避开砥柱险段。十八里是史书记载的唐代里程，现代路线需另作考辨。\n\n怎样接回整个粮运\n\n粮船抵陕并未等同于粮已到长安。要有附近仓储、卸装人手和车辆，还要继续组织过险后的一段运输。可把修路同韩滉运粮到陕、关中军民缺粮的记载对照。",
+      "note": "本条以史籍记载说明运输工程。",
+      "sources": [
+        "v265_t232",
+        "v265_libi"
+      ]
+    },
+    {
+      "id": "v265_obj_pingliang",
+      "title": "平凉会盟与会盟使团",
+      "subtitle": "从议定地点和礼节读787年的平凉遇袭",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_hunjian",
+        "t_liyuanliang",
+        "t_hanyougui",
+        "t_masui",
+        "t_lisheng",
+        "t_dezong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么要再谈\n\n清水会盟后边地冲突重起，吐蕃军占盐、夏等州，唐廷又接到议和请求。奉命为会盟使的浑瑊原拟赴清水，双方随后谈到土梨树，最终定在平凉川。\n\n使者怎样入场\n\n《通鉴》记双方议定随行人数和列兵位置。浑瑊等在幕中更换礼服时，吐蕃伏兵发动袭击。浑瑊脱出，副使崔汉衡等被俘。骆元光与韩游瑰所部的接应帮助部分唐军撤离。\n\n会盟以后\n\n朝廷处分参与谋议的将领，马燧失去原先的节度与副元帅职任。相关史书主要出自唐朝立场，读者可以核查谈判条件、使团构成与事后任免。",
+      "note": "清水会盟在783年，平凉遇袭在787年。",
+      "sources": [
+        "v265_t232",
+        "v43t_jts12",
+        "v265_pingliang",
+        "v263_hun",
+        "v264_han"
       ]
     }
   ],
@@ -172155,7 +173268,9 @@
         "v263_t229",
         "v264_amnesty",
         "v264_t230",
-        "v264_t231"
+        "v264_t231",
+        "v265_t232",
+        "v265_libi"
       ],
       "sections": [
         {
@@ -172474,6 +173589,54 @@
           "sources": [
             "v264_t230",
             "v264_t231",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_dezong_v265_1",
+          "title": "还都后的军粮与年度开支",
+          "text": "长安收复后又有旱蝗，州道粮运、宫中减支和军粮补给马上成为要事。韩滉恢复江淮转输，李泌开集津车道，崔造则另议钱谷分工。几件事都影响京畿供给，各有负责的人和发生的时点。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanhuang",
+            "t_libi",
+            "t_cuizao"
+          ],
+          "events": [
+            "v265_winter_clothes",
+            "v265_famine_784",
+            "v265_ration_court",
+            "v265_fiscal_reform",
+            "v265_sanmen",
+            "v265_rice_shan",
+            "v265_fiscal_reverse"
+          ],
+          "sources": [
+            "v264_t231",
+            "v265_t232",
+            "v43t_jts12",
+            "v265_libi"
+          ]
+        },
+        {
+          "id": "t_dezong_v265_2",
+          "title": "平凉会址怎样改变",
+          "text": "吐蕃进据盐、夏后，两边又重新谈判。马燧赞成议和，李晟主张加强守备。浑瑊领使，原拟赴清水，改议土梨树，最后定平凉川。使团遭袭、骆元光接应与马燧兵权被撤，可沿谈判、会盟与后续人事三段串读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hunjian",
+            "t_masui",
+            "t_lisheng",
+            "t_liyuanliang"
+          ],
+          "events": [
+            "v265_tubo_return",
+            "v265_terms",
+            "v60t_m06",
+            "v265_ma_recalled"
+          ],
+          "sources": [
+            "v265_t232",
             "v43t_jts12"
           ]
         }
@@ -249977,6 +251140,45 @@
             "v248_marshal",
             "v43t_two_capitals"
           ]
+        },
+        {
+          "id": "t_libi_v265_1",
+          "title": "三门陆道与关中缺粮",
+          "text": "李泌任陕州水陆运使，从集津向三门凿车道绕开砥柱急流。韩滉所运粮食到陕后，也是李泌把消息奏报朝廷。工程减少了运输中的险段，关中是否有粮仍有赖稳定的货源、转运与新粮收成。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v265_sanmen",
+            "v265_rice_shan"
+          ],
+          "sources": [
+            "v265_libi",
+            "v265_t232"
+          ]
+        },
+        {
+          "id": "t_libi_v265_2",
+          "title": "由陕虢观察使入相",
+          "text": "贞元三年平凉遇袭后，马燧被罢部分军职，李泌由陕虢观察使入相。到京后需要应对西北局势与沿边军镇安排。李泌早先在陕州参与粮运，这次任命才使他以宰相身份参与更大范围决策。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_masui",
+            "t_hunjian"
+          ],
+          "events": [
+            "v60t_m06",
+            "v265_ma_recalled",
+            "v265_sanmen"
+          ],
+          "sources": [
+            "v265_libi",
+            "v43t_jts12",
+            "v265_t232"
+          ]
         }
       ],
       "sources": [
@@ -249984,7 +251186,10 @@
         "v60_tang_overview",
         "v248_t",
         "v43t_jts10",
-        "v248_sons"
+        "v248_sons",
+        "v265_libi",
+        "v265_t232",
+        "v43t_jts12"
       ]
     },
     {
@@ -250215,6 +251420,29 @@
             "v263_t228",
             "v262_huaixi"
           ]
+        },
+        {
+          "id": "t_yanzhenqing_v265_1",
+          "title": "蔡州遇害与卒年分歧",
+          "text": "颜真卿被李希烈一方拘留后遇害。令狐亘墓志明确系于兴元元年八月，而《旧唐书》本传记为贞元元年，馆方释文也有采用785年的。墓志另记颜硕在贞元二年奉丧归葬。比对叙事时可先标出遇害、追赠和还葬，再看各文献所写的是哪一件事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lixilie",
+            "t_dezong"
+          ],
+          "events": [
+            "v263_yan_envoy",
+            "v265_yan_end",
+            "v265_yan_posthumous",
+            "v265_yan_burial"
+          ],
+          "sources": [
+            "v60_jts128",
+            "v265_epitaph",
+            "v265_xu",
+            "v265_dpm",
+            "v264_t231"
+          ]
         }
       ],
       "sources": [
@@ -250233,7 +251461,11 @@
         "v43t_jts12",
         "v263_lu",
         "v263_t228",
-        "v262_huaixi"
+        "v262_huaixi",
+        "v265_epitaph",
+        "v265_xu",
+        "v265_dpm",
+        "v264_t231"
       ]
     },
     {
@@ -319992,13 +321224,42 @@
             "v259_ox_museum",
             "v259_ox_study"
           ]
+        },
+        {
+          "id": "t_hanhuang_v265_1",
+          "title": "从江淮运输到兼管财计",
+          "text": "陈少游死后，韩滉受命兼江淮转运。关中饥荒期间，他把米运到陕州。随后崔造改行州道直输，年底朝廷又改变分工，让韩滉兼度支、盐铁和转运。改制成败与运米能否到岸，应结合司职和地方实绩一起考察。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_cuizao",
+            "t_dezong",
+            "t_liuxuanzuo"
+          ],
+          "events": [
+            "v265_han_transport",
+            "v265_rice_shan",
+            "v265_fiscal_reverse",
+            "v265_liu_court",
+            "v265_han_dies"
+          ],
+          "sources": [
+            "v264_t231",
+            "v265_t232",
+            "v43t_jts12",
+            "v265_cuizao"
+          ]
         }
       ],
       "sources": [
         "v259_han",
         "v256_next",
         "v259_ox_museum",
-        "v259_ox_study"
+        "v259_ox_study",
+        "v264_t231",
+        "v265_t232",
+        "v43t_jts12",
+        "v265_cuizao"
       ]
     },
     {
@@ -322407,6 +323668,29 @@
             "v264_t231",
             "v43t_jts12"
           ]
+        },
+        {
+          "id": "t_lihuaiguang_v265_1",
+          "title": "失去长春宫以后",
+          "text": "马燧等逼河中，长春宫守将徐庭光归降，李怀光呼集诸营不应而自缢。唐廷接收朔方余部，并在诏书中另处置其家属和将士。关中援军到河中失败之间，跟随这位主帅的人渐次离散，并非全军同生共死。",
+          "kind": "史实与解读",
+          "people": [
+            "t_masui",
+            "t_hunjian",
+            "t_hanyougui",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_winter_clothes",
+            "v265_taocheng",
+            "v265_hezhong_falls",
+            "v265_post_hezhong"
+          ],
+          "sources": [
+            "v264_huai",
+            "v264_t231",
+            "v265_t232"
+          ]
         }
       ],
       "sources": [
@@ -322417,7 +323701,8 @@
         "v263_zhi",
         "v264_han",
         "v264_t231",
-        "v43t_jts12"
+        "v43t_jts12",
+        "v265_t232"
       ]
     },
     {
@@ -322819,6 +324104,641 @@
         "v263_lu",
         "v264_t230",
         "v263_zhi"
+      ]
+    },
+    {
+      "person": "t_yuangao",
+      "title": "袁高怎样封还卢杞任官制书",
+      "dek": "唐德宗时任给事中。785年德宗拟令卢杞为饶州刺史，袁高拒绝草制，继而封还制书、当廷进言。",
+      "sections": [
+        {
+          "id": "t_yuangao_v265_1",
+          "title": "在地方与朝廷任职",
+          "text": "袁高出自有仕宦传统的袁氏，《旧唐书》记他是袁恕己之孙，在德宗朝任给事中，也曾参与地方军政。这些职任提供了两类经验。地方官面对赋役和军费的实际交涉，给事中在朝廷则可以对需要颁行的任职命令提出异议。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_luqi"
+          ],
+          "events": [
+            "v265_lu_rejected"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231"
+          ]
+        },
+        {
+          "id": "t_yuangao_v265_2",
+          "title": "一项原本拟好的任命",
+          "text": "卢杞在奉天后被贬为新州司马，后遇赦移任吉州长史。贞元元年德宗有意让他主持饶州，袁高认为建中年间的后果仍应计入任命考虑。这里涉及两项程序，旧罪是否随赦书减免，以及某人此时是否适合直接领一州。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luqi",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_lu_rejected",
+            "v264_lu_removed"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231",
+            "v263_lu"
+          ]
+        },
+        {
+          "id": "t_yuangao_v265_3",
+          "title": "不肯草制之后",
+          "text": "袁高本要草定制书，向宰相说明不同意见。另有朝官完成文书后，袁高又将制书封还，不肯按原案下发。封还把疑议送回决策处，让这一任命可以重新商议。文书已经拟定，仍不等于官员实际就任。饶州刺史一职最终没有授给卢杞。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luqi",
+            "t_dezong",
+            "t_limian"
+          ],
+          "events": [
+            "v265_lu_rejected"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231"
+          ]
+        },
+        {
+          "id": "t_yuangao_v265_4",
+          "title": "朝堂上的共同进言",
+          "text": "陈京、赵需等官员随后进言，袁高也再次当廷陈说。李勉被问及能否给卢杞一个较小州的刺史时，提到朝廷声望和其他人的看法。几人的说法各有角度，袁高的职责针对制书，陈京等以谏官身份陈事，李勉是在皇帝征询时答复。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_limian",
+            "t_luqi"
+          ],
+          "events": [
+            "v265_lu_rejected"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231"
+          ]
+        },
+        {
+          "id": "t_yuangao_v265_5",
+          "title": "最后授的是澧州别驾",
+          "text": "德宗最终改授卢杞澧州别驾，并表示接受袁高意见。刺史是一州主要官员，别驾另有僚佐职掌。读这个结果，应分清卢杞已经遇赦、原拟刺史和最后任别驾这三个阶段，才看得到封还程序实际改变了哪一道任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luqi",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_lu_rejected"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231",
+            "v263_lu"
+          ]
+        },
+        {
+          "id": "t_yuangao_v265_6",
+          "title": "与建中末年相接",
+          "text": "卢杞去相发生在奉天解围后，是当时不同军队、朝臣与德宗交涉的结果。拟任饶州发生在贞元改元以后，朝廷重新评估的仍是那些选择。沿卢杞和袁高两人的记录对读，可以看到一次任免如何在不同年份经过起草、异议与改授。",
+          "kind": "史实与解读",
+          "people": [
+            "t_luqi",
+            "t_dezong",
+            "t_limian"
+          ],
+          "events": [
+            "v264_lu_removed",
+            "v265_lu_rejected"
+          ],
+          "sources": [
+            "v265_yuan",
+            "v264_t231",
+            "v263_lu"
+          ]
+        }
+      ],
+      "sources": [
+        "v265_yuan",
+        "v264_t231",
+        "v263_lu"
+      ]
+    },
+    {
+      "person": "t_cuizao",
+      "title": "崔造与一次短暂的财赋改革",
+      "dek": "早年在江南活动，与刘晏交好。786年入相，主张按尚书省六曹分判财计，由州道组织输税到京。年底朝廷重新启用财赋使职。",
+      "sections": [
+        {
+          "id": "t_cuizao_v265_1",
+          "title": "江南地方上的早期经历",
+          "text": "崔造在江南一带任事，曾入李栖筠幕府，又和掌财赋的刘晏交好。刘晏遇害后，他被外调。泾原兵变时，崔造在建州发兵准备赴难，收京后被召。早期地方经历和刘晏案，提供了理解他以后看待独立财赋机构的背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuyan",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_liu_case",
+            "v264_recover"
+          ],
+          "sources": [
+            "v265_cuizao"
+          ]
+        },
+        {
+          "id": "t_cuizao_v265_2",
+          "title": "入相面对钱谷和饥荒",
+          "text": "贞元二年正月，德宗任崔造等为宰相。此前连年旱蝗，京畿存粮不足。财计不仅要报出账面数额，还要把粮与布帛送到朝廷。崔造认为若干财赋使不便监督，朝廷应改变财权交接办法。朝中正在讨论制度，地方运输也仍须继续办理。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v265_fiscal_reform",
+            "v265_ration_court"
+          ],
+          "sources": [
+            "v265_cuizao",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_cuizao_v265_3",
+          "title": "六曹分判如何运行",
+          "text": "朝廷命宰相分判尚书省六曹，崔造分管户部、工部，由州道组织把两税送到京师，并裁去若干转运使职。元琇和吉中孚分别承办盐铁、度支等事务。可把宰相分掌、州县送赋与夏秋征税规则区分开来，这次主要改变前两者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_limian",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v265_fiscal_reform"
+          ],
+          "sources": [
+            "v265_cuizao",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_cuizao_v265_4",
+          "title": "州县送税仍要经过水陆",
+          "text": "漕运并不会因为转运使被裁，就省去过峡、贮粮和转装。李泌在这一年开凿三门车道，韩滉的水运则给关中送来粮食。看崔造的办法能否办成，也需要看有多少地方能依新分工采办并送抵，不能只凭官制条文判断。",
+          "kind": "史实与解读",
+          "people": [
+            "t_libi",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v265_sanmen",
+            "v265_rice_shan"
+          ],
+          "sources": [
+            "v265_cuizao",
+            "v265_t232",
+            "v265_libi"
+          ]
+        },
+        {
+          "id": "t_cuizao_v265_5",
+          "title": "改制为何撤回",
+          "text": "元琇和韩滉在财计上有冲突，崔造所定方式又有不少事务无法办成。江淮运米大至后，唐廷恢复财赋使职，令韩滉兼领度支、盐铁和转运，崔造不久去相。史书的评价可以同正月与十二月两道命令对照，看任免怎样随供给变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hanhuang"
+          ],
+          "events": [
+            "v265_fiscal_reform",
+            "v265_fiscal_reverse"
+          ],
+          "sources": [
+            "v265_cuizao",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_cuizao_v265_6",
+          "title": "同一套税法可以有不同经办人",
+          "text": "两税法决定不同家庭按何种依据输纳，也规定主要纳税时限。崔造所议涉及谁统管、谁征送。韩滉恢复使职后，两税并未随这次人事变动一并改回旧制。把征税制度和钱谷转输区分开，可以读清建中、贞元之间的两类变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hanhuang",
+            "t_libi"
+          ],
+          "events": [
+            "v43t_two_tax",
+            "v265_fiscal_reform",
+            "v265_fiscal_reverse"
+          ],
+          "sources": [
+            "v265_cuizao",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        }
+      ],
+      "sources": [
+        "v265_cuizao",
+        "v265_t232",
+        "v43t_jts12",
+        "v265_libi"
+      ]
+    },
+    {
+      "person": "t_weigao",
+      "title": "韦皋从陇州守备到经营西川",
+      "dek": "泾原兵变后在陇州拒绝附朱泚。785年受命镇西川，随后经边地各部与南诏接触，尝试改变西南的军事关系。",
+      "sections": [
+        {
+          "id": "t_weigao_v265_1",
+          "title": "陇州面对两处号令",
+          "text": "朱泚据长安，凤翔的李楚琳又杀张镒。韦皋当时在陇州任事。他与将士结盟，拒绝接受朱泚方面号令，并维持本地军务。京师和附近军镇相继变化时，陇州将领如何选择直接决定山路交通和地方兵粮能否仍为奉天使用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhuci",
+            "t_dezong"
+          ],
+          "events": [
+            "v263_fengxiang",
+            "v263_zhu_qin"
+          ],
+          "sources": [
+            "v265_wei",
+            "v263_t228"
+          ]
+        },
+        {
+          "id": "t_weigao_v265_2",
+          "title": "从陇州到西川",
+          "text": "长安收复后，韦皋被召回京任金吾将军。贞元元年六月，他由京职出任西川节度使，驻成都。西川接着剑南山区和通往南诏的交通。韦皋在陇州主要处理谁能节制一军的问题，至西川则开始面对更长的边防和使节往来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_lisheng"
+          ],
+          "events": [
+            "v264_recover",
+            "v265_wei_governor"
+          ],
+          "sources": [
+            "v265_wei",
+            "v43t_jts12",
+            "v264_t231"
+          ]
+        },
+        {
+          "id": "t_weigao_v265_3",
+          "title": "通过谁联络南诏",
+          "text": "韦皋到西川以后先同附近各部打交道，再通过中间人和书信探询南诏回应。书信要经过熟悉山地道路和地方语言的人转达，各部也有自己的考虑。边地联系在长期谈判中，才可能变成稳定的使节往来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hunjian"
+          ],
+          "events": [
+            "v265_wei_governor",
+            "v265_wei_envoys"
+          ],
+          "sources": [
+            "v265_wei",
+            "v265_t232"
+          ]
+        },
+        {
+          "id": "t_weigao_v265_4",
+          "title": "南诏方面也有自己的判断",
+          "text": "《通鉴》叙异牟寻和清平官郑回议改变对吐蕃的关系。吐蕃的征发和前线军事责任使南诏承受压力，郑回劝改向唐廷联系。韦皋上奏后先用边将书信相试。唐廷的期望、南诏内部的选择和地方道路能否通使，是交涉中的三件事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_hunjian"
+          ],
+          "events": [
+            "v265_wei_envoys"
+          ],
+          "sources": [
+            "v265_wei",
+            "v265_t232"
+          ]
+        },
+        {
+          "id": "t_weigao_v265_5",
+          "title": "和谈并非只在西北发生",
+          "text": "783年唐与吐蕃已经在清水会盟，贞元二年西北又发生进兵和州城失守。朝廷一面筹备在平凉重新谈判，成都方面一面开始同南诏往来。两条线都牵动吐蕃的兵力和盟友，却各在不同区域展开，进度也不能相互代替。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_masui",
+            "t_hunjian"
+          ],
+          "events": [
+            "v263_qingshui",
+            "v265_tubo_return",
+            "v265_terms",
+            "v265_wei_envoys"
+          ],
+          "sources": [
+            "v265_wei",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_weigao_v265_6",
+          "title": "联络与正式结盟之间",
+          "text": "贞元初年的书信多为探路与商议。韦皋此后与南诏交涉延续较久，才能进入更正式的盟誓。顺着出镇、边地递信和唐廷授权的顺序看，较能理解西川节度使能在当地推进什么，哪些决定仍要由唐廷与南诏双方确认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_libi"
+          ],
+          "events": [
+            "v265_wei_governor",
+            "v265_wei_envoys"
+          ],
+          "sources": [
+            "v265_wei",
+            "v265_t232"
+          ]
+        }
+      ],
+      "sources": [
+        "v265_wei",
+        "v263_t228",
+        "v43t_jts12",
+        "v264_t231",
+        "v265_t232"
+      ]
+    },
+    {
+      "person": "t_liyuanliang",
+      "title": "骆元光与李元谅的关中经历",
+      "dek": "早年守潼关，泾原兵变后据华州，参与收复长安。787年唐蕃平凉议盟遇袭，接应逃脱的浑瑊并收拢散兵。同年获赐姓名李元谅。",
+      "sections": [
+        {
+          "id": "t_liyuanliang_v265_1",
+          "title": "以骆元光之名守潼关",
+          "text": "李元谅早年名见骆元光，《旧唐书》说其先来自安息一带。他为骆奉先养子，长期带兵守潼关。关口连通关中与东部运输。泾原兵变后，他由关下起兵控制华州，阻止朱泚向东方继续扩大控制，使唐廷仍能从关外保持联系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_lisheng",
+            "t_zhuci"
+          ],
+          "events": [
+            "v43t_jingyuan",
+            "v264_recover"
+          ],
+          "sources": [
+            "v264_han",
+            "v264_t231",
+            "v265_t232"
+          ]
+        },
+        {
+          "id": "t_liyuanliang_v265_2",
+          "title": "参与收复长安",
+          "text": "李晟谋攻长安时，骆元光所部镇国军从华州方向行动，尚可孤等也从各自驻地配合。朱泚退出后，诸军分驻城内外，骆部仍领一处守军。由潼关到华州、昭应和都城，几处军队的移动关联了收京与恢复往来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lisheng",
+            "t_hunjian"
+          ],
+          "events": [
+            "v264_recover",
+            "v264_city_order"
+          ],
+          "sources": [
+            "v264_han",
+            "v264_t231",
+            "v264_sheng"
+          ]
+        },
+        {
+          "id": "t_liyuanliang_v265_3",
+          "title": "河中受降的复杂后果",
+          "text": "围攻李怀光时，骆元光在长春宫外招抚徐庭光，徐愿向马燧受降。受降后骆元光又杀已获朝廷授官的徐庭光，遭马燧问责，经浑瑊等为他解说才免。受降出自唐廷安排，诸将间积怨和指挥权却没有随着城池归降一并解决。",
+          "kind": "史实与解读",
+          "people": [
+            "t_masui",
+            "t_hunjian",
+            "t_lihuaiguang"
+          ],
+          "events": [
+            "v265_hezhong_falls"
+          ],
+          "sources": [
+            "v264_han",
+            "v265_t232",
+            "v261_ma"
+          ]
+        },
+        {
+          "id": "t_liyuanliang_v265_4",
+          "title": "潘原与会盟地点相隔多远",
+          "text": "平凉会盟前，唐廷令骆元光屯潘原为浑瑊后援。骆元光认为离会址远了难以及时得知消息，遂同浑瑊连营靠近。此时他是率军接应的将领，正式代表唐廷行盟礼的是浑瑊等使者。两路人同赴边地，职责和行动范围不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hunjian",
+            "t_hanyougui",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_terms",
+            "v60t_m06"
+          ],
+          "sources": [
+            "v264_han",
+            "v265_t232",
+            "v263_hun"
+          ]
+        },
+        {
+          "id": "t_liyuanliang_v265_5",
+          "title": "使团遇袭之后",
+          "text": "浑瑊在会盟处遭袭，逃抵骆元光营。骆元光接下浑瑊，又补给辎重，帮助收回部分散兵。韩游瑰方面也有兵接应，吐蕃追骑随后退去。使团得以回撤与副使崔汉衡等遭俘同时发生，同一事件中各人在不同地点有不同结局。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hunjian",
+            "t_hanyougui",
+            "t_dezong"
+          ],
+          "events": [
+            "v60t_m06"
+          ],
+          "sources": [
+            "v264_han",
+            "v265_t232",
+            "v263_hun"
+          ]
+        },
+        {
+          "id": "t_liyuanliang_v265_6",
+          "title": "何时获赐新名",
+          "text": "贞元三年七月，唐廷赐骆元光国姓并改名李元谅。这样，前面的关中收复、河中与平凉条目会出现骆元光，获赐名后的任命则称李元谅。把称谓和事件日期接在一起，可以追踪同一位将领在几个军镇之间的经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_lisheng",
+            "t_hunjian"
+          ],
+          "events": [
+            "v264_recover",
+            "v60t_m06",
+            "v265_luo_name"
+          ],
+          "sources": [
+            "v264_han",
+            "v265_t232",
+            "v43t_jts12"
+          ]
+        }
+      ],
+      "sources": [
+        "v264_han",
+        "v264_t231",
+        "v265_t232",
+        "v264_sheng",
+        "v261_ma",
+        "v263_hun",
+        "v43t_jts12"
+      ]
+    },
+    {
+      "person": "t_liuxuanzuo",
+      "title": "刘洽到刘玄佐的汴宋经历",
+      "dek": "永平军出身。李希烈据汴州后，刘洽在宋州应战，后来收复汴州。785年赐名玄佐，次年经韩滉劝说入朝。",
+      "sections": [
+        {
+          "id": "t_liuxuanzuo_v265_1",
+          "title": "从永平军进入宋州",
+          "text": "刘玄佐本名刘洽，在永平军任将。大历末李灵曜据汴州时，他趁宋州守备空虚率兵入城，后由李勉荐领宋州。宋州后来又成为宣武方面在汴州失守时继续作战的支点。宋州军务与汴州节度军府在几次改辖中相互影响。",
+          "kind": "史实与解读",
+          "people": [
+            "t_limian",
+            "t_dezong"
+          ],
+          "events": [
+            "v261_bian_retake",
+            "v262_xuanwu"
+          ],
+          "sources": [
+            "v265_liu",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_liuxuanzuo_v265_2",
+          "title": "徐州胜负关系粮路",
+          "text": "李纳与魏博联合围徐州，朝廷调宣武等军援救。刘洽和曲环等击退围军，江淮漕运随后得以接通。徐州在较长的运输线上，军队能否控制附近路线关系船只去留。刘洽这次担负作战，运输得以恢复则还有沿线各军和州县的协力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lina",
+            "t_dezong"
+          ],
+          "events": [
+            "v262_xuzhou"
+          ],
+          "sources": [
+            "v265_liu",
+            "v264_t231",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_liuxuanzuo_v265_3",
+          "title": "李希烈取汴后仍守东面",
+          "text": "李希烈围汴州，李勉向东退往宋州，刘洽遣其将保护襄邑，但未能守住。李希烈继续向宁陵进兵。刘洽部在宋州方向抵抗，随后夺回汴州。汴州收复有助于恢复东南运输，沿途其他州县是否稳定也影响往来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lixilie",
+            "t_limian",
+            "t_dezong"
+          ],
+          "events": [
+            "v264_bian_lost",
+            "v265_bian_recovered"
+          ],
+          "sources": [
+            "v265_liu",
+            "v264_t231",
+            "v43t_jts12",
+            "v262_huaixi"
+          ]
+        },
+        {
+          "id": "t_liuxuanzuo_v265_4",
+          "title": "获得新名字之后",
+          "text": "德宗于贞元元年赐刘洽名玄佐，随后让他兼任汴州刺史。原从宋州接手的军职已经扩至汴州。同一军帅在早期史料常称刘洽，较晚的任命和传记常称刘玄佐。两个名字连起来，才能看清他在各次汴宋战事中的贯通作用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_dezong",
+            "t_limian"
+          ],
+          "events": [
+            "v265_bian_recovered",
+            "v265_liu_name"
+          ],
+          "sources": [
+            "v265_liu",
+            "v264_t231",
+            "v43t_jts12"
+          ]
+        },
+        {
+          "id": "t_liuxuanzuo_v265_5",
+          "title": "韩滉在汴怎样请他入朝",
+          "text": "贞元二年，刘玄佐已领宣武军，却久未入朝。韩滉经过汴州，拜见其母，并给财物筹措入朝行装。《通鉴》记刘玄佐后来与陈许节度使曲环同赴朝廷。地方节度使入朝不仅是礼仪，也涉及离开军镇以后能否安排政务和军中人心。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanhuang",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_liu_court"
+          ],
+          "sources": [
+            "v265_liu",
+            "v265_t232"
+          ]
+        },
+        {
+          "id": "t_liuxuanzuo_v265_6",
+          "title": "与财赋恢复同在一条路上",
+          "text": "韩滉要把江淮粮米和财赋运到京师，汴州又是交通节点。刘玄佐有本镇的军政利益，朝廷需要这段线路保持通行。把他和韩滉的关系放回同一次入朝、汴州收复与后来输粮中，能见到地方军权和跨区转运如何同时运作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanhuang",
+            "t_dezong"
+          ],
+          "events": [
+            "v265_bian_recovered",
+            "v265_rice_shan",
+            "v265_liu_court"
+          ],
+          "sources": [
+            "v265_liu",
+            "v265_t232"
+          ]
+        }
+      ],
+      "sources": [
+        "v265_liu",
+        "v43t_jts12",
+        "v264_t231",
+        "v262_huaixi",
+        "v265_t232"
       ]
     }
   ],
@@ -357823,6 +359743,105 @@
         "v264_jiang",
         "v263_zhi"
       ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_yuangao",
+      "role": "封还卢杞授刺史制书的给事中",
+      "inverse": "接受封还、改变任命的皇帝",
+      "note": "袁高与陈京等进言后，德宗改任卢杞为澧州别驾。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_yuan",
+        "v264_t231"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_cuizao",
+      "role": "主张改钱谷分工的宰相",
+      "inverse": "任命崔造、后恢复财赋使职的皇帝",
+      "note": "贞元二年崔造议州道送税、分判六曹。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_cuizao",
+        "v265_t232"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_weigao",
+      "role": "拒附朱泚、后镇西川的将领",
+      "inverse": "命韦皋出镇并初议联络南诏的皇帝",
+      "note": "韦皋由陇州召到京师，随后任西川节度使。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_wei",
+        "v264_t231",
+        "v265_t232"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_liyuanliang",
+      "role": "参与收京、后在平凉接应使团的将领",
+      "inverse": "为其赐姓名的皇帝",
+      "note": "骆元光在贞元三年获赐姓名李元谅。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v264_han",
+        "v264_t231",
+        "v265_t232"
+      ]
+    },
+    {
+      "from": "t_dezong",
+      "to": "t_liuxuanzuo",
+      "role": "取汴后奉命领宣武的将领",
+      "inverse": "赐其名玄佐的皇帝",
+      "note": "刘洽以宋州支持东部战事，复汴后获赐名。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_liu",
+        "v264_t231"
+      ]
+    },
+    {
+      "from": "t_yuangao",
+      "to": "t_luqi",
+      "role": "其拟任制书被封还的前相",
+      "inverse": "拒绝颁下授他刺史制书的给事中",
+      "note": "德宗已有赦免，袁高据此事区分赦罪和再次授职。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_yuan",
+        "v264_t231"
+      ]
+    },
+    {
+      "from": "t_hunjian",
+      "to": "t_liyuanliang",
+      "role": "在平凉负责后援、接应撤离的将领",
+      "inverse": "遇袭后进入本部营地的会盟使",
+      "note": "浑瑊脱出后获骆元光收容并协助整队。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_t232",
+        "v264_han",
+        "v263_hun"
+      ]
+    },
+    {
+      "from": "t_hanhuang",
+      "to": "t_liuxuanzuo",
+      "role": "在汴受其劝说后入朝的宣武节度使",
+      "inverse": "路过汴州并劝其入朝的财赋使",
+      "note": "韩滉拜见刘玄佐母亲，并助备入朝行装。",
+      "period": "兴元末至贞元初",
+      "sources": [
+        "v265_t232",
+        "v265_liu"
+      ]
     }
   ],
   "dynasties": [
@@ -366208,7 +368227,12 @@
         "t_lihuaiguang",
         "t_libaozhen",
         "t_hanyougui",
-        "t_jianggongfu"
+        "t_jianggongfu",
+        "t_yuangao",
+        "t_cuizao",
+        "t_weigao",
+        "t_liyuanliang",
+        "t_liuxuanzuo"
       ],
       "events": [
         "v43t_two_tax",
@@ -366309,7 +368333,41 @@
         "v264_zhu_death",
         "v264_return",
         "v264_libi",
-        "v264_kong"
+        "v264_kong",
+        "v265_yan_end",
+        "v265_winter_clothes",
+        "v265_shen_ce",
+        "v265_bian_recovered",
+        "v265_famine_784",
+        "v265_han_transport",
+        "v265_lu_rejected",
+        "v265_yan_posthumous",
+        "v265_taocheng",
+        "v265_liu_name",
+        "v265_wei_governor",
+        "v265_zhu_tao_death",
+        "v265_hezhong_falls",
+        "v265_post_hezhong",
+        "v265_fiscal_reform",
+        "v265_ration_court",
+        "v265_sanmen",
+        "v265_xilie_killed",
+        "v265_rice_shan",
+        "v265_huaixi_change",
+        "v265_tubo_return",
+        "v265_yan_burial",
+        "v265_fiscal_reverse",
+        "v265_liu_court",
+        "v265_han_dies",
+        "v265_sheng_recalled",
+        "v265_terms",
+        "v265_office_cuts",
+        "v60t_m06",
+        "v265_ma_recalled",
+        "v265_salt_city",
+        "v265_restore_offices",
+        "v265_luo_name",
+        "v265_wei_envoys"
       ],
       "sources": [
         "v43t_jts12",
@@ -366348,7 +368406,17 @@
         "v264_bao",
         "v264_han",
         "v264_jiang",
-        "v264_jiang_new"
+        "v264_jiang_new",
+        "v265_t232",
+        "v265_yuan",
+        "v265_cuizao",
+        "v265_wei",
+        "v265_liu",
+        "v265_libi",
+        "v265_epitaph",
+        "v265_xu",
+        "v265_dpm",
+        "v265_pingliang"
       ],
       "note": ""
     },
