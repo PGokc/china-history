@@ -5388,3 +5388,26 @@ if d['version']>=203:
  assert any(row['from']=='t_yeonnamsaeng' and row['to']=='t_yeongaesomun' and row['kind']=='father'
             for row in d['familyLinks'])
  print('V203 PASS: East Asian war dates, regional chronicles, domestic policy and linked heritage are distinct')
+
+if d['version']>=204:
+ afterwar={row['id']:row for row in d['events']}
+ expected={'resettle':669,'schools':670,'dufeichuan':670,'an_seung':670,'letter':671,'tuyuhun':672,
+           'patronage':672,'king_order':674,'titles':674,'bodeok':674,'proposals':674,
+           'chiljung':675,'silkworm':675,'hong_death':675,'xian_heir':675,'maeso':675,
+           'finish_cave':675,'move_seats':676,'gibeolpo':676}
+ assert all(afterwar['v230_'+key]['sortYear']==year for key,year in expected.items())
+ assert len({afterwar['v230_'+key]['category'] for key in expected})==5
+ assert {'v230_silla7','v230_t202'}<=set(afterwar['v230_maeso']['sources'])
+ assert {'v43t_jts5','v229_t201'}<=set(afterwar['v230_resettle']['sources'])
+ assert '二月' in afterwar['v230_move_seats']['year'] and '冬' in afterwar['v230_gibeolpo']['year']
+ assert afterwar['v230_patronage']['objects']==afterwar['v230_finish_cave']['objects']==['v230_obj_lushena']
+ assert afterwar['v230_xian_heir']['objects']==['v230_obj_guest_mural']
+ context=next(row for row in d['reignContexts'] if row['person']=='t_gaozong')
+ assert {'v230_'+key for key in expected}<=set(context['events'])
+ figures={'t_xuerengui','t_anseung','t_kiminmun','t_li_xian_zhanghuai'}
+ assert figures<=set(context['people']) and not figures&emperors
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {('t_li_xian_zhanghuai','t_gaozong','father'),('t_li_xian_zhanghuai','t_wuzetian','mother')}<=family
+ assert not any(row[0]=='t_anseung' for row in family)
+ print('V204 PASS: Korean and Tibetan aftermath, crown princes and Longmen stages link to dated sources')

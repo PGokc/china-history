@@ -1,5 +1,5 @@
 {
-  "version": 203,
+  "version": 204,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3432,7 +3432,9 @@
         "v43t_jts48",
         "v229_coin",
         "v229_silla6",
-        "v229_east"
+        "v229_east",
+        "v230_t202",
+        "v224_tibet"
       ],
       "dynasty": "tang"
     },
@@ -3488,7 +3490,10 @@
         "v43t_jts50",
         "v60_jts51",
         "v228_t200",
-        "v228_sons"
+        "v228_sons",
+        "v230_t202",
+        "v230_cave",
+        "v53ns_longmen"
       ],
       "dynasty": "tang"
     },
@@ -24950,7 +24955,9 @@
         "v228_sons",
         "v43t_jts4",
         "v228_t200",
-        "v229_t201"
+        "v229_t201",
+        "v43t_jts5",
+        "v230_t202"
       ]
     },
     {
@@ -25032,7 +25039,9 @@
         "v229_t201",
         "v229_nihon",
         "v229_heuk",
-        "v229_silla6"
+        "v229_silla6",
+        "v230_silla7",
+        "v230_t202"
       ]
     },
     {
@@ -25054,7 +25063,9 @@
         "v229_t201",
         "v229_baekje",
         "v43t_jts5",
-        "v228_t200"
+        "v228_t200",
+        "v230_silla7",
+        "v230_t202"
       ]
     },
     {
@@ -25117,6 +25128,89 @@
         "v229_nihon",
         "v229_rubbing",
         "v229_silla6"
+      ]
+    },
+    {
+      "id": "t_xuerengui",
+      "name": "薛仁贵",
+      "call": "名礼，字仁贵",
+      "summary": "参与唐太宗、高宗两朝辽东用兵，曾守平壤，后在大非川兵败，免死除名。",
+      "note": "唐史与新罗史对其在半岛的事迹各有侧重，小说中的故事另有流传。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v230_xue",
+        "v229_t201",
+        "v43t_jts5",
+        "v230_silla7",
+        "v229_east",
+        "v224_tibet",
+        "v230_t202"
+      ]
+    },
+    {
+      "id": "t_anseung",
+      "name": "安胜",
+      "call": "高句丽遗民所拥立的首领",
+      "summary": "平壤失守后被牟岑等奉为君，投新罗后安置在金马渚，后受封报德王。",
+      "note": "新罗册书称其属于王室，史籍对其与高句丽王族的关系记载不一。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v229_silla6",
+        "v230_silla7",
+        "v230_t202",
+        "v229_t201",
+        "v229_east"
+      ]
+    },
+    {
+      "id": "t_kiminmun",
+      "name": "金仁问",
+      "call": "新罗文武王之弟，曾在唐宿卫",
+      "summary": "多次往来唐与新罗，668年率新罗军协同攻平壤；唐廷一度命他取代兄长，命令后来取消。",
+      "note": "唐廷所授新罗王号与他在新罗实际掌权是两回事。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v229_silla6",
+        "v230_silla7",
+        "v229_east",
+        "v230_t202",
+        "v230_silla44",
+        "v229_t201"
+      ]
+    },
+    {
+      "id": "t_li_xian_zhanghuai",
+      "name": "李贤",
+      "call": "唐高宗之子，章怀太子",
+      "summary": "历封潞王、沛王、雍王，675年接替已故兄长李弘成为太子，后来被废。",
+      "note": "曾奉诏监国，未登基。章怀是唐睿宗时追赠太子所加的谥。",
+      "parent": "t_gaozong",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗时期",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v228_sons",
+        "v230_t202",
+        "v43t_jts5",
+        "v230_mural",
+        "v230_mural_study"
       ]
     }
   ],
@@ -36484,6 +36578,48 @@
       "title": "故宫博物院｜近拓唐泉元德墓志",
       "url": "https://www.dpm.org.cn/collection/impres/228690.html",
       "note": "馆藏拓本与题盖可见泉姓、元德字和唐官方爵位，图录注明原石刻于679年。"
+    },
+    {
+      "id": "v230_t202",
+      "title": "《资治通鉴》卷二百二·唐纪十八",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷202",
+      "note": "可对照唐罗用兵、上元改号、武后奏议、李弘去世及两府迁治。"
+    },
+    {
+      "id": "v230_silla44",
+      "title": "《三国史记》卷四十四·金仁问传",
+      "url": "https://zh.wikisource.org/wiki/三國史記/卷44",
+      "note": "从新罗列传看金仁问入唐宿卫、渡海征百济、受封又折返。"
+    },
+    {
+      "id": "v230_silla7",
+      "title": "《三国史记》卷七·新罗本纪 文武王下",
+      "url": "https://zh.wikisource.org/wiki/三國史記/卷07",
+      "note": "载文武王复书、安胜受封、七重城、买肖城与伎伐浦等新罗方面的记载。"
+    },
+    {
+      "id": "v230_xue",
+      "title": "《旧唐书》卷八十三·薛仁贵传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷83",
+      "note": "载薛仁贵从辽东军、任安东都护、大非川失利与复任。"
+    },
+    {
+      "id": "v230_cave",
+      "title": "故宫博物院｜龙门造像题记与拓片研究",
+      "url": "https://www.dpm.org.cn/Uploads/File/2023/03/21/u6419115098b3d.pdf#page=15",
+      "note": "收录调露年间题记拓片，可核对造像毕功、奉先寺设置和开元重刻。"
+    },
+    {
+      "id": "v230_mural",
+      "title": "陕西历史博物馆｜客使图",
+      "url": "https://www.sxhm.com/collections/detail/468.html",
+      "note": "说明章怀太子墓道东壁壁画的位置、人物排列和衣冠细节。"
+    },
+    {
+      "id": "v230_mural_study",
+      "title": "宁夏文物考古研究所｜章怀太子墓壁画《客使图》补考",
+      "url": "https://www.nxkg.org.cn/silukaogu/786.html",
+      "note": "赵超讨论墓葬年代、墓志与客使题材的几种解释。"
     }
   ],
   "relations": [
@@ -42235,12 +42371,14 @@
         "t_lishiji",
         "t_lidaozong",
         "t_zhangliang",
-        "t_gaozong"
+        "t_gaozong",
+        "t_xuerengui"
       ],
       "sources": [
         "v43t_jts3",
         "v224_t197",
-        "v225_t198"
+        "v225_t198",
+        "v230_xue"
       ],
       "sortYear": 645,
       "peopleRoles": {
@@ -42248,7 +42386,8 @@
         "t_lishiji": "统辽东道军",
         "t_lidaozong": "任辽东道副帅",
         "t_zhangliang": "统海道舟师",
-        "t_gaozong": "留定州监国"
+        "t_gaozong": "留定州监国",
+        "t_xuerengui": "以士卒身份随太宗征辽"
       }
     },
     {
@@ -42343,20 +42482,26 @@
         "t_gaozong",
         "t_lishiji",
         "t_kimbeopmin",
-        "t_yeonnamsaeng"
+        "t_yeonnamsaeng",
+        "t_kiminmun",
+        "t_xuerengui"
       ],
       "sources": [
         "v43t_jts5",
         "v225_ji",
         "v229_east",
         "v229_t201",
-        "v229_silla6"
+        "v229_silla6",
+        "v230_silla44",
+        "v230_xue"
       ],
       "peopleRoles": {
         "t_gaozong": "在位时发兵攻高句丽",
         "t_lishiji": "领唐军围攻平壤",
         "t_kimbeopmin": "新罗出兵协同",
-        "t_yeonnamsaeng": "归附唐军并助其进兵"
+        "t_yeonnamsaeng": "归附唐军并助其进兵",
+        "t_kiminmun": "率新罗军与李勣所部会合",
+        "t_xuerengui": "参与高宗朝辽东战事"
       },
       "sortYear": 668,
       "objects": []
@@ -112647,21 +112792,477 @@
       "people": [
         "t_gaozong",
         "t_lishiji",
-        "t_yeonnamsaeng"
+        "t_yeonnamsaeng",
+        "t_xuerengui"
       ],
       "peopleRoles": {
         "t_gaozong": "战后置都护府并命官",
         "t_lishiji": "前期攻取平壤的主将",
-        "t_yeonnamsaeng": "战后获授右卫大将军"
+        "t_yeonnamsaeng": "战后获授右卫大将军",
+        "t_xuerengui": "战后检校安东都护"
       },
       "sources": [
         "v43t_jts5",
         "v229_east",
-        "v229_t201"
+        "v229_t201",
+        "v230_xue"
       ],
       "objects": [
         "v229_obj_namsaeng_rubbing"
       ]
+    },
+    {
+      "id": "v230_resettle",
+      "sortYear": 669,
+      "year": "总章二年五月（669）",
+      "category": "社会",
+      "kind": "历史事件",
+      "title": "唐强迁部分高句丽民户",
+      "body": "平壤失守后，唐廷将高句丽数万户迁往江淮以南及山南等地，由莱、营二州分批遣送。《通鉴》另记把一些贫弱者留在安东。",
+      "impact": "《通鉴》记三万八千二百户，《旧唐书》本纪记二万八千二百户。两数有出入，单位均为户；不能据此推算确切迁徙人口。",
+      "people": [
+        "t_gaozong",
+        "t_xuerengui"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下诏迁户",
+        "t_xuerengui": "时任安东都护"
+      },
+      "sources": [
+        "v229_t201",
+        "v43t_jts5",
+        "v229_east"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_dufeichuan",
+      "sortYear": 670,
+      "year": "咸亨元年秋（670）",
+      "category": "军事",
+      "kind": "历史事件",
+      "title": "唐军在大非川败于吐蕃",
+      "body": "薛仁贵、阿史那道真及郭待封奉命西征。唐军在大非川败于吐蕃论钦陵所部，主将回朝后免死除名。吐谷浑故地仍受吐蕃控制。",
+      "impact": "唐史把兵败与军中失和、后续运输受阻相联系，所载兵力和伤亡数字难以独立核准。可分别追踪战败与吐谷浑部众此后的安置。",
+      "people": [
+        "t_gaozong",
+        "t_xuerengui"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "遣军西征并处置败将",
+        "t_xuerengui": "领军西征，战败后被除名"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v230_xue",
+        "v229_t201",
+        "v224_tibet"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_an_seung",
+      "sortYear": 670,
+      "year": "咸亨元年（670）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "新罗接纳安胜并安置于金马渚",
+      "body": "高句丽平壤陷落后，牟岑等奉安胜为君。《三国史记》记安胜所部投向新罗，文武王将其安置于金马渚，并册封为高句丽王。",
+      "impact": "册封由新罗颁行，安胜的据点也由新罗安排。平壤政权已在668年覆亡。不同传本称他为安胜或安舜，对王族世系的叙述亦有出入。",
+      "people": [
+        "t_kimbeopmin",
+        "t_anseung"
+      ],
+      "peopleRoles": {
+        "t_kimbeopmin": "安置安胜一支并颁册",
+        "t_anseung": "由遗民拥立，进入新罗支援体系"
+      },
+      "sources": [
+        "v229_silla6",
+        "v229_t201",
+        "v229_east"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_letter",
+      "sortYear": 671,
+      "year": "咸亨二年七月（671）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "文武王致书薛仁贵辩说战后归属",
+      "body": "《三国史记》保存薛仁贵致新罗的书信及文武王复书。文武王回顾共同攻百济、高句丽时新罗出兵运粮的经历，并称唐太宗曾允诺给新罗土地。",
+      "impact": "复书是一方在争端中的陈述。它说明新罗怎样理解先前的联盟和承诺，地图边界和承诺是否兑现仍须结合此后的军政记载。",
+      "people": [
+        "t_kimbeopmin",
+        "t_xuerengui"
+      ],
+      "peopleRoles": {
+        "t_kimbeopmin": "在复书中申述新罗主张",
+        "t_xuerengui": "代表唐方致书交涉"
+      },
+      "sources": [
+        "v230_silla7",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_tuyuhun",
+      "sortYear": 672,
+      "year": "咸亨三年（672）",
+      "category": "社会",
+      "kind": "历史事件",
+      "title": "吐谷浑部众徙灵州，唐置安乐州",
+      "body": "唐先将内附的吐谷浑部众迁到鄯州浩亹水南。史书说他们担心吐蕃压力，当地也难安置，继而迁往灵州。唐以所迁部落置安乐州，命可汗诺曷钵为刺史。",
+      "impact": "安乐州设在迁居地。吐谷浑旧地在青海一带，另归吐蕃控制。可汗受新州官职与收复故土是两项不同的问题。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时置安乐州"
+      },
+      "sources": [
+        "v229_t201",
+        "v230_t202",
+        "v224_tibet"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_patronage",
+      "sortYear": 672,
+      "year": "咸亨三年四月（672）",
+      "category": "文化",
+      "kind": "历史事件",
+      "title": "武皇后出资助造龙门大卢舍那像龛",
+      "body": "龙门像龛题记追录武皇后在这一年出资助造，工程归于唐高宗营建。题记还记督造人员及与石工有关的人名。",
+      "impact": "出资年月是造像过程中的一个节点。原有题记和开元年间重刻可互校，不能据出资日断定全部工程当天才开工。",
+      "people": [
+        "t_wuzetian",
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "出资资助造像",
+        "t_gaozong": "题记所载营建者"
+      },
+      "sources": [
+        "v230_cave",
+        "v53ns_longmen"
+      ],
+      "objects": [
+        "v230_obj_lushena"
+      ]
+    },
+    {
+      "id": "v230_king_order",
+      "sortYear": 674,
+      "year": "咸亨五年春（674）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "唐削金法敏官爵，命金仁问代为新罗王",
+      "body": "新罗接纳高句丽遗民，又占据部分百济故地。高宗派刘仁轨等攻新罗，削新罗王金法敏官爵，令当时在唐的金仁问赴新罗接任。",
+      "impact": "金仁问途中奉命折返，金法敏后来恢复唐授官爵。新罗本国的君位仍由金法敏掌握。",
+      "people": [
+        "t_gaozong",
+        "t_kimbeopmin",
+        "t_kiminmun",
+        "t_liurengui"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令削爵及改授王号",
+        "t_kimbeopmin": "遭唐削爵，仍在新罗统治",
+        "t_kiminmun": "一度受命赴新罗替代兄长",
+        "t_liurengui": "受命领军"
+      },
+      "sources": [
+        "v230_t202",
+        "v230_silla7",
+        "v43t_jts5"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_titles",
+      "sortYear": 674,
+      "year": "上元元年八月（674）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "高宗称天皇，武皇后称天后",
+      "body": "朝廷改元上元，又重新尊称部分先帝、先后。高宗称天皇，武皇后称天后。",
+      "impact": "称号的改变发生在唐朝。武氏仍居皇后名位；改国号为周及即皇帝位发生在690年。",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "改号天皇",
+        "t_wuzetian": "改号天后"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v43t_jts6",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_proposals",
+      "sortYear": 674,
+      "year": "上元元年十二月（674）",
+      "category": "经济",
+      "kind": "历史事件",
+      "title": "武天后建言薄赋徭、省力役",
+      "body": "武天后所上十二事包括劝农桑、减轻赋役、宽免三辅及减少耗费民力的工程，也涉及习《老子》、丧服和官员俸禄。",
+      "impact": "《通鉴》记诏书褒纳，史籍保存的是建议与朝廷回应。各地少缴了多少、哪些工程确曾裁减，需要别的地方材料。",
+      "people": [
+        "t_wuzetian",
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "上表十二事",
+        "t_gaozong": "以诏书褒纳奏议"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_chiljung",
+      "sortYear": 675,
+      "year": "上元二年二月（675）",
+      "category": "军事",
+      "kind": "历史事件",
+      "title": "刘仁轨在七重城击败新罗军",
+      "body": "唐将刘仁轨在七重城击败新罗兵，随后还师。唐改命李谨行任安东镇抚大使，另理对新罗的军事行动。",
+      "impact": "七重城这次交战在唐、新罗记载中均见。新罗后来遣使，高宗恢复金法敏的唐授官爵，交战并未随即停止。",
+      "people": [
+        "t_liurengui",
+        "t_kimbeopmin",
+        "t_kiminmun"
+      ],
+      "peopleRoles": {
+        "t_liurengui": "率唐军在七重城作战",
+        "t_kimbeopmin": "在位期间遣使赴唐",
+        "t_kiminmun": "未到新罗即奉命折返"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v230_t202",
+        "v230_silla7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_hong_death",
+      "sortYear": 675,
+      "year": "上元二年四月（675）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "皇太子李弘卒于合璧宫",
+      "body": "李弘在合璧宫去世，高宗追谥孝敬皇帝。高宗诏文说他积年患病，《资治通鉴》还记录时人怀疑天后下毒。",
+      "impact": "死所、追谥及其后改立太子可核对；患病记载与时人猜疑须分读。现存材料不足以证明下毒。李弘没有正式即位。",
+      "people": [
+        "t_gaozong",
+        "t_lihong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "颁发身后追谥",
+        "t_lihong": "在皇太子任内去世",
+        "t_wuzetian": "时人传言涉及天后"
+      },
+      "sources": [
+        "v228_sons",
+        "v43t_jts5",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_xian_heir",
+      "sortYear": 675,
+      "year": "上元二年六月（675）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "雍王李贤受立为皇太子",
+      "body": "李弘去世后，高宗另立雍王李贤为储。李贤随后曾奉命监国。676年高宗下诏褒奖他办理政务和审理刑狱。",
+      "impact": "李贤后来获谥章怀，生前未登基。李弘之死与李贤受立相隔两个月，分别可查。",
+      "people": [
+        "t_gaozong",
+        "t_li_xian_zhanghuai"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下诏册立雍王",
+        "t_li_xian_zhanghuai": "由雍王受立为皇太子"
+      },
+      "sources": [
+        "v228_sons",
+        "v43t_jts5",
+        "v230_t202"
+      ],
+      "objects": [
+        "v230_obj_guest_mural"
+      ]
+    },
+    {
+      "id": "v230_maeso",
+      "sortYear": 675,
+      "year": "上元二年秋（675）",
+      "category": "军事",
+      "kind": "历史事件",
+      "title": "唐、新罗在买肖城一带交战",
+      "body": "《三国史记》于九月记李谨行驻买肖城，新罗军击走唐军并获马匹。唐系编年记李谨行一方三战皆捷，随后记新罗使者入唐。",
+      "impact": "两方史书的叙述次序与战果归属不同，也未必指同一次交手。保留各自记载，数字不合并为一份战报。",
+      "people": [
+        "t_kimbeopmin",
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_kimbeopmin": "新罗史在文武王纪年记此战",
+        "t_gaozong": "在位期间命李谨行经略海东"
+      },
+      "sources": [
+        "v230_t202",
+        "v230_silla7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_finish_cave",
+      "sortYear": 675,
+      "year": "上元二年十二月（675）",
+      "category": "文化",
+      "kind": "历史事件",
+      "title": "龙门大卢舍那像龛毕功",
+      "body": "题记把大卢舍那像龛完工系于上元二年十二月。调露元年又有在大像南设奉先寺的命令，开元十年另有重刻题记。",
+      "impact": "造像完工、设寺和重刻是三件事。今常以奉先寺指这座大龛，查纪年时可对照题记分别阅读。",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位期间像龛毕功",
+        "t_wuzetian": "此前曾出资支持造像"
+      },
+      "sources": [
+        "v230_cave",
+        "v53ns_longmen"
+      ],
+      "objects": [
+        "v230_obj_lushena"
+      ]
+    },
+    {
+      "id": "v230_move_seats",
+      "sortYear": 676,
+      "year": "上元三年二月（676）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "安东都护府与熊津都督府分别移治",
+      "body": "唐把安东都护府从平壤迁到辽东故城，又把熊津都督府移到建安故城。《通鉴》另记把先迁徐、兖等州的部分百济户口重新安置到建安。",
+      "impact": "此事发生在当年十一月改元仪凤以前。安东、熊津是两个机构，辽东、建安是两个驻地。移治与户口迁转共同改变战后秩序。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令迁移两处官署"
+      },
+      "sources": [
+        "v230_t202",
+        "v43t_jts5",
+        "v229_east"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_gibeolpo",
+      "sortYear": 676,
+      "year": "仪凤元年冬（676）",
+      "category": "军事",
+      "kind": "历史事件",
+      "title": "新罗史记伎伐浦水战",
+      "body": "《三国史记》记新罗沙飡施得率舟师在伎伐浦与薛仁贵交战，初战不利，随后又有一系列交战，新罗史称最终取胜。",
+      "impact": "此段战事细节主要来自新罗本纪，唐方本传缺少相应的逐战记录。二月已经发生的两府移治应独立按日期阅读。",
+      "people": [
+        "t_kimbeopmin",
+        "t_xuerengui"
+      ],
+      "peopleRoles": {
+        "t_kimbeopmin": "在位时命将防守",
+        "t_xuerengui": "新罗本纪所记唐方将领"
+      },
+      "sources": [
+        "v230_silla7",
+        "v230_xue",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_schools",
+      "sortYear": 670,
+      "year": "咸亨元年五月（670）",
+      "category": "文化",
+      "kind": "历史事件",
+      "title": "唐诏州县营治孔庙与学馆",
+      "body": "高宗下诏，州县的孔子庙堂、学馆有破坏或尚未营造的，由主管官员加以整治。诏文同时提到生徒学习场所和祭祀礼仪。",
+      "impact": "庙堂和学馆关系到地方的儒学教学与祭祀。诏书可以确认朝廷要求，不能据此确定各州县同年都建成了。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令州县营治"
+      },
+      "sources": [
+        "v43t_jts5"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_bodeok",
+      "sortYear": 674,
+      "year": "上元元年九月（674）",
+      "category": "政治",
+      "kind": "历史事件",
+      "title": "新罗再封安胜为报德王",
+      "body": "文武王先在670年封安胜为高句丽王，四年后又封他为报德王。两次封号都见于新罗本纪。",
+      "impact": "新罗编史者也讨论过报德究竟是封号或地名。册封显示新罗与这支遗民首领维持联系，不能由此确定其实际辖境。",
+      "people": [
+        "t_kimbeopmin",
+        "t_anseung"
+      ],
+      "peopleRoles": {
+        "t_kimbeopmin": "在位时再次给安胜封号",
+        "t_anseung": "从新罗获得报德王号"
+      },
+      "sources": [
+        "v229_silla6",
+        "v230_silla7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v230_silkworm",
+      "sortYear": 675,
+      "year": "上元二年三月（675）",
+      "category": "文化",
+      "kind": "历史事件",
+      "title": "武天后在邙山之阳祭先蚕",
+      "body": "《资治通鉴》记武天后在邙山南面举行先蚕祭祀，百官与参加朝集的使者陪位。",
+      "impact": "先蚕祭与蚕桑礼仪有关。上年建言中的劝农桑属于政务奏议，祭先蚕属于礼仪，两者各有纪年。",
+      "people": [
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "主持先蚕祭祀"
+      },
+      "sources": [
+        "v230_t202"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -119671,6 +120272,44 @@
         "v229_rubbing",
         "v229_east",
         "v229_t201"
+      ]
+    },
+    {
+      "id": "v230_obj_lushena",
+      "title": "龙门石窟大卢舍那像龛",
+      "subtitle": "从造像题记辨认宫廷出资与完工年代",
+      "symbol": "building.columns",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "沿崖壁观看\n\n像龛位于洛阳龙门西山。中央卢舍那佛与两侧的弟子、菩萨、天王、力士构成一组露天造像。大像与诸像的尺度、位置和姿态，给观看者建立了清楚的主从次序。龙门石窟在北魏至唐长期营造，不能用这一大龛的年代笼统标记整个遗址。\n\n题记怎样标明工程\n\n石刻把造像营建归于高宗，记672年武皇后出资、675年十二月毕功。679年又有在大像南置奉先寺的记载。原刻经历风化，开元十年（722）另有重刻。题记并列宫廷、僧人、监造者与工匠，提供了工程参与者的线索。\n\n佛像的面容\n\n把卢舍那面容说成武则天的肖像是一种流行解释。题记所能核查的是皇后参与赞助，尚不足以确定佛像按其真实面貌雕成。",
+      "note": "此条用于对读像龛、出资、完工、设寺与题记重刻的年代。",
+      "sources": [
+        "v230_cave",
+        "v53ns_longmen"
+      ]
+    },
+    {
+      "id": "v230_obj_guest_mural",
+      "title": "章怀太子墓东壁《客使图》",
+      "subtitle": "墓道礼仪图像与李贤身后纪念",
+      "symbol": "paintbrush.pointed",
+      "people": [
+        "t_li_xian_zhanghuai"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先看人物位置\n\n陕西历史博物馆所藏壁画原在章怀太子墓墓道东壁。画面六人前后站列，前三人持笏、穿朝服，馆方辨为鸿胪寺官员。其余三人与前列人物在服饰和形态上有别。\n\n一幅画的几种读法\n\n根据所绘服饰、位置和墓葬礼仪，有学者将场景解释为接待来宾，也有人联系葬礼中的吊唁。人物的具体身份仍有争论，不能由冠服就断定来自哪个政权。\n\n把画与太子的生平分开\n\n李贤675年受立，后被废、死于巴州，神龙初归葬乾陵一带，睿宗时获追赠。壁画属于身后墓葬的绘饰，能够研究葬仪、服饰和人物图像，画中所描绘的情形不足以证明他在世时亲自接见过画中来客。",
+      "note": "陈列所见为墓道东壁画，读图时可同时参考博物馆编目和礼制研究。",
+      "sources": [
+        "v230_mural",
+        "v230_mural_study",
+        "v228_sons"
       ]
     }
   ],
@@ -126914,6 +127553,24 @@
         "v229_east",
         "v229_t201"
       ]
+    },
+    {
+      "kind": "father",
+      "note": "高宗第六子。",
+      "sources": [
+        "v228_sons"
+      ],
+      "from": "t_li_xian_zhanghuai",
+      "to": "t_gaozong"
+    },
+    {
+      "kind": "mother",
+      "note": "高宗诸子传列为武皇后所生。",
+      "sources": [
+        "v228_sons"
+      ],
+      "from": "t_li_xian_zhanghuai",
+      "to": "t_wuzetian"
     }
   ],
   "articles": [
@@ -143391,7 +144048,9 @@
         "v43t_jts48",
         "v229_coin",
         "v229_silla6",
-        "v229_east"
+        "v229_east",
+        "v230_t202",
+        "v224_tibet"
       ],
       "sections": [
         {
@@ -143765,6 +144424,47 @@
             "v229_t201",
             "v229_silla6"
           ]
+        },
+        {
+          "id": "t_gaozong_v230_1",
+          "title": "从驻平壤到两府移治",
+          "text": "668年安东都护府初设在平壤，次年已有高句丽民户被强制迁往内地。唐、新罗交兵后，676年二月唐廷把安东移到辽东故城，又把熊津移到建安故城，并重新安置先前迁出的部分百济户。王都陷落、迁户和迁治各有日期，反映战后秩序一直在变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_xuerengui"
+          ],
+          "events": [
+            "v229_andong",
+            "v230_resettle",
+            "v230_move_seats"
+          ],
+          "sources": [
+            "v229_t201",
+            "v230_t202",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_gaozong_v230_2",
+          "title": "东有新罗，西有吐蕃",
+          "text": "大非川失利后，吐谷浑内迁部众几度改变住地，最终以其部落置安乐州；几乎同时，安胜和他的追随者投奔新罗。两个边疆的局势各有成因，把各地迁居记载并读，可以看到军事结局怎样改变部众的住地和官府的安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_anseung",
+            "t_xuerengui"
+          ],
+          "events": [
+            "v230_dufeichuan",
+            "v230_tuyuhun",
+            "v230_an_seung"
+          ],
+          "sources": [
+            "v229_t201",
+            "v230_t202",
+            "v224_tibet",
+            "v229_silla6"
+          ]
         }
       ]
     },
@@ -143780,7 +144480,10 @@
         "v43t_jts50",
         "v60_jts51",
         "v228_t200",
-        "v228_sons"
+        "v228_sons",
+        "v230_t202",
+        "v230_cave",
+        "v53ns_longmen"
       ],
       "sections": [
         {
@@ -143923,6 +144626,41 @@
             "v60_jts51",
             "v228_t200",
             "v228_sons"
+          ]
+        },
+        {
+          "id": "t_wuzetian_v230_1",
+          "title": "奏议里的赋役与母丧",
+          "text": "674年改号天后之后，武氏上呈十二事。建议涉及三辅给复、省工役、读《老子》、父在为母服齐衰三年及官员俸禄。诏书褒纳的记载可以核查，不能据此确定每条在各地落实了多少。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_titles",
+            "v230_proposals",
+            "v230_silkworm"
+          ],
+          "sources": [
+            "v43t_jts6",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_wuzetian_v230_2",
+          "title": "题记里的助造者",
+          "text": "龙门石窟的大卢舍那像龛是高宗朝规模很大的造像工程。碑记留下武皇后672年助资与675年工程完毕等线索，还列参与营建者。她在供养题记中有明确角色，关于佛像照其容貌雕出的说法则缺少同等的证据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_patronage",
+            "v230_finish_cave"
+          ],
+          "sources": [
+            "v230_cave",
+            "v53ns_longmen"
           ]
         }
       ]
@@ -276784,13 +277522,35 @@
             "v229_t201",
             "v228_sons"
           ]
+        },
+        {
+          "id": "t_lihong_v230_1",
+          "title": "合璧宫去世及恭陵",
+          "text": "《旧唐书》所录高宗诏书称李弘久病，解释追谥孝敬皇帝；《通鉴》又载时人怀疑天后下毒。两条材料的文体和用意不同，疑言不能当作证实死因的记录。李弘去世之后葬恭陵，李贤另受立为太子。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_li_xian_zhanghuai"
+          ],
+          "events": [
+            "v230_hong_death",
+            "v230_xian_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts5",
+            "v230_t202"
+          ]
         }
       ],
       "sources": [
         "v228_sons",
         "v43t_jts4",
         "v228_t200",
-        "v229_t201"
+        "v229_t201",
+        "v43t_jts5",
+        "v230_t202"
       ]
     },
     {
@@ -277323,6 +278083,27 @@
             "v229_t201",
             "v229_liu"
           ]
+        },
+        {
+          "id": "t_liurengui_v230_1",
+          "title": "从熊津会盟到攻七重城",
+          "text": "刘仁轨曾组织唐、新罗在百济境内的协同行动，又参与熊津盟约。674年唐高宗派他出兵新罗，次年在七重城击败新罗军后返回。金法敏官爵随后复旧，双方仍有交手；旧盟约的参与者有了完全不同的差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_kimbeopmin",
+            "t_kiminmun"
+          ],
+          "events": [
+            "v229_oath",
+            "v230_king_order",
+            "v230_chiljung"
+          ],
+          "sources": [
+            "v229_liu",
+            "v230_silla7",
+            "v230_t202"
+          ]
         }
       ],
       "sources": [
@@ -277332,7 +278113,9 @@
         "v229_east",
         "v229_nihon",
         "v229_heuk",
-        "v229_silla6"
+        "v229_silla6",
+        "v230_silla7",
+        "v230_t202"
       ]
     },
     {
@@ -277462,6 +278245,27 @@
           "sources": [
             "v229_silla6"
           ]
+        },
+        {
+          "id": "t_kimbeopmin_v230_1",
+          "title": "盟约各自怎样解释",
+          "text": "文武王答薛仁贵书时，回顾新罗曾助运粮、出兵、解围，并主张先前就战后土地已有承诺。《三国史记》保存这一份新罗说法。到674年唐削其官爵，双方争执由书记所见的旧盟解释发展到公开用兵与改授王号。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_xuerengui",
+            "t_kiminmun"
+          ],
+          "events": [
+            "v230_letter",
+            "v230_king_order",
+            "v230_chiljung",
+            "v230_maeso"
+          ],
+          "sources": [
+            "v230_silla7",
+            "v230_t202"
+          ]
         }
       ],
       "sources": [
@@ -277471,7 +278275,9 @@
         "v229_silla6",
         "v229_t201",
         "v43t_jts5",
-        "v228_t200"
+        "v228_t200",
+        "v230_silla7",
+        "v230_t202"
       ]
     },
     {
@@ -277847,6 +278653,501 @@
         "v229_nihon",
         "v229_rubbing",
         "v229_silla6"
+      ]
+    },
+    {
+      "person": "t_xuerengui",
+      "title": "薛仁贵",
+      "dek": "参与唐太宗、高宗两朝辽东用兵，曾守平壤，后在大非川兵败，免死除名。",
+      "sections": [
+        {
+          "id": "t_xuerengui_v230_1",
+          "title": "从辽东军中起家",
+          "text": "薛仁贵名礼，仁贵是字。《旧唐书》记他在贞观年间应募赴辽东，战后获任游击将军并入宫宿卫。本传的战场描写带有突出个人勇武的写法，升任的官职和随军的年代可以与太宗朝纪传对读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_taizong"
+          ],
+          "events": [
+            "v43t_taizong_goguryeo"
+          ],
+          "sources": [
+            "v230_xue"
+          ]
+        },
+        {
+          "id": "t_xuerengui_v230_2",
+          "title": "再次东征时面对不同局势",
+          "text": "太宗撤离高句丽后，平壤仍在高句丽王廷手中。高宗再征时，渊男生与高句丽掌权者反目，派人向唐求援。《通鉴》记薛仁贵在金山一带作战，随后与渊男生所部合军。地方军政关系的变化，可以从双方会合读到。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yeonnamsaeng",
+            "t_lishiji"
+          ],
+          "events": [
+            "v229_namsaeng",
+            "v43t_goguryeo_fall"
+          ],
+          "sources": [
+            "v230_xue",
+            "v229_t201",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_xuerengui_v230_3",
+          "title": "安东的职务",
+          "text": "平壤陷落后，薛仁贵受命检校安东都护，驻守平壤。朝廷在原有地方城邑设官，任用部分当地首领，也在次年强迁数万户。迁徙户数在编年与本纪不一。这是唐廷的命令及其辖下发生的社会变动，无法由一位将领的本传还原每户经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v229_andong",
+            "v230_resettle"
+          ],
+          "sources": [
+            "v230_xue",
+            "v43t_jts5",
+            "v229_t201",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_xuerengui_v230_4",
+          "title": "大非川与归责",
+          "text": "670年唐廷遣薛仁贵、阿史那道真、郭待封西征，输送军粮和辎重受阻，在大非川败于论钦陵所部。唐史强调主副将失和，战后却是三人都经查问、免死除名。传记中对人物的褒贬和能够核实的处分，可以分别阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_dufeichuan",
+            "v230_tuyuhun"
+          ],
+          "sources": [
+            "v230_xue",
+            "v229_t201",
+            "v43t_jts5",
+            "v224_tibet"
+          ]
+        },
+        {
+          "id": "t_xuerengui_v230_5",
+          "title": "给新罗写信的将领",
+          "text": "《三国史记》保存薛仁贵致书与文武王复书。唐方责问新罗的军事行动，新罗则叙述出兵、运粮的经过和自己对百济故地的主张。书信说明争端怎样被当事者解释，其中对前约的复述仍是外交立场。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin"
+          ],
+          "events": [
+            "v230_letter",
+            "v230_king_order"
+          ],
+          "sources": [
+            "v230_silla7",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_xuerengui_v230_6",
+          "title": "伎伐浦记载的边界",
+          "text": "新罗本纪把676年冬的伎伐浦水战系于将领施得与薛仁贵，称新罗初败，随后又取胜。薛仁贵唐史本传没有逐一叙述这些交手，所记官职也有间断。因此可以并列本纪与列传各自记录的内容，避免把一方报捷当成双方一致的结果。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin"
+          ],
+          "events": [
+            "v230_gibeolpo",
+            "v230_move_seats"
+          ],
+          "sources": [
+            "v230_silla7",
+            "v230_xue"
+          ]
+        }
+      ],
+      "sources": [
+        "v230_xue",
+        "v229_t201",
+        "v229_east",
+        "v43t_jts5",
+        "v224_tibet",
+        "v230_silla7",
+        "v230_t202"
+      ]
+    },
+    {
+      "person": "t_anseung",
+      "title": "安胜",
+      "dek": "平壤失守后被牟岑等奉为君，投新罗后安置在金马渚，后受封报德王。",
+      "sections": [
+        {
+          "id": "t_anseung_v230_1",
+          "title": "平壤陷落后仍有人组织抵抗",
+          "text": "668年唐、新罗攻入平壤，高藏被俘。旧政权的军队与居民并未同时散尽。有人被迁往唐内地，有人留在当地，也有人重新聚集。新罗本纪记牟岑召集遗民、奉安胜为君，他的活动由这一支人群的选择进入史料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin"
+          ],
+          "events": [
+            "v43t_goguryeo_fall",
+            "v230_resettle",
+            "v230_an_seung"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v229_t201",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_anseung_v230_2",
+          "title": "安胜的王族身份有几种说法",
+          "text": "新罗册文把安胜称为高句丽的王族正嗣。《资治通鉴》另记牟岑拥立高藏外孙安舜，并叙两人随后发生冲突。诸书记载连姓名和亲属关系都不能完全相合，现据新罗本纪称安胜，也保留其他说法；没有给他补定一位父亲。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin"
+          ],
+          "events": [
+            "v230_an_seung"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v229_t201"
+          ]
+        },
+        {
+          "id": "t_anseung_v230_3",
+          "title": "金马渚是新罗安排的居地",
+          "text": "安胜方面使者向新罗说明，希望恢复高句丽的宗庙祭祀，并为新罗屏障。文武王安排他们在金马渚居住，给予粮食和物品。册书中的称王与实际居地应一起看：他们在新罗境内另有据点，平壤仍由唐所置安东都护府驻守。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_xuerengui"
+          ],
+          "events": [
+            "v230_an_seung",
+            "v229_andong"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v229_t201"
+          ]
+        },
+        {
+          "id": "t_anseung_v230_4",
+          "title": "高句丽王与报德王",
+          "text": "《三国史记》先记670年册安胜为高句丽王。到文武王十四年即674年，又记封他为报德王。修史者还特意留下疑问，所谓报德究竟是封号还是地名。可以确认两条册封各有日期，新封号的含义仍有解释空间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin"
+          ],
+          "events": [
+            "v230_an_seung",
+            "v230_bodeok"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v230_silla7"
+          ]
+        },
+        {
+          "id": "t_anseung_v230_5",
+          "title": "收纳遗民成为两国争端",
+          "text": "唐系编年把新罗接纳高句丽遗民与占据百济故地并列，解释高宗何以发兵并另授新罗王号。文武王的复书则着重陈述此前承担的军事和馈运。安胜的处境因此牵涉两国对旧盟约、土地和人口的不同要求。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_kiminmun"
+          ],
+          "events": [
+            "v230_letter",
+            "v230_king_order"
+          ],
+          "sources": [
+            "v230_t202",
+            "v230_silla7"
+          ]
+        },
+        {
+          "id": "t_anseung_v230_6",
+          "title": "内徙与南奔是不同去向",
+          "text": "安胜一支进入新罗，另一些高句丽民户则被唐廷强迁江淮以南或山南等地。还有贫弱者被留在安东。官府记录和外交册文各自关注不同人群，留下的数字与身份并不齐全。将它们并读，可以看见平壤失守后的几种不同处境。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_resettle",
+            "v230_an_seung",
+            "v230_move_seats"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v229_t201",
+            "v229_east"
+          ]
+        }
+      ],
+      "sources": [
+        "v229_silla6",
+        "v229_t201",
+        "v229_east",
+        "v230_silla7",
+        "v230_t202"
+      ]
+    },
+    {
+      "person": "t_kiminmun",
+      "title": "金仁问",
+      "dek": "多次往来唐与新罗，668年率新罗军协同攻平壤；唐廷一度命他取代兄长，命令后来取消。",
+      "sections": [
+        {
+          "id": "t_kiminmun_v230_1",
+          "title": "往来两国的王子",
+          "text": "金仁问是金春秋的第二子、金法敏之弟。新罗本传记他奉命至长安宿卫，受唐官，又曾回新罗任地方官。宿卫既是他在唐任职的方式，也提供了直接交涉的机会。本传记他七次入唐，不能把这些往返当作连续的一次外任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_gaozong"
+          ],
+          "events": [
+            "v229_baekje_fall",
+            "v230_king_order"
+          ],
+          "sources": [
+            "v230_silla44",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_kiminmun_v230_2",
+          "title": "渡海之前与唐廷议路",
+          "text": "新罗本传记唐高宗向金仁问问进军百济的路径。金仁问后来获得随苏定方渡海的差遣，两人在德物岛与新罗方面接应。读这一段可同苏定方列传和新罗本纪对照，看到唐廷任命、海路接应与新罗军的行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_sudingfang"
+          ],
+          "events": [
+            "v229_baekje_fall"
+          ],
+          "sources": [
+            "v230_silla44",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_kiminmun_v230_3",
+          "title": "平壤方向曾经送粮",
+          "text": "660年百济王都陷落后，两国仍在半岛北部调兵。金仁问本传记他与留镇的刘仁愿调粮支援围攻平壤的唐军，苏定方仍因大雪等因素撤围。粮食抵达过部分军中，未能改变整场围城的结局。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_sudingfang"
+          ],
+          "events": [
+            "v229_siege",
+            "v229_withdraw"
+          ],
+          "sources": [
+            "v230_silla44",
+            "v229_silla6",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_kiminmun_v230_4",
+          "title": "668年实际负责带哪些人",
+          "text": "金法敏向北推进后，令金仁问等先行带兵与李勣会合。新罗本纪随后记围攻平壤及新罗评赏军功。金仁问同时有唐授职衔和新罗本国的官位，沿两种纪年可以查到他在军中与两朝宫廷的不同职务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_lishiji"
+          ],
+          "events": [
+            "v43t_goguryeo_fall",
+            "v229_andong"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v230_silla44",
+            "v229_t201"
+          ]
+        },
+        {
+          "id": "t_kiminmun_v230_5",
+          "title": "受新罗王号以后又折返",
+          "text": "674年，唐高宗削金法敏官爵，准备改派金仁问为新罗王。新罗遣使后，唐恢复金法敏官爵，金仁问未至新罗即折返，改封临海郡公。《三国史记》和《通鉴》均有这一过程的记录。唐诏中的王号没有成为新罗王位的交接。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_gaozong",
+            "t_liurengui"
+          ],
+          "events": [
+            "v230_king_order",
+            "v230_chiljung"
+          ],
+          "sources": [
+            "v230_silla7",
+            "v230_silla44",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_kiminmun_v230_6",
+          "title": "会盟与战争之间仍有人往来",
+          "text": "金仁问曾参与熊津交涉，也在唐罗再度交战时一度被卷入换王命令。使臣出使、让步复爵和各军继续交手可以出现在同一年。后来他仍在唐任军职，病逝于唐都。新罗本传记唐廷遣使护送棺柩，新罗又给他追赠本国官号。从两边的处置仍可看出他与两国的关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_kimbeopmin",
+            "t_liurengui"
+          ],
+          "events": [
+            "v229_oath",
+            "v230_king_order",
+            "v230_chiljung",
+            "v230_maeso"
+          ],
+          "sources": [
+            "v229_silla6",
+            "v230_silla7",
+            "v230_silla44",
+            "v230_t202"
+          ]
+        }
+      ],
+      "sources": [
+        "v230_silla44",
+        "v229_east",
+        "v229_silla6",
+        "v229_t201",
+        "v230_silla7",
+        "v230_t202"
+      ]
+    },
+    {
+      "person": "t_li_xian_zhanghuai",
+      "title": "李贤",
+      "dek": "历封潞王、沛王、雍王，675年接替已故兄长李弘成为太子，后来被废。",
+      "sections": [
+        {
+          "id": "t_li_xian_zhanghuai_v230_1",
+          "title": "从潞王到雍王",
+          "text": "李贤是唐高宗第六子，史书记他幼时先封潞王，后来转封沛王、雍王，曾改名李德，674年又恢复李贤之名。早年职衔多次迁转，应分别核对册封和实际任事。他进入东宫是在兄长李弘去世之后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong"
+          ],
+          "events": [
+            "v230_xian_heir",
+            "v230_hong_death"
+          ],
+          "sources": [
+            "v228_sons",
+            "v230_t202",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v230_2",
+          "title": "675年六月受立",
+          "text": "四月李弘卒于合璧宫，朝廷追谥孝敬皇帝。六月，雍王李贤才受立为皇太子。前一位太子的追谥与后一位太子的册立都有明确记载；按帝序阅读时，两人都未正式即皇帝位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong"
+          ],
+          "events": [
+            "v230_hong_death",
+            "v230_xian_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts5",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v230_3",
+          "title": "监国如何留下记录",
+          "text": "李贤受立后曾奉命监国。676年高宗手敕称许他留意政务、审理刑狱，赏赐物品。敕文反映朝廷对太子任事的期望，也记录过一次具体奖赏。李弘在663年每五日于光顺门听奏，则属于另一位太子的履历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_lihong"
+          ],
+          "events": [
+            "v230_xian_heir",
+            "v229_taizi"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v230_4",
+          "title": "东宫共同整理《后汉书》",
+          "text": "李贤召集张大安、刘讷言等学者，为范晔《后汉书》作注并表奏，朝廷下令将书存入秘阁。署于太子名下的注释由多人参与。范晔正文和唐人注释出于不同时期，今本应留心区分。传内列出的作者有太子左庶子、太子洗马，也有地方官和学士，便于看出这次注书怎样组织。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_xian_heir"
+          ],
+          "sources": [
+            "v228_sons"
+          ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v230_5",
+          "title": "被废、外迁与身后追赠",
+          "text": "传记记朝廷在东宫查案后于680年废李贤为庶人，后来将他迁至巴州。高宗去世后，丘神勣到巴州，李贤被迫自杀。神龙初朝廷将其归葬乾陵，睿宗时恢复太子身后名号，谥章怀。传记中关于身世的宫中传言缺乏确证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v230_xian_heir"
+          ],
+          "sources": [
+            "v228_sons",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v230_6",
+          "title": "从墓道看身后的礼仪",
+          "text": "陕西历史博物馆藏《客使图》原在章怀太子墓道东壁。画中有持笏的朝服人物和另外三位宾客形象。学界就人物身份、使节接待或丧礼场景有不同解读。它告诉读者李贤身后墓葬怎样布置礼仪图像，画中的人尚不能逐一落实为某次会见中的使节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v230_xian_heir"
+          ],
+          "sources": [
+            "v230_mural",
+            "v230_mural_study",
+            "v228_sons"
+          ]
+        }
+      ],
+      "sources": [
+        "v228_sons",
+        "v230_t202",
+        "v43t_jts5",
+        "v230_mural",
+        "v230_mural_study"
       ]
     }
   ],
@@ -310241,6 +311542,104 @@
       ],
       "from": "t_lishiji",
       "to": "t_yeonnamsaeng"
+    },
+    {
+      "role": "先任安东都护、后遣西征的将领",
+      "inverse": "先后任其守平壤和对吐蕃用兵的唐帝",
+      "note": "平壤陷落后任安东，670年在大非川战败免死除名。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v230_xue",
+        "v43t_jts5",
+        "v229_t201"
+      ],
+      "from": "t_gaozong",
+      "to": "t_xuerengui"
+    },
+    {
+      "role": "获新罗安置的高句丽遗民首领",
+      "inverse": "在位时与接纳遗民的新罗交战的唐帝",
+      "note": "唐的编年将新罗收纳遗民列为交战原因之一。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v230_t202",
+        "v229_silla6",
+        "v230_silla7"
+      ],
+      "from": "t_gaozong",
+      "to": "t_anseung"
+    },
+    {
+      "role": "一度受命替代金法敏的新罗王子",
+      "inverse": "改授王号又恢复其兄官爵的唐帝",
+      "note": "674年授王号，次年金仁问中途折返。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v230_t202",
+        "v230_silla7",
+        "v230_silla44"
+      ],
+      "from": "t_gaozong",
+      "to": "t_kiminmun"
+    },
+    {
+      "role": "李弘去世后受立的皇太子",
+      "inverse": "册立并命其监国的父亲",
+      "note": "675年受立，676年获手诏嘉奖监国。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v228_sons",
+        "v230_t202"
+      ],
+      "from": "t_gaozong",
+      "to": "t_li_xian_zhanghuai"
+    },
+    {
+      "role": "在自己去世后受立的弟弟",
+      "inverse": "在自己之前担任太子的兄长",
+      "note": "675年四月李弘去世，六月雍王李贤继任皇太子。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v228_sons",
+        "v230_t202"
+      ],
+      "from": "t_lihong",
+      "to": "t_li_xian_zhanghuai"
+    },
+    {
+      "role": "长期往返唐与新罗的弟弟",
+      "inverse": "新罗文武王，金仁问的兄长",
+      "note": "曾共同对高句丽用兵，唐后来一度改授金仁问为新罗王。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v230_silla44",
+        "v230_silla7"
+      ],
+      "from": "t_kimbeopmin",
+      "to": "t_kiminmun"
+    },
+    {
+      "role": "受其安置和册封的高句丽遗民首领",
+      "inverse": "安置在金马渚并授予王号的新罗王",
+      "note": "新罗于670年和674年两次给安胜封号。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v229_silla6",
+        "v230_silla7"
+      ],
+      "from": "t_kimbeopmin",
+      "to": "t_anseung"
+    },
+    {
+      "role": "曾来书交涉的唐将",
+      "inverse": "在复书中叙述新罗立场的文武王",
+      "note": "《三国史记》保留双方书信。",
+      "period": "总章至仪凤初",
+      "sources": [
+        "v230_silla7"
+      ],
+      "from": "t_kimbeopmin",
+      "to": "t_xuerengui"
     }
   ],
   "dynasties": [
@@ -310973,7 +312372,7 @@
         {
           "id": "tang-world",
           "title": "开放帝国由许多城市、道路和不平等身份组成",
-          "text": "长安与洛阳是宫城、官署、坊里、市场、寺观、作坊和居民共同构成的城市，宵禁、坊门和市令等管理会随时期和地点变化。陆上绿洲、草原路线与广州、扬州等海路连接中亚、西亚、南亚、东南亚、朝鲜半岛和日本，使者、商人、僧侣、留学生、乐工和军人因不同目的往来。粟特人等来华群体可能经商、任官、从军或世代定居，不能永远视为同质“外国人”；婚姻、籍贯和法律身份也会随世代改变。三彩胡俑、骆驼和金银器多出自墓葬，是上层丧葬选择与艺术表达，不是街头人口统计；诗歌描绘的长安繁华也不能证明所有居民富裕。农业、驿传、船运和地方工匠支撑交流，战争、奴役、迁徙和宗教限制则构成同一网络的另一面。\n\n632年焉耆请求复开旧道，高昌出兵。此后唐与高昌又因使者通行、邻国和人口遣返发生争议。640年唐军受降后置西州、庭州，安西都护府初治交河。对照635年册封吐谷浑可汗，可以看出地理、驻兵成本和当地政权的去留各有条件。\n\n从638年松州交兵，到640年末禄东赞请婚，再到641年文成公主入吐蕃，可以顺着史料看见战争和使聘交错发生。同一时期，阿史那思摩部北迁并向唐求援，薛延陀与唐虽曾交战，也曾互遣使团商议婚事。\n\n645年唐军攻取辽东等城，却未克安市；668年平壤失守是高宗朝的另一轮战争。同在645年，玄奘自域外归来，先后在长安受迎、在洛阳面见太宗，再回长安组织译场。军队、使者、求法者往来各有目的与条件。\n\n七世纪中叶，海路既供使节往来，也承载士卒与粮食。唐和新罗先后在百济、高句丽共同作战，百济复国军则向倭国寻求支援。泗沘遗址上的百济石塔与660年唐军刻铭把寺院营造和战争叙事留在同一件遗存上。白江口之后还有村落重建、熊津会盟与安东设官，盟友之间随后也为城地发生战争。",
+          "text": "长安与洛阳是宫城、官署、坊里、市场、寺观、作坊和居民共同构成的城市，宵禁、坊门和市令等管理会随时期和地点变化。陆上绿洲、草原路线与广州、扬州等海路连接中亚、西亚、南亚、东南亚、朝鲜半岛和日本，使者、商人、僧侣、留学生、乐工和军人因不同目的往来。粟特人等来华群体可能经商、任官、从军或世代定居，不能永远视为同质“外国人”；婚姻、籍贯和法律身份也会随世代改变。三彩胡俑、骆驼和金银器多出自墓葬，是上层丧葬选择与艺术表达，不是街头人口统计；诗歌描绘的长安繁华也不能证明所有居民富裕。农业、驿传、船运和地方工匠支撑交流，战争、奴役、迁徙和宗教限制则构成同一网络的另一面。\n\n632年焉耆请求复开旧道，高昌出兵。此后唐与高昌又因使者通行、邻国和人口遣返发生争议。640年唐军受降后置西州、庭州，安西都护府初治交河。对照635年册封吐谷浑可汗，可以看出地理、驻兵成本和当地政权的去留各有条件。\n\n从638年松州交兵，到640年末禄东赞请婚，再到641年文成公主入吐蕃，可以顺着史料看见战争和使聘交错发生。同一时期，阿史那思摩部北迁并向唐求援，薛延陀与唐虽曾交战，也曾互遣使团商议婚事。\n\n645年唐军攻取辽东等城，却未克安市；668年平壤失守是高宗朝的另一轮战争。同在645年，玄奘自域外归来，先后在长安受迎、在洛阳面见太宗，再回长安组织译场。军队、使者、求法者往来各有目的与条件。\n\n七世纪中叶，海路既供使节往来，也承载士卒与粮食。唐和新罗先后在百济、高句丽共同作战，百济复国军则向倭国寻求支援。泗沘遗址上的百济石塔与660年唐军刻铭把寺院营造和战争叙事留在同一件遗存上。白江口之后还有村落重建、熊津会盟与安东设官，盟友之间随后也为城地发生战争。\n\n观察唐朝和邻国的关系，也可从战后人的去向来读。669年唐廷强迁高句丽民户，另有遗民随安胜投向新罗。两国围绕百济故地与高句丽遗民发生冲突，安东和熊津的治所又各自改变。西边吐谷浑部众在大非川战后迁往灵州。地图上的府州名称会保留，但人口与实际驻地往往已经变化。",
           "sources": [
             "v222_t194",
             "v223_t195",
@@ -310990,7 +312389,10 @@
             "v229_silla6",
             "v229_nihon",
             "v229_tower",
-            "v229_unesco"
+            "v229_unesco",
+            "v229_t201",
+            "v230_t202",
+            "v230_silla7"
           ]
         },
         {
@@ -311049,7 +312451,10 @@
         "v229_silla6",
         "v229_nihon",
         "v229_tower",
-        "v229_unesco"
+        "v229_unesco",
+        "v229_t201",
+        "v230_t202",
+        "v230_silla7"
       ]
     },
     {
@@ -317027,7 +318432,11 @@
         "t_kimbeopmin",
         "t_buyeopung",
         "t_heukchisangji",
-        "t_yeonnamsaeng"
+        "t_yeonnamsaeng",
+        "t_xuerengui",
+        "t_anseung",
+        "t_kiminmun",
+        "t_li_xian_zhanghuai"
       ],
       "events": [
         "v43t_yonghui_shuyi",
@@ -317089,7 +318498,26 @@
         "v229_mint",
         "v229_namsaeng",
         "v229_withdraw_coin",
-        "v229_andong"
+        "v229_andong",
+        "v230_resettle",
+        "v230_dufeichuan",
+        "v230_an_seung",
+        "v230_letter",
+        "v230_tuyuhun",
+        "v230_patronage",
+        "v230_king_order",
+        "v230_titles",
+        "v230_proposals",
+        "v230_chiljung",
+        "v230_hong_death",
+        "v230_xian_heir",
+        "v230_maeso",
+        "v230_finish_cave",
+        "v230_move_seats",
+        "v230_gibeolpo",
+        "v230_schools",
+        "v230_bodeok",
+        "v230_silkworm"
       ],
       "sources": [
         "v43t_jts4",
@@ -317117,7 +318545,13 @@
         "v229_heuk",
         "v229_silla6",
         "v229_nihon",
-        "v229_coin"
+        "v229_coin",
+        "v230_t202",
+        "v230_silla7",
+        "v230_silla44",
+        "v230_xue",
+        "v230_cave",
+        "v230_mural"
       ],
       "note": ""
     },

@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV230NewCrownPrinceLinksZhanghuaiBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("雍王李贤受立")
+        let result = app.buttons["search_event_v230_xian_heir"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["雍王李贤受立为皇太子"].firstMatch.waitForExistence(timeout: 5))
+        shot("v230-xian-heir", app)
+
+        let prince = app.buttons["explore_t_li_xian_zhanghuai"]
+        reach(prince, in: app)
+        prince.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["675年六月受立"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "两人都未正式即皇帝位"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v230-zhanghuai-biography", app)
+    }
+
+    @MainActor func testV230LongmenCompletionLinksInscriptionSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("大卢舍那像龛毕功")
+        let result = app.buttons["search_event_v230_finish_cave"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+
+        let object = app.buttons["eventObject_v230_obj_lushena"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["龙门石窟大卢舍那像龛"].firstMatch.waitForExistence(timeout: 5))
+        shot("v230-longmen", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let inscription = app.buttons["source_v230_cave"]
+        reach(inscription, in: app)
+        let unesco = app.buttons["source_v53ns_longmen"]
+        reach(unesco, in: app)
+        XCTAssertLessThan(unesco.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v230-longmen-sources", app)
+    }
+
     @MainActor func testV229WhiteRiverLinksBaekjeRestorationBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
