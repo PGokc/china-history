@@ -6607,6 +6607,65 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV236JinchengBetrothalLinksPrincessBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("许婚吐蕃赞普")
+        let result = app.buttons["search_event_v236_betrothal"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v236-jincheng-betrothal", app)
+
+        let princess = app.buttons["explore_t_jincheng_princess"]
+        reach(princess, in: app)
+        princess.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["中宗送到始平县"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李显亲自送金城公主至始平"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v236-jincheng-shipping", app)
+    }
+
+    @MainActor func testV236QianlingReburialLinksGateTowersAndMuseum() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("改葬乾陵")
+        let result = app.buttons["search_event_v236_reburial"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let towers = app.buttons["eventObject_v236_obj_gate_towers"]
+        reach(towers, in: app)
+        towers.tap()
+        XCTAssertTrue(app.staticTexts["懿德太子墓阙楼图（之二）"].firstMatch.waitForExistence(timeout: 5))
+        shot("v236-gate-towers", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        reach(app.buttons["source_v236_wall"], in: app)
+        let annals = app.buttons["source_v236_sons"]
+        reach(annals, in: app)
+        XCTAssertLessThan(annals.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v236-gate-towers-sources", app)
+    }
+
     @MainActor func testV235ShenlongLinksZhangJianzhiBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

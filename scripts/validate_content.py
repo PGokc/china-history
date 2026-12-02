@@ -1036,7 +1036,11 @@ if d['version'] >= 42:
   assert any(pid in c['people'] for c in d['reignContexts']),(pid,'missing imperial context')
  open_texts={'v60_jts51','v60_xts76','v60_jts106','v60_jts184','v60_jts130','v60_jts128','v60_jts147','v60_jts160','v60_jts166','v60_xts196','v60_jts191','v60_jts77','v60_jts165'}
  assert all('非官方' in sources[s]['note'] for s in open_texts)
- assert '未找到稳定的考古院原始网页' in next(o for o in objects if o['id']=='v60_obj_shangguan')['note']
+ shangguan_tomb=next(o for o in objects if o['id']=='v60_obj_shangguan')
+ if d['version']<210:
+  assert '未找到稳定的考古院原始网页' in shangguan_tomb['note']
+ else:
+  assert 'v236_epitaph' in shangguan_tomb['sources']
  assert any(o['id']=='v60_obj_bunian' and '学术分歧' in o['note'] for o in objects)
  assert not re.search(r'本轮|补充内容|数据缺口|高标准|验收线|开发进度|AI生成',json.dumps([people[p] for p in tang_v60]+events+objects+[articles[p] for p in tang_v60],ensure_ascii=False))
  print('V42 PASS: sixteen Tang figures, thirty balanced events, twelve evidence-bounded heritage topics and sourced five-part readings deepen court, social and material history')
@@ -1728,7 +1732,10 @@ if d['version']>=94:
 
 if d['version']>=95:
  profile=next(profile for profile in d['dynastyProfiles'] if profile['id']=='tang')
- assert [section['id'] for section in profile['sections']]==['tang-foundation','tang-government','tang-wuzhou','tang-world','tang-transformation']
+ expected_sections=['tang-foundation','tang-government','tang-wuzhou','tang-world','tang-transformation']
+ if d['version']>=210:
+  expected_sections.insert(3,'tang-zhongzong')
+ assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
  assert {'v43t_jts1','v43t_jts2','v43t_jts6','v43t_jts9','v43t_jts10','v43t_jts48','v43t_law_source','v43t_jts200b','v121_cssn_finance','v121_cssn_transition','v121_cssn_heshuo','v121_nmc_silkroad','v121_nopss_family'}<=set(profile['sources'])<=sources.keys()
@@ -5516,3 +5523,23 @@ if d['version']>=209:
   assert len(sections)>=6 and sum(len(re.findall(r'[\u4e00-\u9fff]',part['text'])) for part in sections)>=500
   assert all(part['sources'] and part['events'] for part in sections)
  print('V209 PASS: late Zhou events, the two stages of restoration, family and documentary objects are linked')
+
+if d['version']>=210:
+ zhong_events={row['id']:row for row in d['events']}
+ relevant={'duties':705,'flood':705,'extra':706,'wuburial':706,'reburial':706,'five':706,
+           'heir':706,'capital':706,'ming':706,'betrothal':707,'relief':707,'forts':708,
+           'academy':708,'appointments':708,'sog':708,'rites':709,'fiefs':709,'grain':709,'escort':709}
+ assert all(zhong_events['v236_'+key]['sortYear']==year for key,year in relevant.items())
+ assert {zhong_events['v236_'+key]['category'] for key in relevant}=={'政治','军事','文化','经济','社会'}
+ assert zhong_events['v43t_chongjun']['sortYear']==707 and '神龙三年七月' in zhong_events['v43t_chongjun']['year']
+ assert [zhong_events[eid]['sortYear'] for eid in ('v236_betrothal','v236_escort','v43t_jincheng')]==[707,709,710]
+ assert 'v236_obj_gate_towers' in zhong_events['v236_reburial']['objects']
+ family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {('t_li_chongrun','t_empresswei','mother'),('t_li_chongjun','t_zhongzong','father'),
+         ('t_jincheng_princess','t_li_shouli','father'),('t_li_shouli','t_li_xian_zhanghuai','father')}<=family
+ assert ('t_jincheng_princess','t_zhongzong','father') not in family
+ ctx=next(row for row in d['reignContexts'] if row['person']=='t_zhongzong')
+ figures={'t_li_chongrun','t_li_chongjun','t_jincheng_princess','t_li_shouli'}
+ assert figures<=set(ctx['people']) and all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert {'v236_'+key for key in relevant}<=set(ctx['events'])
+ print('V210 PASS: Zhongzong chronology, distinct appointments, grain, burial evidence and princess lineage verified')
