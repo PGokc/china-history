@@ -6607,6 +6607,69 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV242GrainWarehouseArtifactOpensEmperorOverview() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("河阴与三门")
+        let result = app.buttons["search_event_v242_warehouses"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v242-warehouses", app)
+
+        let artifact = app.buttons["eventObject_v242_obj_hanjia"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["含嘉仓铭砖拓片"].firstMatch.waitForExistence(timeout: 5))
+        shot("v242-hanjia", app)
+        let emperor = app.buttons["explore_t_xuanzong"]
+        reach(emperor, in: app)
+        XCTAssertFalse(emperor.staticTexts["家族"].exists)
+        shot("v242-artifact-person-links", app)
+        emperor.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "李隆基")
+        XCTAssertTrue(app.navigationBars["人物概览"].exists)
+        shot("v242-emperor-overview", app)
+    }
+
+    @MainActor func testV242ChilingBoundaryLeadsToJinchengReading() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李佺奉使")
+        let result = app.buttons["search_event_v242_boundary"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["开元二十二年（734）"].exists)
+        shot("v242-chiling-boundary", app)
+        let princess = app.buttons["explore_t_jincheng_princess"]
+        reach(princess, in: app)
+        princess.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["赤岭从互市地点成为议界地点"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "733年金城公主再请在此立碑"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v242-jincheng-chiling", app)
+    }
+
     @MainActor func testV241CalendarLinksDatedMilestonesAndPrimarySource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

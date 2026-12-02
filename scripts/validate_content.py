@@ -5628,3 +5628,12 @@ if d['version']>=215:
  assert all(len(articles[pid]['sections'])>=6 for pid in
             ('t_yuanqianyao','t_duxian','t_xiaosong','t_zhangshougui'))
  print('V215 PASS: three calendar milestones, court turnover and Guazhou resettlement linked to reading and sources')
+
+if d['version']>=216:
+ records={row['id']:row for row in d['events']}
+ assert [records['v242_'+key]['sortYear'] for key in ('envoy','market','border_request','boundary')]==[730,731,733,734]
+ assert [records['v242_'+key]['sortYear'] for key in ('selection','prefer','proposal','warehouses')]==[730,733,733,734]
+ assert all(records['v242_'+key]['objects']==['v242_obj_hanjia'] for key in ('proposal','warehouses'))
+ assert records['v242_rite']['objects']==['v242_obj_ritual']
+ assert all(len(articles[pid]['sections'])>=6 for pid in ('t_peiyaoqing','t_peiguangting','t_hanxiu'))
+ print('V216 PASS: Chiling diplomacy, civil-service selection and staged grain transfer linked to sources')

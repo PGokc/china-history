@@ -51,7 +51,7 @@ struct DetailScreen: View {
             Text(o.subtitle).font(.headline).foregroundStyle(Theme.muted)
             Text(o.body).lineSpacing(6)
             block(o.collectionCategory.detailNoteTitle, o.note)
-            linkedPeople(o.people)
+            linkedPeople(o.people, opensFamilyForEmperors: false)
             SourcesView(store: store, ids: o.sources)
         }
     }
@@ -67,14 +67,30 @@ struct DetailScreen: View {
         }
     }
     @ViewBuilder
-    func linkedPeople(_ ids: [String], roles: [String: String]? = nil) -> some View {
+    func linkedPeople(
+        _ ids: [String], roles: [String: String]? = nil, opensFamilyForEmperors: Bool = true
+    ) -> some View {
         if !ids.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 sectionTitle("从人物继续探索")
                 ForEach(ids, id: \.self) { id in
-                    NavigationLink(value: store.person(id).kind == "皇帝" ? DetailRoute.family(id) : DetailRoute.person(id)) {
-                        HStack { Text(store.person(id).name); Spacer(); Text(roles?[id] ?? (store.person(id).kind == "皇帝" ? "家族" : "人物")).font(.caption).foregroundStyle(Theme.muted) }.frame(minHeight: 52).contentShape(Rectangle())
-                    }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("explore_\(id)")
+                    let person = store.person(id)
+                    let opensFamily = opensFamilyForEmperors && person.kind == "皇帝"
+                    NavigationLink(value: opensFamily ? DetailRoute.family(id) : DetailRoute.person(id)) {
+                        HStack {
+                            Text(person.name)
+                            Spacer()
+                            if let role = roles?[id] {
+                                Text(role).font(.caption).foregroundStyle(Theme.muted)
+                            } else if opensFamily {
+                                Text("家族").font(.caption).foregroundStyle(Theme.muted)
+                            }
+                        }
+                        .frame(minHeight: 52)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(QuietRowStyle())
+                    .accessibilityIdentifier("explore_\(id)")
                 }
             }
         }
