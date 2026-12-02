@@ -6607,6 +6607,68 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV231RegencyDisputeLinksPeiYanBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("裴炎请太后归政")
+        let result = app.buttons["search_event_v231_pei_death"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["裴炎请太后归政，随后被处死"].firstMatch.waitForExistence(timeout: 5))
+        shot("v231-pei-case", app)
+
+        let minister = app.buttons["explore_t_peiyan"]
+        reach(minister, in: app)
+        minister.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["在扬州起兵后请求归政"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "建议太后还政"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v231-pei-biography", app)
+    }
+
+    @MainActor func testV231ImperialBurialLinksSteleAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("高宗入葬乾陵")
+        let result = app.buttons["search_event_v231_qianling"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let object = app.buttons["eventObject_v231_obj_shusheng_stele"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["乾陵述圣纪碑"].firstMatch.waitForExistence(timeout: 5))
+        shot("v231-qianling-stele", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let steleSource = app.buttons["source_v231_stele"]
+        reach(steleSource, in: app)
+        let annals = app.buttons["source_v43t_jts5"]
+        reach(annals, in: app)
+        XCTAssertLessThan(annals.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v231-qianling-sources", app)
+    }
+
     @MainActor func testV230NewCrownPrinceLinksZhanghuaiBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

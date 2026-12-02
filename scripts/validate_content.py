@@ -5411,3 +5411,24 @@ if d['version']>=204:
  assert {('t_li_xian_zhanghuai','t_gaozong','father'),('t_li_xian_zhanghuai','t_wuzetian','mother')}<=family
  assert not any(row[0]=='t_anseung' for row in family)
  print('V204 PASS: Korean and Tibetan aftermath, crown princes and Longmen stages link to dated sources')
+
+if d['version']>=205:
+ late_events={row['id']:row for row in d['events']}
+ expected={'history_note':676,'andong_xincheng':677,'drought':677,'qinghai':678,'chiling':678,
+           'luoyang_relief':679,'postfields':680,'xian_deposed':680,'zhe':680,'famine':682,
+           'will':683,'zhong_throne':684,'rui_throne':684,'xian_death':684,'qianling':684,
+           'shendu':684,'pei_death':684,'yangzhou_end':684}
+ assert all(late_events['v231_'+key]['sortYear']==year for key,year in expected.items())
+ assert len({late_events['v231_'+key]['category'] for key in expected})==5
+ assert late_events['v43t_zhongzong_deposed']['sortYear']==late_events['v43t_jingye']['sortYear']==684
+ assert '二月' in late_events['v231_rui_throne']['year'] and '三月' in late_events['v231_xian_death']['year']
+ assert late_events['v231_history_note']['objects']==['v231_obj_houhanshu']
+ assert 'v231_obj_shusheng_stele' in late_events['v231_qianling']['objects']
+ assert 't_gojang' in late_events['v43t_goguryeo_fall']['people']
+ late_contexts={row['person']:row for row in d['reignContexts']}
+ assert 'v231_zhong_throne' in late_contexts['t_zhongzong']['events']
+ assert {'v231_rui_throne','v231_shendu','v231_pei_death'}<=set(late_contexts['t_ruizong']['events'])
+ figures={'t_gojang','t_loushide','t_peiyan','t_xujingye'}
+ assert not figures&emperors and all(len(articles[pid]['sections'])>=6 for pid in figures)
+ assert all(any(s['events'] and s['sources'] for s in articles[pid]['sections']) for pid in figures)
+ print('V205 PASS: late Gaozong relief and the 684 succession, regency and memorials are dated separately')

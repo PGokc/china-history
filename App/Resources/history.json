@@ -1,5 +1,5 @@
 {
-  "version": 204,
+  "version": 205,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3434,7 +3434,9 @@
         "v229_silla6",
         "v229_east",
         "v230_t202",
-        "v224_tibet"
+        "v224_tibet",
+        "v231_t203",
+        "v231_stele"
       ],
       "dynasty": "tang"
     },
@@ -3450,7 +3452,10 @@
       "note": "两度即位，中间经历长期放逐；神龙复唐后，宫廷联盟、任官和继承矛盾再次激化。",
       "parent": "t_gaozong",
       "sources": [
-        "v43t_jts7"
+        "v43t_jts7",
+        "v43t_jts6",
+        "v43t_jts5",
+        "v231_t203"
       ],
       "dynasty": "tang"
     },
@@ -3467,7 +3472,10 @@
       "parent": "t_gaozong",
       "sources": [
         "v43t_jts6",
-        "v43t_jts7"
+        "v43t_jts7",
+        "v43t_jts8",
+        "v231_t203",
+        "v231_pei"
       ],
       "dynasty": "tang"
     },
@@ -3493,7 +3501,8 @@
         "v228_sons",
         "v230_t202",
         "v230_cave",
-        "v53ns_longmen"
+        "v53ns_longmen",
+        "v231_t203"
       ],
       "dynasty": "tang"
     },
@@ -25106,7 +25115,9 @@
         "v229_heuk",
         "v229_east",
         "v229_t201",
-        "v229_silla6"
+        "v229_silla6",
+        "v230_t202",
+        "v231_lou"
       ]
     },
     {
@@ -25210,7 +25221,84 @@
         "v230_t202",
         "v43t_jts5",
         "v230_mural",
-        "v230_mural_study"
+        "v230_mural_study",
+        "v231_t203"
+      ]
+    },
+    {
+      "id": "t_peiyan",
+      "name": "裴炎",
+      "call": "唐高宗遗诏所托的宰相",
+      "summary": "受命辅佐继任太子，参与废中宗、立睿宗。后请太后归政，因案被杀。",
+      "note": "他参与684年二月废立，后来提出归政，两事发生在不同处境。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗至武后临朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v231_pei",
+        "v231_t203",
+        "v43t_jts7",
+        "v228_sons",
+        "v230_t202"
+      ]
+    },
+    {
+      "id": "t_xujingye",
+      "name": "徐敬业",
+      "call": "亦称李敬业，李勣之孙",
+      "summary": "袭英国公爵，后被贬。684年在扬州举兵，以恢复被废的李显为号召，兵败身死。",
+      "note": "李姓来自祖辈受赐。唐史有李敬业、徐敬业两种写法。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗至武后临朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v225_ji",
+        "v43t_jts6",
+        "v231_t203",
+        "v43t_jts7",
+        "v231_pei"
+      ]
+    },
+    {
+      "id": "t_loushide",
+      "name": "娄师德",
+      "call": "曾出使吐蕃，兼管河源营田",
+      "summary": "高宗后期参与对吐蕃交涉与河源军务，后来在武周任宰相。",
+      "note": "造作营田、任边地军职和入相是先后不同的任事阶段。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗至武后临朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v231_lou",
+        "v230_t202",
+        "v229_heuk"
+      ]
+    },
+    {
+      "id": "t_gojang",
+      "name": "高藏",
+      "call": "又称宝藏王，高句丽末王",
+      "summary": "平壤陷落后被俘赴唐。677年唐给他辽东州都督、朝鲜王等职号，遣归安辑旧部。",
+      "note": "后两项是唐朝授官与封号。平壤的旧王廷已在668年覆亡。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐高宗至武后临朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v229_east",
+        "v230_t202",
+        "v43t_jts5"
       ]
     }
   ],
@@ -36620,6 +36708,36 @@
       "title": "宁夏文物考古研究所｜章怀太子墓壁画《客使图》补考",
       "url": "https://www.nxkg.org.cn/silukaogu/786.html",
       "note": "赵超讨论墓葬年代、墓志与客使题材的几种解释。"
+    },
+    {
+      "id": "v231_t203",
+      "title": "《资治通鉴》卷二百三·唐纪十九",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷203",
+      "note": "记关中饥荒、遗诏与废立、裴炎下狱、神都改名和扬州战事。"
+    },
+    {
+      "id": "v231_pei",
+      "title": "《旧唐书》卷八十七·裴炎传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷87",
+      "note": "记裴炎参与废立、与临朝太后的争议、案件及身后追复。"
+    },
+    {
+      "id": "v231_lou",
+      "title": "《旧唐书》卷九十三·娄师德传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷93",
+      "note": "记娄师德出使吐蕃和主管营田，后在武周任宰相。"
+    },
+    {
+      "id": "v231_book",
+      "title": "《后汉书》纪传、志及传世注释",
+      "url": "https://zh.wikisource.org/wiki/後漢書",
+      "note": "传世通行本可分读范晔纪传、司马彪诸志及不同年代的注释。"
+    },
+    {
+      "id": "v231_stele",
+      "title": "乾陵管理处｜述圣纪碑",
+      "url": "https://shanxiqianling.com/culture/show-453-234.html",
+      "note": "实物编目说明碑在司马道西侧、由七节组成，武则天撰文，李显书丹。"
     }
   ],
   "relations": [
@@ -42484,7 +42602,8 @@
         "t_kimbeopmin",
         "t_yeonnamsaeng",
         "t_kiminmun",
-        "t_xuerengui"
+        "t_xuerengui",
+        "t_gojang"
       ],
       "sources": [
         "v43t_jts5",
@@ -42501,44 +42620,64 @@
         "t_kimbeopmin": "新罗出兵协同",
         "t_yeonnamsaeng": "归附唐军并助其进兵",
         "t_kiminmun": "率新罗军与李勣所部会合",
-        "t_xuerengui": "参与高宗朝辽东战事"
+        "t_xuerengui": "参与高宗朝辽东战事",
+        "t_gojang": "平壤陷落后被俘"
       },
       "sortYear": 668,
       "objects": []
     },
     {
       "id": "v43t_zhongzong_deposed",
-      "year": "684年",
-      "title": "中宗被废，睿宗即位",
-      "body": "高宗死后中宗继位，因任官与太后发生冲突，很快被废；武太后立李旦为帝并继续临朝。",
-      "impact": "皇帝名位与实际裁决权分离，684—690年仍沿用唐号。",
+      "year": "嗣圣元年二月（684）",
+      "title": "李显被废为庐陵王",
+      "body": "《通鉴》记李显与裴炎争议韦玄贞任官。武太后在乾元殿召集百官，宣布废李显为庐陵王，裴炎等参与执行。",
+      "impact": "史书里的争执言辞是后世叙事的一部分。废黜有明确日期，李旦于次日即位。",
       "kind": "历史事件",
       "category": "政治",
       "people": [
         "t_zhongzong",
-        "t_ruizong",
-        "t_wuzetian"
+        "t_wuzetian",
+        "t_peiyan"
       ],
       "sources": [
+        "v231_t203",
+        "v43t_jts7",
         "v43t_jts6",
-        "v43t_jts7"
-      ]
+        "v231_pei"
+      ],
+      "sortYear": 684,
+      "peopleRoles": {
+        "t_zhongzong": "由皇帝降为庐陵王",
+        "t_wuzetian": "发布废黜令",
+        "t_peiyan": "参与商议和执行废黜"
+      },
+      "objects": []
     },
     {
       "id": "v43t_jingye",
-      "year": "684年",
-      "title": "徐敬业扬州起兵",
-      "body": "徐敬业以反对武太后为号召在扬州起兵，朝廷派李孝逸等镇压。",
-      "impact": "反对武后临朝的武装挑战失败，随后政治控制进一步收紧。",
+      "year": "光宅元年九月（684）",
+      "title": "徐敬业在扬州起兵",
+      "body": "徐敬业与唐之奇、魏思温等在扬州起兵，以匡复庐陵王为号召，骆宾王为记室并作檄文。朝廷命李孝逸领兵前往。",
+      "impact": "檄文是写给政治对手和州县的公开文书，指控须与别种材料对读。以恢复李显为号召，也不能证明得到李显授权。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
+        "t_xujingye",
         "t_ruizong",
         "t_wuzetian"
       ],
       "sources": [
-        "v43t_jts6"
-      ]
+        "v231_t203",
+        "v43t_jts6",
+        "v225_ji"
+      ],
+      "sortYear": 684,
+      "peopleRoles": {
+        "t_xujingye": "发兵并号召恢复庐陵王",
+        "t_ruizong": "在位时发生扬州兵变",
+        "t_wuzetian": "临朝时命将平乱"
+      },
+      "objects": []
     },
     {
       "id": "v43t_tonggui",
@@ -112793,19 +112932,22 @@
         "t_gaozong",
         "t_lishiji",
         "t_yeonnamsaeng",
-        "t_xuerengui"
+        "t_xuerengui",
+        "t_gojang"
       ],
       "peopleRoles": {
         "t_gaozong": "战后置都护府并命官",
         "t_lishiji": "前期攻取平壤的主将",
         "t_yeonnamsaeng": "战后获授右卫大将军",
-        "t_xuerengui": "战后检校安东都护"
+        "t_xuerengui": "战后检校安东都护",
+        "t_gojang": "战后随唐军赴唐，受授官职"
       },
       "sources": [
         "v43t_jts5",
         "v229_east",
         "v229_t201",
-        "v230_xue"
+        "v230_xue",
+        "v230_t202"
       ],
       "objects": [
         "v229_obj_namsaeng_rubbing"
@@ -113261,6 +113403,467 @@
       },
       "sources": [
         "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_history_note",
+      "title": "李贤等所注《后汉书》进呈",
+      "year": "仪凤元年十二月（676）",
+      "sortYear": 676,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太子李贤组织张大安、刘讷言等注释范晔《后汉书》，完成后上呈朝廷，奉诏收贮。",
+      "impact": "李贤组织的是唐代纪传注，范晔正文出自刘宋。传世通行本另合入司马彪的志和梁刘昭的注，阅读时可以先辨卷目及注者。",
+      "people": [
+        "t_gaozong",
+        "t_li_xian_zhanghuai"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "接收注书并命官府收贮",
+        "t_li_xian_zhanghuai": "组织东宫人员注书"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v223_huiyao",
+        "v228_sons",
+        "v231_book"
+      ],
+      "objects": [
+        "v231_obj_houhanshu"
+      ]
+    },
+    {
+      "id": "v231_andong_xincheng",
+      "title": "安东移至新城，高藏获任辽东州都督",
+      "year": "仪凤二年二月（677）",
+      "sortYear": 677,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "唐又将安东都护府移到新城，封高藏为朝鲜王，令其率部分此前迁居诸州的高句丽人赴辽东。扶余隆同期受命安辑百济余众。",
+      "impact": "这是继676年从平壤移治辽东故城之后的又一次调整。高藏所获职号出自唐廷，《旧唐书》本纪记其封号为朝鲜郡王。",
+      "people": [
+        "t_gaozong",
+        "t_gojang"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下令移治并授官",
+        "t_gojang": "由入唐的旧王受任辽东州都督"
+      },
+      "sources": [
+        "v230_t202",
+        "v43t_jts5",
+        "v229_east"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_drought",
+      "title": "河南、河北旱，赈济改由州县办理",
+      "year": "仪凤二年（677）",
+      "sortYear": 677,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "朝廷原拟遣崔谧等巡问赈济。刘思立上疏称正值收麦、养蚕忙季，百姓迎候使者和办理名簿容易耽误生计，建议先由州县发放。",
+      "impact": "《通鉴》记巡问使者最终未出行。材料交代的是救济如何组织，各州县实际给粮多寡仍需地方记录。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时听取刘思立意见"
+      },
+      "sources": [
+        "v230_t202",
+        "v43t_jts5"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_qinghai",
+      "title": "青海之战唐军失利，刘审礼被俘",
+      "year": "仪凤三年秋（678）",
+      "sortYear": 678,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "李敬玄领唐军与吐蕃论钦陵所部交战，前军将领刘审礼被俘。黑齿常之参与掩护余军脱困，随后获任河源军副使。",
+      "impact": "这是继670年大非川之战之后的另一次失利。前军被俘、余部退回与战后改变任命分属不同节点。",
+      "people": [
+        "t_gaozong",
+        "t_heukchisangji",
+        "t_loushide"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时命军西征并奖擢常之",
+        "t_heukchisangji": "参与救出余军，获任河源军副使",
+        "t_loushide": "战后奉命收集散兵"
+      },
+      "sources": [
+        "v230_t202",
+        "v43t_jts5",
+        "v229_heuk",
+        "v231_lou"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_chiling",
+      "title": "娄师德奉命赴赤岭与吐蕃交涉",
+      "year": "仪凤三年战后（678）",
+      "sortYear": 678,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "唐军在青海失利后，娄师德先领命收集散兵，又奉命出使。吐蕃将领论赞婆在赤岭迎接，双方进行交涉。",
+      "impact": "《通鉴》记此后数年该方未犯边，军务和交涉在战后同时进行。唐史没有保留完整谈判文书。",
+      "people": [
+        "t_gaozong",
+        "t_loushide"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "遣娄师德出使",
+        "t_loushide": "赴赤岭与论赞婆交涉"
+      },
+      "sources": [
+        "v230_t202",
+        "v231_lou"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_luoyang_relief",
+      "title": "东都发生饥荒，官府出糙米救饥",
+      "year": "仪凤四年二月（679）",
+      "sortYear": 679,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "洛阳出现粮食短缺。《旧唐书》本纪记官府向饥民发放糙米。",
+      "impact": "这里只能核查救济的地点、所用粮食品种和大致日期。682年关中饥荒发生在另一地，也另有皇帝东行的记载。",
+      "people": [
+        "t_gaozong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "在位时官府出粮救饥"
+      },
+      "sources": [
+        "v43t_jts5"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_postfields",
+      "title": "黑齿常之在河源增设烽戍、经营屯田",
+      "year": "调露二年七月（680）",
+      "sortYear": 680,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "黑齿常之在河源军任事时，考虑长距离运粮不易，增设戍守据点、开辟屯田，由当地出粮支撑部分驻军需要。",
+      "impact": "《旧唐书》本传与《通鉴》所记年收数量不同。可以确认营田与防务配套，不能把其中一个粮数视为精确统计。",
+      "people": [
+        "t_gaozong",
+        "t_heukchisangji"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "任命河源军经略大使",
+        "t_heukchisangji": "经营烽戍与屯田"
+      },
+      "sources": [
+        "v230_t202",
+        "v229_heuk"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_xian_deposed",
+      "title": "太子李贤被废为庶人",
+      "year": "调露二年八月（680）",
+      "sortYear": 680,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "朝廷命薛元超、裴炎、高智周等查问东宫。史书记东宫马坊搜出黑甲，相关口供又牵连明崇俨案。高宗下诏废李贤为庶人。",
+      "impact": "搜检、史书所载口供与朝廷正式处分可以分别查阅。现存材料不足以证明每条指控，关于李贤生母的宫中流言也缺乏证据。",
+      "people": [
+        "t_gaozong",
+        "t_li_xian_zhanghuai",
+        "t_wuzetian",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "下诏废储",
+        "t_li_xian_zhanghuai": "由太子废为庶人",
+        "t_wuzetian": "在史书所记废储争议中主张处分",
+        "t_peiyan": "奉命参与查问"
+      },
+      "sources": [
+        "v228_sons",
+        "v43t_jts5",
+        "v230_t202",
+        "v231_pei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_zhe",
+      "title": "英王李哲受立为皇太子",
+      "year": "永隆元年八月（680）",
+      "sortYear": 680,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李贤被废次日，唐廷册立英王李哲为皇太子，改元永隆。李哲原名李显，于此前封英王时改名。",
+      "impact": "李显与李哲是同一人，李贤是他的兄长。这一年李哲进入东宫，正式即位发生在高宗去世之后。",
+      "people": [
+        "t_gaozong",
+        "t_zhongzong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "另立英王为太子",
+        "t_zhongzong": "以李哲之名入主东宫"
+      },
+      "sources": [
+        "v43t_jts7",
+        "v228_sons",
+        "v43t_jts5",
+        "v230_t202"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_famine",
+      "title": "关中饥荒，高宗东行，太子留京监国",
+      "year": "永淳元年四月（682）",
+      "sortYear": 682,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "关中粮食紧缺，米价上涨。高宗赴东都，留太子李哲守长安，刘仁轨、裴炎和薛元超辅佐。《通鉴》记部分随行人员途中饿死。",
+      "impact": "出行、两京政务分工与粮价有同一时期的记载。《通鉴》所记每斗三百钱指当时所述情势，不能推为全唐或全国平均米价。",
+      "people": [
+        "t_gaozong",
+        "t_zhongzong",
+        "t_liurengui",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "因饥荒赴东都",
+        "t_zhongzong": "留京监国",
+        "t_liurengui": "受命辅佐监国",
+        "t_peiyan": "受命辅佐监国"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v231_t203",
+        "v43t_jts7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_will",
+      "title": "李治卒于东都，遗诏命太子继位",
+      "year": "弘道元年十二月（683）",
+      "sortYear": 683,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗在东都贞观殿去世。裴炎受遗命辅政。遗诏要求太子在柩前即位，军国大事有不能决定的，兼取天后指示。",
+      "impact": "遗诏所写的权限与此后太后实际裁决政务须分别观察。《通鉴》按日分记高宗去世和太子即位。",
+      "people": [
+        "t_gaozong",
+        "t_zhongzong",
+        "t_wuzetian",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "病逝前留诏",
+        "t_zhongzong": "遗诏指定继位者",
+        "t_wuzetian": "遗诏所及的军国大事参决者",
+        "t_peiyan": "受遗命辅政"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v43t_jts7",
+        "v231_t203",
+        "v231_pei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_zhong_throne",
+      "title": "李显正式即位，尊武氏为皇太后",
+      "year": "弘道元年十二月（684）",
+      "sortYear": 684,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高宗去世后，太子按遗诏继位。《通鉴》系即位于十二月甲子，武氏由天后尊为皇太后，政事实际多由太后裁决。",
+      "impact": "旧纪年的十二月跨到公历684年初。中宗首次登基、二月被废、705年复位属于三个节点。",
+      "people": [
+        "t_zhongzong",
+        "t_wuzetian",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_zhongzong": "首次即位",
+        "t_wuzetian": "受尊皇太后并裁决政事",
+        "t_peiyan": "受命辅政"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts7",
+        "v43t_jts6",
+        "v231_pei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_rui_throne",
+      "title": "李旦即位，武太后继续临朝",
+      "year": "文明元年二月（684）",
+      "sortYear": 684,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "废庐陵王次日，武太后立豫王李旦为帝。睿宗当时居别殿，政务主要由太后决断。",
+      "impact": "此时仍用唐国号。李旦的皇帝名位与武太后的实际裁决权并存，690年才改国号为周。",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "受立为帝",
+        "t_wuzetian": "拥立李旦并继续临朝",
+        "t_peiyan": "参与废立"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts7",
+        "v43t_jts6",
+        "v231_pei"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_xian_death",
+      "title": "废太子李贤在巴州被迫自尽",
+      "year": "文明元年三月（684）",
+      "sortYear": 684,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "武太后遣丘神勣赴李贤迁居的巴州，名义是检校其宅。丘神勣到后逼李贤自尽。太后举哀，贬丘神勣，将李贤追封为雍王。",
+      "impact": "《通鉴》认为派遣时另有授意，《旧唐书》记差遣、强迫自尽及其后处分。公开命令与私下动机的证据各有分量。",
+      "people": [
+        "t_li_xian_zhanghuai",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_li_xian_zhanghuai": "在巴州被迫自尽",
+        "t_wuzetian": "遣丘神勣赴巴州，后来举哀"
+      },
+      "sources": [
+        "v231_t203",
+        "v228_sons"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_qianling",
+      "title": "唐高宗入葬乾陵",
+      "year": "文明元年八月（684）",
+      "sortYear": 684,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "唐廷将高宗葬于梁山乾陵，定庙号为高宗。陵园地表同一轴线上后来形成石刻、门阙和纪功碑等设施。",
+      "impact": "684年是高宗入葬的时间。武则天在706年与其合葬。述圣纪碑记录的是皇室怎样纪念高宗，难以据碑独立检验所述政绩。",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian",
+        "t_zhongzong"
+      ],
+      "peopleRoles": {
+        "t_gaozong": "葬在乾陵，庙号高宗",
+        "t_wuzetian": "太后临朝期间主持陵事",
+        "t_zhongzong": "管理处记其为述圣纪碑书丹者"
+      },
+      "sources": [
+        "v43t_jts5",
+        "v231_t203",
+        "v43t_qianling_site",
+        "v231_stele"
+      ],
+      "objects": [
+        "v231_obj_shusheng_stele",
+        "v61_obj_qianling_landscape"
+      ]
+    },
+    {
+      "id": "v231_shendu",
+      "title": "东都改称神都，朝廷调整官署名称",
+      "year": "光宅元年九月（684）",
+      "sortYear": 684,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太后执政期间改东都为神都，改门下省为鸾台、中书省为凤阁，尚书省等多处改名，又设置右肃政台。",
+      "impact": "城名、官名和机构安排由此改变。官名不能直接用来判断国号：此时仍属唐朝。",
+      "people": [
+        "t_wuzetian",
+        "t_ruizong",
+        "t_peiyan"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "临朝时推行改名",
+        "t_ruizong": "在位时东都改称神都",
+        "t_peiyan": "中书令随改制称内史"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6",
+        "v43t_jts7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_pei_death",
+      "title": "裴炎请太后归政，随后被处死",
+      "year": "光宅元年十月（684）",
+      "sortYear": 684,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "扬州起兵后，裴炎建议太后把政务归还皇帝。崔察等以此上奏指称裴炎另有图谋，朝廷命人审讯，后将裴炎处死。",
+      "impact": "刘景先、胡元范等曾为裴炎申辩。案中指控、廷臣意见和执行死刑分别有记录。材料不足以坐实裴炎参与扬州起兵。",
+      "people": [
+        "t_wuzetian",
+        "t_peiyan",
+        "t_ruizong"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "临朝时命人审讯并处分",
+        "t_peiyan": "提出归政，后下狱被杀",
+        "t_ruizong": "裴炎请将政务还给在位皇帝"
+      },
+      "sources": [
+        "v231_pei",
+        "v231_t203",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v231_yangzhou_end",
+      "title": "扬州起兵失败，徐敬业被杀",
+      "year": "光宅元年十一月（684）",
+      "sortYear": 684,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "李孝逸所部击败徐敬业军，后者向江都等地败退。徐敬业及其弟敬猷等在逃途中被部下杀死，扬、润等州重新由朝廷控制。",
+      "impact": "从九月起兵到十一月败亡，地方州县的响应并不一致。《通鉴》既记楚州一部分官员响应，也记盱眙县和润州的抵抗。",
+      "people": [
+        "t_xujingye",
+        "t_wuzetian",
+        "t_ruizong"
+      ],
+      "peopleRoles": {
+        "t_xujingye": "战败后被部下杀死",
+        "t_wuzetian": "临朝期间平定此役",
+        "t_ruizong": "在位期间发生此役"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6",
+        "v225_ji"
       ],
       "objects": []
     }
@@ -120310,6 +120913,48 @@
         "v230_mural",
         "v230_mural_study",
         "v228_sons"
+      ]
+    },
+    {
+      "id": "v231_obj_houhanshu",
+      "title": "章怀太子等注《后汉书》",
+      "subtitle": "刘宋纪传与唐代集注如何同读",
+      "symbol": "book.closed",
+      "people": [
+        "t_li_xian_zhanghuai"
+      ],
+      "dynasties": [
+        "tang",
+        "han"
+      ],
+      "body": "先辨正文和注\n\n范晔在刘宋写成后汉纪传。唐高宗时，章怀太子李贤组织张大安、刘讷言等为这些纪传作注，书成之后进呈。读纪传时，正文的时代与夹注的时代相隔两百多年。\n\n志还有另外的作者和注家\n\n传世通行本的礼仪、祭祀、郡国、百官等志，出自西晋司马彪《续汉书》，并附南朝梁刘昭之注。沿目录分辨纪传和志，就能判断读到的是唐注还是较早的志注。\n\n从一条注释追查史料\n\n注释常解释用字、地名或引旧书。遇到同一事件有两种说法时，可以先确认哪段是范晔的正文，再查注家引用了什么书。东宫集合了多位官员和学者，是这层注释得以成书的条件。",
+      "note": "这是传世文献条目。现存不同刊本和数字转录需要按各自版本查阅。",
+      "sources": [
+        "v228_sons",
+        "v43t_jts5",
+        "v223_huiyao",
+        "v231_book"
+      ]
+    },
+    {
+      "id": "v231_obj_shusheng_stele",
+      "title": "乾陵述圣纪碑",
+      "subtitle": "武则天撰文、李显书丹的高宗纪功碑",
+      "symbol": "text.document",
+      "people": [
+        "t_gaozong",
+        "t_wuzetian",
+        "t_zhongzong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从司马道辨位置\n\n述圣纪碑立在乾陵内城朱雀门外、司马道西侧，与另一侧的无字碑相对。碑体、碑顶和碑座组合为七节，俗称七节碑。可以从轴线和石构结构观察它在陵园中的位置。\n\n碑文的作者和书写者\n\n乾陵管理处记武则天撰碑文、李显书丹，碑上文字追叙李治作为皇帝的功业。书丹是为镌刻而书写的环节，撰文、书写和石刻由不同工作构成。\n\n纪功文与丧葬记录\n\n正史本纪可核对李治何时去世、何时入葬。碑文编排的功业则是皇室有意留下的身后形象。读者还可以把它与相对的无字碑比较，各碑的形制、文字与后代题刻须按实物辨认。",
+      "note": "高宗入葬所据纪年与碑文撰写、书丹及镌刻的时间可分别考察。",
+      "sources": [
+        "v231_stele",
+        "v43t_qianling_site",
+        "v43t_jts5"
       ]
     }
   ],
@@ -144050,7 +144695,9 @@
         "v229_silla6",
         "v229_east",
         "v230_t202",
-        "v224_tibet"
+        "v224_tibet",
+        "v231_t203",
+        "v231_stele"
       ],
       "sections": [
         {
@@ -144465,6 +145112,47 @@
             "v224_tibet",
             "v229_silla6"
           ]
+        },
+        {
+          "id": "t_gaozong_v231_1",
+          "title": "关中粮荒与两京政务",
+          "text": "高宗晚年，洛阳和关中都曾饥荒。679年东都官府出糙米救饥。682年则是关中米价上升，高宗赴东都，留太子监国。随后高宗在洛阳病逝，遗命中的军国大事与太后权限成为新朝政务的依据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong",
+            "t_wuzetian",
+            "t_peiyan"
+          ],
+          "events": [
+            "v231_luoyang_relief",
+            "v231_famine",
+            "v231_will"
+          ],
+          "sources": [
+            "v43t_jts5",
+            "v231_t203",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_gaozong_v231_2",
+          "title": "遗诏、入葬与纪功碑",
+          "text": "高宗去世前留诏太子继位，次年入葬梁山乾陵。乾陵的述圣纪碑以武则天撰文、李显书丹而为人所知。一个是政务交接文件，一个是陵园中的身后纪念。对读两件材料，可看出政权如何交接以及皇室如何追述先帝。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_zhongzong"
+          ],
+          "events": [
+            "v231_will",
+            "v231_zhong_throne",
+            "v231_qianling"
+          ],
+          "sources": [
+            "v43t_jts5",
+            "v231_t203",
+            "v231_stele"
+          ]
         }
       ]
     },
@@ -144483,7 +145171,8 @@
         "v228_sons",
         "v230_t202",
         "v230_cave",
-        "v53ns_longmen"
+        "v53ns_longmen",
+        "v231_t203"
       ],
       "sections": [
         {
@@ -144662,6 +145351,28 @@
             "v230_cave",
             "v53ns_longmen"
           ]
+        },
+        {
+          "id": "t_wuzetian_v231_1",
+          "title": "皇太后临朝时仍是唐朝",
+          "text": "高宗遗诏允许军国大事难决时听取天后意见。李显继位后尊她为皇太后，684年她又废李显、立李旦并继续掌政。同年东都改神都，官名也有较大变化。国号改周和武氏正式即皇帝位则在690年。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong",
+            "t_ruizong",
+            "t_peiyan"
+          ],
+          "events": [
+            "v231_will",
+            "v43t_zhongzong_deposed",
+            "v231_rui_throne",
+            "v231_shendu"
+          ],
+          "sources": [
+            "v231_t203",
+            "v43t_jts6",
+            "v43t_jts7"
+          ]
         }
       ]
     },
@@ -144671,7 +145382,9 @@
       "dek": "两度即位，中间经历长期放逐；神龙复唐后，宫廷联盟、任官和继承矛盾再次激化。",
       "sources": [
         "v43t_jts6",
-        "v43t_jts7"
+        "v43t_jts7",
+        "v43t_jts5",
+        "v231_t203"
       ],
       "sections": [
         {
@@ -144767,6 +145480,28 @@
             "v43t_shenlong",
             "v43t_jincheng"
           ]
+        },
+        {
+          "id": "t_zhongzong_v231_1",
+          "title": "李哲就是第一次即位的李显",
+          "text": "李显封英王时改名李哲。680年以此名受立，682年关中饥荒时留长安监国。高宗在去世前令他即位。《通鉴》把即位记在旧历弘道元年十二月甲子，公历已到684年初。698年他被召回、再立太子时恢复李显之名。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_peiyan"
+          ],
+          "events": [
+            "v231_zhe",
+            "v231_famine",
+            "v231_zhong_throne",
+            "v43t_zhongzong_deposed"
+          ],
+          "sources": [
+            "v43t_jts7",
+            "v43t_jts5",
+            "v231_t203"
+          ]
         }
       ]
     },
@@ -144777,7 +145512,9 @@
       "sources": [
         "v43t_jts6",
         "v43t_jts7",
-        "v43t_jts8"
+        "v43t_jts8",
+        "v231_t203",
+        "v231_pei"
       ],
       "sections": [
         {
@@ -144878,6 +145615,29 @@
           "events": [
             "v43t_tanglong_coup",
             "v43t_ruizong_abdication"
+          ]
+        },
+        {
+          "id": "t_ruizong_v231_1",
+          "title": "登基与亲政有各自证据",
+          "text": "李旦在李显被废次日受立，即位后居别殿。政务由武太后裁决，唐的国号在这一阶段延续。裴炎在扬州兵变发生后提出应还政皇帝，反映当时人已经把在位与亲理政务区分开看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong",
+            "t_wuzetian",
+            "t_peiyan"
+          ],
+          "events": [
+            "v43t_zhongzong_deposed",
+            "v231_rui_throne",
+            "v231_shendu",
+            "v231_pei_death"
+          ],
+          "sources": [
+            "v43t_jts7",
+            "v43t_jts6",
+            "v231_t203",
+            "v231_pei"
           ]
         }
       ]
@@ -278522,13 +279282,34 @@
             "v229_heuk",
             "v229_t201"
           ]
+        },
+        {
+          "id": "t_heukchisangji_v231_1",
+          "title": "从百济到青海与河源",
+          "text": "黑齿常之在百济降唐后改变任职地区。678年青海战后获河源军副使之职，后来加领边区经略。为了减轻远程运输压力，他设边地戍守据点并经营屯田。不同的古籍载粮产数不同，可以分读其治理思路与史官所述规模。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_loushide"
+          ],
+          "events": [
+            "v231_qinghai",
+            "v231_postfields"
+          ],
+          "sources": [
+            "v229_heuk",
+            "v230_t202",
+            "v231_lou"
+          ]
         }
       ],
       "sources": [
         "v229_heuk",
         "v229_east",
         "v229_t201",
-        "v229_silla6"
+        "v229_silla6",
+        "v230_t202",
+        "v231_lou"
       ]
     },
     {
@@ -279140,6 +279921,28 @@
             "v230_mural_study",
             "v228_sons"
           ]
+        },
+        {
+          "id": "t_li_xian_zhanghuai_v231_1",
+          "title": "东宫注书与废储案各有记录",
+          "text": "本纪记李贤在仪凤元年十二月进呈集注《后汉书》。四年后朝廷命薛元超、裴炎等查问东宫，李贤被正式废为庶人。高宗死后，他在巴州被迫自尽。不同阶段留下进书、处分和追封记载，可以据日期先形成生平主线。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_wuzetian",
+            "t_peiyan"
+          ],
+          "events": [
+            "v231_history_note",
+            "v231_xian_deposed",
+            "v231_xian_death"
+          ],
+          "sources": [
+            "v228_sons",
+            "v43t_jts5",
+            "v230_t202",
+            "v231_t203"
+          ]
         }
       ],
       "sources": [
@@ -279147,7 +279950,493 @@
         "v230_t202",
         "v43t_jts5",
         "v230_mural",
-        "v230_mural_study"
+        "v230_mural_study",
+        "v231_t203"
+      ]
+    },
+    {
+      "person": "t_peiyan",
+      "title": "裴炎",
+      "dek": "受命辅佐继任太子，参与废中宗、立睿宗；后请太后归政，因案被杀。",
+      "sections": [
+        {
+          "id": "t_peiyan_v231_1",
+          "title": "由弘文馆进入官场",
+          "text": "裴炎是绛州闻喜人。《旧唐书》记他由弘文馆生经明经科入仕，曾任地方司仓参军，后在兵部、中书等官署任事。传记把熟读《左传》《汉书》作为早年特征，官署差遣则提供了他从经学出身走入朝廷政务的线索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_famine",
+            "v231_will"
+          ],
+          "sources": [
+            "v231_pei"
+          ]
+        },
+        {
+          "id": "t_peiyan_v231_2",
+          "title": "参与审问李贤",
+          "text": "680年东宫案中，裴炎同薛元超、高智周等奉命审问。太子马坊搜出甲胄，另一条供词涉及明崇俨被杀，随后李贤遭废。裴炎所任是参加审问，废立由高宗下诏。史书保存的查案经过无法代替未见传存的完整卷宗。",
+          "kind": "史实与解读",
+          "people": [
+            "t_li_xian_zhanghuai",
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_xian_deposed",
+            "v231_zhe"
+          ],
+          "sources": [
+            "v231_pei",
+            "v228_sons",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_peiyan_v231_3",
+          "title": "从辅佐监国到受遗命",
+          "text": "关中饥荒时高宗赴东都，令裴炎等辅太子在京监国。高宗死前又命裴炎辅政。遗诏明列军国大事有不能决定的要取太后指示。读辅政安排，要分别看太子、宰相和太后在诏书中各处什么位置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_zhongzong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v231_famine",
+            "v231_will",
+            "v231_zhong_throne"
+          ],
+          "sources": [
+            "v231_pei",
+            "v231_t203",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_peiyan_v231_4",
+          "title": "曾主张废李显",
+          "text": "中宗即位后，裴炎反对任韦玄贞为侍中，并把争议报给武太后。太后宣布废李显时，裴炎参与执行，李旦次日即位。任官之争可以从史书记载核对，但宫中对话未必能逐字恢复。这次任官争议是废立的直接契机。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong",
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v43t_zhongzong_deposed",
+            "v231_rui_throne"
+          ],
+          "sources": [
+            "v231_pei",
+            "v231_t203",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_peiyan_v231_5",
+          "title": "在扬州起兵后请求归政",
+          "text": "徐敬业举兵时，裴炎认为在位皇帝不能亲政，给反对者留下话柄，建议太后还政。崔察反将此视为裴炎另有图谋的迹象。把两种意见并列，可以看到争论的焦点是太后继续裁决政务的安排。在此之前，裴炎也曾反对给武氏祖先追封。那一次争论涉及宗庙与封爵。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xujingye",
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v43t_jingye",
+            "v231_pei_death"
+          ],
+          "sources": [
+            "v231_pei",
+            "v231_t203"
+          ]
+        },
+        {
+          "id": "t_peiyan_v231_6",
+          "title": "下狱者与为他说话的人",
+          "text": "裴炎被处死前，刘景先、胡元范等曾为他申辩，后来也遭处分。裴炎早年参与废立，临终因归政议论被治罪，构成两段需要分别理解的过程。其传还收录后来恢复名誉的诏书，反映不同政局作出的评价。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v231_rui_throne",
+            "v231_pei_death"
+          ],
+          "sources": [
+            "v231_pei",
+            "v231_t203"
+          ]
+        }
+      ],
+      "sources": [
+        "v231_pei",
+        "v228_sons",
+        "v230_t202",
+        "v231_t203",
+        "v43t_jts7"
+      ]
+    },
+    {
+      "person": "t_xujingye",
+      "title": "徐敬业",
+      "dek": "袭英国公爵，后被贬。684年在扬州举兵，以恢复被废的李显为号召，兵败身死。",
+      "sections": [
+        {
+          "id": "t_xujingye_v231_1",
+          "title": "何以有徐、李两种称呼",
+          "text": "徐敬业是李勣之孙。祖上本姓徐，归唐后获赐李姓，孙辈也随用李姓。因此唐系叙事中的李敬业通常指的就是徐敬业。两种姓名同时保留，读者可沿祖孙关系理解姓氏变化及英国公爵位的传承。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishiji"
+          ],
+          "events": [
+            "v43t_jingye"
+          ],
+          "sources": [
+            "v225_ji",
+            "v231_t203"
+          ]
+        },
+        {
+          "id": "t_xujingye_v231_2",
+          "title": "由袭爵到贬官",
+          "text": "《旧唐书》把徐敬业放在李勣家传中，记他承袭爵位。扬州起兵以前他已遭贬。唐之奇、魏思温、杜求仁等也各有任职和被贬经历。史书以失职怨望解释其结集，这属于修史者对动机的归纳。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishiji",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v43t_jingye"
+          ],
+          "sources": [
+            "v225_ji",
+            "v43t_jts6",
+            "v231_t203"
+          ]
+        },
+        {
+          "id": "t_xujingye_v231_3",
+          "title": "为何以庐陵王为号召",
+          "text": "起兵者冒用已经结束的嗣圣年号，并以匡复庐陵王为说。这里的庐陵王是684年二月被废的李显。《通鉴》又记起兵者一度声称废太子李贤仍活着。李显与李贤身份不同，史书所载宣传并不能证明两人参加了这支军队。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhongzong",
+            "t_li_xian_zhanghuai"
+          ],
+          "events": [
+            "v43t_zhongzong_deposed",
+            "v231_xian_death",
+            "v43t_jingye"
+          ],
+          "sources": [
+            "v231_t203",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_xujingye_v231_4",
+          "title": "骆宾王的檄文怎样读",
+          "text": "骆宾王为起兵一方写檄，围绕皇帝名位、皇家继承和武太后的施政提出指控。檄文是争取官员与州县呼应的文书。阅读它，可以辨认作者选择哪些政治话题。要查被指控的事情是否发生，还须与本纪、诏令等材料对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v43t_jingye"
+          ],
+          "sources": [
+            "v231_t203",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_xujingye_v231_5",
+          "title": "州县的选择并不相同",
+          "text": "《通鉴》记楚州有官员响应，也记盱眙有人据县拒绝。润州被攻时，徐敬业的叔父李思文在那里任刺史，向朝廷报告了变故并率部抵抗。地方官员的选择有别，连同一家族内部也各有应对。江都、润州和楚州在记载中是不同地点，不能把几个州县都当成扬州军的一体。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lishiji"
+          ],
+          "events": [
+            "v43t_jingye",
+            "v231_yangzhou_end"
+          ],
+          "sources": [
+            "v231_t203",
+            "v225_ji"
+          ]
+        },
+        {
+          "id": "t_xujingye_v231_6",
+          "title": "三个月留下了什么记录",
+          "text": "九月起兵，十月攻取润州，十一月徐敬业败退后被部下杀死。裴炎在同一时期请太后归政，也被以谋反案处死。两事在时间上交叉，能查到裴炎曾就兵变作答，仍没有足够证据确认他参与了徐敬业一方的行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peiyan",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v43t_jingye",
+            "v231_pei_death",
+            "v231_yangzhou_end"
+          ],
+          "sources": [
+            "v231_t203",
+            "v231_pei",
+            "v43t_jts6"
+          ]
+        }
+      ],
+      "sources": [
+        "v225_ji",
+        "v231_t203",
+        "v43t_jts6",
+        "v43t_jts7",
+        "v231_pei"
+      ]
+    },
+    {
+      "person": "t_loushide",
+      "title": "娄师德",
+      "dek": "高宗后期参与对吐蕃交涉与河源军务，后来在武周任宰相。",
+      "sections": [
+        {
+          "id": "t_loushide_v231_1",
+          "title": "从进士到边地使者",
+          "text": "娄师德字宗仁，郑州原武人，本传记他进士出身。高宗后期，他由御史等职参与边事，经历从监察到出使、营田等差遣。按任职阅读他，比把几个常见的宽厚故事当成全部生平，能看清他长期负责的事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_qinghai",
+            "v231_chiling"
+          ],
+          "sources": [
+            "v231_lou",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_loushide_v231_2",
+          "title": "青海兵败后收集散兵",
+          "text": "678年李敬玄所领唐军在青海失利，前军将领刘审礼被俘。朝廷命娄师德参预收集散亡的士卒。战后收整军伍与改变将领分工，说明这场战事结束后仍需恢复边地驻守，不能只看胜负的结论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_heukchisangji"
+          ],
+          "events": [
+            "v231_qinghai"
+          ],
+          "sources": [
+            "v231_lou",
+            "v230_t202",
+            "v229_heuk"
+          ]
+        },
+        {
+          "id": "t_loushide_v231_3",
+          "title": "在赤岭和谁交涉",
+          "text": "他奉命入吐蕃交涉，吐蕃将领论赞婆在赤岭迎接。《通鉴》接着记此后一段时期局势趋缓。史书保存了使者、地点和结果概述。会谈的每一条要求没有完整留下，不宜把这段材料解释成一份现存的正式条约。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_chiling"
+          ],
+          "sources": [
+            "v230_t202",
+            "v231_lou"
+          ]
+        },
+        {
+          "id": "t_loushide_v231_4",
+          "title": "营田与边地粮食共同安排",
+          "text": "娄师德任河源军司马，并兼知营田。营田是安排劳力和土地生产粮食，用于边军供给。同一地区黑齿常之也经营屯田、修设烽戍。旧史所记任职可查，具体粮产和各次屯垦数字仍要看记载属于哪位官员及哪个阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_heukchisangji"
+          ],
+          "events": [
+            "v231_chiling",
+            "v231_postfields"
+          ],
+          "sources": [
+            "v231_lou",
+            "v230_t202",
+            "v229_heuk"
+          ]
+        },
+        {
+          "id": "t_loushide_v231_5",
+          "title": "从军务转入宰相议政",
+          "text": "武周时期娄师德被任为宰相，但并未由此与边事无关。本传还记他受命处理陇右诸军的军务和转运。宰相名位、边区巡察和营田事务要依当时差遣判断，本传把他后来的行军与营田职责也列在相任之后，可用官名和差遣辨认其职务的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_heukchisangji"
+          ],
+          "events": [
+            "v231_chiling",
+            "v231_postfields"
+          ],
+          "sources": [
+            "v231_lou"
+          ]
+        },
+        {
+          "id": "t_loushide_v231_6",
+          "title": "传记中的性情与任事",
+          "text": "史书常借他同人私下交谈的故事写宽容谨慎。可直接按年代追查的材料，则是青海败后收整部伍、在赤岭出使和主管营田等任事。读人物长篇时，可以先把这些有时地的线索串起来，再看后世何以用轶事概括其为人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong",
+            "t_heukchisangji"
+          ],
+          "events": [
+            "v231_qinghai",
+            "v231_chiling",
+            "v231_postfields"
+          ],
+          "sources": [
+            "v231_lou",
+            "v230_t202"
+          ]
+        }
+      ],
+      "sources": [
+        "v231_lou",
+        "v230_t202",
+        "v229_heuk"
+      ]
+    },
+    {
+      "person": "t_gojang",
+      "title": "高藏",
+      "dek": "平壤陷落后被俘赴唐。677年唐给他辽东州都督、朝鲜王等职号，遣归安辑旧部。",
+      "sections": [
+        {
+          "id": "t_gojang_v231_1",
+          "title": "高藏何以又称宝藏王",
+          "text": "唐史多写高藏，朝鲜半岛史书也使用宝藏王之称。渊盖苏文掌军政以后，高藏为王，王的名位与军政权柄的分布应分别看。渊氏兄弟后来争夺权力时，高藏仍是当时的王，并未因内部权力分裂自动退位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yeongaesomun",
+            "t_yeonnamsaeng"
+          ],
+          "events": [
+            "v229_namsaeng",
+            "v43t_goguryeo_fall"
+          ],
+          "sources": [
+            "v229_east",
+            "v230_t202"
+          ]
+        },
+        {
+          "id": "t_gojang_v231_2",
+          "title": "战败赴唐以后",
+          "text": "668年唐军与新罗军攻取平壤，高藏被俘赴唐。唐廷在平壤设安东都护府，后来另有迁户和移治的措施。高藏个人的处置和原有部众的去向各有记录，失去王廷后，各地居民也并非在同一时间被统一安置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v43t_goguryeo_fall",
+            "v229_andong",
+            "v230_resettle"
+          ],
+          "sources": [
+            "v229_east",
+            "v230_t202",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_gojang_v231_3",
+          "title": "赴辽东所任的是新职",
+          "text": "677年唐廷任高藏为辽东州都督，给朝鲜王等封号，并遣其赴辽东安辑旧人。《旧唐书》高宗本纪写作朝鲜郡王。这些是唐廷颁授的职号。高句丽的王廷早在668年于平壤覆亡。唐廷这次命高藏率部分旧人赴辽东，也未让他回到平壤。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_andong_xincheng"
+          ],
+          "sources": [
+            "v229_east",
+            "v230_t202",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_gojang_v231_4",
+          "title": "当年安东再度迁治",
+          "text": "在同一轮安排中，安东都护府又由辽东故城迁往新城。前一年熊津都督府等官署也曾迁移。原百济王族扶余隆同时受命安辑百济余众，但并未因此稳居原都城。两位旧王族的处境有相似处，个人下落各不相同。《通鉴》说朝廷曾令扶余隆寓居高句丽原有地界。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_move_seats",
+            "v231_andong_xincheng"
+          ],
+          "sources": [
+            "v230_t202",
+            "v229_east",
+            "v43t_jts5"
+          ]
+        },
+        {
+          "id": "t_gojang_v231_5",
+          "title": "被召还与安置细节",
+          "text": "唐系史籍记高藏在辽东谋与靺鞨联络，事情被发现后召还，继而流邛州。史书的案由来自唐廷一方。较可核实的是官职中止、本人被外迁，还有部分跟随人口被再次分配到其他州。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaozong"
+          ],
+          "events": [
+            "v231_andong_xincheng",
+            "v230_resettle"
+          ],
+          "sources": [
+            "v230_t202",
+            "v229_east"
+          ]
+        },
+        {
+          "id": "t_gojang_v231_6",
+          "title": "高句丽旧人并非都随高藏",
+          "text": "平壤失守后，有人跟随高藏赴辽东，有人随安胜投向新罗，还有人被唐廷迁往江淮和其他内地州。官书用旧户、余众等称谓来归类，名单和亲属关系多不具备。将高藏与安胜两条传记并读，可从不同去向理解亡国后的地区变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_anseung",
+            "t_gaozong"
+          ],
+          "events": [
+            "v230_resettle",
+            "v230_an_seung",
+            "v231_andong_xincheng"
+          ],
+          "sources": [
+            "v229_east",
+            "v230_t202"
+          ]
+        }
+      ],
+      "sources": [
+        "v229_east",
+        "v230_t202",
+        "v43t_jts5"
       ]
     }
   ],
@@ -311640,6 +312929,133 @@
       ],
       "from": "t_kimbeopmin",
       "to": "t_xuerengui"
+    },
+    {
+      "role": "辅佐东宫并受遗命的宰相",
+      "inverse": "托付辅政遗命的皇帝",
+      "note": "裴炎曾参与审问李贤，后来辅佐新太子。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v230_t202",
+        "v231_t203",
+        "v231_pei"
+      ],
+      "from": "t_gaozong",
+      "to": "t_peiyan"
+    },
+    {
+      "role": "奉命赴赤岭的使者",
+      "inverse": "在位时遣其出使吐蕃的皇帝",
+      "note": "青海兵败后收整散兵，并与论赞婆交涉。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v231_lou",
+        "v230_t202"
+      ],
+      "from": "t_gaozong",
+      "to": "t_loushide"
+    },
+    {
+      "role": "由平壤旧王变为唐授辽东都督的人物",
+      "inverse": "颁授辽东州都督等职的唐帝",
+      "note": "高藏赴唐后获授官职，677年被遣赴辽东。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v230_t202",
+        "v43t_jts5",
+        "v229_east"
+      ],
+      "from": "t_gaozong",
+      "to": "t_gojang"
+    },
+    {
+      "role": "奉命查问的原太子",
+      "inverse": "参与查问东宫的官员",
+      "note": "680年与薛元超等同按李贤案。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v231_pei",
+        "v228_sons",
+        "v230_t202"
+      ],
+      "from": "t_peiyan",
+      "to": "t_li_xian_zhanghuai"
+    },
+    {
+      "role": "先奉遗命辅政、后来参与废立的宰相",
+      "inverse": "受托辅佐而后参与废黜的皇帝",
+      "note": "任官争议后，裴炎参与684年废中宗。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v43t_jts7",
+        "v231_t203",
+        "v231_pei"
+      ],
+      "from": "t_zhongzong",
+      "to": "t_peiyan"
+    },
+    {
+      "role": "参与拥立并建议归政的宰相",
+      "inverse": "受拥立且被建议亲政的皇帝",
+      "note": "裴炎后来请武太后归政李旦。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v43t_jts7",
+        "v231_t203",
+        "v231_pei"
+      ],
+      "from": "t_ruizong",
+      "to": "t_peiyan"
+    },
+    {
+      "role": "袭爵英国公的孙辈",
+      "inverse": "获赐李姓并获封英国公的祖父",
+      "note": "唐史兼用徐敬业、李敬业。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v225_ji",
+        "v43t_jts6",
+        "v231_t203"
+      ],
+      "from": "t_lishiji",
+      "to": "t_xujingye"
+    },
+    {
+      "role": "以恢复庐陵王为由起兵者",
+      "inverse": "被其用于号召的庐陵王",
+      "note": "史书未证实李显同意或参与起兵。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v231_t203",
+        "v43t_jts7"
+      ],
+      "from": "t_zhongzong",
+      "to": "t_xujingye"
+    },
+    {
+      "role": "在其第一次在位时举兵的地方反对者",
+      "inverse": "扬州起兵时在位的唐皇帝",
+      "note": "徐敬业起兵时李旦在位，武太后临朝。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v231_t203",
+        "v43t_jts6"
+      ],
+      "from": "t_ruizong",
+      "to": "t_xujingye"
+    },
+    {
+      "role": "参与恢复河源军供给的同僚",
+      "inverse": "经营河源屯田和烽戍的将领",
+      "note": "两人先后受命处理河源军、营田与粮运。",
+      "period": "仪凤至光宅",
+      "sources": [
+        "v229_heuk",
+        "v231_lou",
+        "v230_t202"
+      ],
+      "from": "t_heukchisangji",
+      "to": "t_loushide"
     }
   ],
   "dynasties": [
@@ -312367,7 +313783,12 @@
         {
           "id": "tang-wuzhou",
           "title": "武周是国家重组，不只是女皇传奇",
-          "text": "武则天从高宗后期参与决策，684年以后以皇太后身份临朝，690年改国号周，705年退位后唐号恢复。这段历史涉及李唐宗室、武氏亲属、关陇旧族、山东士人、科举官员、告密系统和军队的重新组合，不宜只写成后宫上位或个人残酷。她使用洛阳为神都，借礼制、佛教经典和祥瑞塑造合法性，也扩大制科、殿试等取士实践；这些措施增加部分政治机会，并不等于门第影响消失或所有女性地位普遍提高。酷吏案件、宗室清洗和边疆战争造成真实伤害，正史又由复唐后的官僚传统编纂，评价常夹杂性别规范与王朝正统。应用将武则天列入帝序，同时连接狄仁杰、太平公主、武氏家族、金简和乾陵，才能把制度、宗教表达与后世记忆分开。"
+          "text": "武则天从高宗后期参与决策，684年以后以皇太后身份临朝，690年改国号周，705年退位后唐号恢复。这段历史涉及李唐宗室、武氏亲属、关陇旧族、山东士人、科举官员、告密系统和军队的重新组合，不宜只写成后宫上位或个人残酷。她使用洛阳为神都，借礼制、佛教经典和祥瑞塑造合法性，也扩大制科、殿试等取士实践；这些措施增加部分政治机会，并不等于门第影响消失或所有女性地位普遍提高。酷吏案件、宗室清洗和边疆战争造成真实伤害，正史又由复唐后的官僚传统编纂，评价常夹杂性别规范与王朝正统。应用将武则天列入帝序，同时连接狄仁杰、太平公主、武氏家族、金简和乾陵，才能把制度、宗教表达与后世记忆分开。\n\n进入武周以前，需先辨高宗遗诏、两次继位与皇太后裁决政务的先后。李显于684年初第一次即位，二月被废，李旦次日受立。武太后临朝时，东都改称神都，裴炎因建议归政而被处死，徐敬业在扬州发兵。此时仍用唐国号，690年才建立武周。",
+          "sources": [
+            "v231_t203",
+            "v43t_jts7",
+            "v231_pei"
+          ]
         },
         {
           "id": "tang-world",
@@ -312454,7 +313875,10 @@
         "v229_unesco",
         "v229_t201",
         "v230_t202",
-        "v230_silla7"
+        "v230_silla7",
+        "v231_t203",
+        "v43t_jts7",
+        "v231_pei"
       ]
     },
     {
@@ -318436,7 +319860,10 @@
         "t_xuerengui",
         "t_anseung",
         "t_kiminmun",
-        "t_li_xian_zhanghuai"
+        "t_li_xian_zhanghuai",
+        "t_peiyan",
+        "t_loushide",
+        "t_gojang"
       ],
       "events": [
         "v43t_yonghui_shuyi",
@@ -318517,7 +319944,18 @@
         "v230_gibeolpo",
         "v230_schools",
         "v230_bodeok",
-        "v230_silkworm"
+        "v230_silkworm",
+        "v231_history_note",
+        "v231_andong_xincheng",
+        "v231_drought",
+        "v231_qinghai",
+        "v231_chiling",
+        "v231_luoyang_relief",
+        "v231_postfields",
+        "v231_xian_deposed",
+        "v231_zhe",
+        "v231_famine",
+        "v231_will"
       ],
       "sources": [
         "v43t_jts4",
@@ -318551,7 +319989,10 @@
         "v230_silla44",
         "v230_xue",
         "v230_cave",
-        "v230_mural"
+        "v230_mural",
+        "v231_t203",
+        "v231_pei",
+        "v231_lou"
       ],
       "note": ""
     },
@@ -318573,7 +320014,9 @@
         "t_wuzetian",
         "t_empresswei",
         "t_taiping",
-        "t_shangguan_waner"
+        "t_shangguan_waner",
+        "t_peiyan",
+        "t_xujingye"
       ],
       "events": [
         "v43t_zhongzong_deposed",
@@ -318583,7 +320026,8 @@
         "v91t_exam_expansion",
         "v91t_zhou_capital_fiscal",
         "v91t_zhou_social_control",
-        "v43t_jingye"
+        "v43t_jingye",
+        "v231_zhong_throne"
       ],
       "sources": [
         "v43t_jts7",
@@ -318591,7 +320035,9 @@
         "v60_xts76",
         "v43t_jts6",
         "v43t_jts48",
-        "v43t_jts50"
+        "v43t_jts50",
+        "v231_t203",
+        "v231_pei"
       ],
       "note": "分列684年与705—710年两段在位，武周阶段不计入中宗在位。"
     },
@@ -318613,7 +320059,9 @@
         "t_wuzetian",
         "t_xuanzong",
         "t_yaochong",
-        "t_taiping"
+        "t_taiping",
+        "t_peiyan",
+        "t_xujingye"
       ],
       "events": [
         "v43t_zhongzong_deposed",
@@ -318624,14 +320072,22 @@
         "v43t_ruizong_abdication",
         "v91t_exam_expansion",
         "v91t_zhou_capital_fiscal",
-        "v91t_zhou_social_control"
+        "v91t_zhou_social_control",
+        "v231_rui_throne",
+        "v231_xian_death",
+        "v231_qianling",
+        "v231_shendu",
+        "v231_pei_death",
+        "v231_yangzhou_end"
       ],
       "sources": [
         "v43t_jts6",
         "v43t_jts7",
         "v43t_xts083",
         "v43t_jts48",
-        "v43t_jts50"
+        "v43t_jts50",
+        "v231_t203",
+        "v231_pei"
       ],
       "note": "684—690年武太后掌握实权；710—712年为第二次在位，712年传位后太上皇参与政务另见生平。"
     },
