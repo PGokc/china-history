@@ -6607,6 +6607,58 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV249SearchKeepsCrossYearLunarOrder() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("756")
+        let expected = ["v247_retreat", "v247_fall", "v248_jiashan"].map { "search_event_" + $0 }
+        XCTAssertTrue(app.buttons[expected[0]].waitForExistence(timeout: 10))
+        let actual = app.buttons.allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(actual.filter { expected.contains($0) }, expected)
+        shot("v249-lunar-order", app)
+    }
+
+    @MainActor func testV249ChangAnEventConnectsSpringPoemAndAuthor() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("陷落的长安")
+        let event = app.buttons["search_event_v249_spring"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["至德二载三月（757）"].exists)
+        shot("v249-changan", app)
+
+        let poem = app.buttons["eventObject_v43t_chunwang"]
+        reach(poem, in: app)
+        poem.tap()
+        let verse = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "烽火连三月，家书抵万金")).firstMatch
+        XCTAssertTrue(verse.waitForExistence(timeout: 5))
+        shot("v249-spring-poem", app)
+        let author = app.buttons["explore_t_dufu"]
+        reach(author, in: app)
+        author.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "杜甫")
+        openArticle(in: app)
+        shot("v249-dufu", app)
+    }
+
     @MainActor func testV248ShuRouteLinksPaintingWithDatingEvidence() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

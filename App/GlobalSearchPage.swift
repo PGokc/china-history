@@ -68,8 +68,7 @@ struct GlobalSearchPage: View {
             if $0.title.localizedStandardContains(term) != $1.title.localizedStandardContains(term) {
                 return $0.title.localizedStandardContains(term)
             }
-            return EventChronology.precedes($0.year, placement: $0.sortYear, id: $0.id,
-                                             $1.year, placement: $1.sortYear, id: $1.id)
+            return EventChronology.precedes($0, $1)
         }
     }
     private var events: [HistoryEvent] { Array(allEvents.prefix(20)) }

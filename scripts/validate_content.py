@@ -5721,3 +5721,17 @@ if d['version']>=222:
  assert 'v248_shu' in painting['sources'] and 'CC BY 4.0' in painting['note']
  Image.open(image_path(painting['image'])).verify()
  print('V222 PASS: two routes, distinct accession and transfer, and related source image and biographies verified')
+
+if d['version']>=223:
+ records={row['id']:row for row in d['events']}
+ for row in records.values():
+  if 'lunarYear' in row:
+   assert row['sortYear']==row['lunarYear']+1 and '十二月' in row['year']
+ assert records['v247_retreat']['lunarYear']==755 and records['v249_fleet']['lunarYear']==756
+ assert records['v249_chentaoxie']['sortYear']==756 and records['v249_dismissal']['sortYear']==757
+ assert 't_dufu' in records['v249_dismissal']['people']
+ assert records['v249_spring']['objects']==['v43t_chunwang']
+ assert '烽火连三月，家书抵万金' in next(row['body'] for row in d['objects'] if row['id']=='v43t_chunwang')
+ assert ('t_li_lin_yongwang','t_xuanzong','father') in {(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert all(len(articles[pid]['sections'])>=5 for pid in ('t_fangguan','t_li_lin_yongwang','t_dufu'))
+ print('V223 PASS: lunar-year boundary, two failed advances, prince lineage and Spring View reading path verified')

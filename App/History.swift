@@ -76,6 +76,8 @@ struct HistoryEvent: Codable, Identifiable {
     let id, year, title, body, impact, kind: String
     /// Editorial placement for period labels; never displayed as an exact date.
     let sortYear: Int?
+    /// Era-calendar year when it differs from the placement year.
+    let lunarYear: Int?
     let category: String?
     let people, sources: [String]
     let peopleRoles: [String: String]?
@@ -271,8 +273,7 @@ struct Content: Codable {
     func associates(_ id: String) -> [Association] { (content.associations ?? []).filter { $0.from == id || $0.to == id } }
     func events(_ id: String) -> [HistoryEvent] {
         content.events.filter { $0.people.contains(id) }.sorted {
-            EventChronology.precedes($0.year, placement: $0.sortYear, id: $0.id,
-                                     $1.year, placement: $1.sortYear, id: $1.id)
+            EventChronology.precedes($0, $1)
         }
     }
     func reignContext(_ id: String) -> ReignContext? { content.reignContexts?.first { $0.person == id } }
@@ -280,8 +281,7 @@ struct Content: Codable {
         guard let context = reignContext(id) else { return events(id) }
         let ids = Set(context.events)
         return content.events.filter { ids.contains($0.id) }.sorted {
-            EventChronology.precedes($0.year, placement: $0.sortYear, id: $0.id,
-                                     $1.year, placement: $1.sortYear, id: $1.id)
+            EventChronology.precedes($0, $1)
         }
     }
     func eventCategory(_ event: HistoryEvent) -> MajorEventCategory {
@@ -298,8 +298,7 @@ struct Content: Codable {
             let left = featured[lhs.id] ?? 100
             let right = featured[rhs.id] ?? 100
             if left != right { return left < right }
-            return EventChronology.precedes(lhs.year, placement: lhs.sortYear, id: lhs.id,
-                                            rhs.year, placement: rhs.sortYear, id: rhs.id)
+            return EventChronology.precedes(lhs, rhs)
         }
     }
     func relatedPeriodEvents(_ id: String, in category: MajorEventCategory, limit: Int = 3) -> [HistoryEvent] {
@@ -324,8 +323,7 @@ struct Content: Codable {
             .sorted {
                 let left = distance($0), right = distance($1)
                 if left != right { return left < right }
-                return EventChronology.precedes($0.year, placement: $0.sortYear, id: $0.id,
-                                                $1.year, placement: $1.sortYear, id: $1.id)
+                return EventChronology.precedes($0, $1)
             }
             .prefix(limit))
     }

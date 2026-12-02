@@ -5,7 +5,7 @@ import Foundation
 enum EventChronology {
     private static let recordedMonth: NSRegularExpression = {
         let month = #"(?:正|冬|腊|臘|十[一二]?|[一二三四五六七八九]|[0-9]{1,2})"#
-        let year = #"^(?:([0-9]{3,4})年|[^0-9年月—–至－-]+年)"#
+        let year = #"^(?:([0-9]{3,4})年|[^0-9年月载載—–－-]+[年载載])"#
         return try! NSRegularExpression(
             pattern: year + #"[春夏秋冬]?\s*([闰閏]?)(\#(month))(?:月(?:([0-9]{1,2})日)?|[—–至－-][闰閏]?\#(month)月)"#
         )
@@ -23,35 +23,38 @@ enum EventChronology {
         return Int(digits)
     }
 
-    static func precedes(_ lhs: String, placement left: Int?, id leftID: String,
-                         _ rhs: String, placement right: Int?, id rightID: String) -> Bool {
-        let a = year(lhs, placement: left) ?? Int.max
-        let b = year(rhs, placement: right) ?? Int.max
+    static func precedes(_ lhs: HistoryEvent, _ rhs: HistoryEvent) -> Bool {
+        let a = year(lhs.year, placement: lhs.sortYear) ?? Int.max
+        let b = year(rhs.year, placement: rhs.sortYear) ?? Int.max
         guard a == b else { return a < b }
         if a != Int.max {
-            let leftDate = dateOrder(lhs, in: a) ?? Int.max
-            let rightDate = dateOrder(rhs, in: b) ?? Int.max
+            let leftDate = dateOrder(lhs.year, in: a, lunarYear: lhs.lunarYear) ?? Int.max
+            let rightDate = dateOrder(rhs.year, in: b, lunarYear: rhs.lunarYear) ?? Int.max
             if leftDate != rightDate { return leftDate < rightDate }
         }
-        return leftID < rightID
+        return lhs.id < rhs.id
     }
 
     /// Use the start month of a dated range and honor days when explicitly recorded.
     /// Intercalary months follow regular months, and imprecise entries follow dated ones.
-    private static func dateOrder(_ label: String, in year: Int) -> Int? {
+    private static func dateOrder(_ label: String, in year: Int, lunarYear: Int?) -> Int? {
         let input = label as NSString
         guard let match = recordedMonth.firstMatch(in: label, range: NSRange(location: 0, length: input.length)) else {
             return nil
         }
         let yearRange = match.range(at: 1)
+        let cycle: Int
         if yearRange.location != NSNotFound {
             guard Int(input.substring(with: yearRange)) == year else { return nil }
+            cycle = 0
         } else {
             guard label.contains("（\(year)）") || label.contains("（\(year)年系年）") else { return nil }
+            // A late lunar month sometimes falls in January of the next civil year.
+            cycle = (lunarYear ?? year) - year
         }
         let month = input.substring(with: match.range(at: 3))
         guard let number = Int(month) ?? monthNumbers[month], (1...12).contains(number) else { return nil }
-        let monthOrder = number * 2 + (match.range(at: 2).length > 0 ? 1 : 0)
+        let monthOrder = (cycle * 12 + number) * 2 + (match.range(at: 2).length > 0 ? 1 : 0)
         let dayRange = match.range(at: 4)
         let day = dayRange.location == NSNotFound ? nil : Int(input.substring(with: dayRange))
         let dayOrder = day.flatMap { (1...31).contains($0) ? $0 : nil } ?? 32
