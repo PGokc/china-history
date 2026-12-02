@@ -6607,6 +6607,68 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV232BozhouLinksTangPrinceWithSameName() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李冲在博州起兵")
+        let result = app.buttons["search_event_v232_bozhou"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["琅邪王李冲在博州起兵"].firstMatch.waitForExistence(timeout: 5))
+        shot("v232-bozhou", app)
+
+        let prince = app.buttons["explore_t_lichong_langye"]
+        reach(prince, in: app)
+        prince.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["两位李冲应按朝代辨认"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "唐代李冲是琅邪王"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v232-langye-biography", app)
+    }
+
+    @MainActor func testV232MingtangCompletionLinksArchaeologySources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("洛阳明堂建成")
+        let result = app.buttons["search_event_v232_mingtang"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let object = app.buttons["eventObject_v232_obj_mingtang"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["洛阳宫城明堂遗址"].firstMatch.waitForExistence(timeout: 5))
+        shot("v232-mingtang", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let archaeology = app.buttons["source_v232_hall"]
+        reach(archaeology, in: app)
+        let annals = app.buttons["source_v43t_jts6"]
+        reach(annals, in: app)
+        XCTAssertLessThan(annals.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v232-mingtang-sources", app)
+    }
+
     @MainActor func testV231RegencyDisputeLinksPeiYanBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

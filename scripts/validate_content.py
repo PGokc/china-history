@@ -5432,3 +5432,26 @@ if d['version']>=205:
  assert not figures&emperors and all(len(articles[pid]['sections'])>=6 for pid in figures)
  assert all(any(s['events'] and s['sources'] for s in articles[pid]['sections']) for pid in figures)
  print('V205 PASS: late Gaozong relief and the 684 succession, regency and memorials are dated separately')
+
+if d['version']>=206:
+ transition={row['id']:row for row in d['events']}
+ expected={'petition':685,'code':685,'recommendation':685,'regency':686,'box':686,
+           'yi_case':687,'relief':688,'hall_start':688,'stone':688,'holy_mother':688,
+           'bozhou':688,'yuzhou':688,'mingtang':688,'cost':688,'pledge':689,'wei_case':689,
+           'calendar':689,'characters':689,'clouds':690,'temples':690}
+ assert all(transition['v232_'+key]['sortYear']==year for key,year in expected.items())
+ assert len({transition['v232_'+key]['category'] for key in expected})==5
+ assert transition['v43t_wuzhou']['sortYear']==690
+ assert transition['v232_hall_start']['objects']==transition['v232_mingtang']['objects']==['v232_obj_mingtang']
+ assert transition['v232_characters']['objects']==['v232_obj_dunhuang_xiaochao']
+ assert transition['v232_clouds']['objects']==['v232_obj_dayun_commentary']
+ assert 't_lichong_langye' in transition['v232_bozhou']['people'] and 'ns_li_chong' not in transition['v232_bozhou']['people']
+ t_contexts={row['person']:row for row in d['reignContexts']}
+ assert {'v232_box','v232_regency','v232_bozhou','v43t_wuzhou'}<=set(t_contexts['t_ruizong']['events'])
+ assert {'v43t_wuzhou','v232_temples'}<=set(t_contexts['t_wuzetian']['events'])
+ figures={'t_liuyizhi','t_lizhen_yue','t_lichong_langye','t_xuehuaiyi','t_wuchengsi'}
+ assert figures<=set(t_contexts['t_ruizong']['people']) and not figures&emperors
+ assert all(len(articles[pid]['sections'])>=6 for pid in figures)
+ family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {('t_lichong_langye','t_lizhen_yue','father'),('t_lizhen_yue','t_taizong','father')}<=family
+ print('V206 PASS: petition channels, princely revolt, Mingtang evidence and the Zhou transition have distinct records')

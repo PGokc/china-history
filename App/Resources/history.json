@@ -1,5 +1,5 @@
 {
-  "version": 205,
+  "version": 206,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3475,7 +3475,8 @@
         "v43t_jts7",
         "v43t_jts8",
         "v231_t203",
-        "v231_pei"
+        "v231_pei",
+        "v232_t204"
       ],
       "dynasty": "tang"
     },
@@ -3502,7 +3503,10 @@
         "v230_t202",
         "v230_cave",
         "v53ns_longmen",
-        "v231_t203"
+        "v231_t203",
+        "v232_t204",
+        "v232_hall",
+        "v232_script"
       ],
       "dynasty": "tang"
     },
@@ -3833,7 +3837,8 @@
       "note": "生平据正史相关列传，官职与政治评价分开理解。",
       "parent": null,
       "sources": [
-        "v43t_jts89"
+        "v43t_jts89",
+        "v43t_jts6"
       ],
       "dynasty": "tang"
     },
@@ -25300,6 +25305,104 @@
         "v230_t202",
         "v43t_jts5"
       ]
+    },
+    {
+      "id": "t_liuyizhi",
+      "name": "刘祎之",
+      "call": "北门学士，参与文书与朝政",
+      "summary": "受武后任用，参与684年废立。后来建议太后归政，遭审讯并被赐死。",
+      "note": "与同在这一时期的刘仁轨为两人。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐睿宗初年与武周前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v232_yi",
+        "v231_t203",
+        "v232_t204",
+        "v43t_jts7",
+        "v43t_jts6",
+        "v231_pei"
+      ]
+    },
+    {
+      "id": "t_wuchengsi",
+      "name": "武承嗣",
+      "call": "武则天兄子，后封魏王",
+      "summary": "临朝时期任官，史书记他组织进奉洛水瑞石。武周建立后获封魏王。",
+      "note": "列传与本纪可核对任官和封爵。祥瑞文字反映政治主张。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐睿宗初年与武周前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v232_wuclan",
+        "v43t_jts6",
+        "v232_t204",
+        "v231_t203",
+        "v231_pei"
+      ]
+    },
+    {
+      "id": "t_xuehuaiyi",
+      "name": "薛怀义",
+      "call": "僧人，曾督造洛阳明堂",
+      "summary": "原名冯小宝，出家后受武太后任用，主持明堂营建，并参与围绕《大云经》的政治解释。",
+      "note": "督办工程与具体设计、施工分别由不同人承担。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐睿宗初年与武周前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v232_wuclan",
+        "v232_t204",
+        "v232_hall",
+        "v43t_jts6",
+        "v232_clouds"
+      ]
+    },
+    {
+      "id": "t_lizhen_yue",
+      "name": "李贞",
+      "call": "唐太宗之子，越王",
+      "summary": "任豫州刺史，688年响应其子李冲起兵。李冲在博州败亡后，李贞亦败死。",
+      "note": "李冲是唐代琅邪王。北魏孝文帝时期也有同名的李冲。",
+      "parent": "t_taizong",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐睿宗初年与武周前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v232_princes",
+        "v43t_jts6",
+        "v232_t204",
+        "v43t_jts7"
+      ]
+    },
+    {
+      "id": "t_lichong_langye",
+      "name": "李冲",
+      "call": "唐代琅邪王，越王李贞之子",
+      "summary": "任博州刺史，688年先于其他宗室起兵，在退回博州时被杀。",
+      "note": "此人为唐太宗之孙。北魏孝文帝时期也有同名的官员。",
+      "parent": "t_lizhen_yue",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐睿宗初年与武周前后",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v232_princes",
+        "v43t_jts6",
+        "v232_t204"
+      ]
     }
   ],
   "sources": [
@@ -36738,6 +36841,48 @@
       "title": "乾陵管理处｜述圣纪碑",
       "url": "https://shanxiqianling.com/culture/show-453-234.html",
       "note": "实物编目说明碑在司马道西侧、由七节组成，武则天撰文，李显书丹。"
+    },
+    {
+      "id": "v232_t204",
+      "title": "《资治通鉴》卷二百四·唐纪二十",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷204",
+      "note": "记刘祎之案、博州和豫州起兵、明堂以及武周建立。"
+    },
+    {
+      "id": "v232_yi",
+      "title": "《旧唐书》卷八十七·刘祎之与魏玄同",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷87",
+      "note": "同卷两传分别记参与编书、归政争议和遭告发后赐死。"
+    },
+    {
+      "id": "v232_wuclan",
+      "title": "《旧唐书》卷一八三·武承嗣与薛怀义",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷183",
+      "note": "载武承嗣的任职和封爵，也记薛怀义督建工程及参与佛教符命。"
+    },
+    {
+      "id": "v232_princes",
+      "title": "《旧唐书》卷七十六·太宗诸子",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+      "note": "载越王李贞和其子李冲的封号、任职、起兵和处分。"
+    },
+    {
+      "id": "v232_hall",
+      "title": "洛阳市考古研究院｜明堂天堂遗址",
+      "url": "https://www.lykgyjy.cn/wenwubaohu/663.html",
+      "note": "介绍两处基址和发掘遗存，包括明堂八角夯土台基、柱坑及柱础。"
+    },
+    {
+      "id": "v232_script",
+      "title": "国家图书馆古籍与特藏｜敦煌卷子《小钞》",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/15",
+      "note": "馆藏说明辨认抄本所留武周新字及抄写讹误，断为九至十世纪写本。"
+    },
+    {
+      "id": "v232_clouds",
+      "title": "京都大学人文科学研究所｜《敦煌写本研究年报》",
+      "url": "https://www.zinbun.kyoto-u.ac.jp/~takata/NIANBAO_13.pdf#page=37",
+      "note": "论文对读《大云经》与敦煌所存经疏，列出 S.2658、S.6502 两个抄本编号。"
     }
   ],
   "relations": [
@@ -42697,19 +42842,30 @@
     },
     {
       "id": "v43t_wuzhou",
-      "year": "690年",
-      "title": "武则天称帝，国号改周",
-      "body": "武则天正式称帝，以周为国号，李旦退为皇嗣。此前临朝与此后皇帝身份应分开叙述。",
-      "impact": "武周690—705年构成唐代历史中的独立国号阶段。",
+      "year": "天授元年九月（690）",
+      "title": "改国号为周，武氏即皇帝位",
+      "body": "傅游艺等上表请改国号。《通鉴》分记准请、改国号为周与加尊号圣神皇帝。李旦退为皇嗣，皇太子李成器改称皇孙。",
+      "impact": "684年开始的太后临朝、688年加号圣母神皇、690年改国号属于不同阶段。李旦由唐皇帝改为皇嗣，名位也随之改变。",
       "kind": "历史事件",
       "category": "政治",
       "people": [
+        "t_ruizong",
         "t_wuzetian",
-        "t_ruizong"
+        "t_wuchengsi"
       ],
       "sources": [
-        "v43t_jts6"
-      ]
+        "v232_t204",
+        "v43t_jts6",
+        "v43t_jts7",
+        "v232_wuclan"
+      ],
+      "sortYear": 690,
+      "peopleRoles": {
+        "t_ruizong": "由皇帝退为皇嗣",
+        "t_wuzetian": "改国号并即帝位",
+        "t_wuchengsi": "政权改易后获封魏王"
+      },
+      "objects": []
     },
     {
       "id": "v43t_four_garrisons",
@@ -113866,6 +114022,508 @@
         "v225_ji"
       ],
       "objects": []
+    },
+    {
+      "id": "v232_petition",
+      "sortYear": 685,
+      "year": "垂拱元年二月（685）",
+      "title": "朝堂登闻鼓与肺石准民申诉",
+      "body": "朝廷撤去守护登闻鼓和肺石的人，命御史接收击鼓或立于肺石者的陈状，上报朝廷。",
+      "impact": "鼓和石是递交申诉的不同入口。次年增设铜匦时，进言者又可直接投递书面奏疏。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时下诏由御史受状",
+        "t_wuzetian": "临朝阶段发布此令"
+      },
+      "sources": [
+        "v231_t203"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_code",
+      "sortYear": 685,
+      "year": "垂拱元年三月（685）",
+      "title": "朝廷颁发《垂拱格》",
+      "body": "朝廷把《垂拱格》颁行各地。格属于唐代法制中的一类，常把可以继续施用的制敕整理为条文。",
+      "impact": "颁行日期有编年记载，不能由书名判断某一件案子的判法。仍须对照相关敕令和案件史料。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时颁格",
+        "t_wuzetian": "本纪将此格的编颁归于太后"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_recommendation",
+      "sortYear": 685,
+      "year": "垂拱元年五月（685）",
+      "title": "诏准九品以上官员及百姓自荐",
+      "body": "朝廷下诏，内外九品以上官员及百姓均可自举。愿意任事者可以自行陈述所长。",
+      "impact": "自荐提供表达求仕意愿的渠道。诏令没有说递交文书即可授官，也没有取消原有选官办法。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时允许官员和百姓自荐",
+        "t_wuzetian": "临朝阶段颁自举令"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_regency",
+      "sortYear": 686,
+      "year": "垂拱二年正月（686）",
+      "title": "还政诏下，睿宗辞让，太后仍临朝",
+      "body": "武太后下诏把政务交还睿宗，李旦辞让。朝廷随后仍由太后临朝称制，《旧唐书》明载议政安排照旧。",
+      "impact": "诏书、辞让与实际结局须连着读。685—690年间，李旦的皇帝名位并不等于他一直亲自裁决朝政。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在还政诏后辞让",
+        "t_wuzetian": "发诏后仍临朝称制"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6",
+        "v43t_jts7"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_box",
+      "sortYear": 686,
+      "year": "垂拱二年三月（686）",
+      "title": "朝堂设置铜匦，接收四类书状",
+      "body": "铜匦用于收取书面陈述。《通鉴》记有延恩、招谏、伸冤、通玄四类，分别接收求仕献文、议论政事、申诉冤抑和有关灾异及军机的意见。",
+      "impact": "铜匦扩大书面进言的渠道，也被用于告发。进言得到受理与指控查实属于不同环节。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时设置铜匦",
+        "t_wuzetian": "下令铸匦并设掌匦官"
+      },
+      "sources": [
+        "v231_t203",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_yi_case",
+      "sortYear": 687,
+      "year": "垂拱三年（687）",
+      "title": "刘祎之建议归政，后被赐死",
+      "body": "刘祎之私下主张政务交还李旦，由贾大隐奏报。刘祎之另遭指控，武太后命王本立推问。刘祎之质疑命令未经过凤阁、鸾台，后被赐死。",
+      "impact": "《通鉴》记睿宗上疏为他申理。归政意见、未经寻常程序的命令和案中罪名均能见于史料，现存记载不足以核实全部指控。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_liuyizhi",
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_liuyizhi": "提出归政并被赐死",
+        "t_ruizong": "为刘祎之申理",
+        "t_wuzetian": "命人查问并处分"
+      },
+      "sources": [
+        "v232_t204",
+        "v232_yi",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_relief",
+      "sortYear": 688,
+      "year": "垂拱四年春（688）",
+      "title": "山东、河南饥，朝廷遣官赈给",
+      "body": "《旧唐书》本纪记山东、河南缺粮，朝廷命王及善、欧阳通、狄仁杰等前往巡抚赈给。",
+      "impact": "史书为赈给留下人名和大致范围。唐代所称山东不能直接套用今天的山东省。实际发粮数量和灾区分布需要地方材料。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_direnjie"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时遣官察灾",
+        "t_wuzetian": "临朝期间下令赈给",
+        "t_direnjie": "奉命巡抚赈给"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_hall_start",
+      "sortYear": 688,
+      "year": "垂拱四年二月（688）",
+      "title": "乾元殿旧址起建明堂",
+      "body": "太后命拆洛阳宫乾元殿，在原址起建明堂，任僧人薛怀义督办工程。朝廷此前已多次就明堂的位置和形制发生讨论。",
+      "impact": "建在宫城内使明堂紧靠朝政活动。原址、具体施工及后世展示建筑要从文献与遗存分别查读。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_xuehuaiyi"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时营建明堂",
+        "t_wuzetian": "决定营建地点",
+        "t_xuehuaiyi": "受命督办"
+      },
+      "sources": [
+        "v232_t204",
+        "v43t_jts6",
+        "v232_hall"
+      ],
+      "objects": [
+        "v232_obj_mingtang"
+      ]
+    },
+    {
+      "id": "v232_stone",
+      "sortYear": 688,
+      "year": "垂拱四年春夏（688）",
+      "title": "洛水瑞石被呈进，太后号其为宝图",
+      "body": "《旧唐书》称武承嗣安排把刻字石块报作洛水所得，文字宣扬圣母临人、帝业永昌。太后将其称为宝图。",
+      "impact": "祥瑞的刻文可用于研究当时的政治表述。《通鉴》与本纪同样把它写成通过人为安排得到呈进的物件。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_wuchengsi"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时有瑞石呈进",
+        "t_wuzetian": "称呈进之石为宝图",
+        "t_wuchengsi": "被史书记为策划呈进者"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204",
+        "v232_wuclan"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_holy_mother",
+      "sortYear": 688,
+      "year": "垂拱四年五月（688）",
+      "title": "武太后加号圣母神皇",
+      "body": "太后在洛水瑞石呈进后加尊号圣母神皇。史籍又在当年冬天另记拜洛水、受天授圣图的礼仪。",
+      "impact": "圣母神皇是临朝期间的尊号。唐国号仍在使用，690年改国号与尊圣神皇帝另有日期。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "此时仍在唐帝位",
+        "t_wuzetian": "受尊号圣母神皇"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_bozhou",
+      "sortYear": 688,
+      "year": "垂拱四年八月（688）",
+      "title": "琅邪王李冲在博州起兵",
+      "body": "李冲时任博州刺史，号召其他宗室举兵。他所部未能继续推进，在退回博州时败亡。",
+      "impact": "史书记几位宗室先有联络，实际响应者有限。李冲本人、其父李贞及随后列入查办的宗室，应按各自行动区分。",
+      "kind": "历史事件",
+      "category": "军事",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_lichong_langye",
+        "t_lizhen_yue"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时发生博州兵变",
+        "t_wuzetian": "临朝时派军讨伐",
+        "t_lichong_langye": "在博州率先举兵",
+        "t_lizhen_yue": "其子在博州起兵，李贞随后响应"
+      },
+      "sources": [
+        "v232_t204",
+        "v232_princes",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_yuzhou",
+      "sortYear": 688,
+      "year": "垂拱四年九月（688）",
+      "title": "越王李贞在豫州举兵后败亡",
+      "body": "李贞在豫州响应其子李冲。朝廷命张光辅等率军讨伐，李贞兵败身死，随后宗室案件进一步扩大。",
+      "impact": "博州和豫州分属两路。后续查办牵涉未出兵的宗室及家属，史书对死法和具体地点的记法有差异。",
+      "kind": "历史事件",
+      "category": "军事",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_lizhen_yue",
+        "t_lichong_langye"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时发生豫州兵变",
+        "t_wuzetian": "临朝时命将讨伐",
+        "t_lizhen_yue": "在豫州响应后败亡",
+        "t_lichong_langye": "在博州先行起兵，其父随后响应"
+      },
+      "sources": [
+        "v232_t204",
+        "v232_princes",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_mingtang",
+      "sortYear": 688,
+      "year": "垂拱四年十二月（688）",
+      "title": "洛阳明堂建成，称万象神宫",
+      "body": "明堂在这一年记为完工，名万象神宫。《通鉴》记朝廷宴赐，并让百姓入观。次年正月太后亲自举行祭礼。",
+      "impact": "遗址保存的是夯土台基、柱坑和柱础。史书记载的上层形制，主要要靠文本对读。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_xuehuaiyi"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时明堂完工",
+        "t_wuzetian": "临朝时建成并用于礼仪",
+        "t_xuehuaiyi": "以督造获封赏"
+      },
+      "sources": [
+        "v232_t204",
+        "v43t_jts6",
+        "v232_hall"
+      ],
+      "objects": [
+        "v232_obj_mingtang"
+      ]
+    },
+    {
+      "id": "v232_cost",
+      "sortYear": 688,
+      "year": "垂拱四年冬（688）",
+      "title": "王求礼上书批评明堂装饰耗费",
+      "body": "明堂既成，侍御史王求礼批评装饰奢华，将今建筑与他所理解的古制相比。《通鉴》记太后没有答复。",
+      "impact": "奏疏记录了当时对营建规模的争论。工程总耗用和各地承担的劳役数量无法由这封奏疏确定。",
+      "kind": "历史事件",
+      "category": "经济",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时发生营建开支争论",
+        "t_wuzetian": "收到涉及明堂营建的奏疏"
+      },
+      "sources": [
+        "v232_t204",
+        "v232_hall"
+      ],
+      "objects": [
+        "v232_obj_mingtang"
+      ]
+    },
+    {
+      "id": "v232_pledge",
+      "sortYear": 689,
+      "year": "永昌元年正月（689）",
+      "title": "武太后在明堂举行祭礼",
+      "body": "《旧唐书》记武太后亲自享祀明堂，并改元永昌。666年武皇后参加泰山社首祭地时所任是亚献，此时的礼仪与政治处境已有变化。",
+      "impact": "明堂在神都宫城，封禅的社首山另在泰山一带。地点、仪式和主持者应按两项记录分别理解。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时改元永昌",
+        "t_wuzetian": "在明堂主持祭礼"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204"
+      ],
+      "objects": [
+        "v232_obj_mingtang"
+      ]
+    },
+    {
+      "id": "v232_wei_case",
+      "sortYear": 689,
+      "year": "永昌元年（689）",
+      "title": "魏玄同遭周兴奏告，后被赐死",
+      "body": "周兴奏称魏玄同希望改奉嗣君，武太后命赐死。《通鉴》把指控写作诬告，也记有官员建议魏玄同另行告密以求自辩。",
+      "impact": "指控可能导致被告失去公开申辩的机会。此事可对照铜匦的伸冤用途，了解进言制度与审案实际之间的距离。",
+      "kind": "历史事件",
+      "category": "社会",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时发生此案",
+        "t_wuzetian": "下令赐死"
+      },
+      "sources": [
+        "v232_t204",
+        "v232_yi"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_calendar",
+      "sortYear": 689,
+      "year": "永昌元年十一月（689）",
+      "title": "改用周正，以原十一月为载初正月",
+      "body": "朝廷改变岁首，以原十一月为正月，原十二月为腊月，原正月改称一月，称用周正。",
+      "impact": "这是旧历月次和岁首的调整。此时以载初纪年，正式改唐为周在次年九月。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时更改岁首",
+        "t_wuzetian": "临朝期间决定改历"
+      },
+      "sources": [
+        "v232_t204",
+        "v43t_jts6"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v232_characters",
+      "sortYear": 689,
+      "year": "载初改历之际（689）",
+      "title": "朝廷颁行新字，武太后用名曌",
+      "body": "《通鉴》记宗秦客献天、地等新字，朝廷颁行。武太后采用曌字作名。",
+      "impact": "有些写本在后世仍保留新字，也有抄手误认的情况。新字可以作为观察写本流传的线索，须和纸张、内容及题记合读。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "在位时颁行新字",
+        "t_wuzetian": "用曌字作为名字"
+      },
+      "sources": [
+        "v232_t204",
+        "v43t_jts6",
+        "v232_script"
+      ],
+      "objects": [
+        "v232_obj_dunhuang_xiaochao"
+      ]
+    },
+    {
+      "id": "v232_clouds",
+      "sortYear": 690,
+      "year": "载初年夏秋（690）",
+      "title": "法明等进经疏，朝廷颁行并置大云寺",
+      "body": "僧人法明等进呈以《大云经》阐释太后受命的文书，朝廷颁行并令诸州设置大云寺。",
+      "impact": "旧史常以《大云经》统称进呈文书。敦煌残卷可帮助辨别原有佛经和当时借经文解释政治的疏文。",
+      "kind": "历史事件",
+      "category": "文化",
+      "people": [
+        "t_ruizong",
+        "t_wuzetian",
+        "t_xuehuaiyi"
+      ],
+      "peopleRoles": {
+        "t_ruizong": "仍在唐帝位时朝廷颁行",
+        "t_wuzetian": "下令颁行并设寺",
+        "t_xuehuaiyi": "本传记其与法明等参与此事"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204",
+        "v232_wuclan",
+        "v232_clouds"
+      ],
+      "objects": [
+        "v232_obj_dayun_commentary"
+      ]
+    },
+    {
+      "id": "v232_temples",
+      "sortYear": 690,
+      "year": "天授元年九月（690）",
+      "title": "神都设武氏七庙，追尊武氏先祖",
+      "body": "改国号后，武周朝廷在神都置武氏七庙，追尊武士彟等先祖。同一阶段武承嗣封魏王、武三思封梁王。",
+      "impact": "立庙和追尊是新政权安排祖先祭祀的举措。给武氏亲属封王并不等于已确定皇位继承人。",
+      "kind": "历史事件",
+      "category": "政治",
+      "people": [
+        "t_wuzetian",
+        "t_wuchengsi"
+      ],
+      "peopleRoles": {
+        "t_wuzetian": "设武氏宗庙并追尊先祖",
+        "t_wuchengsi": "受封魏王"
+      },
+      "sources": [
+        "v43t_jts6",
+        "v232_t204",
+        "v232_wuclan"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -120955,6 +121613,66 @@
         "v231_stele",
         "v43t_qianling_site",
         "v43t_jts5"
+      ]
+    },
+    {
+      "id": "v232_obj_mingtang",
+      "title": "洛阳宫城明堂遗址",
+      "subtitle": "万象神宫留下的台基与中心柱坑",
+      "symbol": "building.columns",
+      "people": [
+        "t_wuzetian",
+        "t_ruizong",
+        "t_xuehuaiyi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "遗址处在宫城中轴\n\n考古调查把明堂基址定位在紫微城核心、应天门北面。遗址所见是八边形夯土台基和承重基础，中央还发现大柱坑以及多块石料拼成的柱础。可以从中心支撑和夯土边界推知平面构成。\n\n文字记下的上部\n\n《资治通鉴》记万象神宫有不同层次和象征安排。现场保留下来的证据主要在下部，展示建筑用于保护和说明遗址。古代上部形制应结合文字和对遗迹的分析来认识。\n\n明堂和天堂\n\n明堂用于祭礼和朝会等活动。邻近的天堂是与佛教造像有关的另一处建筑，两者分别有基址与柱础材料。",
+      "note": "本条对应唐代宫城明堂。汉魏洛阳城礼制建筑遗址在另一处。",
+      "sources": [
+        "v232_hall",
+        "v232_t204",
+        "v43t_jts6"
+      ]
+    },
+    {
+      "id": "v232_obj_dunhuang_xiaochao",
+      "title": "敦煌写本《小钞》中的武周新字",
+      "subtitle": "九至十世纪抄本保存的字形与误抄",
+      "symbol": "doc.text",
+      "people": [
+        "t_wuzetian"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "卷子正反面各有什么\n\n馆藏编目将这件卷子断为九至十世纪写本。正面为佛教杂抄，卷背另抄地方官府文书。两面的内容、写法与用途应分别看。\n\n从误认回看旧底本\n\n馆藏说明指出杂抄中保留武周新字，也有把当时新字误认的例子。抄手仍在使用或转录带有旧字形的底本，却可能已不熟悉它们。\n\n什么年代能由字形推知\n\n武周新字有明确颁行的历史背景。单件抄本出现其字形，只能提示文本传承和书写习惯，不能单独断定卷子写于武周。",
+      "note": "这件实物比新字颁行晚，可用来观察新字的流传。",
+      "sources": [
+        "v232_script",
+        "v232_t204",
+        "v43t_jts6"
+      ]
+    },
+    {
+      "id": "v232_obj_dayun_commentary",
+      "title": "敦煌写本《大云经疏》",
+      "subtitle": "佛经、经疏与武周受命说",
+      "symbol": "book.closed",
+      "people": [
+        "t_wuzetian",
+        "t_xuehuaiyi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "经与疏怎样区分\n\n《大云经》有较早的佛经译本。疏是解释经文的书写。690年前后，朝廷所用的解说把经文同武太后受命联系起来。读唐史时可留意书名有时同时指原经和进呈的解说。\n\n敦煌残卷提供另一条线索\n\n研究者以敦煌写本 S.2658、S.6502 互校经疏。可读的文字使人看到作者如何选择、解释原经片段。留存的为抄本与残卷，其抄写过程还需另行考订。\n\n颁行后的制度\n\n本纪还记敕令诸州置大云寺，使讲经活动有了制度依托。经疏所阐释的政治主张、朝廷发出的命令与各地寺院营建留下的证据属于不同材料。",
+      "note": "残卷可核查经疏文本，无法由残存页确定各地讲授情况。",
+      "sources": [
+        "v232_clouds",
+        "v43t_jts6",
+        "v232_t204"
       ]
     }
   ],
@@ -128216,6 +128934,24 @@
       ],
       "from": "t_li_xian_zhanghuai",
       "to": "t_wuzetian"
+    },
+    {
+      "from": "t_lizhen_yue",
+      "to": "t_taizong",
+      "kind": "father",
+      "note": "越王李贞是唐太宗之子。",
+      "sources": [
+        "v232_princes"
+      ]
+    },
+    {
+      "from": "t_lichong_langye",
+      "to": "t_lizhen_yue",
+      "kind": "father",
+      "note": "琅邪王李冲是越王李贞之子。",
+      "sources": [
+        "v232_princes"
+      ]
     }
   ],
   "articles": [
@@ -145172,7 +145908,10 @@
         "v230_t202",
         "v230_cave",
         "v53ns_longmen",
-        "v231_t203"
+        "v231_t203",
+        "v232_t204",
+        "v232_hall",
+        "v232_script"
       ],
       "sections": [
         {
@@ -145373,6 +146112,52 @@
             "v43t_jts6",
             "v43t_jts7"
           ]
+        },
+        {
+          "id": "t_wuzetian_v232_1",
+          "title": "明堂、岁首与皇帝尊号",
+          "text": "临朝阶段，太后在洛阳宫城营明堂，又在神宫举行祭礼。永昌年间改岁首，颁行新字。此前她已受圣母神皇之号，直到690年改国号后才加号圣神皇帝。把称号、历制、宫城礼仪各按时间观察，可以看清权力逐步变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_wuchengsi",
+            "t_xuehuaiyi"
+          ],
+          "events": [
+            "v232_holy_mother",
+            "v232_mingtang",
+            "v232_pledge",
+            "v232_calendar",
+            "v232_characters",
+            "v43t_wuzhou"
+          ],
+          "sources": [
+            "v43t_jts6",
+            "v232_t204",
+            "v232_hall",
+            "v232_script"
+          ]
+        },
+        {
+          "id": "t_wuzetian_v232_2",
+          "title": "铜匦里既能进言也能告发",
+          "text": "685年鼓和肺石申诉由御史受状。次年新设铜匦，从求仕、招谏到伸冤等均有入口。铜匦也可能被用于指控他人。判断制度如何运作，需要同时看它准许怎样进言，以及权力如何查办被告，而不能单用设匦诏令概括后果。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_liuyizhi"
+          ],
+          "events": [
+            "v232_petition",
+            "v232_box",
+            "v232_yi_case",
+            "v232_wei_case"
+          ],
+          "sources": [
+            "v231_t203",
+            "v232_t204",
+            "v43t_jts6"
+          ]
         }
       ]
     },
@@ -145514,7 +146299,8 @@
         "v43t_jts7",
         "v43t_jts8",
         "v231_t203",
-        "v231_pei"
+        "v231_pei",
+        "v232_t204"
       ],
       "sections": [
         {
@@ -145638,6 +146424,46 @@
             "v43t_jts6",
             "v231_t203",
             "v231_pei"
+          ]
+        },
+        {
+          "id": "t_ruizong_v232_1",
+          "title": "686年还政诏后的结果",
+          "text": "武太后曾下诏还政，睿宗辞让后仍由太后裁决。刘祎之翌年提出归政，也在查问后被赐死。大臣意见、睿宗的正式名位和实际决策安排各有史料，可以具体辨认临朝的持续方式。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_liuyizhi"
+          ],
+          "events": [
+            "v232_regency",
+            "v232_yi_case"
+          ],
+          "sources": [
+            "v231_t203",
+            "v232_t204",
+            "v43t_jts6",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_ruizong_v232_2",
+          "title": "从皇帝改为皇嗣",
+          "text": "690年朝廷改唐为周。李旦原是684年受立的唐帝，随后改称皇嗣，原太子改为皇孙。此处是另立国号及调整皇室名位，时间上与686年辞让还政不同。和710年复位也应分别阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_wuchengsi"
+          ],
+          "events": [
+            "v232_regency",
+            "v43t_wuzhou",
+            "v232_temples"
+          ],
+          "sources": [
+            "v232_t204",
+            "v43t_jts6",
+            "v43t_jts7"
           ]
         }
       ]
@@ -147718,10 +148544,27 @@
           "events": [
             "v43t_heir_return"
           ]
+        },
+        {
+          "id": "t_direnjie_v232_1",
+          "title": "在受命治狱之前也曾巡抚赈给",
+          "text": "688年山东、河南饥荒，《旧唐书》记狄仁杰和王及善、欧阳通同被遣往巡抚赈给。该条留下受命时间和参与者。与狄仁杰后来的审狱、任相经历对读，可以看到他曾承办的地方民政。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_relief"
+          ],
+          "sources": [
+            "v43t_jts6"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts89"
+        "v43t_jts89",
+        "v43t_jts6"
       ]
     },
     {
@@ -280438,6 +281281,642 @@
         "v230_t202",
         "v43t_jts5"
       ]
+    },
+    {
+      "person": "t_liuyizhi",
+      "title": "刘祎之",
+      "dek": "受武后任用，参与684年废立。后来建议太后归政，遭审讯并被赐死。",
+      "sections": [
+        {
+          "id": "t_liuyizhi_v232_1",
+          "title": "北门学士参与什么",
+          "text": "刘祎之在高宗时受召，入禁中与元万顷等从事编书。本传列出共同编纂的多种作品，也记这一批学士参与文书和政事。北门学士是当时对这些近臣的称呼，具体分工还需看每人的任职和差遣，不能一概视为正式宰相。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v231_shendu",
+            "v232_code"
+          ],
+          "sources": [
+            "v232_yi"
+          ]
+        },
+        {
+          "id": "t_liuyizhi_v232_2",
+          "title": "高宗去世后的选择",
+          "text": "高宗去世后，李显一度继位。684年武太后宣布废黜李显，刘祎之和裴炎等参与执行，随后李旦受立。《通鉴》与刘祎之本传均记这一段经历。刘祎之在废立中的角色，与后来提出应让新君亲政属于两个不同阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_peiyan",
+            "t_zhongzong",
+            "t_ruizong"
+          ],
+          "events": [
+            "v43t_zhongzong_deposed",
+            "v231_rui_throne",
+            "v232_yi_case"
+          ],
+          "sources": [
+            "v232_yi",
+            "v231_t203",
+            "v43t_jts7"
+          ]
+        },
+        {
+          "id": "t_liuyizhi_v232_3",
+          "title": "一道处分怎样解释",
+          "text": "685年朝官降任后向宰相陈诉。骞味道说是太后处分，刘祎之说是臣下奏请。史书记太后听说后贬骞味道，升刘祎之。不同回答涉及朝臣如何说明自身与太后的责任，这一事件也给北门学士的文职身份增加了可核查的实任材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_code",
+            "v232_yi_case"
+          ],
+          "sources": [
+            "v231_t203",
+            "v232_yi"
+          ]
+        },
+        {
+          "id": "t_liuyizhi_v232_4",
+          "title": "奏报之前是一次私下谈论",
+          "text": "《通鉴》记刘祎之曾私下对贾大隐表示，既然已废旧君、立新君，就应把政务交还李旦。此话由贾大隐奏报。太后早在686年下还政诏，李旦辞让，临朝安排仍旧。比较两件事可看到，宣布还政与实际行使权力之间仍有距离。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_regency",
+            "v232_yi_case"
+          ],
+          "sources": [
+            "v232_t204",
+            "v231_t203",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_liuyizhi_v232_5",
+          "title": "凤阁、鸾台与敕令",
+          "text": "王本立奉命查问时，刘祎之质疑命令未经过凤阁、鸾台。这两个名称是684年官署改名之后的中书省、门下省名称。史书保存了他对程序的异议，也记录了武太后对这句话的反应。另有案中指控见于传记，但无法从这些文字重建全部案情。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v231_shendu",
+            "v232_yi_case"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_yi"
+          ]
+        },
+        {
+          "id": "t_liuyizhi_v232_6",
+          "title": "在位皇帝也曾求情",
+          "text": "据《通鉴》，睿宗曾为刘祎之上疏申理。刘祎之仍被赐死，称赏他临死前文字的郭翰、周思钧也遭外贬。把这件事同684年裴炎因归政争议被处死并读，可以看出不同案件里的直接罪名与朝廷内部意见。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_peiyan",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_yi_case",
+            "v231_pei_death"
+          ],
+          "sources": [
+            "v232_yi",
+            "v231_pei",
+            "v232_t204"
+          ]
+        }
+      ],
+      "sources": [
+        "v232_yi",
+        "v231_t203",
+        "v43t_jts7",
+        "v232_t204",
+        "v43t_jts6",
+        "v231_pei"
+      ]
+    },
+    {
+      "person": "t_wuchengsi",
+      "title": "武承嗣",
+      "dek": "临朝时期任官，史书记他组织进奉洛水瑞石。武周建立后获封魏王。",
+      "sections": [
+        {
+          "id": "t_wuchengsi_v232_1",
+          "title": "皇后的侄子怎样入仕",
+          "text": "武承嗣为武则天兄子。《旧唐书》传载其承袭周国公，先后任近侍及礼官。家族关系可以说明他进身的一部分条件，朝廷文书与编年还能查到他何时进入政事机构，何时又罢去相职。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian"
+          ],
+          "events": [
+            "v231_shendu",
+            "v232_stone"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v231_t203",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_wuchengsi_v232_2",
+          "title": "追封本族引起的争论",
+          "text": "武太后临朝时，武承嗣请求追王祖先并立庙，裴炎反对。《通鉴》把这种争执记录在扬州起兵前后。为亡者加爵、为活着的亲属授职，以及后来在神都设七庙，是读武氏家族地位变化时应分别查证的事项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_peiyan"
+          ],
+          "events": [
+            "v231_pei_death",
+            "v232_temples"
+          ],
+          "sources": [
+            "v231_t203",
+            "v231_pei",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_wuchengsi_v232_3",
+          "title": "瑞石是怎样被记下来的",
+          "text": "本纪与编年都说，武承嗣组织呈进所谓洛水瑞石，刻辞称武太后为圣母并祝帝业永昌。由谁以何种名义呈石、朝廷如何给它命名均有记载。刻辞所说的祥瑞是政治语言，史书并未把它当作可以脱离呈报过程核实的自然现象。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_stone",
+            "v232_holy_mother"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v43t_jts6",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_wuchengsi_v232_4",
+          "title": "圣母神皇和正式封王之间",
+          "text": "688年武太后加号圣母神皇，李旦还在唐朝的帝位。到690年武氏改国号为周，武承嗣才受封魏王。《旧唐书》有时会在前面的叙事中以人物后来所得爵位称呼他，核对授爵应看专门记下的封王年月。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_holy_mother",
+            "v43t_wuzhou",
+            "v232_temples"
+          ],
+          "sources": [
+            "v43t_jts6",
+            "v232_t204",
+            "v232_wuclan"
+          ]
+        },
+        {
+          "id": "t_wuchengsi_v232_5",
+          "title": "亲王爵并不自动决定储位",
+          "text": "武承嗣后来位至文昌左相，又有人上表请立他为皇太子。诸人的建议和朝廷最终册立分别有记载。他曾是武周的重要亲王，但李旦仍以皇嗣名义出现。理解这些关系，需要同时辨认内廷名位、爵位和实际掌理政务的官职。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong",
+            "t_zhongzong"
+          ],
+          "events": [
+            "v43t_wuzhou",
+            "v232_temples"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v232_t204",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_wuchengsi_v232_6",
+          "title": "读家族传时先把名字分开",
+          "text": "武承嗣与武三思同在武氏家族中，前者封魏王，后者封梁王。改朝之际两人都有升迁，但同卷列传并不意味着其任事完全相同。把文昌左相的任命、瑞石呈报、魏王受封和请立为储各自核对，可以追踪武承嗣在新旧政权交接中的具体角色。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_stone",
+            "v43t_wuzhou",
+            "v232_temples"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v232_t204",
+            "v43t_jts6"
+          ]
+        }
+      ],
+      "sources": [
+        "v232_wuclan",
+        "v231_t203",
+        "v232_t204",
+        "v231_pei",
+        "v43t_jts6"
+      ]
+    },
+    {
+      "person": "t_xuehuaiyi",
+      "title": "薛怀义",
+      "dek": "原名冯小宝，出家后受武太后任用，主持明堂营建，并参与围绕《大云经》的政治解释。",
+      "sections": [
+        {
+          "id": "t_xuehuaiyi_v232_1",
+          "title": "冯小宝与薛怀义指同一个人",
+          "text": "《旧唐书》记他原名冯小宝。出家后以薛怀义之名活动，受到武太后任用。薛姓在他早年和后来的记事之间有所变更。传记中涉及宫廷私事的说法需要审慎阅读，他担任明堂营建使等任命可用本纪、编年相互核查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_hall_start",
+            "v232_mingtang"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_xuehuaiyi_v232_2",
+          "title": "在乾元殿旧址督办营建",
+          "text": "688年朝廷拆乾元殿，在原址建明堂。薛怀义受命督办。《通鉴》还记此前的争论涉及明堂应设在宫城内还是城外。督办者的姓名可以查到，发掘出的台基和柱础则能帮助解释工程如何利用宫城的空间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_hall_start",
+            "v232_mingtang"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_hall",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_xuehuaiyi_v232_3",
+          "title": "明堂完工后领取封赏",
+          "text": "万象神宫建成后，薛怀义得到武职和爵位。《通鉴》在此之后另记北面建天堂以安置大像。两处建筑的用途与遗存不同。明堂的中心柱坑和夯土台基保存较清楚，天堂另有方形台基等遗存。工程进度不宜合并成同一个开工日。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_mingtang",
+            "v232_pledge"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_hall",
+            "v232_wuclan"
+          ]
+        },
+        {
+          "id": "t_xuehuaiyi_v232_4",
+          "title": "受授军职还能说明什么",
+          "text": "史书还记薛怀义在永昌年间获任出军的统帅。他从僧人、工程差遣到武职和军职的任命都留下了记录。具体的战阵经历和成效不能只看官职与军号来判断，也不应由这些任命反推他曾亲自设计洛阳的建筑。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_mingtang",
+            "v232_calendar"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_wuclan"
+          ]
+        },
+        {
+          "id": "t_xuehuaiyi_v232_5",
+          "title": "进呈的是成书已久的佛经吗",
+          "text": "怀义本传把他和法明等同朝廷用《大云经》解释武太后受命相联系。较早底本、进呈的解释与敦煌后存抄本有不同年代。看懂这个差别，便能读出参与者借已有佛经建立新的政治解释，而非把整部经都当作在690年才写成。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_clouds",
+            "v43t_wuzhou"
+          ],
+          "sources": [
+            "v232_wuclan",
+            "v232_clouds",
+            "v43t_jts6",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_xuehuaiyi_v232_6",
+          "title": "从祭祀场所到寺院布置",
+          "text": "明堂为宫城祭礼和政治活动场所，大云寺则奉令在各州设置。薛怀义在明堂工程与佛教政治解释两方面都见于史料。可从造址和相关写本追查两类材料所记各自的活动，再用任命与赏赐对照他在其中的角色。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_mingtang",
+            "v232_pledge",
+            "v232_clouds"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_hall",
+            "v232_clouds",
+            "v43t_jts6"
+          ]
+        }
+      ],
+      "sources": [
+        "v232_wuclan",
+        "v232_t204",
+        "v232_hall",
+        "v43t_jts6",
+        "v232_clouds"
+      ]
+    },
+    {
+      "person": "t_lizhen_yue",
+      "title": "李贞",
+      "dek": "任豫州刺史，688年响应其子李冲起兵。李冲在博州败亡后，李贞亦败死。",
+      "sections": [
+        {
+          "id": "t_lizhen_yue_v232_1",
+          "title": "唐太宗之子如何就任地方",
+          "text": "李贞是唐太宗之子，后来封越王。《旧唐书》在太宗诸子传中记其不同封号及赴任州郡。688年事发时他任豫州刺史。下诏召宗室入朝时，有些人正在州郡任事，必须在朝廷召命与本地职责之间作出选择。了解他既有宗室爵号又有地方任事，可以帮助读到朝廷征召诸王和各地起兵之间的关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_taizong",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_princes",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_lizhen_yue_v232_2",
+          "title": "其子李冲在博州先发",
+          "text": "李贞之子李冲封琅邪王，当时正在博州任职。史书记多位宗室原有联络，约定尚未形成一致行动时，李冲先行起兵。父子身在不同州，并非由李贞在豫州发出第一道起兵命令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong",
+            "t_lichong_langye"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_princes",
+            "v232_t204",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_lizhen_yue_v232_3",
+          "title": "宗室对召见心存疑惧",
+          "text": "《通鉴》将诸王联络同明堂礼仪、召宗室朝见等背景相连，也记有人伪托皇帝文书号召起兵。太后的公开命令、宗室对命令的解释和用于号召的文书必须分开辨认。不能据起兵一方所称，认定李旦曾亲自授意。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_hall_start",
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lizhen_yue_v232_4",
+          "title": "从博州败讯到豫州败亡",
+          "text": "李冲在博州起兵未久即败亡，李贞却已在豫州举兵。朝廷另派军队往豫州，越王所部也很快失败。两路的起事日期、官署和调兵记载各有差别。旧书本纪与宗室传对父子身死的叙法亦不尽相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_t204",
+            "v43t_jts6",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lizhen_yue_v232_5",
+          "title": "列入案件的人并非都出兵",
+          "text": "当时还有韩王元嘉、鲁王灵夔、纪王慎等卷入查办。纪王慎传说他没有答应同谋，仍遭下狱外徙。既有实际出兵，也有查办范围扩大后的波及。按个人记录阅读，可以区分起兵者、被认为同谋者及受牵连的家属。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_yuzhou",
+            "v43t_wuzhou"
+          ],
+          "sources": [
+            "v232_princes",
+            "v232_t204",
+            "v43t_jts6"
+          ]
+        },
+        {
+          "id": "t_lizhen_yue_v232_6",
+          "title": "唐国号在当时没有立即改变",
+          "text": "两路兵败在688年，李旦当时还在帝位。当年太后已经有圣母神皇之号，也在洛阳宫城营建明堂。正式改国号发生于690年。把李贞的结局放在这两个节点之间，有助于理解宗室对前景的疑惧与制度改变的先后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzetian",
+            "t_ruizong"
+          ],
+          "events": [
+            "v232_holy_mother",
+            "v232_yuzhou",
+            "v43t_wuzhou"
+          ],
+          "sources": [
+            "v43t_jts6",
+            "v232_t204",
+            "v43t_jts7"
+          ]
+        }
+      ],
+      "sources": [
+        "v232_princes",
+        "v232_t204",
+        "v43t_jts6",
+        "v43t_jts7"
+      ]
+    },
+    {
+      "person": "t_lichong_langye",
+      "title": "李冲",
+      "dek": "任博州刺史，688年先于其他宗室起兵，在退回博州时被杀。",
+      "sections": [
+        {
+          "id": "t_lichong_langye_v232_1",
+          "title": "琅邪王与越王的亲属关系",
+          "text": "李冲是越王李贞之子、唐太宗之孙。《旧唐书》把他的事迹附在越王传后。他先受封为王，后来任博州刺史。此处的博州是他举兵前任事的地方。父子分任地方，也使两人响应的时间和各自管辖的军民不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhen_yue",
+            "t_taizong"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_princes",
+            "v232_t204"
+          ]
+        },
+        {
+          "id": "t_lichong_langye_v232_2",
+          "title": "诸王怎样理解入朝命令",
+          "text": "《通鉴》将宗室联络同被召往神都参加朝仪相联系。不同宗室之间流传着对朝廷行动的猜测，并有人以皇帝文书的名义劝诸王出兵。这里需要把史书记载的伪托文书与朝廷正式命令分开，李旦没有留下同意起兵的可靠材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_lizhen_yue"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou",
+            "v232_hall_start"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lichong_langye_v232_3",
+          "title": "博州先于豫州举兵",
+          "text": "688年八月，李冲在博州召集部众。按照编年记载，若干宗室此前虽有联络，尚未定好同时出兵。李冲率先行动后，越王李贞才在豫州回应。两处官署、出兵时间和处置分别有记载，可以从两个事件入口对读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhen_yue",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_t204",
+            "v43t_jts6",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lichong_langye_v232_4",
+          "title": "当地官员与王的动员并不一致",
+          "text": "李冲起兵后，试图将部众带出博州。周边县官有人拒绝奉从并向其他州求援，李冲所部内部也出现反对意见。《通鉴》据此记其动员迅速瓦解。具体兵数主要来自旧史，很难找到独立的名册检验。",
+          "kind": "史实与解读",
+          "people": [
+            "t_ruizong",
+            "t_lizhen_yue"
+          ],
+          "events": [
+            "v232_bozhou"
+          ],
+          "sources": [
+            "v232_t204",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lichong_langye_v232_5",
+          "title": "败亡与后续查办有先后",
+          "text": "李冲逃回博州时被杀，武太后随后派来的将领抵达当地，相关官吏和民户受到波及。豫州的李贞另有交战及败亡经过。朝廷之后又以通谋等罪名处置一些宗室。应分别观察作战期间的决定与胜负确定后的追查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhen_yue",
+            "t_wuzetian"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_t204",
+            "v43t_jts6",
+            "v232_princes"
+          ]
+        },
+        {
+          "id": "t_lichong_langye_v232_6",
+          "title": "两位李冲应按朝代辨认",
+          "text": "唐代李冲是琅邪王，活跃在太后临朝时期。北魏也有一位李冲，参与孝文帝时期的制度改革。读唐代父子的材料时，可以用越王、博州、垂拱四年等线索核对人物。唐史随后写的删改宗室属籍属于惩处，与两人本来的世系相区别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizhen_yue",
+            "t_ruizong",
+            "ns_li_chong"
+          ],
+          "events": [
+            "v232_bozhou",
+            "v232_yuzhou"
+          ],
+          "sources": [
+            "v232_princes",
+            "v43t_jts6",
+            "v232_t204"
+          ]
+        }
+      ],
+      "sources": [
+        "v232_princes",
+        "v232_t204",
+        "v43t_jts6"
+      ]
     }
   ],
   "portraits": [
@@ -313056,6 +314535,105 @@
       ],
       "from": "t_heukchisangji",
       "to": "t_loushide"
+    },
+    {
+      "role": "曾为其申理的朝臣",
+      "inverse": "被建议亲政的睿宗",
+      "note": "刘祎之曾参与拥立，后主张还政，睿宗在案中为他上疏。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_t204",
+        "v232_yi"
+      ],
+      "from": "t_ruizong",
+      "to": "t_liuyizhi"
+    },
+    {
+      "role": "在其第一次在位时举兵的琅邪王",
+      "inverse": "博州起兵之际在位的唐帝",
+      "note": "李冲任博州刺史，先于其父李贞起兵。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_t204",
+        "v232_princes"
+      ],
+      "from": "t_ruizong",
+      "to": "t_lichong_langye"
+    },
+    {
+      "role": "临朝阶段举兵的宗室长辈",
+      "inverse": "越王起兵时在位的唐帝",
+      "note": "李贞是太宗之子，688年响应李冲于豫州起兵。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_princes",
+        "v232_t204"
+      ],
+      "from": "t_ruizong",
+      "to": "t_lizhen_yue"
+    },
+    {
+      "role": "临朝阶段任官的武氏近亲",
+      "inverse": "武周建立前在位的唐帝",
+      "note": "武承嗣组织呈进瑞石，并在改国号后封魏王。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_wuclan",
+        "v43t_jts6",
+        "v232_t204"
+      ],
+      "from": "t_ruizong",
+      "to": "t_wuchengsi"
+    },
+    {
+      "role": "在其第一次在位时督建明堂的僧人",
+      "inverse": "明堂完工时在位的唐帝",
+      "note": "明堂在688年完工，武太后实际裁决政务。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_t204",
+        "v43t_jts6",
+        "v232_hall"
+      ],
+      "from": "t_ruizong",
+      "to": "t_xuehuaiyi"
+    },
+    {
+      "role": "受任官并封魏王的侄子",
+      "inverse": "任用他的姑母",
+      "note": "武承嗣为武元爽之子。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_wuclan",
+        "v43t_jts6"
+      ],
+      "from": "t_wuzetian",
+      "to": "t_wuchengsi"
+    },
+    {
+      "role": "受命督办明堂的僧人",
+      "inverse": "下令在乾元殿旧址建明堂的太后",
+      "note": "薛怀义还参与围绕《大云经》的政治解释。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_wuclan",
+        "v232_t204",
+        "v43t_jts6"
+      ],
+      "from": "t_wuzetian",
+      "to": "t_xuehuaiyi"
+    },
+    {
+      "role": "先受任用、后因案被赐死的朝臣",
+      "inverse": "曾召他参与编书、后来下令赐死的太后",
+      "note": "刘祎之曾私议还政，并对查问命令提出异议。",
+      "period": "垂拱至天授初",
+      "sources": [
+        "v232_yi",
+        "v232_t204"
+      ],
+      "from": "t_wuzetian",
+      "to": "t_liuyizhi"
     }
   ],
   "dynasties": [
@@ -313783,11 +315361,15 @@
         {
           "id": "tang-wuzhou",
           "title": "武周是国家重组，不只是女皇传奇",
-          "text": "武则天从高宗后期参与决策，684年以后以皇太后身份临朝，690年改国号周，705年退位后唐号恢复。这段历史涉及李唐宗室、武氏亲属、关陇旧族、山东士人、科举官员、告密系统和军队的重新组合，不宜只写成后宫上位或个人残酷。她使用洛阳为神都，借礼制、佛教经典和祥瑞塑造合法性，也扩大制科、殿试等取士实践；这些措施增加部分政治机会，并不等于门第影响消失或所有女性地位普遍提高。酷吏案件、宗室清洗和边疆战争造成真实伤害，正史又由复唐后的官僚传统编纂，评价常夹杂性别规范与王朝正统。应用将武则天列入帝序，同时连接狄仁杰、太平公主、武氏家族、金简和乾陵，才能把制度、宗教表达与后世记忆分开。\n\n进入武周以前，需先辨高宗遗诏、两次继位与皇太后裁决政务的先后。李显于684年初第一次即位，二月被废，李旦次日受立。武太后临朝时，东都改称神都，裴炎因建议归政而被处死，徐敬业在扬州发兵。此时仍用唐国号，690年才建立武周。",
+          "text": "武则天从高宗后期参与决策，684年以后以皇太后身份临朝，690年改国号周，705年退位后唐号恢复。这段历史涉及李唐宗室、武氏亲属、关陇旧族、山东士人、科举官员、告密系统和军队的重新组合，不宜只写成后宫上位或个人残酷。她使用洛阳为神都，借礼制、佛教经典和祥瑞塑造合法性，也扩大制科、殿试等取士实践；这些措施增加部分政治机会，并不等于门第影响消失或所有女性地位普遍提高。酷吏案件、宗室清洗和边疆战争造成真实伤害，正史又由复唐后的官僚传统编纂，评价常夹杂性别规范与王朝正统。应用将武则天列入帝序，同时连接狄仁杰、太平公主、武氏家族、金简和乾陵，才能把制度、宗教表达与后世记忆分开。\n\n进入武周以前，需先辨高宗遗诏、两次继位与皇太后裁决政务的先后。李显于684年初第一次即位，二月被废，李旦次日受立。武太后临朝时，东都改称神都，裴炎因建议归政而被处死，徐敬业在扬州发兵。此时仍用唐国号，690年才建立武周。\n\n武太后临朝时，朝堂铜匦接收求仕、谏言和申诉，也出现由递告引发的案件。688年太后加号圣母神皇，洛阳宫城明堂建成。此后朝廷更改岁首、颁行新字。到690年，李旦由皇帝退为皇嗣，武氏改国号为周。阅读史书时，可以将官署、礼仪称号与正式国号分别按年看。",
           "sources": [
             "v231_t203",
             "v43t_jts7",
-            "v231_pei"
+            "v231_pei",
+            "v232_t204",
+            "v43t_jts6",
+            "v232_hall",
+            "v232_script"
           ]
         },
         {
@@ -313878,7 +315460,10 @@
         "v230_silla7",
         "v231_t203",
         "v43t_jts7",
-        "v231_pei"
+        "v231_pei",
+        "v232_t204",
+        "v232_hall",
+        "v232_script"
       ]
     },
     {
@@ -320061,7 +321646,12 @@
         "t_yaochong",
         "t_taiping",
         "t_peiyan",
-        "t_xujingye"
+        "t_xujingye",
+        "t_liuyizhi",
+        "t_lizhen_yue",
+        "t_wuchengsi",
+        "t_xuehuaiyi",
+        "t_lichong_langye"
       ],
       "events": [
         "v43t_zhongzong_deposed",
@@ -320078,7 +321668,26 @@
         "v231_qianling",
         "v231_shendu",
         "v231_pei_death",
-        "v231_yangzhou_end"
+        "v231_yangzhou_end",
+        "v232_petition",
+        "v232_code",
+        "v232_recommendation",
+        "v232_regency",
+        "v232_box",
+        "v232_yi_case",
+        "v232_relief",
+        "v232_hall_start",
+        "v232_stone",
+        "v232_holy_mother",
+        "v232_bozhou",
+        "v232_yuzhou",
+        "v232_mingtang",
+        "v232_cost",
+        "v232_pledge",
+        "v232_wei_case",
+        "v232_calendar",
+        "v232_characters",
+        "v232_clouds"
       ],
       "sources": [
         "v43t_jts6",
@@ -320087,7 +321696,11 @@
         "v43t_jts48",
         "v43t_jts50",
         "v231_t203",
-        "v231_pei"
+        "v231_pei",
+        "v232_t204",
+        "v232_yi",
+        "v232_hall",
+        "v232_script"
       ],
       "note": "684—690年武太后掌握实权；710—712年为第二次在位，712年传位后太上皇参与政务另见生平。"
     },
@@ -320104,7 +321717,9 @@
         "t_direnjie",
         "t_yaochong",
         "t_taiping",
-        "t_shangguan_waner"
+        "t_shangguan_waner",
+        "t_wuchengsi",
+        "t_xuehuaiyi"
       ],
       "events": [
         "v43t_wuzhou",
@@ -320114,7 +321729,8 @@
         "v43t_shenlong",
         "v91t_exam_expansion",
         "v91t_zhou_capital_fiscal",
-        "v91t_zhou_social_control"
+        "v91t_zhou_social_control",
+        "v232_temples"
       ],
       "sources": [
         "v43t_jts6",
@@ -320122,7 +321738,10 @@
         "v43t_xts083",
         "v60_xts76",
         "v43t_jts48",
-        "v43t_jts50"
+        "v43t_jts50",
+        "v232_t204",
+        "v232_wuclan",
+        "v232_clouds"
       ],
       "note": "武周690—705年单列；此前皇后与临朝太后活动另见生平相关事件。"
     },
