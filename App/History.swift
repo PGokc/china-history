@@ -25,7 +25,7 @@ enum SourceProvenance: String {
         let museumHosts = [
             "dpm.org.cn", "chnmuseum.cn", "npm.gov.tw", "metmuseum.org", "chinamuseum.org.cn",
             "chnmus.net", "gansumuseum.com", "njmuseum.com", "hnmuseum.com", "beilin-museum.com",
-            "bmy.com.cn", "sxhm.com", "kzbwg.cn", "kyuhaku.jp", "npm.edu.tw", "hylae.com"
+            "bmy.com.cn", "sxhm.com", "kzbwg.cn", "kyuhaku.jp", "npm.edu.tw", "hylae.com", "artmuseum.cuhk.edu.hk"
         ]
         if museumHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || title.contains("博物馆") || title.contains("museum") { return .museum }
 

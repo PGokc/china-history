@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV227YonghuiCodeLinksDatedManuscript() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("永徽律疏")
+        let publication = app.buttons["search_event_v43t_yonghui_shuyi"]
+        XCTAssertTrue(publication.waitForExistence(timeout: 10))
+        publication.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "颁新定法制在651年"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v227-yonghui-law-publication", app)
+        let law = app.buttons["eventObject_v43t_tanglaw"]
+        reach(law, in: app)
+        law.tap()
+        XCTAssertTrue(app.images["唐律疏议"].firstMatch.waitForExistence(timeout: 5))
+        shot("v227-yonghui-manuscript", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let catalogue = app.buttons["source_v227_catalogue"]
+        reach(catalogue, in: app)
+        XCTAssertLessThan(catalogue.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        let lastSource = app.buttons["source_v43t_law_overview"]
+        reach(lastSource, in: app)
+        XCTAssertLessThan(lastSource.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v227-yonghui-archive-provenance", app)
+    }
+
+    @MainActor func testV227FangCaseLinksWuPrinceAndDistinguishesEvidence() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("房遗爱等伏诛")
+        let judgment = app.buttons["search_event_v227_executions"]
+        XCTAssertTrue(judgment.waitForExistence(timeout: 10))
+        judgment.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "对他的实际参与缺独立材料"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v227-fang-case-evidence", app)
+        let wuPrince = app.buttons["explore_t_like"]
+        reach(wuPrince, in: app)
+        wuPrince.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["同母弟的处分另有记录"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "同母弟蜀王李愔被废为庶人"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v227-wu-prince-article", app)
+    }
+
     @MainActor func testV226SearchOrdersZhenguanEventsByRecordedMonth() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

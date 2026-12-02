@@ -5314,3 +5314,31 @@ if d['version']>=200:
  for pid in ['t_ashinasheer','t_tumidu','t_mazhou']:
   assert len(articles[pid]['sections'])>=5 and all(chapter['events'] and chapter['sources'] for chapter in articles[pid]['sections'])
  print('V200 PASS: late Zhenguan governance, levies, accession and temple construction have distinct dated records')
+
+if d['version']>=201:
+ yonghui={row['id']:row for row in d['events']}
+ steps={'queen':650,'audiences':650,'chebi':650,'relief':651,'border':651,'regulations':651,
+        'court_return':652,'heir':652,'households':652,'law_order':652,'investigation':653,
+        'executions':653,'aftermath':653,'classics':653,'drought':653,'rebellion':653,
+        'yanta':653,'flood':654,'wall':654}
+ assert all(yonghui['v227_'+key]['sortYear']==year for key,year in steps.items())
+ law_steps=['v227_regulations','v227_law_order','v43t_yonghui_shuyi']
+ assert [yonghui[eid]['sortYear'] for eid in law_steps]==[651,652,653]
+ assert all(yonghui[eid]['objects']==['v43t_tanglaw'] for eid in law_steps)
+ law=next(obj for obj in d['objects'] if obj['id']=='v43t_tanglaw')
+ assert {'v227_catalogue','v227_yuan','v227_trialtext'}<=set(law['sources'])
+ assert '1747' in law['body']
+ Image.open(image_path(law['image'])).verify()
+ assert yonghui['v227_yanta']['objects']==['v227_obj_yanta'] and yonghui['v225_stele']['sortYear']==672
+ assert '缺独立材料' in yonghui['v227_executions']['impact']
+ contexts={row['person']:row for row in d['reignContexts']}
+ assert {'v227_'+key for key in steps}<=set(contexts['t_gaozong']['events'])
+ figures={'t_chusuiliang','t_wang_empress','t_like','t_gaoyang','t_fangyiai'}
+ assert figures<=set(contexts['t_gaozong']['people'])
+ for pid in figures:
+  assert len(articles[pid]['sections'])==6
+  assert all(part['people'] and part['events'] and part['sources'] for part in articles[pid]['sections'])
+ family={(row['from'],row['to'],row['kind']) for row in d['familyLinks']}
+ assert {('t_gaozong','t_wang_empress','spouse'),('t_gaoyang','t_fangyiai','spouse'),
+         ('t_like','t_taizong','father'),('t_fangyiai','t_fangxuanling','father')}<=family
+ print('V201 PASS: Yonghui separates code revision, commentary, case outcomes and the physical transmission of the law')
