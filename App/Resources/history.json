@@ -1,5 +1,5 @@
 {
-  "version": 256,
+  "version": 257,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4343,7 +4343,12 @@
       "note": "重要任事据正史核查；宫廷指控、史家评价及神异叙事不作为无争议事实。",
       "parent": null,
       "sources": [
-        "v43t_jts174"
+        "v43t_jts174",
+        "v283_wen",
+        "v282_chron",
+        "v283_dey",
+        "v282_guo",
+        "v283_wei"
       ],
       "dynasty": "tang"
     },
@@ -28916,7 +28921,10 @@
         "v272_pei",
         "v43t_jts14",
         "v272_wang",
-        "v273_b"
+        "v273_b",
+        "v283_wen",
+        "v282_chron",
+        "v283_zao"
       ]
     },
     {
@@ -28954,7 +28962,11 @@
         "v272_niu",
         "v271_t237",
         "v272_exam",
-        "v272_pei"
+        "v272_pei",
+        "v282_chron",
+        "v283_wen",
+        "v283_yang",
+        "v283_wei"
       ]
     },
     {
@@ -29701,7 +29713,10 @@
         "v280_zai",
         "v279_chron",
         "v279_jing",
-        "v280_liu"
+        "v280_liu",
+        "v283_wen",
+        "v282_chron",
+        "v283_yang"
       ]
     },
     {
@@ -29940,6 +29955,98 @@
         "v279_chron",
         "v275_pei",
         "v281_yin"
+      ]
+    },
+    {
+      "id": "t_songshenxi",
+      "name": "宋申锡",
+      "call": "翰林出身的宰相，受诬后外贬开州，身后追复",
+      "summary": "文宗太和四年拜相，次年被诬为谋立漳王。京兆、大理和言官请求外廷复核，宋申锡最终外贬，开成元年追复官爵。",
+      "note": "太和五年事分传告、初贬、请求复核与终处分，史书分月不同。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v283_song",
+        "v282_chron",
+        "v283_wen",
+        "v283_cui"
+      ]
+    },
+    {
+      "id": "t_cuixuanliang",
+      "name": "崔玄亮",
+      "call": "散骑常侍，率同僚请把宋申锡案转交法司",
+      "summary": "曾任御史和州刺史，文宗朝入为谏议大夫、散骑常侍。宋申锡遭诬，崔玄亮与同僚请求由外廷覆核。",
+      "note": "史书所载是请求移审，不能由此断定交法司重新审结。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v283_cui",
+        "v283_song",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "id": "t_wenzao_tang",
+      "name": "温造",
+      "call": "历任御史、兴元节帅和东都留守",
+      "summary": "曾奉使河北、出守朗州及任御史。李绛在兴元军变中遇害后，温造受命出镇，处置军变余事。离兴元后又在河阳理渠。",
+      "note": "兴元军变、接任后的处置及官方处分各有文书。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v283_zao",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "id": "t_yangzhicheng",
+      "name": "杨志诚",
+      "call": "卢龙军中逐李载义后领留后，随后获朝廷授节",
+      "summary": "太和五年初在幽州军变中接掌军务。朝廷随后命他为留后，四月授卢龙节度，李载义同时另获山南西道任命。",
+      "note": "军变发生、唐廷确认暂领和正式授职分见不同时间。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v283_yang",
+        "v280_zai",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "id": "t_wangya_tang",
+      "name": "王涯",
+      "call": "先后任翰林、宰相与盐铁使，曾参与复演旧乐",
+      "summary": "历任翰林、方镇及财计官。文宗朝曾按旧工所传整理乐舞，王播死后接领盐铁，又请调整部分州的冶税归属。",
+      "note": "史传所载云韶乐与本纪新乐演奏可以互参，题名和记日各有来源。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "中晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v283_ya",
+        "v283_wen"
       ]
     }
   ],
@@ -43755,6 +43862,54 @@
       "title": "《旧唐书》卷一百三十三·李听传",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷133#子_聽",
       "note": "用于核对李听在横海、魏博及此后的调任。"
+    },
+    {
+      "id": "v283_wen",
+      "title": "《旧唐书》卷十七下·文宗纪",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷17下",
+      "note": "太和四、五年本纪载军镇、赈济、归民、司法与朝议。"
+    },
+    {
+      "id": "v283_song",
+      "title": "《旧唐书》卷一百六十七·宋申锡传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷167#宋申錫",
+      "note": "载宋申锡进用、诬告、朝臣要求覆核及后来追复官爵。"
+    },
+    {
+      "id": "v283_cui",
+      "title": "《旧唐书》卷一百六十五·崔玄亮传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷165#崔玄亮",
+      "note": "载崔玄亮历任监察官和州刺史，及文宗朝请将宋案交法司。"
+    },
+    {
+      "id": "v283_zao",
+      "title": "《旧唐书》卷一百六十五·温造传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷165#温造",
+      "note": "载温造出使河北、任御史以及兴元与河阳任事。"
+    },
+    {
+      "id": "v283_yang",
+      "title": "《旧唐书》卷一百八十·杨志诚传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷180#楊志誠",
+      "note": "载杨志诚在卢龙的任职、逐帅及朝廷先授留后再授节度。"
+    },
+    {
+      "id": "v283_ya",
+      "title": "《旧唐书》卷一百六十九·王涯传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷169#王涯",
+      "note": "载王涯历任及据旧乐复演、盐铁与铜铁冶任事。"
+    },
+    {
+      "id": "v283_wei",
+      "title": "李德裕《论维州归降及悉怛谋事状》",
+      "url": "https://zh.wikisource.org/wiki/論大和五年八月將故維州城歸降淮詔却執送本蕃就戮人吐蕃城副使悉怛謀狀",
+      "note": "《全唐文》收李德裕后来追述。题称八月，编年和本纪系于九月。"
+    },
+    {
+      "id": "v283_dey",
+      "title": "《旧唐书》卷一百七十四·李德裕传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷174",
+      "note": "载李德裕任西川及奏议，和编年及本人事状对勘。"
     }
   ],
   "relations": [
@@ -152879,7 +153034,8 @@
         "v280_zai"
       ],
       "objects": [
-        "v277_obj_hebei"
+        "v277_obj_hebei",
+        "v283_obj_lulong"
       ]
     },
     {
@@ -154766,7 +154922,8 @@
         "v280_wen"
       ],
       "objects": [
-        "v282_obj_chengdu"
+        "v282_obj_chengdu",
+        "v283_obj_xingyuan"
       ]
     },
     {
@@ -154793,7 +154950,8 @@
         "v282_nz"
       ],
       "objects": [
-        "v282_obj_chengdu"
+        "v282_obj_chengdu",
+        "v283_obj_returnees"
       ]
     },
     {
@@ -154852,7 +155010,8 @@
         "v282_nz"
       ],
       "objects": [
-        "v282_obj_chengdu"
+        "v282_obj_chengdu",
+        "v283_obj_returnees"
       ]
     },
     {
@@ -154899,6 +155058,1053 @@
         "v280_wen"
       ],
       "objects": []
+    },
+    {
+      "id": "v283_niu_in",
+      "year": "太和四年正月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "牛僧孺自武昌入朝，再任宰相",
+      "body": "牛僧孺从武昌军来朝，经李宗闵推荐，获授兵部尚书、同平章事。",
+      "impact": "这次入相与他在敬宗时出领武昌相接；次年的卢龙和维州争议发生在此次任内。",
+      "people": [
+        "t_wenzong",
+        "t_niusengru"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "任命牛僧孺入相",
+        "t_niusengru": "由武昌入朝受任"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": [
+        "v283_obj_lulong",
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v283_ya_salt",
+      "year": "太和四年正月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "王播卒，王涯继领盐铁转运",
+      "body": "本纪记盐铁转运使王播去世，随后命王涯承接盐铁转运。",
+      "impact": "是财计使职交代。王涯后来另提若干州铜铁冶的税额问题。",
+      "people": [
+        "t_wenzong",
+        "t_wangya_tang",
+        "t_wangbo"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命王涯接领使职",
+        "t_wangya_tang": "接领盐铁转运",
+        "t_wangbo": "卒于任上"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_ya"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_lu_king",
+      "year": "太和四年正月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "文宗封长子李永为鲁王",
+      "body": "文宗纪记封长男永为鲁王，另记其母王氏为昭仪。",
+      "impact": "鲁王是此时封爵；李永立为太子另在太和六年。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_xing_release",
+      "year": "太和四年二月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "援蜀新募兵回兴元后奉诏撤遣",
+      "body": "援兵尚未到蜀，南诏已经退去。编年记李绛谕知撤遣之命，并给新募者廪麦。",
+      "impact": "发援兵、新募军士归镇及撤销临时员额是连续的三个环节。",
+      "people": [
+        "t_wenzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏撤额",
+        "t_lijiang": "向新募军士传达并给付"
+      },
+      "sources": [
+        "v282_chron"
+      ],
+      "objects": [
+        "v283_obj_xingyuan",
+        "v283_obj_returnees"
+      ]
+    },
+    {
+      "id": "v283_xing_mutiny",
+      "year": "太和四年二月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "兴元军变，李绛和僚属遇害",
+      "body": "军中不满撤遣及给付，随后发生变乱。节度使李绛和观察判官薛齐、推官赵存约等遇害。",
+      "impact": "监军的上报与朝官后来陈述需分开阅读，不据单一奏报认定责任。",
+      "people": [
+        "t_wenzong",
+        "t_lijiang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收到兴元奏报",
+        "t_lijiang": "任节帅时遇害"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_zao"
+      ],
+      "objects": [
+        "v283_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v283_zao_appointed",
+      "year": "太和四年二月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷任温造接管兴元军府",
+      "body": "李绛遇害后，朝廷任温造为山南西道节度使。",
+      "impact": "授任发生在二月，接管后的处置另见三月。",
+      "people": [
+        "t_wenzong",
+        "t_wenzao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命温造接任",
+        "t_wenzao_tang": "受任山南西道"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v283_zao"
+      ],
+      "objects": [
+        "v283_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v283_xing_aftermath",
+      "year": "太和四年三月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "温造奏报兴元处置，监军杨叔元流康州",
+      "body": "温造到镇后处置大批新募军士。官书又记朝廷将监军杨叔元流康州。",
+      "impact": "列传、编年和奏报的人数详略不同。不能把被处置的所有新募军士都认定为同一责任。",
+      "people": [
+        "t_wenzong",
+        "t_wenzao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏流杨叔元",
+        "t_wenzao_tang": "处置并奏报"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_zao"
+      ],
+      "objects": [
+        "v283_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v283_river_trade",
+      "year": "太和四年三月起（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "柳公绰领河东期间接待回鹘市马使",
+      "body": "编年在柳公绰出领河东后记回鹘使李畅以马互市，河东方面接待并约束来使队伍。",
+      "impact": "该条连同出镇叙写，未另给到境日期。史书所称马数不宜径作成交账册。",
+      "people": [
+        "t_wenzong",
+        "t_liugongchuo"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "时任柳公绰为河东节帅",
+        "t_liugongchuo": "在河东接待互市使"
+      },
+      "sources": [
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_shatuo",
+      "year": "太和四年春后（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "柳公绰请任朱邪执宜守代北",
+      "body": "柳公绰奏以沙陀首领朱邪执宜担任阴山都督、代北行营招抚使，居云、朔边地。",
+      "impact": "这是唐朝给地方首领的官职和防务安排。修复废府另见编年叙事。",
+      "people": [
+        "t_wenzong",
+        "t_liugongchuo"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时见河东奏请",
+        "t_liugongchuo": "提议任朱邪执宜"
+      },
+      "sources": [
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_xi_chief",
+      "year": "太和四年四月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李载义击退犯幽州的奚兵，送茹羯入朝",
+      "body": "《资治通鉴》记奚寇幽州，李载义击败并获茹羯，本纪后来记茹羯受官。",
+      "impact": "李载义本传概记抗契丹并获名王；奚王茹羯称谓据本纪及编年。",
+      "people": [
+        "t_wenzong",
+        "t_lizaiyi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "朝廷受报",
+        "t_lizaiyi": "出兵应对幽州边事"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v280_zai"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v283_silk_reduced",
+      "year": "太和四年五月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "度支奉诏减少西川岁造绫罗锦",
+      "body": "本纪载诏在旧岁造额内核减西川绫罗锦，列出旧额与减额。",
+      "impact": "可见定额调整。旧额、减额和实际已织造数量有别。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏减少岁造定额"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v282_obj_silk"
+      ]
+    },
+    {
+      "id": "v283_prisons",
+      "year": "太和四年六月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷要求监察官纠举诸司久系不决",
+      "body": "本纪六月敕尚书左右丞和监察御史纠举诸司刑狱积滞。此前五月旱，另有疏理系囚。",
+      "impact": "分别属于监察积案和遇灾疏囚，不宜一律理解为释放。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "令纠举积案"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_song_in",
+      "year": "太和四年七月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宋申锡由尚书丞入相",
+      "body": "文宗以宋申锡为同平章事。列传和编年把任用与文宗不满内官掌权相联系。",
+      "impact": "入相任命有本纪可核，私下询问的具体内容来自史家记述。",
+      "people": [
+        "t_wenzong",
+        "t_songshenxi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "授同平章事",
+        "t_songshenxi": "由尚书丞入相"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_song",
+        "v282_chron"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_taiyuan_grain",
+      "year": "太和四年七月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "太原饥，官府发粟三万石赈济",
+      "body": "文宗纪记录太原饥荒，赈粟三万石。",
+      "impact": "记载是此次赈粮数。太和五年正月另有太原赈粟，不能把两次合写成一诏。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时命赈太原"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_fuzhou_flood",
+      "year": "太和四年八月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "鄜州水灾，本纪记居民家户溺没",
+      "body": "文宗纪载鄜州发生水灾，并记受害居民家户。",
+      "impact": "史书以家数报告受害情形，不能直接换算死亡人数。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时鄜州受水灾"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_textile_buy",
+      "year": "太和四年八月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷拨内库绫绢给户部和籴",
+      "body": "文宗纪记从内库拨绫绢三十万匹给户部用于和籴，即官府组织购粮。",
+      "impact": "拨的是织物，最终买到多少粮仍需不同账册。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "拨给户部用于购粮"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_yunshao",
+      "year": "太和四年八月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "会昌殿奏新乐，王涯传另记云韶乐的排演",
+      "body": "文宗纪八月记会昌殿奏新乐。王涯本传把访旧工、择开元雅乐与会昌殿演奏联系起来。",
+      "impact": "可对读演奏日期和排演过程。新乐名目据本传补读。",
+      "people": [
+        "t_wenzong",
+        "t_wangya_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在会昌殿听演奏",
+        "t_wangya_tang": "在本传记述中经办乐事"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_ya"
+      ],
+      "objects": [
+        "v283_obj_music"
+      ]
+    },
+    {
+      "id": "v283_shu_granary",
+      "year": "太和四年九月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "舒州三县发水，朝廷诏以义仓赈贷",
+      "body": "太湖、宿松、望江等县水灾，朝廷令从义仓贷给。",
+      "impact": "本纪明记赈贷，与直接发粟、以绫绢购粮是不同办法。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命以义仓赈贷"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_ya_metal",
+      "year": "太和四年九月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "王涯请重新厘定部分州铜铁冶税",
+      "body": "王涯传记其仍主盐铁，提出以建中旧例处理兖、郓、淄、青、濮等州旧有铜铁冶税额。",
+      "impact": "从奏准可以确认归属和定额的处理方向，不能由此推定每个矿冶的产量。",
+      "people": [
+        "t_wenzong",
+        "t_wangya_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "准奏厘定冶税",
+        "t_wangya_tang": "以盐铁使提出"
+      },
+      "sources": [
+        "v283_ya",
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_deyu_shu",
+      "year": "太和四年十月（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郭钊因病求代，李德裕任西川节度使",
+      "body": "李德裕由义成赴西川，郭钊改入为太常卿。",
+      "impact": "这是南诏撤军后的任免。此前郭钊与南诏交涉，归民在李德裕接任之后另有奏报。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu",
+        "t_guozhao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "调李德裕赴西川",
+        "t_lideyu": "从义成出任",
+        "t_guozhao_tang": "因病求替"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v282_guo",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_returnees",
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v283_border_tower",
+      "year": "太和四年冬（830）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李德裕到西川后建筹边楼，访查边地",
+      "body": "编年记李德裕到任后绘蜀地形，向熟悉边事者询问山川、政区与往来情形。",
+      "impact": "是接任后了解防务的记录，和以后维州是否接收的朝议分开。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时西川战后治理",
+        "t_lideyu": "在西川访查边境"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_returnees",
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v283_deyu_jing",
+      "year": "太和四年十二月（830—831）",
+      "sortYear": 830,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "殷侑请废景州为景平县",
+      "body": "本纪载沧州殷侑请将景州改作景平县。",
+      "impact": "本条明记呈请。具体裁并和赋籍变化还需参看后续诏令。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "朝廷收到调整行政区划请求",
+        "t_yinyou_tang": "上请改州为县"
+      },
+      "sources": [
+        "v283_wen",
+        "v281_yin"
+      ],
+      "objects": [
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v283_lulong_mutiny",
+      "year": "太和五年正月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "卢龙军变，李载义去幽州，杨志诚掌军务",
+      "body": "李载义被部将杨志诚逐出，先往易州。杨志诚在军中接掌军务。",
+      "impact": "军变当月的实际管领、留后命和四月正式授职分开记录。",
+      "people": [
+        "t_wenzong",
+        "t_lizaiyi",
+        "t_yangzhicheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时接报",
+        "t_lizaiyi": "在军变后离开幽州",
+        "t_yangzhicheng": "接掌军务"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v283_yang",
+        "v280_zai"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v283_taiyuan_grain_again",
+      "year": "太和五年正月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "太原旱，诏赈粟十万石",
+      "body": "文宗纪记太原因旱受赈，赈粟十万石。",
+      "impact": "前一年太原饥赈的三万石属于另一笔记录。不能以两数相加为一次拨付。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时命赈太原旱灾"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_yichang_name",
+      "year": "太和五年正月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷赐沧齐德所领节镇名义昌军",
+      "body": "本纪和编年记赐名义昌军，前条所称沧德或沧齐德可对读。",
+      "impact": "赐军名与治下州县沿革各有记录，不能由改名判断所有辖境当月更改。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "给节镇赐军名",
+        "t_yinyou_tang": "任事于该军镇"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v281_yin"
+      ],
+      "objects": [
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v283_lulong_interim",
+      "year": "太和五年二月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李载义入朝保官称，杨志诚获卢龙留后之命",
+      "body": "朝廷以李载义仍为太保、同平章事。编年同时记杨志诚为卢龙留后。",
+      "impact": "前帅入朝后的官称和新主暂领是两项并行安排，四月另有正式授节。",
+      "people": [
+        "t_wenzong",
+        "t_lizaiyi",
+        "t_yangzhicheng",
+        "t_niusengru"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "处置卢龙新旧两帅",
+        "t_lizaiyi": "入朝仍得官称",
+        "t_yangzhicheng": "获授留后",
+        "t_niusengru": "参与卢龙换帅朝议"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_yang",
+        "v280_zai"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v283_song_accused",
+      "year": "太和五年二月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王守澄奏豆卢著所告，宋申锡被诬",
+      "body": "神策军虞候豆卢著告宋申锡与漳王有谋，王守澄奏入。史书归为郑注等诬构。",
+      "impact": "告发内容是指控。编年、本纪与宋申锡传都保留了此案的诬构性质。",
+      "people": [
+        "t_wenzong",
+        "t_songshenxi",
+        "t_wangshoucheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "听取告发并命追究",
+        "t_songshenxi": "受到诬告",
+        "t_wangshoucheng": "向文宗奏告"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_song"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_song_removed",
+      "year": "太和五年二至三月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宋申锡先罢相，改太子右庶子",
+      "body": "本纪把初贬接记二月，编年系三月。宋申锡先由宰相改太子右庶子。",
+      "impact": "太子右庶子是第一道任免，开州司马是后续处分。",
+      "people": [
+        "t_wenzong",
+        "t_songshenxi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "先免宋申锡相职",
+        "t_songshenxi": "由宰相改右庶子"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_song"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_cui_review",
+      "year": "太和五年二至三月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "崔玄亮等请交法司覆核宋申锡案",
+      "body": "崔玄亮与同僚入对，请勿在禁中讯鞫，将案交给外廷法司。此前京兆、大理亦请外廷核实。",
+      "impact": "这条记录的是覆核请求。最终处分另见诏令，不能从请求推出完整移审已经实行。",
+      "people": [
+        "t_wenzong",
+        "t_cuixuanliang",
+        "t_songshenxi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "听取群臣进言",
+        "t_cuixuanliang": "率同僚请交法司",
+        "t_songshenxi": "案由仍待核"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_cui",
+        "v283_song"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_song_exiled",
+      "year": "太和五年二至三月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宋申锡贬开州司马，漳王降巢县公",
+      "body": "文宗最终以宋申锡为开州司马，漳王李湊降巢县公。本纪系二月，编年系三月。",
+      "impact": "宋申锡先罢相、后贬开州，身后追复又是后事。",
+      "people": [
+        "t_wenzong",
+        "t_songshenxi",
+        "t_cuixuanliang",
+        "t_niusengru"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下达终处分",
+        "t_songshenxi": "贬开州司马",
+        "t_cuixuanliang": "此前主张外廷覆核",
+        "t_niusengru": "复议中质疑指控"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_song",
+        "v283_cui"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v283_lulong_appointed",
+      "year": "太和五年四月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杨志诚正式领卢龙，李载义改山南西道",
+      "body": "朝廷授卢龙留后杨志诚为卢龙节度使；命李载义领山南西道，代温造。",
+      "impact": "已有正月军变和二月暂领命。这一回是正式任命，并另外安置离镇的李载义。",
+      "people": [
+        "t_wenzong",
+        "t_yangzhicheng",
+        "t_lizaiyi",
+        "t_wenzao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "改任两镇节度",
+        "t_yangzhicheng": "由留后获正式任职",
+        "t_lizaiyi": "改领山南西道",
+        "t_wenzao_tang": "离任山南西道"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_yang",
+        "v280_zai"
+      ],
+      "objects": [
+        "v283_obj_lulong",
+        "v283_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v283_court_record",
+      "year": "太和五年四月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "诏中书门下按季向史馆送时政记录",
+      "body": "本纪记文宗要求涉及政刑的奏事和临时处置随时记下，每季送史馆。",
+      "impact": "诏文说明谁负责记录及送交频次，具体记录存佚另需查考。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "令近臣记录政事并送史馆"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_temple_repair",
+      "year": "太和五年五月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "太庙屋漏，韦温谏复交有司修缮",
+      "body": "太庙两室漏雨。文宗先命中使带工、调用内廷工料；韦温以宗庙事务应由有司主管进谏，文宗改令有司修奉。",
+      "impact": "这条有先命、进谏和改命三个环节，说明官署职责争论如何影响工程。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "听进谏后改命有司"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_shu_return",
+      "year": "太和五年五月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "南诏放还蜀人，李德裕奏报约四千人归来",
+      "body": "本纪记西川奏报，南诏放还先前被掳的百姓、工匠与僧道，约四千人。编年记李德裕此前遣使交涉。",
+      "impact": "约四千为此次归来所报人数。无法从两书得知全部被掳者的去向。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到西川奏报",
+        "t_lideyu": "遣使交涉并奏报"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_returnees",
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v283_zizhou_flood",
+      "year": "太和五年六月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "玄武江水涨，梓州报告城内外民居受灾",
+      "body": "本纪载东川上报玄武江涨水、梓州受灾，居民房舍被冲毁。",
+      "impact": "东川是地方奏报。次月赈给两川为另行派使。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到东川灾情奏报"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_two_chuan_relief",
+      "year": "太和五年七月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "东西两川发水，朝廷遣使宣抚赈给",
+      "body": "本纪载朝廷因两川水灾派人宣抚赈给。此前六月载东川的梓州受水害。",
+      "impact": "能确定赈给命令和地域，沿线各州所领数量仍需查。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下令遣使赴两川赈给"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
+    },
+    {
+      "id": "v283_yuan_dies",
+      "year": "太和五年八月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "元稹卒于武昌节度使任上",
+      "body": "本纪记武昌军节度使元稹八月卒。",
+      "impact": "元稹晚年在武昌任事；与白居易等的诗文往来另见本传和文集。",
+      "people": [
+        "t_wenzong",
+        "t_yuanzhen"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时元稹去世",
+        "t_yuanzhen": "卒于武昌节度使任上"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v283_zao_canal",
+      "year": "太和五年秋（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "温造改领河阳后奏浚古秦渠枋口堰",
+      "body": "本纪八月记温造调河阳，本传在九月记调任并叙开浚怀州旧渠，灌益济源等四县。",
+      "impact": "渠堰、役工与灌溉范围来自本传。调任月份异文以秋概系。",
+      "people": [
+        "t_wenzong",
+        "t_wenzao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时见河阳整治水利",
+        "t_wenzao_tang": "在河阳任内奏开浚旧渠"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_zao"
+      ],
+      "objects": [
+        "v281_obj_fields"
+      ]
+    },
+    {
+      "id": "v283_weizhou_surrender",
+      "year": "太和五年八至九月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "维州副使悉怛谋请降，李德裕遣人接管州城",
+      "body": "悉怛谋携部众归唐，李德裕遣人进驻维州，并将此事上奏。",
+      "impact": "李德裕后来奏状题称八月，文宗纪与编年系九月，暂按两种记法标示。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "收到西川奏报",
+        "t_lideyu": "先派人接管再奏"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_wei",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v283_weizhou_reverse",
+      "year": "太和五年秋（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷命退还维州并交还悉怛谋等",
+      "body": "李德裕主张接纳，牛僧孺援引唐蕃和约与关中防务反对。文宗命退还州城并交还降人，史书记悉怛谋等被吐蕃处死。",
+      "impact": "退城和交人是两项处置。李德裕后来上奏追论，不等同于当时命令。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu",
+        "t_niusengru"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命退城并交人",
+        "t_lideyu": "此前主张接纳，后来追论",
+        "t_niusengru": "以守约和边防为由反对接纳"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_wei",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v283_qingshui_move",
+      "year": "太和五年十月（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "沧州清池县移入南罗城",
+      "body": "文宗纪记清池县迁入沧州南罗城。殷侑本传也写他奏请将子城北的县治移到南郭。",
+      "impact": "迁县治和此前沧州地区复耕关系可并读，迁址并不等于全县人户同时搬迁。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时州县迁治",
+        "t_yinyou_tang": "本传记奏迁清池县治"
+      },
+      "sources": [
+        "v283_wen",
+        "v281_yin"
+      ],
+      "objects": [
+        "v282_obj_recovery"
+      ]
+    },
+    {
+      "id": "v283_tax_request",
+      "year": "太和五年岁末（831）",
+      "sortYear": 831,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "多道因水害请蠲秋租",
+      "body": "本纪岁终总录称淮南、浙东西、荆襄、鄂岳、剑南东川等地发水伤稼，因而请蠲秋租。",
+      "impact": "史书在此记录的是奏请。各道后续实际获准程度需要另查。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收到多地蠲租请求"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_granaries"
+      ]
     }
   ],
   "objects": [
@@ -165135,6 +166341,162 @@
         "v282_chron",
         "v280_wen",
         "v282_du"
+      ]
+    },
+    {
+      "id": "v283_obj_song_case",
+      "title": "宋申锡案与法司复核之请",
+      "subtitle": "先有禁中指控，后来为什么有多名朝臣要求外廷覆核",
+      "people": [
+        "t_songshenxi",
+        "t_cuixuanliang",
+        "t_wenzong",
+        "t_wangshoucheng",
+        "t_niusengru"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "指控怎样到皇帝面前\n\n史书记郑注构陷宋申锡与漳王，神策军虞候豆卢著告发，中尉王守澄奏入。召见宰相时名单没有宋申锡，相关人员在禁中受讯。告状所称的谋反与史书归为诬构，分别是指控内容和记载者判断。\n\n崔玄亮等人要求什么\n\n京兆尹崔琯、大理卿王正雅以及崔玄亮等言官，请将案件交外廷法司复核。并非只有一人发言，也没有证据表明请求落实为完整外廷重审。编年还记牛僧孺在复议时质疑谋反之说。\n\n结果怎样分阶段看\n\n宋申锡先罢相为右庶子，后贬开州司马，漳王降巢县公。本纪将处置并在二月，编年将后段系在三月。宋申锡死于贬所，开成元年才获追复。",
+      "note": "并读《旧唐书》文宗纪、宋申锡传、崔玄亮传和《资治通鉴》。",
+      "sources": [
+        "v283_wen",
+        "v283_song",
+        "v283_cui",
+        "v282_chron"
+      ]
+    },
+    {
+      "id": "v283_obj_xingyuan",
+      "title": "兴元募兵、撤遣与军变",
+      "subtitle": "南诏已退，援兵为什么在回镇后仍成为问题",
+      "people": [
+        "t_lijiang",
+        "t_wenzao_tang",
+        "t_wenzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为何临时募兵\n\n南诏进成都时，山南西道也被调发援兵。编年记李绛在兴元募千人，未及抵达蜀川，南诏已退。临时增募与军镇原定员额有别。\n\n撤遣以后发生什么\n\n朝廷命遣散新募兵。编年记李绛告知诏旨、给廪麦，监军杨叔元又以给付少激起不满。随后军变，李绛和僚属遇害。杨叔元上报的理由与朝臣后来申说不相同。\n\n接任与问责\n\n朝廷另任温造接管兴元。官书载他对新募军士大规模处置，杨叔元被流康州。各种死伤人数以奏报和编年所载为限，不能把全体新募军士都认作同一责任。",
+      "note": "据《资治通鉴》及《旧唐书》文宗纪、温造传。",
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v283_zao"
+      ]
+    },
+    {
+      "id": "v283_obj_returnees",
+      "title": "李德裕奏报南诏放还蜀人",
+      "subtitle": "从西川遭掳到部分居民、工匠和僧道归来",
+      "people": [
+        "t_lideyu",
+        "t_guozhao_tang",
+        "t_wenzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "事起于何时\n\n太和三年冬南诏进入成都外郭，撤退时掳走居民与工匠。郭钊与南诏接触并报告退兵。太和四年郭钊以病求代，李德裕接任西川。\n\n怎样知道有人回来了\n\n太和五年五月李德裕奏报，通过遣使交涉，南诏放还原被掳者约四千人。本纪明确提到百姓、工匠和僧道，编年也记归来的人数。\n\n约四千指什么\n\n这是此次奏报所称返回人数。没有前后同口径的名单，无法以此推算全部被掳者有多少已归、多少未归，也不能确定每人回到的原居地。",
+      "note": "据《旧唐书》文宗纪和郭钊传、《资治通鉴》两年相关记事。",
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v282_guo",
+        "v283_dey"
+      ]
+    },
+    {
+      "id": "v283_obj_granaries",
+      "title": "太和四、五年的赈粮、和籴与义仓",
+      "subtitle": "遇到旱涝，直接发粮、购粮和借粮各是什么办法",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "太原如何用粟赈饥\n\n太和四年七月，本纪记太原饥，发粟三万石。次年正月太原又因旱赈粟十万石。两次分属不同年日，不能只从数额增长推断灾情变化多少。\n\n绫绢怎样变为粮食\n\n太和四年八月，朝廷拨内库绫绢给户部用于和籴，即由官府组织购粮。这条给出拨付物资和用途，未列成交粮价。九月舒州水灾则下诏从义仓贷给，是不同办法。\n\n还有哪些地方见于本纪\n\n太和五年东川奏梓州遭水涨损屋，次月朝廷遣使宣抚赈给两川。年末多道因水害请蠲秋租，奏请与是否获准各有证据。",
+      "note": "以《旧唐书》文宗纪逐条核对地域、月份以及动词。",
+      "sources": [
+        "v283_wen"
+      ]
+    },
+    {
+      "id": "v283_obj_lulong",
+      "title": "卢龙逐帅后，留后与节度怎样交替",
+      "subtitle": "杨志诚在幽州获得军中支持，朝廷如何分别安排两人",
+      "people": [
+        "t_yangzhicheng",
+        "t_lizaiyi",
+        "t_niusengru",
+        "t_wenzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "正月先变的是幽州军府\n\n李载义在卢龙被部将杨志诚逐出，先往易州。官书将军中推举和朝廷命令分记，《旧唐书》杨志诚传还记由嘉王遥领、杨志诚留后的安排。\n\n朝廷还怎样安排李载义\n\n李载义入朝后仍得太保、同平章事等官称，文宗另予优礼。魏博此前也有军中暂领后获命的情况，具体安排随人随镇而异。\n\n四月再授节度\n\n朝廷命杨志诚为卢龙节度，同时让李载义去山南西道接温造。由暂领到正式任命和旧帅另有任使，是同一轮调度的两面。",
+      "note": "据《旧唐书》文宗纪、李载义及杨志诚传，并读《资治通鉴》。",
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_yang",
+        "v280_zai"
+      ]
+    },
+    {
+      "id": "v283_obj_weizhou",
+      "title": "维州请降、退城与交还悉怛谋",
+      "subtitle": "李德裕与牛僧孺的意见各依据什么，谁承担了后果",
+      "people": [
+        "t_lideyu",
+        "t_niusengru",
+        "t_wenzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "请降和进驻的时间\n\n吐蕃维州副使悉怛谋请降，李德裕遣人接管州城并报朝廷。其后来奏状题称八月，文宗纪和编年系在九月，按来源保留不同记法。\n\n朝臣在争论什么\n\n李德裕看重维州的边地地位。牛僧孺从唐蕃此前和好及关中所受压力出发，主张放弃接收。朝廷最终命退还州城，并将悉怛谋及随来者交还。\n\n决定对降人有什么影响\n\n史书记降人被吐蕃处死。李德裕后来追论此事，认为此举有负降人并妨碍后来归附，奏状保存当事者的意见。朝廷当时命令、降人遭遇和后来追论应顺序阅读。",
+      "note": "据文宗纪、编年和《全唐文》所载李德裕奏状。",
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_wei",
+        "v283_dey"
+      ]
+    },
+    {
+      "id": "v283_obj_music",
+      "title": "云韶乐怎样从旧工传到会昌殿",
+      "subtitle": "太常官访乐工、教乐童，再把乐曲呈给皇帝",
+      "people": [
+        "t_wenzong",
+        "t_wangya_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么要询问旧工\n\n《旧唐书》王涯传载文宗欲听古乐，命王涯访问旧乐工，取开元时雅乐，由学艺乐童演奏，称为云韶乐。\n\n从排演到宫中演奏\n\n本传列王涯及太常、少府经办官，同乐工到梨园亭呈献，后来于会昌殿演奏。文宗纪太和四年八月也记会昌殿奏新乐。\n\n能从文字听见哪些细节\n\n文献让人辨认哪些机关与人员参与，也能认识所谓复古乐曾经过择取、传习和演奏过程。乐谱和演奏细节未随这两条记载保存。",
+      "note": "据《旧唐书》文宗纪、王涯传。",
+      "sources": [
+        "v283_wen",
+        "v283_ya"
       ]
     }
   ],
@@ -196757,10 +198119,55 @@
           "events": [
             "v43t_dazhong_reversal"
           ]
+        },
+        {
+          "id": "t_lideyu_v283_1",
+          "title": "接掌西川后怎样追问被掳人口",
+          "text": "郭钊病求代，朝廷使李德裕领西川。次年李德裕通过遣使交涉，奏报归来者约四千。百姓、工匠和僧道同时见于本纪。此数归于当次奏报，不能用来计算所有被掳者如何安置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_guozhao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_deyu_shu",
+            "v283_shu_return"
+          ],
+          "sources": [
+            "v283_wen",
+            "v282_chron",
+            "v283_dey",
+            "v282_guo"
+          ]
+        },
+        {
+          "id": "t_lideyu_v283_2",
+          "title": "接纳维州何以变成交还州城与降人",
+          "text": "维州副使悉怛谋请降，李德裕派人先入城，后上奏。牛僧孺以唐蕃和好和关中风险反对，文宗命退城并交还降人。李德裕后来追论犹自陈己见，题目月份与本纪有别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_niusengru"
+          ],
+          "events": [
+            "v283_weizhou_surrender",
+            "v283_weizhou_reverse"
+          ],
+          "sources": [
+            "v283_wen",
+            "v282_chron",
+            "v283_wei",
+            "v283_dey"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts174"
+        "v43t_jts174",
+        "v283_wen",
+        "v282_chron",
+        "v283_dey",
+        "v282_guo",
+        "v283_wei"
       ]
     },
     {
@@ -349448,6 +350855,27 @@
             "v273_b",
             "v272_jiang"
           ]
+        },
+        {
+          "id": "t_lijiang_v283_1",
+          "title": "调援归来为何仍有兵额争议",
+          "text": "李绛出领兴元后奉命援蜀，增募军士因南诏撤退而返回。中央命撤临时兵额，李绛告知并给麦。编年又记监军挑动不满，随后爆发军变。监军原奏、朝臣陈述与温造接任后的处置需要各读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wenzao_tang"
+          ],
+          "events": [
+            "v282_relief_armies",
+            "v283_xing_release",
+            "v283_xing_mutiny",
+            "v283_zao_appointed"
+          ],
+          "sources": [
+            "v283_wen",
+            "v282_chron",
+            "v283_zao"
+          ]
         }
       ],
       "sources": [
@@ -349457,7 +350885,10 @@
         "v43t_jts14",
         "v272_t238",
         "v272_wang",
-        "v273_b"
+        "v273_b",
+        "v283_wen",
+        "v282_chron",
+        "v283_zao"
       ]
     },
     {
@@ -349699,13 +351130,39 @@
             "v271_t237",
             "v272_exam"
           ]
+        },
+        {
+          "id": "t_niusengru_v283_1",
+          "title": "为何卢龙和维州引出两种朝议",
+          "text": "牛僧孺由武昌入相后，先就卢龙逐帅主张降命暂领，后来又就维州请降主张退还。他对前一事援引方镇既有关系，对后一事强调唐蕃和好和关中风险。讨论理由各出于具体场景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lizaiyi",
+            "t_lideyu"
+          ],
+          "events": [
+            "v283_niu_in",
+            "v283_lulong_interim",
+            "v283_weizhou_reverse"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_wen",
+            "v283_yang",
+            "v283_wei"
+          ]
         }
       ],
       "sources": [
         "v272_niu",
         "v271_t237",
         "v272_exam",
-        "v272_pei"
+        "v272_pei",
+        "v282_chron",
+        "v283_wen",
+        "v283_yang",
+        "v283_wei"
       ]
     },
     {
@@ -354825,13 +356282,38 @@
             "v280_zai",
             "v280_liu"
           ]
+        },
+        {
+          "id": "t_lizaiyi_v283_1",
+          "title": "离开卢龙后被调到哪里",
+          "text": "太和五年杨志诚逐李载义，李载义先往易州，随后入朝。朝廷仍授太保、同平章事，四月改任山南西道。杨志诚由留后获授节度同月另有命令，旧帅和新任都须分阶段读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_yangzhicheng",
+            "t_wenzao_tang"
+          ],
+          "events": [
+            "v283_lulong_mutiny",
+            "v283_lulong_interim",
+            "v283_lulong_appointed"
+          ],
+          "sources": [
+            "v283_wen",
+            "v282_chron",
+            "v280_zai",
+            "v283_yang"
+          ]
         }
       ],
       "sources": [
         "v280_zai",
         "v279_chron",
         "v279_jing",
-        "v280_liu"
+        "v280_liu",
+        "v283_wen",
+        "v282_chron",
+        "v283_yang"
       ]
     },
     {
@@ -356421,6 +357903,638 @@
         "v282_chron",
         "v275_pei",
         "v281_yin"
+      ]
+    },
+    {
+      "person": "t_songshenxi",
+      "title": "宋申锡案如何从禁中指控走到外贬",
+      "dek": "文宗太和四年拜相，次年被诬为谋立漳王。京兆、大理和言官请求外廷复核，宋申锡最终外贬，开成元年追复官爵。",
+      "sections": [
+        {
+          "id": "t_songshenxi_v283_1",
+          "title": "从校书郎到翰林任事",
+          "text": "宋申锡字庆臣，进士及第后为秘书省校书郎，先在使府任职，后来历监察御史、起居舍人。敬宗朝他又为翰林侍讲学士，文宗朝转知制诰。几项职掌分别涉及文书、记录与内廷讲读，因有这些履历，皇帝能够在召对时直接询问身边事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangshoucheng"
+          ],
+          "events": [
+            "v283_song_in",
+            "v283_song_accused"
+          ],
+          "sources": [
+            "v283_song",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_songshenxi_v283_2",
+          "title": "入相任命与密议如何分别核对",
+          "text": "太和四年七月，本纪列宋申锡为同平章事。宋申锡传和编年另记文宗对内官掌权不满，曾私下与他商议。任相可对到朝廷正式官命，密谈内容多由史传转述。阅读时应保留两种记载的性质，不能反向把一切任命都归于某次密议。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangshoucheng",
+            "t_niusengru"
+          ],
+          "events": [
+            "v283_song_in",
+            "v283_song_accused"
+          ],
+          "sources": [
+            "v283_song",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_songshenxi_v283_3",
+          "title": "告状经过谁的手",
+          "text": "禁军虞候豆卢著告宋申锡与漳王有谋，王守澄将状奏入。《旧唐书》与《资治通鉴》都从郑注等人的作为解释指控何以出现。禁中讯问涉及多人，供述又有史书所谓自诬的情况。告状提出的一套说法不能由后来的供词自动证成。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangshoucheng"
+          ],
+          "events": [
+            "v283_song_accused",
+            "v283_song_removed"
+          ],
+          "sources": [
+            "v283_song",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_songshenxi_v283_4",
+          "title": "为什么有人要求交外廷",
+          "text": "京兆尹崔琯、大理卿王正雅先要求将案出内狱查实。崔玄亮等又在延英请付法司，在意的是受讯地点和谁来审理案件。牛僧孺复议时也质疑谋反说。史书明确录下请求和复议，未见交给外廷重新审结的完整程序，因此须分清进言和执行。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuixuanliang",
+            "t_niusengru",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_song_removed",
+            "v283_cui_review",
+            "v283_song_exiled"
+          ],
+          "sources": [
+            "v283_song",
+            "v283_cui",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_songshenxi_v283_5",
+          "title": "从罢相到开州的时间记法",
+          "text": "宋申锡先改太子右庶子，后贬开州司马；漳王李湊则降巢县公。《旧唐书》文宗纪在二月把几项处分接记，编年将后段系三月。贬官次序可以明确，公历日期不必从单条强定。不同人的处分由各自官职与宗室封爵体现。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_cuixuanliang"
+          ],
+          "events": [
+            "v283_song_accused",
+            "v283_song_removed",
+            "v283_song_exiled"
+          ],
+          "sources": [
+            "v283_song",
+            "v282_chron",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_songshenxi_v283_6",
+          "title": "为何还要读身后追复",
+          "text": "《旧唐书》载宋申锡太和七年卒于开州，开成元年才追复官爵并赠官。这些诏书能说明朝廷如何在他死后改定名位。追复与太和五年的罢相、贬开州时间相隔多年，不能误读为当时已经撤销一切处分。史书后来如何评价其居官，也有另载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_cuixuanliang",
+            "t_wangshoucheng"
+          ],
+          "events": [
+            "v283_song_exiled",
+            "v283_cui_review"
+          ],
+          "sources": [
+            "v283_song",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_song",
+        "v283_wen",
+        "v282_chron",
+        "v283_cui"
+      ]
+    },
+    {
+      "person": "t_cuixuanliang",
+      "title": "崔玄亮为什么主张把案件交给法司",
+      "dek": "曾任御史和州刺史，文宗朝入为谏议大夫、散骑常侍。宋申锡遭诬，崔玄亮与同僚请求由外廷覆核。",
+      "sections": [
+        {
+          "id": "t_cuixuanliang_v283_1",
+          "title": "任御史以前和以后做过什么",
+          "text": "崔玄亮字晦叔，磁州人。贞元年间进士及第，先从事方镇幕府，后任监察御史、侍御史，又历任密、湖、曹三州刺史。监察官、州刺史与后来在朝的散骑常侍各有职掌。用本传对读宋申锡案，可见出面请议的官员具有此前多种任事经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi"
+          ],
+          "events": [
+            "v283_cui_review",
+            "v283_song_in"
+          ],
+          "sources": [
+            "v283_cui",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_cuixuanliang_v283_2",
+          "title": "太和初年何以从太常转到谏职",
+          "text": "《旧唐书》记崔玄亮先为太常少卿，太和四年任谏议大夫，后来为散骑常侍。太常、谏官和常侍位次不同，到案发时，他已经能够直接请求朝廷复议。职位是发言的背景，不等于他能独自主持审讯。由谁办案正是他和同僚请求改变的事项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi"
+          ],
+          "events": [
+            "v283_song_in",
+            "v283_cui_review"
+          ],
+          "sources": [
+            "v283_cui",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_cuixuanliang_v283_3",
+          "title": "禁中起狱为何会引发上疏",
+          "text": "史书记本案先由禁军官员告发，王守澄奏入，禁中讯问相关人员。崔琯和王正雅质疑关键相关者尚未到案，先请外廷查实。崔玄亮等后来同进面对，集中要求交外廷法司。案件由何处发端和应由谁核事实，是本案两类不同的史料问题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_songshenxi",
+            "t_wangshoucheng",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_song_accused",
+            "v283_cui_review"
+          ],
+          "sources": [
+            "v283_song",
+            "v282_chron",
+            "v283_cui"
+          ]
+        },
+        {
+          "id": "t_cuixuanliang_v283_4",
+          "title": "请付法司的论点落在哪里",
+          "text": "崔玄亮本传写他借《孟子》所谈慎刑说明即使众人主张处分，仍须察实后才可以断狱。旧本纪多记群臣伏奏过程，列传保留了辩论理由。既有不同人联署，也有反复请对。读奏议要留意他所争的是查案程序，以及重刑取舍何以需要审慎。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi",
+            "t_niusengru"
+          ],
+          "events": [
+            "v283_song_removed",
+            "v283_cui_review"
+          ],
+          "sources": [
+            "v283_cui",
+            "v283_wen",
+            "v283_song"
+          ]
+        },
+        {
+          "id": "t_cuixuanliang_v283_5",
+          "title": "他的请求最后改变了什么",
+          "text": "史书说文宗听取奏议后再次同宰臣商议，宋申锡最后出贬开州。请求外廷覆核的结论与案件如何执行须分别看，缺完整复审案卷。朝议中另有牛僧孺等人的意见，处分并非某一篇奏议自动推出。崔玄亮晚年请求外任，太和七年卒于虢州。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi",
+            "t_niusengru"
+          ],
+          "events": [
+            "v283_cui_review",
+            "v283_song_exiled"
+          ],
+          "sources": [
+            "v283_cui",
+            "v283_song",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_cuixuanliang_v283_6",
+          "title": "怎样理解纪、传所写伏奏",
+          "text": "文宗纪记崔玄亮与言官伏奏玉阶，崔玄亮传突出其面陈的条理，宋申锡传则把同时请外核的官员并录。把三条并读，可以还原不同职位的人如何提出请求，仍不能逐字核实当日谈话。各篇所重不同，读者可顺着事件出处来辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi"
+          ],
+          "events": [
+            "v283_cui_review",
+            "v283_song_exiled"
+          ],
+          "sources": [
+            "v283_cui",
+            "v283_song",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_cui",
+        "v283_wen",
+        "v283_song",
+        "v282_chron"
+      ]
+    },
+    {
+      "person": "t_wenzao_tang",
+      "title": "温造怎样由御史任事走到接管兴元",
+      "dek": "曾奉使河北、出守朗州及任御史。李绛在兴元军变中遇害后，温造受命出镇，处置军变余事。离兴元后又在河阳理渠。",
+      "sections": [
+        {
+          "id": "t_wenzao_tang_v283_1",
+          "title": "他怎样由使府进入监察",
+          "text": "温造字简舆，河内人。早年受张建封招揽，曾出使幽州。穆宗朝再往河北宣谕，从京兆府属官迁入朝中。此后任过州刺史、侍御史、御史中丞。本传还载他任朗州刺史时开后乡渠。历任官职跨地方使事、监察及军府，可从本传分别核查，不能用兴元一案概括他的早年任事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_zao_appointed",
+            "v283_zao_canal"
+          ],
+          "sources": [
+            "v283_zao",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_wenzao_tang_v283_2",
+          "title": "从援蜀到撤额是怎样接续的",
+          "text": "南诏进成都时，唐廷征山南西道援蜀。李绛为兴元增募兵员，部队未及到达，南诏已撤。兵员归镇后，朝廷要求裁去临时增加的名额。何时调发、行到哪里和回来以后如何给付，有各自记载，需先厘清这些节点再读接替李绛的任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v282_relief_armies",
+            "v283_xing_release",
+            "v283_xing_mutiny"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_wen",
+            "v283_zao"
+          ]
+        },
+        {
+          "id": "t_wenzao_tang_v283_3",
+          "title": "接任之前中央收到哪些说法",
+          "text": "兴元新募军士在撤遣后作乱，李绛及僚属遇害。监军杨叔元上奏归责李绛，朝臣随后另陈杨叔元激发军士不满。本纪与编年的重点不同，能确认后续另任温造。辨认各方发言的立场，有助于理解太和四年的问责如何开始。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_xing_mutiny",
+            "v283_zao_appointed"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_wen",
+            "v283_zao"
+          ]
+        },
+        {
+          "id": "t_wenzao_tang_v283_4",
+          "title": "新帅到镇后怎样处置",
+          "text": "温造接镇后对新募军士作大规模处置，又将监军杨叔元拘系。后来朝廷令流杨叔元于康州。史书对人数和处置细节所记略异，两项处分也经过不同职掌。读这一段应同时留意军变中原先的受害者，以及新军中后来被处置的人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lijiang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_zao_appointed",
+            "v283_xing_aftermath"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_zao",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wenzao_tang_v283_5",
+          "title": "从兴元调走后为何又谈水利",
+          "text": "太和五年李载义改任山南西道，温造改兵部侍郎，后曾任东都留守及河阳节度。温造本传叙他奏开浚怀州古秦渠枋口堰，列四县受益。河阳役工和堰渠情况来自本传，与直接发放粮物或京畿发水车，是可并读的其他地方治理方式。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_lulong_appointed",
+            "v283_zao_canal",
+            "v281_waterwheel"
+          ],
+          "sources": [
+            "v283_wen",
+            "v283_zao",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_wenzao_tang_v283_6",
+          "title": "州镇用水数字的证据到哪里",
+          "text": "本传称枋口堰与灌溉面积有关，列出役工和四县。所见数字由传记保存，没有现成的逐县账册用来核查多少田每年得到灌溉。文宗纪与本传又把调任写在不同月次，故系于秋。任命日、施工过程和灌溉收益应分别阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lizaiyi"
+          ],
+          "events": [
+            "v283_zao_canal",
+            "v283_two_chuan_relief"
+          ],
+          "sources": [
+            "v283_zao",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_zao",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "person": "t_yangzhicheng",
+      "title": "杨志诚怎样掌卢龙，李载义又如何离镇",
+      "dek": "太和五年初在幽州军变中接掌军务。朝廷随后命他为留后，四月授卢龙节度，李载义同时另获山南西道任命。",
+      "sections": [
+        {
+          "id": "t_yangzhicheng_v283_1",
+          "title": "原先在卢龙负责什么",
+          "text": "杨志诚在李载义任卢龙节度时为后院副兵马使。卢龙军府治幽州，以往也发生过地方将士另推主帅，李载义本人就是在此前变动后取得朝命。杨志诚先为军府属将，到太和五年才掌实际军务。前后职名看似相近，能调用的人和获任的依据各有不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v280_zai_granted",
+            "v283_lulong_mutiny"
+          ],
+          "sources": [
+            "v283_yang",
+            "v280_zai",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_yangzhicheng_v283_2",
+          "title": "逐帅后谁暂时掌握军务",
+          "text": "太和五年正月幽州军变，李载义离开军府，先至易州。杨志诚在军中任事，唐廷先收到监军报告，随后议定如何应对。地方已有实际主事者时，中央还需要决定是否追究、如何安置旧帅、由谁持有正式官命。几项问题并未在事变当天全部解决。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_lulong_mutiny",
+            "v283_lulong_interim"
+          ],
+          "sources": [
+            "v283_yang",
+            "v280_zai",
+            "v282_chron",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_yangzhicheng_v283_3",
+          "title": "牛僧孺怎样说明暂时接受的理由",
+          "text": "编年记牛僧孺用此前刘总献地的费用和实际结果举例，又说卢龙担负北边防务。皇帝采纳先安抚的意见。本传所载交涉因此保留嘉王遥领和杨志诚任留后的区别。群臣所用财费数字是议论根据，不宜直接代入本次军变的全部费用。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niusengru",
+            "t_wenzong",
+            "t_lizaiyi"
+          ],
+          "events": [
+            "v283_lulong_mutiny",
+            "v283_lulong_interim"
+          ],
+          "sources": [
+            "v283_yang",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_yangzhicheng_v283_4",
+          "title": "二月与四月怎样分开",
+          "text": "二月李载义入朝继续获太保、同平章事，杨志诚先领留后。到四月本纪才授杨志诚正式节度，李载义同一次调度中改去山南西道。唐廷既承认后来实际领镇者，也另任前帅。两人的安排应并列查，免把同一旌节理解成两个人当月都住在幽州。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzao_tang",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_lulong_interim",
+            "v283_lulong_appointed"
+          ],
+          "sources": [
+            "v283_yang",
+            "v280_zai",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_yangzhicheng_v283_5",
+          "title": "后来地方为什么仍计较加官",
+          "text": "本传记杨志诚获加检校吏部尚书时，军中把工部转吏部看不作真正升迁，使者因而遭留。这是在太和七年发生的后续摩擦。留后、节度和兼衔都能成为争议对象，但作用并不相同，不能把较晚的索官纠纷混作太和五年逐李载义的直接原因。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_lulong_mutiny",
+            "v283_lulong_appointed"
+          ],
+          "sources": [
+            "v283_yang",
+            "v280_zai"
+          ]
+        },
+        {
+          "id": "t_yangzhicheng_v283_6",
+          "title": "有了节度名号为何仍会失镇",
+          "text": "杨志诚传记他后来也为军众所逐，军中另推史元忠。朝廷又以亲王遥领、地方留后等安排处理，说明中央承认可在既成局面之后发生。李载义、杨志诚与史元忠更替各有史料，读者可用军中任事、朝廷授命、再度失镇三类记载核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lizaiyi",
+            "t_wenzong"
+          ],
+          "events": [
+            "v283_lulong_interim",
+            "v283_lulong_appointed"
+          ],
+          "sources": [
+            "v283_yang",
+            "v280_zai",
+            "v282_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_yang",
+        "v280_zai",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "person": "t_wangya_tang",
+      "title": "王涯如何在太常乐事与盐铁转运任事",
+      "dek": "历任翰林、方镇及财计官。文宗朝曾按旧工所传整理乐舞，王播死后接领盐铁，又请调整部分州的冶税归属。",
+      "sections": [
+        {
+          "id": "t_wangya_tang_v283_1",
+          "title": "由文书职到外镇",
+          "text": "王涯字广津，太原人，贞元年间中进士及宏辞科，后任翰林与知制诰，又曾在宪宗朝任相。穆宗即位后他出任东川节度，宝历间又领山南西道。各次官命既包括处理文书的朝职，也有以驻地为依托的外任，须按年分清，不能以一相职概括。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_guozhao_tang"
+          ],
+          "events": [
+            "v283_ya_salt",
+            "v283_yunshao"
+          ],
+          "sources": [
+            "v283_ya",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangya_tang_v283_2",
+          "title": "太常卿为什么要访旧乐工",
+          "text": "王涯传记他太和三年入为太常卿，文宗随后想听古乐，使他问旧工，取开元雅乐，由乐童学习演奏。事情所涉并非王涯一人作曲，另有旧工传习和多个官署参与。从访工到最后宫中演奏，是选择、排演与呈献分别发生的过程。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lusui"
+          ],
+          "events": [
+            "v283_yunshao"
+          ],
+          "sources": [
+            "v283_ya",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangya_tang_v283_3",
+          "title": "曲名如何同本纪日期对读",
+          "text": "本纪在太和四年八月记会昌殿奏新乐。王涯传叙同类演奏时称云韶乐，另记王涯和相关太常、少府官参与。将两条并读可供理解音乐如何进入宫廷，现有记载不足以还原调式和演奏细节。不同史条各自提供记日或题名的线索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lusui"
+          ],
+          "events": [
+            "v283_yunshao"
+          ],
+          "sources": [
+            "v283_wen",
+            "v283_ya"
+          ]
+        },
+        {
+          "id": "t_wangya_tang_v283_4",
+          "title": "王播死后为何另委盐铁",
+          "text": "太和四年，文宗纪记王播死于盐铁转运使任上，王涯随即接任。使职交接能查到任免，但官阶、财计使职和外镇各有区分。王涯前后兼带官阶变化，也不宜据一条任命推定其立即接管所有地方细目。后续冶税奏请提供他实际任事的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangbo"
+          ],
+          "events": [
+            "v283_ya_salt",
+            "v283_ya_metal"
+          ],
+          "sources": [
+            "v283_wen",
+            "v283_ya"
+          ]
+        },
+        {
+          "id": "t_wangya_tang_v283_5",
+          "title": "铜铁冶税为什么重新划归",
+          "text": "列传记李师道旧地有铜铁冶，收复以后一些州未定税额。王涯请复系盐铁司，依建中时例重新制置，朝廷答允。文书能说明征管归属和定额思路，史书给的往年利额不是这次照实征到的税收，也不足以换算各处矿产总量。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangbo"
+          ],
+          "events": [
+            "v283_ya_salt",
+            "v283_ya_metal"
+          ],
+          "sources": [
+            "v283_ya",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangya_tang_v283_6",
+          "title": "把盐铁和救荒账目分开读",
+          "text": "王涯掌盐铁时，本纪另载内库拨绫绢给户部用于和籴，又有舒州以义仓赈贷。这几件事都涉及财用，但主管机关、物资和使用目的不同。把盐铁对铜铁冶征管与户部组织购粮分开读，能看见文宗朝钱谷政务如何通过不同官署运作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangbo"
+          ],
+          "events": [
+            "v283_ya_metal",
+            "v283_textile_buy",
+            "v283_shu_granary"
+          ],
+          "sources": [
+            "v283_ya",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_ya",
+        "v283_wen"
       ]
     }
   ],
@@ -393816,6 +395930,121 @@
       "sources": [
         "v282_guo"
       ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_songshenxi",
+      "role": "由翰林官入相、次年遭诬外贬的朝臣",
+      "inverse": "先任他为相、后下贬令的皇帝",
+      "note": "开成元年获追复。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_song",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_cuixuanliang",
+      "role": "就宋案请求交法司的散骑常侍",
+      "inverse": "多次听群臣就宋案进言的皇帝",
+      "note": "与京兆及大理所请相接。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_cui",
+        "v283_song",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_wenzao_tang",
+      "role": "兴元军变后获授山南西道的官员",
+      "inverse": "派他接管兴元的皇帝",
+      "note": "后来另拨河阳。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_zao",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_yangzhicheng",
+      "role": "军中掌卢龙、后来获正式任命的节帅",
+      "inverse": "先授留后再授节度的皇帝",
+      "note": "李载义另任山南西道。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_yang",
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_wangya_tang",
+      "role": "经办宫廷旧乐及盐铁的朝臣",
+      "inverse": "曾命访旧工并授盐铁事务的皇帝",
+      "note": "王播卒后任盐铁转运使。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_ya",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_niusengru",
+      "role": "自武昌入相并就卢龙和维州进议的旧相",
+      "inverse": "重新任其为相的皇帝",
+      "note": "见两次具体朝议。",
+      "period": "太和四至五年",
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v283_yang"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_lijiang",
+      "role": "援蜀撤遣后在兴元遇害的节帅",
+      "inverse": "在位时命兴元援蜀的皇帝",
+      "note": "李绛获任早于军变。",
+      "period": "太和四至五年",
+      "sources": [
+        "v282_chron",
+        "v283_wen",
+        "v283_zao"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_liugongchuo",
+      "role": "在河东处理回鹘市马及沙陀任命的节帅",
+      "inverse": "任他出领河东的皇帝",
+      "note": "回鹘市马另有接待记录。",
+      "period": "太和四至五年",
+      "sources": [
+        "v282_chron",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_guozhao_tang",
+      "role": "西川因病求代的节帅",
+      "inverse": "改命李德裕并召郭钊入朝的皇帝",
+      "note": "郭钊在南诏退去后交任。",
+      "period": "太和四至五年",
+      "sources": [
+        "v283_wen",
+        "v282_guo",
+        "v282_chron"
+      ]
     }
   ],
   "dynasties": [
@@ -403294,7 +405523,15 @@
         "t_duyuanying",
         "t_guozhao_tang",
         "t_lusui",
-        "t_liyou_cai"
+        "t_liyou_cai",
+        "t_songshenxi",
+        "t_cuixuanliang",
+        "t_wenzao_tang",
+        "t_yangzhicheng",
+        "t_wangya_tang",
+        "t_niusengru",
+        "t_lijiang",
+        "t_liugongchuo"
       ],
       "events": [
         "v43t_jingzong_killed",
@@ -403379,7 +405616,49 @@
         "v282_guo_takes",
         "v282_nanzhao_leaves",
         "v282_deyu_transfers",
-        "v282_ordination"
+        "v282_ordination",
+        "v283_niu_in",
+        "v283_ya_salt",
+        "v283_lu_king",
+        "v283_xing_release",
+        "v283_xing_mutiny",
+        "v283_zao_appointed",
+        "v283_xing_aftermath",
+        "v283_river_trade",
+        "v283_shatuo",
+        "v283_xi_chief",
+        "v283_silk_reduced",
+        "v283_prisons",
+        "v283_song_in",
+        "v283_taiyuan_grain",
+        "v283_fuzhou_flood",
+        "v283_textile_buy",
+        "v283_yunshao",
+        "v283_shu_granary",
+        "v283_ya_metal",
+        "v283_deyu_shu",
+        "v283_border_tower",
+        "v283_deyu_jing",
+        "v283_lulong_mutiny",
+        "v283_taiyuan_grain_again",
+        "v283_yichang_name",
+        "v283_lulong_interim",
+        "v283_song_accused",
+        "v283_song_removed",
+        "v283_cui_review",
+        "v283_song_exiled",
+        "v283_lulong_appointed",
+        "v283_court_record",
+        "v283_temple_repair",
+        "v283_shu_return",
+        "v283_zizhou_flood",
+        "v283_two_chuan_relief",
+        "v283_yuan_dies",
+        "v283_zao_canal",
+        "v283_weizhou_surrender",
+        "v283_weizhou_reverse",
+        "v283_qingshui_move",
+        "v283_tax_request"
       ],
       "sources": [
         "v43t_jts17a",
@@ -403417,7 +405696,15 @@
         "v282_du",
         "v282_nz",
         "v282_lu",
-        "v282_ting"
+        "v282_ting",
+        "v283_wen",
+        "v283_song",
+        "v283_cui",
+        "v283_zao",
+        "v283_yang",
+        "v283_ya",
+        "v283_wei",
+        "v283_dey"
       ],
       "note": ""
     },

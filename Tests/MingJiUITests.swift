@@ -6607,6 +6607,75 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV283SongCasePreservesReviewRequestAndDisposition() {
+        let app = openSearchEvent("请交法司覆核宋申锡案", id: "v283_cui_review")
+        XCTAssertTrue(app.staticTexts["太和五年二至三月（831）"].exists)
+        shot("v283-song-event", app)
+        let reading = app.buttons["eventObject_v283_obj_song_case"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["宋申锡案与法司复核之请"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "完整外廷重审")).firstMatch, in: app)
+        shot("v283-song-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let biography = app.buttons["source_v283_song"]
+        reach(biography, in: app)
+        XCTAssertLessThan(biography.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v283-song-sources", app)
+    }
+
+    @MainActor func testV283XingyuanAppointmentOpensWenZaoBiography() {
+        let app = openSearchEvent("任温造接管兴元", id: "v283_zao_appointed")
+        XCTAssertTrue(app.staticTexts["太和四年二月（830）"].exists)
+        let person = app.buttons["explore_t_wenzao_tang"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "温造")
+        shot("v283-xingyuan-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["他怎样由使府进入监察"], in: app)
+        shot("v283-xingyuan-reading", app)
+    }
+
+    @MainActor func testV283ShuReturneesShowsLimitedReportedCount() {
+        let app = openSearchEvent("南诏放还蜀人", id: "v283_shu_return")
+        XCTAssertTrue(app.staticTexts["太和五年五月（831）"].exists)
+        shot("v283-returnees-event", app)
+        let reading = app.buttons["eventObject_v283_obj_returnees"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["李德裕奏报南诏放还蜀人"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "没有前后同口径的名单")).firstMatch, in: app)
+        shot("v283-returnees-reading", app)
+    }
+
+    @MainActor func testV283GranariesDistinguishTextilePurchaseAndLoans() {
+        let app = openSearchEvent("内库绫绢给户部和籴", id: "v283_textile_buy")
+        let reading = app.buttons["eventObject_v283_obj_granaries"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太和四、五年的赈粮、和籴与义仓"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "舒州水灾则下诏从义仓贷给")).firstMatch, in: app)
+        shot("v283-granaries-reading", app)
+    }
+
+    @MainActor func testV283WeizhouKeepsBothMonthsAndRecordsHandOver() {
+        let app = openSearchEvent("维州副使悉怛谋请降", id: "v283_weizhou_surrender")
+        XCTAssertTrue(app.staticTexts["太和五年八至九月（831）"].exists)
+        shot("v283-weizhou-event", app)
+        let reading = app.buttons["eventObject_v283_obj_weizhou"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["维州请降、退城与交还悉怛谋"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "将悉怛谋及随来者交还")).firstMatch, in: app)
+        shot("v283-weizhou-reading", app)
+    }
+
     @MainActor func testV282HenghaiSurrenderShowsDifferingDatesAndSources() {
         let app = openSearchEvent("柏耆入沧州带走李同捷", id: "v282_bo_seizes")
         XCTAssertTrue(app.staticTexts["太和三年四至五月（829）"].exists)
