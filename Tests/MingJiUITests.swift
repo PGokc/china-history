@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV215MilitaryRegisterAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杨坚")
+        let emperor = app.buttons["search_person_sui_wendi"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["军户入州县，军府继续统领"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "土地与簿籍照民户办理"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v215-sui-military-register", app)
+        openChapterSources("sui_wendi_v215_1", in: app)
+        XCTAssertTrue(app.buttons["source_v214_t177"].waitForExistence(timeout: 5))
+        shot("v215-sui-military-register-source", app)
+    }
+
+    @MainActor func testV215RenshouPalaceArchaeologySource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("仁寿宫")
+        let palace = app.buttons["search_object_v215_obj_renshou"]
+        XCTAssertTrue(palace.waitForExistence(timeout: 5))
+        palace.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "殿基西半部"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v215-renshou-palace", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let archaeology = app.buttons["source_v215_arch"]
+        XCTAssertTrue(archaeology.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(archaeology.isHittable)
+        XCTAssertLessThan(archaeology.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v215-renshou-palace-source", app)
+    }
+
     @MainActor func testV214SuiTaxRegisterAndSource() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]

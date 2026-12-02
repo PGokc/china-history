@@ -5075,3 +5075,19 @@ if d['version']>=188:
   chapters=[chapter for chapter in articles[pid]['sections'] if '_v214_' in chapter['id']]
   assert len(chapters)>=minimum and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters),pid
  print('V188 PASS: Kaihuang institutions are linked to dated events, attributed roles and Sui coin evidence')
+
+if d['version']>=189:
+ late_events={event['id']:event for event in d['events'] if event['id'].startswith('v215_')}
+ assert len(late_events)==14 and {event['category'] for event in late_events.values()}=={'政治','军事','文化','经济','社会'}
+ assert '军府继续统领' in late_events['v215_military_register']['body']
+ assert late_events['v215_famine']['sortYear']==594 and late_events['v215_boats']['sortYear']==598
+ assert 'sui_suwei' not in late_events['v215_office_land']['people']
+ emperor_context=next(context for context in d['reignContexts'] if context['person']=='sui_wendi')
+ assert set(late_events)<=set(emperor_context['events'])
+ heritage=next(obj for obj in d['objects'] if obj['id']=='v215_obj_renshou')
+ assert set(heritage['dynasties'])=={'sui','tang'} and 'v215_arch' in heritage['sources']
+ for pid, count in [('sui_wendi',5),('sui_yangsu',5),('sui_dugu',5),('sui_yangyong',6),
+                    ('sui_suwei',1),('sui_gaojiong',1),('sui_yuwenkai',1)]:
+  chapters=[chapter for chapter in articles[pid]['sections'] if '_v215_' in chapter['id']]
+  assert len(chapters)>=count and all(ch['events'] and ch['people'] and ch['sources'] for ch in chapters),pid
+ print('V189 PASS: household registration, famine relief and palace succession link to dated records and excavated remains')
