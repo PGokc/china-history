@@ -6607,6 +6607,29 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV213ZhouSuccessionDistinguishesBirthFromCourtRank() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("宇文阐")
+        let emperor = app.buttons["search_person_ns_zhou_jing"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "生母朱满月"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v213-zhou-jing-birth-mother", app)
+        openChapterSources("ns_zhou_jing_v213_1", in: app)
+        XCTAssertTrue(app.buttons["source_v213_z9"].waitForExistence(timeout: 5))
+        shot("v213-zhou-jing-sources", app)
+    }
+
     @MainActor func testV212YubiDefenderDistinguishesRumorFromHistory() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]

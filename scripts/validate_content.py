@@ -5039,3 +5039,24 @@ if d['version'] >= 186:
   assert required_events<={eid for section in sections for eid in section['events']},pid
   assert all(section['people'] and section['sources'] and section['events'] for section in sections),pid
  print('V186 PASS: Yubi, the Six Articles and the dynastic transfers link military and civil institutions to their sources')
+
+if d['version'] >= 187:
+ static_emperor='ns_zhou_jing'
+ parents={(edge['kind'],edge['to']) for edge in d['familyLinks']
+          if edge['from']==static_emperor and edge['kind'] in ('father','mother')}
+ assert parents=={('father','ns_zhou_xuan'),('mother','ns_zhu_manyue')}
+ assert '外祖' not in people[static_emperor]['summary']
+ conquest=next(event for event in d['events'] if event['id']=='v53ns_m18')
+ assert 'ns_hulv_guang' not in conquest['people']
+ assert all(static_emperor not in event['people'] for event in d['events'] if (event.get('sortYear') or 0)>581)
+ paths={
+  'ns_zhou_wu': {'v213_regent','v213_coin','v53ns_m18','v213_release'},
+  'ns_qihouzhu': {'v213_hulv','v213_literature','v213_flood','v213_jin'},
+  'ns_zhou_xuan': {'v213_palace','v213_handover','v213_mothers','v213_counsel'},
+  static_emperor: {'v213_mothers','v213_market','v50s_yuchi','v50s_zhou_sui'},
+ }
+ for pid, required in paths.items():
+  sections=articles[pid]['sections']
+  assert len(sections)>=8 and all('_v213_' in section['id'] for section in sections)
+  assert required<={eid for section in sections for eid in section['events']},pid
+ print('V187 PASS: northern conquest and Zhou-Sui succession include civil administration and verified kinship')
