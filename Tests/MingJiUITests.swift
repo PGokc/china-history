@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV264XingyuanAmnestyLinksToProclamationAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("在奉天改元赦天下")
+        let result = app.buttons["search_event_v43t_xingyuan"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["兴元元年正月1日（784）"].exists)
+        shot("v264-amnesty-event", app)
+
+        let reading = app.buttons["eventObject_v264_obj_amnesty"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["一份诏令怎样停战、罢税和争取军镇"].waitForExistence(timeout: 8))
+        shot("v264-amnesty-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let original = app.buttons["source_v264_amnesty"]
+        reach(original, in: app)
+        XCTAssertLessThan(original.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v264-amnesty-sources", app)
+    }
+
+    @MainActor func testV264RecoveryOfChanganLinksToLiShengAndDispatch() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李晟等收复长安")
+        let result = app.buttons["search_event_v264_recover"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["兴元元年五月28日（784）"].exists)
+        shot("v264-recover-event", app)
+
+        let dispatch = app.buttons["eventObject_v264_obj_dispatch"]
+        reach(dispatch, in: app)
+        XCTAssertTrue(dispatch.isHittable)
+
+        let person = app.buttons["explore_t_lisheng"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李晟")
+        shot("v264-li-sheng", app)
+
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["李晟从东渭桥到收复长安"].exists)
+        shot("v264-li-sheng-reader", app)
+    }
+
     @MainActor func testV263EmergencyLeviesDisplayReadingAndSources() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

@@ -5993,3 +5993,20 @@ if d['version'] >= 237:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v263_')]
   assert pid in ctx['people'] and len(sections) >= 6
  print('V237 PASS: calendar boundary, regional divisions, fiscal measures, siege chronology and linked readings verified')
+
+if d['version'] >= 238:
+ records = {row['id']: row for row in d['events']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ assert all((records['v264_' + key]['lunarYear'], records['v264_' + key]['sortYear']) == (783, 784)
+            for key in ('lu_removed', 'bian_lost'))
+ assert records['v264_fengtian_relief']['year'] == '建中四年十一月20日（783）'
+ assert {'t_lihuaiguang', 't_hunjian'} <= set(records['v264_fengtian_relief']['people'])
+ assert records['v43t_xingyuan']['objects'] == ['v264_obj_amnesty']
+ assert [records['v264_' + key]['year'] for key in ('recover', 'dispatch_sent', 'return')] == [
+     '兴元元年五月28日（784）', '兴元元年六月4日（784）', '兴元元年七月13日（784）']
+ assert 't_lisheng' in records['v264_recover']['people'] and 't_libi' not in records['v264_recover']['people']
+ assert 't_libi' in records['v264_libi']['people']
+ for pid in ('t_lisheng', 't_lihuaiguang', 't_libaozhen', 't_hanyougui', 't_jianggongfu'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v264_')]
+  assert pid in ctx['people'] and len(sections) >= 6
+ print('V238 PASS: relief, amnesty, expiry of temporary levies, distinct recovery dates and linked readings verified')
