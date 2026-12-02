@@ -5147,3 +5147,17 @@ if d['version']>=192:
  site=next(o for o in d['objects'] if o['id']=='v218_obj_luokou')
  assert {'v218_store','v218_survey'}<=set(site['sources']) and 'sui_limi' in site['people']
  print('V192 PASS: Yining, Huangtai and Yang Hao have distinct court events, source links and succession boundaries')
+
+if d['version']>=193:
+ wude={event['id']:event for event in d['events']}
+ new_wude={key: event for key,event in wude.items() if key.startswith('v219_')}
+ assert len(new_wude)==14 and {e['category'] for e in new_wude.values()}=={'政治','经济','军事','文化','社会'}
+ assert [wude[key]['sortYear'] for key in ['v43t_founding','v219_hexi','v219_hedong','v43t_hulao','v219_coin','v219_jiangling']]==[618,619,620,621,621,621]
+ wude_context=next(c for c in d['reignContexts'] if c['person']=='t_gaozu')
+ assert {'t_lijing','t_dufuwei'}<=set(wude_context['people']) and set(new_wude)<=set(wude_context['events'])
+ for pid,num in [('t_gaozu',6),('t_taizong',1),('t_lijiancheng',3),('t_lijing',5),('t_dufuwei',5)]:
+  sections=[s for s in articles[pid]['sections'] if '_v219_' in s['id']]
+  assert len(sections)==num and all(s['events'] and s['sources'] and s['people'] for s in sections),pid
+ kaiyuan=next(o for o in d['objects'] if o['id']=='v219_obj_kaiyuan')
+ assert kaiyuan['people']==['t_gaozu'] and 'v219_coin' in kaiyuan['sources']
+ print('V193 PASS: early Tang connects staged regional transfers, court appointments and the Wude coinage')

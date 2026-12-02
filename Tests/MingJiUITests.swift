@@ -6607,6 +6607,63 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV219LiJingJianglingReliefChapter() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李靖")
+        let result = app.buttons["search_person_t_lijing"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["接收江陵后如何对待家属"]
+        reach(chapter, in: app)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "李孝恭最终没有采用"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v219-li-jing-jiangling", app)
+        openChapterSources("t_lijing_v219_3", in: app)
+        XCTAssertTrue(app.buttons["source_v219_jing"].waitForExistence(timeout: 5))
+        shot("v219-li-jing-jiangling-source", app)
+    }
+
+    @MainActor func testV219KaiyuanCoinIsDatedToWude() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("开元通宝")
+        let result = app.buttons["search_object_v219_obj_kaiyuan"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "武德四年"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v219-kaiyuan-coin", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v219_coin"]
+        XCTAssertTrue(museum.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(museum.isHittable)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v219-kaiyuan-coin-source", app)
+    }
+
     @MainActor func testV218HuangtaiChapterFollowsTangFounding() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
