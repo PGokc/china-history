@@ -6354,3 +6354,28 @@ if d['version'] >= 251:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V251 PASS: succession dates, disputed reports, Hebei provisioning, three alliance dates and six readings verified')
+
+if d['version'] >= 252:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_muzong')
+ additions = [row for row in records.values() if row['id'].startswith('v278_')]
+ assert len(additions) >= 32 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sortYear'] == 822 and row['sources'] and row['peopleRoles'] for row in additions)
+ stages = ('wt_granted','niu_reassigned','han_mission','niu_escapes')
+ assert [records['v278_' + k]['year'] for k in stages] == ['长庆二年二月（822）'] * 2 + ['长庆二年三月（822）'] * 2
+ assert all('v278_obj_grain' in records['v278_' + k]['objects'] for k in stages)
+ assert '未行' in items['v278_obj_salt']['body'] and '以后偿付' in items['v278_obj_salt']['body']
+ assert '无验的范围' in items['v278_obj_inquest']['body']
+ assert '长庆四年三月' in items['v278_obj_lake']['body'] and '汴路未通' in items['v278_obj_lake']['body']
+ for pid in ('t_tianbu','t_niuyuanyi','t_shixiancheng','t_zhangpingshu','t_lifengji'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v278_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 520, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('grain','salt','lake','inquest','calendar'):
+  item = items['v278_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V252 PASS: Hebei relief stages, salt proposals, investigative limits, Hangzhou chronology and five readings verified')

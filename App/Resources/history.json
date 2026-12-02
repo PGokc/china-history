@@ -1,5 +1,5 @@
 {
-  "version": 251,
+  "version": 252,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3819,7 +3819,8 @@
         "v277_wang",
         "v277_zhu",
         "v277_hui",
-        "v277_tibet"
+        "v277_tibet",
+        "v278_li"
       ],
       "dynasty": "tang"
     },
@@ -4205,7 +4206,9 @@
         "v275_han",
         "v275_stele",
         "v276_relic",
-        "v276_croc"
+        "v276_croc",
+        "v277_b",
+        "v278_salt"
       ],
       "dynasty": "tang"
     },
@@ -16819,7 +16822,9 @@
         "v274_pipa",
         "v274_bai",
         "v273_b",
-        "v275_cottage"
+        "v275_cottage",
+        "v277_b",
+        "v278_lake"
       ],
       "dynasty": "tang"
     },
@@ -29407,6 +29412,103 @@
       "reign": "",
       "sources": [
         "v276_b",
+        "v43t_jts16",
+        "v60_jts166",
+        "v277_b"
+      ]
+    },
+    {
+      "id": "t_tianbu",
+      "name": "田布",
+      "call": "父田弘正遇害后领魏博，出兵未成而死",
+      "summary": "曾领魏博军助讨淮西。田弘正在成德遇害后，田布受命领魏博。822年魏军在南宫溃散，他返回魏州，随后自尽。",
+      "note": "曾卖家产犒军。军费、本镇税赋和士卒意见应分别看。",
+      "parent": "t_tianhongzheng",
+      "dynasty": "tang",
+      "era": "唐穆宗长庆年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v273_wei",
+        "v277_b",
+        "v43t_jts16",
+        "v278_shi"
+      ]
+    },
+    {
+      "id": "t_niuyuanyi",
+      "name": "牛元翼",
+      "call": "奉命守深州，受围期间改授山南东道",
+      "summary": "原任深州刺史。成德牙军变乱后继续守深州，数路援军因粮乏不能进。朝廷改授山南东道，他后来脱出深州。",
+      "note": "获授新职、本人脱围与深州投降是三件事。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐穆宗长庆年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang",
+        "v275_han",
+        "v60_jts166"
+      ]
+    },
+    {
+      "id": "t_shixiancheng",
+      "name": "史宪诚",
+      "call": "由魏博先锋领军，田布死后接镇",
+      "summary": "史宪诚家族世任魏博军职。先为田弘正部将，后领田布之先锋。魏军在南宫溃散后部众多归其掌握，朝廷随后授魏博节度。",
+      "note": "军中实领与朝廷授节度有先后。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐穆宗长庆年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_shi",
+        "v273_wei",
+        "v278_li"
+      ]
+    },
+    {
+      "id": "t_zhangpingshu",
+      "name": "张平叔",
+      "call": "掌度支时建议改由官府直接卖盐",
+      "summary": "长庆二年任财计官，主张官自售盐，并议按人口给盐、分季取价。这些建议交群臣讨论，韩愈、韦处厚提出反对。",
+      "note": "保留下来的奏议主要见于议驳与编年，所提办法与施行结果须分读。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐穆宗长庆年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_salt"
+      ]
+    },
+    {
+      "id": "t_lifengji",
+      "name": "李逢吉",
+      "call": "长庆二年入相，主张另派宣武主帅",
+      "summary": "裴度、元稹罢相后获任门下侍郎、同平章事。宣武兵变时，他反对按河北先例直接授节度给军中所推之人，提出改派韩充。",
+      "note": "宣武属汴宋交通区域，李逢吉的判断是当时朝议中的一方。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐穆宗长庆年间",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v278_li",
+        "v277_b",
         "v43t_jts16",
         "v60_jts166"
       ]
@@ -43014,6 +43116,42 @@
       "title": "《旧唐书》卷一百九十六下·吐蕃传",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
       "note": "记刘元鼎出使、长庆年间两地盟誓和盟文。"
+    },
+    {
+      "id": "v278_shi",
+      "title": "《旧唐书》卷一百八十一·史宪诚传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷181",
+      "note": "记史宪诚早年在魏博、随田弘正讨淄青、田布去世后领镇。"
+    },
+    {
+      "id": "v278_li",
+      "title": "《旧唐书》卷一百六十七·李逢吉传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷167",
+      "note": "载李逢吉的官历、长庆年间再入相和参与宣武处置。"
+    },
+    {
+      "id": "v278_salt",
+      "title": "韩愈《论变盐法事宜状》",
+      "url": "https://zh.wikisource.org/wiki/論變鹽法事宜狀",
+      "note": "逐条引张平叔盐法建议并作反驳，涉及乡村换盐、赊买和州县考课。"
+    },
+    {
+      "id": "v278_hangzhou",
+      "title": "白居易《杭州刺史谢上表》",
+      "url": "https://zh.wikisource.org/wiki/杭州刺史謝上表",
+      "note": "白居易自述受命后因汴路未通，改经襄阳赴杭州。"
+    },
+    {
+      "id": "v278_lake",
+      "title": "白居易《钱塘湖石记》",
+      "url": "https://zh.wikisource.org/wiki/錢塘湖石記",
+      "note": "长庆四年署款，载湖水灌田、补官河、旱时报水及汛时泄水。"
+    },
+    {
+      "id": "v278_calendar",
+      "title": "《新唐书》卷三十上·历志",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷030上",
+      "note": "可与穆宗本纪、编年书核对长庆中改用《宣明历》的记录。"
     }
   ],
   "relations": [
@@ -146189,12 +146327,14 @@
       "people": [
         "t_xianzong",
         "t_tianhongzheng",
-        "t_wuyuanji"
+        "t_wuyuanji",
+        "t_tianbu"
       ],
       "peopleRoles": {
         "t_xianzong": "在位时魏博出兵",
         "t_tianhongzheng": "遣田布助严绶",
-        "t_wuyuanji": "朝廷所讨的淮西主帅"
+        "t_wuyuanji": "朝廷所讨的淮西主帅",
+        "t_tianbu": "奉田弘正命，领魏博军助淮西行营"
       },
       "sources": [
         "v273_b",
@@ -149317,11 +149457,13 @@
       "impact": "深州有单独的守备与朝廷任命，成德军府自领并未使各州同时服从。",
       "people": [
         "t_muzong",
-        "t_wangtingcou"
+        "t_wangtingcou",
+        "t_niuyuanyi"
       ],
       "peopleRoles": {
         "t_muzong": "任牛元翼领深冀",
-        "t_wangtingcou": "领兵围深州"
+        "t_wangtingcou": "领兵围深州",
+        "t_niuyuanyi": "守深州并受命领深冀"
       },
       "sources": [
         "v277_b",
@@ -149343,12 +149485,14 @@
       "people": [
         "t_muzong",
         "t_lisu",
-        "t_tianhongzheng"
+        "t_tianhongzheng",
+        "t_tianbu"
       ],
       "peopleRoles": {
         "t_muzong": "命田布接魏博",
         "t_lisu": "病中去任",
-        "t_tianhongzheng": "其子田布因父遇害而服丧任事"
+        "t_tianhongzheng": "其子田布因父遇害而服丧任事",
+        "t_tianbu": "丧中受命赴魏博"
       },
       "sources": [
         "v277_b",
@@ -149517,12 +149661,14 @@
       "people": [
         "t_muzong",
         "t_peidu",
-        "t_wangtingcou"
+        "t_wangtingcou",
+        "t_niuyuanyi"
       ],
       "peopleRoles": {
         "t_muzong": "任行营主官及成德节度",
         "t_peidu": "任镇州行营主官",
-        "t_wangtingcou": "仍据镇州"
+        "t_wangtingcou": "仍据镇州",
+        "t_niuyuanyi": "受命为成德节度使，仍在深州"
       },
       "sources": [
         "v277_b",
@@ -149554,6 +149700,883 @@
         "v43t_jts16"
       ],
       "objects": []
+    },
+    {
+      "id": "v278_gonggao",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "弓高失守，援深州的粮道受阻",
+      "body": "幽州军攻陷弓高，并围下博。白居易上奏说粮道难通，下博和深州日益缺粮。",
+      "impact": "白居易从粮道、将帅协调和赏罚解释困局。原奏提出的处置是建议。",
+      "people": [
+        "t_muzong",
+        "t_baijuyi",
+        "t_niuyuanyi",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到战报",
+        "t_baijuyi": "奏陈援军困境",
+        "t_niuyuanyi": "在深州受围",
+        "t_zhukerong": "所辖兵攻弓高"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_wei_tax",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "田布因军粮不继，调用魏博六州租赋",
+      "body": "田布率魏博军到南宫。编年记大雪和度支军粮接济不继，田布调六州租赋供军，士卒不满本地负担加重。",
+      "impact": "军队出镇后由中央给饷还是动用原辖州租赋，成为具体争执。",
+      "people": [
+        "t_muzong",
+        "t_tianbu",
+        "t_shixiancheng"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时魏博军缺粮",
+        "t_tianbu": "调本镇六州租赋",
+        "t_shixiancheng": "当时任田布先锋"
+      },
+      "sources": [
+        "v277_b",
+        "v273_wei",
+        "v278_shi"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_wei_breaks",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "魏博军南宫溃散，部分军士转归史宪诚",
+      "body": "朝廷命魏博分兵协助李光颜解围。田布军在南宫溃散，部众多归史宪诚，田布带余部回魏州。",
+      "impact": "这是军中秩序先变，随后才有田布去世与朝廷改任。",
+      "people": [
+        "t_muzong",
+        "t_tianbu",
+        "t_shixiancheng",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "此前命会师解围",
+        "t_tianbu": "率余部返魏州",
+        "t_shixiancheng": "接收离散军士",
+        "t_liguangyan": "受命会合援深州"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v273_wei",
+        "v278_shi"
+      ],
+      "objects": [
+        "v278_obj_grain",
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_tian_dies",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "田布回魏州未能重新发兵，随后去世",
+      "body": "田布回魏州召集诸将再议出兵，多数不肯继续进军。史书说他留下表章，请朝廷救援李光颜和牛元翼，随后自尽。",
+      "impact": "遗表反映田布对当时局势的判断。兵变及其后任命另有前后经过。",
+      "people": [
+        "t_muzong",
+        "t_tianbu",
+        "t_shixiancheng"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到魏博事变消息",
+        "t_tianbu": "留下遗表后自尽",
+        "t_shixiancheng": "随后实领魏博军"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v273_wei",
+        "v278_shi"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_shi_granted",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷任史宪诚为魏博节度使",
+      "body": "田布死后，史宪诚已在魏博控制主要军队，朝廷随后正式给予节度任命。",
+      "impact": "在军中取得指挥权与受诏授节相接。魏博本镇财赋和出镇军需仍有各自的经办方式。",
+      "people": [
+        "t_muzong",
+        "t_shixiancheng",
+        "t_tianbu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下诏授节",
+        "t_shixiancheng": "由先锋改领魏博",
+        "t_tianbu": "前任魏博节度"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_shi"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_cloth_released",
+      "year": "长庆二年正月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷拨内库缯帛助军，部分地区暂停选补",
+      "body": "穆宗本纪记内出缯帛八万匹助军，又权停岭南、黔中当年选补。",
+      "impact": "同月记载的军费与官员选补安排各有用途。助军布帛拨出与士卒实领还隔着配送。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时拨帛助军"
+      },
+      "sources": [
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v276_obj_cloth",
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_aid_short",
+      "year": "长庆二年二月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "深州援军粮乏，士卒自采薪草",
+      "body": "各路援军不能推进，编年记有士卒自己采薪、收草，只得少量陈米。深州围困随之加重。",
+      "impact": "出兵数量与军中能否长期得到吃用不同。朝廷接着讨论给节、宣慰。",
+      "people": [
+        "t_muzong",
+        "t_niuyuanyi",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时援兵仍受阻",
+        "t_niuyuanyi": "守深州",
+        "t_liguangyan": "所部亦受粮短影响"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_wt_granted",
+      "year": "长庆二年二月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王廷凑获授成德节度，深州尚未解围",
+      "body": "朝廷授王廷凑成德节度使，恢复有关将士官爵，并派韩愈宣慰。编年随后记王廷凑仍未撤深州之围。",
+      "impact": "朝廷承认节度与现场撤围发生在不同时间。牛元翼仍须另寻出路。",
+      "people": [
+        "t_muzong",
+        "t_wangtingcou",
+        "t_niuyuanyi",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下诏授节并遣使",
+        "t_wangtingcou": "获授成德节度",
+        "t_niuyuanyi": "仍受围",
+        "t_hanyu": "受命宣慰"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang"
+      ],
+      "objects": [
+        "v278_obj_grain",
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_zhu_releases",
+      "year": "长庆二年春（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朱克融获授节钺，放出张弘靖与卢士玫",
+      "body": "唐廷先赦朱克融并给节钺。编年回叙其获授后释放此前被囚的张弘靖、卢士玫。",
+      "impact": "卢龙授节和成德授节发生在不同交涉中。两镇对围城与被拘者的处置也不同。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "授朱克融节钺",
+        "t_zhukerong": "受命后释放被拘者"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_niu_reassigned",
+      "year": "长庆二年二月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷改授牛元翼山南东道节度",
+      "body": "朝廷任牛元翼领山南东道，但他当时仍在深州。朝廷后来又派冯宿暂理新镇，遣使催牛元翼赴任。",
+      "impact": "调任诏下时，任官者未必能离开旧地。等到本人脱围后才能另接新职。",
+      "people": [
+        "t_muzong",
+        "t_niuyuanyi",
+        "t_wangtingcou"
+      ],
+      "peopleRoles": {
+        "t_muzong": "改授新镇并命人暂理",
+        "t_niuyuanyi": "受调但仍受围",
+        "t_wangtingcou": "仍围深州"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_guang_cangjing",
+      "year": "长庆二年二月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷割沧景隶李光颜，以接应馈运",
+      "body": "李光颜在河北领兵，远距离运粮不易。朝廷给他加横海节度等职，将沧、景划给他接应。",
+      "impact": "临时改辖与想改善运输相关。部众随后不愿留下，他又辞横海节。",
+      "people": [
+        "t_muzong",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "以沧景隶李光颜",
+        "t_liguangyan": "获加横海节度"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_grain",
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_guard_alter",
+      "year": "长庆二年三月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷议武官功历，令各道维持既有兵额",
+      "body": "诏令朝官、武官及诸军依功历荐擢，也要求各道按现有额保留军士。编年追叙此前朝廷曾允许军额逐渐减员，兵变后临时召募。",
+      "impact": "旧额维持与此前减员的政策方向不同。史书对短期募兵的评价还须对照兵籍。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下诏考功并维持兵额"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_han_mission",
+      "year": "长庆二年三月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "韩愈到镇州宣慰，要求解除深州之围",
+      "body": "韩愈到镇州后与王廷凑及军士交谈，劝其放开深州。编年保留在场对话和朝廷先令观势的安排。",
+      "impact": "出使完成与围城结束是两件事。韩愈说服的措辞见于史书叙述。",
+      "people": [
+        "t_muzong",
+        "t_hanyu",
+        "t_wangtingcou",
+        "t_niuyuanyi"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命韩愈赴镇",
+        "t_hanyu": "前往宣慰并议深州",
+        "t_wangtingcou": "接见宣慰使",
+        "t_niuyuanyi": "仍在深州"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v275_han"
+      ],
+      "objects": [
+        "v278_obj_grain",
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_niu_escapes",
+      "year": "长庆二年三月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "牛元翼脱出深州，城中随后归降",
+      "body": "编年记牛元翼离开深州，城中将领随后交出城池。王廷凑惩处守城将吏多人。",
+      "impact": "牛元翼脱围不等于守军全都被救出。地方处置仍由不同人员承受。",
+      "people": [
+        "t_muzong",
+        "t_niuyuanyi",
+        "t_wangtingcou"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时深州易手",
+        "t_niuyuanyi": "脱出围城",
+        "t_wangtingcou": "收降并处置守城将吏"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang"
+      ],
+      "objects": [
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_guang_returns",
+      "year": "长庆二年三月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "所部不愿留沧景，李光颜辞横海节",
+      "body": "李光颜部众听说将留沧景，纷纷往西离去。李光颜上表请求归许州，朝廷允许。",
+      "impact": "将领的调任会牵涉整支军队要不要留在新地。临时划归的辖地与实际能否驻守需分读。",
+      "people": [
+        "t_muzong",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "准李光颜辞横海节",
+        "t_liguangyan": "部众离散后请归许州"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_grain",
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_eunuch_conflict",
+      "year": "长庆二年春（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "昭义刘悟与监军冲突，刘承偕被拘",
+      "body": "军府冲突中，磁州刺史张汶被杀，监军刘承偕被拘。后经裴度等议，朝廷令流放刘承偕，刘悟才放人。",
+      "impact": "军镇换帅后仍有节帅与监军权限之争。编年记朝廷议刑曾考虑郭太后对刘承偕的关系。",
+      "people": [
+        "t_muzong",
+        "t_liuwu_zq",
+        "t_peidu",
+        "t_guo_yian"
+      ],
+      "peopleRoles": {
+        "t_muzong": "参与商议处置",
+        "t_liuwu_zq": "拘刘承偕后释放",
+        "t_peidu": "议处置办法",
+        "t_guo_yian": "其养子关系见朝议"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v278_uyghur_return",
+      "year": "长庆二年春（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "回鹘援兵未用于河北，唐廷给帛遣返",
+      "body": "回鹘提出助讨幽、镇，唐廷不愿其军进入，遣使阻止。编年记唐廷后来发给缯帛，援兵随后返回。",
+      "impact": "此前公主出塞是和亲，此处是跨境助兵请求及回程给付。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "令回鹘援兵返回"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v278_salt_plan",
+      "year": "长庆二年四月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "张平叔请由官府直接卖盐，朝廷令集议",
+      "body": "张平叔提出官售、到村售卖、按口给盐与分季收价等条款。朝廷命官员讨论。",
+      "impact": "若按村、按户或经商人售卖，收钱和送货分别由谁经手，是议论所及。",
+      "people": [
+        "t_muzong",
+        "t_zhangpingshu",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "令百官议可否",
+        "t_zhangpingshu": "提出官售新议",
+        "t_hanyu": "参与议驳"
+      },
+      "sources": [
+        "v277_b",
+        "v278_salt",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_salt",
+        "v277_obj_tea"
+      ]
+    },
+    {
+      "id": "v278_salt_rejected",
+      "year": "长庆二年四月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "韩愈、韦处厚议驳官售盐法，新议未行",
+      "body": "韩愈从乡人用实物换盐、赊盐等实际处境反对。韦处厚也提出官府分工、州县考课与重罚等方面的疑问。",
+      "impact": "此案保存的是官售建议和反对理由。不能由建议倒推出民户已按口领盐。",
+      "people": [
+        "t_muzong",
+        "t_zhangpingshu",
+        "t_hanyu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时盐法建议未实行",
+        "t_zhangpingshu": "所议未采",
+        "t_hanyu": "奏驳官售"
+      },
+      "sources": [
+        "v277_b",
+        "v278_salt"
+      ],
+      "objects": [
+        "v278_obj_salt"
+      ]
+    },
+    {
+      "id": "v278_inquest_started",
+      "year": "长庆二年五月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "于方议接出牛元翼，另有人告谋刺裴度",
+      "body": "于方与元稹谈设法接出牛元翼和非法取得任官文书。李赏另告发于方替元稹谋刺裴度，朝廷下令调查。",
+      "impact": "提议中涉及的文书与行刺告发不同。对第二项的查验结果见六月。",
+      "people": [
+        "t_muzong",
+        "t_yuanzhen",
+        "t_peidu",
+        "t_niuyuanyi"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命官员调查",
+        "t_yuanzhen": "曾听取于方所议",
+        "t_peidu": "告发所称对象",
+        "t_niuyuanyi": "原议欲接出者"
+      },
+      "sources": [
+        "v277_b",
+        "v60_jts166"
+      ],
+      "objects": [
+        "v278_obj_inquest"
+      ]
+    },
+    {
+      "id": "v278_zhu_values",
+      "year": "长庆二年五月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朱克融进马羊，并请其价用作犒赏",
+      "body": "编年记朱克融向朝廷上表进马、羊，又表示此前曾请以其价充本军犒赏。",
+      "impact": "表中数量和用途是当事方的报告，不能据此说所有牲畜或款项已实际交割。",
+      "people": [
+        "t_muzong",
+        "t_zhukerong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到进献表",
+        "t_zhukerong": "上表进牲畜并说明所请"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v276_obj_cloth"
+      ]
+    },
+    {
+      "id": "v278_inquest_unproved",
+      "year": "长庆二年六月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "三司查刺裴度事无验，裴度元稹俱罢相",
+      "body": "三司审查告发，编年记行刺裴度事项无验。裴度和元稹分别受新任，李逢吉入相。",
+      "impact": "调查所得、其他议事和罢相是不同记录。罢相不能当作证明谋刺的证据。",
+      "people": [
+        "t_muzong",
+        "t_peidu",
+        "t_yuanzhen",
+        "t_lifengji"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时三司得报并改任",
+        "t_peidu": "去相为右仆射",
+        "t_yuanzhen": "出为同州刺史",
+        "t_lifengji": "任门下侍郎同平章事"
+      },
+      "sources": [
+        "v277_b",
+        "v60_jts166",
+        "v278_li"
+      ],
+      "objects": [
+        "v278_obj_inquest"
+      ]
+    },
+    {
+      "id": "v278_bai_hangzhou",
+      "year": "长庆二年七月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "白居易由中书舍人出为杭州刺史",
+      "body": "白居易在朝任中书舍人，长庆二年出为杭州刺史。谢上表记汴路未通，改经襄阳赴任。其后所作《钱塘湖石记》记灌田、官河和堤防。",
+      "impact": "受命在822年，石记署824年。两种材料分别写任命与任内办理的事。",
+      "people": [
+        "t_muzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时白居易出守杭州",
+        "t_baijuyi": "受任杭州刺史"
+      },
+      "sources": [
+        "v43t_jts16",
+        "v60_jts166",
+        "v278_hangzhou",
+        "v278_lake"
+      ],
+      "objects": [
+        "v278_obj_lake"
+      ]
+    },
+    {
+      "id": "v278_bian_mutiny",
+      "year": "长庆二年七月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "宣武军变，李愿离汴，军中推李㝏",
+      "body": "宣武军从几次不同的犒赏和督责中积怨。兵变后李愿离城，军中推李㝏暂领。",
+      "impact": "㝏在这里读 jiè。士卒待遇、军府变动和朝廷是否承认须先分开。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时收到宣武军变上报"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_bian_discussion",
+      "year": "长庆二年七月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷议宣武是否授自立者，李逢吉主张另命帅",
+      "body": "有官员主张比照河北授李㝏。李逢吉反对，认为汴州关系江淮。宋、亳、颍三州先后请另派主帅，朝廷采用另命韩充的办法。",
+      "impact": "不能把河北授节和宣武另派当作互不相干。朝议明确拿前例和水陆位置作比较。",
+      "people": [
+        "t_muzong",
+        "t_lifengji"
+      ],
+      "peopleRoles": {
+        "t_muzong": "决定另任韩充",
+        "t_lifengji": "主张另派主帅"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_li"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_song_holds",
+      "year": "长庆二年七月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "宋州抵御宣武军，李光颜等由外地进讨",
+      "body": "李㝏拒绝入朝。史书记宋州刺史高承简守其余城，李光颜和其他地方军队相继参与。",
+      "impact": "地方刺史是否接受军府命令和朝廷是否承认暂领者相互影响。官军各处另有不同战报。",
+      "people": [
+        "t_muzong",
+        "t_liguangyan"
+      ],
+      "peopleRoles": {
+        "t_muzong": "命另帅接领",
+        "t_liguangyan": "领忠武兵前往"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_han_enters",
+      "year": "长庆二年八月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李㝏被杀，韩充入汴接领宣武",
+      "body": "宣武军府内李质、监军姚文寿控制并杀李㝏，李质先暂理军务，随后迎韩充入汴。朝廷正式授韩充宣武节度。",
+      "impact": "原暂领者被杀、新帅进城与正式任命各有时间。清理军籍和人员另在后面发生。",
+      "people": [
+        "t_muzong",
+        "t_lifengji"
+      ],
+      "peopleRoles": {
+        "t_muzong": "授韩充宣武节度",
+        "t_lifengji": "此前建议韩充接领"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_li"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_bian_food",
+      "year": "长庆二年八月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "韩充进汴之前，李质先停牙兵额外酒食",
+      "body": "编年说汴州牙兵原有每日酒食，李质称财力不能支持，先停止额外给付，随后迎韩充进城。",
+      "impact": "地方交接包括供应习惯和财政支出。史料未列各类士兵的逐日受给数。",
+      "people": [
+        "t_muzong",
+        "t_lifengji"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时宣武交接",
+        "t_lifengji": "此前建议另派韩充"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei",
+        "v278_obj_grain"
+      ]
+    },
+    {
+      "id": "v278_bian_families",
+      "year": "长庆二年秋（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "宣武交接后，韩充逐出部分军士及其家属",
+      "body": "韩充到镇后，据编年，列出被认定有过错的部分军士，连同父母妻子逐出境内。",
+      "impact": "史书赞许军政恢复的同时也记录家属被迁。应区分处分的对象与对家庭的影响。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时宣武接任并整军"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_hebei"
+      ]
+    },
+    {
+      "id": "v278_lhasa_pledge",
+      "year": "长庆二年年内（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "刘元鼎赴逻些，唐蕃再盟",
+      "body": "长安盟誓后，刘元鼎奉使入吐蕃。双方于822年在逻些再盟。纪传另记沿途接迎和盟誓礼仪。",
+      "impact": "逻些再盟承接821年长安仪式。823年大昭寺前会盟碑属后续刻立。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时唐使赴吐蕃"
+      },
+      "sources": [
+        "v277_tibet",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v277_obj_treaty"
+      ]
+    },
+    {
+      "id": "v278_mu_ill",
+      "year": "长庆二年十一月（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "穆宗病后久未见群臣，裴度等请奏对",
+      "body": "史书说穆宗在宫中活动后患病，朝臣一度不知起居，裴度等请入见并议立太子。",
+      "impact": "疾病情状来自编年记述。皇储安排及新诏另见随后纪事。",
+      "people": [
+        "t_muzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_muzong": "病后一度未见朝臣",
+        "t_peidu": "上疏请立太子"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v278_heir_zhan",
+      "year": "长庆二年十二月（822—823）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "穆宗立景王李湛为皇太子",
+      "body": "穆宗病中，李逢吉、裴度等劝立储。朝廷于十二月立景王李湛为皇太子。",
+      "impact": "册立储君先于李湛实际继位。编年中长庆二年十二月跨公历年。",
+      "people": [
+        "t_muzong",
+        "t_lifengji",
+        "t_peidu",
+        "t_jingzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "下诏立太子",
+        "t_lifengji": "进言立景王",
+        "t_peidu": "请尽快下诏",
+        "t_jingzong": "由景王立太子"
+      },
+      "sources": [
+        "v277_b",
+        "v43t_jts16"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v278_new_calendar",
+      "year": "长庆二年岁末（822）",
+      "sortYear": 822,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "长庆二年起施行《宣明历》",
+      "body": "《资治通鉴》岁末记初行《宣明历》。历志另保存有关历法的记录。",
+      "impact": "历书用于安排朔、节气和置闰。历史记载换算公历日期仍需逐项核对。",
+      "people": [
+        "t_muzong"
+      ],
+      "peopleRoles": {
+        "t_muzong": "在位时改行历法"
+      },
+      "sources": [
+        "v277_b",
+        "v278_calendar",
+        "v43t_jts16"
+      ],
+      "objects": [
+        "v278_obj_calendar"
+      ]
     }
   ],
   "objects": [
@@ -159183,6 +160206,116 @@
         "v277_tibet",
         "v43t_jts16",
         "v277_inscription"
+      ]
+    },
+    {
+      "id": "v278_obj_grain",
+      "title": "深州援军的粮道与魏博租赋",
+      "subtitle": "援军缺粮时，谁来出粮、粮从哪里送到",
+      "people": [
+        "t_tianbu",
+        "t_niuyuanyi",
+        "t_shixiancheng",
+        "t_liguangyan",
+        "t_baijuyi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "粮道受阻牵涉哪些人\n\n822年弓高失守，白居易上奏说下博、深州粮道不畅。不同部队有自己的将领、原驻地和供给办法，史书又记援军有时只分到少量陈米。围城守军与外地来援者都需要粮，失去一处转运节点会让两方更难维持。\n\n为什么军中争论六州租赋\n\n田布率魏博军到南宫，度支运粮不继，改动用本镇六州租赋供军。军士认为出镇之役按旧例应由朝廷补给，反对负担落到本地。陈述来自史书所记军中言语，应同实际调拨和当地承受能力分别看。\n\n粮短影响了哪些决定\n\n魏博军在南宫溃散，深州援军迟滞，朝廷最终给王廷凑节钺、派韩愈宣慰。但围城未即解除，牛元翼后来脱围，深州另有降事。由粮运转向和议与调任之间还有几步，不能由一道诏直接推断战场变化。",
+      "note": "据《资治通鉴》长庆二年正、二月条及田氏传。军中数目和当时责议须结合史书语境。",
+      "sources": [
+        "v277_b",
+        "v273_wei",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "id": "v278_obj_salt",
+      "title": "韩愈《论变盐法事宜状》",
+      "subtitle": "现金不多的乡村，怎样买到日用的盐",
+      "people": [
+        "t_zhangpingshu",
+        "t_hanyu",
+        "t_muzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "张平叔建议改哪些事\n\n张平叔主张官府直接卖盐，并想让盐到村、按人口安排供盐、分季收价，还打算以售盐多少考核州县官。几项措施一同提出，但会分别影响销售、账目和考课。\n\n韩愈从乡村交易提出异议\n\n韩愈写城郊之外有人用杂物换盐，也可先取盐以后偿付。他担心固定官铺只收现钱，穷户就更难得到盐；如果逐户送卖，又可能加上接待和差役。书中保存的是官员对当时交易和方案后果的判断。\n\n讨论怎样结束\n\n韦处厚也从州县政务、官员分工及重罚等方面提出异议，建议未行。可以与长庆增茶课并读，一件讨论改售卖和收取方式，另一件涉及已经实施的茶课加征。",
+      "note": "据韩愈原状与《资治通鉴》长庆二年条。原状保留若干张平叔条款及其逐条议论。",
+      "sources": [
+        "v278_salt",
+        "v277_b"
+      ]
+    },
+    {
+      "id": "v278_obj_lake",
+      "title": "白居易《钱塘湖石记》",
+      "subtitle": "从旱田报水到官河通船，湖水怎样分用",
+      "people": [
+        "t_baijuyi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先分清到任和写记\n\n822年白居易出为杭州刺史。《钱塘湖石记》署长庆四年三月，记的是杭州任内最后阶段的治理经验。白居易在赴任谢表中自述汴路未通，改从襄阳走。到任、修堤与写记各有时间。\n\n旱时为什么怕文书走得慢\n\n他写农户遇旱请水，建议尽快把请求递到州里，州直接判给。若等文书按州署、县、乡一路下行，田苗可能来不及获救。行政时间影响农时。\n\n湖水还有哪些用途\n\n湖水可放入官河，再入农田，也可在水浅时助航。记文还谈蓄水、堤防和久雨后的泄水条件。给田地、通船和防汛有不同需求。作者所列水深、田亩和水量反映其管理口径，不能直接代入今日西湖。",
+      "note": "据白居易《钱塘湖石记》《杭州刺史谢上表》与本传。此处使用唐代文书名称和当时治理场景。",
+      "sources": [
+        "v278_lake",
+        "v278_hangzhou",
+        "v60_jts166",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "id": "v278_obj_inquest",
+      "title": "于方案里的告发、查验与罢相",
+      "subtitle": "援深州的原议、行刺告发和三司所得如何分开",
+      "people": [
+        "t_yuanzhen",
+        "t_peidu",
+        "t_niuyuanyi",
+        "t_muzong",
+        "t_lifengji"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "最初所议是什么\n\n史书写于方找元稹谈让人接触围城一方，设法接出牛元翼，又涉及非法取得任官文书去招徕。深州受围是议论的背景，不能因后来告发而改写最初谈话的目的。\n\n什么后来被告发\n\n李赏称于方替元稹结客欲刺裴度，又向神策军告发。朝廷命三司审问，编年载行刺裴度一事无验。无验的范围是这项指控，并非笼统说明其他问题都不存在。\n\n处分还有什么\n\n裴度、元稹都去相位，元稹出为同州刺史，后来又被削去一项使职。谏官认为两人处置不相称。审讯所得、政令和各方意见可分别对照，不能从罢相反推行刺属实。",
+      "note": "据《资治通鉴》长庆二年五月至六月与《旧唐书》元稹传。",
+      "sources": [
+        "v277_b",
+        "v60_jts166",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "id": "v278_obj_calendar",
+      "title": "长庆二年施行《宣明历》",
+      "subtitle": "历书如何把朔日、节气与朝廷纪年排在同一套日序",
+      "people": [
+        "t_muzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "史书哪一年记它\n\n编年在长庆二年末记初行《宣明历》。新历的公布属于朝廷制度。当时文章和诏书可用年号与月、干支日期互相定位。\n\n一部历书安排哪些时间\n\n历法计算月首、节气与置闰，使月份与季节配合。月朔可作月初的基准，节气则对应年中太阳行度。两类日期不总是落在同一天。\n\n怎样用历史日期\n\n历史条目中的长庆、月次和干支来自当时纪日习惯。编年有时先记事件再追叙其前因。换算到公历还需明确所用历法和换算规则，不能把古代正月直接当作今天的一月。",
+      "note": "据《资治通鉴》长庆二年岁末及《新唐书》历志。",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_calendar"
       ]
     }
   ],
@@ -187471,7 +188604,8 @@
         "v277_wang",
         "v277_zhu",
         "v277_hui",
-        "v277_tibet"
+        "v277_tibet",
+        "v278_li"
       ],
       "sections": [
         {
@@ -187623,6 +188757,49 @@
             "v277_b",
             "v277_hui",
             "v277_tibet"
+          ]
+        },
+        {
+          "id": "t_muzong_v278_1",
+          "title": "深州的围困为何迟迟未解",
+          "text": "822年弓高失守和魏博南宫溃散使救援更加困难。朝廷授王廷凑节度，又派韩愈宣慰；围困并未当即撤去，牛元翼后来脱围、留城将吏另有遭遇。军粮、朝廷官命和城中人员能否离开分别需要证据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_niuyuanyi",
+            "t_hanyu"
+          ],
+          "events": [
+            "v278_wei_breaks",
+            "v278_wt_granted",
+            "v278_han_mission",
+            "v278_niu_escapes"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_muzong_v278_2",
+          "title": "宣武军变为什么没有沿用河北处置",
+          "text": "朝廷有人主张照河北授军中所推首领节钺，李逢吉认为汴州关系江淮，主张另派韩充。宋、亳、颍各州也请新的主帅。后来李㝏被杀，韩充入汴。比较两处，须从交通、围攻和地方官是否仍能办事去理解不同命令。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lifengji",
+            "t_wangtingcou",
+            "t_peidu"
+          ],
+          "events": [
+            "v278_wt_granted",
+            "v278_bian_discussion",
+            "v278_han_enters"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v278_li"
           ]
         }
       ]
@@ -189930,6 +191107,27 @@
             "v275_han",
             "v276_croc"
           ]
+        },
+        {
+          "id": "t_hanyu_v278_1",
+          "title": "同年先赴镇州，又议乡村盐市",
+          "text": "韩愈受命赴镇州宣慰，要求围兵放开深州。到朝后相关纪事又见他议驳张平叔官售盐计划。围守是军镇关系，卖盐则关系有没有现钱者怎样得到日用品。将宣慰记载与保存在文集中的奏议并读，可以看同一官员怎样在不同场合发言。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niuyuanyi",
+            "t_zhangpingshu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_han_mission",
+            "v278_salt_plan",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v277_b",
+            "v275_han",
+            "v278_salt"
+          ]
         }
       ],
       "sources": [
@@ -189948,7 +191146,9 @@
         "v275_han",
         "v275_stele",
         "v276_relic",
-        "v276_croc"
+        "v276_croc",
+        "v277_b",
+        "v278_salt"
       ]
     },
     {
@@ -265873,6 +267073,25 @@
             "v275_cottage",
             "v274_pipa"
           ]
+        },
+        {
+          "id": "t_baijuyi_v278_1",
+          "title": "从长安议军粮到杭州议湖水",
+          "text": "白居易先在长安上奏河北粮道与后援，长庆二年出守杭州。到任以后的水务可读署长庆四年的《钱塘湖石记》。奏疏讨论跨州用兵和粮食送达，湖记讨论旱时请求、放水与官河。两篇材料能分别看到他如何在朝和在地方论事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_gonggao",
+            "v278_bai_hangzhou"
+          ],
+          "sources": [
+            "v277_b",
+            "v60_jts166",
+            "v278_lake"
+          ]
         }
       ],
       "sources": [
@@ -265887,7 +267106,9 @@
         "v274_pipa",
         "v274_bai",
         "v273_b",
-        "v275_cottage"
+        "v275_cottage",
+        "v277_b",
+        "v278_lake"
       ]
     },
     {
@@ -346747,10 +347968,685 @@
             "v276_b",
             "v60_jts166"
           ]
+        },
+        {
+          "id": "t_yuanzhen_v278_1",
+          "title": "于方案审讯说什么，罢相说明什么",
+          "text": "编年记于方与元稹商量接出牛元翼，后来又有人称于方替元稹谋刺裴度。三司查行刺一事无验，裴度和元稹随后都离相位。为了理解元稹这一段官历，须把接人的商议、受到的指控与最后调任的诏书分开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niuyuanyi",
+            "t_peidu",
+            "t_lifengji",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_inquest_started",
+            "v278_inquest_unproved"
+          ],
+          "sources": [
+            "v277_b",
+            "v60_jts166",
+            "v43t_jts16"
+          ]
         }
       ],
       "sources": [
         "v276_b",
+        "v60_jts166",
+        "v43t_jts16",
+        "v277_b"
+      ]
+    },
+    {
+      "person": "t_tianbu",
+      "title": "田布领魏博时，军费和军心为何同时出了难题",
+      "dek": "曾领魏博军助讨淮西。田弘正在成德遇害后，田布受命领魏博。822年魏军在南宫溃散，他返回魏州，随后自尽。",
+      "sections": [
+        {
+          "id": "t_tianbu_v278_1",
+          "title": "早年为什么已在行营任事",
+          "text": "田布是田弘正之子。田弘正领魏博时，田布曾奉命率部助讨淮西。本传记其随军官历。父亲与儿子在魏博任职的年代接近，但一人的归朝和另一人在长庆接领军镇的处境不同。先读817年前后相关记载，再看田布在父丧后赴任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_muzong"
+          ],
+          "events": [
+            "v274_weibo_aid",
+            "v277_tian_bu"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_tianbu_v278_2",
+          "title": "父死后如何应诏接魏博",
+          "text": "田弘正在成德兵变中遇害，李愬病中不能出兵，田布在丧中受命赴魏。他先辞而未获允，史书又记卖旧产给士卒。他带去的是家族与旧部关系，随后所面对的是已有兵额、出镇任务和新的供饷问题。私人支出不能长久替代军镇的常规供给。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v277_tian_killed",
+            "v277_tian_bu"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_tianbu_v278_3",
+          "title": "南宫大雪以后的粮从哪里来",
+          "text": "田布所领魏兵驻南宫，赶上大雪、度支运送不继。他动用魏博六州租赋供军。编年记部分将士认为军队出本道应由朝廷供给，反对旧镇承担。军士的言辞不能当作六州所有人的意见，却能说明军役和地方负担为何在营中变成争论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_shixiancheng",
+            "t_niuyuanyi"
+          ],
+          "events": [
+            "v278_wei_tax",
+            "v278_aid_short"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_tianbu_v278_4",
+          "title": "为什么军队会在重新合兵时离散",
+          "text": "朝廷要求魏博客军与李光颜合力解深州之围。军队却在南宫大批离散，部众多归先锋史宪诚，田布带余部回魏州。行营原拟合兵与士卒实际离队是相反的变化。军务安排、粮运不继以及将领之间的关系，均见于这段事后叙述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shixiancheng",
+            "t_liguangyan",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_gonggao",
+            "v278_wei_breaks"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b",
+            "v278_shi"
+          ]
+        },
+        {
+          "id": "t_tianbu_v278_5",
+          "title": "遗表为什么仍提深州",
+          "text": "田布回魏州后仍想召集诸将，未能再出兵，史书说他留表后自尽。表中仍请尽快救援李光颜、牛元翼。留下文书反映他最后对河北的判断。可把他的去世、后任史宪诚的受命和深州是否解除围困分别找出来查时间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_niuyuanyi",
+            "t_shixiancheng",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_tian_dies",
+            "v278_shi_granted",
+            "v278_wt_granted"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_tianbu_v278_6",
+          "title": "两次魏博交接留下哪些线索",
+          "text": "812年田弘正归朝时，史书记拨款、减免和军中反应。田布在另一时期任魏博，出镇粮运不继又调本镇租赋。两次都涉及部众是否支持和由谁给费，政治结果却不同。以赐钱、役使与所负担的租赋为线索，比只看父子名位更容易理解军府何以变动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_shixiancheng",
+            "t_muzong"
+          ],
+          "events": [
+            "v273_wei_reward",
+            "v278_wei_tax",
+            "v278_shi_granted"
+          ],
+          "sources": [
+            "v273_wei",
+            "v277_b"
+          ]
+        }
+      ],
+      "sources": [
+        "v273_wei",
+        "v277_b",
+        "v278_shi",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "person": "t_niuyuanyi",
+      "title": "牛元翼受围时，为何官职变了却仍出不了深州",
+      "dek": "原任深州刺史。成德牙军变乱后继续守深州，数路援军因粮乏不能进。朝廷改授山南东道，他后来脱出深州。",
+      "sections": [
+        {
+          "id": "t_niuyuanyi_v278_1",
+          "title": "为何在深州另有一支守军",
+          "text": "田弘正在镇州遇害后，牛元翼仍在深州任事。唐廷先命他领深冀，又授成德节度。镇州由王廷凑自领，深州另有守备和朝命。官职所在和能控制哪些地方分属不同问题。读牛元翼履历，需先把围城、驻地与朝廷授职按先后排开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_muzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v277_tian_killed",
+            "v277_niu_appointed",
+            "v277_hebei_command"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_niuyuanyi_v278_2",
+          "title": "围城内外都要等粮",
+          "text": "弓高失守后，白居易说下博、深州粮道日益难通。编年还写援军缺粮，有士卒自采柴草，领到的陈米有限。守军能否继续和外部能否靠近彼此相连。白居易所议是改善协同的奏策，要用后来的军报核对行动是否发出。",
+          "kind": "史实与解读",
+          "people": [
+            "t_baijuyi",
+            "t_liguangyan",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_gonggao",
+            "v278_aid_short"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_niuyuanyi_v278_3",
+          "title": "拿到调任诏为什么还出不了城",
+          "text": "朝廷授王廷凑成德节度，又授牛元翼山南东道节度。两个任命先后有记载，围困仍没有立即解除。冯宿奉命暂掌新镇，牛元翼本人还需等机会出城。调任文书能说明新的职分，却不能替代当时深州的实际进出条件。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_wt_granted",
+            "v278_niu_reassigned"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_niuyuanyi_v278_4",
+          "title": "韩愈宣慰和牛元翼脱围不是一天",
+          "text": "韩愈到镇州后与王廷凑及其军士交涉，要求放开深州。编年记牛元翼过后脱围，在城守将另行归降。使臣先到、守将离开和城池交出各有记录。史书所记对话可用于看当时双方怎么表态，仍须和后来的实际处置核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_han_mission",
+            "v278_niu_escapes"
+          ],
+          "sources": [
+            "v277_b",
+            "v275_han",
+            "v277_wang"
+          ]
+        },
+        {
+          "id": "t_niuyuanyi_v278_5",
+          "title": "城中人员的结果并不相同",
+          "text": "牛元翼本人脱出以后，深州将吏仍有人留守。交出城池后，王廷凑对原来继续抵御的将吏加以惩处。可以从这种分别写法看出军队、家属和守将未必得到同样处置。统计受害者也需将现存史籍所记和具体人员名册分开。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_niu_escapes",
+            "v278_wt_granted"
+          ],
+          "sources": [
+            "v277_b",
+            "v277_wang",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_niuyuanyi_v278_6",
+          "title": "为什么同年朝堂又提起深州",
+          "text": "史书后来追叙于方曾和元稹议接出牛元翼。接人的讨论发生在围城之际，到了五月才因另一项指控进入审查。按编年所保留的不同线索看，救出人、任官文书及告发谋刺裴度分别是不同问题，不能把这些经过合成原来的一项意图。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yuanzhen",
+            "t_peidu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_niu_escapes",
+            "v278_inquest_started",
+            "v278_inquest_unproved"
+          ],
+          "sources": [
+            "v277_b",
+            "v60_jts166"
+          ]
+        }
+      ],
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang",
+        "v275_han",
+        "v60_jts166"
+      ]
+    },
+    {
+      "person": "t_shixiancheng",
+      "title": "史宪诚怎样由魏博先锋成为节度使",
+      "dek": "史宪诚家族世任魏博军职。先为田弘正部将，后领田布之先锋。魏军在南宫溃散后部众多归其掌握，朝廷随后授魏博节度。",
+      "sections": [
+        {
+          "id": "t_shixiancheng_v278_1",
+          "title": "在魏博怎样进入前锋职位",
+          "text": "史宪诚的父亲已在魏博任军职。他早年随军，田弘正讨李师道时让其领前锋，传记记他有军功。由一名军中将吏到受命在行营领兵有先后。魏博历次易帅仍留有部分旧部，这层任用关系后来又延续到田布任节度时。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianhongzheng",
+            "t_tianbu",
+            "t_muzong"
+          ],
+          "events": [
+            "v276_ziqing_war",
+            "v277_tian_bu",
+            "v278_wei_tax"
+          ],
+          "sources": [
+            "v278_shi",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_shixiancheng_v278_2",
+          "title": "田布为何把部下交给他",
+          "text": "田布先前曾荐举史宪诚，接领魏博后又以他为先锋，给他一部分可用的军队。长庆初朝廷命魏军再出镇，史宪诚原来的位置仍在田布所领军中。若只读后来他获节度，容易漏掉之前是在怎样的指挥关系之下成长。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianbu",
+            "t_tianhongzheng",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_tian_bu",
+            "v278_wei_breaks"
+          ],
+          "sources": [
+            "v278_shi",
+            "v273_wei",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_shixiancheng_v278_3",
+          "title": "军粮争执怎样变成离散",
+          "text": "魏博军驻南宫时遇雪，外来馈粮迟滞。田布用六州租赋供军，史书记军中怨怼，史宪诚从中挑动。及朝廷分兵援深州，许多人转归史宪诚。这里既有共同的供给问题，也有将领利用不满的叙述，两者的证据来源可分别看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianbu",
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_wei_tax",
+            "v278_wei_breaks"
+          ],
+          "sources": [
+            "v278_shi",
+            "v277_b",
+            "v273_wei"
+          ]
+        },
+        {
+          "id": "t_shixiancheng_v278_4",
+          "title": "朝廷何时授节",
+          "text": "田布返魏州未能再组织出兵，后来去世。史宪诚已实际掌握军队，唐廷才正式授他魏博节度。先得部众与受领朝廷诏命并非同一步。这个顺序可与王承元暂摄成德后另外受任义成并读，看到同样由原将军主持之后也可以有几种安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_tianbu",
+            "t_muzong",
+            "t_tianhongzheng"
+          ],
+          "events": [
+            "v278_tian_dies",
+            "v278_shi_granted",
+            "v277_wang_transfer"
+          ],
+          "sources": [
+            "v278_shi",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_shixiancheng_v278_5",
+          "title": "接魏博和深州获授之间有什么联系",
+          "text": "史宪诚获授魏博后，朝廷还要应对王廷凑围深州，不久给王节度、遣韩愈。两者所牵涉的不同州镇及前情须分开。只看任节度的名单，会看不到前几个月地方军情、部队供给和中央承认之间的张力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangtingcou",
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_shi_granted",
+            "v278_wt_granted",
+            "v278_han_mission"
+          ],
+          "sources": [
+            "v278_shi",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_shixiancheng_v278_6",
+          "title": "宣武换帅为何走了另一条路",
+          "text": "同年宣武军变。有官员主张照河北先例给军中所推者职衔，李逢吉要求另任，朝廷后来派韩充入汴。史宪诚已接魏博是讨论所处背景。两处都从地方军中有了临时负责人开始，后来的诏命、各州态度和军费状况却未必相同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lifengji",
+            "t_muzong",
+            "t_tianbu"
+          ],
+          "events": [
+            "v278_shi_granted",
+            "v278_bian_discussion",
+            "v278_han_enters"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v278_li"
+          ]
+        }
+      ],
+      "sources": [
+        "v278_shi",
+        "v277_b",
+        "v273_wei",
+        "v43t_jts16",
+        "v278_li"
+      ]
+    },
+    {
+      "person": "t_zhangpingshu",
+      "title": "张平叔要官府直接卖盐，为什么引起反对",
+      "dek": "长庆二年任财计官，主张官自售盐，并议按人口给盐、分季取价。这些建议交群臣讨论，韩愈、韦处厚提出反对。",
+      "sections": [
+        {
+          "id": "t_zhangpingshu_v278_1",
+          "title": "以度支官身份进入盐法争论",
+          "text": "张平叔在长庆二年掌度支。此前朝廷需要筹措河北诸军费用，长庆元年亦曾增加茶课。次年他提出另改卖盐办法。财政官提出增收办法和经常税已经增收是两种情况。若从本纪读其任命，再读韩愈意见，能够辨出他有何种权限和实行须经何种手续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_tea_rise",
+            "v278_salt_plan"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v278_salt"
+          ]
+        },
+        {
+          "id": "t_zhangpingshu_v278_2",
+          "title": "官府卖盐具体改什么",
+          "text": "议案想由官府直接经营，通过官铺或送到村里售卖，也提到按户口给盐、分季收价。若采取前一项，要明确谁能付款以及交货方式；若按户预定，则还要核户口和用量。韩愈原状保存这些建议，不能按后来一项政策已经实施来理解。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_salt_plan",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v278_salt",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_zhangpingshu_v278_3",
+          "title": "已有乡村交易采用哪些办法",
+          "text": "韩愈上言，城郭外有人以杂物换盐，也有人赊盐缓还。商人可以在不同种类的交付里取得报酬，官铺则可能只认现钱。若让官员逐户送盐，韩愈又担心附带供应。这里讨论的是日用食盐怎样买得到，保留下来的是官员的观察和预期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_salt_plan",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v278_salt",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_zhangpingshu_v278_4",
+          "title": "为什么建议按销售考核州县",
+          "text": "张平叔想用盐销量衡量刺史、县令工作。韩愈认为州县官还须照看多项民政，只记售盐就可能遗漏地方本来的职责。国家财政、市场交易和官员考核在一段奏议里同时出现，需要分别读其设计，而不能只把讨论归纳为盐价高低。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_salt_plan",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v278_salt",
+            "v277_b"
+          ]
+        },
+        {
+          "id": "t_zhangpingshu_v278_5",
+          "title": "直接送盐可能如何影响户民",
+          "text": "若按人口给盐、定期取价，即便平常吃盐少的人家也可能要承担固定价钱。韩愈举贫户缺盐仍能忍耐的情况反对。读这份意见可以看到财计官比较收取方法，谏议又提出低收入家庭和支付能力；双方说法并未提供所有地区逐户的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_salt_plan",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v277_b",
+            "v278_salt"
+          ]
+        },
+        {
+          "id": "t_zhangpingshu_v278_6",
+          "title": "为什么要同已经加征的茶课分开",
+          "text": "此前长庆元年朝廷采纳了增茶课，822年这次官售盐议则因韩愈、韦处厚等反对没有施行。内容和结果都不同：一项改已有课额，另一项拟改变销售和付款办法。对照两件事可以查到，先有建议不等于紧接着就会改变某处市场。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hanyu",
+            "t_muzong"
+          ],
+          "events": [
+            "v277_tea_rise",
+            "v278_salt_rejected"
+          ],
+          "sources": [
+            "v277_b",
+            "v43t_jts16",
+            "v278_salt"
+          ]
+        }
+      ],
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_salt"
+      ]
+    },
+    {
+      "person": "t_lifengji",
+      "title": "李逢吉为什么主张宣武另换主帅",
+      "dek": "裴度、元稹罢相后获任门下侍郎、同平章事。宣武兵变时，他反对按河北先例直接授节度给军中所推之人，提出改派韩充。",
+      "sections": [
+        {
+          "id": "t_lifengji_v278_1",
+          "title": "裴度、元稹罢相后如何任官",
+          "text": "长庆二年于方案经过三司查问，行刺裴度一项无验。裴度与元稹随后都去相位，李逢吉获任门下侍郎、同平章事。除了朝堂人物更换，还应分别看告发的对象与实际查验的结果，不能以新相任命来反推原来的告发已经证实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_yuanzhen",
+            "t_muzong"
+          ],
+          "events": [
+            "v278_inquest_started",
+            "v278_inquest_unproved"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v60_jts166"
+          ]
+        },
+        {
+          "id": "t_lifengji_v278_2",
+          "title": "宣武为什么也出现军中推帅",
+          "text": "李愿在宣武任上遇兵变，军中推李㝏暂领。此前淄青、成德、卢龙已有地方军府先推人、等朝廷授命的办法。此次汴州也触及相似问题，却发生在连接江淮交通的地区。朝堂关于如何授节的争论得从军变事实与沿线州郡的位置分别读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_wangtingcou"
+          ],
+          "events": [
+            "v278_bian_mutiny",
+            "v278_bian_discussion"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_lifengji_v278_3",
+          "title": "他为何主张不能直接给节",
+          "text": "朝中有人主张比照河北，李逢吉认为若放任汴州，江淮的交通和政令都会受影响，因而请改派韩充。他的说法是朝议中的意见。朝廷还有来自宋、亳、颍诸州的奏请。比较两方意见时，要把道路位置、地方选择和实际可派人员一起看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_bian_discussion",
+            "v278_song_holds"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_lifengji_v278_4",
+          "title": "韩充怎样实际上接领宣武",
+          "text": "朝廷决定任韩充，并命李㝏入朝。李㝏不从，官军与地方州守分别参与，之后李质在军府控制并杀李㝏，才迎韩充入汴。李逢吉提出的任命不能直接代替过程。要从诏命落到州城，仍需看本镇和附近官军实际的选择。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_bian_discussion",
+            "v278_song_holds",
+            "v278_han_enters"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_lifengji_v278_5",
+          "title": "军府日常为何跟着主帅一起换",
+          "text": "韩充入汴之前，李质停止原牙兵的额外酒食给付，理由是财力不支。此后又有牵涉旧军士与家属的处置。朝臣是否应承认军中推帅是一层问题，地方如何再分配钱粮和管理居民是又一层。由两层并读更能看出地方交接真正影响到了谁。",
+          "kind": "史实与解读",
+          "people": [
+            "t_muzong",
+            "t_liguangyan"
+          ],
+          "events": [
+            "v278_han_enters",
+            "v278_bian_food",
+            "v278_bian_families"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        },
+        {
+          "id": "t_lifengji_v278_6",
+          "title": "年底又为何议立储君",
+          "text": "穆宗病后久不朝见，裴度曾请立太子。皇帝后来见群臣时，李逢吉进言景王已长，裴度劝尽快下诏。十二月景王李湛正式获立。此事关系朝廷继承安排，可同李逢吉任相后的地方主帅之议分看，辨认宰相各在什么场合提出意见。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_muzong",
+            "t_jingzong"
+          ],
+          "events": [
+            "v278_mu_ill",
+            "v278_heir_zhan"
+          ],
+          "sources": [
+            "v278_li",
+            "v277_b",
+            "v43t_jts16"
+          ]
+        }
+      ],
+      "sources": [
+        "v278_li",
+        "v277_b",
         "v60_jts166",
         "v43t_jts16"
       ]
@@ -383492,6 +385388,120 @@
         "v277_b",
         "v277_zhu"
       ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_tianbu",
+      "role": "接领魏博，军溃后返镇去世的节帅",
+      "inverse": "此前命其领魏博的皇帝",
+      "note": "军粮不继时一度调用魏博租赋。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_niuyuanyi",
+      "role": "在深州受围时另获任命的守将",
+      "inverse": "给他深冀、成德及后来山南东道任命的皇帝",
+      "note": "调任和脱围分属数次记录。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_shixiancheng",
+      "role": "田布死后获授魏博的旧将",
+      "inverse": "接受其掌魏博并授节的皇帝",
+      "note": "原为田布所任先锋。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_shi"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_zhangpingshu",
+      "role": "提出官售盐法的度支官",
+      "inverse": "令百官讨论官售盐法的皇帝",
+      "note": "韩愈等奏驳，建议未行。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v278_salt",
+        "v43t_jts16"
+      ]
+    },
+    {
+      "from": "t_muzong",
+      "to": "t_lifengji",
+      "role": "宣武变乱时主张改派韩充的宰相",
+      "inverse": "在其建议后另授宣武节度的皇帝",
+      "note": "同年末李逢吉又请立景王。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v278_li"
+      ]
+    },
+    {
+      "from": "t_tianhongzheng",
+      "to": "t_tianbu",
+      "role": "父亲遇害后接领魏博的儿子",
+      "inverse": "先领魏博后移成德的父亲",
+      "note": "田布曾奉父命助讨淮西。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v273_wei"
+      ]
+    },
+    {
+      "from": "t_tianbu",
+      "to": "t_shixiancheng",
+      "role": "曾受其荐举，后来接掌魏博的先锋",
+      "inverse": "曾任用他，军中离散后去世的魏博主帅",
+      "note": "田布去世后史宪诚受节。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v273_wei",
+        "v278_shi"
+      ]
+    },
+    {
+      "from": "t_hanyu",
+      "to": "t_zhangpingshu",
+      "role": "提出官售盐法的度支官",
+      "inverse": "以乡村交易和民生理由驳议的官员",
+      "note": "长庆二年奏议以现实支付为例。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v278_salt"
+      ]
+    },
+    {
+      "from": "t_niuyuanyi",
+      "to": "t_wangtingcou",
+      "role": "获授成德后仍命兵围深州的军将",
+      "inverse": "在深州坚守、后来脱出的守将",
+      "note": "两人正式授命并不意味着深州解围。",
+      "period": "长庆二年",
+      "sources": [
+        "v277_b",
+        "v43t_jts16",
+        "v277_wang"
+      ]
     }
   ],
   "dynasties": [
@@ -392682,7 +394692,12 @@
         "t_liguangyan",
         "t_wangchengzong",
         "t_huangfubo",
-        "t_wangbo"
+        "t_wangbo",
+        "t_tianbu",
+        "t_niuyuanyi",
+        "t_shixiancheng",
+        "t_zhangpingshu",
+        "t_lifengji"
       ],
       "events": [
         "v43t_hebei_reversal",
@@ -392722,7 +394737,40 @@
         "v277_palace_pond",
         "v277_tai_expense",
         "v277_hebei_command",
-        "v277_liu_calligraphy"
+        "v277_liu_calligraphy",
+        "v278_gonggao",
+        "v278_wei_tax",
+        "v278_wei_breaks",
+        "v278_tian_dies",
+        "v278_shi_granted",
+        "v278_cloth_released",
+        "v278_aid_short",
+        "v278_wt_granted",
+        "v278_zhu_releases",
+        "v278_niu_reassigned",
+        "v278_guang_cangjing",
+        "v278_guard_alter",
+        "v278_han_mission",
+        "v278_niu_escapes",
+        "v278_guang_returns",
+        "v278_eunuch_conflict",
+        "v278_uyghur_return",
+        "v278_salt_plan",
+        "v278_salt_rejected",
+        "v278_inquest_started",
+        "v278_zhu_values",
+        "v278_inquest_unproved",
+        "v278_bai_hangzhou",
+        "v278_bian_mutiny",
+        "v278_bian_discussion",
+        "v278_song_holds",
+        "v278_han_enters",
+        "v278_bian_food",
+        "v278_bian_families",
+        "v278_lhasa_pledge",
+        "v278_mu_ill",
+        "v278_heir_zhan",
+        "v278_new_calendar"
       ],
       "sources": [
         "v43t_jts16",
@@ -392739,7 +394787,14 @@
         "v277_zhu",
         "v277_hui",
         "v277_inscription",
-        "v277_tibet"
+        "v277_tibet",
+        "v275_han",
+        "v278_shi",
+        "v278_li",
+        "v278_salt",
+        "v278_hangzhou",
+        "v278_lake",
+        "v278_calendar"
       ],
       "note": ""
     },

@@ -6607,6 +6607,119 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV278ShenzhouAppointmentAndSiegeReadSeparately() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("深州尚未解围")
+        let result = app.buttons["search_event_v278_wt_granted"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["长庆二年二月（822）"].exists)
+        shot("v278-shenzhou-event", app)
+        let reading = app.buttons["eventObject_v278_obj_grain"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["深州援军的粮道与魏博租赋"].waitForExistence(timeout: 8))
+        let tax = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "动用本镇六州租赋")).firstMatch
+        reach(tax, in: app)
+        shot("v278-shenzhou-grain", app)
+    }
+
+    @MainActor func testV278SaltProposalRetainsRuralExchange() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("官售盐法")
+        let result = app.buttons["search_event_v278_salt_rejected"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        shot("v278-salt-event", app)
+        let reading = app.buttons["eventObject_v278_obj_salt"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["韩愈《论变盐法事宜状》"].waitForExistence(timeout: 8))
+        let terms = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "先取盐以后偿付")).firstMatch
+        reach(terms, in: app)
+        shot("v278-salt-reading", app)
+    }
+
+    @MainActor func testV278HangzhouRouteAndWaterRecordHaveDifferentDates() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("出为杭州刺史")
+        let result = app.buttons["search_event_v278_bai_hangzhou"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["长庆二年七月（822）"].exists)
+        shot("v278-hangzhou-event", app)
+
+        let reading = app.buttons["eventObject_v278_obj_lake"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["白居易《钱塘湖石记》"].waitForExistence(timeout: 8))
+        let date = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "长庆四年三月")).firstMatch
+        reach(date, in: app)
+        shot("v278-hangzhou-water", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let preface = app.buttons["source_v278_hangzhou"]
+        reach(preface, in: app)
+        XCTAssertLessThan(preface.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v278-hangzhou-sources", app)
+    }
+
+    @MainActor func testV278BianzhouDecisionLeadsToLiFengji() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李逢吉主张另命帅")
+        let result = app.buttons["search_event_v278_bian_discussion"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        let official = app.buttons["explore_t_lifengji"]
+        app.swipeUp()
+        reach(official, in: app)
+        XCTAssertLessThan(official.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李逢吉")
+        shot("v278-li-fengji-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["裴度、元稹罢相后如何任官"], in: app)
+        shot("v278-li-fengji-reading", app)
+    }
+
     @MainActor func testV277MuzongSequenceLeadsToEarlyReignReading() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
