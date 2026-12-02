@@ -6046,3 +6046,33 @@ if d['version'] >= 240:
   sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v266_')]
   assert pid in ctx['people'] and len(sections) >= 6
  print('V240 PASS: cross-year grain purchases, separate marriage stages, princess parentage and linked readings verified')
+
+if d['version'] >= 241:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_dezong')
+ stages = [records['v267_' + key] for key in ('duan','three_routes','cui_departure','diancang','yuanzi')]
+ assert [row['sortYear'] for row in stages] == [791, 793, 793, 794, 794]
+ assert '翌年六月' in stages[-1]['impact']
+ assert set(stages[3]['people']) == {'t_yimouxun','t_cuizuoshi','t_zhenghui','t_weigao'}
+ assert {'v267_obj_diancang_oath','v246_obj_dehua','v244_obj_taihe'} <= set(stages[3]['objects'])
+ assert {'v267_obj_frontier_grain','v266_obj_he_di','v265_obj_sanmen_road'} <= set(records['v267_local_grain']['objects'])
+ assert records['v60t_e02']['sortYear'] < records['v267_six_requests']['sortYear'] < records['v267_zhongzhou']['sortYear']
+ assert records['v60t_e02']['category'] == '经济' and 't_zhangpang' in records['v60t_e02']['people']
+ assert 'v267_obj_tea_revenue' in records['v60t_e02']['objects']
+ assert (records['v267_xuanwu_ousting']['lunarYear'], records['v267_xuanwu_ousting']['sortYear']) == (793, 794)
+ assert (records['v267_luzhi_leaves']['lunarYear'], records['v267_luzhi_leaves']['sortYear']) == (794, 795)
+ assert records['v267_zhongzhou']['year'] == '贞元十一年四月（795）'
+ additions = [row for row in records.values() if row['id'].startswith('v267_')]
+ assert len(additions) >= 28 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ for pid in ('t_yimouxun','t_zhenghui','t_cuizuoshi','t_zhangpang','t_peiyanling'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v267_')]
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert len(sections) >= 6 and pid in ctx['people']
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+  assert any(row['from'] == 't_dezong' and row['to'] == pid and row['sources'] for row in d['associations'])
+ for key in ('frontier_grain','diancang_oath','tea_revenue'):
+  item = items['v267_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+ print('V241 PASS: staged Nanzhao diplomacy, fiscal chronology, evidence links and five six-part biographies verified')

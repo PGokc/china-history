@@ -6607,6 +6607,100 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV267DiancangAccordLinksToDocumentsAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("点苍山盟誓")
+        let result = app.buttons["search_event_v267_diancang"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元十年正月（794）"].exists)
+        shot("v267-diancang-event", app)
+
+        let reading = app.buttons["eventObject_v267_obj_diancang_oath"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["一份盟书怎样在神祠、水域、祖庙与朝廷之间分存"].waitForExistence(timeout: 8))
+        shot("v267-diancang-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let source = app.buttons["source_v267_nanzhao"]
+        reach(source, in: app)
+        XCTAssertLessThan(source.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v267-diancang-sources", app)
+    }
+
+    @MainActor func testV267TeaTaxLinksToPolicyAndZhangPangBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("张滂奏征茶税")
+        let result = app.buttons["search_event_v60t_e02"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元九年正月（793）"].exists)
+        shot("v267-tea-event", app)
+
+        let reading = app.buttons["eventObject_v267_obj_tea_revenue"]
+        reach(reading, in: app)
+        XCTAssertTrue(reading.exists)
+        let official = app.buttons["explore_t_zhangpang"]
+        reach(official, in: app)
+        official.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "张滂")
+        shot("v267-zhangpang-person", app)
+
+        openArticle(in: app)
+        let chapter = app.staticTexts["盐铁职掌怎样从度支分出"]
+        reach(chapter, in: app)
+        shot("v267-zhangpang-article", app)
+    }
+
+    @MainActor func testV267LocalGrainAndTransportShowLinkedReadings() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("西北沿边加价籴粮")
+        let result = app.buttons["search_event_v267_local_grain"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["贞元八年九月（792）"].exists)
+
+        let comparison = app.buttons["eventObject_v266_obj_he_di"]
+        reach(comparison, in: app)
+        XCTAssertTrue(comparison.exists)
+        let reading = app.buttons["eventObject_v267_obj_frontier_grain"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["水灾推高江淮米价，为什么还要远运进关中"].waitForExistence(timeout: 8))
+        shot("v267-grain-reading", app)
+    }
+
     @MainActor func testV266GrainPurchasesKeepLunarAndCivilDates() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
