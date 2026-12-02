@@ -6607,6 +6607,60 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV214SuiTaxRegisterAndSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("高颎")
+        let minister = app.buttons["search_person_sui_gaojiong"]
+        XCTAssertTrue(minister.waitForExistence(timeout: 5))
+        minister.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["定样究竟要解决什么"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "高颎建议颁发统一标准"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v214-sui-tax-register", app)
+        openChapterSources("sui_gaojiong_v214_2", in: app)
+        XCTAssertTrue(app.buttons["source_v214_food"].waitForExistence(timeout: 5))
+        shot("v214-sui-tax-register-source", app)
+    }
+
+    @MainActor func testV214SuiCoinMuseumSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "sui"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("隋五铢")
+        let coin = app.buttons["search_object_v214_obj_sui_wuzhu"]
+        XCTAssertTrue(coin.waitForExistence(timeout: 5))
+        coin.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "查验外来钱"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v214-sui-wuzhu", app)
+        reach(app.buttons["资料与出处"], in: app)
+        app.buttons["资料与出处"].tap()
+        let museumSource = app.buttons["source_v214_coin_collection"]
+        XCTAssertTrue(museumSource.waitForExistence(timeout: 5))
+        app.swipeUp()
+        XCTAssertTrue(museumSource.isHittable)
+        XCTAssertLessThan(museumSource.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v214-sui-wuzhu-source", app)
+    }
+
     @MainActor func testV213ZhouSuccessionDistinguishesBirthFromCourtRank() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]

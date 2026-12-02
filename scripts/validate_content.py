@@ -1715,7 +1715,8 @@ if d['version']>=94:
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
  assert {'v50s_suishu1','v50s_suishu4','v50s_suishu5','v50s_suishu24','v50s_suishu67','v120_unesco_canal','v120_cssn_land','v120_nmc_hanjia','v120_nopss_goguryeo'}<=set(profile['sources'])<=sources.keys()
  corpus=profile['overview']+''.join(section['text'] for section in profile['sections'])
- assert all(term in corpus for term in ['不是地图在589年瞬间变成同一种社会','不能直接等同人口突然倍增','人人足额受田不可能成立','不是某一年从北京到杭州一次挖成同一条直线','不能代表所有居民都参与同等规模的“丝路生活”','把它写成现代两个民族国家之间的战争同样失真','不是全国在同一天完成交接'])
+ unification_boundary='是三个可分辨的阶段' if d['version']>=188 else '不是地图在589年瞬间变成同一种社会'
+ assert all(term in corpus for term in [unification_boundary,'不能直接等同人口突然倍增','人人足额受田不可能成立','不是某一年从北京到杭州一次挖成同一条直线','不能代表所有居民都参与同等规模的“丝路生活”','把它写成现代两个民族国家之间的战争同样失真','不是全国在同一天完成交接'])
  assert all(term in corpus for term in ['580年','589年','大索貌阅','输籍定样','义仓','584年','605年','608年','610年','612至614年','杨玄感','619年'])
  assert not re.search(r'本轮|补充内容|数据缺口|高标准|验收线|开发进度|AI生成|fallback',corpus,re.I)
  print('V94 PASS: Sui macro reading connects staged reunification, registered households, canal logistics, frontier relations and multi-centred collapse')
@@ -5060,3 +5061,17 @@ if d['version'] >= 187:
   assert len(sections)>=8 and all('_v213_' in section['id'] for section in sections)
   assert required<={eid for section in sections for eid in section['events']},pid
  print('V187 PASS: northern conquest and Zhou-Sui succession include civil administration and verified kinship')
+
+if d['version']>=188:
+ early_sui={event['id']:event for event in d['events'] if event['id'].startswith('v214_')}
+ assert len(early_sui)==14 and all(581<=event['sortYear']<=589 for event in early_sui.values())
+ assert {event['category'] for event in early_sui.values()}=={'政治','军事','文化','经济','社会'}
+ tax_register=next(event for event in d['events'] if event['id']=='v50s_tax_register')
+ assert tax_register['peopleRoles']['sui_gaojiong']=='提出输籍定样'
+ assert 'sui_suwei' not in tax_register['people']
+ coin=next(obj for obj in d['objects'] if obj['id']=='v214_obj_sui_wuzhu')
+ assert coin['dynasties']==['sui'] and 'v214_coin_collection' in coin['sources']
+ for pid, minimum in [('sui_wendi',7),('sui_gaojiong',3),('sui_suwei',3),('sui_yuwenkai',3)]:
+  chapters=[chapter for chapter in articles[pid]['sections'] if '_v214_' in chapter['id']]
+  assert len(chapters)>=minimum and all(chapter['events'] and chapter['people'] and chapter['sources'] for chapter in chapters),pid
+ print('V188 PASS: Kaihuang institutions are linked to dated events, attributed roles and Sui coin evidence')
