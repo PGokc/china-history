@@ -6607,6 +6607,36 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV210NorthernWeiReadingLinksLevyToSource() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
+        app.launch()
+        XCTAssertTrue(app.buttons["globalSearch"].waitForExistence(timeout: 10))
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("元诩")
+        let emperor = app.buttons["search_person_ns_wei_xiaoming"]
+        XCTAssertTrue(emperor.waitForExistence(timeout: 5))
+        emperor.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["减调诏能说明多少"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(
+            format: "label CONTAINS %@", "避免把承诺直接写成施政成果"
+        )).firstMatch.waitForExistence(timeout: 5))
+        shot("v210-northern-wei-levy-reading", app)
+        openChapterSources("ns_wei_xiaoming_v210_7", in: app)
+        let source = app.descendants(matching: .any)["source_v210_ming"]
+        reach(source, in: app, attempts: 6)
+        XCTAssertTrue(source.exists)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        shot("v210-northern-wei-levy-source", app)
+    }
+
     @MainActor func testV209ChenFallSeparatesPoetryFromStateFailure() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "northern_southern"]
@@ -6639,8 +6669,16 @@ final class MingJiUITests: XCTestCase {
         shot("v209-chen-fall-separates-structure-from-moral-blame", app)
         openChapterSources("ns_chen_houzhu_v209_9", in: app)
         let source = app.descendants(matching: .any)["source_v209_zztj176"]
-        reach(source, in: app, attempts: 8)
-        XCTAssertTrue(source.exists)
+        let upper = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.46))
+        let lower = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.62))
+        for _ in 0..<8 where !source.isHittable {
+            if source.exists && source.frame.midY < app.navigationBars.firstMatch.frame.maxY {
+                upper.press(forDuration: 0.05, thenDragTo: lower)
+            } else {
+                lower.press(forDuration: 0.05, thenDragTo: upper)
+            }
+        }
+        XCTAssertTrue(source.isHittable)
         XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
         shot("v209-chen-fall-source-and-safe-ending", app)
     }

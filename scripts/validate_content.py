@@ -4982,3 +4982,17 @@ if d['version'] >= 183:
  assert '从这里继续' not in overview_source and 'DynastyContinuationGuide' not in overview_source
  assert overview_source.count('DynastyOverviewBlock(title: "朝代总览", text: profile.overview)')==1
  print('V183 PASS: 557-589 Chen now connects reconstruction, regional consolidation, succession coups, Huajiao, Huainan expansion, Lvliang defeat, fiscal strain, court information and the Sui conquest without restoring the duplicate dynasty guide')
+
+if d['version'] >= 184:
+ northern_wei_readings={
+  'ns_wei_xiaoming': ('v210_levy','v210_resettle','v210_succession'),
+  'ns_hu_taihou': ('v210_temple_build','v210_regency','v210_return'),
+  'ns_wei_xiaozhuang': ('v53ns_p16','v207_m03','v210_palace'),
+  'ns_erzhu_rong': ('v53ns_p16','v53ns_m08','v210_mingle'),
+ }
+ for pid, required_events in northern_wei_readings.items():
+  sections=articles[pid]['sections']
+  assert len(sections)>=6 and all('_v210_' in section['id'] for section in sections)
+  assert set(required_events)<={eid for section in sections for eid in section['events']}
+  assert all(set(section['sources'])<=sources.keys() for section in sections)
+ print('V184 PASS: Northern Wei readings connect regency, garrison crisis, resettlement, Yongning Temple and two centers of power')
