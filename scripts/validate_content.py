@@ -5878,3 +5878,22 @@ if d['version'] >= 231:
  autumn = next(row for row in d['objects'] if row['id'] == 'v257_obj_qiuxing')
  assert {'v257_qiuxing', 'v257_npm'} <= set(autumn['sources'])
  print('V231 PASS: successive Sichuan appointments, the Dali year boundary, garrison aftermath and two sourced poems verified')
+
+if d['version'] >= 232:
+ records = {row['id']: row for row in d['events']}
+ assert records['v258_youzhou_coup']['year'] == '大历三年六月（768）'
+ assert records['v258_youzhou_visit']['year'] == '大历三年闰六月至七月（768）'
+ assert '十一月' in records['v258_lulong_confirm']['impact'] and '十二月' in records['v258_lulong_confirm']['impact']
+ assert records['v258_jingyuan']['lunarYear'] == 768 and records['v258_jingyuan']['sortYear'] == 769
+ assert 't_cuining_ren' in records['v258_ren_defense']['people']
+ assert records['v258_horse_trade']['category'] == '经济' and records['v258_binzhou_families']['category'] == '社会'
+ assert records['v258_yuchaoen_end']['year'] == records['v258_fiscal_reorg']['year'] == '大历五年三月（770）'
+ assert '《通鉴考异》' in records['v258_yuchaoen_end']['impact']
+ assert ('t_chonghui', 't_puguhuaien', 'father') in {(row['from'], row['to'], row['kind']) for row in d['familyLinks']}
+ assert records['v258_princess_envoy']['objects'] == ['v258_obj_diploma']
+ assert records['v258_hunan_military']['objects'] == ['v258_obj_escape']
+ assert records['v258_du_last']['objects'] == ['v258_obj_du_cairn']
+ for pid in ('t_wangjin', 't_zhuxicai', 't_chonghui', 't_cuining_ren'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v258_')]
+  assert len(sections) == 5 and sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 500, pid
+ print('V232 PASS: staged Lulong appointments, army migration, royal fosterage, fiscal changes and late Du Fu sources verified')

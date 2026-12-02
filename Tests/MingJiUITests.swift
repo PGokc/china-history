@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV258PrincessDiplomaLinksHerBiography() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("崇徽公主受册")
+        let event = app.buttons["search_event_v258_princess_envoy"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历四年五月至六月（769）"].exists)
+        shot("v258-chonghui-envoy", app)
+
+        let diploma = app.buttons["eventObject_v258_obj_diploma"]
+        reach(diploma, in: app)
+        diploma.tap()
+        XCTAssertTrue(app.staticTexts["从册文的称谓读唐与回纥的婚盟"].waitForExistence(timeout: 8))
+        shot("v258-chonghui-diploma", app)
+
+        let princess = app.buttons["explore_t_chonghui"]
+        reach(princess, in: app)
+        princess.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 8))
+        XCTAssertEqual(name.label, "崇徽公主")
+        openArticle(in: app)
+        shot("v258-chonghui-reading", app)
+    }
+
+    @MainActor func testV258DuFuLateLifeShowsInscriptionAndSources() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+
+        let searchButton = app.buttons["globalSearch"]
+        XCTAssertTrue(searchButton.waitForExistence(timeout: 10))
+        searchButton.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杜甫晚年旅居湖南")
+        let event = app.buttons["search_event_v258_du_last"]
+        XCTAssertTrue(event.waitForExistence(timeout: 10))
+        event.tap()
+        XCTAssertTrue(app.staticTexts["大历五年（770）"].exists)
+        shot("v258-dufu-late-life", app)
+
+        let inscription = app.buttons["eventObject_v258_obj_du_cairn"]
+        reach(inscription, in: app)
+        inscription.tap()
+        XCTAssertTrue(app.staticTexts["元稹怎样记杜甫客卒与迁葬"].waitForExistence(timeout: 8))
+        shot("v258-dufu-inscription", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let research = app.buttons["source_v258_du_research"]
+        reach(research, in: app)
+        XCTAssertLessThan(research.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v258-dufu-sources", app)
+    }
+
     @MainActor func testV257WesternSichuanAppointmentLinksCuiNingBiography() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]

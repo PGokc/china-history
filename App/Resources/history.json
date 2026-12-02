@@ -1,5 +1,5 @@
 {
-  "version": 231,
+  "version": 232,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3673,7 +3673,8 @@
         "v43t_jts120",
         "v256_next",
         "v257_cui",
-        "v257_zhou"
+        "v257_zhou",
+        "v252_yu"
       ],
       "dynasty": "tang"
     },
@@ -4141,7 +4142,11 @@
         "v256_poet",
         "v257_qiuxing",
         "v257_denggao",
-        "v257_dates"
+        "v257_dates",
+        "v256_next",
+        "v258_du_notes",
+        "v258_du_cairn",
+        "v258_du_research"
       ],
       "dynasty": "tang"
     },
@@ -27380,6 +27385,78 @@
         "v257_chang_new",
         "v256_next"
       ]
+    },
+    {
+      "id": "t_wangjin",
+      "name": "王缙",
+      "call": "王维之弟，由佐守太原到入相、领河东",
+      "summary": "安史之乱中协助李光弼守太原，代宗朝入相。768年受命领卢龙，入幽州劳军后返回。转领河东时，曾处置不遵调兵命令的将领。",
+      "note": "卢龙与河东是两次不同任命，须分别看王缙是否能指挥当地驻军。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v258_jiny",
+        "v256_next",
+        "v258_lulong"
+      ]
+    },
+    {
+      "id": "t_zhuxicai",
+      "name": "朱希彩",
+      "call": "参与杀李怀仙，后来获任卢龙节度使",
+      "summary": "原为幽州兵马使，和朱泚、朱滔参与杀死节度使李怀仙。李宝臣遣兵讨伐未成，朱希彩先知留后，之后获朝廷正式任命。",
+      "note": "《通鉴》系正式任命于768年十一月，《旧唐书》列传记在十二月。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v258_lulong",
+        "v256_next",
+        "v258_jiny"
+      ]
+    },
+    {
+      "id": "t_cuining_ren",
+      "name": "任氏",
+      "call": "768年成都军变中出资募兵",
+      "summary": "崔宁入朝期间，杨子琳率部进成都，留守的崔宽交战不利。任氏出家财招募部众，并参与指挥，杨子琳随后撤出。",
+      "note": "正史称任氏为崔宁之妾。两书所记募兵和用财数字不同，生卒与本名无确切记载。",
+      "parent": null,
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_next",
+        "v257_cui"
+      ]
+    },
+    {
+      "id": "t_chonghui",
+      "name": "崇徽公主",
+      "call": "仆固怀恩之女，769年受册出嫁回纥",
+      "summary": "父亲死后，代宗将她留在宫中抚养。大历四年受册封为公主，遣官护送至回纥牙帐。使团另与回纥就马价款项交涉。",
+      "note": "册文称她为皇帝第十女，编年史记其生父为仆固怀恩。手痕传说见后世题咏。",
+      "parent": "t_puguhuaien",
+      "kind": "人物",
+      "dynasty": "tang",
+      "era": "唐代宗朝",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v256_next",
+        "v258_diploma",
+        "v258_diploma_collection",
+        "v258_stone"
+      ]
     }
   ],
   "sources": [
@@ -39958,6 +40035,60 @@
       "title": "《故宫文物月刊》｜夔州律诗编年",
       "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4499#page=11",
       "note": "展览研究将《秋兴八首》系于766年，将《登高》系于767年，并讨论后世不同刻本。"
+    },
+    {
+      "id": "v258_jiny",
+      "title": "《新唐书》卷一百四十五·王缙传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷145#王縉",
+      "note": "载王缙协守太原、入相、领卢龙与河东及从政后期。"
+    },
+    {
+      "id": "v258_lulong",
+      "title": "《旧唐书》卷一百四十三·李怀仙、朱希彩传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷143#李懷仙",
+      "note": "记李怀仙遇害、王缙入幽州，与朱希彩获任留后和节度使的先后。"
+    },
+    {
+      "id": "v258_diploma",
+      "title": "常衮《册崇徽公主文》",
+      "url": "https://zh.wikisource.org/wiki/冊崇徽公主文",
+      "note": "册文以皇帝口吻称第十女，并册为可敦。参看《通鉴》所记生父与宫中抚养关系。"
+    },
+    {
+      "id": "v258_diploma_collection",
+      "title": "《唐大诏令集》卷四十二·《册崇徽公主文》",
+      "url": "https://zh.wikisource.org/wiki/唐大詔令集_(四庫全書本)/卷042",
+      "note": "同收公主册文，两种古籍汇编可相互对照。"
+    },
+    {
+      "id": "v258_stone",
+      "title": "欧阳修《集古录跋尾》卷八·《唐崇徽公主手痕诗》",
+      "url": "https://zh.wikisource.org/wiki/歐陽文忠公文集_(四部叢刊本)/集古錄跋尾卷第八",
+      "note": "宋人讨论手痕题咏传说与两位仆固氏女子的区别。"
+    },
+    {
+      "id": "v258_du_cairn",
+      "title": "元稹《唐故工部员外郎杜君墓系铭》",
+      "url": "https://zh.wikisource.org/wiki/唐故工部員外郎杜君墓係銘",
+      "note": "记杜甫客卒荆楚、旅殡岳阳及后人迁葬，未明载病因与确切卒地。"
+    },
+    {
+      "id": "v258_du_notes",
+      "title": "仇兆鳌《杜诗详注》卷二十三·湖南诗",
+      "url": "https://zh.wikisource.org/wiki/杜詩詳註_(四庫全書本)/卷23",
+      "note": "收《白马》及《逃难》，附诸家对潭州兵变和诗句的注释。"
+    },
+    {
+      "id": "v258_du_research",
+      "title": "《杜甫研究学刊》｜《杜甫流寓湖南行事考辨三题》",
+      "url": "https://c.cnkgraph.com/eBooks/今著/杜甫研究学刊/2004/1/杜甫流寓湖南行事考辨三题.pdf",
+      "note": "考辨晚年湖南行迹及卒年，从传世诗题与元稹墓铭辨析本传异说。"
+    },
+    {
+      "id": "v258_jts_du",
+      "title": "《旧唐书》卷一百九十下·杜甫传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷190下#杜甫",
+      "note": "保留耒阳饮食后去世的叙述，其系年与杜甫暮年诗作难合。"
     }
   ],
   "relations": [
@@ -131004,6 +131135,506 @@
       "objects": [
         "v257_obj_denggao"
       ]
+    },
+    {
+      "id": "v258_temple_open",
+      "title": "代宗到章敬寺，七月行盂兰盆仪",
+      "year": "大历三年正月至七月（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "上年鱼朝恩请用赐庄建章敬寺。大历三年正月代宗到寺并度僧尼，七月宫中又向寺院赐盂兰盆，仪式设有唐室先帝的神座，百官参加迎谒。",
+      "impact": "从工程征役到宫廷仪礼，章敬寺把太后纪念、佛教仪式和皇室祖先祭祀联系起来。七月仪式另有明确记录。",
+      "people": [
+        "t_daizong",
+        "t_yuchaoen"
+      ],
+      "peopleRoles": {
+        "t_daizong": "赴章敬寺并向寺院赐盂兰盆",
+        "t_yuchaoen": "上年提出建章敬寺"
+      },
+      "sources": [
+        "v256_next",
+        "v252_yu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_yang_chengdu",
+      "title": "崔旰入朝，杨子琳进占成都",
+      "year": "大历三年夏（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "崔旰入朝，弟弟崔宽留守成都。泸州刺史杨子琳率兵进城。唐廷得知后授崔旰新职，遣返成都，《通鉴》在这里记赐名宁。",
+      "impact": "去年朝廷已任崔旰为西川节度使。这次变故揭示节度使离镇后，地方其他州将仍可挑战成都军府。",
+      "people": [
+        "t_cuining",
+        "t_cuining_ren",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_cuining": "入朝后受命回镇，朝廷赐名宁",
+        "t_cuining_ren": "留成都，之后参与募兵退敌",
+        "t_daizong": "遣崔旰返镇"
+      },
+      "sources": [
+        "v256_next",
+        "v257_cui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_youzhou_coup",
+      "title": "朱希彩等杀李怀仙，控制幽州军府",
+      "year": "大历三年六月（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "幽州兵马使朱希彩与朱泚、朱滔杀死卢龙节度使李怀仙。朱希彩自称留后。随后成德节度使李宝臣遣兵讨伐，被朱希彩军击退。",
+      "impact": "李怀仙是安史旧部，战后归唐并被授卢龙。五年后他的部将改换军帅，成德也试图干预，幽州与邻镇的关系随之改变。",
+      "people": [
+        "t_zhuxicai",
+        "t_lihuaixian",
+        "t_libaochen"
+      ],
+      "peopleRoles": {
+        "t_zhuxicai": "参与杀李怀仙并自称留后",
+        "t_lihuaixian": "在幽州军变中遇害",
+        "t_libaochen": "遣将讨朱希彩未克"
+      },
+      "sources": [
+        "v256_next",
+        "v258_lulong"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_youzhou_visit",
+      "title": "王缙受命领卢龙，赴幽州劳军",
+      "year": "大历三年闰六月至七月（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "成德军讨伐失利后，唐廷命宰相王缙领卢龙，另授朱希彩知幽州留后。王缙赴镇，朱希彩陈兵迎候，亲自恭敬相见。王缙劳军十余日后离开。",
+      "impact": "朝廷交给王缙的是节度任命，朱希彩手里握有当地军队。任命、到任和实际调兵的能力，在这次交接中并未同时转移。",
+      "people": [
+        "t_wangjin",
+        "t_zhuxicai",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_wangjin": "受命领卢龙，赴镇劳军后归",
+        "t_zhuxicai": "掌幽州兵，陈兵迎王缙",
+        "t_daizong": "分授节度使与留后职任"
+      },
+      "sources": [
+        "v256_next",
+        "v258_jiny",
+        "v258_lulong"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_ren_defense",
+      "title": "任氏出家财募兵，杨子琳退出成都",
+      "year": "大历三年七月（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "崔宽数次与杨子琳交战失利。任氏拿出家财招兵，组织人马逼退杨子琳。《旧唐书》提到城中缺粮，《通鉴》则记任氏率募来的部众击败杨子琳。",
+      "impact": "传世史书都记任氏的出资和指挥，募来多少人与投入多少钱各有说法。她的行动是理解成都局势转变的一环。",
+      "people": [
+        "t_cuining_ren",
+        "t_cuining"
+      ],
+      "peopleRoles": {
+        "t_cuining_ren": "以家财募兵并指挥部众",
+        "t_cuining": "此时奉命归镇"
+      },
+      "sources": [
+        "v256_next",
+        "v257_cui"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_lulong_confirm",
+      "title": "唐廷正式任朱希彩为卢龙节度使",
+      "year": "大历三年冬（768—769）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "李怀仙遇害后，朱希彩先掌幽州军并以留后名义理事。王缙到幽州又返回。入冬后，唐廷授朱希彩卢龙节度使。",
+      "impact": "留后和节度使是分先后取得的职任。《通鉴》把正式任命记在十一月，《旧唐书》列传记在十二月，这里保留到季节的精度。",
+      "people": [
+        "t_zhuxicai",
+        "t_wangjin",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_zhuxicai": "由知留后转为正式节度使",
+        "t_wangjin": "此前奉命领卢龙并到镇",
+        "t_daizong": "任朱希彩为卢龙节度使"
+      },
+      "sources": [
+        "v256_next",
+        "v258_lulong",
+        "v258_jiny"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_jingyuan",
+      "title": "马璘移镇泾州，段秀实处置军中叛谋",
+      "year": "大历三年十二月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "朝廷把马璘调至泾原，邠、宁、庆改隶朔方。分批从西域入援的四镇、北庭军已屡次迁驻，部将王童之谋趁转镇作乱，段秀实处置其党并完成移军。",
+      "impact": "这次调动缩短了一部分兵马到西北边地的距离，军士则还要承受长期转驻。唐历大历三年十二月已跨入公元769年。",
+      "people": [
+        "t_malin",
+        "t_duanxiushi",
+        "t_guoziyi",
+        "t_yuanzai"
+      ],
+      "peopleRoles": {
+        "t_malin": "改任泾原节度使",
+        "t_duanxiushi": "先留邠州后移军，处置军中叛谋",
+        "t_guoziyi": "所领朔方得到邠、宁、庆三州",
+        "t_yuanzai": "参与谋划调整军镇"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": [],
+      "lunarYear": 768
+    },
+    {
+      "id": "v258_huai_raid",
+      "title": "许杲部沿淮转掠，张万福奉命追讨",
+      "year": "大历三年（768）",
+      "sortYear": 768,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "许杲所部先驻濠州，后经当涂、上元北至楚州抢掠。他被部将康自劝赶走后，余部仍沿淮抢掠，淮南方面派张万福追击。",
+      "impact": "平卢部将擅自驻军与后来沿淮抢掠分属几个阶段。此事说明河道沿线城镇在大规模战争结束后仍可能面对过境军队带来的破坏。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时命张万福参与处置"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_guard_counties",
+      "title": "好畤、麟游、普润划归神策军",
+      "year": "大历四年二月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "鱼朝恩请求把京兆的好畤和凤翔的麟游、普润划归神策军，朝廷同意。770年又议及兴平、武功、天兴、扶风等地。",
+      "impact": "追踪近畿州县隶属可看见神策军在军营外也获得了管辖范围。两次讨论所涉县地各异，需分开阅读。",
+      "people": [
+        "t_yuchaoen",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_yuchaoen": "请将三县划隶神策军",
+        "t_daizong": "批准调整县地隶属"
+      },
+      "sources": [
+        "v256_next",
+        "v252_yu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_yang_kuizhou",
+      "title": "杨子琳沿江东下，进据夔州",
+      "year": "大历四年二月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "杨子琳从成都退走后回到泸州，后来重新召集部众，沿江东下。他击败涪州方面的兵马，杀夔州别驾张忠并据城，随后遣使向朝廷请罪，获授峡州团练使。",
+      "impact": "成都之变、夺取夔州和受任峡州是三次不同变化。这支部队从西川转到峡江，后来杨子琳又以澧州刺史身份出现在湖南军变的记载中。",
+      "people": [
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时授杨子琳峡州团练使"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_binzhou_families",
+      "title": "朔方军移驻邠州，有士卒逃回河中",
+      "year": "大历四年六月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "郭子仪从河中移镇邠州，一部分兵随行，其余分守河中、灵州。许多军士已在河中成家，不愿迁移，有的从邠州逃回。行军司马严郢捕获逃军，处死为首者。",
+      "impact": "前一冬朝廷调整四镇、北庭和朔方的防区，这年朔方军的迁驻又牵动军士的家庭。史书记军士久家河中，并未交代各家后来如何安置。",
+      "people": [
+        "t_guoziyi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_guoziyi": "率部分朔方军移驻邠州",
+        "t_daizong": "在位时调整西北军镇部署"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_horse_trade",
+      "title": "唐使两次应对回纥追问马价",
+      "year": "大历三年至四年（768—769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "768年萧昕赴回纥吊祭，被问及购马价款为何迟付。769年李涵、董晋送崇徽公主赴牙帐，回纥再次对价款不足提出交涉，由董晋作答。",
+      "impact": "使团既处理丧礼与婚姻，也要回答商贸问题。传世记载保存双方主张，欠款总量、支付方式和结算日期仍须其他材料才能逐笔核算。",
+      "people": [
+        "t_chonghui",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_chonghui": "赴回纥时，护送使团再遇马价交涉",
+        "t_daizong": "在位时派遣两拨使团"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_princess_envoy",
+      "title": "崇徽公主受册，启程前往回纥",
+      "year": "大历四年五月至六月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "回纥请求以仆固怀恩之女为可敦。代宗于五月封她为崇徽公主，遣李涵护送，董晋为判官。六月公主辞行，前往回纥牙帐。",
+      "impact": "册文以皇帝口吻称她为第十女，《通鉴》另记仆固怀恩是生父。她在宫中抚养、唐廷册封和成为回纥可敦，是几个不同层次的身份。",
+      "people": [
+        "t_chonghui",
+        "t_puguhuaien",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_chonghui": "受册为公主并赴回纥",
+        "t_puguhuaien": "崇徽公主生父，时已去世",
+        "t_daizong": "册封公主并派遣使团"
+      },
+      "sources": [
+        "v256_next",
+        "v258_diploma",
+        "v258_diploma_collection"
+      ],
+      "objects": [
+        "v258_obj_diploma"
+      ]
+    },
+    {
+      "id": "v258_jiny_hedong",
+      "title": "王缙在河东处置违令将领",
+      "year": "大历四年九月前后（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "朝廷调河东兵赴盐州防秋。受王缙指挥的张奉璋迟留不进，王无纵擅入太原城，王缙捕杀二人及相关人员。",
+      "impact": "王缙前年赴幽州后撤回，在河东则能调兵并处置将领。两次经历可并读，观察中央任命在不同军镇能有怎样的实际作用。",
+      "people": [
+        "t_wangjin",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_wangjin": "领河东时整饬军中号令",
+        "t_daizong": "在位时调河东兵赴盐州"
+      },
+      "sources": [
+        "v256_next",
+        "v258_jiny"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_duhong_death",
+      "title": "杜鸿渐去世，遗令以塔安葬",
+      "year": "大历四年十月（769）",
+      "sortYear": 769,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "杜鸿渐称病辞相，获准后去世。《通鉴》记他病重时由僧人削发，遗嘱以塔安葬。他此前使蜀回朝，曾供饭僧人以谢行程平安。",
+      "impact": "同一位宰相既经办剑南军政，也把佛教仪式纳入晚年安排。史料写的是杜鸿渐个人选择，朝廷其他官员的葬礼仍各有制度和家族传统。",
+      "people": [
+        "t_duhongjian",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_duhongjian": "病中辞相并留下葬仪安排",
+        "t_daizong": "允其辞相"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_northern_prison",
+      "title": "北军设狱，坊市富户遭诬告籍没",
+      "year": "大历五年初（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "社会",
+      "body": "《通鉴》记鱼朝恩听从神策都虞候刘希暹，在北军设狱。坊市有人诬告富户，财物没入军中，又分给告发者和捕人者。",
+      "impact": "近卫军权进入城市居民的生活，涉及拘押、讯问和没收家产。叙述给出了财物分配的办法，受牵连户数仍缺记录。",
+      "people": [
+        "t_yuchaoen",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_yuchaoen": "听从部将建议在北军设狱",
+        "t_daizong": "在位时出现北军擅设刑狱"
+      },
+      "sources": [
+        "v256_next",
+        "v252_yu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_yuchaoen_end",
+      "title": "鱼朝恩在寒食宴后被杀",
+      "year": "大历五年三月（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "政治",
+      "body": "元载得到代宗同意，联络皇甫温、周皓。代宗在寒食宴后留下鱼朝恩问事。《通鉴》采周皓与左右将其缢杀的说法，传出的诏令则称他自缢。",
+      "impact": "宫中处置与公开说法有出入。《通鉴考异》说明取舍依据。随后代宗安抚北军将士，暂留刘希暹、王驾鹤等人职任。",
+      "people": [
+        "t_yuchaoen",
+        "t_yuanzai",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_yuchaoen": "在宫中被留下问事，随即死去",
+        "t_yuanzai": "参与谋划和联络",
+        "t_daizong": "批准处置并安抚北军"
+      },
+      "sources": [
+        "v256_next",
+        "v252_yu"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_fiscal_reorg",
+      "title": "关内等道财赋职任调整，元载领度支",
+      "year": "大历五年三月（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "鱼朝恩死后，朝廷罢度支使及关内等道转运、常平、盐铁使的原安排，把度支事务交宰相兼领。《旧唐书》元载传记第五琦受牵连，元载兼判度支。",
+      "impact": "此前刘晏与第五琦分道经办财赋。这次改动牵涉关内等道及度支的统领，财赋机构和职责仍须结合各道后续任命辨析。",
+      "people": [
+        "t_yuanzai",
+        "t_diwuqi",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_yuanzai": "兼判度支",
+        "t_diwuqi": "此前经办关内等道财赋，后受牵连",
+        "t_daizong": "在位时调整度支及部分财赋职任"
+      },
+      "sources": [
+        "v256_next",
+        "v255_yuan"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_hunan_military",
+      "title": "臧玠杀湖南观察使，杜甫随居民避乱",
+      "year": "大历五年四月（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "军事",
+      "body": "湖南兵马使臧玠杀观察使崔灌。澧州刺史杨子琳称兵往讨，史书记他受赂而还。旅居湖南的杜甫有《逃难》等作品，写自己混在赶路的人群里避乱。",
+      "impact": "朝廷史书记观察使遇害和发兵，杜诗写夜间逃走和泊船湘岸。两者合看，可把军府变故与旅人和居民亲历的恐慌联系起来。",
+      "people": [
+        "t_dufu",
+        "t_daizong"
+      ],
+      "peopleRoles": {
+        "t_dufu": "在湖南避乱，其诗保存相关见闻",
+        "t_daizong": "在位时发生湖南军变"
+      },
+      "sources": [
+        "v256_next",
+        "v258_du_notes"
+      ],
+      "objects": [
+        "v258_obj_escape"
+      ]
+    },
+    {
+      "id": "v258_grain_price",
+      "title": "京畿饥荒，史书记米价一斗千钱",
+      "year": "大历五年七月（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "经济",
+      "body": "秋七月，《通鉴》记京畿饥荒，米价一斗千钱。同年马璘也向朝廷诉泾原荒残难以供军，朝廷使他兼领郑、颍。",
+      "impact": "京畿米价、泾原供兵和朝廷增拨州地各有不同地点与时间。可并看居民购粮与边军筹粮遇到的困难。",
+      "people": [
+        "t_daizong",
+        "t_malin"
+      ],
+      "peopleRoles": {
+        "t_daizong": "在位时京畿遇饥",
+        "t_malin": "曾为泾原军粮向朝廷陈诉"
+      },
+      "sources": [
+        "v256_next"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v258_du_last",
+      "title": "杜甫晚年旅居湖南，卒于荆楚一带",
+      "year": "大历五年（770）",
+      "sortYear": 770,
+      "kind": "历史事件",
+      "category": "文化",
+      "body": "杜甫离夔州后继续东下，晚年在湖南行旅。其湖南诗仍记大历五年间的见闻。元稹后来为他撰墓系铭，记他客卒荆楚一带，曾旅殡岳阳。",
+      "impact": "《旧唐书》本传的系年与晚年诗迹难合，墓系铭也没有明定卒地及原因。这里按通常编年记770年，饮酒饱食后去世的叙述只能作为传世说法。",
+      "people": [
+        "t_dufu"
+      ],
+      "peopleRoles": {
+        "t_dufu": "在湖南行旅，晚年诗为生平留下线索"
+      },
+      "sources": [
+        "v258_du_cairn",
+        "v258_jts_du",
+        "v256_poet",
+        "v258_du_research"
+      ],
+      "objects": [
+        "v258_obj_du_cairn"
+      ]
     }
   ],
   "objects": [
@@ -139035,6 +139666,70 @@
         "v257_denggao",
         "v257_dates"
       ]
+    },
+    {
+      "id": "v258_obj_diploma",
+      "title": "《册崇徽公主文》",
+      "subtitle": "从册文的称谓读唐与回纥的婚盟",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_chonghui",
+        "t_changgun",
+        "t_puguhuaien",
+        "t_daizong"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "第十女指谁\n\n常衮所撰册文以代宗口吻称崇徽公主为第十女，又册她为可敦。《通鉴》记仆固怀恩去世后，代宗将他的女儿养在宫中。读两件材料可以区分生父、抚养关系和册文中的父女名分。\n\n册封和送亲相接\n\n769年五月册封，朝廷派李涵为护送使，董晋为判官。六月公主辞行。常衮的文字把婚盟放在两国关系中，护送使团则另需应对回纥追问马价。可敦是回纥可汗配偶的称号，从册文也能看到唐廷如何正式使用这一称号。\n\n后世怎样记住这次远行\n\n宋代欧阳修曾辨析以崇徽公主为题的手痕诗，试图厘清仆固怀恩诸女的婚嫁。石上留痕的故事来自题咏和后世记述，册文与当年使团记录提供的是不同层面的证据。",
+      "note": "据《全唐文》所收文本，可与《唐大诏令集》对读。",
+      "sources": [
+        "v258_diploma",
+        "v258_diploma_collection",
+        "v256_next",
+        "v258_stone"
+      ]
+    },
+    {
+      "id": "v258_obj_escape",
+      "title": "杜甫《逃难》",
+      "subtitle": "从湘岸夜行读湖南兵变",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dufu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "诗中的夜路\n\n臧玠在潭州杀湖南观察使后，当地军情影响到旅居湖南的杜甫。《逃难》开头写他在夜里混入避乱的人群，后面又写停泊湘岸、舟中苦热。朝廷任免和军府战事之外，诗还保存了当事人如何赶路、如何休息的细节。\n\n与《白马》放在一起\n\n《白马》写一匹带箭、空鞍的马，借看见的事物哀悼无法归来的骑者。《逃难》则由自身遭遇写到路上的死伤者和自己对地方官军的期望。两篇作品都写于湖南动荡期间，其中人物与事件须结合诗注和编年史才能辨认。",
+      "note": "编年史记观察使姓名作崔灌，杜诗旧注亦见崔瓘。",
+      "sources": [
+        "v258_du_notes",
+        "v256_next"
+      ]
+    },
+    {
+      "id": "v258_obj_du_cairn",
+      "title": "《唐故工部员外郎杜君墓系铭》",
+      "subtitle": "元稹怎样记杜甫客卒与迁葬",
+      "image": null,
+      "symbol": "doc.text",
+      "people": [
+        "t_dufu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "body": "晚年留在哪里\n\n元稹在杜甫去世多年后撰文，记他乘船下荆楚，在旅居中去世，灵柩曾停在岳阳，后来由后人迁葬。岳阳的旅殡记录是去世后的安排，铭文未把曾旅殡之地写作明确的去世地点。\n\n为什么还会读到耒阳\n\n两部唐书保留了耒阳一带的叙述，其中《旧唐书》的系年早于多首可系于湖南晚年的诗。今通常综合杜诗晚年行迹和后世系年，将卒年定在770年。至于确切去世地点、当时病情与饮食，几类材料无法彼此坐实。\n\n墓系铭还说了什么\n\n元稹将杜甫放在从汉魏诗歌到唐代律诗的传统中，评价他兼采诸家所长。墓铭因此既提供晚年和迁葬线索，也保留了中唐诗人怎样读杜诗的证据。",
+      "note": "这里收录传世文献导读。",
+      "sources": [
+        "v258_du_cairn",
+        "v258_jts_du",
+        "v256_poet",
+        "v258_du_research"
+      ]
     }
   ],
   "sequence": [
@@ -146515,6 +147210,16 @@
       "sources": [
         "v253_queen",
         "v43t_jts10"
+      ]
+    },
+    {
+      "from": "t_chonghui",
+      "to": "t_puguhuaien",
+      "kind": "father",
+      "note": "崇徽公主为仆固怀恩之女，父死后由代宗养在宫中。",
+      "sources": [
+        "v256_next",
+        "v258_diploma"
       ]
     }
   ],
@@ -165662,7 +166367,8 @@
         "v43t_jts120",
         "v256_next",
         "v257_cui",
-        "v257_zhou"
+        "v257_zhou",
+        "v252_yu"
       ],
       "sections": [
         {
@@ -165975,6 +166681,29 @@
             "v257_tax_end",
             "v257_zhou_end",
             "v257_two_circuits"
+          ]
+        },
+        {
+          "id": "t_daizong_v258_1",
+          "title": "大历中期的军镇与禁军",
+          "text": "李怀仙死后，王缙和朱希彩一度分别拥有卢龙节度使、幽州留后的职务。剑南则在崔旰正式受任后仍发生兵变。与这两处的折冲相比，代宗在长安用近臣谋划除去鱼朝恩，之后下诏安抚北军，再改任度支。地方军镇和京师禁军的权力分别由不同的人事和文书调整。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjin",
+            "t_zhuxicai",
+            "t_cuining",
+            "t_yuanzai",
+            "t_yuchaoen"
+          ],
+          "events": [
+            "v258_youzhou_visit",
+            "v258_yang_chengdu",
+            "v258_yuchaoen_end",
+            "v258_fiscal_reorg"
+          ],
+          "sources": [
+            "v256_next",
+            "v252_yu"
           ]
         }
       ]
@@ -168714,6 +169443,23 @@
             "v257_kuizhou",
             "v257_denggao_event"
           ]
+        },
+        {
+          "id": "t_dufu_v258_1",
+          "title": "离开峡江以后的湖南晚年",
+          "text": "杜甫离开夔州后东下荆楚，在湖南仍遭遇军镇冲突。臧玠杀湖南观察使后，《逃难》写他夜间混入人群奔走，又在湘岸泊船。诗人去世后，元稹应其后人之请撰写墓系铭，记他客卒荆楚、旅殡岳阳。杜诗与墓铭分别记录生前所见和家人身后的安葬安排。旧史所写卒地和死因宜结合这些材料分别辨读。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v258_hunan_military",
+            "v258_du_last"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_du_notes",
+            "v258_du_cairn",
+            "v258_du_research"
+          ]
         }
       ],
       "sources": [
@@ -168737,7 +169483,11 @@
         "v256_poet",
         "v257_qiuxing",
         "v257_denggao",
-        "v257_dates"
+        "v257_dates",
+        "v256_next",
+        "v258_du_notes",
+        "v258_du_cairn",
+        "v258_du_research"
       ]
     },
     {
@@ -310481,6 +311231,25 @@
             "v257_academy",
             "v257_temple"
           ]
+        },
+        {
+          "id": "t_yuchaoen_v258_1",
+          "title": "朝廷处置鱼朝恩前后",
+          "text": "鱼朝恩掌禁军时曾请把京畿三县划给神策军。《通鉴》又记其部下在北军设狱并籍没坊市富户财产。元载与周皓等密议，代宗在寒食宴后单独留下鱼朝恩。官书还保存自缢的说法，《通鉴》考异比对后采用被周皓等缢杀的记载。鱼朝恩死后，朝廷先宣布军士如故，几个月后才赐死刘希暹。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yuanzai",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_guard_counties",
+            "v258_northern_prison",
+            "v258_yuchaoen_end"
+          ],
+          "sources": [
+            "v256_next",
+            "v252_yu"
+          ]
         }
       ],
       "sources": [
@@ -312315,6 +313084,23 @@
             "v257_two_circuits",
             "v60t_m05"
           ]
+        },
+        {
+          "id": "t_cuining_v258_1",
+          "title": "成都之变里出面募兵的人",
+          "text": "崔旰离开成都赴朝廷时，弟弟崔宽在当地留守。杨子琳趁机进城，崔宽数战不利。朝廷遣崔旰回镇之前后，任氏出家财组织人手，史书共同记下她亲自指挥。两书记述的钱数、募兵人数不同，也各自侧重杨子琳退去的原因。西川军府交接需要看节度任命，也留下了地方家财和人手参与防守的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining_ren"
+          ],
+          "events": [
+            "v258_yang_chengdu",
+            "v258_ren_defense"
+          ],
+          "sources": [
+            "v257_cui",
+            "v256_next"
+          ]
         }
       ],
       "sources": [
@@ -312524,6 +313310,397 @@
         "v257_chang",
         "v257_chang_new",
         "v256_next"
+      ]
+    },
+    {
+      "person": "t_wangjin",
+      "title": "王缙在朝廷与军镇之间",
+      "dek": "安史之乱中协助李光弼守太原，代宗朝入相。768年受命领卢龙，入幽州劳军后返回。转领河东时，曾处置不遵调兵命令的将领。",
+      "sections": [
+        {
+          "id": "t_wangjin_v258_1",
+          "title": "在太原从地方官参与防守",
+          "text": "王缙是王维的弟弟。两人都有文名，王缙经过制科入仕。安史之乱时他做太原少尹，协助李光弼守城，随后以功迁官。他的经历始于京官和地方文官，经战事接触军务。叛军史朝义败亡后，王缙又奉命宣慰河北，回朝后入相。战时协防、战后宣慰和中枢议政由此相接。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v254_districts"
+          ],
+          "sources": [
+            "v258_jiny"
+          ]
+        },
+        {
+          "id": "t_wangjin_v258_2",
+          "title": "卢龙节度使为何到了又走",
+          "text": "768年李怀仙死于军变，朱希彩自称留后，打退了成德来兵。朝廷以宰相王缙领卢龙，朱希彩则以留后名义掌当地军州。王缙赴幽州时，朱希彩列兵迎接，礼节周到。《通鉴》记王缙估量难以使这支部队听从其调度，慰劳军队后便回去。由朝廷颁任到实际掌兵，中间还有驻军是否接受帅令这一关。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhuxicai",
+            "t_lihuaixian",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_youzhou_coup",
+            "v258_youzhou_visit",
+            "v258_lulong_confirm"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_jiny",
+            "v258_lulong"
+          ]
+        },
+        {
+          "id": "t_wangjin_v258_3",
+          "title": "同样领兵，河东情形为何不同",
+          "text": "河东节度使辛云京去世后，王缙领河东。769年奉诏调兵去盐州防秋，张奉璋逗留，王无纵擅入太原城，王缙将两人及相关人员处死。此时他的任命能落实为调兵与军中处分。对照前一年的幽州之行，同一名宰相在两处军镇所能行使的权力不同，地方部众与军府原有的关系十分重要。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "events": [
+            "v258_youzhou_visit",
+            "v258_jiny_hedong"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_jiny"
+          ]
+        },
+        {
+          "id": "t_wangjin_v258_4",
+          "title": "从国子监朝议到寺院营建",
+          "text": "国子监重修后鱼朝恩讲《周易》，借典故讥刺宰相，王缙也在场。《通鉴》后来把王缙和杜鸿渐并列，叙述代宗朝供僧、造寺之风。王缙支持五台山金阁寺营建，曾给僧人凭牒向各地筹措。这里既有个人信仰，也有朝廷文书怎样支持一个大工程的具体做法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_duhongjian",
+            "t_yuchaoen"
+          ],
+          "events": [
+            "v257_academy",
+            "v257_temple",
+            "v258_temple_open"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_jiny"
+          ]
+        },
+        {
+          "id": "t_wangjin_v258_5",
+          "title": "元载案牵动了谁",
+          "text": "王缙和元载长期同在政事堂，也曾兼领地方军政。后来元载获罪，王缙受牵连，被贬为括州刺史，此后又任太子宾客。传世史书对他在元载执政后期的态度多有批评。分开看他的太原任职、幽州议处和案后贬任，可以把任职的史实与史官对其品行的评价各放到相应年代。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yuanzai"
+          ],
+          "events": [
+            "v258_yuchaoen_end",
+            "v258_fiscal_reorg"
+          ],
+          "sources": [
+            "v258_jiny"
+          ]
+        }
+      ],
+      "sources": [
+        "v258_jiny",
+        "v256_next",
+        "v258_lulong"
+      ]
+    },
+    {
+      "person": "t_zhuxicai",
+      "title": "朱希彩夺取卢龙",
+      "dek": "原为幽州兵马使，和朱泚、朱滔参与杀死节度使李怀仙。李宝臣遣兵讨伐未成，朱希彩先知留后，之后获朝廷正式任命。",
+      "sections": [
+        {
+          "id": "t_zhuxicai_v258_1",
+          "title": "幽州军中的兵马使",
+          "text": "李怀仙原是安史一方将领。战后归唐，获授幽州卢龙节度使，旧部仍多留在镇内。朱希彩在他麾下任兵马使，在各级将领中直接掌握部众。当地军府此时既有来自长安的官号，也有战争以来积累的指挥关系。这些条件使一名兵马使有机会在军中更换主帅。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihuaixian",
+            "t_libaochen"
+          ],
+          "events": [
+            "v254_appointments",
+            "v258_youzhou_coup"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_lulong"
+          ]
+        },
+        {
+          "id": "t_zhuxicai_v258_2",
+          "title": "杀李怀仙后谁来争夺军镇",
+          "text": "大历三年六月，朱希彩与朱泚、朱滔共同杀死李怀仙。朱希彩自称留后，先在军府行使权力。邻镇成德节度使李宝臣派兵讨他，出兵也未能改变幽州的人事。事件涉及卢龙军内部的联合与成德的介入，朝廷后来任命新帅，还要面对两镇交战之后的事实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihuaixian",
+            "t_libaochen"
+          ],
+          "events": [
+            "v258_youzhou_coup"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_lulong"
+          ]
+        },
+        {
+          "id": "t_zhuxicai_v258_3",
+          "title": "王缙所见的幽州",
+          "text": "王缙受命接掌卢龙时，朝廷同时让朱希彩暂知留后。朱希彩召集士卒、列阵相迎，面对王缙仍用恭敬礼节。王缙在城中劳军后便回去。列兵和礼遇发生在同一次会面，史书借此显示两方面均无意当场翻脸，朝廷想另派人掌军的办法也没有落实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjin",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_youzhou_visit"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_lulong",
+            "v258_jiny"
+          ]
+        },
+        {
+          "id": "t_zhuxicai_v258_4",
+          "title": "何时获得正式任命",
+          "text": "大历三年冬，朝廷授朱希彩卢龙节度使。《通鉴》把任命放在十一月，《旧唐书》列传放在十二月，所记月份略异。二书都把正式节度使职任放在杀李怀仙、代管军镇和王缙往返之后。把几个节点分开，才看得清军中自称、唐廷暂时承认与最后授职的距离。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjin",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_youzhou_coup",
+            "v258_youzhou_visit",
+            "v258_lulong_confirm"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_lulong"
+          ]
+        },
+        {
+          "id": "t_zhuxicai_v258_5",
+          "title": "部将再次更换主帅",
+          "text": "朱希彩后来受封高密郡王。大历七年，军府孔目官李瑗乘隙杀他，军中推举兵马使朱泚为留后。孔目官经办公务，朱泚则是几年前参与军变的人。李怀仙、朱希彩到朱泚的两次更替，让人看到卢龙将领的地位要靠朝廷授职，也取决于能否继续得到军中支持。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihuaixian",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_lulong_confirm"
+          ],
+          "sources": [
+            "v258_lulong"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_next",
+        "v258_lulong",
+        "v258_jiny"
+      ]
+    },
+    {
+      "person": "t_chonghui",
+      "title": "崇徽公主与唐回纥婚盟",
+      "dek": "父亲死后，代宗将她留在宫中抚养。大历四年受册封为公主，遣官护送至回纥牙帐。使团另与回纥就马价款项交涉。",
+      "sections": [
+        {
+          "id": "t_chonghui_v258_1",
+          "title": "仆固怀恩的女儿怎样进入宫中",
+          "text": "崇徽公主是仆固怀恩之女。父亲曾率兵与回纥协力平叛，后来与朝廷冲突，在鸣沙去世。《通鉴》记代宗念其旧功，将女儿留在宫中抚养。可以确认的是后来这位公主的生父身份与宫中抚养关系，关于她在父亲生前的生活、母亲及幼年称呼，所见材料并未提供详实记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_daizong"
+          ],
+          "events": [
+            "v256_pu_death",
+            "v258_princess_envoy"
+          ],
+          "sources": [
+            "v256_next"
+          ]
+        },
+        {
+          "id": "t_chonghui_v258_2",
+          "title": "册文里的第十女",
+          "text": "回纥请她为可敦，代宗以崇徽公主封号出嫁。常衮所撰册文用皇帝的口吻把她称为第十女，将公主封册与可敦称号写进同一件文书。将册文和编年史合读，可以分清生父与册封后的唐室称谓。可敦是回纥可汗配偶使用的称号，两种称号由同一位女子在不同政治关系中承担。",
+          "kind": "史实与解读",
+          "people": [
+            "t_changgun",
+            "t_daizong"
+          ],
+          "events": [
+            "v258_princess_envoy"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_diploma",
+            "v258_diploma_collection"
+          ]
+        },
+        {
+          "id": "t_chonghui_v258_3",
+          "title": "使团怎样到达回纥牙帐",
+          "text": "大历四年五月册封后，朝廷命兵部侍郎李涵送行，董晋为判官。编年史在六月记公主辞行，接着记护送使团抵达回纥牙帐。军队行营帐幕与政权驻地都可各有名称，这里的牙帐指可汗驻帐和接待外国使者之处。史籍着重写礼仪、使节任命以及交涉，公主自己的言语没有一同留下。",
+          "kind": "史实与解读",
+          "people": [
+            "t_daizong"
+          ],
+          "events": [
+            "v258_princess_envoy",
+            "v258_horse_trade"
+          ],
+          "sources": [
+            "v256_next",
+            "v258_diploma"
+          ]
+        },
+        {
+          "id": "t_chonghui_v258_4",
+          "title": "婚盟以外还有马匹和价款",
+          "text": "公主抵达回纥牙帐时，使团还要应对马价争议。前一年萧昕赴回纥吊祭，也被问到价款迟付。此次董晋援引回纥提供军援、双方贸易与边吏不得侵犯等事回应。使节的说辞表明交易影响两国关系，不能据一方答辞重建每笔交易，更不能从公主到达推定欠款已经结清。",
+          "kind": "史实与解读",
+          "people": [],
+          "events": [
+            "v258_horse_trade",
+            "v258_princess_envoy"
+          ],
+          "sources": [
+            "v256_next"
+          ]
+        },
+        {
+          "id": "t_chonghui_v258_5",
+          "title": "怎样读后世手痕题咏",
+          "text": "欧阳修在《集古录跋尾》辨析手痕诗和回纥婚嫁记载，指出应区分仆固怀恩先前嫁入回纥的女儿与后来受册的崇徽公主。有关石上手痕的描写保存了后人怎样记住这次婚嫁。册文提供当时的封号，编年史交代使团和交涉，题咏则属于流传下来的纪念，这三类材料的时间和写法各异。",
+          "kind": "史实与解读",
+          "people": [
+            "t_puguhuaien",
+            "t_changgun"
+          ],
+          "events": [
+            "v258_princess_envoy"
+          ],
+          "sources": [
+            "v258_stone",
+            "v258_diploma",
+            "v256_next"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_next",
+        "v258_diploma",
+        "v258_diploma_collection",
+        "v258_stone"
+      ]
+    },
+    {
+      "person": "t_cuining_ren",
+      "title": "任氏与成都之变",
+      "dek": "崔宁入朝期间，杨子琳率部进成都，留守的崔宽交战不利。任氏出家财招募部众，并参与指挥，杨子琳随后撤出。",
+      "sections": [
+        {
+          "id": "t_cuining_ren_v258_1",
+          "title": "史书为什么在成都军变中记她",
+          "text": "任氏见于崔宁本传和《资治通鉴》。正史以崔宁妾称之，留下姓氏，却没有留下名字、籍贯或早年经历。杜鸿渐荐举崔旰后，朝廷已任命他掌西川节度。到大历三年崔旰去长安，成都由弟弟崔宽留守。任氏进入史书的时点正是这次地方军府交接发生变故之际。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining"
+          ],
+          "events": [
+            "v257_two_circuits",
+            "v258_yang_chengdu"
+          ],
+          "sources": [
+            "v256_next",
+            "v257_cui"
+          ]
+        },
+        {
+          "id": "t_cuining_ren_v258_2",
+          "title": "泸州来兵为何能进成都",
+          "text": "在郭英乂败亡后，杨子琳曾与其他州将起兵反对崔旰，后来又有唐廷各授本州刺史的安排。崔旰入朝后，时任泸州刺史的杨子琳趁机进据成都。留守的崔宽数次交战不利。这个次序交代了任氏何时出面，也说明前一年朝廷给各方任命之后，地方几支军队仍各有行动能力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining"
+          ],
+          "events": [
+            "v256_jian_nan",
+            "v257_chengdu",
+            "v258_yang_chengdu"
+          ],
+          "sources": [
+            "v256_next",
+            "v257_cui"
+          ]
+        },
+        {
+          "id": "t_cuining_ren_v258_3",
+          "title": "用家财招募和组织部众",
+          "text": "任氏拿出家财募人。两部史书均记招募后由她参与指挥，《旧唐书》还记她给新募之众设队伍、置将校。临时聚集的人手需要依队伍行动，也得有人发布号令。这段文字保存了地方军将家庭可在军府危急时动用家财、组织兵员的个案，任氏的作用可以从这些行动具体辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining"
+          ],
+          "events": [
+            "v258_ren_defense"
+          ],
+          "sources": [
+            "v257_cui",
+            "v256_next"
+          ]
+        },
+        {
+          "id": "t_cuining_ren_v258_4",
+          "title": "同一场撤退的两种写法",
+          "text": "《通鉴》在七月写任氏击败杨子琳，杨子琳逃走。《旧唐书》同时强调杨子琳所据处缺粮，又记退走时有异闻。两书都记录任氏出资并指挥，所载钱数与兵数却不同。这里以能够互证的活动为主，撤兵究竟多大程度出于战斗和缺粮，现有材料难以估量。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining"
+          ],
+          "events": [
+            "v258_ren_defense"
+          ],
+          "sources": [
+            "v256_next",
+            "v257_cui"
+          ]
+        },
+        {
+          "id": "t_cuining_ren_v258_5",
+          "title": "变故后来怎样延伸到峡江",
+          "text": "朝廷在成都生变时给崔旰赐名宁并遣他还镇。杨子琳退回泸州后另集部众，次年向东进据夔州，随后获授峡州团练使。任氏的后半生在这两处叙事中缺少记载。从成都到夔州的后续仍可以追踪，它显示成都解围只解决了当时城内的危机，杨子琳在峡江又拥有新的活动空间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuining"
+          ],
+          "events": [
+            "v258_yang_chengdu",
+            "v258_ren_defense",
+            "v258_yang_kuizhou"
+          ],
+          "sources": [
+            "v256_next",
+            "v257_cui"
+          ]
+        }
+      ],
+      "sources": [
+        "v256_next",
+        "v257_cui"
       ]
     }
   ],
@@ -346885,6 +348062,67 @@
         "v256_next",
         "v257_zhou"
       ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_wangjin",
+      "role": "曾受命领卢龙与河东的宰相",
+      "inverse": "委任他赴幽州及太原的皇帝",
+      "note": "王缙受命赴幽州后返回，后领河东并实际调度军队。",
+      "period": "大历三年至五年",
+      "sources": [
+        "v256_next",
+        "v258_jiny"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_zhuxicai",
+      "role": "先为留后再正式获任的节度使",
+      "inverse": "承认其卢龙职任的皇帝",
+      "note": "大历三年冬，朝廷授朱希彩卢龙节度使。",
+      "period": "大历三年至五年",
+      "sources": [
+        "v256_next",
+        "v258_lulong"
+      ]
+    },
+    {
+      "from": "t_cuining",
+      "to": "t_cuining_ren",
+      "role": "成都军变中出资募兵的家人",
+      "inverse": "同属成都军府史事的节度使",
+      "note": "史载任氏为崔宁之妾。杨子琳进据成都后，她出家财组织兵员。",
+      "period": "大历三年至五年",
+      "sources": [
+        "v256_next",
+        "v257_cui"
+      ]
+    },
+    {
+      "from": "t_daizong",
+      "to": "t_chonghui",
+      "role": "由代宗在宫中抚养并册封的公主",
+      "inverse": "在宫中抚养她并下令册封的皇帝",
+      "note": "《通鉴》记宫中抚养，常衮册文以代宗口吻称第十女。",
+      "period": "大历三年至五年",
+      "sources": [
+        "v256_next",
+        "v258_diploma"
+      ]
+    },
+    {
+      "from": "t_wangjin",
+      "to": "t_zhuxicai",
+      "role": "在幽州掌兵、列阵迎接自己的军将",
+      "inverse": "奉朝命入幽州劳军的宰相",
+      "note": "王缙受命领卢龙，朱希彩掌军并以留后名义理事。",
+      "period": "大历三年至五年",
+      "sources": [
+        "v256_next",
+        "v258_lulong",
+        "v258_jiny"
+      ]
     }
   ],
   "dynasties": [
@@ -354961,7 +356199,10 @@
         "t_lizhengji",
         "t_cuining",
         "t_zhouzhiguang",
-        "t_changgun"
+        "t_changgun",
+        "t_wangjin",
+        "t_zhuxicai",
+        "t_chonghui"
       ],
       "events": [
         "v43t_rebellion_end",
@@ -355068,7 +356309,28 @@
         "v257_temple",
         "v257_lingzhou",
         "v257_kuizhou",
-        "v257_denggao_event"
+        "v257_denggao_event",
+        "v258_temple_open",
+        "v258_yang_chengdu",
+        "v258_youzhou_coup",
+        "v258_youzhou_visit",
+        "v258_ren_defense",
+        "v258_lulong_confirm",
+        "v258_jingyuan",
+        "v258_huai_raid",
+        "v258_guard_counties",
+        "v258_yang_kuizhou",
+        "v258_binzhou_families",
+        "v258_horse_trade",
+        "v258_princess_envoy",
+        "v258_jiny_hedong",
+        "v258_duhong_death",
+        "v258_northern_prison",
+        "v258_yuchaoen_end",
+        "v258_fiscal_reorg",
+        "v258_hunan_military",
+        "v258_grain_price",
+        "v258_du_last"
       ],
       "sources": [
         "v43t_jts11",
@@ -355109,7 +356371,12 @@
         "v257_chang",
         "v257_lu",
         "v257_qiuxing",
-        "v257_dates"
+        "v257_dates",
+        "v258_jiny",
+        "v258_lulong",
+        "v258_diploma",
+        "v252_yu",
+        "v258_du_notes"
       ],
       "note": ""
     },
