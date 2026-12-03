@@ -1,5 +1,5 @@
 {
-  "version": 311,
+  "version": 312,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5364,7 +5364,11 @@
         "v337_song482",
         "v337_liao9",
         "v337_liao83",
-        "v337_liao84"
+        "v337_liao84",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 3,
@@ -6289,7 +6293,10 @@
       "parent": "s_liao_jingzong",
       "sources": [
         "v55_liaoshi",
-        "v55_songshi"
+        "v55_songshi",
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -14125,7 +14132,13 @@
         "v337_liao84",
         "v337_long20",
         "v337_song4",
-        "v337_long19"
+        "v337_long19",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272",
+        "v338_liao10",
+        "v338_sites"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -14519,7 +14532,10 @@
       "note": "行动与评价按多方史料互校，不沿用单一王朝的忠奸框架。",
       "sources": [
         "v55_liaoshi",
-        "v55_songshi"
+        "v55_songshi",
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -37844,7 +37860,11 @@
         "v337_long20",
         "v335_long9",
         "v335_long10",
-        "v337_liao83"
+        "v337_liao83",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9"
       ]
     },
     {
@@ -37865,6 +37885,62 @@
         "v337_long20",
         "v337_song4",
         "v337_liao84"
+      ]
+    },
+    {
+      "id": "v338_zhao_tingmei",
+      "name": "赵廷美",
+      "call": "由齐王、秦王到房州安置",
+      "summary": "宋太祖、宋太宗之弟，原名光美。曾任开封尹，982年被降封并安置房州。",
+      "kind": "宗室",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": "s_zhaohongyin",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v338_song244",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_li_fang",
+      "name": "李昉",
+      "call": "从后周诰命官到北宋馆阁与中书",
+      "summary": "深州饶阳人，历仕后汉、后周和宋。参与编纂类书，曾就河北转饷进言，后来两次入相。",
+      "kind": "大臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v338_song265",
+        "v338_long21",
+        "v338_long23",
+        "v337_long18"
+      ]
+    },
+    {
+      "id": "v338_li_jilong",
+      "name": "李继隆",
+      "call": "军粮、行营与阵图之间",
+      "summary": "字霸图，李处耘之子。早年监军与督运，后参加太原、燕蓟及河北边战，真宗朝任前线统帅。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v338_song257",
+        "v337_long20",
+        "v338_long21",
+        "v338_long23"
       ]
     }
   ],
@@ -55898,6 +55974,72 @@
       "title": "诗文库·太平兴国四年朔日历表",
       "url": "https://hhl.cnkgraph.com/Calendar/979",
       "note": "五月己卯朔、七月戊寅朔，可与古籍干支逐日对照。"
+    },
+    {
+      "id": "v338_long21",
+      "title": "《续资治通鉴长编》卷二十一·太平兴国五年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷021",
+      "note": "宋方雁门军报、河北筑城运粮与交州出师记载。"
+    },
+    {
+      "id": "v338_long22",
+      "title": "《续资治通鉴长编》卷二十二·太平兴国六年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷022",
+      "note": "关南河道、交州撤军、州县用人与赵普复相。"
+    },
+    {
+      "id": "v338_long23",
+      "title": "《续资治通鉴长编》卷二十三·太平兴国七年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷023",
+      "note": "秦王廷美案、定难军归朝、川峡钱法与开封译经。"
+    },
+    {
+      "id": "v338_song244",
+      "title": "《宋史》卷二四四·宗室一",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷244",
+      "note": "载赵廷美历任、封爵及其案件，也保留有关皇位承继的异说。"
+    },
+    {
+      "id": "v338_song257",
+      "title": "《宋史》卷二五七·李继隆传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷257",
+      "note": "载李继隆历次征战、转饷、援军和受命经历。"
+    },
+    {
+      "id": "v338_song265",
+      "title": "《宋史》卷二六五·李昉传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷265",
+      "note": "载李昉由五代入宋、掌制诰、参修典籍和两次入相。"
+    },
+    {
+      "id": "v338_liao10",
+      "title": "《辽史》卷十·圣宗一",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷10",
+      "note": "记景宗崩、圣宗柩前即位、太后临政及乾陵山陵礼。"
+    },
+    {
+      "id": "v338_viet",
+      "title": "《大越史记全书》本纪卷一·丁纪、黎纪",
+      "url": "https://zh.wikisource.org/wiki/大越史記全書/本紀卷之一",
+      "note": "越南后出史书对黎桓代丁、抵御宋军与其后交往的记述。"
+    },
+    {
+      "id": "v338_sites",
+      "title": "辽宁省文化和旅游厅·医巫闾山辽陵",
+      "url": "https://whly.ln.gov.cn/whly/wlzt/lnww/zdwwbhdw/D8920AD1B7A94CE995F8ED651A0B7BAA/index.shtml",
+      "note": "列出辽陵遗址群的构成，记新立地面建筑与周边墓群。"
+    },
+    {
+      "id": "v338_rubbing",
+      "title": "上海博物馆·南宋淳熙十二年刻修内司本《淳化阁帖》",
+      "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00159324",
+      "note": "馆藏著录注明修内司本的时代、版别与法帖性质。"
+    },
+    {
+      "id": "v338_court",
+      "title": "故宫博物院·宋拓懋勤殿本《淳化阁帖》册",
+      "url": "https://www.dpm.org.cn/collection/impres/261938.html",
+      "note": "可比较北宋原编、宋代翻刻与传世拓本的不同层次。"
     }
   ],
   "relations": [
@@ -82365,7 +82507,9 @@
       "kind": "历史事件",
       "category": "军事",
       "objects": [
-        "v337_obj_yan"
+        "v337_obj_yan",
+        "v338_obj_north",
+        "v338_obj_supply"
       ]
     },
     {
@@ -83041,27 +83185,31 @@
     },
     {
       "id": "v55_s02",
-      "year": "982",
+      "year": "乾亨四年十月（982）",
       "sortYear": 982,
-      "title": "萧绰摄政",
-      "body": "皇太后摄政与北南院官员共同维持辽朝权力。",
-      "impact": "族群身份、法律地位和生活方式在迁徙、婚姻与国家组织中持续变化。",
+      "title": "辽尊萧绰为皇太后，重定南线部署",
+      "body": "十月朔圣宗临朝，辛酉尊萧绰为皇太后，大赦。辽任耶律休哥为南面行军都统，另命萧道宁领本部军驻南京。",
+      "impact": "受遗诏摄政与尊为皇太后分别发生在九月、十月。南线任命同时进行，驻南京和统率南面行军兵马也是不同任务。",
       "people": [
-        "s_liao_xiaochuo",
         "s_liao_shengzong",
-        "s_jin_zonghan"
+        "s_liao_xiaochuo",
+        "s_liao_yeluxiuge"
       ],
       "peopleRoles": {
-        "s_liao_xiaochuo": "相关行动者、在位者或记录者",
-        "s_liao_shengzong": "相关行动者、在位者或记录者",
-        "s_jin_zonghan": "同一时代人物"
+        "s_liao_shengzong": "临朝并尊生母为皇太后",
+        "s_liao_xiaochuo": "受尊号并主持军国事务",
+        "s_liao_yeluxiuge": "领南面行军"
       },
       "sources": [
-        "v55_songshi",
-        "v55_liaoshi"
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "kind": "历史事件",
-      "category": "社会"
+      "category": "政治",
+      "objects": [
+        "v338_obj_liao"
+      ]
     },
     {
       "id": "v55_s03",
@@ -83496,47 +83644,60 @@
     },
     {
       "id": "v55_reign_s_liao_jingzong_b",
-      "year": "982",
+      "year": "乾亨四年九月壬子（982）",
       "sortYear": 982,
-      "title": "耶律贤在位终结",
-      "body": "982年，耶律贤在行猎途中病逝，十二岁的耶律隆绪继位，由皇后萧绰临朝主持军国事务，原有官僚网络继续运转。",
-      "impact": "982年，耶律贤在行猎途中病逝，十二岁的耶律隆绪继位，由皇后萧绰临朝主持军国事务，原有官僚网络继续运转。",
+      "title": "辽景宗病逝于焦山行在",
+      "body": "景宗在祥古山行猎期间患病，至焦山去世。遗诏命梁王耶律隆绪嗣位，军国大事听皇后之命。",
+      "impact": "《辽史》把九月壬子的死讯和次日新君即位分别记录。山陵之礼在翌年完成。",
       "people": [
         "s_liao_jingzong",
-        "s_liao_muzong"
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
       ],
       "peopleRoles": {
-        "s_liao_jingzong": "在位者或同一政权前任",
-        "s_liao_muzong": "在位者或同一政权前任"
+        "s_liao_jingzong": "在焦山病逝",
+        "s_liao_shengzong": "遗诏所命继承人",
+        "s_liao_xiaochuo": "受遗命主持军国大事"
       },
       "sources": [
-        "v55_liaoshi",
-        "v55_songshi"
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v338_obj_liao",
+        "v338_obj_xinli"
+      ]
     },
     {
       "id": "v55_reign_s_liao_shengzong_a",
-      "year": "982",
+      "year": "乾亨四年九月癸丑（982）",
       "sortYear": 982,
-      "title": "耶律隆绪进入帝位",
-      "body": "幼年即位由萧绰摄政，澶渊议和后长期经营制度和边疆",
-      "impact": "帝位记录只表示本政权内部次序，摄政、迁都和实际控制范围另行说明。",
+      "title": "耶律隆绪在景宗柩前即位",
+      "body": "景宗去世次日，耶律隆绪即皇帝位，按辽史所记时年十二。萧绰奉遗诏摄政并诏谕诸道。",
+      "impact": "同年十月皇帝才始临朝，皇后受太后尊号又有专日，次年六月方改元统和。",
       "people": [
         "s_liao_shengzong",
+        "s_liao_xiaochuo",
         "s_liao_jingzong"
       ],
       "peopleRoles": {
-        "s_liao_shengzong": "在位者或同一政权前任",
-        "s_liao_jingzong": "在位者或同一政权前任"
+        "s_liao_shengzong": "在景宗柩前即位",
+        "s_liao_xiaochuo": "奉遗诏摄政",
+        "s_liao_jingzong": "由其遗诏传位"
       },
       "sources": [
-        "v55_liaoshi",
-        "v55_songshi"
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v338_obj_liao"
+      ]
     },
     {
       "id": "v55_reign_s_liao_shengzong_b",
@@ -237208,7 +237369,9 @@
         "v337_song4"
       ],
       "objects": [
-        "v337_obj_books"
+        "v337_obj_books",
+        "v338_obj_translate",
+        "v338_obj_rubbing"
       ]
     },
     {
@@ -237306,7 +237469,8 @@
         "v337_song4"
       ],
       "objects": [
-        "v337_obj_books"
+        "v337_obj_books",
+        "v338_obj_translate"
       ]
     },
     {
@@ -238128,22 +238292,966 @@
       "people": [
         "s_taizong",
         "s_liao_jingzong",
-        "s_liao_yeluxiuge"
+        "s_liao_yeluxiuge",
+        "v338_li_jilong"
       ],
       "peopleRoles": {
         "s_taizong": "部署河北各屯军",
         "s_liao_jingzong": "命诸将南下",
-        "s_liao_yeluxiuge": "随辽军出战"
+        "s_liao_yeluxiuge": "随辽军出战",
+        "v338_li_jilong": "根据宋方记载，建议临阵调整预授阵图"
       },
       "sources": [
         "v337_liao9",
         "v337_liao83",
         "v337_liao84",
         "v337_long20",
-        "v337_song4"
+        "v337_song4",
+        "v338_song257"
       ],
       "objects": [
         "v337_obj_yan"
+      ]
+    },
+    {
+      "id": "v338_pasture",
+      "title": "宋设天驷监养马",
+      "year": "太平兴国五年正月（980）",
+      "sortYear": 980,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "太宗在开封景阳门外命置四厩，名为天驷监。战后入官的马匹先入内厩，随后又分置州郡牧养。",
+      "impact": "京城厩务与外州牧养分别安排。此前市马和战后分配的马匹来源不同，这项设置关系长期养用。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "置京城马厩并安排牧养"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ],
+      "objects": [
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_hedong_return",
+      "title": "宋招抚原北汉亡匿官吏和军卒",
+      "year": "太平兴国五年正月（980）",
+      "sortYear": 980,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "晋阳失守后，原北汉官吏和军卒有人避入山林。宋令地方受理自首、赦其前罪，按等给钱帛和沿途口粮，送至京师。",
+      "impact": "被招抚者与先前迁出晋阳的民户有别。诏令还要求先询其意向再处置，实际有多少人应募仍无清楚统计。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏招抚原北汉人员"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_long20"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_weir",
+      "title": "京畿丁夫开尉氏新河，河北分州治堤",
+      "year": "太平兴国五年正月（980）",
+      "sortYear": 980,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋发部分州郡丁夫加固卫州、澶州、濮州等地堤防，又命史珪督丁夫在尉氏界开新河。",
+      "impact": "任命分两处发出，地方河堤和京畿疏河各有范围，不能把史书的工程数量合并成一次征发。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "分别发丁夫治堤和开河"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_song4"
+      ],
+      "objects": [
+        "v338_obj_households",
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_nine",
+      "title": "宋命转运使详定人户差役等第",
+      "year": "太平兴国五年二月（980）",
+      "sortYear": 980,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "程能先建议把人户分九等，上四等承担差役，下五等免役。诏令要求转运使亲自详定，不再另派官员办理。",
+      "impact": "建议写明役户怎样分等，诏令进一步限定主持人。各州各户的执行情况仍需地方材料核对。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令转运使详定差役等第"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_song4"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_yanmen",
+      "title": "潘美报雁门迎击，杨业从关北回攻",
+      "year": "太平兴国五年三月（980）",
+      "sortYear": 980,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽军进入雁门，潘美令杨业由西陉出，经小陉迂至雁门北口，再向南与己方会攻。宋方报称获捷。",
+      "impact": "《长编》从潘美奏报叙合击，《宋史》杨业传更详杨业所部。两书所记出战人数不同。",
+      "people": [
+        "s_taizong",
+        "v335_pan_mei",
+        "v337_yang_ye"
+      ],
+      "peopleRoles": {
+        "s_taizong": "收到潘美奏报",
+        "v335_pan_mei": "主持迎战并上奏",
+        "v337_yang_ye": "率部绕至关北"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ],
+      "objects": [
+        "v338_obj_north"
+      ]
+    },
+    {
+      "id": "v338_exam",
+      "title": "宋太宗覆试，苏易简等分等授职",
+      "year": "太平兴国五年闰三月（980）",
+      "sortYear": 980,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗覆试礼部奏报合格的进士和诸科举子，取苏易简等进士。进士分等授职，一等可出任藩郡通判，诸科另授初等职。",
+      "impact": "同一场覆试下有进士和诸科两个入口。名次除关系及第，还影响初任官去向。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "覆试并分等授职"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_song4"
+      ],
+      "objects": [
+        "v338_obj_schools"
+      ]
+    },
+    {
+      "id": "v338_jin_flood",
+      "title": "宋引汾河与晋祠水灌太原旧城",
+      "year": "太平兴国五年四月（980）",
+      "sortYear": 980,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "继979年迁民焚毁旧城之后，《长编》又载次年四月命壅汾河、晋祠水灌故城。",
+      "impact": "这是受降、迁民之后另一次处置。晋阳旧城、榆次新并州以及之后的阳曲州治各应按时点标明。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令水灌太原故城"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_long20"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_bailu",
+      "title": "白鹿洞主明起任县主簿",
+      "year": "太平兴国五年六月（980）",
+      "sortYear": 980,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "庐山白鹿洞此前聚集生徒，南唐拨田取租支给讲学。明起提议以这些田地入官，宋授其蔡州褒信主簿。",
+      "impact": "《长编》认为院学此后逐渐衰落。这是宋初一段具体办学经历，和南宋朱熹重修白鹿洞书院相距两百年。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "任明起为县主簿"
+      },
+      "sources": [
+        "v338_long21",
+        "v337_long19"
+      ],
+      "objects": [
+        "v338_obj_schools"
+      ]
+    },
+    {
+      "id": "v338_south_order",
+      "title": "宋命邕州、廉州两路进兵交州",
+      "year": "太平兴国五年七月（980）",
+      "sortYear": 980,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "知邕州侯仁宝上疏请兵，太宗令其掌交州路水陆转运，又以孙全兴等率邕州路、刘澄等率廉州路进兵。",
+      "impact": "军需官与两路部署分别授任。宋方记出师命令，越南史书另从丁、黎易代和当地守战记述。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令两路出师"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v338_viet"
+      ],
+      "objects": [
+        "v338_obj_south"
+      ]
+    },
+    {
+      "id": "v338_inspect",
+      "title": "宋太宗离京北巡，驻大名府",
+      "year": "太平兴国五年十一月（980）",
+      "sortYear": 980,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "北边告警后，赵炅命秦王廷美留东京，自己经澶州、德清军到大名府。关南战报随后见于宋方记载。",
+      "impact": "车驾驻地和瓦桥关现场分属两处。宋方对雄州部分战事并无一致叙述，李焘仅附见别传。",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei"
+      ],
+      "peopleRoles": {
+        "s_taizong": "离京驻大名",
+        "v338_zhao_tingmei": "留守东京"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ],
+      "objects": [
+        "v338_obj_north",
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_waqiao",
+      "title": "辽围瓦桥关并与宋军在关东交战",
+      "year": "太平兴国五年十月至十一月（980）",
+      "sortYear": 980,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《辽史》记辽景宗经南京、固安南下，围瓦桥关。守军出战后，耶律休哥在关东和水南接战，再追军至莫州。",
+      "impact": "辽方主要叙写围关和野战，宋方也记关南报捷及雄州军情。两朝所报的战果有各自地点和上报时间。",
+      "people": [
+        "s_liao_jingzong",
+        "s_liao_yeluxiuge"
+      ],
+      "peopleRoles": {
+        "s_liao_jingzong": "亲征至瓦桥关一带",
+        "s_liao_yeluxiuge": "在关东与水南领兵作战"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ],
+      "objects": [
+        "v338_obj_north"
+      ]
+    },
+    {
+      "id": "v338_guard",
+      "title": "李昉、扈蒙请宋太宗返京休整",
+      "year": "太平兴国五年十二月（980）",
+      "sortYear": 980,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋曾任刘遇与曹翰领东西路行营，拟再攻幽州。李昉、扈蒙指出河北连年转饷，冬季征发困难，建议回京。",
+      "impact": "宋太宗随即下诏南归。停止当时筹议的进兵，还可与此后修关南城寨、屯粮的命令并读。",
+      "people": [
+        "s_taizong",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "采纳建议下诏南归",
+        "v338_li_fang": "和扈蒙上奏陈述转饷困难"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long23",
+        "v338_song265",
+        "v338_court",
+        "v338_rubbing"
+      ],
+      "objects": [
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_yang_promotion",
+      "title": "杨业加领云州观察使，仍知代州",
+      "year": "太平兴国五年十二月（980）",
+      "sortYear": 980,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "雁门交战后，朝廷以杨业领云州观察使，仍判郑州并知代州。",
+      "impact": "云州观察使是所领官称，实际驻守仍在代州。官衔带有云州之名，并不表示宋此时已占有辽朝云州。",
+      "people": [
+        "s_taizong",
+        "v337_yang_ye"
+      ],
+      "peopleRoles": {
+        "s_taizong": "升杨业官衔并留守代州",
+        "v337_yang_ye": "加领观察使，驻代州"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ],
+      "objects": [
+        "v338_obj_north"
+      ]
+    },
+    {
+      "id": "v338_canal",
+      "title": "宋在清苑疏通徐河、鸡距河",
+      "year": "太平兴国六年正月（981）",
+      "sortYear": 981,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋派郝守浚等察看边境河道，在清苑开疏徐河、鸡距河通往白河。",
+      "impact": "河渠志用这段水路说明宋的关南漕运条件已有变化。新开部分与雄州通莫州的南河工程分别记述。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣官疏导关南河道"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long21"
+      ],
+      "objects": [
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_magistrates",
+      "title": "宋令州郡荐现任属官补知县",
+      "year": "太平兴国六年正月（981）",
+      "sortYear": 981,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "因县多而屡年缺官，宋令转运使转告所管各州，从在任的判、司、簿、尉中荐人。入选者召来引对再任知县。",
+      "impact": "由在任属官补充县政，可缓解铨选程限导致的缺员，州里提名、赴京问对和最后授任都另有步骤。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏从在任属官补县官"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23"
+      ],
+      "objects": [
+        "v338_obj_households",
+        "v338_obj_schools"
+      ]
+    },
+    {
+      "id": "v338_wine",
+      "title": "东京官售酒曲减价",
+      "year": "太平兴国六年二月（981）",
+      "sortYear": 981,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记东京官卖酒曲每斤原价二百钱，宋诏减五十钱。",
+      "impact": "这是开封的官曲定价。次年川峡另改官酿和酒曲政策，两地的诏令不可合成一项全国统一价格。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏降低东京酒曲官价"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23"
+      ],
+      "objects": [
+        "v338_obj_currency"
+      ]
+    },
+    {
+      "id": "v338_south_retreat",
+      "title": "侯仁宝战死，许仲宣分屯撤回军士",
+      "year": "太平兴国六年三月（981）",
+      "sortYear": 981,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》先引白藤江口报捷，随后记侯仁宝在交州战死。许仲宣要求撤军，命军士分屯诸州，给药并开库犒赏。",
+      "impact": "黎桓一方也记宋军战败与侯仁宝死。两书记死亡细节、俘获及处置各不同，宋方的早期捷报并未改变撤军结果。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "宋廷接到战没及请班师的奏报"
+      },
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v338_viet"
+      ],
+      "objects": [
+        "v338_obj_south"
+      ]
+    },
+    {
+      "id": "v338_prison",
+      "title": "宋令州官定期省录囚犯并限办案期",
+      "year": "太平兴国六年三月（981）",
+      "sortYear": 981,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋要求州长吏每五日审录囚犯，同条分大、中、小案设办理期限，易决且不必追捕者限三日。",
+      "impact": "编年对限日制度在三月还是五月有校记。982年又有人上报州县隐瞒囚数，可据两件事并读政令与执行。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令州长吏亲自审录囚犯"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_weaving",
+      "title": "宋撤湖州织罗作务，放还女工",
+      "year": "太平兴国六年四月（981）",
+      "sortYear": 981,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记撤掉湖州原有织罗之务，放还女工五十八人。此前该地归吴越，978年纳入宋朝管辖。",
+      "impact": "这里的五十八人是撤务所涉人数。停一处官办织作，不能直接推算湖州其他官私机坊和丝织总产量。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "撤作务并放还女工"
+      },
+      "sources": [
+        "v338_long22",
+        "v337_long19"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_gaochang",
+      "title": "宋遣王延德、白尚勋出使高昌",
+      "year": "太平兴国六年五月（981）",
+      "sortYear": 981,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "此前高昌方面遣麦索温入宋。五月宋命供奉官王延德和殿前承旨白尚勋出使。",
+      "impact": "辽、宋在河北交战期间，两地交通仍经使节经营。行程所经地方和高昌一地的范围还须看使记。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣王延德等出使高昌"
+      },
+      "sources": [
+        "v338_long22",
+        "v337_song4"
+      ],
+      "objects": [
+        "v338_obj_xiali"
+      ]
+    },
+    {
+      "id": "v338_restore_zp",
+      "title": "赵普复相",
+      "year": "太平兴国六年九月（981）",
+      "sortYear": 981,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太宗召告秦王事后询问赵普，赵普陈说前朝顾命及自己先前遭遇。《长编》系辛亥赵普任司徒、兼侍中。",
+      "impact": "复相的授官可与次年廷美离开京师相接。顾命所传的范围另有不同说法，不能从一项任命决定。",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei",
+        "s_zhaopu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "再任赵普为相",
+        "v338_zhao_tingmei": "其事被告发",
+        "s_zhaopu": "再次入相"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ],
+      "objects": [
+        "v338_obj_ting"
+      ]
+    },
+    {
+      "id": "v338_noblind",
+      "title": "宋令李昉等详定士庶车服丧葬制度",
+      "year": "太平兴国七年正月（982）",
+      "sortYear": 982,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗命翰林学士承旨李昉等详定士与庶人的车乘、服用及丧葬制度，交有司公布。",
+      "impact": "编纂与颁布由不同官署完成。这类条文显示朝廷希望划定的等级与用物礼制，地方习俗仍要另据材料。",
+      "people": [
+        "s_taizong",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令学士修定制度",
+        "v338_li_fang": "参与详定士庶仪制"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ],
+      "objects": [
+        "v338_obj_ting",
+        "v338_obj_translate"
+      ]
+    },
+    {
+      "id": "v338_return_land",
+      "title": "开封府招还蝗旱流民",
+      "year": "太平兴国七年二月（982）",
+      "sortYear": 982,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "连年蝗旱后民户流徙，宋命开封府招人归乡。逾百日无人回来，所留桑田允许他人承佃。",
+      "impact": "赈灾政令中的返乡期限和土地处理互有关联。它是开封府令，其他地方有无相同规定不可由本条推定。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令开封府招徕流民并定承佃期限"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_long21"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_freight",
+      "title": "宋令部分路岁运钱帛由传置卒递送",
+      "year": "太平兴国七年二月（982）",
+      "sortYear": 982,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "知河南府何承矩奏百姓被调担运两川上供物，劳费繁重。宋命西川、岭南、荆湖和陕西往后常年上供钱帛用传置卒递运。",
+      "impact": "改动针对人力递送而非废除地方上供。列出的四地与物品种类标明这道命令的适用范围。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "改部分路的上供运输办法"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_long22"
+      ],
+      "objects": [
+        "v338_obj_supply",
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_ting_office",
+      "title": "宋罢赵廷美开封尹，改命西京留守",
+      "year": "太平兴国七年三月（982）",
+      "sortYear": 982,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "有人告发秦王廷美谋变，太宗先罢其开封尹，改任西京留守。宋仍赐钱帛居第，曹彬后来出京为其饯行。",
+      "impact": "改任发生在三月，秦王四月才出发。告发时的案情不能用改官本身证明。",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizong": "改任廷美",
+        "v338_zhao_tingmei": "离开开封府",
+        "s_caobin": "随后于琼林苑饯行"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ],
+      "objects": [
+        "v338_obj_ting"
+      ]
+    },
+    {
+      "id": "v338_lu_exile",
+      "title": "卢多逊削爵流崖州，秦王勒归私第",
+      "year": "太平兴国七年四月（982）",
+      "sortYear": 982,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋审卢多逊向秦王府传递中书事的指控，命李昉等杂治。群臣议处以后，卢与家属被流放崖州，秦王先勒归私第。",
+      "impact": "府属中另有人被处死，后续秦王本人又迁房州，处理范围与最初一项改任开封尹的诏令不同。",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei",
+        "s_zhaopu",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "据廷议下处分诏",
+        "v338_zhao_tingmei": "被勒令归私第",
+        "s_zhaopu": "报告调查所得",
+        "v338_li_fang": "与扈蒙等参与审理"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ],
+      "objects": [
+        "v338_obj_ting"
+      ]
+    },
+    {
+      "id": "v338_ting_fangzhou",
+      "title": "赵廷美降涪陵县公，安置房州",
+      "year": "太平兴国七年五月（982）",
+      "sortYear": 982,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋以西京居留仍不合宜为由，降廷美为涪陵县公，令往房州。妻张氏国封亦削，宋另任当地州官。",
+      "impact": "涪陵是降封后的名号，实际安置地是房州。廷美至984年去世后获追封，生前贬降和身后名号应分别阅读。",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei",
+        "s_zhaopu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "降封并迁廷美",
+        "v338_zhao_tingmei": "迁房州受安置",
+        "s_zhaopu": "参与促成改置远州"
+      },
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ],
+      "objects": [
+        "v338_obj_ting"
+      ]
+    },
+    {
+      "id": "v338_xiazhou",
+      "title": "李继捧至开封献所管四州八县",
+      "year": "太平兴国七年五月（982）",
+      "sortYear": 982,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李继捧在崇德殿受见，以亲族争执请求留京，交出所管四州八县。宋遣使护送其亲属赴京，另议州署接收。",
+      "impact": "在此之前宋已授李继捧定难军留后，继任与献地分开。同年夏州尚有拒命和战报，之后亦有持续争夺。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "受表并遣官准备接收"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_long21"
+      ],
+      "objects": [
+        "v338_obj_xiali"
+      ]
+    },
+    {
+      "id": "v338_translator",
+      "title": "开封译经院建成，命天息灾等各译一经",
+      "year": "太平兴国七年六月（982）",
+      "sortYear": 982,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋在太平兴国寺建译经院。院成后命天息灾等各译一经进呈，法进、常谨等笔受缀文，另命汤悦、张洎参详润色。",
+      "impact": "旧译与新译梵本来源并不单一。七月太宗再临此院，命对照经录翻译尚未收录的禁中梵本。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "建译经院并分派初译与笔受"
+      },
+      "sources": [
+        "v338_long23",
+        "v337_long19"
+      ],
+      "objects": [
+        "v338_obj_translate"
+      ]
+    },
+    {
+      "id": "v338_calligrapher",
+      "title": "宋任王著为翰林侍书",
+      "year": "太平兴国七年六月（982）",
+      "sortYear": 982,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "先因朝廷整理字学，召王著入史馆，后来授著作郎，充翰林侍书。王著后来受命编次内府所藏墨迹。",
+      "impact": "982年授侍书与992年编刻《淳化阁帖》相隔十年。现存后世翻刻及纸本拓片还要分别标出时代。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "授王著为翰林侍书"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_court",
+        "v338_rubbing"
+      ],
+      "objects": [
+        "v338_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v338_flood_yun",
+      "title": "宋命刘吉救护郓州城",
+      "year": "太平兴国七年七月（982）",
+      "sortYear": 982,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "河水压向郓州，州城低洼受浸。刘吉奉命率役夫在张秋叠埽堨水，引河改道，郓州城当时未陷。",
+      "impact": "这次处置有临时护城和局部改道两步。水退记载说明眼前危情得到控制，不能据此推定此后无再患。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "派刘吉抢护郓州"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_long21"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_sichuan",
+      "title": "宋罢两川、峡路输租和榷利征铜",
+      "year": "太平兴国七年八月（982）",
+      "sortYear": 982,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "益州辛仲甫报告地方增收铜钱引起困难，经派人审查，宋诏川峡诸州纳租及榷利不再征铜，又调整官酿制度。",
+      "impact": "江南此前停用铁钱，此时川峡却允许继续以当地币材输纳。钱币政策应按地区和税目读。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏停止川峡征铜钱"
+      },
+      "sources": [
+        "v338_long23",
+        "v337_long18"
+      ],
+      "objects": [
+        "v338_obj_currency"
+      ]
+    },
+    {
+      "id": "v338_qianzhou",
+      "title": "辽置乾州，筹办景宗山陵",
+      "year": "乾亨四年十一月（982）",
+      "sortYear": 982,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "《辽史·圣宗纪》在景宗崩后记辽十一月置乾州，十二月奉大行皇帝梓宫于菆涂殿。次年二月始葬乾陵。",
+      "impact": "乾州是陵区相关州名，乾陵指景宗陵寝。墓葬、地面建筑和周边州署须结合考古和文献分别定位。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "即位后置乾州",
+        "s_liao_xiaochuo": "参与景宗山陵事务"
+      },
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ],
+      "objects": [
+        "v338_obj_liao",
+        "v338_obj_xinli"
+      ]
+    },
+    {
+      "id": "v338_boundary",
+      "title": "宋令北边官军禁越境扰掠",
+      "year": "太平兴国七年十月（982）",
+      "sortYear": 982,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋太宗命沿边州军守境务农，禁越界扰民和掠夺牲畜，命把已经掠得的生口、羊马送返。",
+      "impact": "这是一项宋方约束本国军吏的命令。既有驻兵与关寨仍在，不能由此认定当年立即议定和约。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏限制边吏和军队越界"
+      },
+      "sources": [
+        "v338_long23",
+        "v338_long22"
+      ],
+      "objects": [
+        "v338_obj_north",
+        "v338_obj_supply"
+      ]
+    },
+    {
+      "id": "v338_arrears",
+      "title": "宋取消两浙旧欠租与钱氏时部分杂敛",
+      "year": "太平兴国七年十二月（982）",
+      "sortYear": 982,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "两浙转运使高冕条列旧政弊病，宋令蠲除太平兴国六年以前积欠与旧吴越时期无正式名目的征敛。",
+      "impact": "978年已给复一年，数年后州县仍有沿旧追索。这一轮蠲除说明发诏减役和基层逐项停止催收之间存在时间差。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "据转运使条奏蠲旧欠"
+      },
+      "sources": [
+        "v338_long23",
+        "v337_long19"
+      ],
+      "objects": [
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_liao_relief",
+      "title": "辽赈济东京、平州旱蝗受灾人户",
+      "year": "统和元年九月（983）",
+      "sortYear": 983,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "辽东京与平州发生旱蝗，朝廷下诏赈济。《辽史》同月另载南京秋雨害稼，留守请求暂缓关征以便购粮，辽廷批准。",
+      "impact": "东京与平州的赈济和南京暂缓关征属于两个地方的灾后处置。两条纪事分别留下灾情和应对，不能由此估计发粮数量。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "即位初年下诏赈灾",
+        "s_liao_xiaochuo": "临政期间发生旱蝗并下诏赈济"
+      },
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ],
+      "objects": [
+        "v338_obj_liao",
+        "v338_obj_households"
+      ]
+    },
+    {
+      "id": "v338_qianling",
+      "title": "辽葬景宗于乾陵",
+      "year": "统和元年二月（983）",
+      "sortYear": 983,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "辽于二月甲午葬景宗于乾陵，太后不久亲往置奠，命绘近臣于御容殿，并赐参加山陵工程的人。",
+      "impact": "辽此时尚待六月正式改元统和，《圣宗纪》以后来的年号记全年。葬礼记载可与陵区地面建筑遗存比较。",
+      "people": [
+        "s_liao_jingzong",
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_jingzong": "入葬乾陵",
+        "s_liao_shengzong": "新君在位时完成山陵",
+        "s_liao_xiaochuo": "赴陵置奠"
+      },
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ],
+      "objects": [
+        "v338_obj_liao",
+        "v338_obj_xinli"
       ]
     }
   ],
@@ -260687,6 +261795,278 @@
         "v337_dig",
         "v337_temple",
         "v337_long20"
+      ]
+    },
+    {
+      "id": "v338_obj_north",
+      "title": "太原以后，宋辽为何在两条边线交战",
+      "subtitle": "雁门与瓦桥关、辽南京南面与宋代州北面",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "雁门军报来自谁\n\n980年三月，潘美报辽军侵雁门，杨业从西陉迂回，经小陉到关北回击。《长编》把这次接战写作潘美、杨业合击。《宋史·杨业传》以杨业率军为主，所记兵数亦有差异。能对读的线索是路线、参战者与结果。\n\n同年冬天，辽军从南京南下\n\n《辽史》记辽景宗十月亲征，先到南京、固安，围瓦桥关。十一月守军出战，耶律休哥在关东及水南接战，又追至莫州。这里是河北战场，三月雁门一战在河东北部，守将和邻近州县都不同。\n\n宋帝到了哪里\n\n赵炅十一月从开封北行，经过澶州、德清军，驻大名府。《长编》载关南和雄州军报，但李焘对雄州个别战斗记载存疑。把两朝军报和行在位置并列，能区分哪一项说的是城防、哪一项是出巡。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_liao_jingzong",
+        "s_liao_yeluxiuge",
+        "v335_pan_mei",
+        "v337_yang_ye"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9",
+        "v337_liao83",
+        "v337_song272"
+      ]
+    },
+    {
+      "id": "v338_obj_supply",
+      "title": "北方边防靠什么运粮、养马和征役",
+      "subtitle": "天驷监、关南水路与河北人户",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "马政在战后增设什么\n\n《长编》把作四廐、置天驷监接在平太原和观兵范阳之后。内厩充实以后再分置州郡牧养。官马有从战争中获得的，也有长期牧养和市买所得。设置马厩解决的是养用问题，需要与地方购马分别理解。\n\n河北漕路是怎样接通的\n\n980年冬命曹翰修雄霸州等地城池、开南河并筑堤。次年又有郝守浚等疏河、在清苑连接徐河与鸡距河入白河的记载。修城、行水、运粮和调用役夫互相关联，各段河道仍有不同名字和治理时间。\n\n为什么前线来报以后没有直接开战\n\n李昉、扈蒙在980年冬见到河北几年来反复转运军粮，劝太宗回京，积粮修具再议。982年宋又命边臣禁越境夺畜，获生口和羊马送还。暂缓进攻与继续设防、转粮同时发生。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v338_li_fang"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_south",
+      "title": "宋军南下交州，为何从报捷转为撤军",
+      "subtitle": "邕州、廉州分道与黎桓一方的记述",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "使节、出师与执掌军府分属不同动作\n\n丁部领、丁琏死后，年幼的丁璿承位，黎桓掌军府，并在宋军进逼前后取得君位。宋廷遣使交州，侯仁宝则由邕州上书主张进兵。980年七月宋任命邕州、廉州两路将领，十一月又收到以丁璿名义递来的表。\n\n宋方自己的记载也有先后\n\n《长编》先载行营在白藤江口报捷，又载侯仁宝与孙全兴等失去协同，侯仁宝最终被害。《大越史记全书》叙黎桓在白藤江迎战后，宋军又至支陵江，侯仁宝被擒斩。战事次序和若干细节与宋书不同。不能拿一份先到京城的捷报概括整场战争。\n\n退兵怎么落实\n\n许仲宣报侯仁宝死讯，并在等候诏书时让部队分屯诸州，提供钱药。宋军再追责，次年双方仍经使者和表文往返。阐明战场与后续交往，才能理解为何出兵后并未长久改变当地政权。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v338_viet"
+      ]
+    },
+    {
+      "id": "v338_obj_ting",
+      "title": "秦王案中，哪些行动有日期可考",
+      "subtitle": "从开封尹到房州、官文书与继位异说",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "朝臣先告发，秦王随后离京\n\n981年赵普重新入相之前，柴禹锡等已有告变之言。982年三月赵廷美罢开封尹，改西京留守，四月才赴洛阳。告发、调职和出行各有步骤，官书把告发所述的西池计划和实际处置分别叙写。\n\n多人被审，案情逐步扩大\n\n宋廷另查卢多逊与秦王府往来。《长编》留下问案、廷议、削夺流放的程序。卢多逊与家属流崖州，赵廷美先勒归私第，后降涪陵县公安置房州。可核的处置比据案情推测人物动机更明确。\n\n金匮故事为何要另读\n\n《宋史》和《长编》所见说法，有仅涉及太祖传弟者，也有再传赵廷美与赵德昭者。它们不是今天仍能比对签押的原件。赵廷美封秦王、尹开封是可以核的官历，无法单凭官历反推密约原文。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v338_zhao_tingmei",
+        "s_zhaopu",
+        "v338_li_fang"
+      ],
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ]
+    },
+    {
+      "id": "v338_obj_liao",
+      "title": "十二岁的辽圣宗何时即位，萧绰何时临政",
+      "subtitle": "从焦山行在到临朝、尊号与边将任命",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "焦山的两天\n\n《辽史》记景宗在祥古山行猎期间患病，至焦山去世。九月壬子为景宗崩日，次日癸丑，十二岁的耶律隆绪在柩前即皇帝位，萧绰奉遗诏摄政。旧主去世与新君即位相隔一日。\n\n临朝和尊为太后又是两道礼\n\n十月朔圣宗始临朝，辛酉尊萧绰为皇太后，下令大赦。朝廷同月重新部署南京及南线，命耶律休哥领南面行军，另有耶律道隐留守。次年休哥又改任南京留守，具体职位随着时点变化。\n\n从即位到山陵\n\n982年十一月置乾州，十二月梓宫奉安，983年二月景宗葬乾陵。帝陵考古包含宫室遗迹、墓葬和道路。史书的山陵礼和考古发掘的某座建筑要分别定位。",
+      "note": "",
+      "people": [
+        "s_liao_jingzong",
+        "s_liao_shengzong",
+        "s_liao_xiaochuo",
+        "s_liao_yeluxiuge",
+        "s_liao_handerang"
+      ],
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
+    },
+    {
+      "id": "v338_obj_households",
+      "title": "九等户、河工与水旱如何影响日常",
+      "subtitle": "差役、赈免与地方救济如何落实",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "九等户是如何提出的\n\n980年程能建议分户为九等，上四等充役，下五等免役，以解决各地差役缺少统一评定的问题。宋命转运使亲自详定，没有照提案另差官。就这条政令能看到分等和执行人，难以由此断定每州承担同量劳役。\n\n新河如何连到城池\n\n尉氏新河是京畿工程，河北另治卫、澶、濮等州河堤。982年水侵郓州时，刘吉督丁夫在张秋叠埽，引水改道。丁夫被调发的记载和地方报告的防洪效果记的是同一工程的不同方面。\n\n迁走的人能否回来\n\n开封府遇蝗旱，宋令招徕流民返乡，规定过百日无人归者其桑土可由他人承佃。雨雪或道路泥泞时，还有延缓输租的政令。招回人户、重新分配土地和延期纳租都可能发生在灾后。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_schools",
+      "title": "白鹿洞的学田，与开封的考试",
+      "subtitle": "地方讲学、贡举和县官任用",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "山南的楼舍靠什么维持\n\n南唐在白鹿洞拨田，学人凭这些田租获得供给。主持者可能本为太学通经之士，又兼地方官，白鹿洞的讲学事务与公职可以相连。980年明起纳田入官而授褒信主簿，旧有经费也发生变化。\n\n礼部和皇帝各在哪一步试人\n\n980年闰三月，礼部先上合格名册，太宗再于讲武殿覆试。进士和诸科分别取中，官职也不同。这个例子留下姓名、初授和分等记录，有助于读懂早期宋廷如何把考试成绩变成任命。\n\n县官也可以从属官中择取\n\n981年宋因缺县令，由转运使转告州郡，推举在任判、司、簿、尉任知县。朝廷所列选用办法并行，地方学田收入、科举考试、县官实缺各自有不同的问题。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_translate",
+      "title": "一卷佛经从梵本进入汉文要经过谁",
+      "subtitle": "译经院、笔受与润色",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "梵本先聚到哪里\n\n《长编》追述法天曾在鄜州与法进合作，太宗时天息灾、施护又自不同地区来宋。宫中已有西域进献的梵夹，朝廷命僧人校阅，继而在开封太平兴国寺建译经院。\n\n一人主译还需要别的职位\n\n院成后，天息灾等奉命各译一部进呈。法进、常谨等作笔受、缀文，汤悦、张洎负责参详文字，内侍刘素监督。口授、记录和修订是不同工作，译经题记有时能保留这些职位。\n\n为何七月又查看一次\n\n982年七月宋帝临译经院，取宫中所藏梵夹，命先看经录，翻译尚未著录的内容。入宫旧藏、经录检查以及成卷后的译本各是可追踪的环节。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_currency",
+      "title": "铜钱从税单里消失以后，川峡人用什么纳租",
+      "subtitle": "益州官报与两川、峡路的钱法",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "江南和川峡的币制不同\n\n上一阶段宋停南唐铁钱，川峡仍用铁钱。《长编》追述后蜀以来的铜铁折算，记宋初曾要求税和榷利按比例纳铜。实际取得铜钱的成本既影响商人，也影响必须输纳的居民。\n\n为什么有人反对逐年增铜\n\n西川官员建议逐步增加纳铜比例，益州辛仲甫报告官员高价卖铜、居民铜钱难得等弊端。朝廷让使者与地方官核查，又问各县令佐。史书还保存了不同来源对涉事官员处分的出入。\n\n982年的诏令改了哪些项目\n\n八月宋命两川及峡路租与榷利不再征铜，又撤当地的官酿售酒办法，保留官造酒曲。其后也曾试议官用铁钱换铜，旋因物价顾虑而罢。钱法变化有明确的地域与税项。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_xiali",
+      "title": "李继捧献夏州，地方为何仍有争执",
+      "subtitle": "定难军承袭、四州八县与接收官员",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "送来表文以前已有继任争执\n\n980年宋授李继捧定难军留后。其后绥州的李克文上表认为不当承袭，宋派人赴夏州招谕。节镇继任既牵涉地方亲属，也需要开封承认。\n\n982年所献到底包括多少\n\n《长编》记李继捧五月入见后请留京，并献所管四州八县。宋派使者护送部分亲属赴京，设置接收官。此事发生在后来西夏建国之前，夏州是当时具体州名。\n\n朝廷认领与实际治理还相隔一步\n\n同年秋冬，各州军仍有作战报告，李克宪、李克文的赴阙与调任也陆续发生。朝见手续能说明宋的接管意愿，宋在当地控制何时稳固仍须看之后的军政变化。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long22",
+        "v338_long23"
+      ]
+    },
+    {
+      "id": "v338_obj_xinli",
+      "title": "新立辽代建筑遗址",
+      "subtitle": "辽宁北镇　医巫闾山辽陵",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "从一组廊院看陵区\n\n辽宁省文物管理部门记录的建筑基址由殿门、正殿与四周廊院围合，外侧有露明的排水通道。遗址还出土琉璃瓦，显示高等级地面建筑如何处理屋顶和雨水。\n\n把建筑、墓葬与道路放回地图\n\n医巫闾山有显陵和乾陵。新立辽代建筑遗址与新立辽墓分别列在陵区材料里，附近还有道路、附属建筑与陪葬墓群。读遗址布局时，地面建筑遗迹与玄宫位置要分开。\n\n用纪年读考古\n\n《辽史》记景宗在983年葬乾陵，另见向山陵役工赐物和到殿祭奠。记载能说明陵园用途，某一廊院的使用期和历史名称还应结合出土材料判断。",
+      "note": "",
+      "people": [
+        "s_liao_jingzong",
+        "s_liao_xiaochuo"
+      ],
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
+    },
+    {
+      "id": "v338_obj_rubbing",
+      "title": "修内司本《淳化阁帖》",
+      "subtitle": "南宋淳熙十二年刻　上海博物馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "从王著的任命读到北宋原编\n\n《长编》记王著于982年迁著作郎、充翰林侍书。992年宋太宗命他编次宫中法书并摹刻成《淳化阁帖》。任职、编次与刻帖相距十年。\n\n这册拓本出自哪次刻版\n\n上海博物馆所藏修内司本刻于淳熙十二年（1185）。南宋宫廷翻刻的是北宋的选辑，今存册页是从刻版拓下的纸本，馆方列其为第一批《国家珍贵古籍名录》第00703号。翁方纲等有题跋，贾似道、文徵明、翁同龢先后递藏。书者墨迹、后世刻面和现存拓册分别属于不同环节。\n\n摹刻之后还能读出什么\n\n印拓可以流传笔迹形态和书札文辞，也可能保留误题、残损和翻刻差异。专门比较拓本时会看卷次、行款和版本，不能由一个题名直接定作者。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v338_long21",
+        "v338_long23",
+        "v338_song265",
+        "v338_court",
+        "v338_rubbing"
       ]
     }
   ],
@@ -299151,7 +300531,11 @@
         "v337_song482",
         "v337_liao9",
         "v337_liao83",
-        "v337_liao84"
+        "v337_liao84",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272"
       ],
       "sections": [
         {
@@ -299270,6 +300654,35 @@
             "v337_liao84",
             "v337_long20",
             "v337_song4"
+          ]
+        },
+        {
+          "id": "s_taizong_v338_extension",
+          "title": "从大名府回开封以前，朝廷如何算军粮",
+          "text": "980年宋太宗驻大名府，朝中曾有乘机再攻幽州之议。李昉、扈蒙与其他臣僚关注的是河北已经反复承担军粮转运，冬季再发人役不易，于是朝廷暂息出兵。此时关南继续修城、疏河和积粮，官军也要逐步养马。982年宋令部分路岁运钱帛改由传置卒递运，又下诏北边禁越境扰掠。政令把出战、维持军需和保全民力几件事放到同一条时间线上。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_liao_yeluxiuge",
+            "v337_yang_ye"
+          ],
+          "events": [
+            "v338_inspect",
+            "v338_guard",
+            "v338_canal",
+            "v338_freight",
+            "v338_boundary"
+          ],
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v337_liao9",
+            "v337_liao83",
+            "v337_song272",
+            "v338_long21",
+            "v338_long22",
+            "v338_long23"
           ]
         }
       ]
@@ -349914,6 +351327,36 @@
             "v337_song4",
             "v337_long19"
           ]
+        },
+        {
+          "id": "s_liao_jingzong_v338_extension",
+          "title": "从雁门到瓦桥关，景宗晚年的两线战事",
+          "text": "高梁河之战后，辽宋继续在河北和河东两线交战。980年宋军于雁门报捷，辽军在秋冬从南京南下瓦桥关，耶律休哥参与关东、水南交战。982年景宗又亲自南伐，随后在秋猎途中患病，至焦山行在去世。遗诏分别确定梁王继承帝位和皇后主持军国大事。生前军令、焦山死讯与次年乾陵葬礼均可按各自出处核查。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong",
+            "s_liao_xiaochuo",
+            "s_liao_yeluxiuge",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v338_yanmen",
+            "v338_waqiao",
+            "v55_reign_s_liao_jingzong_b",
+            "v55_reign_s_liao_shengzong_a",
+            "v338_qianling"
+          ],
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v337_liao9",
+            "v337_liao83",
+            "v337_song272",
+            "v338_liao10",
+            "v337_liao9",
+            "v338_sites"
+          ]
         }
       ],
       "sources": [
@@ -349935,7 +351378,13 @@
         "v337_liao84",
         "v337_long20",
         "v337_song4",
-        "v337_long19"
+        "v337_long19",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272",
+        "v338_liao10",
+        "v338_sites"
       ]
     },
     {
@@ -356904,12 +358353,38 @@
             "s_zhenzong",
             "s_taizong"
           ]
+        },
+        {
+          "id": "s_liao_xiaochuo_v338_extension",
+          "title": "奉遗诏临政的第一个秋冬",
+          "text": "景宗死前命军国大事听从皇后萧绰。九月圣宗即位时，萧绰先依遗诏摄政，十月才由朝臣正式尊为皇太后。此时辽还在调整南京一线的驻军和统领，十一月置乾州，次年二月葬景宗于乾陵。临政有明确的遗诏和日期，也在军官任命、山陵事务与卷首的仪式书写中留下各自的痕迹。",
+          "kind": "史实与解读",
+          "people": [
+            "s_liao_jingzong",
+            "s_liao_shengzong",
+            "s_liao_yeluxiuge"
+          ],
+          "events": [
+            "v55_reign_s_liao_jingzong_b",
+            "v55_reign_s_liao_shengzong_a",
+            "v55_s02",
+            "v338_qianzhou",
+            "v338_qianling"
+          ],
+          "sources": [
+            "v338_liao10",
+            "v337_liao9",
+            "v338_sites"
+          ]
         }
       ],
       "sources": [
         "v55_liaoshi",
         "v55_songshi",
-        "v55_kaogu"
+        "v55_kaogu",
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ]
     },
     {
@@ -357031,6 +358506,29 @@
             "v125_cssn_liao_capitals",
             "v63_liao_exhibit"
           ]
+        },
+        {
+          "id": "s_liao_shengzong_v338_extension",
+          "title": "柩前即位、初次临朝与乾陵山陵",
+          "text": "《辽史》按九月壬子和癸丑分别记录景宗去世、圣宗即位。萧绰奉遗诏临政，十月受皇太后尊号，同月重任南面领兵官。次年春景宗始葬乾陵。统一写作“983年改元统和”容易略过诏告改元实际在六月，编年则已用统和元年记年初这些事。可对读尊号、边防和山陵礼的时间，不必将它们归成一次典礼。",
+          "kind": "史实与解读",
+          "people": [
+            "s_liao_jingzong",
+            "s_liao_xiaochuo",
+            "s_liao_yeluxiuge"
+          ],
+          "events": [
+            "v55_reign_s_liao_jingzong_b",
+            "v55_reign_s_liao_shengzong_a",
+            "v55_s02",
+            "v338_qianzhou",
+            "v338_qianling"
+          ],
+          "sources": [
+            "v338_liao10",
+            "v337_liao9",
+            "v338_sites"
+          ]
         }
       ],
       "sources": [
@@ -357039,7 +358537,10 @@
         "v43s_ls14",
         "v55_songshi",
         "v125_cssn_liao_capitals",
-        "v63_liao_exhibit"
+        "v63_liao_exhibit",
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ]
     },
     {
@@ -506891,7 +508392,11 @@
         "v337_long20",
         "v335_long9",
         "v335_long10",
-        "v337_liao83"
+        "v337_liao83",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_liao9"
       ],
       "sections": [
         {
@@ -507021,6 +508526,28 @@
             "v335_long9",
             "v335_long10",
             "v337_liao83"
+          ]
+        },
+        {
+          "id": "v337_yang_ye_v338_extension",
+          "title": "雁门报捷与云州观察使的官衔",
+          "text": "980年春，潘美奏称杨业从西陉出，经小陉转往雁门北口后与己方会战。《宋史》本传的叙法以杨业为主，所录所部人数亦有出入。同年冬，杨业加领云州观察使，仍知代州，继续管理河东门关。把领衔与驻所分清，便能理解当时辽军占据一批名列宋官衔的州，而宋实际用兵还在代州边线上。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v338_yanmen",
+            "v338_yang_promotion"
+          ],
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v337_liao9",
+            "v337_liao83",
+            "v337_song272"
           ]
         }
       ]
@@ -507167,6 +508694,398 @@
             "v337_long20",
             "v337_song4",
             "v337_liao84"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v338_zhao_tingmei",
+      "title": "赵廷美：由齐王、秦王到房州安置",
+      "dek": "宋太祖、宋太宗之弟，原名光美。曾任开封尹，982年被降封并安置房州。",
+      "sources": [
+        "v338_song244",
+        "v338_long22",
+        "v338_long23"
+      ],
+      "sections": [
+        {
+          "id": "v338_zhao_tingmei_v338_1",
+          "title": "光美与廷美是同一个人",
+          "text": "廷美是赵弘殷之子，在太祖朝多用光美之名。建隆初授嘉州防御使，后来任兴元尹、山南西道节度使，开宝后期兼有京兆尹和永兴军节度使等名号。入宋前后的宗亲身份和地方军政授任，不能仅凭晚年秦王一号来概括。太宗即位后，他原用的光美改为廷美，后来史官以廷美回记早年的事，故两名会出现在同一人的官历中。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizu",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_war_awards"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_zhao_tingmei_v338_2",
+          "title": "开封尹与东京留守",
+          "text": "太宗即位后加廷美中书令，任开封尹，初封齐王。979年他随征太原后进封秦王。980年辽军南下，太宗到大名府，廷美又奉命留守东京。开封尹是京府官职，留守则与皇帝巡边离京相连。两种任命都可据时间考察。作为太宗的弟弟，他在宋初以宗室身份任京府要职。其子德恭979年以皇子称出阁，982年朝廷又明令以皇侄称。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_war_awards",
+            "v338_inspect"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_zhao_tingmei_v338_3",
+          "title": "赵普复相和宫中旧事",
+          "text": "981年柴禹锡等向太宗告发廷美，太宗召赵普询问。赵普陈说太祖时期的顾命和自己的旧奏，随后复任宰相。《长编》并列若干流传文本，并指出部分记载同德昭、德芳去世年月不合。廷美的官历可以核对，金匮之说的全文则无法据现存史书复原。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizong",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v338_restore_zp"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_zhao_tingmei_v338_4",
+          "title": "罢开封府、就任西京与审案",
+          "text": "982年三月太宗以有人告变为由罢廷美开封尹，命为西京留守，并赐洛阳居第。四月方由曹彬在琼林苑饯行。随后朝廷另查卢多逊向秦王府通报中书事，李昉等奉命审理。官书记录的供词和处分，不能直接视作对所有告发内容的独立证实。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizong",
+            "s_zhaopu",
+            "v338_li_fang",
+            "s_caobin"
+          ],
+          "events": [
+            "v338_ting_office",
+            "v338_lu_exile"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_zhao_tingmei_v338_5",
+          "title": "涪陵是封号，房州是居所",
+          "text": "卢多逊流崖州后，廷美先勒回私第，又降涪陵县公而安置房州。妻张氏被削去国封，女婿韩崇业也失去驸马都尉名号。廷美诸子由原先被称皇子、授外官等安排，转入以皇侄名分处理。由此可见，处置不仅涉及廷美本人，也改动了整个家门的待遇。《宋史》另列王府旧属受处分的名单，廷美子德恭等随至房州而暂免官，廷美死后又各自得到任命。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizong",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v338_lu_exile",
+            "v338_ting_fangzhou"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_zhao_tingmei_v338_6",
+          "title": "宗室案为什么不能用结局倒推",
+          "text": "廷美984年在房州去世。宋追封为涪王，谥悼。真宗初又追复其部分官爵，后来改葬于汝州梁县的新丰乡。其孙辈中先由德钧之子承简袭封徐国公，后来又有承亮奉廷美祀。《宋史》附记宗室奉祀、封公制度的调整。史书还记录后代奉祀、封爵等事。贬谪、追封和后世对传位的解释各有成文年代，不能因后来的评价就判断当年的密议。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_zhao_tingmei",
+            "s_taizong"
+          ],
+          "events": [
+            "v338_ting_fangzhou"
+          ],
+          "sources": [
+            "v338_song244",
+            "v338_long22",
+            "v338_long23"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v338_li_fang",
+      "title": "李昉：从后周诰命官到北宋馆阁与中书",
+      "dek": "深州饶阳人，历仕后汉、后周和宋。参与编纂类书，曾就河北转饷进言，后来两次入相。",
+      "sources": [
+        "v338_song265",
+        "v338_long21",
+        "v338_long23",
+        "v337_long18"
+      ],
+      "sections": [
+        {
+          "id": "v338_li_fang_v338_1",
+          "title": "后周世宗在哪里见到他的文章",
+          "text": "李昉早年入仕，后汉末登进士第。后周时在枢密、集贤等处任职。列传说世宗读过军中章奏，又见相国寺文英院诗集，才把公文与诗文作者联系起来。李昉是经科举入官的文士，逐步获得起草诏命的岗位。955年李谷征淮南时，他曾任记室，回军后迁知制诰、直集贤殿。周世宗再征到高邮，又命李昉为翰林学士。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_anthologies"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        },
+        {
+          "id": "v338_li_fang_v338_2",
+          "title": "宋初怎样把旧书编成类书",
+          "text": "太宗初年命李昉与扈蒙、徐铉等分门摘录群书，又别编故事小说。被征引的材料来自此前的类书和其他典籍，集体编纂还须按题目选择条目、排列书目和查核多本，不能把后来《太平御览》的每段文字都视作李昉独撰。太宗朝他也同扈蒙、李穆等奉命修《太祖实录》。类书按主题辑录旧材料，实录则整理一朝日常政事，其体例和用途不同。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_anthologies",
+            "v337_chongwen"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        },
+        {
+          "id": "v338_li_fang_v338_3",
+          "title": "大名府的上奏为何提河北转饷",
+          "text": "980年冬太宗到大名府，朝廷曾议立即再攻幽州。李昉和扈蒙提出河北连年转饷，刚受战事影响，冬季难以再调，建议积军储、修攻具并等民力恢复。李焘还收录野史中更直切的进谏说法，编年正文则采用公家记录。起草奏议的李昉此前曾从征太原，回朝后任工部尚书兼翰林承旨，其观察来自在军与入朝两段经历。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong"
+          ],
+          "events": [
+            "v338_inspect",
+            "v338_guard"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        },
+        {
+          "id": "v338_li_fang_v338_4",
+          "title": "从车服礼制到秦王案",
+          "text": "982年李昉奉命同其他学士详定士庶的车服和丧葬制度。随后他与扈蒙、崔仁冀等参与审理卢多逊与秦王府的往来。馆阁官所做的不只有选书和撰文，也会应诏商订制度、列名杂治，两事分别见于正式任命。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong",
+            "v338_zhao_tingmei"
+          ],
+          "events": [
+            "v338_noblind",
+            "v338_lu_exile"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        },
+        {
+          "id": "v338_li_fang_v338_5",
+          "title": "两次入相仍参与对辽讨论",
+          "text": "李昉在太宗朝两次入相。端拱初有人击登闻鼓，指责他边警时未作准备。朝廷调整其官职，后来再询御边办法，他提出修好息民。第一次大名府奏议与较晚的备边议论相隔多年，前者立足当时的运力，后者发生于新的边防形势。淳化二年复相后，他与张齐贤、贾黄中等同居宰辅，晚年致仕，996年卒，谥文正。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong"
+          ],
+          "events": [
+            "v338_guard",
+            "v43s_yongxi"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        },
+        {
+          "id": "v338_li_fang_v338_6",
+          "title": "家门也留下馆阁工作的痕迹",
+          "text": "列传载李昉出继族中长辈李超，后来为所生父母请赠。其子李宗讷曾为父缮写诗章，也参与方书纂修。另一子李宗谔从乡举入进士，后同修起居注。几人的经历可分别追踪，家学相关也并不意味着官职与作品可混归一人。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_fang",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_anthologies",
+            "v338_noblind"
+          ],
+          "sources": [
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v337_long18"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v338_li_jilong",
+      "title": "李继隆：军粮、行营与阵图之间",
+      "dek": "字霸图，李处耘之子。早年监军与督运，后参加太原、燕蓟及河北边战，真宗朝任前线统帅。",
+      "sources": [
+        "v338_song257",
+        "v337_long20",
+        "v338_long21",
+        "v338_long23"
+      ],
+      "sections": [
+        {
+          "id": "v338_li_jilong_v338_1",
+          "title": "从父荫到后蜀州军",
+          "text": "李继隆早年以父荫补供奉官，父亲李处耘被贬时也一度除籍，后来复官。平蜀后他曾为果州、阆州监军，赴任经历在本传中另有记载。监军与地方节度长官不是同一职掌，也还不是他晚年统领行营的职位。其传说他起初拒绝让父亲旧部随行，代还时又曾连人带马跌进栈道下的山涧，以绳索获救。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_official_city"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_li_jilong_v338_2",
+          "title": "征江南时运粮也要护路",
+          "text": "宋军南下时他领雄武卒戍邵州，又参与进攻袁州和寨堡，后来跟随李符督荆湖漕运供军。南唐舟师阻截粮道时，李继隆部负责护送。驻兵、攻寨与军粮交付各有记录，由此能看出南方战场如何依靠跨地区运输。守进路时他曾中箭，南唐既降后又受命招抚聚众的南唐将领卢绛，军需护路与劝降地方武装分属不同任务。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_taizu"
+          ],
+          "events": [
+            "v336_boats"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_li_jilong_v338_3",
+          "title": "太原城西的任务和燕蓟先锋",
+          "text": "979年宋围太原，李继隆为四面提举都监，和李汉瓊等督梯冲、地道，主要在城西。北汉既降，宋另进攻辽南京，他又同郭守文领先锋。后来的高梁河失利属于这场北进，围城之前各先锋军胜负还需按地点来看。围辽南京时他与郭守文领先锋，这段官历后来仍可与本纪中的围城四面军令核对。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_taizong",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v337_pan_plan",
+            "v55_m01"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_li_jilong_v338_4",
+          "title": "满城一带，预先布下的阵图怎么办",
+          "text": "回防河北后，李继隆任镇州都监。本传记宋太宗先授阵图，现场诸军认为原定间距难以迎战，李继隆愿为改阵担责。《长编》还写到赵延进、崔翰等人的意见，并记徐河、满城和遂城几个地名。同战区的地名不能只据一条传记全数合并。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_taizong"
+          ],
+          "events": [
+            "v337_mancheng"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_li_jilong_v338_5",
+          "title": "雍熙北伐后收拢散兵",
+          "text": "986年李继隆随曹彬东路攻辽，战后任定州。列传称分屯诏下行时他曾抄录诏书，因此可给陆续到州城的败兵发凭券，分别归原部。君子馆之战未能接应刘廷让时，他也受朝廷问状。两类记载可与定州的前线职责相参。他后来在君子馆战事中的退保地点是乐寿，刘廷让失去接应后率少数人逃回，本传最终只记李继隆被召问而获释。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_taizong",
+            "s_caobin"
+          ],
+          "events": [
+            "v43s_yongxi"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
+          ]
+        },
+        {
+          "id": "v338_li_jilong_v338_6",
+          "title": "澶州一线的统兵官",
+          "text": "真宗朝宋辽交兵时，他与石保吉在澶州前线分任部署。两人在官衔之外仍各有明确的行营职守。澶渊议和有使者、边臣、行营和君主多方参与，李继隆的本传主要提供驻军与作战的角度。宋帝到澶州后，李继隆与石保吉分为驾前东西面都排阵使，其兵屯于北门一带。使者持书入辽军，与这两支出战部伍分属不同职责。",
+          "kind": "史实与解读",
+          "people": [
+            "v338_li_jilong",
+            "s_liao_yeluxiuge"
+          ],
+          "events": [
+            "v43s_chanyuan"
+          ],
+          "sources": [
+            "v338_song257",
+            "v337_long20",
+            "v338_long21",
+            "v338_long23"
           ]
         }
       ]
@@ -551221,6 +553140,124 @@
         "v337_song482",
         "v337_song272"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v338_zhao_tingmei",
+      "role": "由太宗任京尹、后来被改任并贬谪的秦王",
+      "inverse": "任命赵廷美为京尹并下诏贬谪的兄长",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "由太宗任京尹、后来被改任并贬谪的秦王",
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v338_zhao_tingmei",
+      "role": "赵弘殷之子，宋太祖的弟弟",
+      "inverse": "宋太祖、廷美的兄长",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "赵弘殷之子，宋太祖的弟弟",
+      "sources": [
+        "v338_song244"
+      ]
+    },
+    {
+      "from": "s_zhaopu",
+      "to": "v338_zhao_tingmei",
+      "role": "赵普复相后参与其案的秦王",
+      "inverse": "复相后参与推究秦王一案的宰相",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "赵普复相后参与其案的秦王",
+      "sources": [
+        "v338_long22",
+        "v338_long23",
+        "v338_song244",
+        "v338_song265"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v338_li_fang",
+      "role": "编类书、议北边转饷并入相的翰林学士",
+      "inverse": "命其修书、议事并两度任其为相的宋帝",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "编类书、议北边转饷并入相的翰林学士",
+      "sources": [
+        "v338_long21",
+        "v338_long23",
+        "v338_song265",
+        "v338_court",
+        "v338_rubbing"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v338_li_jilong",
+      "role": "督太原城西用兵、后守河北的行营军官",
+      "inverse": "命其从征太原与燕蓟的宋帝",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "督太原城西用兵、后守河北的行营军官",
+      "sources": [
+        "v338_song257",
+        "v337_long20"
+      ]
+    },
+    {
+      "from": "s_liao_jingzong",
+      "to": "s_liao_xiaochuo",
+      "role": "受遗命主持军国大事的皇后",
+      "inverse": "生前立为皇后、临终下遗诏的辽景宗",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "受遗命主持军国大事的皇后",
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
+    },
+    {
+      "from": "s_liao_jingzong",
+      "to": "s_liao_shengzong",
+      "role": "受遗诏继位的长子",
+      "inverse": "在焦山行在去世的父亲",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "受遗诏继位的长子",
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
+    },
+    {
+      "from": "s_liao_shengzong",
+      "to": "s_liao_yeluxiuge",
+      "role": "即位后任南面行军都统、翌年留守南京的辽将",
+      "inverse": "即位后命其掌南面军务的辽帝",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "即位后任南面行军都统、翌年留守南京的辽将",
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
+    },
+    {
+      "from": "s_liao_shengzong",
+      "to": "s_liao_xiaochuo",
+      "role": "奉遗诏摄政、十月被尊为太后的生母",
+      "inverse": "柩前即位、由自己主持军国事务的皇帝",
+      "period": "宋初与辽景宗、圣宗之际",
+      "note": "奉遗诏摄政、十月被尊为太后的生母",
+      "sources": [
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
+      ]
     }
   ],
   "dynasties": [
@@ -554838,6 +556875,71 @@
             "v337_obj_jinyang",
             "v337_obj_leifeng"
           ]
+        },
+        {
+          "id": "slxj-northern-border-after-taiyuan-980-982",
+          "title": "从雁门到瓦桥关，北边如何把守",
+          "text": "太原归宋后，辽宋在不同方向继续交兵。980年春宋方记潘美、杨业合击于雁门，杨业由西陉、小陉绕出关北。同年辽景宗在秋冬从南京南下，围瓦桥关，并让耶律休哥与宋军战。宋太宗经过澶州、德清军驻大名府，河北关南和雄州也陆续发来军报。读这一年的边事，要在地图上分别找河东、河北和辽南京三个位置。\n\n宋廷议再攻幽州时，李昉、扈蒙先讲河北连年转运、冬季征发困难，太宗接受回京整备的主张。曹翰等却继续受命修城、开南河，郝守浚等随后在清苑疏通徐河与鸡距河。养马也有京城天驷监与外州牧养的分工。同一条防线既有会战，又长期调用人役和运输。\n\n982年宋设令限制边吏越境，有被掠人畜须送还的条文。同年秋，辽景宗在焦山去世，次日圣宗即位，萧绰奉诏摄政。十月有新的南线部署，次年有乾陵葬礼。宋的守边诏与辽的继承军令各从本国发出，边地人户能否继续耕作、货粮能否通行，从诏令和地方记载才可进一步了解。",
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v337_liao9",
+            "v337_liao83",
+            "v337_song272",
+            "v338_liao10",
+            "v337_liao9",
+            "v338_sites"
+          ],
+          "readings": [
+            "v338_obj_north",
+            "v338_obj_supply",
+            "v338_obj_liao",
+            "v338_obj_xinli"
+          ]
+        },
+        {
+          "id": "slxj-southern-campaign-and-circulation-980-982",
+          "title": "宋军南下交州，战后如何恢复往来",
+          "text": "丁部领与其子丁琏死后，丁璿年幼，黎桓先领军府，后取君位。宋于980年命邕州路、廉州路两道出师，侯仁宝领相关水陆转运。使者所带国书、将领奉到的军令和粮舟走的道路原本分属不同机构。两路出兵以后，仍有以旧君名义递交的表文，战争与使节并未等到对方完全停下才交替进行。\n\n981年《长编》先载行营在白藤江口的捷报，再记侯仁宝战死，军中将领屯兵等援，彼此失去协同。《大越史记全书》则从黎桓一方写迎战，并记侯仁宝败死。两书将领姓名、死亡经过、后来的问责并不尽同。岭南转运使许仲宣上报并安排返军分屯、医药和赏给，战争由进袭转入撤回。\n\n下一年，双方又经表文和使者往返。越方史书另记黎桓出兵占城，宋书还写到有占城俘众送往宋界而被命送还。战后关系要按使节、州署和海路上的具体交往追踪。交州这一方向也说明，北宋在东南接收旧割据州县后，南方沿海道路和君主之间的关系仍有新的变化。",
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v338_viet"
+          ],
+          "readings": [
+            "v338_obj_south",
+            "v338_obj_households"
+          ]
+        },
+        {
+          "id": "slxj-households-court-and-script-980-982",
+          "title": "从县里办事到开封译经，宋初制度如何落地",
+          "text": "宋廷在980年令转运使详定人户差役等第，随后又要求从州郡属官中荐可任知县者。县官既要管户籍、征运，也要定期审录囚犯。982年开封府遇蝗旱，要招还流民、处理无人归种的桑田。太宗令部分路改由传置卒负载岁运钱帛，益州也有朝臣调查铜钱征收。把这些命令沿官署追下去，才能看到州县、人户与朝廷之间各负责哪一步。\n\n中枢本身也在变化。赵普981年复相，982年秦王廷美先退出开封府，随后涉案朝臣受审，廷美终迁房州。夏州的李继捧同年到京献州县，西北事务仍有后续争端。秦王案的任官、离京、贬降有明确年月，关于早年皇位顾命的说法仍需逐源阅读。\n\n开封太平兴国寺在982年筹成译经院，从外来僧人主译到汉文笔受、文臣润色及禁中梵夹的选看，各有分工。王著也在此年成为翰林侍书，后来参与法帖编次。馆阁里的经卷、书法和州县的税簿，都能沿着实际经手的人和对应官署进入更细的历史。",
+          "sources": [
+            "v338_long21",
+            "v338_long22",
+            "v338_long23",
+            "v338_long22",
+            "v338_long23",
+            "v338_song244",
+            "v338_song265",
+            "v338_long21",
+            "v338_long23",
+            "v338_song265",
+            "v338_court",
+            "v338_rubbing"
+          ],
+          "readings": [
+            "v338_obj_households",
+            "v338_obj_currency",
+            "v338_obj_ting",
+            "v338_obj_xiali",
+            "v338_obj_schools",
+            "v338_obj_translate",
+            "v338_obj_rubbing"
+          ]
         }
       ],
       "sources": [
@@ -554944,7 +557046,18 @@
         "v337_long19",
         "v337_song480",
         "v337_song483",
-        "v337_guangji"
+        "v337_guangji",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272",
+        "v338_liao10",
+        "v338_sites",
+        "v338_viet",
+        "v338_song244",
+        "v338_song265",
+        "v338_court",
+        "v338_rubbing"
       ]
     },
     {
@@ -566110,7 +568223,8 @@
         "v335_wang_ming",
         "v336_fan_ruoshui",
         "v336_xu_xuan",
-        "fd_wy_hongchu"
+        "fd_wy_hongchu",
+        "v338_zhao_tingmei"
       ],
       "events": [
         "v43s_chenqiao",
@@ -566318,7 +568432,10 @@
         "fd_wy_hongchu",
         "v337_chen_hongjin",
         "v337_yang_ye",
-        "v337_guo_jin"
+        "v337_guo_jin",
+        "v338_zhao_tingmei",
+        "v338_li_fang",
+        "v338_li_jilong"
       ],
       "events": [
         "v43s_yongxi",
@@ -566369,7 +568486,40 @@
         "v337_withdraw",
         "v337_war_awards",
         "v337_daizhou",
-        "v337_mancheng"
+        "v337_mancheng",
+        "v338_pasture",
+        "v338_hedong_return",
+        "v338_weir",
+        "v338_nine",
+        "v338_yanmen",
+        "v338_exam",
+        "v338_jin_flood",
+        "v338_bailu",
+        "v338_south_order",
+        "v338_inspect",
+        "v338_guard",
+        "v338_yang_promotion",
+        "v338_canal",
+        "v338_magistrates",
+        "v338_wine",
+        "v338_south_retreat",
+        "v338_prison",
+        "v338_weaving",
+        "v338_gaochang",
+        "v338_restore_zp",
+        "v338_noblind",
+        "v338_return_land",
+        "v338_freight",
+        "v338_ting_office",
+        "v338_lu_exile",
+        "v338_ting_fangzhou",
+        "v338_xiazhou",
+        "v338_translator",
+        "v338_calligrapher",
+        "v338_flood_yun",
+        "v338_sichuan",
+        "v338_boundary",
+        "v338_arrears"
       ],
       "sources": [
         "v43s_ss004",
@@ -566405,7 +568555,15 @@
         "v337_calendar",
         "v337_song272",
         "v337_dig",
-        "v337_temple"
+        "v337_temple",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v338_viet",
+        "v338_song265",
+        "v338_court",
+        "v338_rubbing",
+        "v338_song244"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -574490,7 +576648,8 @@
         "s_liao_shengzong",
         "s_liao_taizu",
         "fd_nh_jiyuan",
-        "s_liao_yeluxiuge"
+        "s_liao_yeluxiuge",
+        "s_liao_xiaochuo"
       ],
       "events": [
         "v55_m01",
@@ -574508,7 +576667,8 @@
         "v337_zhuo",
         "v337_siege_yan",
         "v337_withdraw",
-        "v337_mancheng"
+        "v337_mancheng",
+        "v338_waqiao"
       ],
       "sources": [
         "v55_liaoshi",
@@ -574531,7 +576691,13 @@
         "v337_song4",
         "v337_liao83",
         "v337_liao84",
-        "v337_calendar"
+        "v337_calendar",
+        "v338_long21",
+        "v338_long22",
+        "v338_long23",
+        "v337_song272",
+        "v338_liao10",
+        "v338_sites"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
@@ -574550,7 +576716,8 @@
         "s_taizong",
         "s_liao_handerang",
         "s_liao_xiaotalin",
-        "s_liao_zhangjian"
+        "s_liao_zhangjian",
+        "s_liao_yeluxiuge"
       ],
       "events": [
         "v55_p03",
@@ -574560,11 +576727,19 @@
         "v55_s02",
         "v56_军事_01",
         "v56_军事_02",
-        "v56_文化_06"
+        "v56_文化_06",
+        "v55_reign_s_liao_jingzong_b",
+        "v55_reign_s_liao_shengzong_a",
+        "v338_qianzhou",
+        "v338_liao_relief",
+        "v338_qianling"
       ],
       "sources": [
         "v55_liaoshi",
-        "v55_songshi"
+        "v55_songshi",
+        "v338_liao10",
+        "v337_liao9",
+        "v338_sites"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

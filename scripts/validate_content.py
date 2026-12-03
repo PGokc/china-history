@@ -875,7 +875,11 @@ if d['version'] >= 37:
  assert len(parallel)==29
  ev=[e for e in d['events'] if e['id'].startswith('v55_')]
  thematic=[e for e in ev if re.fullmatch(r'v55_[pmces]\d{2}',e['id'])]
- assert len(thematic)==50 and Counter(e['category'] for e in thematic)=={'政治':10,'军事':10,'文化':10,'经济':10,'社会':10}
+ expected={'政治':10,'军事':10,'文化':10,'经济':10,'社会':10}
+ if d['version']>=312:
+  expected.update({'政治':11,'社会':9})
+  assert events['v55_s02']['category']=='政治'
+ assert len(thematic)==50 and Counter(e['category'] for e in thematic)==expected
  assert all(e['sources'] and e.get('peopleRoles') and e.get('impact') for e in ev)
  obj=[o for o in d['objects'] if o['id'].startswith('v55_obj_')]
  assert len(obj)==12 and all(len(re.findall(r'[\u4e00-\u9fff]',o['body']))>=55 for o in obj)
@@ -911,7 +915,7 @@ if d['version'] >= 38:
   article=articles[pid]
   chars=sum(len(re.findall(r'[\u4e00-\u9fff]',x['text'])) for x in article['sections'])
   assert chars>=700,(pid,'V38 curated reading depth',chars)
-  baseline_sections = [x for x in article['sections'] if x['id'] != 's_liao_yelubei_v322_extension']
+  baseline_sections = [x for x in article['sections'] if x['id'] not in {'s_liao_yelubei_v322_extension', f'{pid}_v338_extension'}]
   assert len(baseline_sections)==5 and all(x['sources'] and x.get('events') and x.get('people') for x in article['sections'])
  for ruler,figures in {
   's_liao_daozong':{'s_liao_xiaoguanyin','s_liao_yeluyixin'},
@@ -1959,6 +1963,8 @@ if d['version']>=99:
   expected.extend(['slxj-southern-tang-through-the-yangtze-974-975','slxj-jiangnan-after-jinling-976'])
  if d['version']>=311:
   expected.extend(['slxj-song-turns-to-liao-979','slxj-annexation-households-and-catalogues-977-979'])
+ if d['version']>=312:
+  expected.extend(['slxj-northern-border-after-taiyuan-980-982','slxj-southern-campaign-and-circulation-980-982','slxj-households-court-and-script-980-982'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -1998,7 +2004,7 @@ if d['version']>=100:
   sections=article['sections']
   sections=[section for section in sections if not section['id'].startswith(f'{pid}_v318_')]
   sections = [section for section in sections
-              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension', f'{pid}_v337_extension')]
+              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension', f'{pid}_v337_extension', f'{pid}_v338_extension')]
   assert len(sections)==5 and all(section['id']==f'{pid}-v126-{index}' for index,section in enumerate(sections,1)),(pid,'wrong section structure')
   assert all(section['title'] not in seen_titles for section in sections),(pid,'cross-person repeated title')
   seen_titles.update(section['title'] for section in sections)
@@ -8896,6 +8902,38 @@ if d['version'] >= 311:
  assert objects['v337_obj_leifeng']['symbol']=='doc.text'
  for pid in ('v337_chen_hongjin','v337_yang_ye','v337_guo_jin'):
   sections=articles[pid]['sections']
+  sections=[row for row in sections if row['id']!=f'{pid}_v338_extension']
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
  print('V311 PASS: 38 new events, four dynasty chapters, three biographies, and nine readings; surrender dates and disputed locations verified')
+
+if d['version'] >= 312:
+ added={eid: row for eid,row in events.items() if eid.startswith('v338_')}
+ assert len(added)==37 and {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in added.values())
+ for eid,date in {
+  'v338_yanmen':'太平兴国五年三月（980）',
+  'v338_south_retreat':'太平兴国六年三月（981）',
+  'v338_xiazhou':'太平兴国七年五月（982）',
+  'v55_reign_s_liao_jingzong_b':'乾亨四年九月壬子（982）',
+  'v55_reign_s_liao_shengzong_a':'乾亨四年九月癸丑（982）',
+  'v55_s02':'乾亨四年十月（982）',
+  'v338_qianling':'统和元年二月（983）',
+ }.items():
+  assert events[eid]['year']==date,eid
+ assert set(events['v55_s02']['people'])=={'s_liao_shengzong','s_liao_xiaochuo','s_liao_yeluxiuge'}
+ assert 'v55_s02' not in contexts['s_liao_jingzong']['events']
+ for oid,terms in {
+  'v338_obj_north':('西陉','瓦桥关','所记兵数亦有差异'),
+  'v338_obj_south':('《大越史记全书》','侯仁宝被擒斩','先到京城的捷报'),
+  'v338_obj_ting':('金匮','改西京留守','安置房州'),
+  'v338_obj_rubbing':('淳熙十二年（1185）','00703','纸本'),
+  'v338_obj_xinli':('廊院','排水通道','新立辽墓'),
+ }.items():
+  assert all(term in objects[oid]['body'] for term in terms),oid
+ assert objects['v338_obj_xinli']['symbol']=='building.columns' and objects['v338_obj_rubbing']['symbol']=='doc.text'
+ for pid in ('v338_zhao_tingmei','v338_li_fang','v338_li_jilong'):
+  sections=articles[pid]['sections']
+  assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
+ print('V312 PASS: 37 events, three dynasty chapters, three biographies and twelve readings; both fronts, accession dates and material evidence checked')

@@ -6736,6 +6736,86 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV338YanmenAndWaqiaoAreSeparateFronts() {
+        let app = openSearchEvent("潘美报雁门迎击", id: "v338_yanmen")
+        openEventGuide("v338_obj_north", title: "太原以后，宋辽为何在两条边线交战", in: app)
+        assertReadingText("杨业从西陉迂回", also: "所记兵数亦有差异", in: app)
+        assertReadingText("围瓦桥关", also: "三月雁门一战在河东北部", in: app)
+        shot("v338-two-fronts", app)
+    }
+
+    @MainActor func testV338JiaozhouReadingComparesReportsAcrossTheBorder() {
+        let app = openSearchEvent("侯仁宝战死", id: "v338_south_retreat")
+        openEventGuide("v338_obj_south", title: "宋军南下交州，为何从报捷转为撤军", in: app)
+        assertReadingText("《大越史记全书》", also: "侯仁宝被擒斩", in: app)
+        shot("v338-jiaozhou", app)
+    }
+
+    @MainActor func testV338LiaoSuccessionShowsAccessionAndRegencySequence() {
+        let app = openSearchEvent("耶律隆绪在景宗柩前即位", id: "v55_reign_s_liao_shengzong_a")
+        XCTAssertTrue(app.staticTexts["乾亨四年九月癸丑（982）"].waitForExistence(timeout: 5))
+        openEventGuide("v338_obj_liao", title: "十二岁的辽圣宗何时即位，萧绰何时临政", in: app)
+        assertReadingText("九月壬子为景宗崩日", also: "次日癸丑", in: app)
+        assertReadingText("十月朔圣宗始临朝", also: "辛酉尊萧绰为皇太后", in: app)
+        shot("v338-liao-succession", app)
+    }
+
+    @MainActor func testV338SichuanCopperOrderRetainsItsGeographicLimit() {
+        let app = openSearchEvent("宋罢两川、峡路输租和榷利征铜", id: "v338_sichuan")
+        openEventGuide("v338_obj_currency", title: "铜钱从税单里消失以后，川峡人用什么纳租", in: app)
+        assertReadingText("两川及峡路租与榷利不再征铜", also: "撤当地的官酿售酒办法", in: app)
+        shot("v338-sichuan-currency", app)
+    }
+
+    @MainActor func testV338QinPrinceBiographyShowsTheAccusationAndTransferAsDistinct() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("赵廷美")
+        let result = app.buttons["search_person_v338_zhao_tingmei"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示赵廷美") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["罢开封府、就任西京与审案"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("982年三月", also: "另查卢多逊", in: app)
+        shot("v338-qin-prince", app)
+    }
+
+    @MainActor func testV338CourtRubbingDistinguishesTheTwoEditions() {
+        let app = openSearchEvent("宋任王著为翰林侍书", id: "v338_calligrapher")
+        openEventGuide("v338_obj_rubbing", title: "修内司本《淳化阁帖》", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        assertReadingText("淳熙十二年（1185）", also: "00703", in: app)
+        shot("v338-rubbing", app)
+    }
+
+    @MainActor func testV338DynastyReadingOpensXinliAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-northern-border-after-taiyuan-980-982"]
+        reach(chapter, in: app, attempts: 39)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v338_obj_xinli"]
+        revealAboveTabBar(reading, in: app)
+        shot("v338-xinli-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["新立辽代建筑遗址"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        assertReadingText("四周廊院围合", also: "排水通道", in: app)
+        shot("v338-xinli", app)
+    }
+
     @MainActor func testV337CoastalSubmissionsKeepTheirSeparateDates() {
         let app = openSearchEvent("陈洪进奉表献泉漳两州", id: "v337_chen_submit")
         openEventGuide("v337_obj_ports", title: "陈洪进和钱弘俶为何先后来到开封", in: app)
