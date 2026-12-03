@@ -6736,6 +6736,86 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV331CopperEdictKeepsTheTwoOrdersSeparate() {
+        let app = openSearchEvent("后周立监铸钱", id: "v331_copper_edict")
+        XCTAssertTrue(app.staticTexts["显德二年九月1日（955）"].exists)
+        openEventGuide("v331_obj_copper", title: "后周为何分两次调整寺院与铜器", in: app)
+        assertReadingText("未经朝廷赐额的寺院停废", also: "955年五月", in: app)
+        assertReadingText("官府法物、军器及某些寺观钟磬等可留", also: "铜镜", in: app)
+        shot("v331-copper", app)
+    }
+
+    @MainActor func testV331QinFengReadingSeparatesTheTwoSurrenders() {
+        let app = openSearchEvent("秦州赵玭献城", id: "v331_qin_defects")
+        XCTAssertTrue(app.staticTexts["显德二年闰九月18日（955）"].exists)
+        openEventGuide("v331_obj_qin", title: "秦、凤、成、阶怎样先后转入后周", in: app)
+        assertReadingText("凤州仍有守军", also: "成、阶随即改隶", in: app)
+        shot("v331-qin", app)
+    }
+
+    @MainActor func testV331HuaiRiverReadingDistinguishesTheTwoBridges() {
+        let app = openSearchEvent("下蔡浮桥完工", id: "v331_xiacai_bridge")
+        XCTAssertTrue(app.staticTexts["显德三年二月3日（956）"].exists)
+        openEventGuide("v331_obj_shou", title: "后周为何先渡正阳，再把浮桥移到下蔡", in: app)
+        assertReadingText("先退守正阳", also: "担心桥一失", in: app)
+        shot("v331-bridges", app)
+    }
+
+    @MainActor func testV331KaifengSeparatesPlanningFromConstruction() {
+        let app = openSearchEvent("柴荣下诏给大梁外城定界", id: "v331_city_plan")
+        XCTAssertTrue(app.staticTexts["显德二年四月17日（955）"].exists)
+        openEventGuide("v331_obj_capital", title: "柴荣怎样给大梁新城留出道路", in: app)
+        assertReadingText("标出外城线", also: "趁农闲动工", in: app)
+        shot("v331-kaifeng", app)
+    }
+
+    @MainActor func testV331SunShengBiographyDistinguishesEmbassyAndSurrender() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("孙晟")
+        let result = app.buttons["search_person_v331_sun_sheng"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示孙晟") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["为什么在寿州城下拒绝替后周招降"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("刘仁赡在城上戎服行礼", also: "孙晟却劝他守城", in: app)
+        shot("v331-sun", app)
+    }
+
+    @MainActor func testV331EnvoysReadingExplainsTheSixPrefecturesOffer() {
+        let app = openSearchEvent("南唐提出割江北六州", id: "v331_six_prefectures")
+        openEventGuide("v331_obj_envoys", title: "南唐求和时，名号、州县和岁输怎样一起谈", in: app)
+        assertReadingText("南唐提出割江北六州并持续纳贡", also: "柴荣要江北诸郡", in: app)
+        shot("v331-envoys", app)
+    }
+
+    @MainActor func testV331ReformOverviewReachesCataloguedCoinAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-shizong-copper-capital-955-956"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v331_obj_coin"]
+        revealAboveTabBar(reading, in: app)
+        shot("v331-coin-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["周元通宝"].waitForExistence(timeout: 8))
+        assertReadingText("国博将藏品定为后周周元通宝", also: "955年", in: app)
+        shot("v331-coin", app)
+    }
+
     @MainActor func testV330GaopingSeparatesTheBattleFromRetreat() {
         let app = openSearchEvent("柴荣在巴公原击败北汉军", id: "v54_m05")
         XCTAssertTrue(app.staticTexts["显德元年三月19日（954）"].exists)

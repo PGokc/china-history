@@ -1,5 +1,5 @@
 {
-  "version": 304,
+  "version": 305,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12548,7 +12548,12 @@
         "v330_c291",
         "v330_c292",
         "v330_old114",
-        "v330_liao6"
+        "v330_liao6",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12736,7 +12741,11 @@
         "v330_c292",
         "v330_song483",
         "v330_old112",
-        "v330_old113"
+        "v330_old113",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13232,7 +13241,11 @@
       "parent": "fd_ls_zhixiang",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v331_hui27"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13670,7 +13683,15 @@
       "note": "人物经历按正史与作品材料交叉核对，后世传说不作确定事实。",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116",
+        "v331_outer",
+        "v331_old128"
       ],
       "dynasty": "five_dynasties"
     },
@@ -37181,7 +37202,9 @@
         "v330_c291",
         "v330_c292",
         "v329_xin66",
-        "v330_song483"
+        "v330_song483",
+        "v331_c293",
+        "v331_old116"
       ]
     },
     {
@@ -37201,7 +37224,9 @@
         "v330_c291",
         "v330_c292",
         "v329_xin66",
-        "v330_song483"
+        "v330_song483",
+        "v331_c293",
+        "v331_old116"
       ]
     },
     {
@@ -37223,6 +37248,70 @@
         "v330_old113",
         "v330_old130",
         "v329_c289"
+      ]
+    },
+    {
+      "id": "v331_li_gu",
+      "name": "李谷",
+      "call": "理财与转运出身的后周宰相、淮南前军主帅",
+      "summary": "在郭威、柴荣时处理营田、河防和军粮，955年领前军渡淮。寿州初围时顾虑浮桥被截而退，随后判寿州行府。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v330_c291"
+      ]
+    },
+    {
+      "id": "v331_liu_renshan",
+      "name": "刘仁赡",
+      "call": "南唐清淮节度使，主持寿春守御",
+      "summary": "曾任南唐鄂州帅、率舟师取岳州，后镇寿州。后周渡淮后分兵守城，在招降、围攻和补给受限之下延续防守。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v329_c290"
+      ]
+    },
+    {
+      "id": "v331_sun_sheng",
+      "name": "孙晟",
+      "call": "南唐宰相，淮南战争中的议和使者",
+      "summary": "先后事李昪、李璟。956年奉使后周，至寿春城下拒劝守将归降，同年在大梁被杀。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
       ]
     }
   ],
@@ -54674,6 +54763,72 @@
       "title": "《新五代史》卷七十·东汉世家",
       "url": "https://zh.wikisource.org/wiki/新五代史/卷70",
       "note": "记北汉刘旻、刘钧继立及高平之战，部分日期与编年书不同。"
+    },
+    {
+      "id": "v331_c293",
+      "title": "《资治通鉴》卷二九三·后周纪四",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷293",
+      "note": "记周唐使节、淮南攻守、白甲军、武平军改任和钦天历。"
+    },
+    {
+      "id": "v331_old115",
+      "title": "《旧五代史》卷一一五·周世宗纪二",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷115",
+      "note": "记显德二年寺院诏、展城、铜禁和西征。"
+    },
+    {
+      "id": "v331_old116",
+      "title": "《旧五代史》卷一一六·周世宗纪三",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷116",
+      "note": "记周师渡淮、退保与攻城，亦载钦天历、贡使及诏令。"
+    },
+    {
+      "id": "v331_old128",
+      "title": "《旧五代史》卷一二八·周书列传八",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷128",
+      "note": "有王朴传，可对读开边策、枢密府与律历之议。"
+    },
+    {
+      "id": "v331_old129",
+      "title": "《旧五代史》卷一二九·周书列传九",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷129",
+      "note": "有刘仁赡传，记江淮任官以及后周兵临寿州。"
+    },
+    {
+      "id": "v331_hui12",
+      "title": "《五代会要》卷十二·僧尼",
+      "url": "https://zh.wikisource.org/wiki/五代會要/卷十二",
+      "note": "载寺院及僧尼条制，可对读敕额、例外、祠部帐籍与安置。"
+    },
+    {
+      "id": "v331_hui27",
+      "title": "《五代会要》卷二十七·泉货",
+      "url": "https://zh.wikisource.org/wiki/五代會要/卷二十七",
+      "note": "载显德二年采铜、立监铸钱、输纳及允许保留的器物。"
+    },
+    {
+      "id": "v331_coin",
+      "title": "中国国家博物馆·周元通宝",
+      "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253957.shtml",
+      "note": "馆藏页面介绍始铸年份、青铜质、隶书对读及与开元通宝的形制关系。"
+    },
+    {
+      "id": "v331_outer",
+      "title": "《故宫学刊》·开封城址的考古调查",
+      "url": "https://www.dpm.org.cn/Uploads/File/2019/11/25/u5ddbb7e042505.pdf",
+      "note": "收录对东京外城、内城和皇城的钻探、试掘资料，并追述外城的营造。"
+    },
+    {
+      "id": "v331_song262",
+      "title": "《宋史》卷二六二·李谷传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷262",
+      "note": "记李谷从后汉转运，参与后周财赋、淮南初战与议兵。"
+    },
+    {
+      "id": "v331_nt11",
+      "title": "陆游《南唐书》卷十一·孙晟传",
+      "url": "https://zh.wikisource.org/wiki/南唐書_(陸游,_四庫全書本)/卷11",
+      "note": "记孙晟出仕、在周唐之间奉使及遇害，与编年记事互见。"
     }
   ],
   "relations": [
@@ -77457,23 +77612,32 @@
     },
     {
       "id": "v54_s07",
-      "year": "955",
+      "year": "显德二年五月7日（955）",
       "sortYear": 955,
-      "title": "后周毁佛与还俗",
-      "body": "柴荣下令整顿寺院，废除未经许可的寺院并令部分僧尼还俗，同时收取铜佛像以补铸钱原料。政策涉及宗教管理、财政和铜资源，也改变寺院田产、救济及地方社会关系。",
-      "impact": "“毁佛”概括了强制性，却不能说明各地执行程度。还俗者的生计、寺产去向和社区功能变化，比寺院数量增减更能显示社会影响。这种改变还会影响依附寺院生活的人群。",
+      "title": "后周按敕额整顿寺院和僧尼帐籍",
+      "body": "诏令有敕额的寺院大体保留，无敕额者多停废；县城、军镇与偏远地区设例。部分僧尼、像设迁到保留寺院，僧籍外则勒归俗。各州每年须报送僧尼帐，死亡与归俗需要更新，受戒也须在获准的地点办理。",
+      "impact": "五月诏处理寺院和人员，九月铜禁才另处置部分铜器、铜像。年度帐籍只能显示朝廷收到的停废与保留数字。寺产具体流向、僧尼如何谋生，还需各地记录印证。",
       "people": [
         "fd_chairong"
       ],
       "peopleRoles": {
-        "fd_chairong": "相关行动者或在位者"
+        "fd_chairong": "颁寺院及僧尼条制"
       },
       "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar",
         "v54_zztj",
         "v54_new"
       ],
       "kind": "历史事件",
-      "category": "社会"
+      "category": "社会",
+      "objects": [
+        "v331_obj_copper",
+        "v331_obj_coin"
+      ]
     },
     {
       "id": "v54_s08",
@@ -94702,7 +94866,10 @@
         "v54_old",
         "v54_new"
       ],
-      "kind": "历史事件"
+      "kind": "历史事件",
+      "objects": [
+        "v331_obj_capital"
+      ]
     },
     {
       "id": "v123_guan_tong",
@@ -226945,7 +227112,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v328_obj_taiyuan"
+        "v328_obj_taiyuan",
+        "v331_obj_qin"
       ],
       "year": "天福十二年正月（947）",
       "sortYear": 947
@@ -228554,7 +228722,8 @@
       "people": [
         "fd_nt_jing",
         "v329_bian_hao",
-        "v329_liu_yan"
+        "v329_liu_yan",
+        "v331_liu_renshan"
       ],
       "sources": [
         "v329_c288",
@@ -228564,10 +228733,14 @@
         "v307_calendar"
       ],
       "objects": [
-        "v329_obj_hunan"
+        "v329_obj_hunan",
+        "v331_obj_shou"
       ],
       "year": "广顺元年十月25日（951）",
-      "sortYear": 951
+      "sortYear": 951,
+      "peopleRoles": {
+        "v331_liu_renshan": "由武昌领水军取岳州"
+      }
     },
     {
       "id": "v329_ma_boats",
@@ -228692,7 +228865,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v330_obj_water"
+        "v330_obj_water",
+        "v331_obj_capital"
       ],
       "year": "广顺二年正月5日（952）",
       "sortYear": 952
@@ -229141,7 +229315,8 @@
       "category": "经济",
       "kind": "历史事件",
       "people": [
-        "fd_guowei"
+        "fd_guowei",
+        "v331_li_gu"
       ],
       "sources": [
         "v329_c290",
@@ -229151,10 +229326,14 @@
         "v307_calendar"
       ],
       "objects": [
-        "v330_obj_grain"
+        "v330_obj_grain",
+        "v331_obj_capital"
       ],
       "year": "广顺三年正月14日（953）",
-      "sortYear": 953
+      "sortYear": 953,
+      "peopleRoles": {
+        "v331_li_gu": "与张凝先后进言"
+      }
     },
     {
       "id": "v330_heir_entry",
@@ -229742,7 +229921,8 @@
       "category": "经济",
       "kind": "历史事件",
       "people": [
-        "fd_chairong"
+        "fd_chairong",
+        "v331_li_gu"
       ],
       "sources": [
         "v330_c292",
@@ -229750,10 +229930,14 @@
         "v307_calendar"
       ],
       "objects": [
-        "v330_obj_water"
+        "v330_obj_water",
+        "v331_obj_capital"
       ],
       "year": "显德元年十一月28日（954）",
-      "sortYear": 954
+      "sortYear": 954,
+      "peopleRoles": {
+        "v331_li_gu": "奉柴荣命监护堤工"
+      }
     },
     {
       "id": "v330_hunan_relief",
@@ -229781,6 +229965,1258 @@
       ],
       "year": "显德元年（954）",
       "sortYear": 954
+    },
+    {
+      "id": "v331_grain_shipping",
+      "title": "后周准漕运按斛预留耗粮",
+      "body": "此前官府对漕运不另给斗耗。运输吏员粮有亏欠会受重罚，柴荣令每斛给耗一斗。",
+      "impact": "漕运耗损的处理不同于向民户交仓时追加征收，朝廷把一部分途中损耗列入定额。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年正月10日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_nominate_county",
+      "title": "后周令举荐县令等官时署举主姓名",
+      "body": "柴荣让翰林学士、两省官推荐令、录。任命时登记举荐者，所荐者因贪污败官，举主也会受责。",
+      "impact": "这项规定把中枢官的荐举与地方官的后续表现相连。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年正月21日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_huluriver",
+      "title": "后周发民夫整治胡卢河和边地堡寨",
+      "body": "后周议利用深、冀之间水道阻隔契丹骑兵，令王彦超、韩通带兵夫疏浚胡卢河，在李晏口筑城驻兵。",
+      "impact": "这道工役同时改变当地交通和边防。三月李晏口受静安军的军额。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "s_liao_muzong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v330_liao6",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年正月（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_seek_counsel",
+      "title": "柴荣下诏令群臣直接陈说政事得失",
+      "body": "柴荣以才不能尽知为由，下诏请官员指出用人、政事等得失。后来另命近臣作文，议怎样整顿内政与处理邻国。",
+      "impact": "求言和实际任命分开记。王朴随后献策，议先整政聚财再用兵。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_old128",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital",
+        "v331_obj_qin"
+      ],
+      "year": "显德二年二月23日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_city_plan",
+      "title": "柴荣下诏给大梁外城定界",
+      "body": "柴荣认为大梁城地狭，命先在外围树立标记，再择农闲动土，及耕作时暂停。",
+      "impact": "这是扩建规划。次年正月另有征调开封和周围州县民夫的日期。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_outer",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年四月17日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_strategy",
+      "title": "王朴向柴荣进开边策",
+      "body": "王朴提出先任贤、整顿军政财赋，再分次用兵；南唐的江北沿线是所论进取方向之一。",
+      "impact": "献策后的实际战争还取决于当年兵力、军粮和时局，后周先取后蜀四州，又出兵南唐。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu",
+        "fd_ls_mengchang",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_old128",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin",
+        "v331_obj_shou"
+      ],
+      "year": "显德二年四月（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_west_march",
+      "title": "王景、向训等从大散关进兵秦州",
+      "body": "后周命王景、向训及昝居润等进取后蜀北面州寨，王景从大散关出兵。",
+      "impact": "后蜀派李廷珪、高彦俦等救边。四州归属的改变延续至当年冬。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年五月1日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_weiwu",
+      "title": "后周西军在威武城东初战不利",
+      "body": "李廷珪等与周军接战，俘濮州刺史胡立等。后蜀又遣使联络北汉和南唐，试图牵制后周。",
+      "impact": "这场失利在黄花谷战前。西线进展并非自大散关出兵便无阻。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang",
+        "fd_nh_liujun",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年六月5日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_review_cases",
+      "title": "柴荣复核狱案，听取汝州马遇申诉",
+      "body": "柴荣在内苑录囚。《通鉴》记马遇父亲和弟弟被官吏枉杀，复按多次仍未平，此次得到追问。",
+      "impact": "记事显示录囚可重审地方长期积下的案件，未提供该案完整卷宗。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年六月3日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_copper_edict",
+      "title": "后周立监铸钱，勒限收纳部分铜器",
+      "body": "显德二年九月颁铜禁，诏采铜兴冶、设监铸钱。限纳所列铜器与铜像，按重量给价，另准部分军器、铜镜和寺观法物保留。",
+      "impact": "中国国家博物馆以955年为周元通宝始铸年。条令不能直接指认某一枚钱的铜料。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_coin",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_copper",
+        "v331_obj_coin"
+      ],
+      "year": "显德二年九月1日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_huanghua",
+      "title": "黄花谷与唐仓连战，后蜀退保青泥岭",
+      "body": "蜀军试截周军粮道，周兵分赴黄花、唐仓，在两处交战获胜。蜀将王峦被俘，马岭、白涧的守兵也退。",
+      "impact": "黄花之战引发秦州军府重组，但凤州守军仍在。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年闰九月（955）",
+      "sortYear": 955,
+      "lunarDayBefore": 18
+    },
+    {
+      "id": "v331_qin_defects",
+      "title": "韩继勋退还成都，秦州赵玭献城",
+      "body": "后蜀军退保青泥岭后，秦州节帅韩继勋回成都，观察判官赵玭以城降周。",
+      "impact": "《旧五代史》用赵比，记闰九月癸丑。官号、遣军及成阶二州实际归附仍分时发生。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年闰九月18日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_cheng_defects",
+      "title": "成州归后周，秦州之后再有州城易手",
+      "body": "《旧五代史》将成州归附记在十月辛未。成、阶是947年归后蜀的两州，至此脱离蜀军。",
+      "impact": "《通鉴》把二州归附接写在秦州降以后。并列二州时不宜给阶州附用成州的纪日。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年十月7日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_shu_iron",
+      "title": "后蜀备守剑门、白帝并铸铁钱",
+      "body": "后蜀向后周求和未获答复，筹兵粮设防，因军费不足铸铁钱并专管铁器。",
+      "impact": "这是编年书为后蜀记载的筹财改变。相邻的后周此间恢复铜钱官铸，两地币材与规定不同。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_mengchang",
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin",
+        "v331_obj_copper"
+      ],
+      "year": "广政十八年十月（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_li_front",
+      "title": "后周以李谷为淮南前军都部署",
+      "body": "柴荣命李谷率前军出征，王彦超为副，韩令坤等多将随行。南唐已撤冬防浅滩驻兵，刘仁赡反对未被采纳。",
+      "impact": "任命在前，架桥过淮和寿州围战随后发生。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德二年十一月1日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_bian_channel",
+      "title": "后周征发民夫疏导埇桥以东旧汴道",
+      "body": "后周发人循旧堤疏汴，向东接至泗上。唐末以来埇桥以东汴水有大片漫溢。",
+      "impact": "疏浚与淮南用兵相关，也影响以后漕运。记录其动工与走向，未明当年已恢复全段通航。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_outer",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital",
+        "v331_obj_shou"
+      ],
+      "year": "显德二年十一月（955—956）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_feng_falls",
+      "title": "后周攻克凤州，俘守将王环",
+      "body": "王景等围凤州，分兵控制援路，俘王环、赵崇溥等。《通鉴》系克城于十一月戊申。",
+      "impact": "《旧五代史》记王景奏克凤州为数日后的癸丑。克城和奏捷各有时点。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年十一月14日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_four_prefectures",
+      "title": "后周赦秦凤成阶，停四州原有部分科徭",
+      "body": "后周对四州颁赦，允俘获军人留下或自愿离开，并撤两税之外若干原属蜀的征调。",
+      "impact": "免除诏针对新接管的四州。征管何时落实、谁选择离开，需要再从当地记录判断。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin"
+      ],
+      "year": "显德二年十一月21日（956）",
+      "sortYear": 956,
+      "lunarYear": 955
+    },
+    {
+      "id": "v331_zhengyang_cross",
+      "title": "李谷前军由正阳浮桥渡淮，奏寿州城外战捷",
+      "body": "李谷在正阳架浮桥，军从这里渡淮。甲戌奏王彦超在寿州城下破唐兵。",
+      "impact": "造桥早于奏捷。此时寿州城内仍由刘仁赡防守。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德二年十二月10日（956）",
+      "sortYear": 956,
+      "lunarYear": 955
+    },
+    {
+      "id": "v331_capital_labor",
+      "title": "开封及曹滑郑诸州民夫筑大梁外城",
+      "body": "上年外城已划定界线，次年征发开封府、曹、滑、郑州人手营筑。",
+      "impact": "征役与柴荣亲征淮南同时进行，沿淮另有架桥、攻城役力。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_outer",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德三年正月4日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_li_withdraws",
+      "title": "李谷前军从寿州退保正阳",
+      "body": "南唐舟舰逼近浮桥，李谷认为后路有失、粮兵会被隔绝。周军先由寿州撤向正阳，据桥待援。",
+      "impact": "《旧五代史》正月丁未记李谷奏退。《通鉴》至辛亥载李谷关于舟舰及涨水的奏语。围解后部分居民回村。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年正月13日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_villagers_return",
+      "title": "柴荣遣人安抚寿州城外返乡农户",
+      "body": "柴荣行至永宁镇，闻此前围城解除，有村民已从城内回村。为避免大军抵达后居民再次拥入城中，令先行存抚。",
+      "impact": "安民与随后征夫攻城两条命令对象不同。战时返乡、留村、避城的选择受到粮食牵动。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年正月18日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_zhengyang_battle",
+      "title": "李重进奏在正阳击败刘彦贞",
+      "body": "刘仁赡劝唐援将刘彦贞不要急追，刘彦贞仍趋正阳。李重进渡淮迎战，刘彦贞败死。",
+      "impact": "《旧五代史》记正月辛亥奏捷。兵败以后，寿州仍由刘仁赡驻守。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan",
+        "v331_li_gu",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年正月17日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_shou_renewed",
+      "title": "柴荣至寿州城下复围，命移桥下蔡",
+      "body": "柴荣到淝水一带，命军重新围寿州，将正阳浮桥移建下蔡。次日又发多州丁夫供攻城。",
+      "impact": "下蔡桥完工另在二月。柴荣亲征后，李谷改判寿州行府。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年正月22日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_xiacai_bridge",
+      "title": "下蔡浮桥完工，柴荣亲往察看",
+      "body": "周军将淮河渡运要点由正阳移到下蔡，柴荣看新成浮桥。",
+      "impact": "此桥后来反复遭南唐水军威胁，关系周军围寿州时能否保住河上交通。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年二月3日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_chuzhou",
+      "title": "赵匡胤破清流关军，攻取滁州",
+      "body": "周军袭清流关，南唐皇甫晖、姚凤退保滁州而被俘。赵匡胤部进入城中。",
+      "impact": "《旧五代史》记二月壬申日奏捷。《通鉴》接续叙战况，奏报和交战无需定在同一日。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_zhao_kuangyin",
+        "fd_nt_jing",
+        "v331_sun_sheng"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou",
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年二月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_brother_letter",
+      "title": "南唐遣王知朗送书，愿以兄礼事后周",
+      "body": "李璟先派王知朗交书，请停兵修好，愿以兄事周主并常输财物。",
+      "impact": "《通鉴》记送书到徐州后奏入，《旧五代史》作至滁州。朝廷收到请求以后没有据此罢兵。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v331_sun_sheng"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年二月11日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_yangzhou",
+      "title": "韩令坤突入扬州，南唐守将南撤",
+      "body": "韩令坤遣白延遇等先进城，南唐贾崇烧毁官屋和民舍后撤。",
+      "impact": "后周先有禁止残民、保护李氏陵寝的命令，南唐各地军兵后来也分别反攻。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年二月22日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_yang_family",
+      "title": "南唐迁泰州吴杨氏家族，途中发生杀戮",
+      "body": "李璟令尹延范迁原吴帝杨氏族人去润州。尹延范怕途中有变，擅杀族中男子，返报后也被李璟处死。",
+      "impact": "杨吴虽早被南唐取代，宗室在周军逼近泰州时仍受迁徙与看管。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing",
+        "fd_songqiqiu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年二月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_sun_at_wall",
+      "title": "孙晟到寿春城下，劝刘仁赡继续守城",
+      "body": "柴荣令中使带南唐使臣孙晟到城下招谕。刘仁赡在城上见礼，孙晟反而劝他不要开城纳周军。",
+      "impact": "孙晟此时兼奉表求和。使臣谈停战和守将当日是否归降是两件事。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "v331_sun_sheng",
+        "v331_liu_renshan",
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys",
+        "v331_obj_shou"
+      ],
+      "year": "显德三年三月17日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_six_prefectures",
+      "title": "南唐提出割江北六州，后周要求全部江北州郡",
+      "body": "李璟遣使提议去帝号、割六州及岁输财物。柴荣希望取得江北诸郡，谈判未能停兵。李德明回朝劝全割，后被杀。",
+      "impact": "六州和全部江北的条件不同，后续实际收取州郡另有具体战事与盟约。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v331_sun_sheng",
+        "fd_songqiqiu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年三月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_changzhou",
+      "title": "柴克宏救常州，击退吴越进兵",
+      "body": "吴越攻常州外郭后，南唐遣柴克宏领兵救援。润州李弘冀支持其继续进军，吴越军败。",
+      "impact": "吴越此前应后周命出兵，战事与寿州攻守同时发生，地理位置在长江以南。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing",
+        "fd_wy_hongchu",
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_east"
+      ],
+      "year": "显德三年三月19日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_wang_dead",
+      "title": "潘叔嗣袭武陵，王进逵回军战死",
+      "body": "王进逵奉后周命向鄂州用兵，岳州潘叔嗣因惧王进逵加兵，转袭朗州。王进逵回军，在武陵城外败亡。",
+      "impact": "潘叔嗣后迎周行逢入朗州，周行逢掌州后另诱召并杀潘。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "v330_wang_jinkui",
+        "v330_zhou_xingfeng",
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v330_song483",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_east",
+        "v330_obj_wuping"
+      ],
+      "year": "显德三年二月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_return_taizhou",
+      "title": "南唐陆孟俊收复泰州，继续向扬州进兵",
+      "body": "陆孟俊从常州一带领兵到泰州，周兵退，南唐复置守军。他再攻扬州，被韩令坤擒获。",
+      "impact": "泰州在淮南战事中多次易手，收复一州不能用作整个战线的终点。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou",
+        "v331_obj_east"
+      ],
+      "year": "显德三年四月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_liu_sortie",
+      "title": "刘仁赡出寿州城，击周军并焚攻具",
+      "body": "李继勋驻营城南，刘仁赡乘其无备出兵，杀伤周兵，烧掉一批攻具。",
+      "impact": "柴荣此前已返大梁，后周仍留李重进等围城。将领班师和围兵撤尽是不同情况。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "保大十四年六月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_huai_tax",
+      "title": "后周令处理淮南原有的部分不合理赋役",
+      "body": "后周赦淮南所控州县在押囚徒，并令除南唐原征中不合理的赋役，命长吏上报未便者。",
+      "impact": "此诏适用于后周能管的地区，战事中易手诸州的实际征收须另逐州考察。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年六月11日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_zhou_wuping",
+      "title": "后周授周行逢武平节度使，兼制置数军",
+      "body": "周行逢此前领潭州，王进逵死后进入朗州，受后周正式授节，并制置武安、静江等军。",
+      "impact": "此前潘叔嗣迎其入朗州，后被周行逢处死。授官令属于此轮州镇权力交接的另一环。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v330_zhou_xingfeng",
+        "v330_wang_jinkui"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v330_song483",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_east",
+        "v330_obj_wuping"
+      ],
+      "year": "显德三年七月1日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_white_armored",
+      "title": "江北一些居民聚众自保，被称作白甲军",
+      "body": "《通鉴》记当地此前苦于茶盐博征及营田压力，初有民户迎周师，经历抢掠后，有人据山泽立堡自守。",
+      "impact": "白甲军是当时部分地方武装的称呼，不能把淮南各州居民看成由同一首领统辖。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年七月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_abandon_yang",
+      "title": "向训离开扬州，集中后周兵于寿春",
+      "body": "南唐军陆续恢复江北数州。向训请撤出扬州、并力围寿州，交回府库。滁州周军也引兵离去。",
+      "impact": "拿到扬州与撤往寿春发生在同一年。江北城市实际归属在两军往返中变动。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou"
+      ],
+      "year": "显德三年七月（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_calendar",
+      "title": "王朴与王处讷进呈《显德钦天历》",
+      "body": "端明殿学士王朴与司天少监王处讷撰成新历，向柴荣进呈。朝廷令自来年行用。",
+      "impact": "历成、进呈与起用分为两个年度。它与王朴的开边策及枢密任职也是不同职责。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old128",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德三年八月9日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_grain_calendar",
+      "title": "后周规定夏税六月、秋税十月起征",
+      "body": "柴荣指出近来谷帛征收常早于农户收割和纺织完成，下令三司改起征月份。",
+      "impact": "条令改变的是开始催征的时点，田户和织户提交谷帛的具体办法仍需看各州。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德三年十月17日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_sun_killed",
+      "title": "柴荣在大梁处死南唐使臣孙晟",
+      "body": "后周获李璟致李重进书，柴荣向留周的孙晟询问军国情形，孙晟没有作答，后被处死；同使钟谟被贬。",
+      "impact": "《通鉴》和陆游《南唐书》所记连坐随从人数不同。此事与孙晟先前在寿春城下劝守相隔数月。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "v331_sun_sheng",
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年十一月17日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_chen_tuan",
+      "title": "柴荣遣陈抟返回华山",
+      "body": "后周曾征召华山隐士陈抟询问修炼之事。编年记陈抟劝君主专心治天下，随后被准归山。",
+      "impact": "这则材料反映廷臣与方外人士的往来，书中对话是后世文字记录。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德三年十一月20日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_xiacai_labor",
+      "title": "后周从八州征丁夫筑下蔡城",
+      "body": "朝廷派使到陈、蔡、宋、亳、颍、兖、曹、单等州调人，赴下蔡修城。",
+      "impact": "筑城在本年后段，已有浮桥也仍需要陆上军镇保护。旧历十二月已入公元957年。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou",
+        "v331_obj_capital"
+      ],
+      "year": "显德三年十二月（957）",
+      "sortYear": 957,
+      "lunarYear": 956
+    },
+    {
+      "id": "v331_flight_land",
+      "title": "后周规定逃户田庄的承佃和归还比例",
+      "body": "朝廷许他人承佃逃户田庄并纳租。原户返回时，按离开时间与边地身份分等退还，坟地另有条款。",
+      "impact": "这套规则同时关乎恢复纳税与原业主能否复耕。近北边从辽境回来的居民适用不同期限。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital"
+      ],
+      "year": "显德二年正月25日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_exam_change",
+      "title": "后周从窦仪之请，调整贡举科目和考试程序",
+      "body": "礼部侍郎窦仪请求废童子、明经两科，并重订考试次第。柴荣批准。",
+      "impact": "国子监刻成经书在前，明经科的调整在后。传播经书和科举考法由不同机构办理。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_capital",
+        "v330_obj_editions"
+      ],
+      "year": "显德二年五月29日（955）",
+      "sortYear": 955
+    },
+    {
+      "id": "v331_cross_armies",
+      "title": "南唐送还此前降唐的原蜀军人员",
+      "body": "后周曾把秦凤之战所俘蜀兵编入军籍，带去打淮南。一部分人又降南唐，李璟送人至周，柴荣命处死。",
+      "impact": "战争从秦岭移到淮河，俘获、编军和再次投降使一些军户几次换属。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_qin",
+        "v331_obj_shou"
+      ],
+      "year": "显德三年三月10日（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_xiang_fiscal",
+      "title": "南唐罢淮南部分害民的营田",
+      "body": "南唐命停淮南营田中扰民尤其严重的部分。此前当地民户抱怨营田及以茶盐加征谷帛。",
+      "impact": "南唐撤的是部分营田项目。郭威此前在中原罢营田务、以原佃户隶州县另有条文。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing",
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v330_c291",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_shou",
+        "v330_obj_grain"
+      ],
+      "year": "显德三年（956）",
+      "sortYear": 956
+    },
+    {
+      "id": "v331_tang_liao",
+      "title": "南唐遣陈处尧海路赴辽求兵",
+      "body": "周唐江北战事继续，李璟命陈处尧持财物由海路向辽求助。《通鉴》称辽未出兵相助，将其留在辽境。",
+      "impact": "金陵与辽之间另有奉书、入贡与求援记事。收到使节不能推导已经出兵。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing",
+        "s_liao_muzong",
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v330_liao6",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v331_obj_envoys"
+      ],
+      "year": "显德三年（956）",
+      "sortYear": 956
     }
   ],
   "objects": [
@@ -250887,6 +252323,184 @@
       ],
       "note": "",
       "body": "为什么柴荣多次请求入朝\n\n郭威建立后周时，旧部王峻领枢密，柴荣到澶州领镇宁军。《通鉴》记王峻屡阻柴荣来京。953年决河后，王峻出京巡看，柴荣才在闰正月获准入朝。储位问题和谁掌中枢、谁能调军相连。\n\n王峻离开中枢后，朝廷怎样安排柴荣\n\n王峻拟更换范质、李谷而遭郭威罢免。三月柴荣任开封尹、封晋王，接近朝廷军政。岁末仍另有邺都王殷的事件，郭威着力控制的是若干握有实兵的军镇。\n\n显德是在哪位皇帝手里启用的\n\n郭威已在显德元年正月郊祀并改元，晚些时候才病重去世。遗制交皇位于柴荣，柴荣在丙申正式即位。宫中发丧与遗制执行各有过程，新君沿用郭威定下的年号。"
+    },
+    {
+      "id": "v331_obj_copper",
+      "title": "后周为何分两次调整寺院与铜器",
+      "subtitle": "显德二年的寺院敕额、僧籍和铜禁",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "五月先管寺院和出家资格\n\n955年五月，后周令未经朝廷赐额的寺院停废。一般有敕额者仍旧，无额寺院中的部分僧尼、像设迁入保留寺院。详诏还规定无敕额寺院的县城、较大军镇以及边远州郡可以酌留。在有限地点设坛授戒，未经准许不得自行度人。\n\n地方官随后要向朝廷报什么\n\n州县需造僧尼籍帐，出家、死亡或归俗等转换由地方更新。没有列入帐籍的人可能被强制归俗。《通鉴》和《旧五代史》有寺院保留、停废的统计。统计属于朝廷接收的州县记录，无法逐处还原被并寺院的日常供养和僧尼去向。\n\n九月的铜禁针对哪些东西\n\n后周另颁铸钱及输铜诏，规定部分民用铜器、铜像限期交官并按价给付。官府法物、军器及某些寺观钟磬等可留，《五代会要》也列有铜镜等项目。诏书有处罚，料源包括官府收购和矿冶。销像铸钱与五月停废、并寺的登记各有手续。\n\n周元通宝能告诉我们多少\n\n中国国家博物馆将周元通宝的始铸系于显德二年，钱为青铜，形制仿唐开元钱。钱面国号及书体可从实物辨认。这件钱来自熔化的铜像还是其他铜料，需要原料和铸地证据，单看钱文、直径或背纹无法判断。",
+      "note": "",
+      "people": [
+        "fd_chairong"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_coin"
+      ]
+    },
+    {
+      "id": "v331_obj_coin",
+      "title": "周元通宝",
+      "subtitle": "五代后周　中国国家博物馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle.circle",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "钱文如何辨认朝代\n\n国博将藏品定为后周周元通宝，始铸于955年。钱为青铜小平钱，面文隶书。钱文分列方孔四周，从上、下、右、左依次读为周、元、通、宝，馆方称为对读。与唐开元钱对看，能见到方孔与钱文布局的延续。\n\n星月纹、尺寸和流通量是不同问题\n\n馆方介绍这类钱背有仿唐钱的星月纹，常见直径约二点四至二点六厘米。藏品和同类钱的尺度可以与诏书并读，数量、地域分布、民间折价还须钱币出土组合或其他材料支持。\n\n为什么法令和藏品要分别看\n\n显德二年的铜禁与官铸相连，一些器物限输，另一些允许保留。诏书记用铜制度，传世铜钱可供辨文和看形。馆藏文物的具体铸炉、原料来源或最初使用者，还需要藏品自身另有记录。",
+      "note": "",
+      "people": [
+        "fd_chairong"
+      ],
+      "sources": [
+        "v331_coin",
+        "v331_hui27",
+        "v330_c292",
+        "v331_old115"
+      ]
+    },
+    {
+      "id": "v331_obj_qin",
+      "title": "秦、凤、成、阶怎样先后转入后周",
+      "subtitle": "秦岭军寨、沿途粮道和四州税役",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "四处州为什么起先就不属一个来路\n\n947年后晋失去大梁，原后晋将领何重建以秦、成、阶三州归后蜀。后蜀取得凤州另有战争过程。955年后周遣王景、向训从大散关出兵，先拔近山军寨；临近凤州的四州仍要分别争取。\n\n黄花谷为何牵动秦州军府\n\n后蜀调李廷珪等北上，在马岭、白涧和唐仓等处分兵，又尝试断周军粮道。周军在黄花与唐仓接战后，蜀军退向青泥岭。秦州节度使韩继勋回成都，判官赵玭以城降；成、阶随即改隶，凤州仍有守军。\n\n凤州归周时，怎样安置留、去之人\n\n后周围凤州并夺城，俘王环和其他蜀将。当地赦诏准俘获军人选择去留，又停四州旧有部分科役，保留两税。955年秋秦州等降和冬季进凤州分别有纪日，民户税役改制的诏令则在凤州失守之后。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_old115",
+        "v328_c286"
+      ]
+    },
+    {
+      "id": "v331_obj_capital",
+      "title": "柴荣怎样给大梁新城留出道路",
+      "subtitle": "955年划界、956年征役与汴河水运",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么先树标，隔年才大规模征役\n\n旧大梁城内街路狭窄，官署、军营和居舍同时需要土地。955年四月柴荣下诏在旧城外围标出外城线，计划趁农闲动工，遇春耕停止。次年正月才见开封府及附近州征发大量民夫。\n\n街上障碍和城外坟地怎样处理\n\n柴荣命拉直拓宽大梁被房舍挤窄的街路，又令迁走标线以内的部分坟墓。史书亦记迁移带来的怨言。扩建增加了城市使用空间，具体搬迁牵涉营葬、房屋与日常行路，不只是一道围墙。\n\n后来的北宋外城能看到什么\n\n北宋沿继并改修这套城防。开封宋城考古中的勘探与试掘可见外城线路及部分城门，并可与后来的城市图像、文献核对。今天根据考古确认的墙段包含后世修缮，能确认空间沿革，单个夯土层仍应按发掘分期辨认。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "fd_guowei",
+        "fd_wang_pu"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_outer"
+      ]
+    },
+    {
+      "id": "v331_obj_shou",
+      "title": "后周为何先渡正阳，再把浮桥移到下蔡",
+      "subtitle": "寿州城防、淮河舟船与沿岸居民",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "撤下冬季浅滩守兵有什么后果\n\n南唐此前常在淮河水浅时派人守可涉渡处，称把浅。寿州监军以省军粮为由罢之，刘仁赡上表反对。后周先令李谷在正阳造浮桥渡河，从北岸进到寿州城外。\n\n为什么一座浮桥会让前军决定撤退\n\n李谷发觉南唐战船沿淮靠近，担心桥一失便与北方粮兵隔绝，先退守正阳。刘彦贞随后率援兵进追，李重进渡淮迎击，在正阳以东获胜。柴荣到寿州前另派使者安抚回村农户，后来将桥移至下蔡。\n\n为什么外围得地仍不能直接进城\n\n寿州城垒仍由刘仁赡控制。后周征邻近州民夫昼夜攻城，南唐水军和濠州的援兵仍能施压。956年六月守军一次出战焚攻具，八月又有试图断下蔡桥的进援。几个州郡短暂归周，也不代表寿城被攻下。\n\n谁在围城后的江北重新掌握田土\n\n南唐以官营田和博征给军府筹粮，本已引起怨苦。部分居民初迎周军，后来因军队俘掠，聚人自守；编年称其中有人组成白甲军。南唐收回一些州郡，周军从扬州、滁州转兵寿春。州县治理和攻城一度走在不同方向。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "fd_nt_jing",
+        "fd_zhao_kuangyin"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262"
+      ]
+    },
+    {
+      "id": "v331_obj_envoys",
+      "title": "南唐求和时，名号、州县和岁输怎样一起谈",
+      "subtitle": "钟谟、李德明与孙晟在周唐之间",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "第一次来书开了什么条件\n\n955年冬李谷渡淮、956年周军进攻江北多个州郡。南唐起初遣王知朗递书，愿承认周主为兄，并岁致财物。随后改派钟谟、李德明携表和馈赠，愿称臣，请停兵。书与表的名分不同，派谁去也有先后。\n\n为什么谈到六州以后仍未停战\n\n孙晟、王崇质又先后到周营。南唐提出割江北六州并持续纳贡，柴荣要江北诸郡，仍未罢兵。李德明回金陵劝接受更大割地，遭到朝廷中反对而被杀。让步范围、宗主称号与军队是否撤离是几项不同条件。\n\n同为使者，为何有人被杀、有人被贬\n\n孙晟曾在寿春城下劝刘仁赡守城，后留周。当柴荣收到南唐财物劝诱李重进的信件，追问南唐内情，孙晟未答，最后被杀；钟谟被贬。史书对随从遇害人数有异，不宜拿单一数字当确数。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v331_sun_sheng",
+        "fd_songqiqiu",
+        "v331_liu_renshan"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
+      ]
+    },
+    {
+      "id": "v331_obj_east",
+      "title": "吴越攻常州时，南唐怎样兼顾江北和江南",
+      "subtitle": "从常州外郭到润州、宣州和岳州",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "周唐的战线为何延伸到常州\n\n后周请吴越出兵。吴越军在江阴、宣州和常州一线活动，吴程进攻常州外郭，南唐则担心润州受威胁。周军本已在江北用兵，南唐要临时安排人守长江南岸。\n\n南唐为何在途中数次改派将帅\n\n李璟一度想召燕王李弘冀还朝，李弘冀留在润州继续布防，并支持柴克宏去救常州。枢密使李徵古另派人令柴克宏回转。《通鉴》记柴克宏继续进军，击退吴越兵，吴越对宣州的进攻也未能得手。\n\n另一支应周命出兵的军队后来怎样\n\n后周命武平节度使王进逵从湖湘攻鄂州。他途中与岳州潘叔嗣生隙，潘袭朗州，王进逵回军败死。周行逢进入朗州，后来被后周授武平节度及相关制置职。长江两侧的兵事会把其他政权拖进来，各镇内部仍有自己的指挥与供饷压力。",
+      "note": "",
+      "people": [
+        "fd_nt_jing",
+        "fd_wy_hongchu",
+        "v330_zhou_xingfeng",
+        "v330_wang_jinkui",
+        "v331_sun_sheng"
+      ],
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v330_c292",
+        "v331_c293",
+        "v330_song483",
+        "v331_old116"
+      ]
     }
   ],
   "sequence": [
@@ -329114,6 +330728,38 @@
             "v330_old114",
             "v330_liao6"
           ]
+        },
+        {
+          "id": "fd_chairong_v331_extension",
+          "title": "从秦岭与淮河同时调兵，怎样负担军费",
+          "text": "柴荣经略秦凤，调军争山间关城，后在收入的四州撤旧科徭；淮南作战则先疏汴河、造浮桥，再征州县人力围攻寿州。开封外城同时启动，国都用地、州县丁役和粮运各有安排。955年寺院条制与九月铜禁也各有诏令，后一项为后周官铸补充铜源。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_ls_mengchang",
+            "fd_nt_jing",
+            "v331_li_gu",
+            "fd_wang_pu"
+          ],
+          "events": [
+            "v331_west_march",
+            "v331_qin_defects",
+            "v331_four_prefectures",
+            "v331_li_front",
+            "v331_capital_labor",
+            "v54_s07",
+            "v331_copper_edict",
+            "v331_shou_renewed"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116"
+          ]
         }
       ],
       "sources": [
@@ -329126,7 +330772,12 @@
         "v330_c291",
         "v330_c292",
         "v330_old114",
-        "v330_liao6"
+        "v330_liao6",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116"
       ]
     },
     {
@@ -330442,6 +332093,34 @@
             "v330_old112",
             "v330_old113"
           ]
+        },
+        {
+          "id": "fd_nt_jing_v331_extension",
+          "title": "从递交停战书到再争江北州县",
+          "text": "正阳兵败、周军攻下滁扬后，李璟先遣使谈修好、岁输，继而提议割江北六州。孙晟一边奉使，一边请求寿州守军继续坚守。南唐又设法收复若干江北州郡、在常州击退吴越，并派使海路求辽援。议和期间，长江南北仍各有军队行动。",
+          "kind": "史实与解读",
+          "people": [
+            "v331_sun_sheng",
+            "v331_liu_renshan",
+            "fd_chairong",
+            "fd_wy_hongchu"
+          ],
+          "events": [
+            "v331_zhengyang_battle",
+            "v331_brother_letter",
+            "v331_sun_at_wall",
+            "v331_six_prefectures",
+            "v331_changzhou",
+            "v331_abandon_yang",
+            "v331_tang_liao"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ]
         }
       ],
       "sources": [
@@ -330467,7 +332146,11 @@
         "v330_c292",
         "v330_song483",
         "v330_old112",
-        "v330_old113"
+        "v330_old113",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
       ]
     },
     {
@@ -333968,6 +335651,30 @@
             "fd_chairong",
             "fd_ls_mengchang"
           ]
+        },
+        {
+          "id": "fd_ls_mengchang_v331_extension",
+          "title": "为什么前线失秦与国内铸铁钱相连",
+          "text": "后周出大散关后，后蜀李廷珪等一度在威武城附近得胜，后来黄花谷与唐仓失利，秦州军府由赵玭交给后周。凤州仍守到冬。孟昶加强剑门、白帝守备，募兵和储粮令支出增加，《通鉴》记此时后蜀开始铸铁钱并专管铁器。纵读州城、军粮和货币记录，可以看到防务应对如何改变经济规则。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_chairong",
+            "v331_li_gu"
+          ],
+          "events": [
+            "v331_weiwu",
+            "v331_huanghua",
+            "v331_qin_defects",
+            "v331_cheng_defects",
+            "v331_feng_falls",
+            "v331_shu_iron"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v328_c286",
+            "v331_hui27"
+          ]
         }
       ],
       "sources": [
@@ -333976,7 +335683,11 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v330_c292",
+        "v331_old115",
+        "v328_c286",
+        "v331_hui27"
       ]
     },
     {
@@ -336856,116 +338567,179 @@
     },
     {
       "person": "fd_wang_pu",
-      "title": "王朴：后周官员",
-      "dek": "参与制度、历法和统一战略规划。",
+      "title": "王朴怎样把开边、开封城与钦天历办进朝廷",
+      "dek": "从柴荣的澶州幕府到开封府、枢密院，王朴在不同职位上参与军政、城市和历法。",
       "sections": [
         {
-          "id": "fd_wang_pu-v54-1",
-          "title": "身份、时间与政权",
-          "text": "王朴以“后周官员”进入五代十国史，核心线索是：参与制度、历法和统一战略规划。王朴并非独立于政权结构的孤立名人，其活动与中原五代的人员流动、资源组织或文化网络相连。王朴所处年代往往只能由任职、交往和作品著录约略定位，材料不能支持的生卒年与行踪不作补写。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v54_chnm",
-            "v54_kaogu"
-          ],
+          "id": "fd_wang_pu_v331_1",
+          "title": "从杨邠幕府到柴荣的澶州记室",
+          "text": "王朴字文伯，东平人。后汉乾祐年间进士及第，任校书郎，在枢密使杨邠府中居馆。《旧五代史》称他见大臣相争、政局危险，先请假东归。后来杨邠等被杀，其原属多人蒙难。后周建立后，柴荣还在澶州领镇宁军，王朴便由朝廷授记室。柴荣任开封尹后，他又进入开封府做推官。一名擅文书的官员由幕府走到军镇，再到京城府署，任职地点随新朝的军政安排一同变化。柴荣后来亲赴高平、晋阳时，王朴所任书奏工作和前锋所负军令属于不同路线。",
           "kind": "史实与解读",
-          "events": [
-            "v123_wang_pu"
-          ],
           "people": [
             "fd_wang_pu",
             "fd_chairong",
-            "fd_zhao_kuangyin"
+            "fd_guowei"
+          ],
+          "events": [
+            "v329_palace",
+            "v330_heir_entry",
+            "v330_jin_prince"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
           ]
         },
         {
-          "id": "fd_wang_pu-v54-2",
-          "title": "决定发生在什么结构中",
-          "text": "与王朴直接相关的节点是954—959年的“王朴参与后周制度与用兵规划”。柴荣时期，王朴参与制度、历法和对外战略规划。《平边策》以分步骤削弱周边政权为思路，与后周整军、征南唐和北取关南的实践相互参照。在这项变化中，王朴的可确认身份是后周官员；王朴的个人决定要经过中原五代的军队、宫廷或官僚网络才会产生后果。王朴所对应的结果是：这些规划把制度建设、财政能力与分阶段用兵连在一起，显示后周整合周边政权并非只有战场决胜。 因此，解释王朴既不能把结果全归于性格，也不能用制度二字抹去个人在具体时刻的选择。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v54_chnm",
-            "v54_kaogu"
-          ],
+          "id": "fd_wang_pu_v331_2",
+          "title": "献策时先讨论什么，再讨论往哪里发兵",
+          "text": "柴荣即位后令官员议治国和开边。王朴在进呈的策论中先问唐末以来为什么丧失州郡，然后把任官、赏罚、财政节用和安排徭役放在用兵以前。等军需要用的力量积到一定程度，才讨论面对长江、汉水及北方诸镇的不同方略。《旧五代史》称此篇为《平边策》，《通鉴》则先说诏写《开边策》，再录王朴答策。不要把史家归纳的篇名和皇帝出的策问题目看作两份完全不同的计划。",
           "kind": "史实与解读",
-          "events": [
-            "v123_wang_pu"
-          ],
           "people": [
             "fd_wang_pu",
             "fd_chairong",
-            "fd_zhao_kuangyin"
+            "fd_ls_mengchang",
+            "fd_nt_jing"
+          ],
+          "events": [
+            "v331_seek_counsel",
+            "v331_strategy",
+            "v123_wang_pu"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
           ]
         },
         {
-          "id": "fd_wang_pu-v54-3",
-          "title": "哪些材料能够作证",
-          "text": "与王朴同时代的证据包括开封与洛阳城址、墓葬材料、钱币和制度文书。这些材料能够检验城市、财政、交通、信仰和消费环境，但多数并非王朴本人使用或下令制作的遗物。把文献中的王朴行动与考古层位、器物年代相互校核时，只能说明彼此支持到什么程度；没有出土地点或可靠递藏的器物，不能仅凭风格附会到王朴。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v54_chnm",
-            "v54_kaogu"
-          ],
+          "id": "fd_wang_pu_v331_3",
+          "title": "为什么955年先打后蜀，策论却也重视江北",
+          "text": "王朴认为江北州镇靠近后周，较易分段改变形势，预期收得江北再转向江南。柴荣在955年春夏已另派王景等去秦凤，至冬才大举派兵渡淮。实际行动说明两个方向受地方奏报、道路和临时军备影响，可以在一年中先后推进。攻蜀战中曾有前线不利、蜀军断粮道的记载。战役细节与策中推估的其他政权反应，所见尺度不同。",
           "kind": "史实与解读",
-          "events": [
-            "v123_wang_pu"
-          ],
           "people": [
             "fd_wang_pu",
             "fd_chairong",
-            "fd_zhao_kuangyin"
+            "fd_ls_mengchang",
+            "fd_nt_jing"
+          ],
+          "events": [
+            "v331_strategy",
+            "v331_west_march",
+            "v331_weiwu",
+            "v331_feng_falls",
+            "v331_li_front"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
           ]
         },
         {
-          "id": "fd_wang_pu-v54-4",
-          "title": "把人物放回区域社会",
-          "text": "王朴不能只由“参与制度、历法和统一战略规划”这一句概括。其活动处在多个政权并立、人员与技术跨区域流动的环境，身份标签不能替代具体经历。王朴在后周参与制度规划、历法修订与用兵谋划，他的《平边策》体现的是分步骤整合诸国的战略判断，需要放回后周制度建设与分阶段用兵的同一脉络。\n\n中原王朝以开封、洛阳为政治中心，却不能把诏令直接等同于对所有州县的有效控制。禁军、侍卫亲军、地方节度使和枢密机构共同分配兵权，皇位更替往往由军队拥立、宫廷政变与外部战争交织推动。河北与河东的军事集团、契丹力量和黄河交通始终影响朝局。城池易手不仅改变国号，也会带来军粮征调、人口迁徙和官员重新归属；文官、礼仪与财政制度则在频繁改朝换代中保持相当连续性。\n\n把王朴放回区域社会，还要区分三层后果：宫廷和军队怎样作出选择，州县与地方家族怎样执行或抵抗，税役、迁徙和战争又怎样落到普通人身上。正史擅长记录废立、征伐和君臣言论，却很少连续呈现家庭生计；器物、墓葬、碑刻与地方材料可以补充观察，也不能由一件精美遗物反推整个社会繁荣。\n\n因此，王朴的长期意义不在给中原五代贴上“兴”或“亡”的单一标签，而在辨认个人选择受到哪些军政结构约束，又给既有区域网络带来什么改变。能够确认的事实、基于多种材料的解释与后世形成的评价应分层陈述；材料没有回答的部分，应保留空白而不是用传说补齐。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v122_cssn_military"
-          ],
+          "id": "fd_wang_pu_v331_4",
+          "title": "外城范围、通衢宽度为何都由开封府落实",
+          "text": "王朴进策后任知开封府事。《旧五代史》称柴荣扩都时，命他经度通衢、街巷及外城地面。规划需要先划归新城的边界，给城墙、军营、道路和居民用地留出位置，再动员工役。诏书也涉及避让农业用工和迁坟。两次城役可分别读，郭威时期修治原罗城，柴荣又从旧城向外选定边界。周军南征时王朴又任东京副留守，首都守备、诸官工作和城建工程可并行。考古所能看到的北宋外城是后来沿用和改修的结果。",
           "kind": "史实与解读",
-          "events": [
-            "v123_wang_pu"
-          ],
           "people": [
             "fd_wang_pu",
             "fd_chairong",
-            "fd_zhao_kuangyin"
+            "fd_guowei"
+          ],
+          "events": [
+            "v331_city_plan",
+            "v331_capital_labor",
+            "v331_bian_channel"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
           ]
         },
         {
-          "id": "fd_wang_pu-v54-5",
-          "title": "史书如何塑造人物",
-          "text": "王朴的基本年代以《旧五代史》《新五代史》和《资治通鉴》互校。《旧五代史》保存较多五代朝廷材料，就王朴而言，《新五代史》带有鲜明褒贬义例，《资治通鉴》便于核对事件先后；三者共享材料时不算三份独立证据。阅读王朴时，涉及王朴的事实记载、史家评论和后世道德标签分别处理。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v54_chnm",
-            "v54_kaogu"
-          ],
+          "id": "fd_wang_pu_v331_5",
+          "title": "钦天历如何从撰成走到施用",
+          "text": "后周的司天官要处理历书所列岁月、日序和推步。王朴和王处讷在956年八月进呈新历。柴荣命改称《显德钦天历》、作序并付司天机构，编年记从次年起采用。撰历并不是宰相一人从头计算，实务牵涉司天官、校定和颁用。把这件事放回军征同时进行的京城，可以看出财政、工役和制定官方历法在官署拥有各自的事务。王朴还参与校定声律，《旧五代史》载其《律准》与历书都曾行世，所用器物和颁历并非同一工程。",
           "kind": "史实与解读",
-          "events": [
-            "v123_wang_pu"
+          "people": [
+            "fd_wang_pu",
+            "fd_chairong"
           ],
+          "events": [
+            "v331_calendar",
+            "v331_capital_labor",
+            "v330_nine_classics"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
+          ]
+        },
+        {
+          "id": "fd_wang_pu_v331_6",
+          "title": "从开封府进入枢密，如何辨认职责变动",
+          "text": "956年王朴成为枢密副使，后来还执掌枢密。《旧五代史》用多段任官记事说明他的参与，既有较早的战略奏议，也有实际经度城郭、留守和历法事务。后周进攻淮南经历失守、撤兵与复围，粮食及居民态度不时改变。若只从后来的版图往回看，容易把先前的献策当成每次行军完全遵循的命令。王朴办过或建议过的事，可以分别经诏令、传记和纪年核对。",
+          "kind": "史实与解读",
           "people": [
             "fd_wang_pu",
             "fd_chairong",
+            "v331_li_gu",
             "fd_zhao_kuangyin"
+          ],
+          "events": [
+            "v123_wang_pu",
+            "v331_calendar",
+            "v331_abandon_yang"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_old128"
           ]
         }
       ],
@@ -336975,7 +338749,15 @@
         "v54_zztj",
         "v54_wudaihuiyao",
         "v54_chnm",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v330_c292",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116",
+        "v331_outer",
+        "v331_old128"
       ]
     },
     {
@@ -492439,7 +494221,9 @@
         "v330_c291",
         "v330_c292",
         "v329_xin66",
-        "v330_song483"
+        "v330_song483",
+        "v331_c293",
+        "v331_old116"
       ],
       "sections": [
         {
@@ -492575,6 +494359,27 @@
             "v330_zhou_xingfeng",
             "v329_liu_yan"
           ]
+        },
+        {
+          "id": "v330_wang_jinkui_v331_extension",
+          "title": "为什么征鄂州却回军死于朗州",
+          "text": "应后周命向鄂州进兵时，王进逵经过岳州，潘叔嗣出面犒军，却因随从的诉言而与他生隙。潘叔嗣先转袭朗州，王进逵回军，在武陵城外战败身死。对外出兵需要借路和沿途供给，原有军将的相互猜疑则令本次军事行动很快转向武平军内部。",
+          "kind": "史实与解读",
+          "people": [
+            "v330_zhou_xingfeng",
+            "fd_chairong"
+          ],
+          "events": [
+            "v331_wang_dead",
+            "v331_zhou_wuping",
+            "v330_frontier_posts"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v330_song483",
+            "v331_old116"
+          ]
         }
       ]
     },
@@ -492587,7 +494392,9 @@
         "v330_c291",
         "v330_c292",
         "v329_xin66",
-        "v330_song483"
+        "v330_song483",
+        "v331_c293",
+        "v331_old116"
       ],
       "sections": [
         {
@@ -492721,6 +494528,27 @@
           "people": [
             "v330_wang_jinkui",
             "v329_liu_yan"
+          ]
+        },
+        {
+          "id": "v330_zhou_xingfeng_v331_extension",
+          "title": "王进逵死后，怎样由潭州进入武平军首府",
+          "text": "王进逵奉后周之命攻鄂州时，潘叔嗣袭朗州并杀王进逵，随后派人迎周行逢。周行逢从潭州往朗州，先授潘行军司马，之后令潘到军府并处死他。后周同年七月确认周行逢的武平节度和制置职。朝廷授旄节、进入朗州、处置原有将领是不同步骤。",
+          "kind": "史实与解读",
+          "people": [
+            "v330_wang_jinkui",
+            "fd_chairong"
+          ],
+          "events": [
+            "v331_wang_dead",
+            "v331_zhou_wuping",
+            "v330_frontier_posts"
+          ],
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v330_song483",
+            "v331_old116"
           ]
         }
       ]
@@ -492872,6 +494700,475 @@
             "fd_chairong",
             "fd_guowei",
             "fd_fengdao"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v331_li_gu",
+      "title": "李谷怎样从管军粮走到亲自渡淮",
+      "dek": "在郭威、柴荣时处理营田、河防和军粮，955年领前军渡淮。寿州初围时顾虑浮桥被截而退，随后判寿州行府。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v330_c291"
+      ],
+      "sections": [
+        {
+          "id": "v331_li_gu_v331_1",
+          "title": "从五代的度支、转运到州军",
+          "text": "李谷字惟珍，颍州汝阴人。后晋任过度支等财政职位，也做过北面水陆转运使。军队驻河北要解决兵食、军用和交通，转运职在账册和前线之间调配这些物资。947年后晋降辽、石重贵北迁，李谷曾在路上拜见旧主。辽军撤离恒州后，白再荣围堵李崧等人的住处，索财并拟加害，李谷出面劝阻。旧官和军人在易代初年仍须在城中等待新的任命。李谷随后出仕后汉。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v328_cg_north",
+            "v328_han_reign"
+          ],
+          "people": [
+            "fd_guowei",
+            "fd_chonggui"
+          ]
+        },
+        {
+          "id": "v331_li_gu_v331_2",
+          "title": "河中行营里，转运官为何也要理解军情",
+          "text": "后汉命郭威攻河中，李谷负责西南面行营转运。围攻时间长，河外诸州的粮草要不断转入，长围才有维持条件。郭威起兵进汴后，李谷被任为权判三司，后任宰相。几次官职升迁使他能够从军储实务转向讨论征税范围和政府要不要继续经营营田。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v329_three_commands",
+            "v329_long_siege",
+            "v54_reign_fd_guowei_a"
+          ],
+          "people": [
+            "fd_guowei"
+          ]
+        },
+        {
+          "id": "v331_li_gu_v331_3",
+          "title": "为什么牛皮和营田成了同一任宰相的问题",
+          "text": "《宋史》记李谷按每年所需皮革给出限额，十顷田岁输一皮，余许民家自用。李谷也主张废营田务，把原佃户隶州县。《通鉴》另记张凝先请罢营田，李谷亦以为言。两篇材料可分别看到提出建议的人、批复的皇帝和具体被调整的征收。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v330_hide_tax",
+            "v330_camp_land"
+          ],
+          "people": [
+            "fd_guowei"
+          ]
+        },
+        {
+          "id": "v331_li_gu_v331_4",
+          "title": "从晋阳城下转到黄河堤上",
+          "text": "高平之战时周军一翼退走，李谷曾被乱军所迫而避入山中。柴荣攻晋阳又使李谷先度支军食，随后改判行府。回军后，黄河多处决溢，李谷受命到澶、郓、齐察堤，督修河工。领兵、判署、调粮、监督民夫都是周初临时差遣的实际内容。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v54_m05",
+            "v330_taiyuan_siege",
+            "v330_river_workers"
+          ],
+          "people": [
+            "fd_chairong",
+            "fd_nh_liujun"
+          ]
+        },
+        {
+          "id": "v331_li_gu_v331_5",
+          "title": "正阳浮桥让他如何权衡进退",
+          "text": "955年冬，李谷任淮南前军都部署，由正阳架桥渡淮。前军拿到数处城外战果，寿州仍未开城。南唐有舟师增援，李谷担心淮水涨后桥被攻断，粮道和退路都会失去，遂退保正阳。《旧五代史》又记退军时焚弃军草，有淮北役夫未能随军撤回。出兵之前由谁主持，临战时能否保持补给，不只是前锋走得快慢。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v331_li_front",
+            "v331_zhengyang_cross",
+            "v331_li_withdraws"
+          ],
+          "people": [
+            "fd_chairong",
+            "v331_liu_renshan",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_li_gu_v331_6",
+          "title": "退守之后，为什么还判寿州行府",
+          "text": "柴荣到正阳，改用李重进总管战事，以李谷判寿州行府。后周仍需要有人处理征运、款项和降附州县，度支的工作并未因换帅结束。后来的下蔡浮桥保障河道交通，县州丁夫又在大军之外承担修城等任务。把两次任命放在一起，可见前军统率与战区事务分由不同人负责。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c291"
+          ],
+          "events": [
+            "v331_zhengyang_battle",
+            "v331_shou_renewed",
+            "v331_xiacai_bridge",
+            "v331_xiacai_labor"
+          ],
+          "people": [
+            "fd_chairong",
+            "v331_liu_renshan"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v331_liu_renshan",
+      "title": "刘仁赡怎样在淮南战事中守住寿州",
+      "dek": "曾任南唐鄂州帅、率舟师取岳州，后镇寿州。后周渡淮后分兵守城，在招降、围攻和补给受限之下延续防守。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v329_c290"
+      ],
+      "sections": [
+        {
+          "id": "v331_liu_renshan_v331_1",
+          "title": "守寿州以前在哪里带过水军",
+          "text": "刘仁赡历任南唐黄、袁等州刺史，入掌亲军，又任鄂州一带节度。《旧五代史》说他略通儒术、喜欢读兵书。南唐进入湖南时，他率军取得洞庭湖边的岳州，会合分赴长沙的兵马。后来改镇寿州，水道、陆路、居民和军粮仍需彼此照应。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v329_yuezhou",
+            "v329_tan_relief",
+            "v330_wuping_enters"
+          ],
+          "people": [
+            "fd_nt_jing",
+            "v329_bian_hao"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v331_2",
+          "title": "把浅撤销以后，边防先缺了哪一层",
+          "text": "南唐常在冬日淮水浅时派兵把守可通行的地段，称把浅。寿州监军吴廷绍认为久无动静，不值得费兵粮，主张罢撤。刘仁赡向李璟上表争取维持，未获同意。李谷后来从正阳架桥过淮，寿州守军才在城墙附近与敌交锋，平时的跨河防御已经改变。新的防线依托旧城，后周仍须把近处水道和河桥维持成粮兵入口，才能保持围攻。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v331_li_front",
+            "v331_zhengyang_cross"
+          ],
+          "people": [
+            "fd_nt_jing",
+            "v331_li_gu"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v331_3",
+          "title": "援将刘彦贞为何不应贸然追击",
+          "text": "李谷怕浮桥被唐舟切断，前军向正阳退去。奉命赴寿州的南唐主将刘彦贞见周军撤走，要迅速进追。刘仁赡、张全约希望他不要急于求战。刘彦贞不听，被李重进击败。刘仁赡举兵备城，并接纳退回的张全约等，守军和入援军的指挥条件不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v331_li_withdraws",
+            "v331_zhengyang_battle",
+            "v331_shou_renewed"
+          ],
+          "people": [
+            "v331_li_gu",
+            "fd_chairong",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v331_4",
+          "title": "朝廷使者带来的究竟是哪道话",
+          "text": "后周将正在求和的南唐大臣孙晟带到寿春城下，试图让他劝守将开门。刘仁赡在城墙上向使者致礼，孙晟反劝继续守城。求和的议程、谁担任使者、能不能接管一座仍有守军的城，分别由不同人掌握。寿州守军这次没有因为城外出现本国大臣而交出城防。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v331_sun_at_wall",
+            "v331_six_prefectures"
+          ],
+          "people": [
+            "v331_sun_sheng",
+            "fd_chairong",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v331_5",
+          "title": "后周君主离开以后，周军是不是都走了",
+          "text": "柴荣从淮南返回大梁时，仍让李重进等率兵围城。李继勋营在寿州南，守军趁其防备疏忽出城打击周军，并焚毁攻具。与此同时，南唐能用濠州和下蔡以南的水陆军牵制周军。守城的持续取决于外援会不会抵达，以及城内粮食和士兵还能支持多久。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v331_liu_sortie",
+            "v331_xiacai_bridge",
+            "v331_abandon_yang"
+          ],
+          "people": [
+            "fd_chairong",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v331_6",
+          "title": "为什么不能用扬州的得失概括寿春的结局",
+          "text": "周军一度控制扬、滁等处，南唐也曾取回舒、蕲等地。沿江其他地方的州兵各有调度，寿春围攻继续。周守将向训后来放弃扬州，转兵并围寿春，反映大军分驻越广，断粮和援救的难度越大。地方百姓因军队征敛和剽掠聚众自保，也参与塑造两军都难稳定控制的局面。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v329_c290"
+          ],
+          "events": [
+            "v331_yangzhou",
+            "v331_return_taizhou",
+            "v331_white_armored",
+            "v331_abandon_yang"
+          ],
+          "people": [
+            "v331_li_gu",
+            "fd_chairong",
+            "fd_nt_jing"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v331_sun_sheng",
+      "title": "孙晟在寿春城下与大梁分别面对什么命令",
+      "dek": "先后事李昪、李璟。956年奉使后周，至寿春城下拒劝守将归降，同年在大梁被杀。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
+      ],
+      "sections": [
+        {
+          "id": "v331_sun_sheng_v331_1",
+          "title": "为什么不同史书有时会写作孙忌",
+          "text": "孙晟在陆游《南唐书》里主要用孙忌称呼，其他传本还称孙凤。贯穿几种姓名的是同一段中原经历和后来出使淮南战场的官职。他在中原、吴地之间辗转，后来成为李昪政权的官员。把李昪、李璟和官职同读，有助于对应不同史书所记的人。到淮南战事明显加剧，南唐以宰相级官员出使，这项职分与他此前在中枢的工作有关。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v54_reign_fd_nt_bian_a",
+            "v325_wu_renames",
+            "v54_reign_fd_nt_jing_a"
+          ],
+          "people": [
+            "fd_nt_jing",
+            "fd_nt_bian"
+          ]
+        },
+        {
+          "id": "v331_sun_sheng_v331_2",
+          "title": "在湖南难守时曾怎样参与朝议",
+          "text": "南唐入潭之后，朗州武平军继续拒绝受金陵调遣，又将压力带向长沙。李璟考虑收拢益阳驻军，令刘言受节并节制兵力，孙晟表示赞同。冯延巳担心撤退损国威，意见不同。长沙最终又被武平军取回。孙晟的朝议经历表明持续战争和地方负担本已摆到宰相面前。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v330_bian_retreat",
+            "v330_bian_exile",
+            "v330_wuping_enters"
+          ],
+          "people": [
+            "fd_nt_jing",
+            "v329_liu_yan",
+            "v329_bian_hao"
+          ]
+        },
+        {
+          "id": "v331_sun_sheng_v331_3",
+          "title": "宋齐丘和李德明在和谈中意见为何有别",
+          "text": "955年冬后周军渡淮，李璟先遣王知朗递书，后由钟谟、李德明送表。孙晟和王崇质此后奉表，南唐提出去帝号、割六州与岁输。李德明欲进一层，回金陵劝让全部江北，宋齐丘等不支持，李德明随后遇害。几次来使的身份和条件在战况变化时也跟着调整。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v331_brother_letter",
+            "v331_six_prefectures"
+          ],
+          "people": [
+            "fd_nt_jing",
+            "fd_songqiqiu",
+            "fd_chairong"
+          ]
+        },
+        {
+          "id": "v331_sun_sheng_v331_4",
+          "title": "为什么在寿州城下拒绝替后周招降",
+          "text": "柴荣要孙晟到寿州城外，利用南唐大臣身份让守军降服。刘仁赡在城上戎服行礼，孙晟却劝他守城。《通鉴》和陆游《南唐书》都写下这段话。两书的叙法有差别，但都可以辨认孙晟的双重处境，他奉国书来谈讲和，寿春城墙上的军队仍受南唐将领指挥。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v331_sun_at_wall",
+            "v331_six_prefectures"
+          ],
+          "people": [
+            "v331_liu_renshan",
+            "fd_chairong",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_sun_sheng_v331_5",
+          "title": "被留在后周之后，使者还能不能离开",
+          "text": "南唐谈判团队有人被准回金陵陈说条件，孙晟则留在周。柴荣从淮南返回大梁，孙晟亦到大梁寓居。此前战事未停，江北多个州反复易手，后周仍希望从留周使臣获得南唐内部消息。使臣最初所承载的公开书信与后来被追问的军政信息，并非同一类任务。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v331_abandon_yang",
+            "v331_six_prefectures",
+            "v331_sun_killed"
+          ],
+          "people": [
+            "fd_chairong",
+            "fd_nt_jing",
+            "v331_liu_renshan"
+          ]
+        },
+        {
+          "id": "v331_sun_sheng_v331_6",
+          "title": "处死使臣缘于哪次新的冲突",
+          "text": "南唐送书给李重进，书中有劝其改投南唐之意，李重进上交柴荣。柴荣因此追问孙晟，孙晟未回答，随后被杀。钟谟被贬，后来又受召。部分随员同样遇害，两书人数有别。自寿州城下见守军到大梁遇害，过程跨了数月，不能用一次招降误成当日就处死。",
+          "kind": "史实与解读",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "events": [
+            "v331_sun_killed",
+            "v331_sun_at_wall",
+            "v331_tang_liao"
+          ],
+          "people": [
+            "fd_chairong",
+            "fd_nt_jing",
+            "fd_songqiqiu"
           ]
         }
       ]
@@ -536045,6 +538342,101 @@
         "v329_xin66",
         "v330_song483"
       ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v331_li_gu",
+      "role": "首领前军渡淮，后判寿州行府",
+      "inverse": "遣其领军、改判寿州行府的后周君主",
+      "period": "显德二年前后至淮南初战",
+      "note": "在郭威、柴荣时处理营田、河防和军粮，955年领前军渡淮。寿州初围时顾虑浮桥被截而退，随后判寿州行府。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262"
+      ]
+    },
+    {
+      "from": "fd_guowei",
+      "to": "v331_li_gu",
+      "role": "参与营田与牛皮课调整的三司官",
+      "inverse": "用其理财、纳其建议的后周君主",
+      "period": "显德二年前后至淮南初战",
+      "note": "在郭威、柴荣时处理营田、河防和军粮，955年领前军渡淮。寿州初围时顾虑浮桥被截而退，随后判寿州行府。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v330_c291"
+      ]
+    },
+    {
+      "from": "fd_nt_jing",
+      "to": "v331_liu_renshan",
+      "role": "南唐清淮节度使，在寿州拒周",
+      "inverse": "命其守寿州的南唐君主",
+      "period": "显德二年前后至淮南初战",
+      "note": "曾任南唐鄂州帅、率舟师取岳州，后镇寿州。后周渡淮后分兵守城，在招降、围攻和补给受限之下延续防守。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v331_liu_renshan",
+      "role": "后周攻寿时与围军对峙的南唐主将",
+      "inverse": "至寿州城下督军的对方君主",
+      "period": "显德二年前后至淮南初战",
+      "note": "曾任南唐鄂州帅、率舟师取岳州，后镇寿州。后周渡淮后分兵守城，在招降、围攻和补给受限之下延续防守。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262"
+      ]
+    },
+    {
+      "from": "fd_nt_jing",
+      "to": "v331_sun_sheng",
+      "role": "奉表赴后周求和的南唐宰相",
+      "inverse": "遣其与王崇质出使的南唐君主",
+      "period": "显德二年前后至淮南初战",
+      "note": "先后事李昪、李璟。956年奉使后周，至寿春城下拒劝守将归降，同年在大梁被杀。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v331_sun_sheng",
+      "role": "被留在后周、拒报南唐军情的使臣",
+      "inverse": "下令招谕寿春并在大梁处死孙晟的周主",
+      "period": "显德二年前后至淮南初战",
+      "note": "先后事李昪、李璟。956年奉使后周，至寿春城下拒劝守将归降，同年在大梁被杀。",
+      "sources": [
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_nt11"
+      ]
     }
   ],
   "dynasties": [
@@ -538761,6 +541153,70 @@
             "v330_obj_wuping",
             "v330_obj_water"
           ]
+        },
+        {
+          "id": "fd-shizong-copper-capital-955-956",
+          "title": "显德初政怎样落到寺院、铜器和街巷",
+          "text": "柴荣即位后的第二年，朝廷先处理漕运的亏耗和州县官举荐，又准逃户田庄暂由他人承佃纳租，依本户回归的时限退还一定比例。开封城中空间不足，四月先标定外城范围。同年另有拓宽街路和迁移坟地的记事，次年大规模征夫施工，城市扩展由放线、征役和分配土地等阶段组成。\n\n955年五月朝廷按敕额等条件停废或保留寺院，调整授戒和僧籍，部分僧尼并入保留寺院。九月又颁铜禁，设监铸钱，令限期交纳部分铜像、铜器。铜镜和寺观钟磬等有保留规定。寺院编制和铜料征收并用，在时间、实施对象和操作上有分别。周元通宝的钱文、背纹可与唐开元钱对读，诏书提供的是官铸制度与可能的铜来源。\n\n王朴在开封府参与经度城郭，又与王处讷撰《显德钦天历》。后周仍要承担修河、征调兵工的支出，次年令夏秋税起征时点分别考虑收获和纺织所需时间。制度条令的实际影响，可以从州县户、工役与寺院分别追踪。",
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v331_hui12",
+            "v331_hui27",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_outer",
+            "v331_coin",
+            "v331_old128"
+          ],
+          "readings": [
+            "v331_obj_copper",
+            "v331_obj_coin",
+            "v331_obj_capital"
+          ]
+        },
+        {
+          "id": "fd-qin-feng-cheng-jie-955",
+          "title": "大散关出兵以后，后蜀为何失去四州",
+          "text": "秦、成、阶曾在后晋末年由何重建交给后蜀，凤州另经兵事换属。河东高平战后，柴荣收到关于秦州的进言。955年王景、向训自大散关进入相邻山地，先争诸寨；孟昶派李廷珪、高彦俦等应战，周军曾在威武城附近受挫。蜀军后来还分兵去马岭、唐仓和黄花谷，试图截断进军所依赖的粮道。\n\n黄花谷至唐仓连战以后，蜀军撤保青泥岭。韩继勋退回成都，秦州判官赵玭纳降，成、阶随后归周。凤州守军战到冬季，王环被俘。几处州城的决定有先有后，史籍对克城与奏报也各有纪日。\n\n军队易手后，周廷赦四州，停两税以外一批旧征，准部分降卒择去留。孟昶转而加强剑门、白帝守防，开始铸铁钱。此前秦凤被俘的又有人员随周军赴淮，另一些转而降唐。通过俘军、税役和币材，能看到一场边地战事怎样继续影响邻近地区的治理。",
+          "sources": [
+            "v330_c292",
+            "v331_old115",
+            "v328_c286",
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_hui27"
+          ],
+          "readings": [
+            "v331_obj_qin"
+          ]
+        },
+        {
+          "id": "fd-huainan-first-siege-955-956",
+          "title": "淮南开战后，为什么寿春仍然久围不下",
+          "text": "南唐罢冬季把浅，刘仁赡反对未被采纳。后周前军主帅李谷从正阳架桥渡淮，围寿州受阻时又担心水军截桥，先退回正阳。南唐援将刘彦贞进追，在正阳以东败给李重进。柴荣亲临寿州，派使安抚返回村落的农户，随后将浮桥移下蔡，并征发各州丁夫围城。\n\n两军沿淮争渡、江南江北多处开战。后周一度攻入滁州、扬州，吴越攻常州，后被南唐援军所退。向周求和的南唐使团先愿以兄事周，再提出割六州；周朝要求江北全部州郡。孙晟到寿春城下未劝开城，后来被处死。此时南唐遣使海路向辽求兵，辽未如南唐所望出兵。\n\n956年寿春仍守，南唐又恢复一批州城。淮南民户先后承受茶盐博征、营田负担、军队俘掠，有些聚众自守，时人称白甲军。后周从扬州、滁州调兵回寿春。孤城、浮桥、军粮和居民选择决定一处城得以维持多久，并可解释周唐局势为何直到后来才收束。",
+          "sources": [
+            "v330_c292",
+            "v331_c293",
+            "v331_old115",
+            "v331_old116",
+            "v331_old129",
+            "v331_song262",
+            "v330_c292",
+            "v331_c293",
+            "v330_song483",
+            "v331_old116",
+            "v331_nt11"
+          ],
+          "readings": [
+            "v331_obj_shou",
+            "v331_obj_envoys",
+            "v331_obj_east"
+          ]
         }
       ],
       "sources": [
@@ -538945,7 +541401,18 @@
         "v330_hui8",
         "v330_tomb",
         "v330_c292",
-        "v330_song483"
+        "v330_song483",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116",
+        "v331_outer",
+        "v331_coin",
+        "v331_old128",
+        "v331_old129",
+        "v331_song262",
+        "v331_nt11"
       ]
     },
     {
@@ -555748,7 +558215,8 @@
         "v329_li_shouzhen",
         "v330_wang_jun",
         "v330_wang_jinkui",
-        "v330_zhou_xingfeng"
+        "v330_zhou_xingfeng",
+        "v331_li_gu"
       ],
       "events": [
         "v54_p05",
@@ -555833,7 +558301,10 @@
         "fd_ls_mengchang",
         "fd_nt_jing",
         "fd_guowei",
-        "v330_wang_jun"
+        "v330_wang_jun",
+        "v331_li_gu",
+        "v331_liu_renshan",
+        "v331_sun_sheng"
       ],
       "events": [
         "v54_m05",
@@ -555849,7 +558320,52 @@
         "v330_xinkou",
         "v330_withdraw_taiyuan",
         "v330_army_selection",
-        "v330_river_workers"
+        "v330_river_workers",
+        "v331_grain_shipping",
+        "v331_nominate_county",
+        "v331_huluriver",
+        "v331_seek_counsel",
+        "v331_city_plan",
+        "v331_strategy",
+        "v331_west_march",
+        "v54_s07",
+        "v331_weiwu",
+        "v331_review_cases",
+        "v331_copper_edict",
+        "v331_huanghua",
+        "v331_qin_defects",
+        "v331_cheng_defects",
+        "v331_li_front",
+        "v331_bian_channel",
+        "v331_feng_falls",
+        "v331_four_prefectures",
+        "v331_zhengyang_cross",
+        "v331_capital_labor",
+        "v331_li_withdraws",
+        "v331_villagers_return",
+        "v331_zhengyang_battle",
+        "v331_shou_renewed",
+        "v331_xiacai_bridge",
+        "v331_chuzhou",
+        "v331_brother_letter",
+        "v331_yangzhou",
+        "v331_sun_at_wall",
+        "v331_six_prefectures",
+        "v331_wang_dead",
+        "v331_return_taizhou",
+        "v331_liu_sortie",
+        "v331_huai_tax",
+        "v331_zhou_wuping",
+        "v331_white_armored",
+        "v331_abandon_yang",
+        "v331_calendar",
+        "v331_grain_calendar",
+        "v331_sun_killed",
+        "v331_chen_tuan",
+        "v331_xiacai_labor",
+        "v331_flight_land",
+        "v331_exam_change",
+        "v331_cross_armies"
       ],
       "sources": [
         "v54_new",
@@ -555862,7 +558378,20 @@
         "v330_c292",
         "v330_liao6",
         "v330_xin70",
-        "v330_tomb"
+        "v330_tomb",
+        "v331_old115",
+        "v331_hui12",
+        "v331_hui27",
+        "v331_c293",
+        "v331_old116",
+        "v331_old128",
+        "v331_outer",
+        "v328_c286",
+        "v331_coin",
+        "v331_old129",
+        "v331_song262",
+        "v331_nt11",
+        "v330_song483"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -556191,7 +558720,9 @@
         "v328_wang_jixun",
         "v329_bian_hao",
         "v329_liu_yan",
-        "v330_wang_jinkui"
+        "v330_wang_jinkui",
+        "v331_liu_renshan",
+        "v331_sun_sheng"
       ],
       "events": [
         "v54_p08",
@@ -556233,7 +558764,30 @@
         "v330_wuping_enters",
         "v330_bian_exile",
         "v330_huai_drought",
-        "v330_huai_carts"
+        "v330_huai_carts",
+        "v331_li_front",
+        "v331_zhengyang_cross",
+        "v331_li_withdraws",
+        "v331_villagers_return",
+        "v331_zhengyang_battle",
+        "v331_shou_renewed",
+        "v331_xiacai_bridge",
+        "v331_chuzhou",
+        "v331_brother_letter",
+        "v331_yangzhou",
+        "v331_yang_family",
+        "v331_sun_at_wall",
+        "v331_six_prefectures",
+        "v331_changzhou",
+        "v331_return_taizhou",
+        "v331_liu_sortie",
+        "v331_huai_tax",
+        "v331_white_armored",
+        "v331_abandon_yang",
+        "v331_sun_killed",
+        "v331_cross_armies",
+        "v331_xiang_fiscal",
+        "v331_tang_liao"
       ],
       "sources": [
         "v54_new",
@@ -556260,7 +558814,14 @@
         "v330_song483",
         "v330_old112",
         "v330_old113",
-        "v330_old130"
+        "v330_old130",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116",
+        "v331_old129",
+        "v331_song262",
+        "v331_nt11",
+        "v330_liao6"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -557195,7 +559756,15 @@
         "v328_qin_shu",
         "v329_fengxiang_end",
         "v330_shu_flood",
-        "v330_shu_books"
+        "v330_shu_books",
+        "v331_west_march",
+        "v331_weiwu",
+        "v331_huanghua",
+        "v331_qin_defects",
+        "v331_cheng_defects",
+        "v331_shu_iron",
+        "v331_feng_falls",
+        "v331_four_prefectures"
       ],
       "sources": [
         "v54_new",
@@ -557224,7 +559793,9 @@
         "v330_song483",
         "v330_hui8",
         "v324_lib",
-        "v286_museum"
+        "v286_museum",
+        "v331_old115",
+        "v331_hui27"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -557470,14 +560041,19 @@
         "v54_reign_fd_wy_hongchu_a",
         "v54_m08",
         "v54_c06",
-        "v329_wuyue_fields"
+        "v329_wuyue_fields",
+        "v331_changzhou"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
         "v54_kaogu",
         "v329_c288",
-        "v307_calendar"
+        "v307_calendar",
+        "v330_c292",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -558008,7 +560584,9 @@
         "v54_m05",
         "v330_taiyuan_siege",
         "v330_xinkou",
-        "v330_withdraw_taiyuan"
+        "v330_withdraw_taiyuan",
+        "v331_huluriver",
+        "v331_tang_liao"
       ],
       "sources": [
         "v55_liaoshi",
@@ -558030,7 +560608,10 @@
         "v330_old114",
         "v330_xin70",
         "v54_zztj",
-        "v54_new"
+        "v54_new",
+        "v331_c293",
+        "v331_old115",
+        "v331_old116"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
