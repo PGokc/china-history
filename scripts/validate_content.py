@@ -1565,7 +1565,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1797,6 +1797,8 @@ if d['version']>=96:
   expected.extend(['fd-luzhou-baixiang','fd-southern-states-908'])
  if d['version']>=291:
   expected.extend(['fd-liang-court-hebei','fd-shu-southern-913'])
+ if d['version']>=292:
+  expected.extend(['fd-weibo-915','fd-routes-and-shence'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1876,7 +1878,10 @@ if d['version']>=98:
 
 if d['version']>=99:
  profile=next(profile for profile in d['dynastyProfiles'] if profile['id']=='song_liao_xia_jin')
- assert [section['id'] for section in profile['sections']]==['slxj-world','slxj-governance','slxj-networks','slxj-society','slxj-transition']
+ expected=['slxj-world','slxj-governance','slxj-networks','slxj-society','slxj-transition']
+ if d['version']>=292:
+  expected.append('slxj-khitan-founding')
+ assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
  required_sources={
@@ -1913,6 +1918,7 @@ if d['version']>=100:
  for pid in liao_ids:
   article=articles[pid]
   sections=article['sections']
+  sections=[section for section in sections if not section['id'].startswith(f'{pid}_v318_')]
   assert len(sections)==5 and all(section['id']==f'{pid}-v126-{index}' for index,section in enumerate(sections,1)),(pid,'wrong section structure')
   assert all(section['title'] not in seen_titles for section in sections),(pid,'cross-person repeated title')
   seen_titles.update(section['title'] for section in sections)
@@ -7991,7 +7997,7 @@ if d['version'] >= 290:
  tomb = next(row for row in d['tombs'] if row['id'] == 'v316_yongling')
  assert tomb['person'] == 'fd_fs_wangjian' and tomb['title'] == '永陵' and '成都' in tomb['location']
  for pid in ('fd_lisizhao', 'fd_yankeqiu', 'fd_gaoyu_chu', 'fd_liuzhijun'):
-  sections = articles[pid]['sections']
+  sections = [section for section in articles[pid]['sections'] if section['id'].startswith(pid + '_v316_')]
   assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
                                    for section in sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
@@ -8044,3 +8050,48 @@ if d['version'] >= 291:
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(eid in event['objects'] for event in records.values()) for eid, item in items.items())
  print('V291 PASS: 40 linked events, five biographies, seven readings, two dynasty chapters, Xuanling and two winter rollovers')
+
+if d['version'] >= 292:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v318_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v318_')}
+ assert len(records) == 44 and len(items) == 7
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for name, date in {
+  'mutiny': '乾化五年三月29日（915）', 'seal': '天祐十二年六月1日（915）',
+  'liang_era': '贞明元年十一月9日（915）', 'tongzheng': '永平五年十二月21日（916）',
+  'shence': '神册元年二月11日（916）', 'han_dynasty': '通正元年十二月27日（917）',
+  'nanping': '乾化五年至贞明元年（915）', 'min_lead': '贞明二年（916）',
+ }.items():
+  assert records['v318_' + name]['year'] == date, name
+ assert {eid for eid, row in records.items() if 'lunarYear' in row} == {'v318_tongzheng', 'v318_han_dynasty'}
+ assert (records['v318_tongzheng']['lunarYear'], records['v318_han_dynasty']['lunarYear']) == (915, 916)
+ assert '十斛是奏文所请' in records['v318_shen_grain']['impact']
+ assert all(phrase in records['v318_yuancheng']['impact'] for phrase in ('二月', '正月', '三月'))
+ assert all(phrase in records['v318_capture_two']['body'] for phrase in ('蔚州', '朔州'))
+ assert all(phrase in records['v318_shence']['body'] for phrase in ('丙戌朔', '丙申'))
+ assert not set(records) & set(contexts['fd_cunxu']['events'])
+ assert {'v318_split', 'v318_mutiny', 'v318_yuancheng'} <= set(contexts['fd_youzheng']['events'])
+ assert {'v318_shence', 'v318_han_settlement', 'v318_capture_two'} <= set(contexts['s_liao_taizu']['events'])
+ assert 'fd_sang_weihan' not in events['v54_m02']['people']
+ assert all('v54_m02' not in contexts[pid]['events'] for pid in (
+  'fd_min_shenzhi','fd_wy_qianliu','fd_wu_longyan','fd_chu_mayin','fd_fs_wangjian'
+ ))
+ assert 'v318_min_aid' in contexts['fd_min_shenzhi']['events']
+ for pid in ('fd_hedelun', 'fd_kongqian', 'fd_wangyanzhang', 's_liao_han_yanhui'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
+ assert [eid for eid, item in items.items() if not item['isTopic']] == ['v318_obj_turtle']
+ assert {'v318_report', 'v318_study', 'v318_survey'} <= set(items['v318_obj_turtle']['sources'])
+ profiles = {row['id']: row for row in d['dynastyProfiles']}
+ five_links = [item for row in profiles['five_dynasties']['sections']
+               if row['id'] in {'fd-weibo-915', 'fd-routes-and-shence'} for item in row['readings']]
+ assert len(five_links) == len(items) and set(five_links) == items.keys()
+ liao_chapter = next(row for row in profiles['song_liao_xia_jin']['sections'] if row['id'] == 'slxj-khitan-founding')
+ assert set(liao_chapter['readings']) == {'v318_obj_shence', 'v318_obj_turtle'}
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(eid in event['objects'] for event in records.values()) for eid, item in items.items())
+ print('V292 PASS: 44 linked events, four biographies, six topics, the Liao stele site and two winter rollovers')

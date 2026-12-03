@@ -6736,6 +6736,118 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV318WeiboMutinyLinksFamilyTransfersToTheNewGarrison() {
+        let app = openSearchEvent("魏州军户怨迁", id: "v318_mutiny")
+        XCTAssertTrue(app.staticTexts["乾化五年三月29日（915）"].exists)
+        openEventGuide("v318_obj_weibo", title: "魏博分镇为何使军户不肯迁走", in: app)
+        assertReadingText("迁走的军户却有老幼和亲邻", also: "分财分兵", in: app)
+        assertReadingText("六月朔贺德伦才把印节交给李存勖", also: "相州等地仍需另取", in: app)
+        let profile = app.buttons["explore_fd_hedelun"]
+        revealAboveTabBar(profile, in: app)
+        shot("v318-weibo-reading", app)
+        profile.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "贺德伦")
+    }
+
+    @MainActor func testV318GrainRequestDoesNotBecomeAnAllocation() {
+        let app = openSearchEvent("莘县梁军缺粮", id: "v318_shen_grain")
+        openEventGuide("v318_obj_grain", title: "晋梁在河上作战，粮从哪里来", in: app)
+        assertReadingText("十斛。这是将领奏对", also: "史书未说足数发放", in: app)
+        assertReadingText("府库已耗", also: "六州困于催税", in: app)
+        shot("v318-army-grain", app)
+    }
+
+    @MainActor func testV318BeizhouDistinguishesPetitionAndLabor() {
+        let app = openSearchEvent("贝州居民请求围城护耕", id: "v318_ditch")
+        openEventGuide("v318_obj_beizhou", title: "贝州从护耕请求走到长期围城", in: app)
+        assertReadingText("州民请求堑城以安农耕", also: "八县实际分担的工役", in: app)
+        assertReadingText("编年记城中缺粮", also: "没有同期名簿可验证", in: app)
+        shot("v318-beizhou-siege", app)
+    }
+
+    @MainActor func testV318ShenceDistinguishesThePetitionAndTheAccessionCeremony() {
+        let app = openSearchEvent("耶律阿保机在龙化州", id: "v318_shence")
+        XCTAssertTrue(app.staticTexts["神册元年二月11日（916）"].exists)
+        shot("v318-shence-date", app)
+        openEventGuide("v318_obj_shence", title: "契丹开国为何会有907与916两种写法", in: app)
+        assertReadingText("二月丙戌朔记群臣请上尊号", also: "初一与十一", in: app)
+        let related = app.buttons["explore_s_liao_han_yanhui"]
+        revealAboveTabBar(related, in: app)
+        shot("v318-shence-sources", app)
+        related.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "韩延徽")
+    }
+
+    @MainActor func testV318SteleRemainsLeadToTheExcavationCatalogue() {
+        let app = openSearchEvent("契丹军俘晋振武节度使", id: "v318_capture_two")
+        assertReadingText("攻蔚州", also: "破朔州", in: app)
+        openEventGuide("v318_obj_turtle", title: "辽祖陵龟趺山碑楼基址与太祖纪功碑残片", in: app)
+        assertReadingText("由于石块破碎", also: "完整日次不能直接读出", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let report = app.buttons["source_v318_report"]
+        revealAboveTabBar(report, in: app)
+        XCTAssertTrue(report.label.contains("辽祖陵"))
+        shot("v318-stele-excavation", app)
+    }
+
+    @MainActor func testV318DynastyContentsLinkToTheWeiboGarrisonReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-weibo-915"]
+        reach(chapter, in: app, attempts: 20)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v318_obj_grain"]
+        revealAboveTabBar(reading, in: app)
+        shot("v318-weibo-guide", app)
+        reading.tap()
+        assertReadingText("府库已耗", also: "六州困于催税", in: app)
+    }
+
+    @MainActor func testV318NewShuEraRetainsPreviousLunarYear() {
+        let app = openSearchEvent("前蜀颁诏次年改元天汉", id: "v318_han_dynasty")
+        XCTAssertTrue(app.staticTexts["通正元年十二月27日（917）"].exists)
+        assertReadingText("以通正元年旧历系此诏", also: "已入公元917年", in: app)
+        shot("v318-shu-rollover", app)
+    }
+
+    @MainActor func testV318MinReliefLinksTheHistoricalRegionalActors() {
+        let app = openSearchEvent("闽兵屯雩都", id: "v318_min_aid")
+        XCTAssertTrue(app.staticTexts["贞明四年七月（918）"].exists)
+        assertReadingText("闽军屯雩都", also: "吴越兵另攻信州", in: app)
+        openEventGuide("v318_obj_routes", title: "东南贡使如何经福建与湖南赴梁", in: app)
+        assertReadingText("在汀州宁化置铅场", also: "主要流通范围", in: app)
+        shot("v318-southeast-routes", app)
+    }
+
+    @MainActor func testV318SongLiaoContentsReachTheSharedFoundingReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-khitan-founding"]
+        reach(chapter, in: app, attempts: 15)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v318_obj_shence"]
+        revealAboveTabBar(reading, in: app)
+        shot("v318-liao-guide", app)
+        reading.tap()
+        assertReadingText("二月丙戌朔记群臣请上尊号", also: "初一与十一", in: app)
+    }
+
     @MainActor func testV317LiangAccessionDistinguishesConcealedDeathFromEnthronement() {
         let app = openSearchEvent("朱友珪发丧", id: "v317_gui_reign")
         XCTAssertTrue(app.staticTexts["乾化二年六月5日（912）"].exists)
