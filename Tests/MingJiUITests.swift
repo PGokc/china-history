@@ -6736,6 +6736,95 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV328ZhongduDistinguishesArmySurrenderFromCourtSubmission() {
+        let app = openSearchEvent("率后晋北军降契丹", id: "v328_zhongdu_surrender")
+        XCTAssertTrue(app.staticTexts["开运三年十二月10日（947）"].exists)
+        openEventGuide("v328_obj_military", title: "阳城能脱围，中渡桥为何全军归降", in: app)
+        assertReadingText("开运三年十二月丙寅", also: "石重贵奉表、辽主入汴各在其后", in: app)
+        shot("v328-zhongdu", app)
+    }
+
+    @MainActor func testV328StoneInscriptionLinksPortInstitutionsToItsOwnDate() {
+        let app = openSearchEvent("泉州开元寺立保大四年石经幢", id: "v328_quanzhou_stele")
+        XCTAssertTrue(app.staticTexts["保大四年（946）"].exists)
+        openEventGuide("v328_obj_stele", title: "王继勋造佛顶尊胜陀罗尼石经幢", in: app)
+        assertReadingText("榷利院、海路都指挥", also: "施主姓名与官衔", in: app)
+        assertReadingText("北宋元祐二年", also: "1087年", in: app)
+        shot("v328-stele", app)
+    }
+
+    @MainActor func testV328StraitReadingDistinguishesJianzhouAndFuzhou() {
+        let app = openSearchEvent("南唐攻克建州，王延政出降", id: "v54_reign_fd_min_yanzheng_b")
+        XCTAssertTrue(app.staticTexts["开运二年八月24日（945）"].exists)
+        openEventGuide("v328_obj_strait", title: "闽亡之后，建州、福州、泉州分别归谁", in: app)
+        assertReadingText("福州已有一套不同的驻军和长官", also: "赐名弘义", in: app)
+        shot("v328-strait", app)
+    }
+
+    @MainActor func testV328TaiyuanAccessionLinksToTheLaterHanNamingEdict() {
+        let app = openSearchEvent("刘知远在晋阳即位", id: "v54_reign_fd_zhiyuan_a")
+        XCTAssertTrue(app.staticTexts["天福十二年二月15日（947）"].exists)
+        openEventGuide("v328_obj_taiyuan", title: "晋阳即位以后，后汉怎样接住汴州", in: app)
+        assertReadingText("自称天福十二年", also: "停止为契丹括钱率帛", in: app)
+        assertReadingText("才颁赦称汉", also: "复以汴州为东京", in: app)
+        shot("v328-han", app)
+    }
+
+    @MainActor func testV328TaizongDeathPreservesTheConflictingDays() {
+        let app = openSearchEvent("耶律德光北归途中去世", id: "v55_reign_s_liao_taizong_b")
+        XCTAssertTrue(app.staticTexts["大同元年四月（947）"].exists)
+        assertReadingText("杀胡林", also: "丁丑、栾城", in: app)
+        openEventGuide("v63_obj_huailing", title: "怀陵的两位皇帝", in: app)
+        assertReadingText("九月壬子朔葬怀陵", also: "同一陵区", in: app)
+        shot("v328-huailing", app)
+    }
+
+    @MainActor func testV328LiRendaBiographyExplainsHisSeveralNames() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李仁达")
+        let result = app.buttons["search_person_v328_li_renda"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示李仁达") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["弘义、达与孺赟是同一个人吗"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("李仁达被南唐赐名弘义", also: "孺赟", in: app)
+        shot("v328-li", app)
+    }
+
+    @MainActor func testV328MacroReadingReachesThePortInscriptionAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-fuzhou-quanzhou-after-min-945-947"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v328_obj_stele"]
+        revealAboveTabBar(reading, in: app)
+        shot("v328-dynasty", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["王继勋造佛顶尊胜陀罗尼石经幢"].waitForExistence(timeout: 8))
+    }
+
+    @MainActor func testV328LiaoSuccessionKeepsEnthronementAndEraChangeSeparate() {
+        let app = openSearchEvent("耶律阮行柴册礼", id: "v328_tianlu")
+        XCTAssertTrue(app.staticTexts["天禄元年九月16日（947）"].exists)
+        openEventGuide("v328_obj_succession", title: "从恒州继立到怀陵安葬，辽廷怎样交接", in: app)
+        assertReadingText("两军在横渡对峙", also: "改元天禄", in: app)
+        shot("v328-succession", app)
+    }
+
     @MainActor func testV327ZhenzhouAndXiangzhouRemainDistinct() {
         let app = openSearchEvent("镇州水门被打开", id: "v327_zhenzhou_taken")
         XCTAssertTrue(app.staticTexts["天福七年正月2日（942）"].exists)
