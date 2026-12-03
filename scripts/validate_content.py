@@ -1579,7 +1579,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326, 327))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1829,6 +1829,8 @@ if d['version']>=96:
   expected.extend(['fd-taiyuan-luoyang-936','fd-jiangdu-jinling-937'])
  if d['version']>=300:
   expected.extend(['fd-weibo-kaifeng-938-941','fd-min-jiangnan-wuyue-938-941'])
+ if d['version']>=301:
+  expected.extend(['fd-later-jin-war-and-famine-942-944','fd-min-nantang-and-han-942-944'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1917,6 +1919,8 @@ if d['version']>=99:
   expected.append('slxj-yanyun-handoff-936-938')
  if d['version']>=300:
   expected.append('slxj-officials-on-border-939-941')
+ if d['version']>=301:
+  expected.append('slxj-later-jin-chanzhou-942-944')
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -8505,7 +8509,8 @@ if d['version'] >= 300:
             for row in d['familyLinks'])
  added_people = {'v326_fan_yanguang', 'v326_yang_guangyuan', 'v326_li_jinquan', 'v326_gongmu_ma', 'v326_peng_shichou'}
  assert added_people == {pid for pid in people if pid.startswith('v326_')}
- assert all(len(articles[pid]['sections']) == 5 for pid in added_people)
+ assert all(sum(section['id'].startswith(f'{pid}_v326_') for section in articles[pid]['sections']) == 5
+            for pid in added_people)
  chapters = {'fd-weibo-kaifeng-938-941', 'fd-min-jiangnan-wuyue-938-941', 'slxj-officials-on-border-939-941'}
  linked = {item for profile in d['dynastyProfiles'] for row in profile['sections'] if row['id'] in chapters
            for item in row['readings']}
@@ -8514,3 +8519,44 @@ if d['version'] >= 300:
  assert all(all(eid in events for eid in section['events'])
             for pid in added_people for section in articles[pid]['sections'])
  print('V300 PASS: 49 new events, five biographies, three macro readings, two artefacts, Kangling and crossover dates')
+
+if d['version'] >= 301:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v327_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v327_obj_')}
+ assert len(records) == 37 and len(items) == 7
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and set(row['people']) == set(row['peopleRoles']) and 'v307_calendar' in row['sources']
+            for row in records.values())
+ for eid, date, civil, lunar in [
+  ('v327_zhenzhou_taken', '天福七年正月2日（942）', 942, None),
+  ('v327_shaojin', '天福七年六月13日（942）', 942, None),
+  ('v54_reign_fd_nt_bian_b', '升元七年二月22日（943）', 943, None),
+  ('v54_reign_fd_nt_jing_a', '保大元年三月（943）', 943, None),
+  ('v327_chanzhou', '天福九年三月1日（944）', 944, None),
+  ('v327_kaiyun', '开运元年七月1日（944）', 944, None),
+  ('v327_qingzhou_yields', '开运元年十二月19日（945）', 945, 944),
+  ('v327_yang_death', '开运元年闰十二月5日（945）', 945, 944),
+  ('v54_reign_fd_min_wenjin_b', '开运元年闰十二月27日（945）', 945, 944),
+  ('v327_fuzhou_wenjin_end', '开运元年闰十二月29日（945）', 945, 944),
+ ]:
+  assert (events[eid]['year'], events[eid]['sortYear'], events[eid].get('lunarYear')) == (date, civil, lunar), eid
+ assert {'v327_c284', 'v325_liao4'} <= set(records['v327_chanzhou']['sources'])
+ assert all(term in items['v327_obj_border']['body'] for term in ('契丹突破晋军东面', '退至远营', '贝州'))
+ mold = items['v327_obj_mold']
+ assert mold['isTopic'] is False and mold['symbol'] == 'circle.grid.cross' and 'v327_mold' in mold['sources']
+ assert all(term in mold['body'] for term in ('承天寺','仰月纹','泉州海外交通史博物馆','一当铅钱百','一当十'))
+ assert 'v327_mold' in records['v327_min_iron']['sources'] and 'v327_mold' in records['v327_tiande_iron']['sources']
+ assert '南汉光天元年' in records['v327_han_kangling']['year']
+ assert 'v327_kang' in next(row for row in d['tombs'] if row['id'] == 'v319_han_kangling')['sources']
+ biographies = {'v327_an_chongrong', 'v327_an_congjin', 'v327_du_chongwei'}
+ assert biographies == {pid for pid in people if pid.startswith('v327_')}
+ assert all(sum(section['id'].startswith(f'{pid}_v327_') for section in articles[pid]['sections']) == 6
+            for pid in biographies)
+ assert all(section['sources'] and section['events'] and section['people']
+            for pid in biographies for section in articles[pid]['sections'])
+ chapters = {'fd-later-jin-war-and-famine-942-944','fd-min-nantang-and-han-942-944','slxj-later-jin-chanzhou-942-944'}
+ linked = {item for profile in d['dynastyProfiles'] for row in profile['sections'] if row['id'] in chapters
+           for item in row['readings']}
+ assert items.keys() <= linked and 'v319_obj_kangling_stone' in linked
+ assert all(any(oid in event.get('objects', []) for event in d['events']) for oid in items)
+ print('V301 PASS: 37 events, three biographies, six topics, one catalogued coin mould and three macro chapters')

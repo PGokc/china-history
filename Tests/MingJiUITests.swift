@@ -6736,6 +6736,102 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV327ZhenzhouAndXiangzhouRemainDistinct() {
+        let app = openSearchEvent("镇州水门被打开", id: "v327_zhenzhou_taken")
+        XCTAssertTrue(app.staticTexts["天福七年正月2日（942）"].exists)
+        openEventGuide("v327_obj_two_an", title: "镇州与襄州，为什么有两场不同的围城", in: app)
+        assertReadingText("成德节帅安重荣", also: "山南东道节帅安从进", in: app)
+        assertReadingText("镇州失守在正月", also: "襄州失守在八月", in: app)
+        shot("v327-two-an", app)
+    }
+
+    @MainActor func testV327ChanzhouKeepsBothHistoricalAccounts() {
+        let app = openSearchEvent("晋与契丹战于澶州", id: "v327_chanzhou")
+        XCTAssertTrue(app.staticTexts["天福九年三月1日（944）"].exists)
+        openEventGuide("v327_obj_border", title: "从告丧国书到澶州河桥", in: app)
+        assertReadingText("强调契丹突破晋军东面", also: "两书对战局的判断不同", in: app)
+        shot("v327-chanzhou", app)
+    }
+
+    @MainActor func testV327GrainEventLinksToRuralLaborAndRiverWorks() {
+        let app = openSearchEvent("分使诸道括民谷", id: "v327_grain_order")
+        openEventGuide("v327_obj_finance", title: "盐商、谷仓与乡兵怎样承担军费", in: app)
+        assertReadingText("恒州一度在免括名单内", also: "杜重威又请恢复征收", in: app)
+        assertReadingText("滑州河决浸及五州", also: "调丁夫修塞", in: app)
+        shot("v327-grain", app)
+    }
+
+    @MainActor func testV327CoinMoldKeepsMuseumAndDenominationEvidence() {
+        let app = openSearchEvent("闽铸永隆通宝大铁钱", id: "v327_min_iron")
+        openEventGuide("v327_obj_mold", title: "永隆通宝陶钱范", in: app)
+        XCTAssertTrue(app.staticTexts["器物"].exists)
+        assertReadingText("泉州海外交通史博物馆藏有", also: "厚1.6厘米", in: app)
+        assertReadingText("大铁钱一当铅钱百", also: "大铁钱一当十", in: app)
+        shot("v327-mold", app)
+    }
+
+    @MainActor func testV327MinChangesRetainIntercalaryCivilYear() {
+        let app = openSearchEvent("福州朱文进和连重遇", id: "v327_fuzhou_wenjin_end")
+        XCTAssertTrue(app.staticTexts["开运元年闰十二月29日（945）"].exists)
+        assertReadingText("公元已进945年", also: "《新五代史》", in: app)
+        shot("v327-min-end", app)
+    }
+
+    @MainActor func testV327SouthernHanKanglingShowsTwoEraNames() {
+        let app = openSearchEvent("南汉刘龑葬广州康陵", id: "v327_han_kangling")
+        XCTAssertTrue(app.staticTexts["南汉光天元年九月（942）"].exists)
+        openEventGuide("v327_obj_lingnan", title: "番禺由刘龑到刘晟，继位经过几道手续", in: app)
+        assertReadingText("大有十五年四月", also: "光天元年九月", in: app)
+        shot("v327-han", app)
+    }
+
+    @MainActor func testV327DuChongweiBiographyCanJumpToTheFiscalEvidence() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杜重威")
+        let result = app.buttons["search_person_v327_du_chongwei"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示杜重威") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["恒州获准免括，杜重威为什么再请取粮"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("恒、定因尤其饥困本获豁免", also: "请照其他州例", in: app)
+        shot("v327-du", app)
+    }
+
+    @MainActor func testV327NanTangRegencyPrecedesTheNewEra() {
+        let app = openSearchEvent("李昪病逝，李璟奉命监国", id: "v54_reign_fd_nt_bian_b")
+        XCTAssertTrue(app.staticTexts["升元七年二月22日（943）"].exists)
+        assertReadingText("正式即位、改元保大在三月", also: "南京江宁钦陵", in: app)
+        openEventGuide("v327_obj_jinling", title: "李璟即位时，金陵朝廷有哪些争论", in: app)
+        assertReadingText("先帝曾出府钱赎回被卖者", also: "已经发布的遗诏没有因此改变", in: app)
+        shot("v327-nantang", app)
+    }
+
+    @MainActor func testV327MacroReadingShowsTheQuanzhouCoinMoldAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-min-nantang-and-han-942-944"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v327_obj_mold"]
+        revealAboveTabBar(reading, in: app)
+        shot("v327-dynasty", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["永隆通宝陶钱范"].waitForExistence(timeout: 8))
+    }
+
     @MainActor func testV326KaifengCapitalLeadsToTheWeiboSettlement() {
         let app = openSearchEvent("汴州为东京开封府", id: "v326_kaifeng_capital")
         XCTAssertTrue(app.staticTexts["天福三年十月（938）"].exists)

@@ -1,5 +1,5 @@
 {
-  "version": 300,
+  "version": 301,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12430,7 +12430,12 @@
         "v325_sang",
         "v325_liao3",
         "v326_annals",
-        "v326_generals"
+        "v326_generals",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12447,7 +12452,12 @@
       "parent": null,
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12686,7 +12696,10 @@
       "parent": "fd_nt_bian",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v325_nt"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12924,7 +12937,10 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v326_min"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12944,7 +12960,9 @@
         "v54_zztj",
         "v326_annals",
         "v326_min",
-        "v326_wuyue"
+        "v326_wuyue",
+        "v327_c283",
+        "v327_c284"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13337,7 +13355,12 @@
       "parent": "fd_sh_liu_yan",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13354,7 +13377,12 @@
       "parent": "fd_sh_liu_yan",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13528,7 +13556,12 @@
       "note": "人物经历按正史与作品材料交叉核对，后世传说不作确定事实。",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13551,7 +13584,12 @@
         "v325_jin",
         "v325_zhang",
         "v325_zhao",
-        "v325_sang"
+        "v325_sang",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ],
       "dynasty": "five_dynasties"
     },
@@ -36734,7 +36772,15 @@
         "v325_chron937",
         "v326_annals",
         "v326_generals",
-        "v325_chron936"
+        "v325_chron936",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ]
     },
     {
@@ -36793,6 +36839,69 @@
         "v326_annals",
         "v326_copper",
         "v326_preservation"
+      ]
+    },
+    {
+      "id": "v327_an_chongrong",
+      "name": "安重荣",
+      "call": "曾率边骑助晋，后来据成德举兵",
+      "summary": "在代北任军职，曾入援晋阳，后任成德节度使。与契丹使者冲突、招揽部落并上表请战，兵败宗城后在镇州被捕。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ]
+    },
+    {
+      "id": "v327_an_congjin",
+      "name": "安从进",
+      "call": "由夏州换镇战事到襄州兵变的山南节帅",
+      "summary": "历仕后唐与后晋，曾奉命赴夏州受代而未成，后来掌襄州。941年举兵，次年襄州粮尽城破。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ]
+    },
+    {
+      "id": "v327_du_chongwei",
+      "name": "杜重威",
+      "call": "从外戚领兵到镇州节帅",
+      "summary": "石敬瑭妹夫，先领忠武、天平等镇，统兵平定安重荣。任顺国节度使时，大饥中在恒州征粮，后来再领防御契丹诸军。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
       ]
     }
   ],
@@ -53998,6 +54107,72 @@
       "title": "越南国家历史博物馆·吴权与938年白藤江之战",
       "url": "https://baotanglichsu.vn/VI/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html",
       "note": "从交州一侧叙述吴权诛皎公羡、击败南汉水师及战后的政治变化。"
+    },
+    {
+      "id": "v327_c283",
+      "title": "《资治通鉴》卷二八三·后晋纪四",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷283",
+      "note": "记天福七、八年与九年正月史事，包括镇州、襄州、后晋嗣位、钱粮、南唐和闽殷。"
+    },
+    {
+      "id": "v327_c284",
+      "title": "《资治通鉴》卷二八四·后晋纪五",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷284",
+      "note": "记944年各渡口、澶州战事、括财籍兵、青州与福州变局。"
+    },
+    {
+      "id": "v327_old98",
+      "title": "《旧五代史》卷九十八·晋列传三",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷98",
+      "note": "载安重荣、安从进和张彦泽传，可与编年对照。"
+    },
+    {
+      "id": "v327_old88",
+      "title": "《旧五代史》卷八十八·景延广传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷88",
+      "note": "载景延广军职、与契丹使者交涉和澶州调兵。"
+    },
+    {
+      "id": "v327_old81",
+      "title": "《旧五代史》卷八十一·晋少帝纪一",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷81",
+      "note": "记石重贵生父、受养为子及六月十三日柩前即位。"
+    },
+    {
+      "id": "v327_old82",
+      "title": "《旧五代史》卷八十二·晋少帝纪二",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷82",
+      "note": "载944年军情、州县奏报及七月改元。年初已用改元后的开运元年统记。"
+    },
+    {
+      "id": "v327_xin51",
+      "title": "《新五代史》卷五十一·杂传三十九",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷51",
+      "note": "载安重荣、安从进与杨光远列传。"
+    },
+    {
+      "id": "v327_xin52",
+      "title": "《新五代史》卷五十二·杜重威传",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷52",
+      "note": "记杜重威家世、镇州之役、向州民取谷及后续军职。"
+    },
+    {
+      "id": "v327_han",
+      "title": "《新五代史》卷六十五·南汉世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷65",
+      "note": "记刘龑晚年、刘玢即位和刘晟夺位。"
+    },
+    {
+      "id": "v327_mold",
+      "title": "福建省文物局·闽国永隆通宝陶钱范",
+      "url": "https://wlt.fujian.gov.cn/zwgk/ztzl/bmwu/202311/t20231115_6298200.htm",
+      "note": "刊载泉州海外交通史博物馆藏陶钱范尺寸、承天寺发掘与正背纹样。"
+    },
+    {
+      "id": "v327_kang",
+      "title": "中山大学历史学系·再论南汉王室的族属和来源",
+      "url": "https://history.sysu.edu.cn/article/948",
+      "note": "对照新见康陵哀册与传世文献，说明哀册为南汉王室自述，祖源问题仍需辨析。"
     }
   ],
   "relations": [
@@ -77303,25 +77478,34 @@
     },
     {
       "id": "v54_reign_fd_chonggui_a",
-      "year": "942",
+      "year": "天福七年六月（942）",
       "sortYear": 942,
-      "title": "石重贵进入统治序列",
-      "body": "改变对契丹礼仪后战争反复，最终被俘",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "后晋以国书向契丹告丧，称孙而未称臣",
+      "body": "新君即位后，景延广主张向契丹致书称孙，不按臣属格式奉表，李崧反对。契丹遣使质问石重贵为何没有先请命。",
+      "impact": "称谓争议没有立即中止来使和馈赠。《通鉴》在岁末追述，记决定发生于新君初立，具体发书日未明。",
       "people": [
         "fd_chonggui",
-        "fd_jingtang"
+        "fd_jing_yanguang",
+        "s_liao_taizong"
       ],
       "peopleRoles": {
-        "fd_chonggui": "本政权在位者或前任",
-        "fd_jingtang": "本政权在位者或前任"
+        "fd_chonggui": "采纳景延广之议",
+        "fd_jing_yanguang": "提出告丧格式",
+        "s_liao_taizong": "派使质问"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_border"
+      ]
     },
     {
       "id": "v54_reign_fd_chonggui_b",
@@ -77822,48 +78006,63 @@
     },
     {
       "id": "v54_reign_fd_nt_bian_b",
-      "year": "943",
+      "year": "升元七年二月22日（943）",
       "sortYear": 943,
-      "title": "李昪统治终结",
-      "body": "李昪在943年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "李昪病逝，李璟奉命监国",
+      "body": "李昪病重，召齐王李璟入侍，随后病逝。金陵一度秘不发丧，下令齐王监国并大赦。",
+      "impact": "监国发生在升元七年二月，正式即位、改元保大在三月。李昪身后所葬为今南京江宁钦陵。",
       "people": [
-        "fd_nt_bian"
+        "fd_nt_bian",
+        "fd_nt_jing"
       ],
       "peopleRoles": {
-        "fd_nt_bian": "本政权在位者或前任"
+        "fd_nt_bian": "病逝",
+        "fd_nt_jing": "奉命监国"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
       ],
       "kind": "历史事件",
       "category": "政治",
       "objects": [
+        "v327_obj_jinling",
         "v325_obj_figurines"
       ]
     },
     {
       "id": "v54_reign_fd_nt_jing_a",
-      "year": "943",
+      "year": "保大元年三月（943）",
       "sortYear": 943,
-      "title": "李璟进入统治序列",
-      "body": "一度扩张闽楚，后败于后周并去帝号",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "南唐李璟即位，改元保大",
+      "body": "齐王李璟在李昪去世后先监国，三月即位、大赦，改元保大。召宋齐丘、周宗等旧臣任相。",
+      "impact": "韩熙载建议等到来年才改元，没有获准。改元、定储与决策通道的变动各在不同月份。",
       "people": [
         "fd_nt_jing",
-        "fd_nt_bian"
+        "fd_nt_bian",
+        "fd_songqiqiu",
+        "fd_zhouzong"
       ],
       "peopleRoles": {
-        "fd_nt_jing": "本政权在位者或前任",
-        "fd_nt_bian": "本政权在位者或前任"
+        "fd_nt_jing": "即位改元",
+        "fd_nt_bian": "前帝，二月已去世",
+        "fd_songqiqiu": "回朝居相位",
+        "fd_zhouzong": "任侍中"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_jinling",
+        "v325_obj_figurines"
+      ]
     },
     {
       "id": "v54_reign_fd_nt_jing_b",
@@ -78428,91 +78627,116 @@
     },
     {
       "id": "v54_reign_fd_min_yanxi_b",
-      "year": "944",
+      "year": "天福九年三月13日（944）",
       "sortYear": 944,
-      "title": "王延羲统治终结",
-      "body": "王延羲在944年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "王曦在探望李真期间遇害",
+      "body": "王曦往李真住宅问疾，朱文进、连重遇使掌拱宸马步的军官在外袭杀他。此前两军将领与宫中的猜忌已久。",
+      "impact": "《通鉴》把朱文进获拥立接写在王曦被杀之后。闽臣郑元弼反对新主，后来遭杀。",
       "people": [
         "fd_min_yanxi",
-        "fd_min_jipeng"
-      ],
-      "peopleRoles": {
-        "fd_min_yanxi": "本政权在位者或前任",
-        "fd_min_jipeng": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_min_wenjin_a",
-      "year": "944",
-      "sortYear": 944,
-      "title": "朱文进进入统治序列",
-      "body": "弑王延羲自立，旋在反抗中被杀",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_min_wenjin",
-        "fd_min_yanxi"
-      ],
-      "peopleRoles": {
-        "fd_min_wenjin": "本政权在位者或前任",
-        "fd_min_yanxi": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_min_wenjin_b",
-      "year": "945",
-      "sortYear": 945,
-      "title": "朱文进统治终结",
-      "body": "朱文进在945年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_min_wenjin",
-        "fd_min_yanxi"
-      ],
-      "peopleRoles": {
-        "fd_min_wenjin": "本政权在位者或前任",
-        "fd_min_yanxi": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_min_yanzheng_a",
-      "year": "943",
-      "sortYear": 943,
-      "title": "王延政进入统治序列",
-      "body": "据建州与福州政权并立，后为南唐所俘",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_min_yanzheng",
         "fd_min_wenjin"
       ],
       "peopleRoles": {
-        "fd_min_yanzheng": "本政权在位者或前任",
-        "fd_min_wenjin": "本政权在位者或前任"
+        "fd_min_yanxi": "离宫问疾时遇害",
+        "fd_min_wenjin": "令军官行刺"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_jian"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_min_wenjin_a",
+      "year": "天福九年三月13日（944）",
+      "sortYear": 944,
+      "title": "王曦遇害，朱文进在福州被拥立",
+      "body": "王曦遇害后，连重遇召百官至朝堂，率群臣推朱文进入朝受礼。连重遇继续总领宫禁，朱文进派亲信接管泉、漳等地。",
+      "impact": "福州有朱文进，建州仍为王延政所据。此时的内部拥立与后晋后来授职、封王分别发生。",
+      "people": [
+        "fd_min_wenjin",
+        "fd_min_yanxi",
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_wenjin": "受拥立",
+        "fd_min_yanxi": "离宫时遇害",
+        "fd_min_yanzheng": "当时据建州称殷"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v327_obj_jian",
+        "v326_obj_fujian"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_min_wenjin_b",
+      "year": "开运元年闰十二月27日（945）",
+      "sortYear": 945,
+      "title": "朱文进遣李光准向建州奉国宝",
+      "body": "泉州等州转奉王氏后，王延政所遣吴成义到福州方向，朱文进派李光准等携国宝至建州。",
+      "impact": "《通鉴》在此后两日又记福州军中袭杀。奉交国宝和朱文进遇害各有纪日。",
+      "people": [
+        "fd_min_wenjin",
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_wenjin": "派相臣向建州交国宝",
+        "fd_min_yanzheng": "派吴成义接收福州"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v327_obj_jian"
+      ],
+      "lunarYear": 944
+    },
+    {
+      "id": "v54_reign_fd_min_yanzheng_a",
+      "year": "天福八年二月（943）",
+      "sortYear": 943,
+      "title": "王延政称帝于建州，国号殷",
+      "body": "王延政在建州称帝、大赦，改元天德，以将乐为镛州、延平镇为镡州，并任潘承祐、杨思恭等官。",
+      "impact": "福州当时仍由王曦掌闽。由建州置镇武军、改立为殷，到后来同时管领福州，各有不同时间。",
+      "people": [
+        "fd_min_yanzheng",
+        "fd_min_yanxi"
+      ],
+      "peopleRoles": {
+        "fd_min_yanzheng": "称帝改元",
+        "fd_min_yanxi": "继续掌福州"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v327_obj_jian",
+        "v327_obj_mold"
+      ]
     },
     {
       "id": "v54_reign_fd_min_yanzheng_b",
@@ -79325,89 +79549,125 @@
     },
     {
       "id": "v54_reign_fd_sh_liu_yan_b",
-      "year": "942",
+      "year": "南汉大有十五年四月24日（942）",
       "sortYear": 942,
-      "title": "刘龑统治终结",
-      "body": "刘龑在942年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "南汉刘龑去世，临终改储议未施行",
+      "body": "刘龑患病时考虑改立越王弘昌，萧益谏阻。刘龑去世后，由父亲在位时已封秦王的刘弘度承位。",
+      "impact": "刘龑两位年长儿子早卒，刘弘度在存世诸子中居长。南汉同年另有新君改元和迁葬康陵的记载。",
       "people": [
-        "fd_sh_liu_yan"
+        "fd_sh_liu_yan",
+        "fd_sh_liu_bin",
+        "fd_sh_liu_sheng"
       ],
       "peopleRoles": {
-        "fd_sh_liu_yan": "本政权在位者或前任"
+        "fd_sh_liu_yan": "病卒",
+        "fd_sh_liu_bin": "随后继位",
+        "fd_sh_liu_sheng": "时为晋王"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_lingnan",
+        "v319_obj_kangling_stone"
+      ]
     },
     {
       "id": "v54_reign_fd_sh_liu_bin_a",
-      "year": "942",
+      "year": "天福七年四月（942）",
       "sortYear": 942,
-      "title": "刘玢进入统治序列",
-      "body": "继位后被宗室政变杀害",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "南汉秦王刘弘度即位，更名玢",
+      "body": "刘龑四月丁丑去世。秦王弘度即位，更名刘玢，改元光天，令弟弘熙辅政。",
+      "impact": "《通鉴》此前记刘龑一度筹议立弘昌。哀册用大有记刘龑之卒，用新君光天记其葬礼。",
       "people": [
+        "fd_sh_liu_yan",
         "fd_sh_liu_bin",
-        "fd_sh_liu_yan"
+        "fd_sh_liu_sheng"
       ],
       "peopleRoles": {
-        "fd_sh_liu_bin": "本政权在位者或前任",
-        "fd_sh_liu_yan": "本政权在位者或前任"
+        "fd_sh_liu_yan": "前帝，病中一度议改储",
+        "fd_sh_liu_bin": "即位并改元",
+        "fd_sh_liu_sheng": "以弘熙名辅政"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_lingnan",
+        "v319_obj_kangling_stone"
+      ]
     },
     {
       "id": "v54_reign_fd_sh_liu_bin_b",
-      "year": "943",
+      "year": "南汉光天二年三月8日（943）",
       "sortYear": 943,
-      "title": "刘玢统治终结",
-      "body": "刘玢在943年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "刘玢在番禺长春宫宴后遇害",
+      "body": "刘弘熙与陈道庠等合谋，当刘玢于长春宫饮宴观手搏，罢宴后令亲兵杀刘玢和他身边人。",
+      "impact": "史家对刘玢在位多用贬辞，宫变由其弟所筹划，并由特定军官执行，可与翌日拥立手续分读。",
       "people": [
         "fd_sh_liu_bin",
-        "fd_sh_liu_yan"
+        "fd_sh_liu_sheng"
       ],
       "peopleRoles": {
-        "fd_sh_liu_bin": "本政权在位者或前任",
-        "fd_sh_liu_yan": "本政权在位者或前任"
+        "fd_sh_liu_bin": "宴后遇害",
+        "fd_sh_liu_sheng": "谋夺位"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_lingnan"
+      ]
     },
     {
       "id": "v54_reign_fd_sh_liu_sheng_a",
-      "year": "943",
+      "year": "南汉应乾元年三月9日（943）",
       "sortYear": 943,
-      "title": "刘晟进入统治序列",
-      "body": "清洗宗室并扩张岭南控制",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "刘弘熙即位，更名刘晟，改元应乾",
+      "body": "刘玢遇害的次日，越王弘昌率诸弟前往寝殿，群臣奉刘弘熙即位。新帝改名刘晟、改元应乾。",
+      "impact": "越王弘昌与循王弘杲新任中枢军职，后来相继被杀。南汉同年十一月再改乾和。",
       "people": [
         "fd_sh_liu_sheng",
         "fd_sh_liu_bin"
       ],
       "peopleRoles": {
-        "fd_sh_liu_sheng": "本政权在位者或前任",
-        "fd_sh_liu_bin": "本政权在位者或前任"
+        "fd_sh_liu_sheng": "即位改元",
+        "fd_sh_liu_bin": "前一日遇害"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v327_obj_lingnan"
+      ]
     },
     {
       "id": "v54_reign_fd_sh_liu_sheng_b",
@@ -80338,7 +80598,8 @@
       "category": "经济",
       "objects": [
         "v325_obj_frontier",
-        "v326_obj_conference"
+        "v326_obj_conference",
+        "v327_obj_border"
       ]
     },
     {
@@ -223429,7 +223690,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v326_obj_bowl"
+        "v326_obj_bowl",
+        "v319_obj_kangling_stone"
       ],
       "year": "天福四年十二月25日（940）",
       "sortYear": 940,
@@ -223964,12 +224226,14 @@
       "people": [
         "fd_jingtang",
         "fd_sang_weihan",
-        "s_liao_taizong"
+        "s_liao_taizong",
+        "v327_an_chongrong"
       ],
       "peopleRoles": {
         "fd_jingtang": "未接受用兵请议",
         "fd_sang_weihan": "密疏反对",
-        "s_liao_taizong": "所遣使者被拘"
+        "s_liao_taizong": "所遣使者被拘",
+        "v327_an_chongrong": "据成德拘契丹使者并上表"
       },
       "sources": [
         "v326_annals",
@@ -223977,7 +224241,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v326_obj_conference"
+        "v326_obj_conference",
+        "v327_obj_two_an"
       ],
       "year": "天福六年六月29日（941）",
       "sortYear": 941
@@ -224071,11 +224336,13 @@
       "kind": "历史事件",
       "people": [
         "fd_zhiyuan",
-        "fd_jingtang"
+        "fd_jingtang",
+        "v327_an_chongrong"
       ],
       "peopleRoles": {
         "fd_zhiyuan": "招纳并安置部众",
-        "fd_jingtang": "河东方面以晋廷名义交涉"
+        "fd_jingtang": "河东方面以晋廷名义交涉",
+        "v327_an_chongrong": "其部盟友转附刘知远"
       },
       "sources": [
         "v326_annals",
@@ -224083,7 +224350,9 @@
         "v307_calendar"
       ],
       "objects": [
-        "v326_obj_conference"
+        "v326_obj_conference",
+        "v327_obj_two_an",
+        "v327_obj_border"
       ],
       "year": "天福六年十月（941）",
       "sortYear": 941
@@ -224097,11 +224366,15 @@
       "kind": "历史事件",
       "people": [
         "fd_jingtang",
-        "fd_zhiyuan"
+        "fd_zhiyuan",
+        "v327_an_chongrong",
+        "v327_du_chongwei"
       ],
       "peopleRoles": {
         "fd_jingtang": "遣杜重威讨击",
-        "fd_zhiyuan": "此前招纳白承福所部"
+        "fd_zhiyuan": "此前招纳白承福所部",
+        "v327_an_chongrong": "败退镇州",
+        "v327_du_chongwei": "领晋军"
       },
       "sources": [
         "v325_chron937",
@@ -224111,11 +224384,1087 @@
       ],
       "objects": [
         "v326_obj_conference",
-        "v326_obj_weibo"
+        "v326_obj_weibo",
+        "v327_obj_two_an"
       ],
       "year": "天福六年十二月13日（942）",
       "sortYear": 942,
       "lunarYear": 941
+    },
+    {
+      "id": "v327_zhenzhou_taken",
+      "title": "镇州水门被打开，杜重威攻取镇州",
+      "body": "安重荣从宗城败退，令镇州居民协守。城中军校导官军从西郭水门进入，安重荣被捕杀。",
+      "impact": "《通鉴》与《旧五代史》都记守城居民遭大规模杀戮，记载人数不同。入城后石敬瑭另日将安重荣首级送往契丹。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "v327_du_chongwei",
+        "v327_an_chongrong"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "命杜重威平镇州",
+        "v327_du_chongwei": "领军攻城",
+        "v327_an_chongrong": "在镇州被捕杀"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_two_an"
+      ],
+      "year": "天福七年正月2日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_shunguo",
+      "title": "镇州改恒州，成德军改顺国军",
+      "body": "镇州被收复后，朝廷改州名恒州、军额顺国。随后任杜重威为节度使。旧仓储和州中税役仍由新任节镇处置。",
+      "impact": "改名和任官分日进行。《辽史》等书用词仍可见镇州，本事按后晋下诏记录。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "v327_du_chongwei"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "下改名诏",
+        "v327_du_chongwei": "随后任新节帅"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_two_an",
+        "v327_obj_finance"
+      ],
+      "year": "天福七年正月8日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_jingzhou_relief",
+      "title": "泾州张式案后，返乡民户获减徭赋",
+      "body": "李涛等伏阁论张彦泽在镇时暴虐。石敬瑭降其阶爵，给张式父、子弟授官，令泾州复业之民减徭赋。",
+      "impact": "张彦泽免死并另任。李涛以范延光铁券追问朝廷为何异待。减徭赋针对复业民户，具体减免数未明。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "v326_yang_guangyuan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "下调官与减役令",
+        "v326_yang_guangyuan": "与张彦泽有姻亲"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance",
+        "v326_obj_weibo"
+      ],
+      "year": "天福七年四月8日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_shaojin",
+      "title": "石敬瑭去世，后晋拥立石重贵",
+      "body": "石敬瑭病中曾引年幼的石重睿见冯道。《通鉴》由此推测他有托嗣之意。石敬瑭去世后，冯道与景延广以国难须立长君，奉齐王石重贵即位。",
+      "impact": "托孤意图属编年解释。即位当日仍用天福纪年，开运到944年七月才启用。石重贵生父为石敬儒，后由石敬瑭收养，《辽史》径称其子。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_chonggui",
+        "fd_jing_yanguang",
+        "fd_fengdao"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "病逝",
+        "fd_chonggui": "当日即位",
+        "fd_jing_yanguang": "与冯道议立",
+        "fd_fengdao": "参与拥立"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v327_old81",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_two_an"
+      ],
+      "year": "天福七年六月13日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_yukou",
+      "title": "建州军在尤口击退福州往军",
+      "body": "王延政在汀州连攻未下。福州另遣军分出尤溪、尤口，建州水军迎击，切断这一支进建州的军路。",
+      "impact": "建州在尤口得胜与先前未能取汀州是两处不同结果。后来朝向福、建的渡口仍反复拉锯。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanxi",
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_yanxi": "遣军救汀并进尤溪",
+        "fd_min_yanzheng": "其部挡住福州援军"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jian"
+      ],
+      "year": "天福七年七月15日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_xiangzhou",
+      "title": "襄州粮尽城破，安从进自焚",
+      "body": "高行周领晋军围城日久，受荆南与马楚水军、输粮之助。城中粮食耗尽，王清、刘词等先登，安从进与家属自焚。",
+      "impact": "安从进在汉水一线起兵，与在河北镇州的安重荣分属两地。开围在前帝朝，湖北襄州于石重贵即位后失守。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "v327_an_congjin",
+        "fd_chonggui",
+        "fd_chu_xifan"
+      ],
+      "peopleRoles": {
+        "v327_an_congjin": "据襄州抵抗",
+        "fd_chonggui": "在位时襄州被攻下",
+        "fd_chu_xifan": "此前派兵输粮"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_two_an"
+      ],
+      "year": "天福七年八月（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_min_iron",
+      "title": "闽铸永隆通宝大铁钱",
+      "body": "《通鉴》记闽在942年铸永隆通宝大铁钱，以一枚当铅钱百。《新五代史》另记王曦铸大铁钱以一当十。",
+      "impact": "泉州遗址出土永隆通宝陶钱范，范面可核钱文。面额异载不会改变遗址所见铸钱事实。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanxi"
+      ],
+      "peopleRoles": {
+        "fd_min_yanxi": "闽主，永隆年间下铸钱令"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v327_mold",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_mold",
+        "v327_obj_jian"
+      ],
+      "year": "天福七年（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_han_kangling",
+      "title": "南汉刘龑葬广州康陵",
+      "body": "康陵哀册记光天元年九月迁神于康陵。今广州市小谷围岛康陵前室出土哀册文碑，给墓名和墓主提供物证。",
+      "impact": "大有十五年四月为卒，光天元年九月为葬，两种纪年均为942年。临安恭穆夫人马氏另有一座康陵。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_sh_liu_yan",
+        "fd_sh_liu_bin"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_yan": "葬入康陵",
+        "fd_sh_liu_bin": "葬礼举行时为南汉君主"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_lingnan",
+        "v319_obj_kangling_stone"
+      ],
+      "year": "南汉光天元年九月（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_shengyuan_code",
+      "title": "南唐颁行《升元条》三十卷",
+      "body": "李昪任吴相时已变更某些旧法，入主后令法官和尚书官删定，编成《升元条》，到本年颁行。",
+      "impact": "《通鉴》记卷数与施行，遗留文字不足以复原整套法条。可以与李璟即位时的遗诏争议合读。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "令删定并行之"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jinling"
+      ],
+      "year": "升元六年九月9日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_salt_trade",
+      "title": "后晋加重盐商税费，官卖海盐再起",
+      "body": "较早石敬瑭改官卖为民贩、另收食盐钱。三司使董遇后加盐商过境与留地销售的征收，商人转少，官府再卖，食盐钱继续征收。",
+      "impact": "《通鉴》在天福七年记其沿革。折算全年家计须另有户口、税率与市场记录。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "较早准民间贩盐",
+        "fd_chonggui": "继位后官卖再起"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance"
+      ],
+      "year": "天福七年（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_zhang_xunzhou",
+      "title": "张遇贤攻陷循州，聚众进入州县",
+      "body": "博罗一带的张遇贤被当地武装拥立，改元永乐。南汉发兵未能制止，十月循州失守。",
+      "impact": "史书所写占验应放在军众动员的背景中理解。次年张遇贤越岭入南唐所辖虔州，动乱因而跨政权边界。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_sh_liu_bin"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_bin": "遣诸王讨击"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_lingnan"
+      ],
+      "year": "天福七年十月26日（942）",
+      "sortYear": 942
+    },
+    {
+      "id": "v327_redeem_dispute",
+      "title": "萧俨驳民间买卖人口的遗诏",
+      "body": "李昪去世后所草遗诏听民间卖男女。萧俨提到李昪在吴掌政时曾拿府钱赎人，宫中随后查得当年未获准的同类奏疏。",
+      "impact": "遗诏已经发布，李璟未更改。史事把债穷时卖人、官府赎买和军府拟诏三方面联系在一起。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "其旧政被用作驳诏依据",
+        "fd_nt_jing": "主持查奏疏，尚未正式即位"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jinling"
+      ],
+      "year": "天福八年二月（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_pan_remonstrates",
+      "title": "潘承祐十事奏反对渡口征收和动员",
+      "body": "殷相潘承祐奏陈，批评延平津对鱼、米、果菜征收，反对增县、聚敛、发民为兵，又主张与南唐吴越修往来。",
+      "impact": "王延政削其官，令归第。奏议所列为谏臣的指控，不等于每项均可由留存税簿复原。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_yanzheng": "削潘承祐官爵"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jian",
+        "v327_obj_mold"
+      ],
+      "year": "天福八年五月（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_grain_order",
+      "title": "后晋以歉收缺用，分使诸道括民谷",
+      "body": "朝廷派使者六十余人向诸道检取谷物。其年旱、涝、蝗灾交至，史书载州县催征与乡里乏粮同时发生。",
+      "impact": "恒、定一度豁免。杜重威后来请在恒州恢复征粮，定州马全节没有采纳仿行之议。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "v327_du_chongwei"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "发诸道括谷令",
+        "v327_du_chongwei": "后请恒州重新征收"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance"
+      ],
+      "year": "天福八年七月13日（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_succession_jing",
+      "title": "李璟令景遂居东宫、景达领副元帅",
+      "body": "李璟改封兄弟，命齐王景遂居东宫、任诸道兵马元帅，以燕王景达为副元帅，宣布后来传位意向。",
+      "impact": "长子弘冀同年受封南昌王。兄弟参政和实际传位不能只根据一份约告推定。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "安排储位与兄弟参政"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jinling"
+      ],
+      "year": "天福八年七月（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_qiao_trade",
+      "title": "后晋释回图使乔荣，遣还契丹",
+      "body": "契丹使者乔荣兼参与商贸，在大梁有邸。晋廷因争执一度囚乔荣、没其邸货，后将他释放遣归。",
+      "impact": "景延广交乔荣书面话语，重申只称孙。双方还发生扣留使臣及商旅受害，礼制争议已及交通和贸易。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jing_yanguang",
+        "fd_chonggui",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_jing_yanguang": "令记录其说并付乔荣",
+        "fd_chonggui": "赦乔荣遣返",
+        "s_liao_taizong": "后得书面陈述"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border"
+      ],
+      "year": "天福八年九月13日（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_yu_xian_end",
+      "title": "南唐击破虔州张遇贤",
+      "body": "张遇贤自循州越岭入虔州，攻陷若干县。南唐命严恩领军、边镐监军，以本地向导所知路线进攻，张被部将缚送。",
+      "impact": "此事跨越南汉和南唐的州县。张遇贤部败后，他被押到金陵受刑。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing",
+        "fd_sh_liu_sheng"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "遣兵讨张遇贤",
+        "fd_sh_liu_sheng": "张此前从南汉地境转入虔州"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v327_han",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_lingnan",
+        "v327_obj_jinling"
+      ],
+      "year": "天福八年十月（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_qianhe",
+      "title": "南汉刘晟祀南郊，改元乾和",
+      "body": "南汉在刘晟即位用应乾的同一年冬，祭祀南郊、大赦，启用乾和纪年。",
+      "impact": "应乾随三月即位，乾和随十一月郊祀。公元943年有两段不同的刘晟纪年。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_sh_liu_sheng"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_sheng": "郊祀、大赦并改元"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_lingnan"
+      ],
+      "year": "南汉乾和元年十一月13日（943）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_qingzhou_messenger",
+      "title": "青州杨光远向契丹通报后晋灾情",
+      "body": "杨光远因官马被召还而疑惧，召回在单州任刺史的儿子，并向契丹通报晋境饥荒、劝其出兵。",
+      "impact": "契丹令赵延寿先行动兵，后晋另令修南乐和德清。边战前的灾情已进入使者与藩镇的政治筹算。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "v326_yang_guangyuan",
+        "s_liao_taizong",
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "v326_yang_guangyuan": "遣人请契丹入兵",
+        "s_liao_taizong": "命赵延寿领军",
+        "fd_chonggui": "另备边城"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v327_xin51",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_finance"
+      ],
+      "year": "天福八年十二月（943—944）",
+      "sortYear": 943
+    },
+    {
+      "id": "v327_beizhou_falls",
+      "title": "贝州粮仓所在城被攻下，吴峦投井",
+      "body": "贝州居水陆要冲，积有军粮。契丹攻城，邵珂引兵从南门进入，留守吴峦投井。",
+      "impact": "《辽史》亦记开南门和吴峦之死。此人此前曾在云州守城。贝州仍被占数月，非当日即收回。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "晋廷属城失守",
+        "s_liao_taizong": "契丹前锋与主力在贝州用兵"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v325_obj_frontier"
+      ],
+      "year": "天福九年正月6日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_open_court",
+      "title": "李璟一度限制百官白事，听谏撤诏",
+      "body": "李璟令景遂参决事务，设限只许魏岑、查文徽直接入告。萧俨上疏反对，贾崇叩阁陈明地方事务不易上达。",
+      "impact": "李璟遂收回原敕。允许谁入内白事，与名义上安排景遂辅政是两项不同措施。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "发布敕书后撤回"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jinling"
+      ],
+      "year": "天福九年正月8日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_tiande_iron",
+      "title": "建州殷廷铸天德通宝大铁钱",
+      "body": "《通鉴》于944年正月记殷铸天德通宝大铁钱一当百。当时王延政在建州，永隆则是福州王曦的年号。",
+      "impact": "史籍明确记有铸造，泉州出土的是永隆通宝范。天德钱的记述需要另查窑址和可确认的实物。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanzheng",
+        "fd_min_yanxi"
+      ],
+      "peopleRoles": {
+        "fd_min_yanzheng": "殷廷铸天德钱",
+        "fd_min_yanxi": "福州仍用永隆"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v327_mold",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_mold",
+        "v327_obj_jian"
+      ],
+      "year": "天福九年正月（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_qicheng",
+      "title": "戚城晋军告急，石重贵亲领军解围",
+      "body": "契丹围高行周、符彦卿等于戚城。景延广原命各将分地而守，救兵延滞，石重贵亲率兵赴援后围解。",
+      "impact": "二月戚城之围与三月澶州城北一战相距不足一月，但战场位置、军令和过程可以分别对读。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "fd_jing_yanguang",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "领兵接应",
+        "fd_jing_yanguang": "掌军令并迟报",
+        "s_liao_taizong": "其军围晋将"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border"
+      ],
+      "year": "天福九年二月3日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_majiakou",
+      "title": "李守贞等攻取马家口营垒",
+      "body": "博州周儒引契丹军自马家口渡河，意图接应杨光远。后晋布防数处渡口，李守贞等在马家口攻击东岸营垒。",
+      "impact": "《通鉴》记契丹在此败退到河西，青州一时未能同援兵汇合。沿河谷物和兵员输送受阻。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "v326_yang_guangyuan",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "晋廷遣军循河",
+        "v326_yang_guangyuan": "原期待河外军接应",
+        "s_liao_taizong": "契丹渡河部队受挫"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border"
+      ],
+      "year": "天福九年二月5日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_chanzhou",
+      "title": "晋与契丹战于澶州，双方记载有别",
+      "body": "契丹军至澶州城北，后晋军在河边列阵。双方记录同日交战，《通鉴》写契丹至暮退营，《辽史》写突破晋军东面并追击。",
+      "impact": "两书对当日战果评价不同。契丹随后北归，赵延照等仍被留守贝州。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "s_liao_taizong",
+        "fd_jing_yanguang"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "亲驻澶州",
+        "s_liao_taizong": "领兵至澶州",
+        "fd_jing_yanguang": "当时任御营使"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border"
+      ],
+      "year": "天福九年三月1日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_rural_soldiers",
+      "title": "后晋令七户共出一名乡兵的兵械用度",
+      "body": "后晋在沿河战事后普令登记乡兵，每七户合担一卒兵械和用度。其后所籍乡兵有武定军之号。",
+      "impact": "征备由乡里共同承担，史书所载兵数为朝廷名籍总数，不能视作同日到阵的兵力。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "下籍乡兵令"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old82",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance",
+        "v327_obj_border"
+      ],
+      "year": "天福九年三月21日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_beizhou_recovered",
+      "title": "契丹贝州驻军焚掠后弃城",
+      "body": "张从恩以赵延照部下久戍思归请攻，朝廷调他领行营。后来张从恩报告贝州守军纵火掠夺，撤往瀛、莫一带。",
+      "impact": "正月的失守、五月的撤军和新任节帅是不同节点。城中粮储、官舍和住民所受损失亦应分视。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "后晋调军收贝州",
+        "s_liao_taizong": "契丹留守军随后撤走"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_finance"
+      ],
+      "year": "天福九年五月20日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_dismiss_jing",
+      "title": "景延广出为西京留守，高行周接管侍卫军",
+      "body": "石重贵自澶州回大梁后，桑维翰以戚城救援延误为由反对景延广继续统领宿卫。景延广出守洛阳，高行周代为侍卫马步都指挥使。",
+      "impact": "景延广仍得兼侍中，处理的却是西京事务，曾总持御营军令的权力转手。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "fd_jing_yanguang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "调任军将",
+        "fd_jing_yanguang": "出守洛阳",
+        "fd_sang_weihan": "主张追究戚城调兵迟缓"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_two_an"
+      ],
+      "year": "天福九年四月19日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_collect_assets",
+      "title": "后晋分道括财，军需摊入民户",
+      "body": "后晋经过契丹入兵后国用愈乏，再派三十六使分道责取民财。编年记有使者带吏卒及锁械、刀仗入户。",
+      "impact": "943年以取谷为 ಮುಖ್ಯ案，944年另有取财指令。筹措军费造成的民间负担当分别理解。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "fd_jing_yanguang"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "遣使括率民财",
+        "fd_jing_yanguang": "传记另载洛阳征财争议"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance"
+      ],
+      "year": "天福九年四月（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_restore_council",
+      "title": "后晋复置枢密院，次日任桑维翰兼领",
+      "body": "石重贵恢复枢密院，次日任桑维翰为中书令兼枢密使，合领原由宰相、将帅分管的多项军国事务。",
+      "impact": "《旧五代史》分记丙午复院、丁未任桑。939年石敬瑭曾废院，将院印交给中书。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "复置枢密院",
+        "fd_sang_weihan": "兼领中书与枢密"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_finance"
+      ],
+      "year": "天福九年六月6日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_huazhou_flood",
+      "title": "滑州河决，五州受浸，后晋征夫堵塞",
+      "body": "黄河在滑州决口，水漫汴、曹、单、濮、郓等地，合入汶水。朝廷调数道丁夫堵塞。",
+      "impact": "事后石重贵想刻石记治水功，杨昭俭谏止。修河和征乡兵同在战后，役人和受灾地区重叠。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "发丁夫治河并止刻碑"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old82",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_finance"
+      ],
+      "year": "天福九年六月16日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_kaiyun",
+      "title": "后晋赦天下，改元开运",
+      "body": "石重贵以天福九年七月辛未朔大赦，启用开运纪年。",
+      "impact": "贝州、戚城和澶州都在944年上半年，当时仍用天福九年。《通鉴》以开运元年统摄全年的标题采用后来改成的年号。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "fd_chonggui": "改元"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border"
+      ],
+      "year": "开运元年七月1日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_wenjin_patent",
+      "title": "后晋授朱文进威武节度使、知闽国事",
+      "body": "朱文进在福州拥立后向后晋称藩。石重贵授其威武节度使、知闽国事。到十二月才加封闽国王。",
+      "impact": "福州三月更主、八月获北方官号、十二月封王各有日期。泉州等地能否听命仍要核对地方守将的行动。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_wenjin",
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "fd_min_wenjin": "向后晋奉表",
+        "fd_chonggui": "遣命授官"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jian"
+      ],
+      "year": "开运元年八月13日（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_quanzhou_changes",
+      "title": "泉州留从效等杀黄绍颇、迎王继勋",
+      "body": "朱文进命亲信黄绍颇守泉州。留从效联络军士杀黄，把州印献给王继勋，遣使通报建州。",
+      "impact": "王继勋接掌的是泉州军府。朱文进尚在福州，王延政仍在建州，后来围泉州的军队另有胜负。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_wenjin",
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_wenjin": "其所任州将被杀",
+        "fd_min_yanzheng": "遣部援泉"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jian"
+      ],
+      "year": "开运元年十一月（944）",
+      "sortYear": 944
+    },
+    {
+      "id": "v327_qingzhou_yields",
+      "title": "青州粮尽，杨承勋开城准备归降",
+      "body": "李守贞围青州经时，城中严重缺粮，契丹援军未到。杨承勋等在父亲拒降后控制州城，表请待罪。",
+      "impact": "开运元年十二月丁巳已跨公元945年。此时城门开放，晋军入城处置杨光远另见闰月。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "v326_yang_guangyuan",
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "v326_yang_guangyuan": "在围城中拒降",
+        "fd_chonggui": "其所遣军受降"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v327_obj_finance"
+      ],
+      "year": "开运元年十二月19日（945）",
+      "sortYear": 945,
+      "lunarYear": 944
+    },
+    {
+      "id": "v327_yang_death",
+      "title": "晋将李守贞进入青州，杨光远被杀",
+      "body": "朝廷命李守贞便宜从事。入城后使人杀杨光远于私第，以病死上报。",
+      "impact": "青州开城和杨光远之死都已是公元945年。其杀范延光时亦曾以非真实死因上报，可对读两案。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "v326_yang_guangyuan",
+        "fd_chonggui"
+      ],
+      "peopleRoles": {
+        "v326_yang_guangyuan": "在私第被杀",
+        "fd_chonggui": "遣李守贞处置"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_border",
+        "v326_obj_weibo"
+      ],
+      "year": "开运元年闰十二月5日（945）",
+      "sortYear": 945,
+      "lunarYear": 944
+    },
+    {
+      "id": "v327_fuzhou_wenjin_end",
+      "title": "福州朱文进和连重遇被杀",
+      "body": "福州面临王延政来军，朱文进遣使奉国宝向建州。林仁翰带兵杀连重遇，接着朱文进亦被杀，吴成义入城。",
+      "impact": "此为开运元年闰十二月，公元已进945年。《新五代史》记朱、连死于不同人手，和《通鉴》顺序不同。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_wenjin",
+        "fd_min_yanzheng"
+      ],
+      "peopleRoles": {
+        "fd_min_wenjin": "在福州败亡",
+        "fd_min_yanzheng": "所遣军队进入福州"
+      },
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v327_obj_jian"
+      ],
+      "year": "开运元年闰十二月29日（945）",
+      "sortYear": 945,
+      "lunarYear": 944
     }
   ],
   "objects": [
@@ -243275,14 +244624,17 @@
       "note": "",
       "people": [
         "fd_sh_liu_yan",
-        "t_liuyin_qinghai"
+        "t_liuyin_qinghai",
+        "fd_sh_liu_bin"
       ],
       "sources": [
         "v317_chron14",
         "v318_chron18",
         "v319_guang",
         "v319_land",
-        "v319_protect"
+        "v319_protect",
+        "v327_kang",
+        "v327_c283"
       ]
     },
     {
@@ -244505,6 +245857,186 @@
         "v326_porcelain",
         "v326_kangling_register",
         "v324_wyreg"
+      ]
+    },
+    {
+      "id": "v327_obj_two_an",
+      "title": "镇州与襄州，为什么有两场不同的围城",
+      "subtitle": "宗城败退、汉江运粮与州镇更名",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "一场战事在河北，另一场在汉水\n\n成德节帅安重荣在镇州招揽部众，对契丹使者施压，曾奏请晋廷同契丹开战。石敬瑭不从。山南东道节帅安从进驻襄州，向后蜀等地求援未成，仍在941年出兵邓州。两人互通消息，兵力、粮路和所据之城并不相同。\n\n镇州守城的人从哪里来\n\n安重荣在宗城兵败北走，令镇州居民协守城墙，急制牛马皮甲。天福七年正月，城中军校从水门导晋军进入，杜重威捕杀安重荣。《通鉴》和《旧五代史》都记杀及守城居民，人数有出入。随后镇州改名恒州，成德军改顺国军。\n\n襄州为什么又守了大半年\n\n后晋调兵进围襄州，荆南和马楚出水军并输粮。高行周所部到942年八月才攻下，史书写围军疲惫、城中粮尽，安从进举家自焚。镇州失守在正月，襄州失守在八月，其间石敬瑭已去世，围襄部队在新君时完成前朝的命令。",
+      "note": "",
+      "people": [
+        "fd_jingtang",
+        "fd_chonggui",
+        "v327_an_chongrong",
+        "v327_an_congjin",
+        "v327_du_chongwei"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ]
+    },
+    {
+      "id": "v327_obj_border",
+      "title": "从告丧国书到澶州河桥",
+      "subtitle": "称谓争议、贝州仓储与黄河渡口",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么要争是奉表还是致书\n\n石重贵在后晋臣僚拥立下即位。景延广主张告丧用书，承认孙辈之礼而不称臣。契丹质问新帝为何未经请命。往来礼物一度仍未中断，直到扣押贸易使者乔荣、没收货物，双方才从礼制争论进一步走向对人的扣留和军队动员。\n\n贝州和马家口为何先受攻击\n\n贝州兼通水陆，储有军粮，邵珂在城内开南门，守将吴峦投井。博州周儒随后向契丹降，导其由马家口渡河，意在接应青州杨光远。晋廷多处分兵守津，又调李守贞等沿河反击。河北州县、河道与青州因此处在同一条补给线上。\n\n两部史书记澶州的一天有什么分歧\n\n《通鉴》记三月朔战至暮，契丹军退至远营，随后北去。《辽史》同记三月朔，强调契丹突破晋军东面并追击取胜。两书对战局的判断不同。交战后契丹离开澶州，但继续占贝州，到数月后其守军才退出。",
+      "note": "",
+      "people": [
+        "fd_chonggui",
+        "fd_jing_yanguang",
+        "s_liao_taizong",
+        "fd_sang_weihan",
+        "v326_yang_guangyuan"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
+      ]
+    },
+    {
+      "id": "v327_obj_finance",
+      "title": "盐商、谷仓与乡兵怎样承担军费",
+      "subtitle": "食盐钱、灾荒检谷、籍乡兵和黄河决口",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "官府卖盐改成了哪几笔钱\n\n较早由官府卖海盐并散蚕盐收钱，石敬瑭改允许民间自行贩卖，另按年收食盐钱。董遇后来在盐商过境和留地销售之处加重税费，盐商减少，官卖重新出现。民户照纳食盐钱。税费分别落在运销和日常消费上，生产环节和地方执行还需另证。\n\n家中余谷被收走时，还有多少能留下\n\n943年旱、涝、蝗接连出现，晋廷派使者检括民谷。编年记有官吏封住碓磨、不给口粮，也记地方长官因无法催办而辞去。恒州一度在免括名单内，杜重威又请恢复征收。杜氏上缴与私占的数量见于史籍，缺乏完整账簿逐县互证。\n\n次年为何同时征人、征财和发丁修河\n\n944年多处分道括财，又以户组供一名乡兵及兵械，编为武定军。滑州河决浸及五州，朝廷再调丁夫修塞。一户人家的谷、财货、持械服役和治河劳作不能按同一个数相加，却能看出灾后恢复与地方军费为何争用人力。",
+      "note": "",
+      "people": [
+        "fd_jingtang",
+        "fd_chonggui",
+        "v327_du_chongwei",
+        "fd_jing_yanguang",
+        "fd_sang_weihan"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
+    },
+    {
+      "id": "v327_obj_jian",
+      "title": "建州立殷以后，福州与泉州如何选边",
+      "subtitle": "汀州战事、潘承祐十事与拱宸军再立",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "在哪一年、哪座城立殷\n\n王延政在942年攻汀州未克，仍以建州为治所。943年，他在建州称帝，国号殷，改元天德，并设置镛、镡二州。兄长王曦此时仍在福州。兄弟两边改设州县、立官、给军饷，各有军队和官署。\n\n潘承祐究竟反对了哪些支出\n\n潘承祐列十事，涉及征兵、用役、增设州县，以及延平津渡对粮食、鱼菜的征收。他主张同金陵和钱塘建交通好，也反对兴建台榭。王延政削其官。奏议来自建州中枢，能与史书记录的鱼盐山泽征税对读。\n\n拥立朱文进以后，为什么泉州又换帅\n\n944年朱文进与连重遇杀王曦，朱在福州受拥立，并遣亲信管泉、漳、汀等地。留从效等在泉州杀黄绍颇，持州印请王继勋主军府，另向建州通报。随后出现福州军反攻、建州派兵接应，各州的实际归属要逐一看守将、州印和援军。",
+      "note": "",
+      "people": [
+        "fd_min_yanxi",
+        "fd_min_yanzheng",
+        "fd_min_wenjin",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min"
+      ]
+    },
+    {
+      "id": "v327_obj_jinling",
+      "title": "李璟即位时，金陵朝廷有哪些争论",
+      "subtitle": "《升元条》、赎买人口与储位安排",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "法律经过哪些手续定成《升元条》\n\n李昪在吴辅政时已改过旧法。即位后命法官和尚书部门删定，942年颁行《升元条》三十卷。史书能核定编纂者与行用时间，今日仍需从后世引文和记载了解具体法律。\n\n允许民间卖男女为何会引起争执\n\n李昪死后，掌书记者草遗诏允许民间买卖男女。萧俨以先帝曾出府钱赎回被卖者、曾留中驳下同类奏议为由反对。宫中检出原疏，已经发布的遗诏没有因此改变。前朝做法、拟诏者意图与最后生效的诏书是不同证据。\n\n由谁参决政事，百官又怎样入见\n\n李璟即位先召宋齐丘、周宗等旧相，后来令景遂居东宫、景达为副元帅，宣布传位之约。次年一度只准两位枢密副使直接白事。贾崇叩阁力谏，李璟收回政令。宫门的手续决定地方与朝堂官员能否直接报告。",
+      "note": "",
+      "people": [
+        "fd_nt_bian",
+        "fd_nt_jing",
+        "fd_songqiqiu",
+        "fd_zhouzong"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v325_nt"
+      ]
+    },
+    {
+      "id": "v327_obj_lingnan",
+      "title": "番禺由刘龑到刘晟，继位经过几道手续",
+      "subtitle": "光天、应乾与乾和，兼读康陵哀册",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "刘龑晚年议储为何改变\n\n刘龑病中曾筹划将弘度、弘熙出镇，改立能参政的越王弘昌。崇文使萧益主张依长序，引得原议停止。刘龑四月去世，秦王弘度即位改名玢、以弘熙辅政并改元光天。\n\n宫变之后为何还有两次改元\n\n943年三月刘玢在宴后被杀，弘熙即位更名晟，改元应乾。越王弘昌与循王弘杲先获军政职，后来相继遇害。十一月南郊有赦，又改乾和。宫廷改立、另定纪年和对旧臣的任免依次发生。\n\n石碑怎样为编年补上葬礼时间\n\n南汉康陵哀册把刘龑去世写在大有十五年四月，把迁神入陵写在刘玢的光天元年九月，两者均是公元942年。碑上的帝谥、葬礼与王室祖源叙述分属不同性质的文字。确定墓主和葬年，可以使用发掘地点、碑文与官书记载共同判读。",
+      "note": "",
+      "people": [
+        "fd_sh_liu_yan",
+        "fd_sh_liu_bin",
+        "fd_sh_liu_sheng"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect"
+      ]
+    },
+    {
+      "id": "v327_obj_mold",
+      "title": "永隆通宝陶钱范",
+      "subtitle": "泉州承天寺铸钱遗址与闽殷铁钱",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle.grid.cross",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "陶制的钱怎么使用\n\n泉州海外交通史博物馆藏有永隆通宝陶钱范，公布尺寸长6.8厘米、宽6.3厘米、厚1.6厘米。范面留下圆形方孔钱的阴印。正范刻钱文，背范可见闽字、仰月纹，也有范面带星纹。陶范是用于形成金属钱形的模具。\n\n怎么从泉州考古识别铸钱地点\n\n泉州文物调查先于市内数处发现钱范，2002年又在承天寺铸钱遗址发掘出土数千件陶范，绝大部分是残片。出土环境、废范数量和形制相互支持。闽主在福州下的铸钱命令，也能在泉州看到生产留下的物证。\n\n一当百和一当十是哪两种记载\n\n《通鉴》记闽永隆通宝大铁钱一当铅钱百，《新五代史》记王曦铸大铁钱一当十。天德通宝则见于后来的建州殷廷。史书的比价和出土陶范分属制度和实物，不能仅由范面推得某地所有时段的实际成交价格。",
+      "note": "",
+      "people": [
+        "fd_min_yanxi",
+        "fd_min_yanzheng"
+      ],
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v327_mold"
       ]
     }
   ],
@@ -248674,7 +250206,9 @@
         "v318_chron18",
         "v319_guang",
         "v319_land",
-        "v319_protect"
+        "v319_protect",
+        "v327_kang",
+        "v327_c283"
       ]
     },
     {
@@ -321818,6 +323352,30 @@
             "v326_yang_guangyuan",
             "fd_sang_weihan"
           ]
+        },
+        {
+          "id": "fd_jingtang_v327_extension",
+          "title": "镇州收复之际，襄州为什么仍有晋军在围",
+          "text": "安重荣挟成德部众南向邺都，败回镇州后被杀。石敬瑭改州号恒州、军额顺国。南边的安从进从襄州攻邓州，并向成都和荆南求援，后晋到高祖去世时仍在围攻。两战都被近镇与军粮影响，时点和战场迥异。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52"
+          ],
+          "events": [
+            "v327_zhenzhou_taken",
+            "v327_shunguo",
+            "v327_xiangzhou"
+          ],
+          "people": [
+            "v327_an_chongrong",
+            "v327_an_congjin",
+            "v327_du_chongwei",
+            "fd_chonggui"
+          ]
         }
       ],
       "sources": [
@@ -321836,7 +323394,12 @@
         "v325_sang",
         "v325_liao3",
         "v326_annals",
-        "v326_generals"
+        "v326_generals",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
       ]
     },
     {
@@ -321947,6 +323510,33 @@
             "fd_chonggui",
             "fd_zhiyuan"
           ]
+        },
+        {
+          "id": "fd_chonggui_v327_extension",
+          "title": "继位的国书怎样牵连货邸与两岸军粮",
+          "text": "后晋臣将拥立石重贵后，景延广主张告丧称孙而不称臣。两朝问遗一度不绝，乔荣被收系、贸易邸货被没后才进一步交恶。契丹进兵后先取军储所在的贝州，又至马家口和澶州，石重贵亲驻河边。三月战后北军退去，朝廷更换景延广职任并复置枢密院。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "events": [
+            "v327_shaojin",
+            "v54_reign_fd_chonggui_a",
+            "v327_qiao_trade",
+            "v327_beizhou_falls",
+            "v327_chanzhou",
+            "v327_restore_council"
+          ],
+          "people": [
+            "fd_jing_yanguang",
+            "fd_sang_weihan",
+            "s_liao_taizong",
+            "v326_yang_guangyuan"
+          ]
         }
       ],
       "sources": [
@@ -321955,7 +323545,12 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ]
     },
     {
@@ -323704,6 +325299,28 @@
             "fd_nt_jing",
             "fd_gu_cheng"
           ]
+        },
+        {
+          "id": "fd_nt_jing_v327_extension",
+          "title": "改元保大之后，谁能把州县政务告知君主",
+          "text": "李璟即位的遗诏涉及民间卖人，萧俨查得前朝驳回的相关疏文，已发的命令仍然生效。李璟另定景遂、景达的军政职责，翌年一度只允许两名枢密副使直接白事，贾崇为此叩阁进谏。李璟收回限见之敕，朝臣可以借此观察新君如何安排内外的政事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v325_nt"
+          ],
+          "events": [
+            "v327_redeem_dispute",
+            "v54_reign_fd_nt_jing_a",
+            "v327_succession_jing",
+            "v327_open_court"
+          ],
+          "people": [
+            "fd_nt_bian",
+            "fd_songqiqiu",
+            "fd_zhouzong"
+          ]
         }
       ],
       "sources": [
@@ -323712,7 +325329,10 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v327_c283",
+        "v327_c284",
+        "v325_nt"
       ]
     },
     {
@@ -325369,6 +326989,28 @@
             "fd_min_wenjin",
             "fd_min_yanxi"
           ]
+        },
+        {
+          "id": "fd_min_wenjin_v327_extension",
+          "title": "朝堂拥立、后晋授官与泉州拒命",
+          "text": "朱文进与连重遇先令军官刺杀王曦，在福州朝堂拥立新主，又遣亲信守泉漳。后晋先授威武节度，年底才封闽王。彼时留从效等已夺泉州。朱文进次年初被杀，关于朱、连的死法与先后，《通鉴》和《新五代史》记法并不一致。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v326_min"
+          ],
+          "events": [
+            "v54_reign_fd_min_wenjin_a",
+            "v327_wenjin_patent",
+            "v327_quanzhou_changes",
+            "v327_fuzhou_wenjin_end"
+          ],
+          "people": [
+            "fd_min_yanxi",
+            "fd_min_yanzheng",
+            "fd_chonggui"
+          ]
         }
       ],
       "sources": [
@@ -325377,7 +327019,10 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v327_c283",
+        "v327_c284",
+        "v326_min"
       ]
     },
     {
@@ -325516,6 +327161,28 @@
             "fd_wy_yuanguan",
             "fd_nt_bian"
           ]
+        },
+        {
+          "id": "fd_min_yanzheng_v327_extension",
+          "title": "建州称殷时，哪几处州津卷入征收",
+          "text": "王延政在建州另建殷，令原有将乐和延平镇升州。潘承祐反对在延平津关对粮、菜、鱼收取小额税费，并主张节制募兵、减少营造。王延政将其罢黜。翌年建州又抗福州军，泉州有人杀朱氏任命的刺史、转向王氏。读者能从国号变动进一步追踪州印、军旌和货物流通。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v326_min"
+          ],
+          "events": [
+            "v54_reign_fd_min_yanzheng_a",
+            "v327_pan_remonstrates",
+            "v327_tiande_iron",
+            "v327_quanzhou_changes"
+          ],
+          "people": [
+            "fd_min_yanxi",
+            "fd_min_wenjin",
+            "fd_nt_jing"
+          ]
         }
       ],
       "sources": [
@@ -325527,7 +327194,9 @@
         "v54_wudaihuiyao",
         "v326_annals",
         "v326_min",
-        "v326_wuyue"
+        "v326_wuyue",
+        "v327_c283",
+        "v327_c284"
       ]
     },
     {
@@ -328228,6 +329897,28 @@
             "fd_sh_liu_bin",
             "fd_sh_liu_yan"
           ]
+        },
+        {
+          "id": "fd_sh_liu_bin_v327_extension",
+          "title": "从父亲的光天葬礼到长春宫遇害",
+          "text": "刘龑病时另议立弘昌，被萧益劝止。秦王刘弘度继位改刘玢，用光天纪年，以弟弘熙辅政。南汉高祖在此年葬康陵，哀册把卒年和葬年分别系大有、光天。次年扶立后主的军中势力改拥弘熙，刘玢在长春宫宴后遇害。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_han",
+            "v327_kang",
+            "v319_protect"
+          ],
+          "events": [
+            "v54_reign_fd_sh_liu_bin_a",
+            "v327_han_kangling",
+            "v54_reign_fd_sh_liu_bin_b"
+          ],
+          "people": [
+            "fd_sh_liu_yan",
+            "fd_sh_liu_sheng"
+          ]
         }
       ],
       "sources": [
@@ -328236,7 +329927,12 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect"
       ]
     },
     {
@@ -328347,6 +330043,28 @@
             "fd_sh_liu_sheng",
             "fd_sh_liu_bin"
           ]
+        },
+        {
+          "id": "fd_sh_liu_sheng_v327_extension",
+          "title": "一年之内使用应乾、乾和两个年号",
+          "text": "刘弘熙由辅政转为君主，更名刘晟后先改元应乾。给宗室弘昌、弘杲授以军政职，后来又与之相忌。十一月祀南郊、大赦，改用乾和。把前任被杀、拥立和新君祭天分读，可以看见同一年内先后存在的纪年和官职安排。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_han",
+            "v327_kang",
+            "v319_protect"
+          ],
+          "events": [
+            "v54_reign_fd_sh_liu_bin_b",
+            "v54_reign_fd_sh_liu_sheng_a",
+            "v327_qianhe"
+          ],
+          "people": [
+            "fd_sh_liu_yan",
+            "fd_sh_liu_bin"
+          ]
         }
       ],
       "sources": [
@@ -328355,7 +330073,12 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect"
       ]
     },
     {
@@ -329597,6 +331320,31 @@
             "fd_chonggui",
             "fd_sang_weihan"
           ]
+        },
+        {
+          "id": "fd_jing_yanguang_v327_extension",
+          "title": "从乔荣递书到戚城的调兵争议",
+          "text": "景延广参与决定立石重贵，掌侍卫军。他下令扣留乔荣，待晋廷放人后以书面话语重申礼制立场。契丹南下，他领御营军。当戚城有人求救，军令不许分守部队自行驰援，石重贵亲出解围。桑维翰后来借此进言，景调任洛阳留守。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "events": [
+            "v327_shaojin",
+            "v54_reign_fd_chonggui_a",
+            "v327_qiao_trade",
+            "v327_qicheng",
+            "v327_dismiss_jing"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_sang_weihan",
+            "s_liao_taizong"
+          ]
         }
       ],
       "sources": [
@@ -329605,7 +331353,12 @@
         "v54_zztj",
         "v54_wudaihuiyao",
         "v54_chnm",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ]
     },
     {
@@ -329747,6 +331500,31 @@
             "fd_zhaodejun",
             "s_liao_taizong"
           ]
+        },
+        {
+          "id": "fd_sang_weihan_v327_extension",
+          "title": "石重贵朝为什么重新启用枢密院",
+          "text": "后晋与契丹在国书格式上交恶，桑维翰屡主张以较和缓礼节修好，未获采用。澶州战后晋军调整宿卫，桑以中书令兼枢密使。939年被撤的枢密院到944年重新设置，北面调军和地方军粮交涉再次集中到中枢。这仍不能替代各方节帅在本镇作出的决定。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "events": [
+            "v326_close_council",
+            "v327_qiao_trade",
+            "v327_dismiss_jing",
+            "v327_restore_council"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_jing_yanguang",
+            "s_liao_taizong",
+            "v327_du_chongwei"
+          ]
         }
       ],
       "sources": [
@@ -329762,7 +331540,12 @@
         "v325_jin",
         "v325_zhang",
         "v325_zhao",
-        "v325_sang"
+        "v325_sang",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ]
     },
     {
@@ -482983,7 +484766,15 @@
         "v325_chron937",
         "v326_annals",
         "v326_generals",
-        "v325_chron936"
+        "v325_chron936",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4"
       ],
       "sections": [
         {
@@ -483089,6 +484880,35 @@
             "fd_jingtang",
             "fd_sang_weihan",
             "v326_fan_yanguang"
+          ]
+        },
+        {
+          "id": "v326_yang_guangyuan_v327_extension",
+          "title": "从平卢请援到青州开城",
+          "text": "杨光远在青州原有石敬瑭所借官马，新朝索回后，他令已出任刺史的儿子归营，并游说契丹乘灾用兵。后晋守住马家口一带，再遣军围青州。城中断粮、求援未得，杨承勋促父退出州城。李守贞入城后杀杨光远，以病死报，事在开运元年闰十二月，公元已进945年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v327_c283",
+            "v327_c284",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "events": [
+            "v327_qingzhou_messenger",
+            "v327_majiakou",
+            "v327_qingzhou_yields",
+            "v327_yang_death"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_jing_yanguang",
+            "s_liao_taizong"
           ]
         }
       ]
@@ -483429,6 +485249,458 @@
           ],
           "people": [
             "fd_chu_xifan"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v327_an_chongrong",
+      "title": "安重荣如何从代北军将走到镇州围城",
+      "dek": "在代北任军职，曾入援晋阳，后任成德节度使。与契丹使者冲突、招揽部落并上表请战，兵败宗城后在镇州被捕。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ],
+      "sections": [
+        {
+          "id": "v327_an_chongrong_v327_1",
+          "title": "从代北带兵进入晋阳",
+          "text": "安重荣籍朔州，父祖曾在胜州等地领军。后唐长兴年间，他在振武巡边，因罪入狱而获免。石敬瑭在晋阳遭围时遣人相召，安从代北聚骑进入太原，成为为后晋开国出力的边将。随后获得成德节度使。其升迁连接边军私属、地方军镇和新君对援兵的许诺。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v325_jinan_camp",
+            "v325_jin_enters"
+          ],
+          "people": [
+            "fd_jingtang",
+            "s_liao_taizong"
+          ]
+        },
+        {
+          "id": "v327_an_chongrong_v327_2",
+          "title": "为何一面出言犯契丹，一面还向北接触",
+          "text": "石敬瑭希望继续维持与契丹的盟约，安重荣在成德却慢辱过路使者，曾派人侵幽州南境，还上表列举愿意起兵的部落。《旧五代史》又记他私下与幽州方面的一名契丹部帅接触。这些材料分属他向晋廷发出的奏表、史家转述的密谋以及使者过境冲突，合起来才看得出他一面施压、一面给自己找退路。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v326_an_memorial",
+            "v326_expel_tuyuhun"
+          ],
+          "people": [
+            "fd_jingtang",
+            "s_liao_taizong",
+            "fd_sang_weihan"
+          ]
+        },
+        {
+          "id": "v327_an_chongrong_v327_3",
+          "title": "一份上表，能否说明部落都会按约出兵",
+          "text": "安重荣宣称得到大量兵众响应，最重要的一支来自吐谷浑部落。刘知远用郭威去交涉，白承福所率人众随后移到太原东山及岚、石间，只以精骑入军。同样被安列入声援的达靼等终未如约。奏表上的数量与随后各部实际去向差别很大，由此可见成德号令对各股军民究竟能及多远。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v326_bai_moves",
+            "v326_an_memorial"
+          ],
+          "people": [
+            "fd_zhiyuan",
+            "fd_jingtang",
+            "fd_sang_weihan"
+          ]
+        },
+        {
+          "id": "v327_an_chongrong_v327_4",
+          "title": "饥民、旧部与宗城战局",
+          "text": "安重荣闻安从进起兵后兼召附近饥民，声称要南去邺都入朝，实际与朝廷所遣杜重威相遇。赵彦之战前曾为安募众，临阵改投后晋，却被晋兵杀。《新五代史》和《通鉴》都写安闻其部倒戈，一方随即败退。战事入天福六年冬的纪年条，实际公元已经进入942年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v326_zongcheng",
+            "v327_zhenzhou_taken"
+          ],
+          "people": [
+            "v327_du_chongwei",
+            "v327_an_congjin",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "v327_an_chongrong_v327_5",
+          "title": "谁开城，谁守墙，谁承担了败局",
+          "text": "安重荣退守镇州，以临时制成的牛马皮甲分给守城者。部将打开西郭水门引晋军入城，杜重威旋杀导军者，自收其功。城中百姓的死亡人数在两书中不同。石敬瑭将安首送契丹，后改州名恒州、成德为顺国军，由杜重威领镇。杀戮、外交通报和重新授节是三项可以分开定位的后果。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_zhenzhou_taken",
+            "v327_shunguo"
+          ],
+          "people": [
+            "v327_du_chongwei",
+            "fd_jingtang",
+            "s_liao_taizong"
+          ]
+        },
+        {
+          "id": "v327_an_chongrong_v327_6",
+          "title": "两种称谓如何指向同一州镇",
+          "text": "安重荣在镇州时通常以成德节度使入载。守城战争之后，州名变为恒州，军号改称顺国。后晋与契丹交涉时，史籍仍可以把同一地区称镇州或恒州。居民没有随军号迁居，州衙在各书记载中的地方名号却发生变化。把州名与军额分别认出，才能将后来恒州的征粮和安重荣据镇州连到同一地区。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_shunguo",
+            "v327_grain_order"
+          ],
+          "people": [
+            "v327_du_chongwei",
+            "fd_chonggui"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v327_an_congjin",
+      "title": "安从进的两次攻守，夏州与襄州如何不同",
+      "dek": "历仕后唐与后晋，曾奉命赴夏州受代而未成，后来掌襄州。941年举兵，次年襄州粮尽城破。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ],
+      "sections": [
+        {
+          "id": "v327_an_congjin_v327_1",
+          "title": "起于边军，换入多个节度使任所",
+          "text": "《新五代史》记安从进出自振武索葛部，祖父与父亲在唐军任骑将，他本人跟从李存勖，任护驾马军都指挥使。后唐明宗时领保义、彰武军。这段履历说明在被派去攻取夏州以前，他已领过多个军号和驻地。长久以来家族以任骑职为业，但明宗先派他治理两处节镇，传记称当时没有命他领军大举征讨。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v325_split_army"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "v327_an_congjin_v327_2",
+          "title": "赴夏州受代为什么没有成功",
+          "text": "李仁福去世后，夏州将吏支持其子李彝超接任，洛阳试图派安从进往取，李彝超拒绝交任。安率兵入境，后唐军久攻未能接管。镇中人员已经推戴本地首领，朝廷仍可下授节令，实际接防却要靠军费、运输和进城的人马。这次受阻也使后来围襄州时的问题更容易比较。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_xiangzhou",
+            "v326_weibo_divides"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_chonggui"
+          ]
+        },
+        {
+          "id": "v327_an_congjin_v327_3",
+          "title": "在襄州为什么先求外援",
+          "text": "后晋败后唐、接洛阳后，安从进仍得领山南东道。石敬瑭想将其改调青州，他以南方军镇为凭拒绝。到941年，又使人求后蜀出兵金、商，成都认为远援难筹粮。荆南高从诲也不愿相助，随后向后晋报信。地处汉江上游和南北驿路附近，使襄州便于联络，也让是否把粮运来成为实际条件。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_xiangzhou",
+            "v326_an_memorial"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_ls_mengchang",
+            "fd_chu_xifan"
+          ]
+        },
+        {
+          "id": "v327_an_congjin_v327_4",
+          "title": "朝廷怎样预先准备调军诏令",
+          "text": "石敬瑭赴邺时，和凝认为襄州可能起兵，建议留下数道已盖印、未填将名的命令给留守石重贵。安从进起兵攻邓州后，留守据授权迅速点将。有预留文书并不能保证即时攻破城池，高行周所军还需向荆南和马楚求援，经营襄州外围，长期等待粮运奏效。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_shaojin",
+            "v327_xiangzhou"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_chonggui",
+            "fd_chu_xifan"
+          ]
+        },
+        {
+          "id": "v327_an_congjin_v327_5",
+          "title": "石重贵即位后，为何围襄仍未结束",
+          "text": "安从进先败于襄州之外，主城却继续守到次年八月。高行周部把持外围，汉江又有邻镇派来的水军。从领兵者王清所言，可以看到内外两方都因粮竭、兵疲、民困而难以继续。石敬瑭去世时襄州仍在围中，新君继承了军令，到城破后安从进自焚。把这场攻围同安重荣在北方的败局放在同一时间轴上，仍需保留两条战事的各自地点。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_shaojin",
+            "v327_xiangzhou",
+            "v327_zhenzhou_taken"
+          ],
+          "people": [
+            "fd_chonggui",
+            "v327_du_chongwei",
+            "v327_an_chongrong"
+          ]
+        },
+        {
+          "id": "v327_an_congjin_v327_6",
+          "title": "邻国何以选择输粮而不是长期占城",
+          "text": "襄州局势未明时，荆南先交出安从进求助的消息，之后才派水军。马楚也派战船，双方都向高行周所在营输粮。史料没有给城破后邻军接收州印的记载，进城的是后晋官军。援兵参战、收受军粮和掌理城池有不同的时间和权力归属。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_xiangzhou"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_chu_xifan"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v327_du_chongwei",
+      "title": "杜重威如何掌镇州、仓谷和北面兵马",
+      "dek": "石敬瑭妹夫，先领忠武、天平等镇，统兵平定安重荣。任顺国节度使时，大饥中在恒州征粮，后来再领防御契丹诸军。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_annals"
+      ],
+      "sections": [
+        {
+          "id": "v327_du_chongwei_v327_1",
+          "title": "初领禁兵与石氏姻亲的关系",
+          "text": "杜重威是朔州人，娶石敬瑭妹。后晋建立后其妻受封公主，杜出领禁兵，继而参加讨张从宾、范延光的军队，获授潞州、忠武和天平等军职。石敬瑭又令他与刘知远同时加相衔，刘以自己有太原佐命功而抗拒诏命，赵莹居中求解。两人争的包括同列、军功和掌兵资历。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v325_sishui",
+            "v326_weibo_amnesty"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_zhiyuan",
+            "v326_yang_guangyuan"
+          ]
+        },
+        {
+          "id": "v327_du_chongwei_v327_2",
+          "title": "宗城军功怎样转成恒州节度",
+          "text": "杜重威在宗城逆击安重荣，原先难以击退对方，后来以王重胤等率军分击，安军阵中有人倒向朝廷，主力败走。随后杜领军入镇州。朝廷将镇州改恒州、成德改顺国军并令杜守。他不再只是向皇帝报告军功，还掌这一地区的户口、州仓和驻军。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v326_zongcheng",
+            "v327_zhenzhou_taken",
+            "v327_shunguo"
+          ],
+          "people": [
+            "v327_an_chongrong",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "v327_du_chongwei_v327_3",
+          "title": "恒州获准免括，杜重威为什么再请取粮",
+          "text": "后晋大饥，遣使按州县检谷，恒、定因尤其饥困本获豁免。杜重威以军粮不足上奏，请照其他州例。编年记其所得一部分纳入军府报告，其余私占，后来还以贷谷名义向民家索粮。《新五代史》着重写其府库和私财的界限，引证时可以分读史家批评与详细数额。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_grain_order",
+            "v327_shunguo"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "v327_du_chongwei_v327_4",
+          "title": "兼任招讨并不等于从此统管沿河一线",
+          "text": "契丹自燕南下，贝州和博州先有战事。朝廷由各军领守黎阳、河阳等处，杜重威在恒州，八月又受北面都招讨之职。刘知远同时为都统，两人都须调用其他州镇。此类军号随战场而设，一地能否及时出兵仍取决于原镇驻军、州城和粮道，不等于节帅对上游下游都有相同的控制。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_beizhou_falls",
+            "v327_restore_council"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_zhiyuan",
+            "fd_sang_weihan"
+          ]
+        },
+        {
+          "id": "v327_du_chongwei_v327_5",
+          "title": "史书为什么常把杜重威写作杜威",
+          "text": "石重贵即位后，为避重字讳，编年在出帝时期常用杜威。传记追记本人原名杜重威。查找944年的河北军务，需要以同一人连缀镇州仓储、青州交涉与北面兵职。若沿此去读945年以后阳城与中渡桥，还要继续区分奉命出兵、撤军与最后归降的不同节点，不用后来结局回填他此前每一次任命。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_shaojin",
+            "v327_chanzhou",
+            "v327_collect_assets"
+          ],
+          "people": [
+            "fd_chonggui",
+            "fd_sang_weihan",
+            "s_liao_taizong"
+          ]
+        },
+        {
+          "id": "v327_du_chongwei_v327_6",
+          "title": "军用和私藏的区别如何见于取谷",
+          "text": "《通鉴》列出杜重威在恒州括谷、只上其中一部，再以贷谷取民粮、于次春出售的经过。编年所列斛数可彼此比较，实际粮食如何分拨还缺少各县的细帐。《新五代史》又记他离任后，晋廷把留在镇州的私粟计价给绢，这说明官军要取地方余粮时仍必须处理所占财物的名义和偿给。",
+          "kind": "史实与解读",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v326_annals"
+          ],
+          "events": [
+            "v327_grain_order",
+            "v327_collect_assets"
+          ],
+          "people": [
+            "fd_chonggui",
+            "v327_an_chongrong"
           ]
         }
       ]
@@ -526240,6 +528512,81 @@
         "v326_copper",
         "v326_preservation"
       ]
+    },
+    {
+      "from": "fd_jingtang",
+      "to": "v327_an_chongrong",
+      "role": "从代北入援晋阳，后据镇州抗命的节帅",
+      "inverse": "许以重镇，后派兵讨成德的后晋君主",
+      "period": "后晋天福至开运间",
+      "note": "在代北任军职，曾入援晋阳，后任成德节度使。与契丹使者冲突、招揽部落并上表请战，兵败宗城后在镇州被捕。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
+    },
+    {
+      "from": "fd_jingtang",
+      "to": "v327_an_congjin",
+      "role": "在襄州起兵，曾试向成都和荆南求援的节帅",
+      "inverse": "起兵后下令派军围襄州的后晋君主",
+      "period": "后晋天福至开运间",
+      "note": "历仕后唐与后晋，曾奉命赴夏州受代而未成，后来掌襄州。941年举兵，次年襄州粮尽城破。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
+    },
+    {
+      "from": "fd_chonggui",
+      "to": "v327_an_congjin",
+      "role": "掌襄州，城破于石重贵即位后",
+      "inverse": "在位初继续围襄并收回州城的后晋君主",
+      "period": "后晋天福至开运间",
+      "note": "历仕后唐与后晋，曾奉命赴夏州受代而未成，后来掌襄州。941年举兵，次年襄州粮尽城破。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
+    },
+    {
+      "from": "fd_jingtang",
+      "to": "v327_du_chongwei",
+      "role": "因军功与姻亲掌兵，平镇州而领顺国军",
+      "inverse": "其妻兄，命领军平安重荣",
+      "period": "后晋天福至开运间",
+      "note": "石敬瑭妹夫，先领忠武、天平等镇，统兵平定安重荣。任顺国节度使时，大饥中在恒州征粮，后来再领防御契丹诸军。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
+    },
+    {
+      "from": "fd_chonggui",
+      "to": "v327_du_chongwei",
+      "role": "在恒州查括军粮，后领北面招讨",
+      "inverse": "命其兼掌北面军务的晋出帝",
+      "period": "后晋天福至开运间",
+      "note": "石敬瑭妹夫，先领忠武、天平等镇，统兵平定安重荣。任顺国节度使时，大饥中在恒州征粮，后来再领防御契丹诸军。",
+      "sources": [
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
+      ]
     }
   ],
   "dynasties": [
@@ -528795,6 +531142,48 @@
             "v326_obj_column",
             "v326_obj_bach"
           ]
+        },
+        {
+          "id": "fd-later-jin-war-and-famine-942-944",
+          "title": "从两镇举兵到黄河沿线战事",
+          "text": "安重荣和安从进在后晋天福六年相继举兵，但各自依靠的城池、邻镇和军粮并不相同。安重荣从成德南行，在宗城被杜重威打败，退守镇州，942年正月城破。晋廷将镇州改称恒州，军额改顺国，留杜居其地。襄州由安从进掌握，荆南与马楚给围城军出兵及输粮，直到八月才攻破，此时石重贵已经即位。\n\n石重贵告丧后与契丹争称谓，往来馈赠并未立即停绝。次年晋廷一度扣契丹贸易使者，青州杨光远劝契丹用兵。944年贝州军仓率先遭占，后晋分守黎阳、马家口等地。契丹与后晋在澶州交战，两朝史书所记战局有别，北军后来先退澶州，贝州另由留守部队驻了一段时间。\n\n军队出动和自然灾害叠加在相近的州县。943年旱涝与蝗灾间，后晋下令检取民谷，恒州又在原可豁免的条件下被重新征收。944年既括民财、登记乡兵，又派丁夫堵滑州河决。百姓既出粮、钱帛，也需为乡兵、堤防提供人力，才有理解旧朝为什么在边战中迅速耗竭的粮赋背景。",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old98",
+            "v327_xin51",
+            "v327_xin52",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "readings": [
+            "v327_obj_two_an",
+            "v327_obj_border",
+            "v327_obj_finance"
+          ]
+        },
+        {
+          "id": "fd-min-nantang-and-han-942-944",
+          "title": "金陵、番禺和福建各自怎样更主",
+          "text": "李昪在南唐命人整理吴时以来的变法，942年颁施《升元条》。去世后草拟的遗诏又引起卖人问题的争论。萧俨试以先帝赎人旧政和宫中奏章驳斥，李璟最终仍守已颁之诏。保大初年的决策又牵动兄弟所领政务，年内约定景遂居东宫，次年部分外臣面见一度受到限制。\n\n在番禺，刘龑临终曾另议建储，排行在前的两位兄长早卒，最终由刘玢继位。刘玢被弟刘晟一方所杀，南汉同年先用应乾，再因南郊祀礼改乾和。小谷围康陵哀册用刘龑在位时的年号记卒，以嗣君的年号记葬，留下一条与宫门史事不同的时间标尺。\n\n王延政在建州立殷，既置州又增征，潘承祐对渡口税和募役提出十事。福州的王曦被朱文进等所杀，泉州、漳州后又起兵迎王氏。承天寺铸钱遗址留下的钱范是永隆钱的实物材料，殷国天德钱在传世史书另有记载。读这些政治转折时，还可以追踪州印的移交、商货过津和地方兵力。",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v325_nt",
+            "v327_han",
+            "v327_kang",
+            "v319_protect",
+            "v326_min",
+            "v327_mold"
+          ],
+          "readings": [
+            "v327_obj_jinling",
+            "v327_obj_lingnan",
+            "v327_obj_jian",
+            "v327_obj_mold",
+            "v319_obj_kangling_stone"
+          ]
         }
       ],
       "sources": [
@@ -528946,7 +531335,17 @@
         "v326_wuyue",
         "v326_excavation",
         "v326_porcelain",
-        "v326_kangling_register"
+        "v326_kangling_register",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old88",
+        "v327_old82",
+        "v327_han",
+        "v327_kang",
+        "v327_mold"
       ]
     },
     {
@@ -529041,6 +531440,23 @@
             "v326_obj_conference",
             "v325_obj_frontier"
           ]
+        },
+        {
+          "id": "slxj-later-jin-chanzhou-942-944",
+          "title": "晋辽决裂与河北河津",
+          "text": "942年石敬瑭去世，两朝史书都记后晋新主即位、后晋遣使告丧。《辽史》把赴晋吊祭的时日另列，《通鉴》追述景延广力争更换国书格式。后晋不复依旧奉表称臣，两朝的馈赠和商贸一时仍有记录。贸易官乔荣在汴梁被扣、货物被取，获释时景延广让他把称谓之争带回北廷。同一位使者兼管商业，礼制交涉于是也影响运货的人、店邸与出行。\n\n契丹领赵延寿等南下先取水陆汇合的贝州，控制原供后晋军用的州仓。从贝州到马家口，又有博州守将周儒引兵过河，试图与平卢节帅杨光远会合。晋方在数处黄河渡口各设军，青州一侧的接应只能通过少数通道。攻澶州之前，赵延寿把夺桥视为打开两岸军路的办法。\n\n澶州战斗发生在天福九年三月朔。《辽史》突出契丹突破东阵，《通鉴》更多从晋军留阵和契丹北归叙述。两书都能据此找到战场和战后仍留人守贝州的时段。契丹所掳户口被徙向内地，北军经过的一些州有焚掠记载。晋军后来复收贝州，城池复归与人口、官仓恢复的时间并不相同。",
+          "sources": [
+            "v327_c283",
+            "v327_c284",
+            "v327_old88",
+            "v327_old82",
+            "v325_liao4"
+          ],
+          "readings": [
+            "v327_obj_border",
+            "v327_obj_finance",
+            "v326_obj_conference"
+          ]
         }
       ],
       "sources": [
@@ -529075,7 +531491,11 @@
         "v325_liao3",
         "v325_liao4",
         "v325_jin",
-        "v326_annals"
+        "v326_annals",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82"
       ]
     },
     {
@@ -545386,7 +547806,10 @@
         "fd_zhuwen",
         "v326_fan_yanguang",
         "v326_yang_guangyuan",
-        "v326_li_jinquan"
+        "v326_li_jinquan",
+        "v327_an_chongrong",
+        "v327_an_congjin",
+        "v327_du_chongwei"
       ],
       "events": [
         "v54_p03",
@@ -545431,7 +547854,11 @@
         "v326_order_tang_history",
         "v326_an_memorial",
         "v326_bai_moves",
-        "v326_zongcheng"
+        "v326_zongcheng",
+        "v327_zhenzhou_taken",
+        "v327_shunguo",
+        "v327_jingzhou_relief",
+        "v327_shaojin"
       ],
       "sources": [
         "v54_new",
@@ -545450,7 +547877,15 @@
         "v326_generals",
         "v326_kaifeng_record",
         "v326_historia",
-        "v326_tang_book"
+        "v326_tang_book",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v327_old88",
+        "v327_old82",
+        "v327_old81"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -545466,18 +547901,51 @@
       "people": [
         "fd_zhiyuan",
         "fd_jingtang",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "v327_an_congjin",
+        "v327_du_chongwei"
       ],
       "events": [
         "v54_p04",
         "v54_s04",
         "v54_reign_fd_chonggui_a",
         "v54_reign_fd_chonggui_b",
-        "v54_reign_fd_zhiyuan_a"
+        "v54_reign_fd_zhiyuan_a",
+        "v327_shaojin",
+        "v327_xiangzhou",
+        "v327_salt_trade",
+        "v327_grain_order",
+        "v327_qiao_trade",
+        "v327_qingzhou_messenger",
+        "v327_beizhou_falls",
+        "v327_qicheng",
+        "v327_majiakou",
+        "v327_chanzhou",
+        "v327_rural_soldiers",
+        "v327_beizhou_recovered",
+        "v327_dismiss_jing",
+        "v327_collect_assets",
+        "v327_restore_council",
+        "v327_huazhou_flood",
+        "v327_kaiyun",
+        "v327_wenjin_patent",
+        "v327_qingzhou_yields",
+        "v327_yang_death"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v325_liao4",
+        "v327_old81",
+        "v307_calendar",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52",
+        "v326_min"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -545868,7 +548336,8 @@
         "v326_xuanling",
         "v326_anzhou_returns",
         "v326_wujiang",
-        "v326_wuyue_fire"
+        "v326_wuyue_fire",
+        "v327_shengyuan_code"
       ],
       "sources": [
         "v54_new",
@@ -545885,7 +548354,9 @@
         "v326_annals",
         "v326_generals",
         "v326_min",
-        "v326_wuyue"
+        "v326_wuyue",
+        "v327_c283",
+        "v327_c284"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -545910,11 +548381,20 @@
         "v54_m07",
         "v54_c06",
         "v54_e08",
-        "v54_s06"
+        "v54_s06",
+        "v54_reign_fd_nt_jing_a",
+        "v327_succession_jing",
+        "v327_yu_xian_end",
+        "v327_open_court"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v325_nt",
+        "v307_calendar",
+        "v327_han"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -546294,7 +548774,9 @@
         "v326_wuyue_leaves_jian",
         "v326_xuanling",
         "v326_fuzhou_west",
-        "v326_zhenwu"
+        "v326_zhenwu",
+        "v327_yukou",
+        "v327_min_iron"
       ],
       "sources": [
         "v54_new",
@@ -546302,7 +548784,10 @@
         "v326_annals",
         "v326_min",
         "v326_wuyue",
-        "v307_calendar"
+        "v307_calendar",
+        "v327_c283",
+        "v327_c284",
+        "v327_mold"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -546323,11 +548808,18 @@
       "events": [
         "v54_reign_fd_min_wenjin_a",
         "v54_reign_fd_min_wenjin_b",
-        "v54_reign_fd_min_yanzheng_b"
+        "v54_reign_fd_min_yanzheng_b",
+        "v327_wenjin_patent",
+        "v327_quanzhou_changes",
+        "v327_fuzhou_wenjin_end"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -546349,11 +548841,20 @@
       "events": [
         "v54_p08",
         "v54_reign_fd_min_yanzheng_a",
-        "v54_reign_fd_min_yanzheng_b"
+        "v54_reign_fd_min_yanzheng_b",
+        "v327_pan_remonstrates",
+        "v327_tiande_iron",
+        "v327_quanzhou_changes",
+        "v327_fuzhou_wenjin_end"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v326_min",
+        "v307_calendar",
+        "v327_mold"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -546478,7 +548979,8 @@
         "v54_s03",
         "v326_chuxi_conflict",
         "v326_peng_surrenders",
-        "v326_cast_column"
+        "v326_cast_column",
+        "v327_xiangzhou"
       ],
       "sources": [
         "v54_new",
@@ -546493,7 +548995,12 @@
         "v307_calendar",
         "v326_annals",
         "v326_copper",
-        "v326_preservation"
+        "v326_preservation",
+        "v327_c283",
+        "v327_c284",
+        "v327_old98",
+        "v327_xin51",
+        "v327_xin52"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -547068,7 +549575,11 @@
         "v320_wuyue",
         "v325_chron937",
         "v326_bach",
-        "v307_calendar"
+        "v307_calendar",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -547089,11 +549600,19 @@
       "events": [
         "v54_reign_fd_sh_liu_bin_a",
         "v54_reign_fd_sh_liu_bin_b",
-        "v54_reign_fd_sh_liu_sheng_a"
+        "v54_reign_fd_sh_liu_sheng_a",
+        "v327_han_kangling",
+        "v327_zhang_xunzhou"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -547118,12 +549637,19 @@
         "v54_m05",
         "v54_c04",
         "v54_e06",
-        "v54_s05"
+        "v54_s05",
+        "v327_qianhe"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v327_c283",
+        "v327_c284",
+        "v327_han",
+        "v327_kang",
+        "v319_protect",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -547371,7 +549897,14 @@
         "v54_s03",
         "v325_sea_envoys",
         "v326_yiwu_appointment",
-        "v326_liao_court_rules"
+        "v326_liao_court_rules",
+        "v327_qiao_trade",
+        "v327_qingzhou_messenger",
+        "v327_beizhou_falls",
+        "v327_qicheng",
+        "v327_majiakou",
+        "v327_chanzhou",
+        "v327_beizhou_recovered"
       ],
       "sources": [
         "v55_liaoshi",
@@ -547392,7 +549925,12 @@
         "v325_song",
         "v325_zhou",
         "v325_palace",
-        "v326_annals"
+        "v326_annals",
+        "v327_c283",
+        "v327_c284",
+        "v327_old88",
+        "v327_old82",
+        "v327_xin51"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
