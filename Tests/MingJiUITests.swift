@@ -6614,6 +6614,120 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV293ThreePrefecturesLeadToSeparateGuideFromShazhou() {
+        let app = openSearchEvent("三州七关来降，陆耽奉使应接", id: "v293_pass_offer")
+        XCTAssertTrue(app.staticTexts["大中三年正至二月（849）"].exists)
+        shot("v293-three-prefectures", app)
+        let guide = app.buttons["eventObject_v293_obj_passes"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["三州七关分几路接收"].waitForExistence(timeout: 8))
+        let distinction = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "十一州图籍各有来路")).firstMatch
+        reach(distinction, in: app)
+        XCTAssertTrue(distinction.exists)
+        shot("v293-pass-reading", app)
+    }
+
+    @MainActor func testV293ShazhouHasSeparateAccessionAndArtSources() {
+        let app = openSearchEvent("唐廷在沙州置归义军", id: "v293_guiyi")
+        XCTAssertTrue(app.staticTexts["大中五年十一月（851）"].exists)
+        let guide = app.buttons["eventObject_v293_obj_shazhou"]
+        reach(guide, in: app)
+        guide.tap()
+        let dates = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "851年张议潮遣兄")).firstMatch
+        reach(dates, in: app)
+        XCTAssertTrue(dates.label.contains("系十月"))
+        shot("v293-shazhou-reading", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        let mural = app.buttons["eventObject_v293_obj_cave156"]
+        reach(mural, in: app)
+        mural.tap()
+        XCTAssertTrue(app.staticTexts["莫高窟第156窟的张议潮出行图"].waitForExistence(timeout: 8))
+        shot("v293-mural-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let institute = app.buttons["source_v293_cave156"]
+        reach(institute, in: app)
+        XCTAssertLessThan(institute.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertTrue(app.staticTexts["sourceKind_v293_cave156"].label.contains("dha.ac.cn"))
+        shot("v293-mural-sources", app)
+    }
+
+    @MainActor func testV293SettlementGuideShowsLandAndHouseholdPolicy() {
+        let app = openSearchEvent("三州七关招垦，五年内不课租税", id: "v293_land_relief")
+        let guide = app.buttons["eventObject_v293_obj_settlement"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["边地如何耕种、通商与换防"].waitForExistence(timeout: 8))
+        let letters = app.staticTexts["道路上的商旅与家信"]
+        reach(letters, in: app)
+        XCTAssertTrue(letters.exists)
+        shot("v293-border-settlement", app)
+    }
+
+    @MainActor func testV293HongbianBiographyOpensFromShazhou() {
+        let app = openSearchEvent("张议潮在沙州起事，遣人东行", id: "v293_shazhou_uprising")
+        let person = app.buttons["explore_t_hongbian_dunhuang"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "洪辩")
+        openArticle(in: app)
+        let section = app.staticTexts["敦煌僧人洪辩的身世"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v293-hongbian-reader", app)
+    }
+
+    @MainActor func testV293PrincessMarriageKeepsBothRecords() {
+        let app = openSearchEvent("本纪记万寿公主出降，郑颢授驸马都尉", id: "v293_marriage_ann")
+        XCTAssertTrue(app.staticTexts["大中四年二月（850）"].exists)
+        let guide = app.buttons["eventObject_v293_obj_wedding"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["万寿公主的婚车为何改用铜饰"].waitForExistence(timeout: 8))
+        let month = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "848年十一月记婚事")).firstMatch
+        reach(month, in: app)
+        XCTAssertTrue(month.label.contains("850年二月"))
+        shot("v293-princess-wedding", app)
+    }
+
+    @MainActor func testV293PrincessFamilyConnectsFatherAndSpouse() {
+        let app = openSearchEvent("本纪记万寿公主出降，郑颢授驸马都尉", id: "v293_marriage_ann")
+        let person = app.buttons["explore_t_wanshou_princess"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "万寿公主")
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        XCTAssertTrue(app.buttons["parent_t_xuanzong_late"].waitForExistence(timeout: 5))
+        let spouse = app.buttons["spouse_t_zhenghao"]
+        reach(spouse, in: app)
+        XCTAssertTrue(spouse.label.contains("郑颢"))
+        shot("v293-princess-family", app)
+        spouse.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "郑颢")
+    }
+
+    @MainActor func testV293WeiDanSteleOpensLocalGovernmentReading() {
+        let app = openSearchEvent("周墀举江西韦丹，杜牧受命撰遗爱碑", id: "v293_wei_dan_stele")
+        XCTAssertTrue(app.staticTexts["大中三年正月20日（849）"].exists)
+        let guide = app.buttons["eventObject_v293_obj_wei_dan"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["杜牧怎样为江西治水与修屋立碑"].waitForExistence(timeout: 8))
+        let houses = app.staticTexts["洪州的办法很具体"]
+        reach(houses, in: app)
+        XCTAssertTrue(houses.exists)
+        shot("v293-wei-dan", app)
+    }
+
     @MainActor func testV292SuccessionKeepsAccessionAndDeathSeparate() {
         let app = openSearchEvent("编年记宣宗丁卯即位", id: "v292_enthronement")
         XCTAssertTrue(app.staticTexts["会昌六年三月26日（846）"].exists)

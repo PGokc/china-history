@@ -6809,3 +6809,42 @@ if d['version'] >= 266:
   assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 550, pid
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
  print('V266 PASS: 54 chronologically assigned events, 11 guides, six biographies, Duanling and sourced chronology variants')
+
+if d['version'] >= 267:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xuan = contexts['t_xuanzong_late']
+ additions = {key for key in records if key.startswith('v293_')}
+ assert len(additions) == 47 and additions <= set(xuan['events'])
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('shazhou_uprising', '大中二年（848）'), ('pass_offer', '大中三年正至二月（849）'),
+  ('six_passes', '大中三年六月（849）'), ('qinzhou', '大中三年七至八月（849）'),
+  ('land_relief', '大中三年八月（849）'), ('eleven_registers', '大中五年八至十月（851）'),
+  ('guiyi', '大中五年十一月（851）'), ('marriage_chron', '大中二年十一月（848）'),
+  ('marriage_ann', '大中四年二月（850）'), ('wei_dan_stele', '大中三年正月20日（849）'),
+ ]:
+  assert records['v293_' + key]['year'] == label
+ assert items['v293_obj_cave156']['sources'][0] == 'v293_cave156'
+ assert items['v293_obj_cave17']['sources'][0] == 'v293_cave17'
+ assert all(term in items['v293_obj_settlement']['body'] for term in ('温池盐利', '两年一替', '五年', '传信'))
+ assert 'v293_obj_weizhou' in records['v289_weizhou_review']['objects']
+ assert {'v293_obj_shazhou', 'v293_obj_passes', 'v293_obj_settlement'} <= set(records['v43t_hehuang']['objects'])
+ for key in ('passes', 'settlement', 'shazhou', 'cave156', 'cave17', 'wedding',
+             'books', 'wei_dan', 'accounts', 'verdict', 'weizhou'):
+  item = items['v293_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections'] is True
+  sections = item['body'].split('\n\n')
+  assert len(sections) == 6 and min(map(len, sections[1::2])) > 45
+  assert any(item['id'] in records[eid]['objects'] for eid in additions)
+ for pid in ('t_zhangyichao', 't_hongbian_dunhuang', 't_zhouchi', 't_weiao',
+             't_wanshou_princess', 't_zhenghao'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v293_')]
+  assert len(chapters) == 6 and pid in xuan['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ assert {('t_wanshou_princess', 't_xuanzong_late', 'father'), ('t_wanshou_princess', 't_zhenghao', 'spouse')} <= {
+     (row['from'], row['to'], row['kind']) for row in d['familyLinks']
+ }
+ print('V267 PASS: 47 events, dated stages and variants, Dunhuang and settlement readings, six biographies and linked family')
