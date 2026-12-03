@@ -221,16 +221,22 @@ struct Content: Codable {
 @Observable final class HistoryStore {
     let content: Content
     let zhouGuide: EraGuide?
+    private let peopleByID: [String: Person]
+    private let articlesByPerson: [String: Article]
+
     init() throws {
         guard let url = Bundle.main.url(forResource: "history", withExtension: "json") else { throw CocoaError(.fileNoSuchFile) }
-        content = try JSONDecoder().decode(Content.self, from: Data(contentsOf: url))
+        let decoded = try JSONDecoder().decode(Content.self, from: Data(contentsOf: url))
+        content = decoded
+        peopleByID = Dictionary(decoded.people.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        articlesByPerson = Dictionary((decoded.articles ?? []).map { ($0.person, $0) }, uniquingKeysWith: { first, _ in first })
         if let guideURL = Bundle.main.url(forResource: "zhou_topics", withExtension: "json") {
             zhouGuide = try JSONDecoder().decode(EraGuide.self, from: Data(contentsOf: guideURL))
         } else {
             zhouGuide = nil
         }
     }
-    func person(_ id: String) -> Person { content.people.first { $0.id == id } ?? content.people[0] }
+    func person(_ id: String) -> Person { peopleByID[id] ?? content.people[0] }
     var links: [FamilyLink] { content.familyLinks ?? [] }
     func parents(_ id: String) -> [FamilyLink] { links.filter { $0.from == id && ["father", "mother", "adoptiveFather", "adoptiveMother", "ritual"].contains($0.kind) }.sorted { $0.kind < $1.kind } }
     func children(_ id: String) -> [Person] {
@@ -342,7 +348,7 @@ struct Content: Codable {
     }
     func objects(_ id: String) -> [Artifact] { content.objects.filter { $0.people.contains(id) } }
     func tomb(_ id: String) -> Tomb? { content.tombs?.first { $0.person == id } }
-    func article(_ id: String) -> Article? { content.articles?.first { $0.person == id } }
+    func article(_ id: String) -> Article? { articlesByPerson[id] }
     func hasFamily(_ id: String) -> Bool { links.contains { $0.from == id || $0.to == id } }
     func portrait(_ id: String) -> Portrait? { content.portraits?.first { $0.person == id } }
     func image(_ id: String) -> String? {

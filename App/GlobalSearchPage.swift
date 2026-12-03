@@ -18,107 +18,85 @@ struct GlobalSearchPage: View {
         query.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
-    private func includes(_ values: [String]) -> Bool {
-        !term.isEmpty && values.contains { $0.localizedStandardContains(term) }
+    private struct Results {
+        let people: [Person]
+        let events: [HistoryEvent]
+        let artifacts: [Artifact]
+        let tombs: [Tomb]
+        let dynasties: [Dynasty]
+        let sites: [PrehistorySite]
+        let topics: [EraTopic]
+
+        var total: Int {
+            people.count + events.count + artifacts.count + tombs.count + dynasties.count + sites.count + topics.count
+        }
+
+        var display: Results {
+            Results(people: Array(people.prefix(16)), events: Array(events.prefix(20)),
+                    artifacts: Array(artifacts.prefix(16)), tombs: Array(tombs.prefix(12)),
+                    dynasties: Array(dynasties.prefix(16)), sites: Array(sites.prefix(12)),
+                    topics: Array(topics.prefix(12)))
+        }
     }
 
     private func personCoreText(_ person: Person) -> [String] {
         [person.name, person.call, person.temple, person.era, person.reign, person.summary, person.kind, person.note]
     }
 
-    private func personText(_ person: Person) -> [String] {
-        var values = personCoreText(person)
-        if let article = store.article(person.id) {
-            values += [article.title, article.dek]
-            values += article.sections.flatMap { [$0.title, $0.text] }
-        }
-        return values
-    }
-
-    private func personRank(_ person: Person) -> Int {
+    private func personRank(_ person: Person, for term: String) -> Int {
         if person.name.compare(term, options: [.caseInsensitive, .diacriticInsensitive]) == .orderedSame { return 0 }
         if person.call.compare(term, options: [.caseInsensitive, .diacriticInsensitive]) == .orderedSame { return 1 }
         if person.name.localizedStandardContains(term) || person.call.localizedStandardContains(term) { return 2 }
         return 3
     }
 
-    private var directPeople: [Person] {
-        store.content.people.filter { includes(personCoreText($0)) }
-    }
+    private func findResults(for term: String) -> Results {
+        func contains(_ value: String) -> Bool { value.localizedStandardContains(term) }
+        func matches(_ values: [String]) -> Bool { values.contains(where: contains) }
 
-    private var allPeople: [Person] {
-        let matches = directPeople.isEmpty
-            ? store.content.people.filter { includes(personText($0)) }
-            : directPeople
-        return matches.sorted { lhs, rhs in
-                let a = personRank(lhs), b = personRank(rhs)
-                return a == b ? lhs.name.localizedStandardCompare(rhs.name) == .orderedAscending : a < b
-            }
-    }
-    private var people: [Person] { Array(allPeople.prefix(16)) }
-
-    private var allEvents: [HistoryEvent] {
-        let personMatched = !directPeople.isEmpty
-        return store.content.events.filter { event in
-            let primary = [event.title, event.year, event.kind]
-            return !personMatched
-                ? includes(primary + [event.body, event.impact] + event.people.map { store.person($0).name })
-                : includes(primary)
-        }.sorted {
-            if $0.title.localizedStandardContains(term) != $1.title.localizedStandardContains(term) {
-                return $0.title.localizedStandardContains(term)
-            }
-            return EventChronology.precedes($0, $1)
+        let directPeople = store.content.people.filter { matches(personCoreText($0)) }
+        let broadSearch = directPeople.isEmpty
+        let matchingPeople = broadSearch ? store.content.people.filter { person in
+            guard let article = store.article(person.id) else { return false }
+            return matches([article.title, article.dek])
+                || article.sections.contains { contains($0.title) || contains($0.text) }
+        } : directPeople
+        let people = matchingPeople.sorted { lhs, rhs in
+            let a = personRank(lhs, for: term)
+            let b = personRank(rhs, for: term)
+            return a == b ? lhs.name.localizedStandardCompare(rhs.name) == .orderedAscending : a < b
         }
-    }
-    private var events: [HistoryEvent] { Array(allEvents.prefix(20)) }
-
-    private var allArtifacts: [Artifact] {
-        let personMatched = !directPeople.isEmpty
-        return store.content.objects.filter { object in
-            let primary = [object.title, object.subtitle]
-            return !personMatched
-                ? includes(primary + [object.body, object.note] + object.people.map { store.person($0).name })
-                : includes(primary)
+        let events = store.content.events.filter { event in
+            matches([event.title, event.year, event.kind])
+                || (broadSearch && (matches([event.body, event.impact])
+                    || event.people.contains { contains(store.person($0).name) }))
+        }.sorted { lhs, rhs in
+            let leftTitleMatches = contains(lhs.title)
+            let rightTitleMatches = contains(rhs.title)
+            return leftTitleMatches == rightTitleMatches ? EventChronology.precedes(lhs, rhs) : leftTitleMatches
         }
-    }
-    private var artifacts: [Artifact] { Array(allArtifacts.prefix(16)) }
-
-    private var allTombs: [Tomb] {
-        let personMatched = !directPeople.isEmpty
-        return (store.content.tombs ?? []).filter { tomb in
-            let primary = [tomb.title, tomb.area, tomb.location, tomb.status]
-            return !personMatched
-                ? includes(primary + [tomb.body, tomb.note, store.person(tomb.person).name])
-                : includes(primary)
+        let artifacts = store.content.objects.filter { artifact in
+            matches([artifact.title, artifact.subtitle])
+                || (broadSearch && (matches([artifact.body, artifact.note])
+                    || artifact.people.contains { contains(store.person($0).name) }))
         }
-    }
-    private var tombs: [Tomb] { Array(allTombs.prefix(12)) }
-
-    private var allDynasties: [Dynasty] {
-        (store.content.dynasties ?? []).filter { includes([$0.name, $0.years, $0.note]) }
-    }
-    private var dynasties: [Dynasty] { Array(allDynasties.prefix(16)) }
-
-    private var allSites: [PrehistorySite] {
-        (store.content.prehistorySites ?? []).filter {
-            includes([$0.name, $0.period, $0.location, $0.province, $0.summary, $0.discovery, $0.significance, $0.evidenceNote ?? ""] + ($0.aliases ?? []) + ($0.sections ?? []).flatMap { [$0.title, $0.text] })
+        let tombs = (store.content.tombs ?? []).filter { tomb in
+            matches([tomb.title, tomb.area, tomb.location, tomb.status])
+                || (broadSearch && (matches([tomb.body, tomb.note]) || contains(store.person(tomb.person).name)))
         }
-    }
-    private var sites: [PrehistorySite] { Array(allSites.prefix(12)) }
-
-    private var allTopics: [EraTopic] {
-        (store.zhouGuide?.topics ?? []).filter { topic in
-            includes([topic.name, topic.call, topic.years, topic.category, topic.summary] + topic.sections.flatMap { [$0.title, $0.text] })
+        let dynasties = (store.content.dynasties ?? []).filter { matches([$0.name, $0.years, $0.note]) }
+        let sites = (store.content.prehistorySites ?? []).filter { site in
+            matches([site.name, site.period, site.location, site.province, site.summary, site.discovery,
+                     site.significance, site.evidenceNote ?? ""])
+                || (site.aliases ?? []).contains(where: contains)
+                || (site.sections ?? []).contains { contains($0.title) || contains($0.text) }
         }
-    }
-    private var topics: [EraTopic] { Array(allTopics.prefix(12)) }
-
-    private var displayedResultCount: Int {
-        people.count + events.count + artifacts.count + tombs.count + dynasties.count + sites.count + topics.count
-    }
-    private var totalResultCount: Int {
-        allPeople.count + allEvents.count + allArtifacts.count + allTombs.count + allDynasties.count + allSites.count + allTopics.count
+        let topics = (store.zhouGuide?.topics ?? []).filter { topic in
+            matches([topic.name, topic.call, topic.years, topic.category, topic.summary])
+                || topic.sections.contains { contains($0.title) || contains($0.text) }
+        }
+        return Results(people: people, events: events, artifacts: artifacts, tombs: tombs,
+                       dynasties: dynasties, sites: sites, topics: topics)
     }
 
     var body: some View {
@@ -126,22 +104,31 @@ struct GlobalSearchPage: View {
             LazyVStack(alignment: .leading, spacing: 26) {
                 if term.isEmpty {
                     introduction
-                } else if totalResultCount == 0 {
-                    noResults
                 } else {
-                    Text(displayedResultCount < totalResultCount
-                         ? "找到 \(totalResultCount) 项，显示相关度较高的前 \(displayedResultCount) 项"
-                         : "找到 \(totalResultCount) 项相关内容")
-                        .font(.subheadline).foregroundStyle(Theme.muted)
-                        .accessibilityIdentifier("searchResultCount")
-                    if !people.isEmpty { peopleSection }
-                    if !events.isEmpty { eventsSection }
-                    if !artifacts.isEmpty || !tombs.isEmpty { heritageSection }
-                    if !dynasties.isEmpty || !sites.isEmpty || !topics.isEmpty { periodSection }
+                    let results = findResults(for: term)
+                    let display = results.display
+                    if results.total == 0 {
+                        noResults
+                    } else {
+                        Text(display.total < results.total
+                             ? "找到 \(results.total) 项，显示相关度较高的前 \(display.total) 项"
+                             : "找到 \(results.total) 项相关内容")
+                            .font(.subheadline).foregroundStyle(Theme.muted)
+                            .accessibilityIdentifier("searchResultCount")
+                        if !display.people.isEmpty { peopleSection(display.people, total: results.people.count) }
+                        if !display.events.isEmpty { eventsSection(display.events, total: results.events.count) }
+                        if !display.artifacts.isEmpty || !display.tombs.isEmpty {
+                            heritageSection(display, total: results.artifacts.count + results.tombs.count)
+                        }
+                        if !display.dynasties.isEmpty || !display.sites.isEmpty || !display.topics.isEmpty {
+                            periodSection(display, total: results.dynasties.count + results.sites.count + results.topics.count)
+                        }
+                    }
                 }
             }
             .padding(.horizontal, 24).padding(.top, 18).padding(.bottom, Theme.pageBottom)
         }
+        .scrollDismissesKeyboard(.immediately)
         .background(Theme.paper)
         .foregroundStyle(Theme.text)
         .navigationTitle("全局检索")
@@ -191,8 +178,8 @@ struct GlobalSearchPage: View {
         }.padding(.top, 12)
     }
 
-    private var peopleSection: some View {
-        SearchSection(title: "人物", displayed: people.count, total: allPeople.count, identifier: "searchSectionCount_people") {
+    private func peopleSection(_ people: [Person], total: Int) -> some View {
+        SearchSection(title: "人物", displayed: people.count, total: total, identifier: "searchSectionCount_people") {
             ForEach(people) { person in
                 SearchResultLink(
                     route: .person(person.id),
@@ -205,8 +192,8 @@ struct GlobalSearchPage: View {
         }
     }
 
-    private var eventsSection: some View {
-        SearchSection(title: "历史事件", displayed: events.count, total: allEvents.count, identifier: "searchSectionCount_events") {
+    private func eventsSection(_ events: [HistoryEvent], total: Int) -> some View {
+        SearchSection(title: "历史事件", displayed: events.count, total: total, identifier: "searchSectionCount_events") {
             ForEach(events) { event in
                 SearchResultLink(
                     route: .event(event.id),
@@ -219,26 +206,26 @@ struct GlobalSearchPage: View {
         }
     }
 
-    private var heritageSection: some View {
-        SearchSection(title: "遗珍与陵寝", displayed: artifacts.count + tombs.count, total: allArtifacts.count + allTombs.count, identifier: "searchSectionCount_heritage") {
-            ForEach(artifacts) { object in
+    private func heritageSection(_ results: Results, total: Int) -> some View {
+        SearchSection(title: "遗珍与陵寝", displayed: results.artifacts.count + results.tombs.count, total: total, identifier: "searchSectionCount_heritage") {
+            ForEach(results.artifacts) { object in
                 SearchResultLink(route: .object(object.id), eyebrow: "遗珍", title: object.title, subtitle: object.subtitle, identifier: "search_object_\(object.id)")
             }
-            ForEach(tombs) { tomb in
+            ForEach(results.tombs) { tomb in
                 SearchResultLink(route: .tomb(tomb.id), eyebrow: "陵寝　\(tomb.location)", title: tomb.title, subtitle: tomb.status, identifier: "search_tomb_\(tomb.id)")
             }
         }
     }
 
-    private var periodSection: some View {
-        SearchSection(title: "时期与专题", displayed: dynasties.count + sites.count + topics.count, total: allDynasties.count + allSites.count + allTopics.count, identifier: "searchSectionCount_periods") {
-            ForEach(dynasties) { dynasty in
+    private func periodSection(_ results: Results, total: Int) -> some View {
+        SearchSection(title: "时期与专题", displayed: results.dynasties.count + results.sites.count + results.topics.count, total: total, identifier: "searchSectionCount_periods") {
+            ForEach(results.dynasties) { dynasty in
                 SearchResultLink(route: .dynasty(dynasty.id), eyebrow: dynasty.years, title: dynasty.name, subtitle: dynasty.note, identifier: "search_dynasty_\(dynasty.id)")
             }
-            ForEach(sites) { site in
+            ForEach(results.sites) { site in
                 SearchResultLink(route: .prehistorySite(site.id), eyebrow: "史前遗址　\(site.province)", title: site.name, subtitle: site.period, identifier: "search_site_\(site.id)")
             }
-            ForEach(topics) { topic in
+            ForEach(results.topics) { topic in
                 SearchResultLink(route: .eraTopic(topic.id), eyebrow: topic.period ?? topic.category, title: topic.name, subtitle: topic.call, identifier: "search_topic_\(topic.id)")
             }
         }

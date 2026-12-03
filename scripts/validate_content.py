@@ -6535,3 +6535,31 @@ if d['version'] >= 258:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V258 PASS: Li Yong succession stages, education, stone inscription, disaster relief and separate remittances verified')
+
+if d['version'] >= 259:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wenzong')
+ additions = [row for row in records.values() if row['id'].startswith('v285_')]
+ assert len(additions) == 44 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} | {'v43t_ganlu'} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v43t_ganlu']['year'] == records['v285_ya_statement']['year'] == '太和九年十一月（835）'
+ assert '受酷讯后形成' in items['v285_obj_ganlu']['body']
+ assert records['v285_new_council']['year'] != records['v285_capital_unease']['year']
+ assert records['v285_capital_unease']['year'] == records['v285_tea_stopped']['year'] == '太和九年十二月（835—836）'
+ assert len({records['v285_' + key]['year'] for key in ('tea_proposal','tea_commission','tea_stopped')}) == 3
+ assert '上年水灾' in records['v285_flood_report']['body']
+ assert records['v285_selection_stop']['year'] != records['v285_exam_back']['year']
+ assert 'v285_obj_tea' in records['v277_tea_rise']['objects']
+ assert 'v285_obj_exam' in records['v284_exam_change']['objects']
+ for pid in ('t_lixun_wenzong','t_zhengzhu','t_jiasu','t_shuyuanyu','t_lishi_wenzong'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v285_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('ganlu','capital','tea','exam','qujiang','relief'):
+  item = items['v285_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V259 PASS: coerced deposition, distinct capital disturbances, tea policy stages, relief and five biographies verified')

@@ -2586,7 +2586,14 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(heritage.descendants(matching: .any)["searchIntroduction"].waitForExistence(timeout: 5))
         let search = heritage.searchFields.firstMatch
         XCTAssertTrue(search.waitForExistence(timeout: 5)); search.tap(); search.typeText("营造法式")
-        XCTAssertTrue(heritage.buttons["search_event_v47s_yingzao"].waitForExistence(timeout: 5))
+        let event = heritage.buttons["search_event_v47s_yingzao"]
+        XCTAssertTrue(event.waitForExistence(timeout: 5))
+        let keyboard = heritage.keyboards.firstMatch
+        XCTAssertTrue(keyboard.exists)
+        let resultsStart = event.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        let resultsEnd = resultsStart.withOffset(CGVector(dx: 0, dy: -180))
+        resultsStart.press(forDuration: 0.05, thenDragTo: resultsEnd)
+        XCTAssertTrue(keyboard.waitForNonExistence(timeout: 5))
         let object = heritage.buttons["search_object_v47s_yingzao_book"]
         reach(object, in: heritage, attempts: 10)
         shot("v70-global-search-mixed-results", heritage)
@@ -6605,6 +6612,75 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(source.exists)
         XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
         shot("v208-jiangling-source-and-safe-ending", app)
+    }
+
+    @MainActor func testV285DepositionLinksToEvidenceAndContext() {
+        let app = openSearchEvent("王涯在拘讯中写供状", id: "v285_ya_statement")
+        XCTAssertTrue(app.staticTexts["太和九年十一月（835）"].exists)
+        shot("v285-deposition-event", app)
+        let reading = app.buttons["eventObject_v285_obj_ganlu"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["甘露之变与事后的审讯"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "受酷讯后形成")).firstMatch, in: app)
+        shot("v285-deposition-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v285_chron"]
+        app.swipeUp()
+        reach(chronicle, in: app)
+        XCTAssertLessThan(chronicle.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v285-deposition-sources", app)
+    }
+
+    @MainActor func testV285CouncilAppointmentLinksToLiShi() {
+        let app = openSearchEvent("郑覃、李石相继入相", id: "v285_new_council")
+        XCTAssertTrue(app.staticTexts["太和九年十一月（835）"].exists)
+        let person = app.buttons["explore_t_lishi_wenzong"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李石")
+        shot("v285-li-shi-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["李石为什么熟悉军府与钱粮"], in: app)
+        shot("v285-li-shi-reading", app)
+    }
+
+    @MainActor func testV285TeaReversalHasASeparateDate() {
+        let app = openSearchEvent("令狐楚奏停新榷茶", id: "v285_tea_stopped")
+        XCTAssertTrue(app.staticTexts["太和九年十二月（835—836）"].exists)
+        let reading = app.buttons["eventObject_v285_obj_tea"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太和九年茶法一改一罢"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "太和九年的新一轮强化")).firstMatch, in: app)
+        shot("v285-tea-reading", app)
+    }
+
+    @MainActor func testV285CapitalDisturbanceHasItsOwnReading() {
+        let app = openSearchEvent("坊市因传言再度惊扰", id: "v285_capital_unease")
+        XCTAssertTrue(app.staticTexts["太和九年十二月（835—836）"].exists)
+        let reading = app.buttons["eventObject_v285_obj_capital"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["甘露事变后朝务与长安坊市"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "事变后的又一次惊扰")).firstMatch, in: app)
+        shot("v285-capital-reading", app)
+    }
+
+    @MainActor func testV285ExamReversalLinksToEarlierReform() {
+        let app = openSearchEvent("贡院奏请恢复进士试诗赋", id: "v285_exam_back")
+        let reading = app.buttons["eventObject_v285_obj_exam"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["停诗赋之后，贡院为何恢复试诗赋"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "因旱暂罢诸色选举")).firstMatch, in: app)
+        shot("v285-exam-reading", app)
     }
 
     @MainActor func testV284HeirCeremonyLinksToLiYongReading() {
