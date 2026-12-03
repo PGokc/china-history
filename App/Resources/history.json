@@ -1,5 +1,5 @@
 {
-  "version": 309,
+  "version": 310,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5329,7 +5329,13 @@
         "v335_long12",
         "v335_song186",
         "v335_port",
-        "v335_long11"
+        "v335_long11",
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_song478"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 2,
@@ -5682,7 +5688,15 @@
         "v334_long6",
         "v334_song2",
         "v334_song255",
-        "v334_song479"
+        "v334_song479",
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17",
+        "v336_song260",
+        "v336_song276"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -12824,7 +12838,14 @@
         "v333_long2",
         "v332_xin62",
         "v332_song1",
-        "v334_long5"
+        "v334_long5",
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478",
+        "v336_long16",
+        "v336_long17"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13449,7 +13470,13 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17"
       ],
       "dynasty": "five_dynasties"
     },
@@ -37684,6 +37711,68 @@
         "v335_long9",
         "v335_long10"
       ]
+    },
+    {
+      "id": "v336_xu_xuan",
+      "name": "徐铉",
+      "call": "两赴宋廷的南唐使臣",
+      "summary": "仕吴、南唐与宋，围金陵时两次赴宋请缓兵。入宋后参与校订《说文解字》，有尺牍墨迹存世。",
+      "kind": "人物",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v336_song441",
+        "v336_npm",
+        "v336_long16",
+        "v336_long17",
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478"
+      ]
+    },
+    {
+      "id": "v336_pan_you",
+      "name": "潘佑",
+      "call": "南唐的田政与末年谏议",
+      "summary": "由文章入仕，在李煜朝参与礼议、掌制诰，曾与李平推行田籍、牛籍，后来连上奏疏。",
+      "kind": "人物",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13",
+        "v336_long13",
+        "v336_long15"
+      ]
+    },
+    {
+      "id": "v336_fan_ruoshui",
+      "name": "樊若水",
+      "call": "测江献策与接管江南财政",
+      "summary": "又作樊若冰，入宋以后改名知古。献采石渡江之策，随后任池州、江南转运使。",
+      "kind": "人物",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v336_song276",
+        "v336_long15",
+        "v336_long16",
+        "v336_long17"
+      ]
     }
   ],
   "sources": [
@@ -55500,6 +55589,114 @@
       "title": "广州博物馆·浅谈宋初市舶司制度的设立",
       "url": "https://nw.guangzhoumuseum.cn/website_cn/web/Resource/findingsDetail.aspx?id=64",
       "note": "据碑铭与文献研究广州港和市舶；网页年号依卷十二及《宋史》校正为开宝四年。"
+    },
+    {
+      "id": "v336_long13",
+      "title": "《续资治通鉴长编》卷十三·开宝五年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷013",
+      "note": "记李从善入宋、南唐降制和林仁肇之死。"
+    },
+    {
+      "id": "v336_long14",
+      "title": "《续资治通鉴长编》卷十四·开宝六年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷014",
+      "note": "记卢多逊出使求地志、潘佑及李平的农政与案情。"
+    },
+    {
+      "id": "v336_long15",
+      "title": "《续资治通鉴长编》卷十五·开宝七年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷015",
+      "note": "记宋军出荆南、吴越参战、石牌试桥与采石渡江。"
+    },
+    {
+      "id": "v336_long16",
+      "title": "《续资治通鉴长编》卷十六·开宝八年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷016",
+      "note": "记围金陵、上江援兵、李煜纳降和江南赦令。"
+    },
+    {
+      "id": "v336_long17",
+      "title": "《续资治通鉴长编》卷十七·开宝九年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷017",
+      "note": "记明德门、吴越入觐、江州事件和宋廷继位。"
+    },
+    {
+      "id": "v336_song3",
+      "title": "《宋史》卷三·太祖本纪三",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷003",
+      "note": "可与《长编》对读金陵城陷、李煜入京和宋太祖末年。"
+    },
+    {
+      "id": "v336_song4",
+      "title": "《宋史》卷四·太宗本纪一",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷004",
+      "note": "记赵光义于开宝九年十月即位及岁末大赦改元。"
+    },
+    {
+      "id": "v336_song260",
+      "title": "《宋史》卷二六〇·曹翰传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷260",
+      "note": "记征南唐曹翰任先驱以及江州战事，宜和《长编》对读。"
+    },
+    {
+      "id": "v336_song276",
+      "title": "《宋史》卷二七六·樊知古传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷276",
+      "note": "记樊若水（樊知古）测江、知池州和入宋后理财。"
+    },
+    {
+      "id": "v336_song441",
+      "title": "《宋史》卷四四一·徐铉传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷441",
+      "note": "载徐铉在吴、南唐和宋为官，以及两次入宋乞缓兵。"
+    },
+    {
+      "id": "v336_song478",
+      "title": "《宋史》卷四七八·南唐李氏",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷478",
+      "note": "载李煜的继位、对宋外交、出降和入宋封授。"
+    },
+    {
+      "id": "v336_ma19",
+      "title": "马令《南唐书》卷十九·潘佑、李平传",
+      "url": "https://zh.wikisource.org/wiki/馬氏南唐書/卷19",
+      "note": "载两人农政施行及案情，记有史家对州县执行的看法。"
+    },
+    {
+      "id": "v336_lu13",
+      "title": "陆游《南唐书》卷十三·潘佑传",
+      "url": "https://zh.wikisource.org/wiki/陸氏南唐書/卷13",
+      "note": "载潘佑因文章获荐、为李煜草书和数次谏议。"
+    },
+    {
+      "id": "v336_npm",
+      "title": "国立故宫博物院·宋人牋牍册徐铉书尺牍",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1138?dep=P",
+      "note": "公布尺牍墨迹、释文及馆方关于徐铉书学的说明。"
+    },
+    {
+      "id": "v336_paper",
+      "title": "国立故宫博物院·宋蔡襄书尺牍",
+      "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04009294",
+      "note": "著录1063年蔡襄的书札，馆方保留纸张材质的传说边界。"
+    },
+    {
+      "id": "v336_paper_image",
+      "title": "国立故宫博物院·宋四家真蹟册蔡襄书尺牍",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/983?dep=P",
+      "note": "公布《澄心堂帖》本幅图像、释文与典藏记录。"
+    },
+    {
+      "id": "v336_night",
+      "title": "故宫博物院·顾闳中韩熙载夜宴图卷",
+      "url": "https://www.dpm.org.cn/collection/paint/228200.html",
+      "note": "说明画卷为宋摹本，并著录画段及书画题跋。"
+    },
+    {
+      "id": "v336_calendar",
+      "title": "诗文库·开宝八年朔日历表",
+      "url": "https://hhl.cnkgraph.com/Calendar/975",
+      "note": "十一月己巳朔；按该表，乙未为二十七日，公元976年1月1日。"
     }
   ],
   "relations": [
@@ -77930,7 +78127,10 @@
         "v54_kaogu"
       ],
       "kind": "历史事件",
-      "category": "文化"
+      "category": "文化",
+      "objects": [
+        "v54_obj_night"
+      ]
     },
     {
       "id": "v54_c08",
@@ -77950,7 +78150,11 @@
         "v54_kaogu"
       ],
       "kind": "历史事件",
-      "category": "文化"
+      "category": "文化",
+      "objects": [
+        "v336_obj_surrender",
+        "v336_obj_court"
+      ]
     },
     {
       "id": "v54_c09",
@@ -79633,25 +79837,39 @@
     },
     {
       "id": "v54_reign_fd_nt_yu_b",
-      "year": "976",
+      "year": "开宝八年十一月27日（976）",
       "sortYear": 976,
-      "title": "李煜统治终结",
-      "body": "李煜在976年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "金陵城陷，李煜在宫门出降",
+      "body": "开宝八年十一月乙未，曹彬军攻陷金陵，继至宫门。李煜与群臣迎拜并奉表纳降。乙未为旧历十一月二十七日，换算公元已进入976年。",
+      "impact": "金陵陷落、江南捷书送至开封、李煜入开封三件事分别发生。残余江州等地仍继续抵抗。",
       "people": [
         "fd_nt_yu",
-        "fd_nt_jing"
+        "s_caobin",
+        "s_taizu",
+        "v336_xu_xuan"
       ],
       "peopleRoles": {
-        "fd_nt_yu": "本政权在位者或前任",
-        "fd_nt_jing": "本政权在位者或前任"
+        "fd_nt_yu": "于宫门奉表出降",
+        "s_caobin": "接收宫城并受降",
+        "s_taizu": "收到后续奏报",
+        "v336_xu_xuan": "后随李煜赴开封"
       },
       "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_calendar",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v336_obj_surrender",
+        "v336_obj_civic"
+      ],
+      "lunarYear": 975
     },
     {
       "id": "v54_reign_fd_jn_jichang_a",
@@ -234516,7 +234734,8 @@
         "v332_xin62"
       ],
       "objects": [
-        "v334_obj_money"
+        "v334_obj_money",
+        "v336_obj_civic"
       ]
     },
     {
@@ -235539,6 +235758,1109 @@
       ],
       "objects": [
         "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v336_retitle",
+      "title": "南唐降官署与宗室名号",
+      "year": "开宝五年二月（972）",
+      "sortYear": 972,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李从善留宋后，金陵改中书、门下为左右内史府，改翰林为修文馆，枢密院为光政院，并以国公改封部分宗室。",
+      "impact": "朝廷降低名号时仍练兵补备，官署名称变化没有自动撤销州县。",
+      "people": [
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "主持改制"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_congshan",
+      "title": "宋留李从善并授泰宁军节度使",
+      "year": "开宝五年闰二月（972）",
+      "sortYear": 972,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋留入贡的李从善于开封，闰二月授泰宁军节度使并赐京第。李煜不愿赴宋，继续进贡。",
+      "impact": "任官和使节归期相关。后来李煜递手书要求弟弟回国，仍未获允。",
+      "people": [
+        "fd_nt_yu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "其弟被留开封",
+        "s_taizu": "授从善节度使"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_lin",
+      "title": "南都留守林仁肇被杀",
+      "year": "开宝五年闰二月（972）",
+      "sortYear": 972,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》在李从善被留条之后叙南都留守林仁肇之死，还记有宋廷展示其画像以造成诈降印象的说法。",
+      "impact": "林仁肇被杀和宋廷布置反间传闻的具体细节所据不同。南唐南都留守原是一处上江军政重任。",
+      "people": [
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "处置南都守将"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_exam",
+      "title": "宋召对当年合格进士后放榜",
+      "year": "开宝五年闰二月（972）",
+      "sortYear": 972,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "权知贡举扈蒙奏当年进士及诸科合格者。赵匡胤在讲武殿召对，随后下诏放榜。",
+      "impact": "可见诏放之前增加一次当面召对。大规模殿试制度还需结合后来其他年次观察。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "召对后下诏放榜"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_atlas",
+      "title": "卢多逊使南唐并索诸州图经",
+      "year": "开宝六年四月（973）",
+      "sortYear": 973,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋遣卢多逊为江南国信使。《长编》记其离金陵时托请补抄书馆所缺江东图经，南唐命徐锴等缮写送交。",
+      "impact": "文献说明图经能显示地形、屯戍和户口。奉使的日期可考，抄交书卷的日期未细载。",
+      "people": [
+        "fd_nt_yu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "命缮写南唐图经",
+        "s_taizu": "遣使往金陵"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_field",
+      "title": "潘佑请清土地、造民籍与牛籍",
+      "year": "开宝六年（973）",
+      "sortYear": 973,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "潘佑劝李煜抑土地兼并、造民籍与牛籍，命荒地种桑，荐李平主管司农督办。《长编》和马令以潘佑为倡议者，陆游的李平传突出李平本人请求。都记州县仓促行令，居民受到扰动。",
+      "impact": "记录的是田政建议、短暂实施和罢止。不能从法令文字反推出实际还给贫户的田亩。",
+      "people": [
+        "fd_nt_yu",
+        "v336_pan_you"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "先令施行，后罢",
+        "v336_pan_you": "提议造籍和返田"
+      },
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13"
+      ],
+      "objects": [
+        "v336_obj_farm"
+      ]
+    },
+    {
+      "id": "v336_pan_case",
+      "title": "潘佑再上书，潘佑与李平相继死",
+      "year": "开宝六年十月（973）",
+      "sortYear": 973,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "潘佑接连进谏。李煜命收李平并追究潘佑，潘佑自刭，李平死于狱中。马令、陆游和李焘对过程各有取舍。",
+      "impact": "史家记有农政受阻、朝臣相争和言辞激切，应避免把案情归为一条私人恩怨。",
+      "people": [
+        "fd_nt_yu",
+        "v336_pan_you"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "令追究二臣",
+        "v336_pan_you": "上疏后自尽"
+      },
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13"
+      ],
+      "objects": [
+        "v336_obj_farm"
+      ]
+    },
+    {
+      "id": "v336_request",
+      "title": "李煜遣使求李从善归国",
+      "year": "开宝七年五月（974）",
+      "sortYear": 974,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李煜遣陆昭符入贡并奉手疏，希望宋廷放回其弟李从善。赵匡胤向从善展示疏文并予安慰，未让他归金陵。",
+      "impact": "从善身在开封，宋廷后来把其部曲和部分江南水军编入禁旅。",
+      "people": [
+        "fd_nt_yu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "手疏求弟返国",
+        "s_taizu": "留从善未遣"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_boats",
+      "title": "宋依樊若水策在荆湖备舟",
+      "year": "开宝七年七月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋召樊若水任赞善大夫，并令使者赴荆湖备大舰和黄黑龙船。其献策测江见《宋史》本传，《长编》又保留献策年代之异。",
+      "impact": "造船令早于大军渡江，船只要随江流与工匠、索缆陆续运抵打算试架的地方。",
+      "people": [
+        "v336_fan_ruoshui",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v336_fan_ruoshui": "提测江浮梁之策",
+        "s_taizu": "令荆湖备舟"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_bridge"
+      ]
+    },
+    {
+      "id": "v336_li_mu",
+      "title": "李穆奉诏召李煜入宋",
+      "year": "开宝七年九月（974）",
+      "sortYear": 974,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋遣知制诰李穆往南唐，陈乔、张洎劝李煜留国。李煜以患病答复，不往开封。",
+      "impact": "是否赴朝在南唐君臣议论中关乎君主归期、继承安排和战守。",
+      "people": [
+        "fd_nt_yu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "以病辞行",
+        "s_taizu": "遣李穆"
+      },
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_force",
+      "title": "曹彬、潘美等集结荆南",
+      "year": "开宝七年九月至十月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋令曹翰先赴荆南，曹彬、潘美等继之，许仲宣兼随军转运事。十月，大军自荆南进向金陵。",
+      "impact": "军令先指定集合与筹运，再记录出发和战后职掌。各书记都部署授命日期略有不同。",
+      "people": [
+        "s_taizu",
+        "s_caobin",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命出征江南",
+        "s_caobin": "领西南行营",
+        "v335_pan_mei": "任行营都监"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_bridge",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_wuyue",
+      "title": "钱弘俶奉宋命领东南行营",
+      "year": "开宝七年十月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋以钱弘俶为升州东南面行营招抚制置使，赐马，命丁德裕带兵作前锋并监吴越军。",
+      "impact": "吴越由东向常、润诸州进军，和曹彬出荆南的西南一路相应。",
+      "people": [
+        "s_taizu",
+        "fd_wy_hongchu",
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "任命吴越行营",
+        "fd_wy_hongchu": "领东南行营",
+        "fd_nt_yu": "面对吴越方面军"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_chizhou",
+      "title": "曹彬入池州，继破铜陵水军",
+      "year": "开宝七年闰十月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军自蕲阳渡江，取峡口寨，闰十月入池州。随后在铜陵击南唐水军，夺战舰多艘。",
+      "impact": "这些江上据点相继失守。后来樊若水在池州担任新官，还要再应付南唐军从外围来攻。",
+      "people": [
+        "s_caobin",
+        "v336_fan_ruoshui",
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "s_caobin": "从荆南攻取江州以东各点",
+        "v336_fan_ruoshui": "随军后接管池州",
+        "fd_nt_yu": "辖地失守"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_bridge",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_history",
+      "title": "薛居正等进新修《五代史》",
+      "year": "开宝七年闰十月（974）",
+      "sortYear": 974,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋监修国史薛居正等进呈《五代史》一百五十卷，后称《旧五代史》。编纂奉诏于前一年开始，书成与宋出师取江南同一时期。",
+      "impact": "史书用当时馆阁体例安放五代君主与其他政权。时间线可和南唐自身的纪事记法对读。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "受进新修史书"
+      },
+      "sources": [
+        "v336_long14",
+        "v336_long15",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_caishi",
+      "title": "曹彬在采石矶击败南唐守军",
+      "year": "开宝七年闰十月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军取芜湖、当涂，继屯采石，与南唐军交战。编年史称宋军从战马印记识出有些是此前宋所赐的马。",
+      "impact": "此战与后来浮梁系缆分别记载。宋既曾以战马维持邦交，战时所赐马又成为江边兵力。",
+      "people": [
+        "s_caobin",
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "s_caobin": "进屯采石并作战",
+        "fd_nt_yu": "军队在采石交战"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_bridge"
+      ]
+    },
+    {
+      "id": "v336_bridge_set",
+      "title": "采石浮梁由石牌移置",
+      "year": "开宝七年十一月（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "先在石牌口试架的浮梁移至采石系缆，供宋军渡江。《长编》附于十一月，记桥事与新林捷报同为二十日奏至。",
+      "impact": "奏到日不能当作系缆动工日。编者据战势估计发生在初旬前后，仍不列确日。",
+      "people": [
+        "v336_fan_ruoshui",
+        "s_caobin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v336_fan_ruoshui": "提出筹建浮桥建议",
+        "s_caobin": "部伍从桥渡江",
+        "s_taizu": "发布移桥命令"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_bridge",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_counter",
+      "title": "新林寨捷奏抵开封",
+      "year": "开宝七年十一月20日（974）",
+      "sortYear": 974,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军奏在新林寨战胜南唐军并得战舰。该捷奏与采石系桥的消息同日到京。",
+      "impact": "部分传本作新竹寨。李焘认为交战时间早于奏到，实际日数难定。",
+      "people": [
+        "s_caobin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_caobin": "以行营报捷",
+        "s_taizu": "宋廷接捷奏"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_bridge"
+      ]
+    },
+    {
+      "id": "v336_letter_wu",
+      "title": "钱弘俶将李煜信件送交宋廷",
+      "year": "开宝七年十一月（974）",
+      "sortYear": 974,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李煜致书钱弘俶，试图劝吴越不要协宋夹攻。钱弘俶派使谢宋任命，把南唐来书附呈。",
+      "impact": "先前往来的两个邻国已经分在战线两边。信件现于宋方编年文本，保有史家节录的痕迹。",
+      "people": [
+        "fd_nt_yu",
+        "fd_wy_hongchu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "给吴越王致书",
+        "fd_wy_hongchu": "把书转呈开封"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_court",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_mobilize",
+      "title": "金陵戒严，募人入伍并征集财粟",
+      "year": "开宝七年十二月（975）",
+      "sortYear": 975,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋军渡江后，南唐加募民人为兵，向献财物或粮食者授官爵。《长编》把金陵戒严和公私登记改用干支系于旧历十二月。",
+      "impact": "南唐本纪对停用宋年号的具体时刻记法不一。招募与集粮让城中民户直接承受战争压力。",
+      "people": [
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "令戒严并募兵"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_encircle",
+        "v336_obj_civic"
+      ],
+      "lunarYear": 974
+    },
+    {
+      "id": "v336_qinhuai",
+      "title": "宋军抵秦淮并攻金陵水寨",
+      "year": "开宝八年正月（975）",
+      "sortYear": 975,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "李汉琼部攻城外水寨。潘美涉秦淮、夺战舰及其和水寨之捷的先后，列传和本纪的记法有出入。",
+      "impact": "《长编》据实录定水寨报战叙于正月，将潘美渡秦淮一事并见。勿把这条支流误作采石浮桥所在。",
+      "people": [
+        "s_caobin",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "s_caobin": "统围金陵诸军",
+        "v335_pan_mei": "从秦淮方向进军"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_bridge",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_exams_nt",
+      "title": "南唐围城期间仍举行贡举",
+      "year": "开宝八年二月（975）",
+      "sortYear": 975,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "《长编》记南唐知贡举伍乔放进士张确等三十人，并追计从保大十年起的录取人数。",
+      "impact": "州县战争时期仍按自身礼制取士。录取文书和军报从不同方向呈现政权末年的活动。",
+      "people": [
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "在位末年仍有贡举"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_changzhou",
+      "title": "吴越部取得常州",
+      "year": "开宝八年四月（975）",
+      "sortYear": 975,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "钱弘俶部围常州，刺史禹万成仍守。吴越取城的过程还涉及大将金成礼挟万成出降，宋后来任命丁德裕权知常州。",
+      "impact": "军事进取由吴越所领，州城之后的行政任命由宋下达。",
+      "people": [
+        "fd_wy_hongchu",
+        "fd_nt_yu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_wy_hongchu": "领兵攻常州",
+        "fd_nt_yu": "在位时失守常州",
+        "s_taizu": "后任命常州官"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_runzhou",
+      "title": "润州守将刘澄出降",
+      "year": "开宝八年九月（975）",
+      "sortYear": 975,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "润州遭吴越军及宋军围攻。南唐派卢绛出金陵救援，刘澄最终出城投降，卢绛已经离城。",
+      "impact": "京口在金陵下游。其失守使金陵外援和东面水陆道路进一步收窄。",
+      "people": [
+        "fd_nt_yu",
+        "fd_wy_hongchu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "遣卢绛救润州",
+        "fd_wy_hongchu": "吴越军参围润州"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_runzhou_captives",
+      "title": "润州降卒赴升州途中多有逃亡",
+      "year": "开宝八年九月（975）",
+      "sortYear": 975,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《长编》记丁德裕押送润州降卒赴升州，途中有人逃散。曹彬招集一部分人后因惧有变而杀之。军报另称击败润州溃卒。",
+      "impact": "两种称谓影响对事件的理解，也给金陵城破时申严的军纪提供一项同时期的对照。",
+      "people": [
+        "s_caobin",
+        "fd_wy_hongchu"
+      ],
+      "peopleRoles": {
+        "s_caobin": "招集降卒后杀之",
+        "fd_wy_hongchu": "本部参与围取润州"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_civic",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_hengjiang",
+      "title": "征和州三县丁夫开横江河",
+      "year": "开宝八年九月（975）",
+      "sortYear": 975,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋随军筹粮，从李符建议调和州三县丁夫开横江河，以通粮道。战争进入长期围城后，维持供应仍需就地组织工程。",
+      "impact": "舟运按旧河道与新开水路衔接。当地承担的劳役与前线军粮进入城下是同一措施的两面。",
+      "people": [
+        "s_taizu",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "用转运官筹运方案",
+        "s_caobin": "部队粮道得以维持"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_bridge",
+        "v336_obj_civic"
+      ]
+    },
+    {
+      "id": "v336_first_envoy",
+      "title": "徐铉与周惟简首次赴开封乞缓兵",
+      "year": "开宝八年十月（975）",
+      "sortYear": 975,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "润州失守后，李煜遣徐铉、周惟简向宋请求缓师。史书还记临行时双方讨论上江援兵能否停发。",
+      "impact": "求和与待援并行。徐铉担心使行未必有成，认为城中继续依靠上江援兵。",
+      "people": [
+        "fd_nt_yu",
+        "v336_xu_xuan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "遣人乞缓兵",
+        "v336_xu_xuan": "奉南唐使命赴宋",
+        "s_taizu": "接见来使"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_song441"
+      ],
+      "objects": [
+        "v336_obj_court",
+        "v336_obj_encircle"
+      ]
+    },
+    {
+      "id": "v336_wan",
+      "title": "上江援军失利，朱令赟被俘",
+      "year": "开宝八年十月（975）",
+      "sortYear": 975,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "朱令赟自湖口东下，欲焚采石浮梁。宋军截击，南唐舰船失利，朱令赟被俘。《长编》取皖口，小孤山、虎踞洲也见异文。",
+      "impact": "王明、刘遇等部位于江上，南唐后来难再靠可以沿江东下的大军解围。",
+      "people": [
+        "fd_nt_yu",
+        "v335_wang_ming",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "催上江军入援",
+        "v335_wang_ming": "率部扼江通路",
+        "s_taizu": "部署上江拦截"
+      },
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ],
+      "objects": [
+        "v336_obj_encircle",
+        "v336_obj_bridge"
+      ]
+    },
+    {
+      "id": "v336_second_envoy",
+      "title": "徐铉与周惟简再次入宋请求缓兵",
+      "year": "开宝八年十一月3日（975）",
+      "sortYear": 975,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "十一月辛未，徐铉、周惟简再次到宋廷，称李煜是因病不能朝觐，乞暂停进攻；未获同意。",
+      "impact": "两次使行见编年。本纪和徐铉传对问答细节有所出入，主要外交结果一致。",
+      "people": [
+        "fd_nt_yu",
+        "v336_xu_xuan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "再次遣使",
+        "v336_xu_xuan": "向宋申说李煜所处情势",
+        "s_taizu": "未准缓师"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_song441",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_court",
+        "v336_obj_surrender"
+      ]
+    },
+    {
+      "id": "v336_rice",
+      "title": "江南捷书到京，宋令赈金陵饥民",
+      "year": "开宝八年十二月（976）",
+      "sortYear": 976,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《长编》记入旧历十二月江南捷书抵京，宋下令出米十万石，分赈金陵城民。围城时樵采之路中断，城内居民行止与食粮均受困。",
+      "impact": "史书记诏发的米数，各户如何领到与实际出仓细目未载。",
+      "people": [
+        "s_taizu",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命出粮赈济",
+        "s_caobin": "由行营报捷"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_surrender",
+        "v336_obj_civic"
+      ],
+      "lunarYear": 975
+    },
+    {
+      "id": "v336_remit",
+      "title": "新附江南按受战影响给复一年或二年",
+      "year": "开宝八年十二月（976）",
+      "sortYear": 976,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋赦江南州县，令旧官暂留。经历战事处给复二年，未经历兵戈处给复一年，州县分别上报旧政中重敛项目。",
+      "impact": "地方服役与租税减免有期限和地区之别，尚不能据这一诏断言同一区域的所有户享同一减免。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "以战损分定给复年限"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_civic"
+      ],
+      "lunarYear": 975
+    },
+    {
+      "id": "v336_ransom",
+      "title": "宋令返还江南被掠儿童与家属",
+      "year": "开宝八年十二月（976）",
+      "sortYear": 976,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "江南安抚诏规定，对军人俘掠的人口，七岁以上由官给绢五匹赎还原家，七岁以下径予归还。受驱为军者可领牒自便。",
+      "impact": "这道诏书保留按年龄和被役状况分别处理的条款。具体人员的去向另待地方材料。",
+      "people": [
+        "s_taizu",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁还归与除役诏",
+        "s_caobin": "入城后申禁掠令"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_civic"
+      ],
+      "lunarYear": 975
+    },
+    {
+      "id": "v336_books",
+      "title": "宋使清点金陵藏书，并护南唐先陵",
+      "year": "开宝八年十二月（976）",
+      "sortYear": 976,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋命吕龟祥到金陵，按籍点收李煜所藏图书运往开封，又禁止侵扰李煜父祖陵园。",
+      "impact": "图书接收与原地护陵是两种处理方式。今日馆藏墨迹的流转不能直接从这条征书诏推断。",
+      "people": [
+        "s_taizu",
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下诏收书并护陵",
+        "fd_nt_yu": "原有藏书和父祖陵寝受诏处置"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_npm",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_letter",
+        "v336_obj_paper"
+      ],
+      "lunarYear": 975
+    },
+    {
+      "id": "v336_mingde",
+      "title": "李煜至开封明德门，宋改用受见之礼",
+      "year": "开宝九年正月4日（976）",
+      "sortYear": 976,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "曹彬所遣郭守文护送李煜、宗属及官员至开封。李煜等素服待罪，赵匡胤以其曾奉宋正朔，未循刘鋹的献俘仪。",
+      "impact": "这一礼节与先前金陵宫门纳降相隔一段时日。宋随后给冠带器币，并在数日后正式授爵。",
+      "people": [
+        "s_taizu",
+        "fd_nt_yu",
+        "v336_xu_xuan",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "于明德门受见",
+        "fd_nt_yu": "在开封待罪获释",
+        "v336_xu_xuan": "随李煜北迁",
+        "s_caobin": "命人护送至京"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_calendar"
+      ],
+      "objects": [
+        "v336_obj_surrender"
+      ]
+    },
+    {
+      "id": "v336_titles",
+      "title": "宋授李煜爵位与原南唐官员职事",
+      "year": "开宝九年正月（976）",
+      "sortYear": 976,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "正月初八，宋封李煜违命侯，次日授徐铉太子率更令、张洎太子中允等。留任各州的原官员适用另一道地方安排。",
+      "impact": "亡国君臣身份转为宋爵或宋官，方式并不相同；各地州县任命仍有自己的流程。",
+      "people": [
+        "fd_nt_yu",
+        "v336_xu_xuan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "受封违命侯",
+        "v336_xu_xuan": "任太子率更令",
+        "s_taizu": "分批授予官爵"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_song441"
+      ],
+      "objects": [
+        "v336_obj_surrender",
+        "v336_obj_letter"
+      ]
+    },
+    {
+      "id": "v336_money",
+      "title": "樊知古奏减江南茶税并议罢铁钱",
+      "year": "开宝九年（976）",
+      "sortYear": 976,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "江南既平，樊若水任转运使，奏请减官买之外的茶税、调整官买价，并针对十铁兑一铜的旧制奏请罢铁钱。",
+      "impact": "主要据本传，施行日与范围仍有待对读。传记又记其把部分临时调敛奏作常额，可见接管中减税与增定税目可以并见。",
+      "people": [
+        "v336_fan_ruoshui",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v336_fan_ruoshui": "以转运官身份具奏",
+        "s_taizu": "命转运官巡访江南"
+      },
+      "sources": [
+        "v336_song276",
+        "v336_long17",
+        "v334_long5"
+      ],
+      "objects": [
+        "v336_obj_civic"
+      ]
+    },
+    {
+      "id": "v336_wuyue_audience",
+      "title": "钱弘俶赴开封朝觐后归国",
+      "year": "开宝九年二月至三月（976）",
+      "sortYear": 976,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "钱弘俶入见崇德殿，宋廷礼遇并准其返国，留其子钱惟濬侍祠。此前钱弘俶曾奏丁德裕监军贪暴，宋将丁德裕外调。",
+      "impact": "这次朝觐得到放归。吴越停止自行统治，要到978年纳土之后才能另论。",
+      "people": [
+        "fd_wy_hongchu",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_wy_hongchu": "入朝并得归",
+        "s_taizu": "接见后许其归国"
+      },
+      "sources": [
+        "v336_long17",
+        "v336_song3"
+      ],
+      "objects": [
+        "v336_obj_encircle",
+        "v336_obj_court"
+      ]
+    },
+    {
+      "id": "v336_jiangzhou",
+      "title": "曹翰攻克仍在抵抗的江州",
+      "year": "开宝九年四月（976）",
+      "sortYear": 976,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "胡则、宋德明在金陵投降后据江州城。宋令曹翰讨之，自旧历冬至次年四月始克；城内一度仍发生巷战。",
+      "impact": "首都受降不等于上游诸州同时停止作战。江州随后出现的屠杀，须与军中攻城分开追踪。",
+      "people": [
+        "s_taizu",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命曹翰围江州",
+        "s_caobin": "此前命李煜告谕其他城守"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276"
+      ],
+      "objects": [
+        "v336_obj_civic"
+      ]
+    },
+    {
+      "id": "v336_massacre",
+      "title": "江州破城后曹翰部屠掠",
+      "year": "开宝九年四月（976）",
+      "sortYear": 976,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《长编》记曹翰入城后部众侵掠，知州张霁按军法处置。曹翰后来下令屠城，宋廷派来的禁杀使者因风阻未及到。",
+      "impact": "传世所记人数无法以现有户册精核。事件与金陵入城禁掠并见，可知军纪诏令和地方行为需分别考察。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "禁杀使者未能及时抵达"
+      },
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276"
+      ],
+      "objects": [
+        "v336_obj_civic"
+      ]
+    },
+    {
+      "id": "v336_taizu_death",
+      "title": "宋太祖去世，赵光义即位",
+      "year": "开宝九年十月（976）",
+      "sortYear": 976,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "开宝九年十月癸丑，赵匡胤去世，赵光义即帝位。关于宫中事迹，后世传闻与本纪能确认的死亡、继位记载有别。",
+      "impact": "南唐已降，北汉和吴越当时仍有各自政权。宋太宗岁末改元，继续面对并立诸国。",
+      "people": [
+        "s_taizu",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizu": "本月去世",
+        "s_taizong": "于此月继位"
+      },
+      "sources": [
+        "v336_long17",
+        "v336_song3",
+        "v336_song4"
+      ],
+      "objects": [
+        "v336_obj_surrender",
+        "v336_obj_court"
       ]
     }
   ],
@@ -237907,21 +239229,23 @@
     {
       "id": "v54_obj_night",
       "title": "《韩熙载夜宴图》卷",
-      "subtitle": "现存宋摹本，不能直接当作现场记录",
+      "subtitle": "五代南唐题材　故宫博物院藏宋摹本",
       "symbol": "photo.artframe",
       "image": null,
-      "body": "现存宋摹本，不能直接当作现场记录。器物、城址与传世作品分别依馆藏著录和考古材料解释。",
-      "note": "作者、年代、复原与原件状态按来源保留限定。",
+      "body": "从入席到送客\n\n画卷长335.5厘米，绢本设色。乐声起于听乐一段，随后随屏风和家具分隔画面，可见观舞、歇息、合奏及送别。韩熙载多次出现，观画时沿手卷展开才会遇见不同场面。\n\n画里的场面离五代有多远\n\n馆藏著录以顾闳中旧作归系题材，现存墨设为宋摹本。画卷上的人物、音乐和坐具可以研究图像表达；史书和传闻谈到作画缘由，可同展品分别阅读。\n\n摹本在后代怎样被观看\n\n卷首有明初程南云题字，另存后世题跋和收藏痕迹。画面的创作传统、宋人摹绘及明清收藏构成几个可辨层次。",
+      "note": "",
       "people": [
         "fd_han_xizai",
         "fd_gu_hongzhong"
       ],
       "sources": [
-        "v54_night"
+        "v54_night",
+        "v336_night"
       ],
       "dynasties": [
         "five_dynasties"
-      ]
+      ],
+      "hasReadingSections": true
     },
     {
       "id": "v54_obj_dongyuan",
@@ -257639,6 +258963,215 @@
         "v335_palace",
         "v335_strata",
         "v335_long12"
+      ]
+    },
+    {
+      "id": "v336_obj_court",
+      "title": "李煜为什么迟迟没有赴宋朝觐",
+      "subtitle": "从善留宋、降制与金陵朝议",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "先失去的是离京使节的归期\n\n南汉归宋后，李从善出使，宋廷将他留在开封，授泰宁军节度使。李煜后来以手书求弟归国，赵匡胤不允。节度使的封授和南唐使臣能否回国，是同一件事在两座朝廷的不同面向。\n\n改官署名，却仍准备战守\n\n金陵把中书、门下改为左右内史府，翰林院改修文馆，王爵改国公。礼制和名号再降一等，防御却不曾停。卢多逊出使时还请南唐缮写诸州图经，朝廷得以从图籍了解城镇、屯戍和户口。\n\n拒绝入朝之后还有使者奔走\n\n974年秋李穆入南唐，陈乔、张洎劝李煜不要取道开封，担心他像李从善一样被扣。李煜称疾不往。宋军出荆南后仍有使节，围城期间徐铉、周惟简两次向宋求缓兵。",
+      "image": null,
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "s_taizu",
+        "v336_pan_you"
+      ],
+      "sources": [
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478"
+      ]
+    },
+    {
+      "id": "v336_obj_farm",
+      "title": "潘佑的田籍和牛籍为什么办不下去",
+      "subtitle": "金陵农政、州县执行与谏书",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "从土地占有转向逐户造册\n\n潘佑请恢复井田名义下的若干规条，抑制兼并，要求退还从贫户购得的田地，并按《周礼》办法另造民籍和牛籍，开垦种桑。编年史详列倡议，未提供可核计的返田面积。\n\n下令到县乡之间经过了谁\n\n李平受命由司农机构督办。陆游还在李平本传写他本人请复井田。马令说期限急，州县吏胥借机牟利，地方受到扰动，李煜随即停止。讨论井田名目之外，应问谁调查土地、如何辨别交易、由谁核定每一户的牛和桑地。\n\n奏疏的语言比成效更易保存\n\n潘佑后来一再上疏，攻击在朝大臣。史书留下部分表文，案件终至两人先后自尽。明确行政办法确曾行而旋罢，仍难从后来的责任指认推算田制到底实行到哪一县。",
+      "image": null,
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "v336_pan_you"
+      ],
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13"
+      ]
+    },
+    {
+      "id": "v336_obj_bridge",
+      "title": "采石浮梁从哪里来",
+      "subtitle": "石牌试架、渡江与河运补给",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "樊若水量的是哪里\n\n樊若水原在江南，向宋献策之前曾在采石附近用小舟和绳索量江。文献有若水、若冰的写法，入宋后改名知古。献策具体年份有异，开宝七年调用舟具和工匠则能接到军中行动。\n\n先到石牌试架，另在采石系缆\n\n宋军舟具从荆南、朗州一带沿江下运，工匠先在石牌口试架浮梁，随后移到采石，系缆数日而成。石牌是试桥处，采石是成桥渡军处。浮梁移抵和新林寨两份消息后来一同奏到。\n\n秦淮水寨属于另一段战场\n\n采石维持长江渡口和军粮交通。抵金陵后，潘美部涉秦淮，另有李汉琼部攻水寨。南唐的兵试图沿江回夺浮桥，宋方也继续征粮、发丁夫开横江河，以补陆军长期围城之用。",
+      "image": null,
+      "note": "",
+      "people": [
+        "v336_fan_ruoshui",
+        "s_taizu",
+        "s_caobin",
+        "v335_pan_mei"
+      ],
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3",
+        "v336_long16"
+      ]
+    },
+    {
+      "id": "v336_obj_encircle",
+      "title": "围攻与救援怎样在长江上交错",
+      "subtitle": "荆南行营、吴越东路与上江援军",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "沿江西来与自东而入\n\n曹彬从荆南调水陆军，攻池州、铜陵、采石，再进秦淮。钱弘俶领吴越兵从东攻常州、润州，宋派丁德裕监其军。两路同受宋节制，却保有不同的出兵地域和兵源。\n\n援兵受上江去留牵制\n\n朱令赟屯湖口，顾虑东下后宋军会夺据身后粮道，先等柴克贞代守。其舟师后来顺江而下，欲断采石桥。宋军于江上邀击，兵船失利，主帅被俘。\n\n皖口和小孤山的记法\n\n李焘依据本纪和刘遇传，取皖口为擒朱令赟的地点。王明传记为小孤山，另书作虎踞洲。这里可确认的是上江援军失利，细部战场不宜把各记载硬合成一处。",
+      "image": null,
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "s_caobin",
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "fd_wy_hongchu"
+      ],
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long16"
+      ]
+    },
+    {
+      "id": "v336_obj_surrender",
+      "title": "金陵到底是哪一天受降",
+      "subtitle": "开宝八年十一月、江南捷奏和明德门",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "旧历尚在开宝八年\n\n《长编》记十一月乙未城陷，曹彬至宫城，李煜奉表纳降。按十一月己巳为朔，乙未是二十七日。旧历开宝八年常系于975年，换算这一天已是公元976年1月1日。\n\n城内受降和京师见礼分开读\n\n金陵被围数月，樵采受阻，徐铉等人赴京乞缓兵未能改变围势。李煜与群臣到宫门迎拜后才交接城市；江南捷书随后抵京。来年旧历正月初四，他与旧臣至开封明德门。\n\n同一座明德门，礼仪有差别\n\n刘鋹入京时有司行献俘礼。李煜到京，赵匡胤以其曾奉正朔，未循刘鋹成例，受见后赦之。李煜于正月初八由宋授违命侯，徐铉等人也分批任官。",
+      "image": null,
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "s_caobin",
+        "v336_xu_xuan",
+        "s_taizu"
+      ],
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478",
+        "v336_calendar"
+      ]
+    },
+    {
+      "id": "v336_obj_civic",
+      "title": "金陵赈饥与江州屠城怎样同读",
+      "subtitle": "免役条文、战俘家属与地方军纪",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "旧官暂留和战区免役各有令\n\n宋据金陵后下令赈饥，现职旧官暂仍其任。曾经兵戈处给复二年，未经历兵戈处给复一年，征入军的僧道和常人得给文牒离开。不必把诏令理解为全区同日换官和同档税制。\n\n战事留下失散的民户\n\n对于军人俘掠的人口，诏书分七岁以上以绢赎还、七岁以下径行放还。此条写的是官府处理策，暂未见各州具体赎还簿册。金陵禁掠和返还家属亦见曹彬事迹。\n\n出降消息没有让江州放下兵器\n\n江州的胡则、宋德明在金陵纳降后仍据城抵抗。976年曹翰入江州，《长编》记其部先掠，张霁执法，后曹翰下令屠城。相关禁杀诏没能及时抵达；史载人数大，未可视作精确户籍统计。",
+      "image": null,
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "s_caobin",
+        "s_taizu"
+      ],
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276"
+      ]
+    },
+    {
+      "id": "v336_obj_letter",
+      "title": "徐铉书尺牍",
+      "subtitle": "北宋　国立故宫博物院藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "册中的一幅短札\n\n这件手迹现收入《宋人牋牍》册。题签标明徐骑省，馆方公布尺寸29.1×44.8厘米。徐铉在信中托人转送给衡州茶陵住户的书信和信物，也请对方找住在醴陵门内的刘姓人联系。册页的题签、收藏印和徐铉书写正文来自不同环节，观看时可逐层辨认。\n\n能见行书，也能知道徐铉有篆学\n\n馆方据书写线条联系颜真卿、徐浩等人书风，同时指出徐铉善于小篆。这件尺牍可见其行书。考察篆学另需参看《说文解字》大徐本的校义及文字传统。\n\n由手迹回看两个朝廷\n\n徐铉从吴及南唐入仕，开宝年间赴北宋求缓兵，后在开封继续任官读书。此件是存世墨迹，目录未给它系在两次战时出使中的某一天。",
+      "image": "heritage_fd_xuxuan_npm",
+      "note": "图像与释文据国立故宫博物院（台北）典藏，故书000248N000000001。",
+      "people": [
+        "v336_xu_xuan"
+      ],
+      "sources": [
+        "v336_npm",
+        "v336_song441"
+      ]
+    },
+    {
+      "id": "v336_obj_paper",
+      "title": "蔡襄《澄心堂帖》",
+      "subtitle": "北宋嘉祐八年　国立故宫博物院藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "宋人记得南唐的一种纸\n\n国立故宫博物院藏蔡襄一通尺牍，署癸卯重阳，对应宋嘉祐八年。帖中以手边纸样为参照，问能否按样制得。澄心堂纸的名声由南唐延续至北宋文士生活。\n\n书札来历与纸张材质是两件事\n\n馆方著录谨称此札相传写在澄心堂纸上。蔡襄请人辨看纸样的厚薄与坚实程度，问能否试制类似的纸。一通短札能见北宋文人怎样把手中的样品交给别人辨认。札中出现纸名不能断定该件纸来自南唐某一处工坊。\n\n一个名称曾用于宫署和书写材料\n\n《长编》在围金陵时写南唐军令由澄心堂宣出。纸因这一宫署名称而为后世记得，宫中发出的军务文书和如今留在博物院的短札却有各自的时代与用途。",
+      "image": "heritage_s_caixiang_chengxin_npm",
+      "note": "图像与释文据国立故宫博物院（台北）典藏，《宋四家真蹟》册。",
+      "people": [
+        "fd_nt_yu"
+      ],
+      "sources": [
+        "v336_paper",
+        "v336_paper_image",
+        "v336_long16"
       ]
     }
   ],
@@ -295834,7 +297367,13 @@
         "v335_long12",
         "v335_song186",
         "v335_port",
-        "v335_long11"
+        "v335_long11",
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song260",
+        "v336_song276",
+        "v336_song478"
       ],
       "sections": [
         {
@@ -296046,6 +297585,36 @@
             "v335_song186",
             "v335_port",
             "v335_long11"
+          ]
+        },
+        {
+          "id": "s_taizu_v336_extension",
+          "title": "南唐已降，为什么宋太祖仍拒一统尊号",
+          "text": "金陵城陷后，宋廷按受战争轻重给复江南民户，又令还被掠人口与旧署官暂留。李煜在开封获赦，吴越王钱弘俶朝觐后得以回国，江州则到四月才被宋军攻克。群臣请用一统太平作尊号，赵匡胤以燕、晋还有未纳之地而不许。宋太祖于十月死去，赵光义即位；南方政权的去留和北部大战仍有各自时序。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong",
+            "fd_nt_yu",
+            "fd_wy_hongchu"
+          ],
+          "events": [
+            "v54_reign_fd_nt_yu_b",
+            "v336_remit",
+            "v336_mingde",
+            "v336_wuyue_audience",
+            "v336_jiangzhou",
+            "v336_taizu_death"
+          ],
+          "sources": [
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song260",
+            "v336_song276",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
           ]
         }
       ]
@@ -298195,7 +299764,15 @@
         "v334_long6",
         "v334_song2",
         "v334_song255",
-        "v334_song479"
+        "v334_song479",
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17",
+        "v336_song260",
+        "v336_song276"
       ],
       "sections": [
         {
@@ -298271,6 +299848,38 @@
             "v334_song255",
             "v334_song479",
             "v43s_ss258"
+          ]
+        },
+        {
+          "id": "s_caobin_v336_extension",
+          "title": "采石渡江与金陵军纪怎样放在一起读",
+          "text": "曹彬领西南行营，潘美都监，东面的钱弘俶另有行营。试架过的浮梁移到采石后才便于大军渡江，长期围城则继续依赖荆湖转运及当地丁役。金陵受降后曹彬令入城部伍严禁侵掠，退还被掠人属；《长编》同时记润州降卒被杀，曹翰在江州另有屠掠。军事成就、将领禁令和不同州城军民的经历，需要分别用具体记载描述。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizu",
+            "v335_pan_mei",
+            "fd_wy_hongchu",
+            "v336_fan_ruoshui"
+          ],
+          "events": [
+            "v336_force",
+            "v336_bridge_set",
+            "v336_runzhou_captives",
+            "v54_reign_fd_nt_yu_b",
+            "v336_ransom",
+            "v336_massacre"
+          ],
+          "sources": [
+            "v336_long15",
+            "v336_long16",
+            "v336_song3",
+            "v335_song258",
+            "v335_song270",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song260",
+            "v336_song276"
           ]
         }
       ]
@@ -337867,6 +339476,39 @@
             "v334_long5",
             "v332_xin62"
           ]
+        },
+        {
+          "id": "fd_nt_yu_v336_extension",
+          "title": "金陵何时失守，何时在开封受见",
+          "text": "李煜先在金陵降官制和宗室名号，又求宋让李从善归国。宋军进攻后，南唐守采石、争润州、征集兵粮并召上江援军。徐铉两次乞缓均无结果，李煜于开宝八年十一月二十七日在金陵纳降，公元已至976年。次年旧历正月到开封后，赵匡胤不用刘鋹献俘旧例，初八授李煜违命侯。开封给宗属和旧臣新官，江州等地仍未马上归服。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizu",
+            "v336_xu_xuan",
+            "s_caobin",
+            "fd_wy_hongchu"
+          ],
+          "events": [
+            "v336_retitle",
+            "v336_request",
+            "v336_mobilize",
+            "v336_first_envoy",
+            "v336_second_envoy",
+            "v54_reign_fd_nt_yu_b",
+            "v336_mingde",
+            "v336_titles"
+          ],
+          "sources": [
+            "v336_long13",
+            "v336_long14",
+            "v336_long15",
+            "v336_song3",
+            "v336_song478",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
         }
       ],
       "sources": [
@@ -337879,7 +339521,14 @@
         "v333_long2",
         "v332_xin62",
         "v332_song1",
-        "v334_long5"
+        "v334_long5",
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478",
+        "v336_long16",
+        "v336_long17"
       ]
     },
     {
@@ -342196,6 +343845,31 @@
           "people": [
             "fd_wy_hongchu"
           ]
+        },
+        {
+          "id": "fd_wy_hongchu_v336_extension",
+          "title": "出兵助宋与入朝归国之间",
+          "text": "钱弘俶奉宋朝之命领东南行营，从常州、润州方向施压南唐。李煜致书劝他考虑吴越之后处境，钱弘俶将信交给宋廷。金陵归宋后，他入开封朝觐，受礼后获准回吴越。太祖一朝这一入觐的时序可据李焘所考，一些笔记将其拆成两次。吴越朝贡、军事参与和后来纳土的性质与日期分别要和任官记录同核。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizu",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_wuyue",
+            "v336_letter_wu",
+            "v336_changzhou",
+            "v336_runzhou",
+            "v336_wuyue_audience"
+          ],
+          "sources": [
+            "v336_long15",
+            "v336_long16",
+            "v336_song3",
+            "v335_song258",
+            "v335_song270",
+            "v336_long17"
+          ]
         }
       ],
       "sources": [
@@ -342204,7 +343878,13 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17"
       ]
     },
     {
@@ -502921,6 +504601,449 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v336_xu_xuan",
+      "title": "徐铉：两赴宋廷的南唐使臣",
+      "dek": "仕吴、南唐与宋，围金陵时两次赴宋请缓兵。入宋后参与校订《说文解字》，有尺牍墨迹存世。",
+      "sources": [
+        "v336_song441",
+        "v336_npm",
+        "v336_long16",
+        "v336_long17",
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478"
+      ],
+      "sections": [
+        {
+          "id": "v336_xu_xuan_v336_1",
+          "title": "广陵旧学如何变成宫廷文书",
+          "text": "徐铉字鼎臣，扬州广陵人，少习文辞，先仕吴为校书郎，继入南唐掌制诰。江东并称韩熙载、徐铉。徐铉与弟徐锴评论军书所引典据，触及汤悦和宋齐丘，史传记其因此被贬，随后复职。制诰能展示文辞，也把执笔者置于军政信息和官僚关系之中。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "fd_han_xizai",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v54_c07",
+            "v336_atlas"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v336_2",
+          "title": "巡抚屯田，为什么自己也获罪",
+          "text": "李璟时曾令内臣在常、楚等州营屯田，施行过严，引起居民不堪及盗起。徐铉奉命巡抚，上奏停止楚州的屯田，并追查内臣。因未经奏准处死所捕贼首，后来被流舒州。田政、治安和地方官处分并未按同一条程序运转，奏罢旧法也未免除徐铉承担擅杀的责任。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_field"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v336_3",
+          "title": "金陵围急，两次入宋求什么",
+          "text": "徐铉曾任南唐礼部侍郎及内史等职。润州失守后，他和周惟简奉命赴开封，请赵匡胤停兵。赴宋前曾和李煜讨论朱令赟的湖口援兵，主张继续待援。两次请缓均没有改变宋军部署，后一次就李煜称疾不能到朝作辩。保全朝廷和争取停军，是这段使行里并存的任务。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "s_taizu",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_first_envoy",
+            "v336_second_envoy",
+            "v336_wan"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v336_4",
+          "title": "过明德门之后，为何仍受问",
+          "text": "徐铉在金陵纳降后随李煜到开封。赵匡胤曾追问他为何没有早劝李煜入朝，传记记他以职为江南大臣自陈。受见与任官是分开的环节，李煜初八得封，徐铉随后为太子率更令。南唐旧官掌握的旧臣姓名、资历及文章经验，仍能在开封的新职位上派上用场。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "s_taizu",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v54_reign_fd_nt_yu_b",
+            "v336_mingde",
+            "v336_titles"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v336_5",
+          "title": "《说文解字》的大小徐本怎样区分",
+          "text": "徐铉后来奉宋诏校订《说文解字》，通称大徐本。本传记这次共同校书还有句中正、葛湍、王惟恭等人，例言会补阙字、按当时通行《唐韵》校音。徐锴治《说文》有《说文解字系传》，常称小徐本。大小徐的名称标识同一部经学和文字学传统中的不同整理，不能只据两人为兄弟便把书混为一册。传世校本还要通过刊刻，正文与后人书目所用书名有各自用途。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_titles",
+            "v336_books"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v336_6",
+          "title": "存世尺牍能提供什么线索",
+          "text": "台北故宫存有收入宋人牋牍册的徐铉尺牍。观看纸上行书可见字行和笔法，还能把徐骑省题签与正文区分，馆方将其书迹联系颜真卿和徐浩等人的风格。南唐使臣的身分、宋廷校书的经历与尺牍书体各由材料支持，现有著录未把该信系到战时某一天。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_xu_xuan",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_titles",
+            "v336_books"
+          ],
+          "sources": [
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v336_pan_you",
+      "title": "潘佑：南唐的田政与末年谏议",
+      "dek": "由文章入仕，在李煜朝参与礼议、掌制诰，曾与李平推行田籍、牛籍，后来连上奏疏。",
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13",
+        "v336_long13",
+        "v336_long15"
+      ],
+      "sections": [
+        {
+          "id": "v336_pan_you_v336_1",
+          "title": "从正字、史官到参与制诰",
+          "text": "潘佑之父潘处常曾为散骑常侍。马令记陈乔与韩熙载荐潘佑，始授秘书省正字，入东宫属官。李煜继位后，他任虞部员外郎、史馆修撰等。南唐词臣有时立于文书与礼学两端，出身与荐举能帮助理解他何以可以参与朝政，又不等于他掌握地方执行。陆游还说他曾为李煜草劝说南汉的国书，文字才学进入邻国之间的交涉。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu",
+            "fd_han_xizai"
+          ],
+          "events": [
+            "v336_retitle",
+            "v54_reign_fd_nt_yu_a"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        },
+        {
+          "id": "v336_pan_you_v336_2",
+          "title": "后宫典礼为什么要问不同的词臣",
+          "text": "马令说李煜纳后时，博士陈致雍以沿革补礼，令徐铉和潘佑参议。潘佑部分论说为李煜采用，后迁知制诰。礼官查旧制、词臣作议和君主择用，构成一套官僚过程。这一履历也解释潘佑为何后来可以依古礼古制向李煜提出如此具体的造籍建议。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu",
+            "v336_xu_xuan"
+          ],
+          "events": [
+            "v336_retitle",
+            "v336_field"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        },
+        {
+          "id": "v336_pan_you_v336_3",
+          "title": "井田意见落到民户和耕牛",
+          "text": "潘佑以抑制兼并为由要求归还贫户卖出的田，并请另造民籍与牛籍、整理荒地种桑。李平被荐由司农寺督办。命令牵动田契、牛力和州县文书。各户是否有田牛和改造成本怎样分担，史籍没有给出明细，却记官府要以短期限让众多县乡同时完成。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_field"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        },
+        {
+          "id": "v336_pan_you_v336_4",
+          "title": "旧办法很快罢了，责任却难划清",
+          "text": "《长编》和马令均记短期施行后扰民、李煜罢令。马令具体指州县吏胥借行政期限为利。可据两书了解向地方推进时遇阻，难将所有不满归责给负责的一个人。潘佑后来继续推荐李平并批评执政，土地建议于是同朝臣人事争端交叠。陆游把与其关系转差的张洎写入案情，也认为后来的辩护与批评都不能替代考察当时的诏令。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_field",
+            "v336_pan_case"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        },
+        {
+          "id": "v336_pan_you_v336_5",
+          "title": "把极言政事的表文放回事势",
+          "text": "南汉已降，南唐来朝使者有去无回，潘佑在表文中列举用人及军事等事，也曾说可以率军助宋取北汉，借朝觐保国。李煜先以亲笔教告，后来不答。传文记录数次谏议，有些图谋是潘佑的提案或判断，各自成于他与其他官员分歧加深之时。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_congshan",
+            "v336_pan_case"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        },
+        {
+          "id": "v336_pan_you_v336_6",
+          "title": "从处分到身后，史家写了什么",
+          "text": "李煜最终发人收捕，潘佑在家自刭，李平死于狱中，亲属又遭徙置。潘佑事后的评价或重直谏，或联系两人倡议的实施结果。两种关注都能帮助阅读，却不能跳过过程。哪一事是已发布的农政、哪一事只在表文争论中出现，应依文书和纪事互证。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_pan_you",
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v336_pan_case",
+            "v336_field"
+          ],
+          "sources": [
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13",
+            "v336_long13",
+            "v336_long15"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v336_fan_ruoshui",
+      "title": "樊若水：测江献策与接管江南财政",
+      "dek": "又作樊若冰，入宋以后改名知古。献采石渡江之策，随后任池州、江南转运使。",
+      "sources": [
+        "v336_song276",
+        "v336_long15",
+        "v336_long16",
+        "v336_long17"
+      ],
+      "sections": [
+        {
+          "id": "v336_fan_ruoshui_v336_1",
+          "title": "从池州一带入宋，如何选择渡口",
+          "text": "樊若水的父亲在南唐任过县令，家遂居池州。樊在江南举进士未第，拟北归，在采石一带以舟、绳等估量江面。史书所录当作估测渡口尺度的方法；实际江水变化、流速和能否锚定，需要筹桥工匠和后来试架解决。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "s_taizu",
+            "s_caobin"
+          ],
+          "events": [
+            "v336_boats",
+            "v336_bridge_set"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        },
+        {
+          "id": "v336_fan_ruoshui_v336_2",
+          "title": "若水、若冰与知古三个名字",
+          "text": "《宋史》本传记其本名若水，后来改知古，《长编》所引另见若冰。宋史把进策系开宝三年，李焘同时记录其他纪年的异说。书写有别，仍能在备舟、池州任官、江南转运等职事上相互印证。这些名字与宋代文士钱若水分属两人。随军之外他曾受试及第并任舒州军事推官。传记还记其向宋廷请求家属离开江南，李煜派人备装护送。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "s_taizu"
+          ],
+          "events": [
+            "v336_boats",
+            "v336_chizhou"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        },
+        {
+          "id": "v336_fan_ruoshui_v336_3",
+          "title": "从量江到水运工料",
+          "text": "樊献策后，宋令工匠和舟具由荆南与朗州方向下经长江，使用竹絙、大船等先在石牌试架。方案需要从备料、试桥到战地移设。等曹彬夺到采石沿岸的阵地，浮桥才能系岸供军队通行。主张造桥的人、管工匠的人、夺桥头的人分属不同位置。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "s_taizu",
+            "s_caobin"
+          ],
+          "events": [
+            "v336_caishi",
+            "v336_bridge_set"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        },
+        {
+          "id": "v336_fan_ruoshui_v336_4",
+          "title": "池州归宋后还要防守",
+          "text": "樊若水随宋军从荆南至江南，取池州后任州事。开宝八年正月还有击破南唐军在池州界活动的报讯。行军中的占领使州城换官，军队仍须布防、守粮并接收地方户籍。在一条横贯江面的主战线之外，各州的抵抗与接收完成时点接连有别。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "fd_nt_yu",
+            "s_caobin"
+          ],
+          "events": [
+            "v336_chizhou",
+            "v336_qinhuai"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        },
+        {
+          "id": "v336_fan_ruoshui_v336_5",
+          "title": "转运使如何面对原有茶税铁钱",
+          "text": "金陵平后，他任江南转运官。传记记官府原收买大部分茶、又向剩余份额征税，樊请免税并增加官买价格；另就十铁兑一铜的旧制奏罢铁钱。也有此前临时调敛经他奏定为常额。是否减轻居民负担，要看是哪一种钱、税或供官份额。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "fd_nt_yu",
+            "s_taizu"
+          ],
+          "events": [
+            "v336_money",
+            "v336_remit"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        },
+        {
+          "id": "v336_fan_ruoshui_v336_6",
+          "title": "用不同岗位拼出他的史料",
+          "text": "樊参与工程的经历多由编年和列传重述，财政争议则集中见于本传。后来他还担任多处转运官并掌户部事务，王小波起事时又以西川转运使未能控制局势受到处分。其后期的北方漕运经验也见本传，如太宗遣冯拯问各州粮能否相济，樊请待农隙再运。采石献策见其能在军事后勤中发力，茶铁奏请有自己的地方利益和执行语境，可逐条追问后果。",
+          "kind": "史实与解读",
+          "people": [
+            "v336_fan_ruoshui",
+            "s_taizu"
+          ],
+          "events": [
+            "v336_bridge_set",
+            "v336_money"
+          ],
+          "sources": [
+            "v336_song276",
+            "v336_long15",
+            "v336_long16",
+            "v336_long17"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -546712,6 +548835,137 @@
         "v335_liao77",
         "v335_song482"
       ]
+    },
+    {
+      "from": "fd_nt_yu",
+      "to": "v336_xu_xuan",
+      "role": "两次入宋请缓兵的修文馆学士",
+      "inverse": "命其两赴开封请缓兵的南唐君主",
+      "period": "开宝年间",
+      "note": "两次入宋请缓兵的修文馆学士",
+      "sources": [
+        "v336_song441",
+        "v336_npm",
+        "v336_long16",
+        "v336_long17"
+      ]
+    },
+    {
+      "from": "fd_nt_yu",
+      "to": "v336_pan_you",
+      "role": "参与礼议、造籍和田政的词臣",
+      "inverse": "先听取农政建议、后处置潘佑的南唐君主",
+      "period": "开宝年间",
+      "note": "参与礼议、造籍和田政的词臣",
+      "sources": [
+        "v336_long14",
+        "v336_ma19",
+        "v336_lu13"
+      ]
+    },
+    {
+      "from": "fd_nt_yu",
+      "to": "s_caobin",
+      "role": "领宋军围金陵、在宫门受降的主帅",
+      "inverse": "在金陵宫门纳表的南唐君主",
+      "period": "开宝年间",
+      "note": "领宋军围金陵、在宫门受降的主帅",
+      "sources": [
+        "v336_long16",
+        "v336_long17",
+        "v336_song3",
+        "v336_song478"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v336_fan_ruoshui",
+      "role": "献渡江策、后任江南转运使",
+      "inverse": "采纳渡江策并命其接管地方的宋帝",
+      "period": "开宝年间",
+      "note": "献渡江策、后任江南转运使",
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3",
+        "v336_song276"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "s_caobin",
+      "role": "出荆南伐南唐、战后任宋枢密使",
+      "inverse": "调行营赴金陵并接得捷奏的宋帝",
+      "period": "开宝年间",
+      "note": "出荆南伐南唐、战后任宋枢密使",
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v336_xu_xuan",
+      "role": "为李煜赴宋交涉、后任太子率更令",
+      "inverse": "听其求缓兵、后在开封任用他的宋帝",
+      "period": "开宝年间",
+      "note": "为李煜赴宋交涉、后任太子率更令",
+      "sources": [
+        "v336_song441",
+        "v336_npm",
+        "v336_long16",
+        "v336_long17"
+      ]
+    },
+    {
+      "from": "s_caobin",
+      "to": "v336_fan_ruoshui",
+      "role": "先测采石江、取池州后任州事的随军官",
+      "inverse": "率宋军由荆南到池州及采石的行营主帅",
+      "period": "开宝年间",
+      "note": "先测采石江、取池州后任州事的随军官",
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "fd_wy_hongchu",
+      "role": "受命攻常州、战后入觐获准归国的吴越君主",
+      "inverse": "遣军监护东南行营并准其朝觐后返国的宋帝",
+      "period": "开宝年间",
+      "note": "受命攻常州、战后入觐获准归国的吴越君主",
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17"
+      ]
+    },
+    {
+      "from": "fd_wy_hongchu",
+      "to": "fd_nt_yu",
+      "role": "写信劝止吴越助宋的南唐君主",
+      "inverse": "将来书呈宋并主持东南面行营的吴越君主",
+      "period": "开宝年间",
+      "note": "写信劝止吴越助宋的南唐君主",
+      "sources": [
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270"
+      ]
     }
   ],
   "dynasties": [
@@ -549638,6 +551892,49 @@
             "v335_obj_coin",
             "v335_obj_port"
           ]
+        },
+        {
+          "id": "fd-nantang-diplomacy-and-land-972-974",
+          "title": "从善留宋以后，南唐还能怎样应对",
+          "text": "南汉归宋，江南的东、西、北形势已变。李从善以使节到开封后被留，受授泰宁军节度使。李煜于金陵变更左右内史府、司会府、司宪府等官署名称，缩减宫殿和宗室名位，地方仍有兵额、仓租与自身文书。宋使卢多逊借口史馆缺书，取得诸州图经；图经既为一地山川建置之书，也记录可用于征战的道路和屯戍。\n\n在城里，潘佑、李平试理田亩，主张抑土地兼并、造民籍与牛籍、开荒植桑。马令称执行的期限很急，州县吏胥遂因手续生利。李煜停令，潘佑又陆续上书议用人、兵略，终于同李平获罪。农政为何止于短期，连着州县怎样查造田亩和朝内谁能继续主持。\n\n李煜后来求从善归国未获准，宋使李穆又要求他亲至开封，他依陈乔、张洎等意见以病固辞。将使节与田籍放在同两年中读，事情分别发生在疆界、官制与居民土地上，一道降制并不能代表所有州郡已经归宋。",
+          "sources": [
+            "v336_long13",
+            "v336_long14",
+            "v336_long15",
+            "v336_song3",
+            "v336_song478",
+            "v336_long14",
+            "v336_ma19",
+            "v336_lu13"
+          ],
+          "readings": [
+            "v336_obj_court",
+            "v336_obj_farm"
+          ]
+        },
+        {
+          "id": "fd-nantang-capital-last-days-975-976",
+          "title": "金陵受降，为什么有两个公元年份",
+          "text": "宋军围城期间，金陵仍有自己的官署和贡举。军书一度难进，后来兵机多由澄心堂议处。李煜遣徐铉、周惟简两次向宋请求缓兵，又盼朱令赟自湖口东下。紧邻的常、润两州逐步失守，战舰不能从下游通达，最后上江援军也败。京城守势既靠城墙和营寨，也靠开封使行之外的这几条江路。\n\n开宝八年对应旧历乙亥年，十一月二十七日乙未城陷，这一天换算已是公元976年1月1日。仍有史书和通史把整段归入开宝八年即975年。曹彬进宫门时李煜奉表出降，此后才有开封捷报和明德门受见。先后几次日期分清，就能分辨军事、行政和君臣仪礼。\n\n宋授李煜违命侯，又派吕龟祥登记金陵藏书，命不侵先陵。徐铉从执笔、出使到入宋任官，书迹另有流转；蔡襄后来谈澄心堂纸，留下一个南唐旧名如何沿用到宋代的例子。",
+          "sources": [
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478",
+            "v336_song441",
+            "v336_npm",
+            "v336_long16",
+            "v336_long17",
+            "v336_calendar",
+            "v336_paper"
+          ],
+          "readings": [
+            "v336_obj_surrender",
+            "v336_obj_court",
+            "v336_obj_letter",
+            "v336_obj_paper",
+            "v54_obj_night"
+          ]
         }
       ],
       "sources": [
@@ -549872,7 +552169,20 @@
         "v335_palace",
         "v335_strata",
         "v335_coin",
-        "v335_port"
+        "v335_port",
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478",
+        "v336_ma19",
+        "v336_lu13",
+        "v336_long16",
+        "v336_long17",
+        "v336_song441",
+        "v336_npm",
+        "v336_calendar",
+        "v336_paper"
       ]
     },
     {
@@ -550139,6 +552449,49 @@
             "v335_obj_port",
             "v335_obj_coin"
           ]
+        },
+        {
+          "id": "slxj-southern-tang-through-the-yangtze-974-975",
+          "title": "从石牌试桥到金陵围城",
+          "text": "江面工程要与行营进军配合。樊若水先测采石江面并向宋廷献策，宋命造黄黑龙船，配用大舟和竹索。工匠先在石牌口试架，宋军沿池州、铜陵、当涂逼近采石后，浮梁才移过去系缆。新林寨捷奏和装桥奏报同日抵京，实际工程完成在消息抵达之前。由此进入金陵，并不意味沿途旧州县全都归顺。\n\n曹彬统西南军，潘美参与攻秦淮，秦淮水寨却和长江浮梁分别记载。东面的钱弘俶奉宋命取常州、围润州，丁德裕带禁军监阵。宋又从和州三县发丁夫开横江河转粮，长围作战使征役、舟运、浮梁同时成为军政重点。金陵军粮和居民可获食物的情况在另一套文书里，围城切断了不少樵采道路。\n\n润州降后，朱令赟从湖口率兵东下，意在打通金陵上游并拆毁浮梁。宋军由多处沿江屯兵拦截，最后南唐援军覆败。皖口、小孤山和虎踞洲在不同史籍有不同说法。将史书记聚兵策、援军去路和最终被俘的地点分别核对，读者能顺着江道理解双方战场和战报是如何形成的。",
+          "sources": [
+            "v336_long15",
+            "v336_long16",
+            "v336_song276",
+            "v336_song3",
+            "v336_long15",
+            "v336_long16",
+            "v336_song3",
+            "v335_song258",
+            "v335_song270"
+          ],
+          "readings": [
+            "v336_obj_bridge",
+            "v336_obj_encircle",
+            "v336_obj_surrender"
+          ]
+        },
+        {
+          "id": "slxj-jiangnan-after-jinling-976",
+          "title": "金陵赈济、江南给复与江州军纪",
+          "text": "金陵纳降后，宋先下令赈济城中饥民，原官见任暂留，地方须逐项议去重敛。曾经兵火处给复二年，其他地方给复一年；被军人俘掠的人按年龄和赎还对象立条。把这些诏令同金陵围城的樵采受阻合读，能看到受降后哪些家庭还缺粮，哪些人要搜寻失散亲属，哪些官仍要继续登记户税。\n\n当时也有人为接收后的贸易办法具奏。樊若水由战时测江、知池州转入转运任职。其本传将茶的官买份额、余份征税和铁钱兑铜钱分述。茶作、货币、军需和财政并不总是朝同一方向变动，有些临时调敛也借奏议立成常额。史料可考初衷和某些账目，地方结果须逐时逐地核实。\n\n江州仍守数月，曹翰部进入后有屠掠，宋廷禁杀诏未及送到。曹彬先前在金陵发禁掠令，编年史又记其杀润州降卒。将金陵赈济、润州降军与江州居民几处并置，才可看见战争结束时不同群体面临的情境。与此同时钱弘俶入朝后还能返国，吴越仍在，北汉也未归宋。",
+          "sources": [
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song260",
+            "v336_song276",
+            "v336_long16",
+            "v336_long17",
+            "v336_song3",
+            "v336_song478"
+          ],
+          "readings": [
+            "v336_obj_civic",
+            "v336_obj_bridge",
+            "v336_obj_surrender",
+            "v336_obj_letter"
+          ]
         }
       ],
       "sources": [
@@ -550226,7 +552579,15 @@
         "v335_song270",
         "v335_song186",
         "v335_port",
-        "v335_song481"
+        "v335_song481",
+        "v336_long15",
+        "v336_long16",
+        "v336_song276",
+        "v336_song3",
+        "v335_song258",
+        "v336_long17",
+        "v336_song260",
+        "v336_song478"
       ]
     },
     {
@@ -561389,7 +563750,10 @@
         "v334_wang_quanbin",
         "v334_lu_yuqing",
         "v335_pan_mei",
-        "v335_wang_ming"
+        "v335_wang_ming",
+        "v336_fan_ruoshui",
+        "v336_xu_xuan",
+        "fd_wy_hongchu"
       ],
       "events": [
         "v43s_chenqiao",
@@ -561483,7 +563847,35 @@
         "v335_sea_god",
         "v335_customs",
         "v335_grain",
-        "v335_ba_pei"
+        "v335_ba_pei",
+        "v336_congshan",
+        "v336_exam",
+        "v336_atlas",
+        "v336_request",
+        "v336_boats",
+        "v336_li_mu",
+        "v336_force",
+        "v336_wuyue",
+        "v336_history",
+        "v336_bridge_set",
+        "v336_counter",
+        "v336_changzhou",
+        "v336_hengjiang",
+        "v336_first_envoy",
+        "v336_wan",
+        "v336_second_envoy",
+        "v54_reign_fd_nt_yu_b",
+        "v336_rice",
+        "v336_remit",
+        "v336_ransom",
+        "v336_books",
+        "v336_mingde",
+        "v336_titles",
+        "v336_money",
+        "v336_wuyue_audience",
+        "v336_jiangzhou",
+        "v336_massacre",
+        "v336_taizu_death"
       ],
       "sources": [
         "v43s_ss001",
@@ -561534,7 +563926,20 @@
         "v335_song270",
         "v335_coin",
         "v335_song186",
-        "v335_port"
+        "v335_port",
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478",
+        "v336_long16",
+        "v336_song276",
+        "v336_calendar",
+        "v336_long17",
+        "v336_song441",
+        "v336_song260",
+        "v336_npm",
+        "v336_song4"
       ],
       "note": ""
     },
@@ -561561,7 +563966,8 @@
         "v56_军事_01",
         "v55_reign_s_liao_jingzong_b",
         "v55_c02",
-        "v96s_taizong_transport"
+        "v96s_taizong_transport",
+        "v336_taizu_death"
       ],
       "sources": [
         "v43s_ss004",
@@ -561575,7 +563981,10 @@
         "v55_songshi",
         "v43s_ss002",
         "v43s_ss173",
-        "v55_zztj"
+        "v55_zztj",
+        "v336_long17",
+        "v336_song3",
+        "v336_song4"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -567651,17 +570060,40 @@
       "people": [
         "fd_nt_jing",
         "s_taizu",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "v336_xu_xuan",
+        "v336_pan_you",
+        "s_caobin",
+        "fd_wy_hongchu"
       ],
       "events": [
         "v54_c08",
         "v54_reign_fd_nt_yu_a",
         "v54_reign_fd_nt_yu_b",
-        "v54_m09",
-        "v54_e09",
-        "v54_s09",
         "v333_fields",
-        "v334_nantang_iron"
+        "v334_nantang_iron",
+        "v336_retitle",
+        "v336_congshan",
+        "v336_lin",
+        "v336_atlas",
+        "v336_field",
+        "v336_pan_case",
+        "v336_request",
+        "v336_li_mu",
+        "v336_wuyue",
+        "v336_chizhou",
+        "v336_caishi",
+        "v336_letter_wu",
+        "v336_mobilize",
+        "v336_exams_nt",
+        "v336_changzhou",
+        "v336_runzhou",
+        "v336_first_envoy",
+        "v336_wan",
+        "v336_second_envoy",
+        "v336_books",
+        "v336_mingde",
+        "v336_titles"
       ],
       "sources": [
         "v54_new",
@@ -567671,7 +570103,23 @@
         "v332_xin62",
         "v332_song1",
         "v331_c293",
-        "v334_long5"
+        "v334_long5",
+        "v336_long13",
+        "v336_long14",
+        "v336_long15",
+        "v336_song3",
+        "v336_song478",
+        "v336_ma19",
+        "v336_lu13",
+        "v336_long16",
+        "v335_song258",
+        "v335_song270",
+        "v336_song276",
+        "v336_calendar",
+        "v336_long17",
+        "v336_song441",
+        "v336_song260",
+        "v336_npm"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -568885,7 +571333,9 @@
         "fd_nt_jing",
         "fd_ls_mengchang",
         "fd_sh_liu_chang",
-        "fd_wy_hongzong"
+        "fd_wy_hongzong",
+        "fd_nt_yu",
+        "s_taizu"
       ],
       "events": [
         "v54_p10",
@@ -568896,7 +571346,13 @@
         "v54_m08",
         "v54_c06",
         "v329_wuyue_fields",
-        "v331_changzhou"
+        "v331_changzhou",
+        "v336_wuyue",
+        "v336_letter_wu",
+        "v336_changzhou",
+        "v336_runzhou",
+        "v336_runzhou_captives",
+        "v336_wuyue_audience"
       ],
       "sources": [
         "v54_new",
@@ -568907,7 +571363,13 @@
         "v330_c292",
         "v331_c293",
         "v331_old115",
-        "v331_old116"
+        "v331_old116",
+        "v336_long15",
+        "v336_long16",
+        "v336_song3",
+        "v335_song258",
+        "v335_song270",
+        "v336_long17"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },

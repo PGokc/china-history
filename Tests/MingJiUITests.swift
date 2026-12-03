@@ -6736,6 +6736,94 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV336LandRegistersShowImplementationAndCancellation() {
+        let app = openSearchEvent("潘佑请清土地", id: "v336_field")
+        openEventGuide("v336_obj_farm", title: "潘佑的田籍和牛籍为什么办不下去", in: app)
+        assertReadingText("州县吏胥借机牟利", also: "李煜随即停止", in: app)
+        shot("v336-land-registers", app)
+    }
+
+    @MainActor func testV336BridgeReadingSeparatesShipaikouFromCaishi() {
+        let app = openSearchEvent("采石浮梁由石牌移置", id: "v336_bridge_set")
+        openEventGuide("v336_obj_bridge", title: "采石浮梁从哪里来", in: app)
+        assertReadingText("石牌是试桥处", also: "采石是成桥渡军处", in: app)
+        shot("v336-bridge", app)
+    }
+
+    @MainActor func testV336ReliefArmyReadingKeepsDisputedLocations() {
+        let app = openSearchEvent("上江援军失利", id: "v336_wan")
+        openEventGuide("v336_obj_encircle", title: "围攻与救援怎样在长江上交错", in: app)
+        assertReadingText("取皖口为擒朱令赟的地点", also: "小孤山", in: app)
+        shot("v336-relief-army", app)
+    }
+
+    @MainActor func testV336JinlingSurrenderPreservesTheCalendarRollover() {
+        let app = openSearchEvent("金陵城陷", id: "v54_reign_fd_nt_yu_b")
+        XCTAssertTrue(app.staticTexts["开宝八年十一月27日（976）"].exists)
+        openEventGuide("v336_obj_surrender", title: "金陵到底是哪一天受降", in: app)
+        assertReadingText("乙未是二十七日", also: "公元976年1月1日", in: app)
+        shot("v336-jinling", app)
+    }
+
+    @MainActor func testV336JiangzhouReadingConnectsRestitutionWithContinuedFighting() {
+        let app = openSearchEvent("江州破城后曹翰部屠掠", id: "v336_massacre")
+        openEventGuide("v336_obj_civic", title: "金陵赈饥与江州屠城怎样同读", in: app)
+        assertReadingText("七岁以上以绢赎还", also: "七岁以下径行放还", in: app)
+        assertReadingText("张霁执法", also: "禁杀诏没能及时抵达", in: app)
+        shot("v336-jiangzhou", app)
+    }
+
+    @MainActor func testV336XuXuanBiographyConnectsItsDiplomaticMissions() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("徐铉")
+        let result = app.buttons["search_person_v336_xu_xuan"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示徐铉") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["金陵围急，两次入宋求什么"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("他和周惟简奉命赴开封", also: "两次请缓均没有改变宋军部署", in: app)
+        shot("v336-xu-xuan", app)
+    }
+
+    @MainActor func testV336DynastyReadingOpensTheMuseumManuscriptAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-nantang-capital-last-days-975-976"]
+        reach(chapter, in: app, attempts: 34)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v336_obj_letter"]
+        revealAboveTabBar(reading, in: app)
+        shot("v336-manuscript-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["徐铉书尺牍"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        assertReadingText("29.1×44.8厘米", also: "衡州茶陵住户", in: app)
+        shot("v336-manuscript", app)
+    }
+
+    @MainActor func testV336ChengxinHallLetterShowsMuseumImageAndMaterialCaveat() {
+        let app = openSearchEvent("宋使清点金陵藏书", id: "v336_books")
+        openEventGuide("v336_obj_paper", title: "蔡襄《澄心堂帖》", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        assertReadingText("此札相传写在澄心堂纸上", also: "厚薄与坚实程度", in: app)
+        shot("v336-chengxin-paper", app)
+    }
+
     @MainActor func testV335SichuanHearingLeadsToRestitution() {
         let app = openSearchEvent("宋廷召问王全斌等并议罪", id: "v335_shu_hearing")
         openEventGuide("v335_obj_sichuan", title: "伐蜀将领回京后，官府怎样追问", in: app)
