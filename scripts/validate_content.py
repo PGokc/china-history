@@ -1969,6 +1969,8 @@ if d['version']>=99:
   expected.extend(['slxj-regency-and-border-preparation-983-985','slxj-xiazhou-and-gaochang-983-985','slxj-revenue-reading-and-households-983-985'])
  if d['version']>=314:
   expected.extend(['slxj-yongxi-three-routes-986','slxj-yongxi-residents-and-books-986'])
+ if d['version']>=315:
+  expected.extend(['slxj-post-yongxi-frontier-987-989','slxj-grain-exchange-and-xiazhou-987-989','slxj-duangong-court-library-and-pagoda-988-989'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -8937,7 +8939,7 @@ if d['version'] >= 312:
   assert all(term in objects[oid]['body'] for term in terms),oid
  assert objects['v338_obj_xinli']['symbol']=='building.columns' and objects['v338_obj_rubbing']['symbol']=='doc.text'
  for pid in ('v338_zhao_tingmei','v338_li_fang','v338_li_jilong'):
-  sections=[row for row in articles[pid]['sections'] if row['id']!=f'{pid}_v339_extension']
+  sections=[row for row in articles[pid]['sections'] if row['id'] not in (f'{pid}_v339_extension', f'{pid}_v341_extension')]
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
  print('V312 PASS: 37 events, three dynasty chapters, three biographies and twelve readings; both fronts, accession dates and material evidence checked')
@@ -8967,7 +8969,7 @@ if d['version'] >= 313:
  assert ruins['image']=='heritage_song_gaochang_ruins'
  assert 'David Stanley' in ruins['note'] and {'v339_gaophoto','v339_galicense'}<=set(ruins['sources'])
  for pid in ('v339_li_jiqian','v339_wang_yande','v339_zhao_yuanzuo'):
-  sections=articles[pid]['sections']
+  sections=[row for row in articles[pid]['sections'] if row['id']!=f'{pid}_v341_extension']
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
  print('V313 PASS: 39 events, three dynasty chapters, three biographies and nine readings; date variants and one licensed site photograph checked')
@@ -8991,10 +8993,46 @@ if d['version'] >= 314:
   assert all(term in reading['body'] for term in terms),identifier
   assert reading['isTopic']==(identifier not in ('site','shuowen')),identifier
  for pid in ('v340_tian_zhongjin','v340_mi_xin','v340_yang_yanzhao'):
-  sections=articles[pid]['sections']
+  sections=[row for row in articles[pid]['sections'] if row['id']!=f'{pid}_v341_extension']
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=605,pid
  assert people['v340_yang_yanzhao']['parent']=='v337_yang_ye'
  for eid in ('v43s_yongxi','v55_m02'):
   assert {'v340_obj_qigou','v340_obj_chen','v340_obj_households'} <= set(events[eid]['objects'])
  print('V314 PASS: 32 events, eight readings, two dynasty chapters and three biographies; parallel military accounts, migration and two heritage entries verified')
+
+if d['version'] >= 315:
+ added={eid: row for eid,row in events.items() if eid.startswith('v341_')}
+ assert len(added)==44 and {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in added.values())
+ assert {row['sortYear'] for row in added.values()}=={987,988,989}
+ for code, date in {
+  'shenzhou':'雍熙四年二月丁未（987）',
+  'private_library':'端拱元年五月辛酉（988）',
+  'bao_return':'端拱元年五月辛未至壬申（988）',
+  'tang_988':'端拱元年十一月（988）',
+  'tang_989':'端拱二年七月辛丑（989）',
+  'ji_marriage':'统和七年三月戊戌（989）',
+  'wood_tower':'端拱二年八月癸亥（989）',
+ }.items():
+  assert added['v341_'+code]['year']==date,code
+ for code, terms in {
+  'dingzhou':('988年十一月','989年威虏军缺粮','郭守文','李继隆本传放在冬季'),
+  'relief':('废深州、复深州','八百名降人','奇峰路'),
+  'grain':('送刍粮到边塞','开封纳粟','后来因旱停止'),
+  'xia':('赐国姓、更名赵保忠','统和四年十二月','统和七年三月'),
+  'secret':('崇文院置秘阁','登闻鼓','白牒'),
+  'collection':('1147年黄州刊版','缺卷缺叶','1760年爱日堂刻本'),
+  'tower':('989年完工的是开宝寺木塔','1049年','八角十三层','褐色琉璃砖'),
+ }.items():
+  reading=objects['v341_obj_'+code]
+  assert all(term in reading['body'] for term in terms),code
+  assert reading['isTopic']==(code not in ('collection','tower')),code
+ tower=objects['v341_obj_tower']
+ assert tower['image']=='heritage_song_kaifeng_iron_pagoda'
+ assert 'Gary Todd' in tower['note'] and {'v341_pagoda_ph','v341_cc0'}<=set(tower['sources'])
+ for pid in ('v341_lu_mengzheng','v341_zhang_qixian','v341_wang_yucheng','v341_li_jipeng'):
+  sections=articles[pid]['sections']
+  assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=600,pid
+ print('V315 PASS: 44 events, four biographies, three dynasty chapters and eight readings; dating variants, two grain programs and licensed tower photo verified')

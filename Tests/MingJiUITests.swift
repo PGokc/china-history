@@ -6736,6 +6736,80 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV341DingzhouReadingShowsBothBattlesAndTheirDating() {
+        let app = openSearchEvent("定州唐河交战", id: "v341_tang_988")
+        openEventGuide("v341_obj_dingzhou", title: "定州一带为什么会有两次唐河战事", in: app)
+        assertReadingText("988年十一月", also: "袁继忠", in: app)
+        assertReadingText("989年威虏军缺粮", also: "李继隆本传放在冬季", in: app)
+        shot("v341-dingzhou", app)
+    }
+
+    @MainActor func testV341GrainExchangeDistinguishesTheTwoDeliveryLocations() {
+        let app = openSearchEvent("宋设开封折中仓", id: "v341_exchange_capital")
+        openEventGuide("v341_obj_grain", title: "商人在哪里交粮，去哪里兑茶盐", in: app)
+        assertReadingText("送刍粮到边塞", also: "到京师取钱", in: app)
+        assertReadingText("开封纳粟", also: "因旱停止", in: app)
+        shot("v341-grain", app)
+    }
+
+    @MainActor func testV341XiaMarriageRetainsBothLiaoEntries() {
+        let app = openSearchEvent("辽纪再载义成公主", id: "v341_ji_marriage")
+        openEventGuide("v341_obj_xia", title: "李继捧返回夏州以后，宋辽各怎么做", in: app)
+        assertReadingText("统和四年十二月", also: "统和七年三月", in: app)
+        shot("v341-xia", app)
+    }
+
+    @MainActor func testV341RelocationSeparatesReturnFromForcedMigration() {
+        let app = openSearchEvent("辽破易州", id: "v341_yizhou")
+        openEventGuide("v341_obj_relief", title: "战后修城，为什么还要给复与开市", in: app)
+        assertReadingText("迁往燕京", also: "八百名降人还籍", in: app)
+        shot("v341-relief", app)
+    }
+
+    @MainActor func testV341WangYuchengLongReadExplainsTheDefenseMemorial() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("王禹偁")
+        let person = app.buttons["search_person_v341_wang_yucheng"]
+        guard person.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示王禹偁") }
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["御戎十策怎样分内外"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("外部合兵", also: "内部省官费", in: app)
+        shot("v341-wang", app)
+    }
+
+    @MainActor func testV341DynastyTowerPhotoDistinguishesTheTwoStructures() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-duangong-court-library-and-pagoda-988-989"]
+        reach(chapter, in: app, attempts: 42)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v341_obj_tower"]
+        revealAboveTabBar(reading, in: app)
+        shot("v341-tower-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["开封祐国寺塔"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v341-tower", app)
+        assertReadingText("开宝寺舍利塔在端拱二年八月完工", also: "木塔", in: app)
+        assertReadingText("现存塔始建于1049年", also: "八角十三层", in: app)
+        assertReadingText("Gary Todd", also: "CC0 1.0", in: app)
+        shot("v341-tower-credit", app)
+    }
+
     @MainActor func testV340EasternAdvanceKeepsTheTwoRetreatsDistinct() {
         let app = openSearchEvent("宋东路军败于岐沟关", id: "v340_defeat")
         openEventGuide("v340_obj_qigou", title: "从涿州到岐沟关，粮道如何影响战局", in: app)

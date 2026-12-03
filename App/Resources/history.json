@@ -1,5 +1,5 @@
 {
-  "version": 314,
+  "version": 315,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5686,7 +5686,14 @@
       "note": "参与开国谋划与中央制度整合，数度入相；其功业与权力经营需要一并考察。",
       "parent": null,
       "sources": [
-        "v43s_ss256"
+        "v43s_ss256",
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -37973,7 +37980,12 @@
         "v338_song257",
         "v337_long20",
         "v338_long21",
-        "v338_long23"
+        "v338_long23",
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12"
       ]
     },
     {
@@ -37992,7 +38004,10 @@
         "v339_song485",
         "v339_long25",
         "v338_long23",
-        "v339_song5"
+        "v339_song5",
+        "v341_long29",
+        "v341_liao12",
+        "v340_liao11"
       ]
     },
     {
@@ -38053,7 +38068,8 @@
         "v337_liao83",
         "v339_song258",
         "v340_song260",
-        "v340_song272"
+        "v340_song272",
+        "v341_long28"
       ]
     },
     {
@@ -38096,6 +38112,89 @@
         "v337_liao83",
         "v339_song258",
         "v340_song260"
+      ]
+    },
+    {
+      "id": "v341_lu_mengzheng",
+      "name": "吕蒙正",
+      "call": "从升州通判到三入相位",
+      "summary": "太平兴国二年进士第一，端拱元年与赵普并相，后历仕太宗、真宗两朝。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v341_long28"
+      ]
+    },
+    {
+      "id": "v341_zhang_qixian",
+      "name": "张齐贤",
+      "call": "从江南理财到代州、枢府",
+      "summary": "曾整顿江南财用、守代州，端拱二年由边州回朝任枢密副使。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v341_long28",
+        "v339_long24",
+        "v339_long27"
+      ]
+    },
+    {
+      "id": "v341_wang_yucheng",
+      "name": "王禹偁",
+      "call": "从长洲县官到黄州编集",
+      "summary": "由县官入史馆与谏职，议边防、省费和灾年民力，晚年自编《小畜集》。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_long24"
+      ]
+    },
+    {
+      "id": "v341_li_jipeng",
+      "name": "李继捧",
+      "call": "献土以后又回到银夏",
+      "summary": "曾以定难军旧族身份入朝，端拱元年赐名赵保忠后归镇，后被宋收回。",
+      "kind": "其他",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30",
+        "v339_song5"
       ]
     }
   ],
@@ -56321,6 +56420,78 @@
       "title": "《杨家府世代忠勇通俗演义》",
       "url": "https://zh.wikisource.org/zh-hans/楊家府世代忠勇通俗演義",
       "note": "明代通俗小说转录，用于对照后世故事，非986年战报。"
+    },
+    {
+      "id": "v341_long28",
+      "title": "《续资治通鉴长编》卷二十八·雍熙四年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷028",
+      "note": "记深州迁治、乡兵奏议、水陆发运、理狱与禁原蚕之议。"
+    },
+    {
+      "id": "v341_long29",
+      "title": "《续资治通鉴长编》卷二十九·端拱元年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷029",
+      "note": "记籍田改元、秘阁、两相并任、赵保忠归镇与唐河军报异文。"
+    },
+    {
+      "id": "v341_long30",
+      "title": "《续资治通鉴长编》卷三十·端拱二年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷030",
+      "note": "记备边奏策、威虏军、两种折中、开宝寺塔与旱年政务。"
+    },
+    {
+      "id": "v341_liao12",
+      "title": "《辽史》卷十二·圣宗纪",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷12",
+      "note": "记统和五至七年南征、捕获与迁民、开市垦荒、贡举及党项婚使。"
+    },
+    {
+      "id": "v341_song265",
+      "title": "《宋史》卷二六五·吕蒙正、张齐贤",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷265",
+      "note": "记两相的文官官历、地方施政、推恩亲属及代州军务。"
+    },
+    {
+      "id": "v341_song293",
+      "title": "《宋史》卷二九三·王禹偁",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷293",
+      "note": "记任县官、入史馆、御戎奏疏、知制诰与出知黄州。"
+    },
+    {
+      "id": "v341_song257",
+      "title": "《宋史》卷二五七·李继隆",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷257",
+      "note": "唐河交战与次年威虏军护饷分载；对护饷的月序另有异文。"
+    },
+    {
+      "id": "v341_song181",
+      "title": "《宋史》卷一八一·食货志·盐",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷181",
+      "note": "列安邑、解县两池的种盐、储运与销区，含后续朝代阶段的变更。"
+    },
+    {
+      "id": "v341_xiaochu",
+      "title": "中国古籍保护网·《宋王黄州小畜集》版本说明",
+      "url": "https://www.nlc.cn/pcab/zlyj/zlyj_djsh/20230922_216999.shtml",
+      "note": "列国家图书馆所藏南宋绍兴十七年黄州刻递修本、补抄与清乾隆刻本。"
+    },
+    {
+      "id": "v341_pagoda",
+      "title": "开封市顺河回族区人民政府·开封铁塔",
+      "url": "https://www.shunhequ.gov.cn/kfsshhzqwz/c00173/pc/content/content_1876531828957724672.html",
+      "note": "说明祐国寺塔始建于1049年、为八角十三层仿楼阁式琉璃塔。"
+    },
+    {
+      "id": "v341_pagoda_ph",
+      "title": "开封铁塔现状照片｜Gary Todd",
+      "url": "https://commons.wikimedia.org/wiki/File:1049_AD_Iron_Pagoda,_Northern_Song_Dynasty,_Kaifeng_01.jpg",
+      "note": "2010年摄影，CC0 1.0，采用缩小尺寸的版本。"
+    },
+    {
+      "id": "v341_cc0",
+      "title": "开封铁塔照片许可｜CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "许可适用于 Gary Todd 拍摄的现状照片。"
     }
   ],
   "relations": [
@@ -239331,20 +239502,26 @@
       "body": "李继捧在崇德殿受见，以亲族争执请求留京，交出所管四州八县。宋遣使护送其亲属赴京，另议州署接收。",
       "impact": "在此之前宋已授李继捧定难军留后，继任与献地分开。同年夏州尚有拒命和战报，之后亦有持续争夺。",
       "people": [
-        "s_taizong"
+        "s_taizong",
+        "v341_li_jipeng"
       ],
       "peopleRoles": {
-        "s_taizong": "受表并遣官准备接收"
+        "s_taizong": "受表并遣官准备接收",
+        "v341_li_jipeng": "入朝并献定难军所领州县"
       },
       "sources": [
         "v338_long23",
         "v338_long21",
         "v339_long25",
-        "v339_song485"
+        "v339_song485",
+        "v341_long29",
+        "v341_liao12",
+        "v340_liao11"
       ],
       "objects": [
         "v338_obj_xiali",
-        "v339_obj_silver"
+        "v339_obj_silver",
+        "v341_obj_xia"
       ]
     },
     {
@@ -239748,17 +239925,24 @@
       "body": "依张齐贤之请，提高虔州铅锡、信州铅与饶州木炭官买价格。编年还记其议用永平监旧法增铸铜钱。",
       "impact": "受令的三州和物品不同。需要把收料成本、实际铸造量和百姓手中有无钱分别追踪。",
       "people": [
-        "s_taizong"
+        "s_taizong",
+        "v341_zhang_qixian"
       ],
       "peopleRoles": {
-        "s_taizong": "依转运使奏议调整采购价"
+        "s_taizong": "依转运使奏议调整采购价",
+        "v341_zhang_qixian": "奏调矿冶原料官买价"
       },
       "sources": [
         "v339_long24",
-        "v337_long18"
+        "v337_long18",
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
       ],
       "objects": [
-        "v339_obj_supply"
+        "v339_obj_supply",
+        "v341_obj_grain"
       ]
     },
     {
@@ -241423,22 +241607,1178 @@
       "people": [
         "s_liao_yeluxiuge",
         "s_liao_shengzong",
-        "s_taizong"
+        "s_taizong",
+        "v341_zhang_qixian"
       ],
       "peopleRoles": {
         "s_liao_yeluxiuge": "领辽军在君子馆进击",
         "s_liao_shengzong": "在位时辽军再向南进",
-        "s_taizong": "宋边军再败"
+        "s_taizong": "宋边军再败",
+        "v341_zhang_qixian": "守代州时受东线败报影响，另筹城防"
       },
       "sources": [
         "v339_long27",
         "v339_song5",
         "v340_liao11",
-        "v337_liao83"
+        "v337_liao83",
+        "v341_long29",
+        "v341_long30",
+        "v341_song265"
       ],
       "objects": [
         "v340_obj_three",
-        "v340_obj_households"
+        "v340_obj_households",
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_burial",
+      "title": "宋令瘗战场遗骸，给复河北受兵民户",
+      "year": "雍熙四年正月丙戌（987）",
+      "sortYear": 987,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏赦散卒，掩埋暴露在外的死者骸骨，给死事者家属粮食，分别按遭敌、军过等情况给复。",
+      "impact": "此次按受害情形划分期限，次年瀛州、再次年各边军州另有追加。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏抚恤受兵军民"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_wen_an",
+      "title": "辽攻文安，俘当地老幼",
+      "year": "统和五年正月丁卯（987）",
+      "sortYear": 987,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽军在破束城县后攻文安，劝降未果，破城。辽纪记杀丁壮，俘老幼，随后还南京。",
+      "impact": "叙事把攻城与对居民的处置并书，河北的战后蠲免可以与之参看。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "南征攻文安",
+        "s_liao_xiaochuo": "临政期间辽军南掠"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long28"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_salt_guang",
+      "title": "广南积盐过多，宋暂罢部分煮盐",
+      "year": "雍熙四年正月戊子（987）",
+      "sortYear": 987,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "三司报告广南诸州盐库存过多，请暂罢煮盐，获准。李焘附引食货志所见潮州松口等盐场。",
+      "impact": "库存估算是三司奏数。该措施针对广南当时的制盐负担。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "准三司权罢广南煮盐"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5",
+        "v341_song181"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_shenzhou",
+      "title": "宋迁深州治所至旧静安军",
+      "year": "雍熙四年二月丁未（987）",
+      "sortYear": 987,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋将深州办公治所从陆泽迁往旧静安军处，原陆泽并入下博，下博随后改称静安。",
+      "impact": "本纪写废、复深州；《长编》据实录诏文和地理志判断为迁治，保留不同记法。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏迁深州治所"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_walls",
+      "title": "宋命修缮河北诸州军城池",
+      "year": "雍熙四年二月丁酉（987）",
+      "sortYear": 987,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "君子馆败后，宋修缮河北诸州、军的城墙、壕堑等防御设施。",
+      "impact": "军队重新调防与修治各城市防务是不同事务，修城诏本身未载各地竣工日期。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命修河北城隍"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_relief",
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_performance",
+      "title": "宋令知州、通判共署考绩印纸",
+      "year": "雍熙四年三月庚辰（987）",
+      "sortYear": 987,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "知州、通判须记录裁判大狱、改除不便政事及受到处分等事，同僚共署，任满交中书考校。",
+      "impact": "记录既含功绩也含过失。印纸经过同僚署名，再由中央审核。",
+      "people": [
+        "s_taizong",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "申严州官考绩",
+        "v338_li_fang": "在相位处理相关政令"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_transport_merge",
+      "title": "宋把水、陆发运并在一司",
+      "year": "雍熙四年四月己亥（987）",
+      "sortYear": 987,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "军粮、货物的水陆发运并由同一司处理，王继升与董俨同掌。988年再见罢水陆发运司。",
+      "impact": "从设司到撤司只跨两个纪年，调运管辖其后仍有调整。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命并水陆发运"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5",
+        "v341_long29"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_conscription",
+      "title": "李昉等议河南选丁，陈王请限于边州",
+      "year": "雍熙四年春夏之际（987）",
+      "sortYear": 987,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋遣使点集乡兵。李昉等请听州县实情，陈王赵元僖请停止河南点集、河朔边州乡兵留本地守城。",
+      "impact": "《长编》将赵元僖奏附在四月末，说明确日不详；奏疏显出征集丁壮对春耕的影响。",
+      "people": [
+        "s_taizong",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "察纳反对强征的意见",
+        "v338_li_fang": "联名奏陈征丁之弊"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_court",
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_prison_summer",
+      "title": "宋令暑月定期清洗州郡监狱",
+      "year": "雍熙四年四月乙未（987）",
+      "sortYear": 987,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "诏州郡暑月每五日清洗监狱，供饮，病者给医药，小罪及时审决。",
+      "impact": "暑天的狱中卫生与久押未决同时进入州官事务。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏改善暑月狱政"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_liao_title",
+      "title": "辽在南京再加萧绰与圣宗尊号",
+      "year": "统和五年四月丁酉（987）",
+      "sortYear": 987,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽圣宗率百官册上皇太后更长尊号，群臣同时加上圣宗尊号，翌日诏有司按等级给勋旧加恩。",
+      "impact": "983年已有承天尊号。987年在原有称号上增上美称，南京也是行礼地点。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "率百官册上太后尊号",
+        "s_liao_xiaochuo": "受加尊号"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_formation",
+      "title": "宋太宗向潘美、田重进等授阵图",
+      "year": "雍熙四年五月（987）",
+      "sortYear": 987,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "太宗召潘美、田重进、崔翰，出示自制《平戎万全阵图》，亲授进退之略。",
+      "impact": "编年记的是军政教令。次年定州将领在唐河出战时仍须就现场判断与诏令的关系作决定。",
+      "people": [
+        "s_taizong",
+        "v335_pan_mei",
+        "v340_tian_zhongjin"
+      ],
+      "peopleRoles": {
+        "s_taizong": "授阵图与进退原则",
+        "v335_pan_mei": "入朝受图",
+        "v340_tian_zhongjin": "入朝受图"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_medicine",
+      "title": "宋校试各州送来的医术人员",
+      "year": "雍熙四年九月癸亥（987）",
+      "sortYear": 987,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "五月宋诏诸州送医术人赴太医署校业，九月行校试，择优作为翰林学生。",
+      "impact": "这里的翰林学生关乎医术选用，和礼部贡举及三馆文职的进用路径有别。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命校试医术并择优留用"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_silkworm",
+      "title": "乐史驳禁晚蚕之议，宋不施禁",
+      "year": "雍熙四年年末附记（987）",
+      "sortYear": 987,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "孔维主张禁养当年第二次蚕以利马，乐史反驳称买入马匹长途行走和喂养不当是损耗原因，又说晚蚕所得供贫户过岁。",
+      "impact": "争论一边谈马政，一边谈蚕户收入。禁原蚕没有按所议施行。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "阅奏后搁置原蚕之禁"
+      },
+      "sources": [
+        "v341_long28",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_jiti",
+      "title": "宋太宗亲耕籍田，回宫改元端拱",
+      "year": "端拱元年正月乙亥（988）",
+      "sortYear": 988,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗到东郊祭先农，以后稷配享，亲行籍田礼，回宫大赦并改元。",
+      "impact": "正月乙亥才正式改元，端拱元年是编年对该岁统一用的纪年。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "亲祭先农并改元"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_wang_enter",
+      "title": "王禹偁、罗处约入史馆",
+      "year": "端拱元年正月（988）",
+      "sortYear": 988,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "王禹偁和罗处约此前分别知长洲、吴县，以诗文相酬闻名。太宗召试，擢二人直史馆。",
+      "impact": "文名、召试与授官依次发生，王禹偁随后还以史馆官和谏官身份言事。",
+      "people": [
+        "s_taizong",
+        "v341_wang_yucheng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "召试后授馆职",
+        "v341_wang_yucheng": "自县职入馆"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu"
+      ],
+      "objects": [
+        "v341_obj_secret",
+        "v341_obj_collection"
+      ]
+    },
+    {
+      "id": "v341_yingzhou",
+      "title": "宋给瀛州受侵民户三年租、五年役之惠",
+      "year": "端拱元年二月己亥（988）",
+      "sortYear": 988,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏瀛州被敌军侵害的民户享三年租、五年役的减免。",
+      "impact": "此条对象是瀛州受兵者。987年通行河北的三等给复另有对象与期限。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命优恤瀛州受害人户"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_prime_ministers",
+      "title": "赵普复入相，吕蒙正同列相位",
+      "year": "端拱元年二月庚子（988）",
+      "sortYear": 988,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "赵普拜太保兼侍中，吕蒙正拜中书侍郎兼户部尚书，两人同平章事；李昉转右仆射。",
+      "impact": "受任与籍田礼后加恩同见，赵普老臣资望与吕蒙正由参知政事晋相的官历可对读。",
+      "people": [
+        "s_taizong",
+        "s_zhaopu",
+        "v341_lu_mengzheng",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命二人并相",
+        "s_zhaopu": "再次受相任",
+        "v341_lu_mengzheng": "由参知政事首次入相",
+        "v338_li_fang": "转任尚书右仆射"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_private_library",
+      "title": "宋置秘阁于崇文院，从三馆选书",
+      "year": "端拱元年五月辛酉（988）",
+      "sortYear": 988,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "从三馆分书万余卷，置于崇文院秘阁；李至兼秘书监，另置直秘阁与校理。",
+      "impact": "馆书分藏和馆职配置同时变动。此前借抄补书属于另一项工作。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命建秘阁、分藏三馆书"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_long25"
+      ],
+      "objects": [
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_bao_return",
+      "title": "李继捧更名赵保忠，复领定难军",
+      "year": "端拱元年五月辛未至壬申（988）",
+      "sortYear": 988,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋纳赵普之议，赐李继捧国姓、改名保忠，授定难军节度使并拨所统五州的财谷田园，后来派兵护送归镇。",
+      "impact": "赐名与任命分别书在相邻两日。旧地归镇并未消除李继迁的独立行动。",
+      "people": [
+        "s_taizong",
+        "s_zhaopu",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赐姓授官",
+        "s_zhaopu": "建议令李继捧归镇",
+        "v341_li_jipeng": "受命返回夏州",
+        "v339_li_jiqian": "在边地与定难军相争"
+      },
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ],
+      "objects": [
+        "v341_obj_xia"
+      ]
+    },
+    {
+      "id": "v341_retest",
+      "title": "宋为礼部落第举人另行覆试",
+      "year": "端拱元年闰五月至六月（988）",
+      "sortYear": 988,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋白等放榜后，有举人击登闻鼓请求别试。朝廷召试并给部分合格者白牒，使暂权各县簿尉。",
+      "impact": "同一时期本纪与编年还记其他廷试场次。白牒暂任有别于初榜名次。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "亲试礼部下第举人"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_sichuan_salt",
+      "title": "宋除西川诸州盐禁",
+      "year": "端拱元年七月丙午（988）",
+      "sortYear": 988,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《宋史·太宗纪》记七月解除西川诸州的盐禁。",
+      "impact": "这是西川的盐事条目；它和前一年广南部分减煮、次年折中兑付的区域不同。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令除西川盐禁"
+      },
+      "sources": [
+        "v341_long28",
+        "v341_long30",
+        "v341_song181",
+        "v339_song5",
+        "v341_long29"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_wu_yue_end",
+      "title": "钱弘俶去世，宋追封秦国王",
+      "year": "端拱元年八月戊寅（988）",
+      "sortYear": 988,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "以钱俶名见于宋纪的原吴越王去世，宋廷辍朝，追封秦国王，谥忠懿，遣中使护丧。",
+      "impact": "吴越纳土已在978年完成。此条可接读纳土以后钱氏获封、迁居与身后礼遇。",
+      "people": [
+        "fd_wy_hongchu",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "fd_wy_hongchu": "端拱元年卒，追封秦国王",
+        "s_taizong": "下诏治丧并追封"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v337_long19"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_lecture",
+      "title": "李觉在国子监讲《周易》泰卦",
+      "year": "端拱元年八月庚辰（988）",
+      "sortYear": 988,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋太宗至国子监，闻国子博士李觉聚徒，召他讲泰卦，令跟从的臣僚一同听讲。",
+      "impact": "馆学讲经、馆阁藏书与取士各有运作场所；此条保存了其中一次御前讲读。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "召李觉讲经"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_tribute_change",
+      "title": "辽准乌隗、于厥以牛马代贡皮",
+      "year": "统和六年闰五月甲寅（988）",
+      "sortYear": 988,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "辽纪记部众需到外地交易貂鼠、青鼠皮才能进贡，请改贡。辽诏今后只进牛马。",
+      "impact": "此条能看到贡物并非总取自本地；允许改贡也改变了部众为缴贡需要的交易。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "下诏改该部岁贡"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long29"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_gui_sheng",
+      "title": "辽把降军分七指挥，号归圣军",
+      "year": "统和六年十月庚午（988）",
+      "sortYear": 988,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽军攻城之后，将宋降军分为七个指挥。马得臣建议放还这些降军，辽帝不许。",
+      "impact": "降兵的编置与翌年部分降人还籍都见于辽纪，所指群体须分别阅读。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_yeluxiuge"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "编降军并驳放还之请",
+        "s_liao_yeluxiuge": "参与南征"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long29"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_tang_988",
+      "title": "定州唐河交战，郭守文与李继隆记功有别",
+      "year": "端拱元年十一月（988）",
+      "sortYear": 988,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽军至唐河北，《长编》据列传写定州都部署李继隆与袁继忠出兵；《宋史》太宗本纪将唐河捷功归郭守文。",
+      "impact": "此役是端拱元年之战。次年尹继伦遇辽军则和护送威虏军粮草相连。",
+      "people": [
+        "v338_li_jilong",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "v338_li_jilong": "《长编》记领定州军出战",
+        "s_taizong": "闻捷后奖赏"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_ji_rank",
+      "title": "宋授李继迁银州刺史",
+      "year": "端拱元年十二月辛未（988）",
+      "sortYear": 988,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《宋史·太宗纪》记宋授李继迁银州刺史、充洛苑使。《夏国传》将这一任命放在赵保忠还镇后。",
+      "impact": "刺史授予与实际城池控制可分别核对，同年李继迁也向辽奉贡。",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v341_li_jipeng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏授官",
+        "v339_li_jiqian": "受银州刺史职",
+        "v341_li_jipeng": "归镇后上报边地情形"
+      },
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_xia"
+      ]
+    },
+    {
+      "id": "v341_policy",
+      "title": "宋诏文武臣工陈备边办法",
+      "year": "端拱二年正月癸巳（989）",
+      "sortYear": 989,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋太宗令群臣各陈御边之策，温仲舒先上，张洎、田锡、王禹偁等的奏议从筑寨、整军、减费、通使等多个角度陈述。",
+      "impact": "这些陈说是可比较的政策选择，其后应以调兵、设仓和给复的诏条核对哪些落实。",
+      "people": [
+        "s_taizong",
+        "v341_wang_yucheng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "诏臣工言边事",
+        "v341_wang_yucheng": "上《御戎十策》"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12",
+        "v341_song293"
+      ],
+      "objects": [
+        "v341_obj_dingzhou",
+        "v341_obj_court",
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_yizhou",
+      "title": "辽破易州，迁部分军民往燕京",
+      "year": "统和七年正月甲辰（989）",
+      "sortYear": 989,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽纪记易州陷后任地方官，迁军民于燕京。该月又让涿州刺史护送八百名易州降人还籍。",
+      "impact": "这批降人的还籍与其他军民奉命迁往燕京，同见于辽朝正月纪事。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_yeluxiuge"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "领军攻易州并下迁徙诏",
+        "s_liao_yeluxiuge": "参与辽南面战事"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long29"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_redemption",
+      "title": "辽以官钱赎回被分隶的俘虏亲属",
+      "year": "统和七年二月甲子（989）",
+      "sortYear": 989,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "南征俘获者的亲属若分别隶入诸帐，辽廷令给官钱赎出，使其相从。",
+      "impact": "诏令涉及亲属分隶造成的离散，所录并非该次南征全体俘虏的结局。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "命以官钱赎亲属",
+        "s_liao_xiaochuo": "临朝期间处置南征俘虏"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_han_chu",
+      "title": "辽封韩德让为楚国王",
+      "year": "统和七年二月乙卯（989）",
+      "sortYear": 989,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽在大享南征兵士、分等授爵时，以枢密使韩德让为楚国王。",
+      "impact": "楚国王是韩德让当时所受封号，后来的改名及封号变动按其官历分别查读。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_handerang"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "宴劳将士并封爵",
+        "s_liao_handerang": "由枢密使加楚国王"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30"
+      ],
+      "objects": [
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_relief_again",
+      "title": "宋为河北受兵州军延长给复",
+      "year": "端拱二年二月癸丑（989）",
+      "sortYear": 989,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷按州军另给一至二年的免役待遇，军士死事者家属另得三个月粮廪。",
+      "impact": "这是雍熙四年诏后追加。需要把减免的区域和死事者家属的给粮分别查。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "按州军追加给复"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_ji_marriage",
+      "title": "辽纪再载义成公主下嫁李继迁",
+      "year": "统和七年三月戊戌（989）",
+      "sortYear": 989,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《辽史》在本年三月又记封耶律襄之女义成公主、下嫁李继迁，统和四年十二月已录相关诏命。",
+      "impact": "文献不足以确定请婚、封号、遣嫁与婚礼履行各自落在哪一天。",
+      "people": [
+        "s_liao_shengzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "在本纪所见再次发封嫁诏",
+        "v339_li_jiqian": "见于两处封嫁纪事"
+      },
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ],
+      "objects": [
+        "v341_obj_xia"
+      ]
+    },
+    {
+      "id": "v341_yizhou_market",
+      "title": "辽开奇峰路以通易州市",
+      "year": "统和七年三月丙申（989）",
+      "sortYear": 989,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "易州战事之后，辽朝开奇峰路，使道路能通往易州交易市场。",
+      "impact": "开路是明确的地方命令，尚不能由诏文推定市场恢复规模。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "令开路通市"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30"
+      ],
+      "objects": [
+        "v341_obj_relief"
+      ]
+    },
+    {
+      "id": "v341_land",
+      "title": "辽许燕乐、密云垦荒，免赋役十年",
+      "year": "统和七年六月辛酉（989）",
+      "sortYear": 989,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "辽廷准许民众开垦燕乐、密云两县荒地，免赋役十年；同月另诏赐边部贫民牲畜。",
+      "impact": "诏令把十年的赋役减免明确用于这两县的垦荒者。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "准两县垦田免役"
+      },
+      "sources": [
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30"
+      ],
+      "objects": [
+        "v341_obj_relief",
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_li_grain",
+      "title": "李觉议京师粮价与军粮折给",
+      "year": "端拱二年四月（989）",
+      "sortYear": 989,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "李觉说京师低谷价不利农户，转漕也有耗损，请让愿意领钱的军事给养人员按条件改领钱。",
+      "impact": "编年记太宗褒许其奏，所载办法包括按本人意愿领取，随后可以随米价调整。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "阅李觉漕米奏议"
+      },
+      "sources": [
+        "v341_long28",
+        "v341_long30",
+        "v341_song181",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_judges",
+      "title": "宋遣官赴诸道按决刑狱",
+      "year": "端拱二年五月戊戌（989）",
+      "sortYear": 989,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "久旱之际太宗亲录京城系囚，多有原减，遣宋惟干等四十二人往各道按决刑狱。",
+      "impact": "这是京城亲录转入外地复核的举措。同日降雨也见于编年，太宗在史书所录的对话中以勤政解释时雨。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "亲录在京系囚并遣人分道"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_court",
+        "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v341_zhang_return",
+      "title": "张齐贤由代州还任枢密副使",
+      "year": "端拱二年七月甲申（989）",
+      "sortYear": 989,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "朝廷命代州知州张齐贤为刑部侍郎、枢密副使。《长编》在任命处追录赵普举荐的奏札。",
+      "impact": "李焘估计举荐在五月，任命在七月，荐举和任用须分别系年。",
+      "people": [
+        "s_taizong",
+        "v341_zhang_qixian",
+        "s_zhaopu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "召张齐贤还朝",
+        "v341_zhang_qixian": "由代州入枢府",
+        "s_zhaopu": "曾上疏荐举"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_court",
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_tang_989",
+      "title": "尹继伦援威虏军，在唐河、徐河之间破辽兵",
+      "year": "端拱二年七月辛丑（989）",
+      "sortYear": 989,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "威虏军缺粮，宋调李继隆率军护送粮车，耶律休哥率兵拦截，尹继伦自后急击，辽军败退。",
+      "impact": "《长编》与太宗本纪系于七月，李继隆本传系于冬，三处均将战事与威虏军补给相联。",
+      "people": [
+        "v338_li_jilong",
+        "s_liao_yeluxiuge",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "v338_li_jilong": "护送威虏军刍粟",
+        "s_liao_yeluxiuge": "领军拦截、受伤而退",
+        "s_taizong": "命援卫粮道"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v341_obj_dingzhou"
+      ]
+    },
+    {
+      "id": "v341_wood_tower",
+      "title": "开封开宝寺舍利木塔落成",
+      "year": "端拱二年八月癸亥（989）",
+      "sortYear": 989,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗遣人从杭州迎取舍利，在开宝寺营建十一层木塔，端拱二年完工。田锡曾上疏反对过度耗费。",
+      "impact": "现存开封铁塔是1049年始建的十三层琉璃塔，与这座木塔有地点沿革上的联系。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "主持舍利迎取与造塔"
+      },
+      "sources": [
+        "v341_long30",
+        "v339_song5",
+        "v341_pagoda",
+        "v341_pagoda_ph",
+        "v341_cc0"
+      ],
+      "objects": [
+        "v341_obj_tower"
+      ]
+    },
+    {
+      "id": "v341_exchange_border",
+      "title": "宋恢复商人输粮塞下的折中",
+      "year": "端拱二年十月癸酉（989）",
+      "sortYear": 989,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "边地旧有折中，商人输粮草，依路程取利，执券取钱，或赴江淮领取茶盐。曾罢，至此恢复。",
+      "impact": "恢复的边地制度与同年新设开封折中仓不是同一交纳地点。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "准再行边地折中"
+      },
+      "sources": [
+        "v341_long28",
+        "v341_long30",
+        "v341_song181",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_exchange_capital",
+      "title": "宋设开封折中仓，听商人纳粟兑茶盐",
+      "year": "端拱二年十月（989）",
+      "sortYear": 989,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "朝廷另置折中仓，令商人纳粟于京师，赴江、淮请领茶盐；禁官禄及形势户擅自入粟，后来因旱罢。",
+      "impact": "这是京师新办的折中仓。李焘特就交纳地点和行罢记录区分两制。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令置京师折中仓"
+      },
+      "sources": [
+        "v341_long28",
+        "v341_long30",
+        "v341_song181",
+        "v339_song5"
+      ],
+      "objects": [
+        "v341_obj_grain"
+      ]
+    },
+    {
+      "id": "v341_drought_counsel",
+      "title": "王禹偁应旱奏请节费减俸",
+      "year": "端拱二年冬（989）",
+      "sortYear": 989,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "久旱而冬麦未茁，王禹偁引《墨子》论灾年，提出裁减宫廷支出和百官俸给，并愿先减自俸。",
+      "impact": "这是以节费应旱的建议，奏议和最后实施的赈贷、减免等措施各有记载。",
+      "people": [
+        "s_taizong",
+        "v341_wang_yucheng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "收阅旱年谏疏",
+        "v341_wang_yucheng": "请从己身减俸起"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu"
+      ],
+      "objects": [
+        "v341_obj_secret",
+        "v341_obj_collection",
+        "v341_obj_court"
+      ]
+    },
+    {
+      "id": "v341_record",
+      "title": "宋令枢密院抄送时政记录入中书",
+      "year": "端拱二年冬（989）",
+      "sortYear": 989,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宰相不能尽闻皇帝先与枢密院所议，中书请令枢密副使张宏、张齐贤及时抄录，送中书同修后交史官。",
+      "impact": "这一安排扩大了史官能收到的政务材料，记录经过近臣整理，并非朝会逐字实录。",
+      "people": [
+        "s_taizong",
+        "v341_zhang_qixian"
+      ],
+      "peopleRoles": {
+        "s_taizong": "准议，命枢臣共录",
+        "v341_zhang_qixian": "任枢密副使时共同抄录"
+      },
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ],
+      "objects": [
+        "v341_obj_court",
+        "v341_obj_secret"
       ]
     }
   ],
@@ -264676,6 +266016,210 @@
         "v339_song5",
         "v340_shuowen"
       ]
+    },
+    {
+      "id": "v341_obj_dingzhou",
+      "title": "定州一带为什么会有两次唐河战事",
+      "subtitle": "988年定州出战与989年威虏军护饷",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "一次是定州军主动出战\n\n988年十一月，辽军至唐河北。宋军原有坚壁清野的命令，定州监军袁继忠、都部署李继隆主张迎战。《长编》另记易州失守后，静塞骑兵家属被掠，朝廷听议保留这支军的编制并加给廪食。易州失守一条由编者附见，其确切月份仍待核对。\n\n另一次从送军粮开始\n\n989年威虏军缺粮，宋令李继隆护送车辆。辽军趋向补给主力，负责巡边的尹继伦自后击之，战于唐河、徐河间。宋方记耶律休哥受伤退走。此役在《长编》和《宋史·太宗纪》系于七月，李继隆本传放在冬季。\n\n军报中的名字怎样读\n\n988年《宋史·太宗纪》把捷功写在郭守文名下，《长编》按李继隆、袁继忠列传改写交战经过，也明录郭守文传另有记法。两年都在定州附近交兵，前一回的功劳归属异文和后一回的月序异文须分别查。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v338_li_jilong",
+        "s_liao_yeluxiuge",
+        "v341_zhang_qixian"
+      ],
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12"
+      ]
+    },
+    {
+      "id": "v341_obj_relief",
+      "title": "战后修城，为什么还要给复与开市",
+      "subtitle": "深州迁治、瀛州免役、易州人口去向",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "迁州治与重新设州\n\n987年宋令深州从陆泽迁往旧静安军处。《长编》据实录诏文判断是迁治，下博改称静安；本纪把前后的记录写成废深州、复深州。哪座城里办公、州这个行政建制是否裁掉，是两个可分别核对的问题。\n\n给复期限按受损情形分开\n\n987年诏蠲河北旧欠租，按遭敌军蹂躏、军队经过和其他情形，给复三年、二年或一年。988年瀛州受侵民户另获三年租与五年役的待遇，989年又给部分州军延一年或二年。瀛州诏列的是当地受侵者的优恤，后来加给期限则随各州军的受损程度而定。\n\n辽方有迁人，也有放还与通市\n\n统和七年辽朝攻易州，记军民迁往燕京，又下令护送八百名降人还籍。二月另准亲属被分隶各帐者用官钱赎回，使之相从；三月开奇峰路通易州市，六月许燕乐、密云荒地耕种。其中八百人是文书明确记下的当月返乡人数。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_liao_shengzong",
+        "s_liao_xiaochuo",
+        "v338_li_jilong"
+      ],
+      "sources": [
+        "v341_long28",
+        "v339_song5",
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12",
+        "v341_liao12",
+        "v340_liao11"
+      ]
+    },
+    {
+      "id": "v341_obj_grain",
+      "title": "商人在哪里交粮，去哪里兑茶盐",
+      "subtitle": "边地折中、开封折中仓与江南运米",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "把饲料和谷子送到边塞\n\n河北用兵急需军粮时，朝廷允许商人送刍粮到边塞，按路程给价，凭文券到京师取钱，或经官文在江、淮领取茶盐。曾因所交粮草有弊而停止，989年十月又恢复。茶盐是可用于兑付的货物，交货点与兑付点隔着多条运输路线。\n\n开封也叫折中，地点和行罢不同\n\n同年设京师折中仓，商人到开封纳粟，再到江、淮请领茶盐，限制食禄人家与有势力民户随意入粟。后来因旱停止。《长编》特意将此项同边地旧制分开：此年是边地折中的恢复，也是京师折中另设新仓。\n\n粮多和价低也会有代价\n\n李觉在989年奏称京师已有存粮积压，继续长途漕运会耗钱、耗谷，也使挽船者长年离乡。他建议愿领钱的军人按条件改给钱，谷价升起可恢复给米。奏议所列的运输和储粮成本，是李觉推算这种给付能否行得通的依据。\n\n各地盐账的来源不同\n\n987年广南报煮盐库存过多，请减少劳作；988年又有除西川诸州盐禁的诏书。河东安邑和解县盐池是另一种产区，《宋史·食货志》列其供销诸州。989年的折中文书另列江、淮为茶盐兑付地。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v341_zhang_qixian"
+      ],
+      "sources": [
+        "v341_long28",
+        "v341_long30",
+        "v341_song181",
+        "v339_song5",
+        "v341_long29"
+      ]
+    },
+    {
+      "id": "v341_obj_xia",
+      "title": "李继捧返回夏州以后，宋辽各怎么做",
+      "subtitle": "赵保忠、李继迁与两朝授名",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "归宋和归镇相隔六年\n\n982年李继捧率亲族入朝。他在京期间，李继迁从银州等地继续联络部族。988年赵普建议恢复李继捧旧地以牵制李继迁，宋赐国姓、更名赵保忠，授定难军节度使，并拨五州钱帛、草料、谷物与田园。\n\n两书为何给义成公主两条日期\n\n《辽史》统和四年十二月载李继迁请婚，朝廷诏封耶律襄之女为义成公主并下嫁；统和七年三月又载封义成公主、下嫁李继迁。《宋史·夏国传》把婚事系在雍熙三年。辽纪两条都用封嫁语，现有记载不足以确定每一道诏命与婚礼举行的关系。\n\n受官还可能继续争地\n\n《宋史·太宗纪》载988年十二月宋授李继迁银州刺史；《长编》端拱元年记赵保忠归镇后另有招纳往来。双方的来使、授官与实际占城经常分开。989年辽纪还有李继迁求通好一度被拒、后来又遣使来贡的记事。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_zhaopu",
+        "v339_li_jiqian",
+        "s_liao_shengzong"
+      ],
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ]
+    },
+    {
+      "id": "v341_obj_court",
+      "title": "亲耕、考绩和奏疏怎样进同一朝廷",
+      "subtitle": "端拱改元、吕蒙正入相与地方案卷",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "亲耕之后才改元\n\n988年正月太宗至东郊祭先农，以后稷配享，行耕籍田礼，回宫大赦改元端拱。《长编》写礼官请止于三推，太宗又继续耕数十步。耕籍田是礼制，民家受侵后减租免役是另有州名和对象的诏书。\n\n新相和旧相同列\n\n二月吕蒙正与赵普并相；李昉转为右仆射。吕蒙正早年出任升州通判，入中枢后曾参知政事，和赵普同列时资历相差很大。本纪重载官衔，列传和《长编》有皇帝怎样看待两人资历的叙述。\n\n考州官要留下什么\n\n987年要求知州、通判在印纸记所断大狱、改定的政务及受罚经历，同僚共署，任满报中书。989年中书又请枢密副使送抄近前谈论，以补宰相不在场时的《时政记》。两类行政记录分别为了考官和修史，由不同人署送。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_zhaopu",
+        "v341_lu_mengzheng",
+        "v338_li_fang",
+        "v341_wang_yucheng"
+      ],
+      "sources": [
+        "v341_long28",
+        "v339_song5",
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "id": "v341_obj_secret",
+      "title": "秘阁怎样收书，县官怎样走进史馆",
+      "subtitle": "崇文院、王禹偁与端拱贡举",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "从三馆匀出一批藏书\n\n988年五月宋在崇文院置秘阁，从三馆选书一万余卷充藏，以李至兼秘书监，宋泌兼直秘阁、杜镐任校理。此前三馆已有补书与借抄安排，秘阁设立后仍可把藏书地点、校书职名与参与编史分别读。\n\n长洲、吴县的文字如何入京\n\n王禹偁知长洲，罗处约知吴县，两人往来赋咏。太宗闻名后在端拱初召试，二人都进史馆。989年征边事意见时，王禹偁从县令任上见到的僚佐配置讲到省官、宽费和边防，冬旱时又请先减自己俸给。\n\n放榜和覆试为何都要读\n\n988年宋白等主持贡举，放榜后有落第者击登闻鼓。宋太宗召另试，部分取得白牒并到县里暂权簿尉。后来编入文集的奏议能见写作者如何议论贡举和任官，传记则能查他自己何时由州县入馆。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v341_wang_yucheng"
+      ],
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_song5"
+      ]
+    },
+    {
+      "id": "v341_obj_collection",
+      "title": "黄州刻递修本《小畜集》",
+      "subtitle": "王禹偁自编　国家图书馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "何时编成这部集子\n\n真宗咸平三年（1000），王禹偁在黄州把存留下来的诗文按类别编为三十卷，自撰序并取《周易》小畜卦为集名。书中有诗、表、碑志等，部分篇章记录他早年的见闻与议论。编集时间比题中所记事件晚。\n\n现藏本由刻印和补抄组成\n\n国家图书馆藏本以1147年黄州刊版的递修本为主体，原刻存卷十二至十六、卷十八至二十四，部分缺卷缺叶用清抄本补齐。书末题跋和各册版面差异，能帮助辨认后配的页叶。\n\n为什么还会见到清刻本\n\n国家图书馆另藏1760年爱日堂刻本，依据宋本传抄而来，后又有藏家批校。读不同版本时可先认刊印年代与底本，再核对文章正文。爱日堂本还有黄丕烈等藏家的批注，正好可用来辨认后世的校勘痕迹。",
+      "note": "",
+      "people": [
+        "v341_wang_yucheng"
+      ],
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu"
+      ]
+    },
+    {
+      "id": "v341_obj_tower",
+      "title": "开封祐国寺塔",
+      "subtitle": "开封铁塔　1049年始建的北宋琉璃塔",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "989年完工的是开宝寺木塔\n\n《长编》记开宝寺舍利塔在端拱二年八月完工，造十一层，用来安置从杭州迎取的舍利。编年同时记录田锡对工程耗费的上疏。那座木塔后来毁于火灾，今天能看到的是仁宗朝另建的祐国寺塔。\n\n铁色从哪里来\n\n开封顺河回族区公布的文物介绍记，现存塔始建于1049年，八角十三层，采用仿楼阁式形制，外壁镶褐色琉璃砖，远看色近铁。现存塔的十三层可逐层观察，旧塔的十一层则见于《长编》记载。\n\n照片里的塔属于哪一年\n\n照片拍于2010年，塔身位于画面右侧。可从塔檐重复的层次和外壁色泽辨认现存琉璃塔。前景的殿宇和植被属于现场景观，这张照片呈现的是现存塔的环境。",
+      "note": "开封铁塔现状。Gary Todd 摄，2010年，CC0 1.0。照片已缩小尺寸。",
+      "people": [
+        "s_taizong",
+        "s_renzong"
+      ],
+      "sources": [
+        "v341_long30",
+        "v339_song5",
+        "v341_pagoda",
+        "v341_pagoda_ph",
+        "v341_cc0"
+      ],
+      "image": "heritage_song_kaifeng_iron_pagoda"
     }
   ],
   "sequence": [
@@ -305313,7 +306857,14 @@
       "title": "赵普：开国谋臣与中央权力的形成",
       "dek": "参与开国谋划与中央制度整合，数度入相；其功业与权力经营需要一并考察。",
       "sources": [
-        "v43s_ss256"
+        "v43s_ss256",
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
       ],
       "sections": [
         {
@@ -305361,6 +306912,33 @@
           ],
           "events": [
             "v43s_yongxi"
+          ]
+        },
+        {
+          "id": "s_zhaopu_v341_extension",
+          "title": "端拱并相之后的举荐与西北安排",
+          "text": "赵普与吕蒙正在988年并相。赵普建议将夏州旧地交李继捧以牵制李继迁，宋使李继捧改名赵保忠再镇定难军。翌年他又荐代州张齐贤回朝，《长编》编在张齐贤任命之后并注明约在五月。前后奏议是赵普影响人事的材料，受任者后续施政需分别读。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "v341_zhang_qixian",
+            "v341_li_jipeng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_prime_ministers",
+            "v341_bao_return",
+            "v341_zhang_return"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265"
           ]
         }
       ]
@@ -511825,7 +513403,12 @@
         "v338_song257",
         "v337_long20",
         "v338_long21",
-        "v338_long23"
+        "v338_long23",
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v339_song5",
+        "v341_liao12"
       ],
       "sections": [
         {
@@ -511944,6 +513527,27 @@
             "v338_long21",
             "v338_long23"
           ]
+        },
+        {
+          "id": "v338_li_jilong_v341_extension",
+          "title": "唐河两战的军功与月序",
+          "text": "988年定州军出战，一说捷功来自郭守文，《长编》按李继隆和袁继忠列传取其议战细节。次年威虏军缺粮，李继隆护送粮车，尹继伦在唐河、徐河间夹击。编年及宋纪系七月，李继隆本传则书冬。要辨两役，先看护粮任务与前次主动出战的区别。",
+          "kind": "史实与解读",
+          "people": [
+            "s_liao_yeluxiuge",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_tang_988",
+            "v341_tang_989"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song257",
+            "v339_song5",
+            "v341_liao12"
+          ]
         }
       ]
     },
@@ -511955,7 +513559,10 @@
         "v339_song485",
         "v339_long25",
         "v338_long23",
-        "v339_song5"
+        "v339_song5",
+        "v341_long29",
+        "v341_liao12",
+        "v340_liao11"
       ],
       "sections": [
         {
@@ -512075,6 +513682,28 @@
             "v339_long25",
             "v338_long23",
             "v339_song5"
+          ]
+        },
+        {
+          "id": "v339_li_jiqian_v341_extension",
+          "title": "同族归镇和义成公主的两条记事",
+          "text": "988年宋令李继捧受名赵保忠、复镇夏州，又给李继迁银州刺史。李继迁亦向辽朝来贡，989年求通好一度未获允，后来再遣使。《辽史》统和四年岁末与七年三月两次载封义成公主下嫁。授官和封嫁可以通过朝廷记录查到，实际控制和仪式日期还需另证。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong",
+            "s_liao_shengzong",
+            "v341_li_jipeng"
+          ],
+          "events": [
+            "v341_bao_return",
+            "v341_ji_rank",
+            "v341_ji_marriage"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11"
           ]
         }
       ]
@@ -512357,7 +513986,8 @@
         "v337_liao83",
         "v339_song258",
         "v340_song260",
-        "v340_song272"
+        "v340_song272",
+        "v341_long28"
       ],
       "sections": [
         {
@@ -512494,6 +514124,25 @@
             "v339_song258",
             "v340_song260",
             "v340_song272"
+          ]
+        },
+        {
+          "id": "v340_tian_zhongjin_v341_extension",
+          "title": "接受御授阵图之后",
+          "text": "雍熙北伐失利后，潘美、田重进和崔翰入朝，987年太宗以自制阵图讲授进退。田重进本传同年另记领彰信军节度；阵图所列规程是朝廷军令的一种，读前线驻防仍要结合将领所领部伍和各地城防。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_formation",
+            "v341_walls"
+          ],
+          "sources": [
+            "v341_long28",
+            "v339_song5",
+            "v340_song260"
           ]
         }
       ]
@@ -512786,6 +514435,597 @@
             "v337_liao83",
             "v339_song258",
             "v340_song260"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v341_lu_mengzheng",
+      "title": "吕蒙正：从升州通判到三入相位",
+      "dek": "太平兴国二年进士第一，端拱元年与赵普并相，后历仕太宗、真宗两朝。",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v341_long28"
+      ],
+      "sections": [
+        {
+          "id": "v341_lu_mengzheng_section_1",
+          "title": "登第后先去升州",
+          "text": "吕蒙正字圣功，先祖、父亲都做过官，少年曾与母亲离开父家，家用困窘。太平兴国二年举进士第一，先任将作监丞、通判升州。通判并非在京等候晋升的虚职，他离京获准就民事不便遣人驰奏。这段官历提示登第与首次外放的实际手续。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_prime_ministers"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v341_lu_mengzheng_section_2",
+          "title": "从史馆进到议政处",
+          "text": "代还时适逢宋攻太原，太宗召见，授著作郎、直史馆，随后任知制诰、翰林学士和参知政事。列传记录皇帝鼓励在位臣工说出未允之处，吕蒙正在朝也会坚持异议。从写诏、修史到参与大政，几次进用可以依职名辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_prime_ministers",
+            "v338_xiazhou"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v341_lu_mengzheng_section_3",
+          "title": "为什么和赵普一起拜相",
+          "text": "988年籍田改元后，赵普与吕蒙正同获相任。赵普是开国旧臣，吕蒙正入仕时间较短，《长编》将并任解释为太宗希望以旧臣的资望为后来者表率。李昉同日任右仆射，其中有加秩也有离开相位，职位名单应和前后任官一起核对。太宗当时还特嘱吕蒙正不必一味顺从，赏罚要谨慎，用人勿凭爱憎。此话由编年保存，具体任免需要再与后来的政事逐项印证。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_zhaopu",
+            "v338_li_fang"
+          ],
+          "events": [
+            "v341_jiti",
+            "v341_prime_ministers"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v341_lu_mengzheng_section_4",
+          "title": "为儿子辞去较高的起家官",
+          "text": "吕蒙正不愿长子一入仕就授水部员外郎，请按自己登第初任时的官职安排。《长编》引神道碑，记从简改授将作监丞；编年概称六品京官，宋代传记系统的《宋史》写九品。姓名与职名比品阶异文更明确，读者可以据两种记载继续查。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v341_prime_ministers"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v341_lu_mengzheng_section_5",
+          "title": "灯下见繁盛，城外仍有冻馁",
+          "text": "本传记太宗在灯夕谈京城久安，吕蒙正提醒他车驾附近商民辐辏，出城不远仍有饥寒者。又有请使朔方、力荐一人的记载。两事都用来说明他如何当面与太宗相持；列传只将对答放在一次灯夕设宴时，具体是哪一年仍待考。蔡州知州张绅被贬和复职的记述也涉及同样的分辨：起初有人以私怨解释处分，后由考课院取得受赃案实，朝廷才再予贬黜。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_relief_again",
+            "v341_judges"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v341_lu_mengzheng_section_6",
+          "title": "三次为相如何跨越两朝",
+          "text": "吕蒙正在淳化时因姻亲宋沆忤旨而罢相，后短期再入相。真宗咸平四年第三次拜相，景德年间辞归洛阳时称与远方休兵可以节财，愿朝廷留意百姓。他的三次入相跨越两朝，辞归进言时宋辽已议和。列传还记他荐侄吕夷简、资助富弼少年随诸子受学。荐举某人可与其后获官对查，少年受学和后来的入相任命则相隔了很长时间。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_lu_mengzheng",
+            "s_zhenzong",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_prime_ministers",
+            "v43s_chanyuan"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v341_zhang_qixian",
+      "title": "张齐贤：从江南理财到代州、枢府",
+      "dek": "曾整顿江南财用、守代州，端拱二年由边州回朝任枢密副使。",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v341_long28",
+        "v339_long24",
+        "v339_long27"
+      ],
+      "sections": [
+        {
+          "id": "v341_zhang_qixian_section_1",
+          "title": "画地陈策后来怎样写进列传",
+          "text": "张齐贤字师亮，生于曹州冤句，后迁洛阳。本传记他在太祖幸西都时以布衣进言，陈并、汾、富民、太学等十事；又说太祖因此嘱后来君主用他。这一段一方面解释列传重视他的早年献策，另一方面得与官历核对：太原平后先知忻州，又历江南转运和代州，入枢并非由一次面陈直接促成。《长编》读到赵普实际荐举的奏稿后，对从旧闻直接推出太祖早定其相位有所保留。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "s_zhaopu",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_zhang_return"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        },
+        {
+          "id": "v341_zhang_qixian_section_2",
+          "title": "江南官买和一条容易忽略的水场钱",
+          "text": "张齐贤任江南转运使，调查冶料和饶州永平监旧铸法，议调整铅锡、木炭官买价。本传又载他请除沿江淹没地仍征的地钱，也论免靠编木浮居者的水场钱。上计统计铸额，州县还要辨哪些旧课落在已经没入水中的地上。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "s_taizong"
+          ],
+          "events": [
+            "v339_metal_prices",
+            "v339_salt_dual"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        },
+        {
+          "id": "v341_zhang_qixian_section_3",
+          "title": "知代州为什么要合读两份官历",
+          "text": "986年杨业遇害前后，张齐贤出任代州，与并州都部署潘美同领沿边兵马。后知潘美奉命折返，按本传叙述，张齐贤夜间设旗举火，使对方疑并州援军赶到，另在土磴寨伏兵。这次作战见于君子馆败后。《宋史》本纪把捷报写给卢汉赟，《长编》与张齐贤传另把前后动作分配到不同将吏名下。军报先归功副部署卢汉赟，后来朝廷又复核实际指挥者。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "v335_pan_mei",
+            "s_taizong"
+          ],
+          "events": [
+            "v340_junziguan",
+            "v340_chen_battle"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        },
+        {
+          "id": "v341_zhang_qixian_section_4",
+          "title": "州县怎样互相接应",
+          "text": "端拱元年，张齐贤选厢兵分在繁畤、崞县，令受攻的一侧有人应战，等州兵集合。本传叙后续战斗时将两地与代州整体防御相连。端拱二年又任河东制置方田都部署，方田在此处是用于制约骑兵的边防营置，和厢兵分驻共同构成代州一带的防御。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "v338_li_jilong"
+          ],
+          "events": [
+            "v341_tang_988",
+            "v341_zhang_return"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        },
+        {
+          "id": "v341_zhang_qixian_section_5",
+          "title": "奏荐与枢密副使任命",
+          "text": "赵普荐张齐贤，称他在外任时的差遣未尽其材，希望重新用到机务上。《长编》估计奏札在989年五月，编在七月任命下。张齐贤回枢府以后与张宏共同抄录应入时政记的事，留下他由边州到中央的另一条实际工作线索。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "s_zhaopu",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_zhang_return",
+            "v341_record"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        },
+        {
+          "id": "v341_zhang_qixian_section_6",
+          "title": "真宗朝还有西北问题",
+          "text": "真宗朝张齐贤又拜相，西北清远军失守后任泾、原等地经略，曾陈招集与李继迁有隙的部族、接应灵州军民。朝廷并未采用所有设想。可以顺着他留下的奏议，读援军线路、地方人户和主将任命怎样共同影响了灵州问题。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_zhang_qixian",
+            "s_zhenzong",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v341_bao_return",
+            "v341_ji_marriage"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long28",
+            "v339_long24",
+            "v339_long27"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v341_wang_yucheng",
+      "title": "王禹偁：从长洲县官到黄州编集",
+      "dek": "由县官入史馆与谏职，议边防、省费和灾年民力，晚年自编《小畜集》。",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu",
+        "v339_long24"
+      ],
+      "sections": [
+        {
+          "id": "v341_wang_yucheng_section_1",
+          "title": "在县里就看见了役使",
+          "text": "王禹偁字元之，济州钜野人，983年中进士，先任成武主簿，后知长洲。罗处约同时任吴县县令，两人往来赋诗。日后讨论裁并冗员，他会举出自己在长洲时主簿兼县尉的例子，把关于省官的议论落到一县的差遣上。举例时他区分七年里未设县尉和添设后的三年，由主簿兼领的处理办法是他认为可以节用的具体经验，其他州县是否相同需另证。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_wang_enter",
+            "v339_yulan_daily"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        },
+        {
+          "id": "v341_wang_yucheng_section_2",
+          "title": "召试后和罗处约一同入馆",
+          "text": "太宗得知两位县官的文名，召赴中书试文，端拱元年俱直史馆。《宋史》说王禹偁即日献《端拱箴》，以箴体寄规劝。他可以兼写诗作和在职文字，宫廷召试时受赏与后来批评政策，分别出现在不同记录里。王禹偁又与夏侯嘉正、罗处约、杜镐等同校《三史书》，校读以辨正旧文为务，与在谏职上递送御边、旱灾奏议是不同工作。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_wang_enter",
+            "v341_private_library"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        },
+        {
+          "id": "v341_wang_yucheng_section_3",
+          "title": "御戎十策怎样分内外",
+          "text": "989年群臣被询备边，他提出外部合兵、重将权，改善边情上报，内部省官费、信用大臣与休养民力。所用汉代君臣与边事是奏议中的比照，旨在说明敌强敌弱也与时势有关；实际有哪些措施施行，还要回看随后诏令。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_taizong",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v341_policy",
+            "v341_tang_989"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        },
+        {
+          "id": "v341_wang_yucheng_section_4",
+          "title": "为什么说应旱先减自己的俸",
+          "text": "端拱二年冬旱，王禹偁借《墨子》的灾年减禄讨论宫廷和百官开支，提出自己愿意先减俸，还谈到近城掘土侵墓等问题。《长编》同时记田锡等上疏，灾年求言让军政开支、劳作和百姓口粮成为朝臣可以奏报的事。用灾异话语请求省费是当时奏疏的写法，其中仍保留了冬麦未茁、储粮不足这些可以与其他地方记录互相参照的观察。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_drought_counsel",
+            "v341_judges"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        },
+        {
+          "id": "v341_wang_yucheng_section_5",
+          "title": "从拟诏到给官员辨狱",
+          "text": "他后来任知制诰，遇徐铉遭诬告时上疏，因争论如何反坐告者而贬商州。真宗即位后参与修《太祖实录》，复出知黄州。公文、史书和私人文集所保留的看法不同，同一个人的遭遇可以从列传、奏疏和自己写的文章分头核对。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_zhenzong",
+            "v336_xu_xuan"
+          ],
+          "events": [
+            "v341_record",
+            "v341_private_library"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        },
+        {
+          "id": "v341_wang_yucheng_section_6",
+          "title": "在黄州决定怎样留下作品",
+          "text": "1000年王禹偁把多年来的诗文整理成《小畜集》三十卷，自序追述编书时的疾病和散失。今天国图藏南宋黄州刻递修本仍有缺卷缺叶配抄，也另藏清刻本。作品写成、作者自编、家藏旧本传下和后世重刻，各有不同时间与依据。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v341_wang_enter",
+            "v341_drought_counsel"
+          ],
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v339_long24"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v341_li_jipeng",
+      "title": "李继捧：献土以后又回到银夏",
+      "dek": "曾以定难军旧族身份入朝，端拱元年赐名赵保忠后归镇，后被宋收回。",
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11",
+        "v341_long30",
+        "v339_song5"
+      ],
+      "sections": [
+        {
+          "id": "v341_li_jipeng_section_1",
+          "title": "先认出李继捧与赵保忠",
+          "text": "李继捧出自以夏州为中心的定难军李氏。兄长李继筠死后承其位，《宋史·夏国传》记亲族间与他有争执。定难军兼领数州的格局来自唐末五代，不同支系都有人任过留后、节度使和州刺史。家族成员受的官职由哪一方授予，也影响到他们日常能指挥多少军民。他在宋朝获赐赵姓和保忠名后，两种姓名会出现在同一人前后记录里；李继迁后来受赐赵保吉，则是另外一人。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "s_taizong",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v338_xiazhou",
+            "v341_bao_return"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_section_2",
+          "title": "从归朝文书看到旧镇",
+          "text": "982年李继捧赴开封，宋赐帛钱，并遣使接送其一定范围内的亲族。银夏各州亦有留守人马，李继迁留在银州，后奔地斤泽、重集部落。把继捧入朝与西北的变化一并阅读，能解释宋廷为何再起用旧族。李继捧曾称各部分据，旧镇只能结纳其首领；他在开封向太宗陈述这一办法，可以与其后部族各自结盟的记载合读。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "s_taizong",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v338_xiazhou",
+            "v339_chize"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_section_3",
+          "title": "六年后以旧地为筹码",
+          "text": "988年赵普建议将夏州旧地重新委托李继捧，使他对付李继迁。太宗先赐姓改名，次日给定难军节度使等官，五州的钱帛、刍粟与田园也在诏内。又派王杲率兵护送。官职、资源、人马和回程四项，可以分别核对。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "s_taizong",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v341_bao_return"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_section_4",
+          "title": "李继迁受了官，争地仍在延续",
+          "text": "赵保忠归镇后上报李继迁愿归款，宋给李继迁银州刺史。《宋史》称李继迁仍未真降。辽朝同时记他遣使并多次见其与义成公主婚事，银州、夏州的实际驻守者还可沿后来交兵和接管的记录追查。《辽史》称两人兄弟，《宋史·夏国传》称李继迁是李继捧族弟，叙述用“同族”，与《宋史·夏国传》所记族属相合。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "v339_li_jiqian",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v341_ji_rank",
+            "v341_ji_marriage"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_section_5",
+          "title": "史书怎样写两人再次交兵",
+          "text": "淳化年间赵保忠与李继迁争斗，夏州一度请宋援。此后李继隆经略银夏，赵保忠被送回开封。太宗释罪授武职，封宥罪侯。从988年奉诏重返夏州，到淳化年间请援和被送回京，赵保忠的军政权力先恢复，随后又被宋朝收回。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "s_taizong",
+            "v339_li_jiqian",
+            "v338_li_jilong"
+          ],
+          "events": [
+            "v341_bao_return",
+            "v341_ji_rank"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_section_6",
+          "title": "旧族官历与后来建国隔着几代",
+          "text": "李继捧在后来的传记里与李继迁及后代同见于《夏国传》，这是史书把银夏旧族和后来西夏关联起来的编法。两人于端拱年间参与的是定难军州县与各方结盟，李元昊称帝尚在数十年后。读家族史可沿职名和实际驻屯逐项对照。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_li_jipeng",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v341_bao_return",
+            "v341_ji_marriage"
+          ],
+          "sources": [
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11",
+            "v341_long30",
+            "v339_song5"
           ]
         }
       ]
@@ -557117,6 +559357,175 @@
         "v337_liao83",
         "v340_song272"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v341_lu_mengzheng",
+      "role": "端拱元年新任宰相",
+      "inverse": "任命吕蒙正、使其与赵普同列的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "端拱元年新任宰相",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v341_zhang_qixian",
+      "role": "曾守代州、989年返朝任枢密副使",
+      "inverse": "任张齐贤掌代州和枢府职务的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "曾守代州、989年返朝任枢密副使",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v341_wang_yucheng",
+      "role": "由长洲知县召入史馆的谏官",
+      "inverse": "召试并任用王禹偁的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "由长洲知县召入史馆的谏官",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v341_li_jipeng",
+      "role": "获赐赵姓再领定难军的地方旧帅",
+      "inverse": "赐名赵保忠并送其归夏州的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "获赐赵姓再领定难军的地方旧帅",
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ]
+    },
+    {
+      "from": "s_zhaopu",
+      "to": "v341_lu_mengzheng",
+      "role": "端拱元年与赵普并相的同僚",
+      "inverse": "同日入相的开国旧臣",
+      "period": "北宋太宗朝前后",
+      "note": "端拱元年与赵普并相的同僚",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "from": "s_zhaopu",
+      "to": "v341_zhang_qixian",
+      "role": "赵普举荐重返枢府的代州知州",
+      "inverse": "曾奏荐张齐贤重掌机务的宰相",
+      "period": "北宋太宗朝前后",
+      "note": "赵普举荐重返枢府的代州知州",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "from": "s_zhaopu",
+      "to": "v341_li_jipeng",
+      "role": "依其奏议归镇定难军的李氏旧帅",
+      "inverse": "建议由李继捧治理旧地的宋相",
+      "period": "北宋太宗朝前后",
+      "note": "依其奏议归镇定难军的李氏旧帅",
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ]
+    },
+    {
+      "from": "v341_li_jipeng",
+      "to": "v339_li_jiqian",
+      "role": "同出定难军李氏、继续争夺银夏的族人",
+      "inverse": "入宋受名赵保忠、后复镇夏州的同族",
+      "period": "北宋太宗朝前后",
+      "note": "同出定难军李氏、继续争夺银夏的族人",
+      "sources": [
+        "v341_long29",
+        "v339_song485",
+        "v341_liao12",
+        "v340_liao11"
+      ]
+    },
+    {
+      "from": "v335_pan_mei",
+      "to": "v341_zhang_qixian",
+      "role": "在代州与潘美同领沿边军事",
+      "inverse": "在雍熙末与张齐贤协防代州的都部署",
+      "period": "北宋太宗朝前后",
+      "note": "在代州与潘美同领沿边军事",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265",
+        "v339_long27"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v341_wang_yucheng",
+      "role": "参与修《太祖实录》、后出知黄州的史馆官",
+      "inverse": "其咸平年间令王禹偁入史馆修录的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "参与修《太祖实录》、后出知黄州的史馆官",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v341_song293",
+        "v341_xiaochu"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v341_lu_mengzheng",
+      "role": "咸平四年再次受相任的吕蒙正",
+      "inverse": "命吕蒙正第三次为相的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "咸平四年再次受相任的吕蒙正",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v341_zhang_qixian",
+      "role": "即位后召为宰相、后任西线经略的张齐贤",
+      "inverse": "任张齐贤为相并经略西北的皇帝",
+      "period": "北宋太宗朝前后",
+      "note": "即位后召为宰相、后任西线经略的张齐贤",
+      "sources": [
+        "v341_long29",
+        "v341_long30",
+        "v339_song5",
+        "v341_song265"
+      ]
     }
   ],
   "dynasties": [
@@ -560900,6 +563309,71 @@
             "v340_obj_writing",
             "v340_obj_shuowen"
           ]
+        },
+        {
+          "id": "slxj-post-yongxi-frontier-987-989",
+          "title": "北伐之后，从修城到唐河护饷",
+          "text": "君子馆败后，宋在987年抚恤散卒，掩埋暴骸，为河北按遭敌、军队经过等区别减免。深州迁治旧静安军，史书有废复深州与只迁州治两种描述。朝廷同时修河北州军城壕、点集乡兵。李昉和陈王元僖的进言提醒皇帝，南方内地的壮丁此时正在春耕，抽调和训练能否真正用于守城需要核实。\n\n后来定州附近两次交战也应分开。988年十一月袁继忠、李继隆主张主动迎敌，《宋史》本纪却把捷功系于郭守文。989年尹继伦等在唐河、徐河一带战辽，事由威虏军缺粮和李继隆护饷而起；编年系七月，本传另记冬。前一回要查功劳归属，后一回要辨月序。\n\n《辽史》另给南征沿线上城池和民户的去向。989年辽攻易州后，有迁燕京者，也有八百降人奉诏归籍。亲属被分隶各帐的可由官钱赎出相从。三月开奇峰路通易州市，六月许燕乐、密云垦荒免役。这些处置分属不同地方和人群，和宋瀛州给复一样，应按史料明载范围阅读。其次年以前辽廷还一度把降军编为归圣军，和放还部分降人属于不同条目。",
+          "sources": [
+            "v341_long29",
+            "v341_long30",
+            "v341_song257",
+            "v339_song5",
+            "v341_liao12",
+            "v341_long28",
+            "v339_song5"
+          ],
+          "readings": [
+            "v341_obj_dingzhou",
+            "v341_obj_relief"
+          ]
+        },
+        {
+          "id": "slxj-grain-exchange-and-xiazhou-987-989",
+          "title": "一张粮券，怎样从河北走到江淮",
+          "text": "987年广南积盐过多，官府权停部分煮盐以纾劳役。次年西川诸州除去盐禁。河东安邑与解县的官盐产销另属一系，《宋史·食货志》列其所供诸州府；判断盐法时要分生产地、允许运销的地区和给付方式。开封暂并水陆发运司的做法在次年又被撤销，国家组织货运亦在反复调整。\n\n989年宋廷恢复曾停办的边地折中。商人将粮草运到塞下，执券赴开封领钱，或经官文在江淮领茶盐。同年新设京师折中仓，改为到开封纳粟，照制领江淮茶盐，且限制官禄与形势人户加入，后逢旱即停。称呼相同而交粮地点有别，李焘在列出处时也特别说明了两套起止。李觉则从开封谷价、仓粮积压和船夫劳作出发，建议按军人意愿折给钱。\n\n国家安排粮饷时，西北仍有城池和资源的拉锯。988年赵普建议让李继捧复镇夏州，宋赐名赵保忠，拨给五州的财谷田地。同族李继迁则曾受宋授官，又向辽来贡。辽纪两次记义成公主封嫁。授命、来使、占城与结亲分别留下文书，不必从一项称号推出西北已经平定。",
+          "sources": [
+            "v341_long28",
+            "v341_long30",
+            "v341_song181",
+            "v339_song5",
+            "v341_long29",
+            "v339_song485",
+            "v341_liao12",
+            "v340_liao11"
+          ],
+          "readings": [
+            "v341_obj_grain",
+            "v341_obj_xia"
+          ]
+        },
+        {
+          "id": "slxj-duangong-court-library-and-pagoda-988-989",
+          "title": "端拱改元后的相府、秘阁与木塔",
+          "text": "988年正月宋太宗在东郊祭先农、亲耕籍田，回宫才改元端拱。二月赵普与吕蒙正并相。州县官员的任职考绩有印纸记录，任满送中书；到989年枢密官还奉命把先与皇帝议论的内容抄送中书，供时政记使用。田地礼仪、文官考课、馆臣修史各自有相应的程序。\n\n崇文院置秘阁，从三馆挑书万余卷。王禹偁从长洲县入史馆，后应诏议边政，旱年又提出减宫廷用度及官员俸禄。另一边，贡举放榜后有人敲登闻鼓请求别试，朝廷给其中获选者白牒，暂任县职。沿着这些文书，可以看见书生如何来到开封、地方经历怎样进入谏议，而留下的一篇文书如何在《小畜集》里继续流传。\n\n989年开宝寺十一层舍利木塔完工。田锡就开支上疏，《长编》仅存摘要。后来木塔毁去，开封如今立着由仁宗朝始建的祐国寺琉璃塔。将早期工程的史文同现存塔并置，有助分清同一寺院沿革中先后出现的建筑。今日琉璃塔外壁色深而得铁塔之名，十一层与十三层分别来自编年描述和现存建筑。",
+          "sources": [
+            "v341_long28",
+            "v339_song5",
+            "v341_long29",
+            "v341_long30",
+            "v341_song293",
+            "v341_xiaochu",
+            "v341_long29",
+            "v341_long30",
+            "v339_song5",
+            "v341_song265",
+            "v341_long30",
+            "v339_song5",
+            "v341_pagoda",
+            "v341_pagoda_ph",
+            "v341_cc0"
+          ],
+          "readings": [
+            "v341_obj_court",
+            "v341_obj_secret",
+            "v341_obj_collection",
+            "v341_obj_tower"
+          ]
         }
       ],
       "sources": [
@@ -561035,7 +563509,19 @@
         "v340_song260",
         "v340_song272",
         "v340_linzhou",
-        "v340_shuowen"
+        "v340_shuowen",
+        "v341_long29",
+        "v341_long30",
+        "v341_song257",
+        "v341_liao12",
+        "v341_long28",
+        "v341_song181",
+        "v341_song293",
+        "v341_xiaochu",
+        "v341_song265",
+        "v341_pagoda",
+        "v341_pagoda_ph",
+        "v341_cc0"
       ]
     },
     {
@@ -572419,7 +574905,11 @@
         "v339_zhao_yuanzuo",
         "v340_tian_zhongjin",
         "v340_mi_xin",
-        "v340_yang_yanzhao"
+        "v340_yang_yanzhao",
+        "v341_lu_mengzheng",
+        "v341_zhang_qixian",
+        "v341_wang_yucheng",
+        "v341_li_jipeng"
       ],
       "events": [
         "v43s_yongxi",
@@ -572552,7 +575042,41 @@
         "v340_feibai",
         "v340_shuowen_print",
         "v340_wenyuan",
-        "v340_junziguan"
+        "v340_junziguan",
+        "v341_burial",
+        "v341_salt_guang",
+        "v341_shenzhou",
+        "v341_walls",
+        "v341_performance",
+        "v341_transport_merge",
+        "v341_conscription",
+        "v341_prison_summer",
+        "v341_formation",
+        "v341_medicine",
+        "v341_silkworm",
+        "v341_jiti",
+        "v341_wang_enter",
+        "v341_yingzhou",
+        "v341_prime_ministers",
+        "v341_private_library",
+        "v341_bao_return",
+        "v341_retest",
+        "v341_sichuan_salt",
+        "v341_wu_yue_end",
+        "v341_lecture",
+        "v341_tang_988",
+        "v341_ji_rank",
+        "v341_policy",
+        "v341_relief_again",
+        "v341_li_grain",
+        "v341_judges",
+        "v341_zhang_return",
+        "v341_tang_989",
+        "v341_wood_tower",
+        "v341_exchange_border",
+        "v341_exchange_capital",
+        "v341_drought_counsel",
+        "v341_record"
       ],
       "sources": [
         "v43s_ss004",
@@ -572611,7 +575135,19 @@
         "v340_liao11",
         "v340_song260",
         "v340_song272",
-        "v340_shuowen"
+        "v340_shuowen",
+        "v341_long28",
+        "v341_song181",
+        "v341_long29",
+        "v341_long30",
+        "v341_song265",
+        "v341_song293",
+        "v341_xiaochu",
+        "v341_liao12",
+        "v341_song257",
+        "v341_pagoda",
+        "v341_pagoda_ph",
+        "v341_cc0"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -572631,7 +575167,10 @@
         "s_liao_xiaotalin",
         "s_liao_xiaochuo",
         "v339_zhao_yuanzuo",
-        "v340_yang_yanzhao"
+        "v340_yang_yanzhao",
+        "v341_lu_mengzheng",
+        "v341_zhang_qixian",
+        "v341_wang_yucheng"
       ],
       "events": [
         "v43s_chanyuan",
@@ -580799,7 +583338,17 @@
         "v340_liao_patrol",
         "v340_liao_customs",
         "v340_liao_tax",
-        "v340_junziguan"
+        "v340_junziguan",
+        "v341_wen_an",
+        "v341_liao_title",
+        "v341_tribute_change",
+        "v341_gui_sheng",
+        "v341_yizhou",
+        "v341_redemption",
+        "v341_han_chu",
+        "v341_ji_marriage",
+        "v341_yizhou_market",
+        "v341_land"
       ],
       "sources": [
         "v55_liaoshi",
@@ -580814,7 +583363,12 @@
         "v340_liao11",
         "v339_song258",
         "v340_song260",
-        "v340_song272"
+        "v340_song272",
+        "v341_liao12",
+        "v341_long28",
+        "v341_long29",
+        "v341_long30",
+        "v339_song485"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

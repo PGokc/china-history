@@ -10,7 +10,10 @@ with tempfile.TemporaryDirectory(prefix="shiji-reader-tests-") as temporary:
     # FileProvider can change timestamps during compilation. Compile a byte
     # snapshot of the actual sources in the temporary directory instead.
     inputs = []
-    for relative in ["App/EventChronology.swift", "App/ReadingProgress.swift", "scripts/tests/ReaderLogicTests.swift"]:
+    for relative in (
+        "App/HistoryEvent.swift", "App/EventChronology.swift", "App/ReadingProgress.swift",
+        "scripts/tests/ReaderLogicTests.swift",
+    ):
         source = root / relative
         snapshot = directory / source.name
         snapshot.write_bytes(source.read_bytes())
