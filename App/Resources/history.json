@@ -1,5 +1,5 @@
 {
-  "version": 290,
+  "version": 291,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12244,7 +12244,12 @@
       "parent": "fd_zhuwen",
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12261,7 +12266,13 @@
       "parent": "fd_zhuwen",
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v317_youqian"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12526,7 +12537,10 @@
         "v54_zztj",
         "v315_chron07",
         "v316_chron09",
-        "v308_wu"
+        "v308_wu",
+        "v316_chron11",
+        "v309_wuyue",
+        "v316_chu"
       ],
       "dynasty": "five_dynasties"
     },
@@ -35573,7 +35587,11 @@
         "v315_jin",
         "v315_ding",
         "v315_luo",
-        "v315_liang"
+        "v315_liang",
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez"
       ]
     },
     {
@@ -35651,6 +35669,112 @@
         "v316_chron11",
         "v316_liu",
         "v315_han"
+      ]
+    },
+    {
+      "id": "fd_zhuyouwen",
+      "name": "朱友文",
+      "call": "任东京留守、汇领梁初四镇财赋的博王",
+      "summary": "本名康勤，朱温养子。掌建昌宫、留守大梁，912年宫变后被杀，朱友贞即位后恢复其官爵。",
+      "dynasty": "five_dynasties",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "id": "fd_zhuyouqian",
+      "name": "朱友谦",
+      "call": "在梁晋间维持河中军府的冀王",
+      "summary": "初名朱简，曾镇陕州，受朱温录为子。朱友珪即位后求晋救河中，朱友贞即位又奉梁年号。",
+      "dynasty": "five_dynasties",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "id": "fd_licunshen",
+      "name": "李存审",
+      "call": "守赵州、援河中的晋军将领",
+      "summary": "本姓符，入河东军后改姓李。入李克用义儿军，912年牵制梁军攻蓨县，又奉李存勖命救河中。",
+      "dynasty": "five_dynasties",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez"
+      ]
+    },
+    {
+      "id": "fd_wangyuanying",
+      "name": "王元膺",
+      "call": "从遂王到统六军、死于成都内争的前蜀太子",
+      "summary": "王建次子，初名王宗懿。908年立为太子，后来判六军、开永和府，913年在成都宫城冲突后被杀。",
+      "dynasty": "five_dynasties",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": "fd_fs_wangjian",
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v316_chron11",
+        "v315_shu"
+      ]
+    },
+    {
+      "id": "fd_duguangting",
+      "name": "杜光庭",
+      "call": "前蜀的道士、东宫师与科仪文作者",
+      "summary": "唐末入蜀，受王建礼遇，曾为太子选择师友。传世十七卷《广成集》收有大批斋醮文。",
+      "dynasty": "five_dynasties",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_collection",
+        "v317_song",
+        "v317_du_bio"
       ]
     }
   ],
@@ -52178,6 +52302,66 @@
       "title": "国务院公报·第一批全国重点文物保护单位名单",
       "url": "https://www.gov.cn/gongbao/shuju/1961/gwyb196104.pdf#page=15",
       "note": "古墓葬类第十四项为王建墓。"
+    },
+    {
+      "id": "v317_liang",
+      "title": "《新五代史》卷二至三·梁太祖、末帝本纪",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷03",
+      "note": "末帝本纪可核大梁即位、复称乾化及河中后来往。太祖之死另见前卷。"
+    },
+    {
+      "id": "v317_liang2",
+      "title": "《新五代史》卷二·梁太祖本纪",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷02",
+      "note": "载末次北征、乾化二年六月戊寅遇害，注文记宣陵所在。"
+    },
+    {
+      "id": "v317_family",
+      "title": "《新五代史》卷十三·梁家人传",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷13",
+      "note": "载养子友文、亲子友珪与友贞在梁廷的身份，记禁军政变和欧阳修的编次。"
+    },
+    {
+      "id": "v317_oldfam",
+      "title": "《旧五代史》卷十二·梁宗室",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷12",
+      "note": "记朱友文与朱友珪，辑注所引《五代会要》与编年日次有异。"
+    },
+    {
+      "id": "v317_youqian",
+      "title": "《新五代史》卷四十五·朱友谦传",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷45#朱友謙",
+      "note": "载朱友谦初名简，依梁、守河中、往来晋与梁并获赐名李继麟。"
+    },
+    {
+      "id": "v317_du_bio",
+      "title": "《十国春秋》卷四十七·杜光庭传",
+      "url": "https://zh.wikisource.org/wiki/十國春秋/卷047",
+      "note": "后出汇传，可核杜光庭学道、入蜀、受前蜀礼遇以及部分著作。"
+    },
+    {
+      "id": "v317_catalog",
+      "title": "日本国立信息学研究所 CiNii Books·《广成集》",
+      "url": "https://ci.nii.ac.jp/ncid/BA89395795",
+      "note": "编号 BA89395795，载涵芬楼本三册十七卷及封面里题记，列数所大学馆藏。"
+    },
+    {
+      "id": "v317_collection",
+      "title": "《广成集》卷一·四部丛刊本",
+      "url": "https://zh.wikisource.org/wiki/廣成集/卷一",
+      "note": "可据篇题与正文核斋醮文书所记施主、道场和礼仪。"
+    },
+    {
+      "id": "v317_song",
+      "title": "《宋史》卷二〇八·艺文志",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷208",
+      "note": "著录杜光庭《广成集》一百卷、《壶中集》三卷。"
+    },
+    {
+      "id": "v317_chron14",
+      "title": "《资治通鉴》卷二六九·后梁纪四",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷269",
+      "note": "补载俘刘守光、周德威任卢龙节度使及913年腊月跨入914年的若干事件。"
     }
   ],
   "relations": [
@@ -74981,9 +75165,9 @@
       "id": "v54_reign_fd_zhuwen_b",
       "year": "912",
       "sortYear": 912,
-      "title": "朱温统治终结",
-      "body": "朱温在912年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "朱温病重与后梁的继承",
+      "body": "北征退回洛阳后，朱温病加重，遣人往大梁召博王朱友文。朱友珪与禁军将领合谋，六月宫闱政变后朱温遇害。",
+      "impact": "军府任命、宫变日次和新君即位可由相关专题分别查读。",
       "people": [
         "fd_zhuwen"
       ],
@@ -74992,18 +75176,26 @@
       },
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v317_obj_palace"
+      ]
     },
     {
       "id": "v54_reign_fd_yougui_a",
       "year": "912",
       "sortYear": 912,
-      "title": "朱友珪进入统治序列",
-      "body": "弑父夺位，次年政变中自杀",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "朱友珪由郢王入主洛阳",
+      "body": "朱温死后，朱友珪先秘丧，并传诏将责任推给博王。朱友文死讯传来后，朱友珪发丧、即位，次年才改凤历。",
+      "impact": "军府任命、宫变日次和新君即位可由相关专题分别查读。",
       "people": [
         "fd_yougui",
         "fd_zhuwen"
@@ -75014,18 +75206,26 @@
       },
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v317_obj_palace"
+      ]
     },
     {
       "id": "v54_reign_fd_yougui_b",
       "year": "913",
       "sortYear": 913,
-      "title": "朱友珪统治终结",
-      "body": "朱友珪在913年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "朱友珪死于洛阳禁军之变",
+      "body": "袁象先等在洛阳发动禁军，朱友珪逃走未成而死。持传国宝奉迎的使者随后去大梁，立朱友贞。",
+      "impact": "军府任命、宫变日次和新君即位可由相关专题分别查读。",
       "people": [
         "fd_yougui",
         "fd_zhuwen"
@@ -75036,18 +75236,26 @@
       },
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v317_obj_palace"
+      ]
     },
     {
       "id": "v54_reign_fd_youzheng_a",
       "year": "913",
       "sortYear": 913,
-      "title": "朱友贞进入统治序列",
-      "body": "与晋长期争夺河北，后梁亡时自尽",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "大梁迎立梁末帝",
+      "body": "朱友贞任东都留守期间和魏州、洛阳将领结盟，朱友珪死后留大梁即位，恢复先帝乾化年号。",
+      "impact": "军府任命、宫变日次和新君即位可由相关专题分别查读。",
       "people": [
         "fd_youzheng",
         "fd_yougui"
@@ -75058,10 +75266,19 @@
       },
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v317_obj_palace",
+        "v317_obj_hezhong"
+      ]
     },
     {
       "id": "v54_reign_fd_youzheng_b",
@@ -207968,11 +208185,13 @@
       "impact": "王宗懿后来改名元膺，此前另一次改名，《资治通鉴》作元坦，《新五代史》作宗坦。与后来的前蜀末帝王衍是兄弟，两人分别封储和袭帝。",
       "people": [
         "fd_fs_wangjian",
-        "fd_fs_wangyan"
+        "fd_fs_wangyan",
+        "fd_wangyuanying"
       ],
       "peopleRoles": {
         "fd_fs_wangjian": "将王宗懿立为皇太子",
-        "fd_fs_wangyan": "王宗懿之弟，后来继位"
+        "fd_fs_wangyan": "王宗懿之弟，后来继位",
+        "fd_wangyuanying": "以遂王名受立为太子"
       },
       "sources": [
         "v315_chron07",
@@ -207982,7 +208201,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v316_obj_ritual"
+        "v316_obj_ritual",
+        "v317_obj_heir"
       ]
     },
     {
@@ -208781,6 +209001,1239 @@
         "v316_obj_col",
         "v316_obj_ritual"
       ]
+    },
+    {
+      "id": "v317_yishui",
+      "kind": "历史事件",
+      "year": "天祐九年正月7日（912）",
+      "sortYear": 912,
+      "title": "晋、赵、定军会易水，攻取祁沟关",
+      "body": "周德威从飞狐出，合王德明所领成德军、程岩所领义武军。三镇兵取燕祁沟关，数日内又围涿州。",
+      "impact": "柏乡之后的三镇合作移向幽燕。攻关、涿州归降和幽州被围分别有时间。",
+      "category": "军事",
+      "people": [
+        "fd_cunxu",
+        "t_zhoudewei",
+        "t_wangrong_chengde",
+        "t_wangchuzhi",
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "命周德威统兵救援易定",
+        "t_zhoudewei": "合三镇军攻关",
+        "t_wangrong_chengde": "遣赵将会师",
+        "t_wangchuzhi": "遣义武将会师",
+        "fd_liushouguang": "祁沟关原属燕"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_yan_levy",
+      "kind": "历史事件",
+      "year": "应天二年正月（912）",
+      "sortYear": 912,
+      "title": "燕征境内丁壮，文面为军，赵凤出奔",
+      "body": "周德威兵至幽州时，编年追记刘守光先征境内丁壮，并文面识为兵，士人亦不免。幽州人赵凤诈作僧人，出奔晋军。",
+      "impact": "征发的起始没有明确日次，编年依赵凤去留追叙。本条系于围城初，保留这种日期精度。",
+      "category": "社会",
+      "people": [
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "fd_liushouguang": "发丁壮并令文面识军"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou",
+        "v317_obj_hebei"
+      ]
+    },
+    {
+      "id": "v317_thorn",
+      "kind": "历史事件",
+      "year": "乾化二年三月7日（912）",
+      "sortYear": 912,
+      "title": "后梁攻克枣强，城中老幼遭杀",
+      "body": "杨师厚攻枣强数日，城坏复修。编年将梁军破城系于丙戌，记军中不分老幼屠杀，《新五代史》也特书屠枣强。",
+      "impact": "正月周德威已围幽州，后梁在河北南部另开战线。枣强居民的遭遇可以独立追查。",
+      "category": "社会",
+      "people": [
+        "fd_zhuwen",
+        "t_yangshihou"
+      ],
+      "peopleRoles": {
+        "fd_zhuwen": "亲自北征，命军急攻",
+        "t_yangshihou": "统梁军围攻枣强"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hebei",
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_tiao",
+      "kind": "历史事件",
+      "year": "天祐九年三月8日（912）",
+      "sortYear": 912,
+      "title": "李存审从赵州牵制梁军围蓨县",
+      "body": "朱温到蓨县西会贺德伦军。李存审驻赵州，命史建瑭、李嗣肱等扰梁营。梁军疑晋大军到，夜烧营而退。",
+      "impact": "枣强已失，蓨县仍守住。编年记梁方声称有五十万兵，不能据此认定实际人数。",
+      "category": "军事",
+      "people": [
+        "fd_licunshen",
+        "fd_zhuwen",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_licunshen": "驻赵州并分兵援蓨县",
+        "fd_zhuwen": "至梁军营地，夜撤",
+        "fd_cunxu": "此际主力在幽燕"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hebei",
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_troops",
+      "kind": "历史事件",
+      "year": "乾化二年三月22日（912）",
+      "sortYear": 912,
+      "title": "张万进权领沧州，梁另设归化军",
+      "body": "张万进杀刘继威，向梁与晋遣使，后梁授他义昌留后。周知裕先与张万进共事，旋投后梁，梁设归化军安置自河朔来军。",
+      "impact": "后来义昌改顺化军。归化是安置来兵的军号，顺化是沧州节镇改名。",
+      "category": "政治",
+      "people": [
+        "fd_liushouguang",
+        "fd_zhuwen",
+        "t_zhoudewei"
+      ],
+      "peopleRoles": {
+        "fd_liushouguang": "沧州原由其子刘继威掌镇",
+        "fd_zhuwen": "接纳来将并设置军籍",
+        "t_zhoudewei": "奉晋命安抚当地"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hebei"
+      ]
+    },
+    {
+      "id": "v317_wakou",
+      "kind": "历史事件",
+      "year": "天祐九年三月29日（912）",
+      "sortYear": 912,
+      "title": "晋军取瓦桥关，莫州刺史李严来降",
+      "body": "周德威遣别将李存晖攻瓦桥关，关内将吏与燕的莫州刺史李严降。李严入晋后曾因辞去教导王子的任命而受责。",
+      "impact": "瓦桥关和莫州的易手早于幽州破城一年多。此处留下了改换所属后文士如何被任用的个案。",
+      "category": "军事",
+      "people": [
+        "t_zhoudewei",
+        "fd_cunxu",
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "t_zhoudewei": "遣将取瓦桥关",
+        "fd_cunxu": "受降并议李严任职",
+        "fd_liushouguang": "瓦桥关原属燕"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_xuan",
+      "kind": "历史事件",
+      "year": "天祐九年五月（912）",
+      "sortYear": 912,
+      "title": "宣州李遇开城后遇害，徐温移易旧将",
+      "body": "李遇拒绝广陵派王檀接替，徐温遣柴再用等围宣州，又押李遇少子到城下。李遇开门请降，柴再用奉命杀李遇，并株连其族。",
+      "impact": "杨行密旧将此后愈忌惮徐温。军府的接任命令能否落实，也取决于城内旧将与在军中的家属。",
+      "category": "社会",
+      "people": [
+        "fd_xuwen",
+        "fd_wu_longyan",
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "fd_xuwen": "派新任并发兵宣州",
+        "fd_wu_longyan": "劝降使以吴王名命李遇纳款",
+        "fd_nt_bian": "以徐知诰名参与宣州用兵"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_sheng",
+      "kind": "历史事件",
+      "year": "天祐九年五月（912）",
+      "sortYear": 912,
+      "title": "徐知诰任升州刺史，招士入幕",
+      "body": "徐知诰参与宣州接任行动后升任升州刺史。编年特记他访求廉吏和文士，洪州进士宋齐丘入幕为推官。",
+      "impact": "徐知诰后来改名李昪。升州任职可用来追溯南唐建国前的人事与地方治理。",
+      "category": "文化",
+      "people": [
+        "fd_nt_bian",
+        "fd_xuwen",
+        "fd_wu_longyan"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "知升州事务、选吏与用士",
+        "fd_xuwen": "提拔养子徐知诰",
+        "fd_wu_longyan": "在吴居首时的州官人事"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_canals",
+      "kind": "历史事件",
+      "year": "乾化二年闰五月（912）",
+      "sortYear": 912,
+      "title": "高季昌奏增江陵外郭",
+      "body": "编年闰五月条记荆南高季昌请求筑江陵外郭，扩大外围城防。江陵位于长江水陆转接地带，次年见更多舟舰、修治记载。",
+      "impact": "奏请所涉工役、材料和经费未见详单。城垣建设可以同岳州、荆南战事的水路经过一起读。",
+      "category": "经济",
+      "people": [
+        "fd_zhuwen"
+      ],
+      "peopleRoles": {
+        "fd_zhuwen": "在位时收江陵筑城奏报"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_death",
+      "kind": "历史事件",
+      "year": "乾化二年六月2日（912）",
+      "sortYear": 912,
+      "title": "朱温在洛阳遇害",
+      "body": "朱友珪得知将要外任莱州，与韩勍联兵入宫。冯廷谔杀朱温。《资治通鉴》和《新五代史》梁太祖纪都在戊寅记其死。",
+      "impact": "朱温病中曾遣人去大梁召朱友文，友文未奉正式立储册命。先秘不发丧，随后有假诏和新帝登位。",
+      "category": "政治",
+      "people": [
+        "fd_zhuwen",
+        "fd_yougui",
+        "fd_zhuyouwen",
+        "fd_jingxiang"
+      ],
+      "peopleRoles": {
+        "fd_zhuwen": "在洛阳寝殿遇害",
+        "fd_yougui": "与韩勍谋入宫",
+        "fd_zhuyouwen": "此前受召回洛阳的养子",
+        "fd_jingxiang": "曾奉命安排郢王外任"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_edict",
+      "kind": "历史事件",
+      "year": "乾化二年六月3日（912）",
+      "sortYear": 912,
+      "title": "洛阳假诏归罪于博王朱友文",
+      "body": "朱友珪使人驰东都大梁，令均王朱友贞杀友文。《资治通鉴》次日载假诏，称友文遣兵犯宫、郢王救驾，令郢王权主军国。",
+      "impact": "假诏是当时争位的一环，有别于史书对行动参与者的叙述。朱友文死讯传回之后才公开发丧。",
+      "category": "政治",
+      "people": [
+        "fd_yougui",
+        "fd_zhuyouwen",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "发布权主军国的假诏",
+        "fd_zhuyouwen": "被诏归罪并遇害",
+        "fd_youzheng": "在东都奉命处置博王"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_gui_reign",
+      "kind": "历史事件",
+      "year": "乾化二年六月5日（912）",
+      "sortYear": 912,
+      "title": "朱友珪发丧，在洛阳即位",
+      "body": "编年以六月辛巳记朱友珪听闻友文已死，公开发丧、宣遗制并即位。韩勍此前建议开启府库，给百官诸军赏赐。",
+      "impact": "《新五代史》家人传写六月既望；《旧五代史》辑注引《五代会要》以六月三日书篡位。此处明确采用编年的即位日。",
+      "category": "政治",
+      "people": [
+        "fd_yougui",
+        "fd_zhuwen",
+        "fd_zhuyouwen"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "发丧并称帝",
+        "fd_zhuwen": "发丧所指的先帝",
+        "fd_zhuyouwen": "此前遇害的博王"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_xuzhou_han",
+      "kind": "历史事件",
+      "year": "乾化二年六月20日（912）",
+      "sortYear": 912,
+      "title": "许州军乱，韩建在本镇遭杀",
+      "body": "梁廷更换皇帝后，许州军中相互告发。马步都指挥使张厚作乱，杀节度使韩建。朱友珪稍后任张厚为陈州刺史。",
+      "impact": "韩建从唐末华州、京兆到后梁许州任地方军镇长官。许州倒戈延续了换朝时地方军帅需面对的部伍压力。",
+      "category": "社会",
+      "people": [
+        "fd_yougui",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "在朝中处置张厚而未问罪",
+        "t_hanjian_huazhou": "在许州任节帅时遇害"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v315_han",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace",
+        "v315_obj_urban"
+      ]
+    },
+    {
+      "id": "v317_weibo",
+      "kind": "历史事件",
+      "year": "乾化二年七月7日（912）",
+      "sortYear": 912,
+      "title": "杨师厚取代罗周翰，任天雄节度使",
+      "body": "杨师厚先杀魏博牙内都指挥使潘晏，占牙城。朱友珪颁任命，以杨师厚领天雄，迁罗周翰为宣义节度使。",
+      "impact": "魏州由罗氏继任转入杨师厚手中，军府与梁廷文书前后相接。次年大梁争位须与魏州协调。",
+      "category": "政治",
+      "people": [
+        "t_yangshihou",
+        "fd_yougui"
+      ],
+      "peopleRoles": {
+        "t_yangshihou": "夺魏州军府并受命任节度",
+        "fd_yougui": "诏授天雄节度"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace",
+        "v315_obj_wei_army"
+      ]
+    },
+    {
+      "id": "v317_guoji",
+      "kind": "历史事件",
+      "year": "乾化二年七月21日（912）",
+      "sortYear": 912,
+      "title": "废建昌宫使，张宗奭接管金谷",
+      "body": "朱友文死后，后梁废建昌宫使，以河南尹张宗奭为国计使，令凡从前隶于建昌宫的金谷由其接管。",
+      "impact": "机构首长和名称变更时，旧隶金谷的管理随命令移交。尚不能凭这一条推算当年全国收入。",
+      "category": "经济",
+      "people": [
+        "fd_yougui",
+        "fd_zhuyouwen",
+        "t_zhangquanyi_luoyang"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "改机构、任国计使",
+        "fd_zhuyouwen": "此前主持建昌宫",
+        "t_zhangquanyi_luoyang": "名宗奭，受命领国计使"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace",
+        "v315_obj_treasury"
+      ]
+    },
+    {
+      "id": "v317_longxiang",
+      "kind": "历史事件",
+      "year": "乾化二年八月13日（912）",
+      "sortYear": 912,
+      "title": "怀州龙骧军哗变，梁派兵镇压",
+      "body": "怀州屯驻的龙骧军反叛东走，沿途掠夺。梁派霍彦威、杜晏球进讨，随后在鄢陵执将，甲午处斩。",
+      "impact": "留在大梁的另一部龙骧军次年受征召，因知朝廷持续搜捕同军嫌疑者而惧。两批戍军不能合为一处。",
+      "category": "社会",
+      "people": [
+        "fd_yougui",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "遣军处置怀州兵变",
+        "fd_youzheng": "后来借大梁戍军疑惧起事"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_hezhong",
+      "kind": "历史事件",
+      "year": "乾化二年八月23日（912）",
+      "sortYear": 912,
+      "title": "梁命出兵河中，朱友谦求晋援",
+      "body": "朱友谦拒绝朱友珪召入朝。梁命韩勍统西面军，此后又令康怀贞主攻河中。晋王遣李存审、李嗣肱、李嗣恩援河中。",
+      "impact": "朱友谦是梁所封冀王，因继任之争转求河东北援。两镇联系随军事压力改变。",
+      "category": "军事",
+      "people": [
+        "fd_zhuyouqian",
+        "fd_yougui",
+        "fd_cunxu",
+        "fd_licunshen"
+      ],
+      "peopleRoles": {
+        "fd_zhuyouqian": "以河中向晋告急",
+        "fd_yougui": "发梁军攻河中",
+        "fd_cunxu": "遣将赴援",
+        "fd_licunshen": "领晋军赴援"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hezhong"
+      ]
+    },
+    {
+      "id": "v317_liai",
+      "kind": "历史事件",
+      "year": "天祐九年九月（912）",
+      "sortYear": 912,
+      "title": "广陵再加杨隆演太师、吴王",
+      "body": "刘威与陶雅往广陵入见，徐温厚礼接待。广陵将吏请李俨承制，加杨隆演太师、吴王，徐温则领镇海节度使。",
+      "impact": "杨隆演在910年已由岐方授嗣吴王。这里是广陵再经原唐宣谕使加职，徐温也获得一镇节度名义。",
+      "category": "政治",
+      "people": [
+        "fd_wu_longyan",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "fd_wu_longyan": "受加太师与吴王",
+        "fd_xuwen": "领镇海节度、仍任行军司马"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang",
+        "v316_obj_guangling"
+      ]
+    },
+    {
+      "id": "v317_jie",
+      "kind": "历史事件",
+      "year": "天祐九年十月（912）",
+      "sortYear": 912,
+      "title": "李存勖在解县击退围河中的梁军",
+      "body": "朱友谦再告急，李存勖自泽、潞西进，在解县遇康怀贞军，追至白径岭。梁军解围退陕州，朱友谦随后在猗氏谢援。",
+      "impact": "梁军原围河中治所，决战地点在解县，答谢发生在猗氏。把几个地点分开可还原两镇间道路。",
+      "category": "军事",
+      "people": [
+        "fd_cunxu",
+        "fd_zhuyouqian",
+        "fd_yougui"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "亲领援军由上党向西",
+        "fd_zhuyouqian": "向晋求援并亲赴猗氏",
+        "fd_yougui": "遣兵围河中"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hezhong"
+      ]
+    },
+    {
+      "id": "v317_xuanling",
+      "kind": "历史事件",
+      "year": "乾化二年十一月10日（912）",
+      "sortYear": 912,
+      "title": "后梁葬朱温于宣陵",
+      "body": "编年载乾化二年十一月甲寅葬太祖于宣陵。《新五代史》太祖纪注文说所在为河南伊阙县。",
+      "impact": "古县名给出历史地理范围，现所引史书不能定位墓室。前蜀王建永陵则有明确遗址，两处证据各依其所见。",
+      "category": "文化",
+      "people": [
+        "fd_zhuwen",
+        "fd_yougui"
+      ],
+      "peopleRoles": {
+        "fd_zhuwen": "安葬于宣陵的梁太祖",
+        "fd_yougui": "在位时主持先帝葬礼"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace",
+        "v316_obj_music"
+      ]
+    },
+    {
+      "id": "v317_yue",
+      "kind": "历史事件",
+      "year": "天祐九年十一月（912）",
+      "sortYear": 912,
+      "title": "吴军袭楚岳州，再向荆南发兵",
+      "body": "吴将陈璋率水军袭岳州，俘刺史苑玫，继往荆南。马殷遣杨定真赴岳州，江陵守将遣倪可福应战。",
+      "impact": "次年吴军攻江陵未克，荆南与楚军在江口相会。荆湘军争仍沿水路寻找会师与退却路线。",
+      "category": "军事",
+      "people": [
+        "fd_wu_longyan",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "fd_wu_longyan": "淮南军在其居首时出兵",
+        "fd_chu_mayin": "命水军救岳州"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang",
+        "v316_obj_tea"
+      ]
+    },
+    {
+      "id": "v317_fengl",
+      "kind": "历史事件",
+      "year": "凤历元年正月21日（913）",
+      "sortYear": 913,
+      "title": "朱友珪祀圜丘，大赦改凤历",
+      "body": "朱友珪先于癸亥享太庙，次日甲子祭圜丘、下大赦，改年号凤历。编年在乾化三年条下记录这次改元。",
+      "impact": "朱友珪实际掌政始于乾化二年。次年才改凤历，同年朱友贞又恢复乾化。",
+      "category": "文化",
+      "people": [
+        "fd_yougui"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "朝享、礼郊与改元"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_dongdu",
+      "kind": "历史事件",
+      "year": "凤历元年二月15日（913）",
+      "sortYear": 913,
+      "title": "朱友贞在大梁动员龙骧将士",
+      "body": "朱友珪召大梁一部龙骧军入洛。编年载朱友贞利用其恐遭追究的心理，展示朱温画像，鼓动将校赴洛，给予兵器。",
+      "impact": "其后袁象先率洛阳禁军入宫，杨师厚在外应援。两都士卒的去留为政变提供不同层面的力量。",
+      "category": "政治",
+      "people": [
+        "fd_youzheng",
+        "fd_yougui",
+        "t_yangshihou"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "在大梁动员军将",
+        "fd_yougui": "下令征龙骧军",
+        "t_yangshihou": "支持大梁并联系宫中"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_gui_end",
+      "kind": "历史事件",
+      "year": "凤历元年二月17日（913）",
+      "sortYear": 913,
+      "title": "洛阳禁军入宫，朱友珪死，都市遭掠",
+      "body": "袁象先率禁兵入宫，朱友珪逃至北垣楼下，令冯廷谔杀自己与张氏。编年记当日军士在都市劫掠，杜晓、李珽被杀。",
+      "impact": "本条按编年及新史本纪采用二月庚寅。旧史辑注引《五代会要》另作三月十七日。",
+      "category": "社会",
+      "people": [
+        "fd_yougui",
+        "fd_youzheng",
+        "t_yangshihou"
+      ],
+      "peopleRoles": {
+        "fd_yougui": "在变乱中死于洛阳宫城",
+        "fd_youzheng": "与洛阳、魏州将领相约讨郢王",
+        "t_yangshihou": "派将协助洛阳行动"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_zhen_reign",
+      "kind": "历史事件",
+      "year": "乾化三年二月（913）",
+      "sortYear": 913,
+      "title": "朱友贞在大梁即位，恢复乾化年号",
+      "body": "袁象先与赵岩把传国宝送往大梁，均王朱友贞即位。朱友珪被追废为庶人，博王朱友文恢复官爵。",
+      "impact": "梁末帝本纪也把戕杀郢王的庚寅和当月大梁即位分开写。后者只系月，不与宫变共用一个日次。",
+      "category": "政治",
+      "people": [
+        "fd_youzheng",
+        "fd_yougui",
+        "fd_zhuyouwen"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "留在大梁登位，复用乾化",
+        "fd_yougui": "被追废为庶人",
+        "fd_zhuyouwen": "死后获复官爵"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_friend",
+      "kind": "历史事件",
+      "year": "乾化三年三月7日（913）",
+      "sortYear": 913,
+      "title": "杨师厚受封邺王，河中复奉梁年号",
+      "body": "朱友贞加杨师厚中书令，封邺王。编年随后记梁遣人招抚朱友谦，河中重新奉梁年号。",
+      "impact": "庚戌所确记的是杨师厚的加封。河中招抚另有办事过程，新史称朱友谦仍与晋来往。",
+      "category": "政治",
+      "people": [
+        "fd_youzheng",
+        "t_yangshihou",
+        "fd_zhuyouqian"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "加封杨师厚并遣使招抚河中",
+        "t_yangshihou": "守魏州并进封邺王",
+        "fd_zhuyouqian": "河中改奉梁号"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v317_youqian",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hezhong",
+        "v317_obj_palace"
+      ]
+    },
+    {
+      "id": "v317_shanbei",
+      "kind": "历史事件",
+      "year": "天祐十年三月（913）",
+      "sortYear": 913,
+      "title": "李嗣源略山后诸军，元行钦降晋",
+      "body": "刘守光令元行钦在山北牧马募兵。李嗣源分兵取山后诸军，高行珪以武州降。元行钦围武州未成，交战数次后降晋，为李嗣源所养。",
+      "impact": "燕失山后诸军后，幽州与北面牧马、募兵地的联系变弱。元氏受收养是此后另一层军中关系。",
+      "category": "军事",
+      "people": [
+        "fd_siyuan",
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "分兵攻山后并纳降",
+        "fd_liushouguang": "派元行钦在山北备援"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_qianqiu",
+      "kind": "历史事件",
+      "year": "天祐十年四月（913）",
+      "sortYear": 913,
+      "title": "吴军由千秋岭攻衣锦军，钱传瓘伏击",
+      "body": "淮南李涛从千秋岭向衣锦军进兵，吴越王钱镠派湖州刺史钱传瓘往援。吴越在岭道阻断吴军退路，擒李涛。",
+      "impact": "吴越还让另一支水军到东洲牵制。山路上的会兵与水上援应属于同一战役的不同方向。",
+      "category": "军事",
+      "people": [
+        "fd_wu_longyan",
+        "fd_wy_qianliu",
+        "fd_wy_yuanguan"
+      ],
+      "peopleRoles": {
+        "fd_wu_longyan": "吴军在其居首时出兵",
+        "fd_wy_qianliu": "调钱传瓘等分路支援",
+        "fd_wy_yuanguan": "吴越名将，此时名钱传瓘"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_xiabo",
+      "kind": "历史事件",
+      "year": "乾化三年五月11日（913）",
+      "sortYear": 913,
+      "title": "后梁军取下博，赵境遭沿路焚掠",
+      "body": "杨师厚由柏乡入，刘守奇由贝州趣冀。两军在下博会合攻克，编年记沿途焚掠、镇州关城遭焚。",
+      "impact": "晋军主力尚围幽州。赵王告急，周德威遣小部来援。梁军稍后又自弓高渡往沧州。",
+      "category": "社会",
+      "people": [
+        "t_yangshihou",
+        "t_wangrong_chengde",
+        "fd_licunshen",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "t_yangshihou": "领梁军攻赵",
+        "t_wangrong_chengde": "告急于周德威",
+        "fd_licunshen": "同史建瑭守赵州",
+        "fd_youzheng": "梁末帝时的河北战事"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_hebei"
+      ]
+    },
+    {
+      "id": "v317_seal_du",
+      "kind": "历史事件",
+      "year": "永平三年六月5日（913）",
+      "sortYear": 913,
+      "title": "杜光庭进号广成先生，封蔡国公",
+      "body": "王建加杜光庭左谏议大夫等官并进号广成先生、封蔡国公。编年说他善文辞，也参与议事。",
+      "impact": "杜光庭既为道士，又参与朝廷文书和太子师友的安排。后世文集与此项任命须分别据本核查。",
+      "category": "文化",
+      "people": [
+        "fd_duguangting",
+        "fd_fs_wangjian",
+        "fd_wangyuanying"
+      ],
+      "peopleRoles": {
+        "fd_duguangting": "受官号并议廷事",
+        "fd_fs_wangjian": "授爵号",
+        "fd_wangyuanying": "从杜光庭择东宫师友的储君"
+      },
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_collection",
+        "v317_song",
+        "v317_du_bio",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_heir",
+        "v317_obj_guangcheng"
+      ]
+    },
+    {
+      "id": "v317_zhang",
+      "kind": "历史事件",
+      "year": "天祐十年六月1日（913）",
+      "sortYear": 913,
+      "title": "张承业至幽州议军，未受刘守光请降",
+      "body": "晋王遣监军张承业赴围城军中，同周德威议军。数日后刘守光遣使求降，张承业以其难信未允。",
+      "impact": "壬申为遣张承业之日，刘守光请降另系辛卯。晋方态度从围城期间反复接触可见。",
+      "category": "政治",
+      "people": [
+        "t_zhangchengye",
+        "t_zhoudewei",
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "t_zhangchengye": "奉晋王命与攻城部队议军",
+        "t_zhoudewei": "接张承业议军",
+        "fd_liushouguang": "遣使请降未获允"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_blockade_shu",
+      "kind": "历史事件",
+      "year": "永平三年七月8日（913）",
+      "sortYear": 913,
+      "title": "成都宫城交兵，唐道袭身死",
+      "body": "七夕宴议因数名大臣不至而生嫌，唐道袭劝王建调屯营兵护宫。东宫随即调亲军自备。戊申双方交兵，唐道袭在乱中被杀。",
+      "impact": "东宫早年获判六军并设亲兵，朝廷另有宿卫部伍。两边的兵权重叠是事发的一个条件。",
+      "category": "军事",
+      "people": [
+        "fd_wangyuanying",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "fd_wangyuanying": "东宫统亲军，与宿卫冲突",
+        "fd_fs_wangjian": "准唐道袭调屯营宿卫"
+      },
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_heir"
+      ]
+    },
+    {
+      "id": "v317_yuan_end",
+      "kind": "历史事件",
+      "year": "永平三年七月9日（913）",
+      "sortYear": 913,
+      "title": "王元膺在龙跃池附近被杀，诏废为庶人",
+      "body": "王元膺部下败，太子匿于龙跃池舟中。次日求食被发现，王建使王宗翰往慰抚，使者到时太子已经为卫士所杀。",
+      "impact": "编年记王建疑王宗翰，后来宗翰奏杀下手卫士。谁下令与谁动手不可据当时怀疑合并推断。",
+      "category": "政治",
+      "people": [
+        "fd_wangyuanying",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "fd_wangyuanying": "宫城作战失利后死于卫士之手",
+        "fd_fs_wangjian": "事发后下诏废太子"
+      },
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_heir"
+      ]
+    },
+    {
+      "id": "v317_chang",
+      "kind": "历史事件",
+      "year": "天祐十年九月（913）",
+      "sortYear": 913,
+      "title": "徐温驰援常州，吴越退离潘葑",
+      "body": "钱镠派诸子攻常州，吴越军屯潘葑；徐温率吴军倍道赶到无锡一带，遣陈祐由他道至吴越兵后，与正面部队夹击。",
+      "impact": "春天千秋岭是吴主动西进，秋天常州则为吴越北进。两役之间交战主动方与路线不同。",
+      "category": "军事",
+      "people": [
+        "fd_wy_qianliu",
+        "fd_xuwen",
+        "fd_wu_longyan"
+      ],
+      "peopleRoles": {
+        "fd_wy_qianliu": "遣钱传瓘等进攻常州",
+        "fd_xuwen": "自广陵方面带兵驰援",
+        "fd_wu_longyan": "在吴军出援时居首"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_jiangling",
+      "kind": "历史事件",
+      "year": "乾化三年九月（913）",
+      "sortYear": 913,
+      "title": "荆南治城塹、造战舰",
+      "body": "编年记高季昌在江陵修治城壕、整备器械，又招聚亡命、交通吴与蜀，并载造舰五百艘。",
+      "impact": "这类工程需要船工、材料和城防力量。舰数出自编年，费用和完工率尚无可对证的当地账册。",
+      "category": "经济",
+      "people": [
+        "fd_youzheng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "在位时朝廷对荆南的制约转弱",
+        "fd_chu_mayin": "此前参与荆南水上攻守"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang"
+      ]
+    },
+    {
+      "id": "v317_shu_heir",
+      "kind": "历史事件",
+      "year": "永平三年十月26日（913）",
+      "sortYear": 913,
+      "title": "王建立郑王王宗衍为太子",
+      "body": "王元膺死后，王建曾考虑王宗辂、王宗杰。编年载徐贤妃通过唐文扆、张格劝立幼子郑王。王宗衍在十月甲午确立储位。",
+      "impact": "王宗衍后来继位，简名王衍。913年所任仍是太子，和918年继皇位分别记录。",
+      "category": "政治",
+      "people": [
+        "fd_fs_wangjian",
+        "fd_fs_wangyan",
+        "fd_wangyuanying"
+      ],
+      "peopleRoles": {
+        "fd_fs_wangjian": "决定以幼子为储",
+        "fd_fs_wangyan": "以王宗衍名从郑王入储",
+        "fd_wangyuanying": "此前死于宫中兵变的太子"
+      },
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_heir"
+      ]
+    },
+    {
+      "id": "v317_marriage",
+      "kind": "历史事件",
+      "year": "乾化三年十月（913）",
+      "sortYear": 913,
+      "title": "岭南刘岩向楚王马殷求婚",
+      "body": "编年十月条记岭南节度使刘岩遣使向楚求婚，楚王马殷许以女妻之。当时刘岩仍以节度使身份主持岭南。",
+      "impact": "此时是许婚。依《资治通鉴》次卷，来年才有遣使迎妇记载。与此前容管交兵及迁徙可以互读。",
+      "category": "政治",
+      "people": [
+        "fd_sh_liu_yan",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_yan": "当时名刘岩，向马氏请婚",
+        "fd_chu_mayin": "允女嫁岭南帅"
+      },
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu",
+        "v317_chron14",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_jiang",
+        "v316_obj_tea"
+      ]
+    },
+    {
+      "id": "v317_youzhou_fall",
+      "kind": "历史事件",
+      "year": "天祐十年十一月24日（913）",
+      "sortYear": 913,
+      "title": "晋取幽州，刘守光先出城逃亡",
+      "body": "李存勖抵幽州会周德威，李小喜从城中出降。十一月壬戌，晋军攻克幽州，俘刘仁恭，燕主刘守光与妻、子逃走。癸亥晋王入城。",
+      "impact": "《资治通鉴》记取城在十一月壬戌，《新五代史》梁末帝纪系入十二月。此处采用编年日次，并和腊月两条分读。",
+      "category": "军事",
+      "people": [
+        "fd_cunxu",
+        "t_zhoudewei",
+        "t_liurengong",
+        "fd_liushouguang"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "会周德威并主持攻城",
+        "t_zhoudewei": "领两年幽州围军",
+        "t_liurengong": "城陷被俘",
+        "fd_liushouguang": "城破后出走"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ]
+    },
+    {
+      "id": "v317_lulong_transfer",
+      "kind": "历史事件",
+      "year": "天祐十年十二月3日（914）",
+      "sortYear": 914,
+      "title": "周德威受任卢龙节度使",
+      "body": "晋军占幽州后，李存勖于天祐十年腊月庚午命周德威为卢龙节度使、兼侍中，李嗣本转领振武。",
+      "impact": "这是幽州陷落之后的军镇任命。旧历仍属天祐十年，按所用中西历对照已入公元914年。",
+      "category": "政治",
+      "people": [
+        "fd_cunxu",
+        "t_zhoudewei"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "更定卢龙、振武二镇主帅",
+        "t_zhoudewei": "由围城统兵转为任职卢龙"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou"
+      ],
+      "lunarYear": 913
+    },
+    {
+      "id": "v317_yanguards",
+      "kind": "历史事件",
+      "year": "天祐十年十二月6日（914）",
+      "sortYear": 914,
+      "title": "刘守光在燕乐被捕，燕主一家入晋军",
+      "body": "刘守光欲投沧州，途中饥寒迷路。编年记其妻祝氏向田家乞食，田父张师造察觉后擒刘守光及子。癸酉为俘虏送到晋王军中的日期。",
+      "impact": "事件系天祐十年腊月、公元914年。其父刘仁恭已在幽州被俘，随后父子一同被押往晋阳。",
+      "category": "社会",
+      "people": [
+        "fd_liushouguang",
+        "t_liurengong",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_liushouguang": "亡走燕乐后被捕",
+        "t_liurengong": "此前在幽州被俘，与守光同押",
+        "fd_cunxu": "在幽州接收俘者"
+      },
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v317_obj_youzhou",
+        "v317_obj_hebei"
+      ],
+      "lunarYear": 913
     }
   ],
   "objects": [
@@ -227314,6 +228767,206 @@
         "v316_listed",
         "v315_shu"
       ]
+    },
+    {
+      "id": "v317_obj_palace",
+      "title": "后梁两次宫变怎样牵动东西两都",
+      "subtitle": "洛阳寝殿、大梁军府与传国宝",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "洛阳是谁在侍疾，大梁是谁留守\n\n朱温病重时在洛阳。博王朱友文常留大梁，掌建昌宫及四镇财赋。朱友珪领部分宿卫。两人的妻子都在侍疾之列。朱温命友文妻王氏往召友文，朱友珪妻张氏则告知友珪传国宝将被带往大梁。史书写到意属友文，但未载正式册立。\n\n杀人、发假诏和公开即位隔了多久\n\n《资治通鉴》记六月戊寅夜朱温遇害，次日宫中传出假诏，把责任推给友文。友文被杀的消息回到洛阳后，朱友珪才公开发丧并即位。以编年系到辛巳，辑注引《五代会要》另以六月三日书篡位。两书采用的条目和日次应分开核对。\n\n大梁如何再次成为后梁皇帝所在\n\n朱友贞与赵岩、袁象先等联络，并得据魏州的杨师厚支持。洛阳禁兵突入宫城，朱友珪死，乱兵随后在都市劫掠。禁卫把传国宝送往大梁，朱友贞在大梁即位，复称乾化。都城、年号和两位前任名号都随之重定。",
+      "note": "",
+      "people": [
+        "fd_zhuwen",
+        "fd_yougui",
+        "fd_youzheng",
+        "fd_zhuyouwen",
+        "t_yangshihou",
+        "fd_jingxiang"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "id": "v317_obj_hezhong",
+      "title": "河中一镇为何先求救于晋，又奉梁年号",
+      "subtitle": "朱友谦、解县解围与归还梁号",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "为什么朱友谦既姓朱，又列作太祖养子\n\n他原名朱简，早年入陕州军，从军府变乱中成为节帅。朱温出兵凤翔常从陕州经过，朱简请获新名，与朱氏诸子同列。朱温同意，改名友谦。此前两人的同姓和后来获得的养子名分须分别辨认。\n\n梁军围河中，晋军绕到哪里\n\n太祖遇害后，朱友谦拒绝奉朱友珪入朝，向晋求援。李存审等先往，李存勖再从泽、潞向西，在解县击退梁军。河中围解，梁军退陕州。解县交兵与后面的猗氏宴见都是实录中两镇会合的不同场景。\n\n恢复梁的年号是否结束了晋方来往\n\n913年朱友贞即位招抚河中，朱友谦奉梁年号。《新五代史》同时说他没有与晋断绝。后来夺同州才使两边关系又有变化。主帅受封、文书纪年和军事互助是三件需要分别查的事。",
+      "note": "",
+      "people": [
+        "fd_zhuyouqian",
+        "fd_yougui",
+        "fd_youzheng",
+        "fd_cunxu",
+        "fd_licunshen"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "id": "v317_obj_youzhou",
+      "title": "幽州为何守到两年后的冬天",
+      "subtitle": "飞狐与祁沟关、长围和卢龙改任",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "城外的关隘为何先于幽州城失守\n\n晋军应义武求援，从飞狐出山，会成德和义武军于易水，取祁沟关，再攻涿州。周德威正月到幽州城下，卢龙的其他州、军、关仍陆续易手。913年北面山后的争夺又改变了外援与牧马的空间。\n\n南面枣强的死伤与北面围城有什么关系\n\n后梁攻镇、定，试图使晋军不能专力围幽州。枣强城破后，编年记军中下令不分老幼屠杀。李存审守赵州，则促梁军从蓨县撤离，进而北援周德威。两地交战有关联，但平民遭遇各按城镇分读。\n\n幽州陷落和燕主被俘为何不在同一天\n\n《资治通鉴》记913年十一月晋军攻克幽州，《新五代史》梁末帝纪写在十二月。编年详记刘仁恭被俘，刘守光先从城中逃走。同年腊月他在燕乐一带被捕；那天已跨入公元914年。随后周德威掌卢龙的任命和刘氏父子被带入晋阳另有日期。",
+      "note": "",
+      "people": [
+        "fd_liushouguang",
+        "t_liurengong",
+        "fd_cunxu",
+        "t_zhoudewei",
+        "t_zhangchengye",
+        "fd_siyuan",
+        "fd_licunshen",
+        "t_wangchuzhi",
+        "t_wangrong_chengde"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan"
+      ]
+    },
+    {
+      "id": "v317_obj_hebei",
+      "title": "梁晋在冀南如何征发、守城与移镇",
+      "subtitle": "枣强、蓨县、下博与归化军",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "一支出自河朔的队伍如何进入梁军\n\n刘守光的儿子刘继威在沧州被部将张万进杀死。张万进既表降梁，也遣使降晋。部将周知裕转投后梁，梁另置归化军，记凡自河朔来的军士皆隶之。此后沧州军号改顺化，与安置归附兵士的归化军名字相近而职掌不同。\n\n军粮和征调怎样牵到城镇之外\n\n梁军在枣强、蓨县分头用兵，乡间取草、运粮的人也被双方卷入。编年写取草者被俘伤，还写梁军撤走时有人持农具追逐。这样的记载可以帮助理解乡民的处境。所称梁军五十万是声言，人数还须另证。\n\n攻占下博后谁又转往青州\n\n913年杨师厚与刘守奇两路攻赵境，取下博后趋沧州，张万进主动请迁，还曾在梁晋之间并用使者。后来张万进获任平卢节度，刘守奇领顺化。本镇改任会随攻守、出降和请求迁官陆续发生。",
+      "note": "",
+      "people": [
+        "fd_zhuwen",
+        "fd_yougui",
+        "fd_youzheng",
+        "fd_cunxu",
+        "fd_licunshen",
+        "t_yangshihou",
+        "fd_liushouguang"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "id": "v317_obj_jiang",
+      "title": "广陵怎样任命州官，荆湘水路怎样再起争夺",
+      "subtitle": "宣州拒代、升州用士与江陵筑城",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "旧将为何抵制广陵派来的接替人选\n\n宣州李遇等是杨行密旧将，对徐温从牙将执政不服。徐温遣兵纳新帅，以李遇在淮南任职的少子相逼。李遇开城请降后遭杀，家属被株连。州官任命争议触及往年军功、府里的子弟以及城内将吏。\n\n徐知诰在升州与其他州帅有何不同\n\n徐知诰在取宣州后升任升州刺史。编年写他访求士人、选吏、修政教，洪州进士宋齐丘入幕成为推官。这段办州的经历先于改名李昪和建立南唐，能看到南唐建国以前已有的僚属与地方经营。\n\n为什么江陵不断备船、修墙\n\n高季昌奏筑江陵外郭；吴军后来借岳州进攻荆南，楚兵亦在江口协守。913年高季昌又修城塹、造战船，并与吴蜀交往。编年的造舰数与军费无详细簿籍可比，城、船和外交却在同一段时期同时发生。",
+      "note": "",
+      "people": [
+        "fd_wu_longyan",
+        "fd_xuwen",
+        "fd_nt_bian",
+        "fd_chu_mayin",
+        "fd_wy_qianliu"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu"
+      ]
+    },
+    {
+      "id": "v317_obj_heir",
+      "title": "前蜀东宫为何从开府掌军走到宫城兵争",
+      "subtitle": "王元膺、唐道袭与王衍入储",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "太子能调动哪些旧有属官与亲军\n\n王宗懿立为太子后判六军、设永和府。编年记他在父亲出成都时监国。先改名一事，《资治通鉴》作元坦，《新五代史》作宗坦；后来均见元膺。东宫名位和军职逐步叠加，值得从任命和出行分别核对。\n\n七夕宴席怎样变成军兵相争\n\n宴召数人不至，王元膺责潘峭、毛文锡。唐道袭转向王建主张增调宿卫，太子则调天武兵自卫并拘禁官员。前蜀史籍记唐道袭在冲突中死，太子逃往龙跃池后为卫士所杀。史书中的谋反指控出自当事人言辞。\n\n为什么后来立了最年幼的王宗衍\n\n王建起先考虑王宗辂与王宗杰。徐贤妃借唐文扆推动宰相张格，功臣署名时有人误以为奉皇帝密旨。王宗衍受册为太子，后来即位改名王衍。皇帝偏好、近侍传话和群臣表章都有各自的记载。",
+      "note": "",
+      "people": [
+        "fd_fs_wangjian",
+        "fd_wangyuanying",
+        "fd_fs_wangyan",
+        "fd_duguangting"
+      ],
+      "sources": [
+        "v316_chron11",
+        "v315_shu"
+      ]
+    },
+    {
+      "id": "v317_obj_guangcheng",
+      "title": "涵芬楼影印道藏本《广成集》",
+      "subtitle": "杜光庭撰　十七卷　所见刊本分三册",
+      "isTopic": false,
+      "symbol": "doc.text",
+      "hasReadingSections": true,
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "三册十七卷从哪里可以查到\n\nCiNii Books 书目 BA89395795 载涵芬楼本卷一至五、六至十一、十二至十七三册。所见册本封面里题上海涵芬楼影印正统道藏本。几所大学保有这套书，可以再按书目所列索书号问查。\n\n宋人著录为何比今天多出不少卷\n\n《宋史》艺文志著录《广成集》一百卷，《壶中集》三卷。现存影印本是十七卷，所据底本与杜光庭在晚唐、前蜀的写作年代相隔久远。卷数的差异提示流传中可能发生散佚或选编，需逐篇比较。\n\n从斋醮篇名可以读出什么\n\n四部丛刊本卷一可从篇题找到斋醮名目、委托者与宫观。例如《谢新殿修金箓道场表》记在新殿行礼七昼夜。由篇题再看所记时日、人员和赐物，可以把宫廷话语还原到一场具体的仪式。章表为仪式文书，可补正史中的官衔和交往，但文中神验属于信仰表达。",
+      "note": "",
+      "people": [
+        "fd_duguangting",
+        "fd_fs_wangjian",
+        "fd_wangyuanying"
+      ],
+      "sources": [
+        "v317_catalog",
+        "v317_collection",
+        "v317_song",
+        "v317_du_bio",
+        "v316_chron11",
+        "v315_shu",
+        "v317_du_bio",
+        "v317_collection"
+      ]
     }
   ],
   "sequence": [
@@ -231444,6 +233097,23 @@
         "v315_shu"
       ],
       "note": "这处永陵在成都。明嘉靖帝同名陵寝在北京十三陵。"
+    },
+    {
+      "id": "v317_xuanling_tomb",
+      "person": "fd_zhuwen",
+      "title": "宣陵",
+      "area": "河南 · 古伊阙县",
+      "location": "史书记作河南府伊阙县。墓室的现代确切位置另待实物证据。",
+      "status": "后梁太祖朱温葬所。编年记乾化二年十一月甲寅安葬。",
+      "body": "后梁在乾化二年六月经历宫变。朱温遇害数月后葬宣陵。《资治通鉴》记葬礼日次，《新五代史》本纪注文补古县名，梁家人传还记先去世的张皇后在太祖葬后祔入宣陵。",
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ],
+      "note": "旧史所记陵名和县名可作查考线索，墓室位置目前据所引史料无法确定。"
     }
   ],
   "familyLinks": [
@@ -235477,6 +237147,45 @@
         "v314_new"
       ],
       "note": "幽州刘仁恭之子。刘守文掌沧州，刘守光夺幽州后囚禁父亲。"
+    },
+    {
+      "from": "fd_zhuyouwen",
+      "to": "fd_zhuwen",
+      "kind": "adoptiveFather",
+      "note": "本名康勤，为朱温所养，后封博王。",
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "from": "fd_zhuyouqian",
+      "to": "fd_zhuwen",
+      "kind": "adoptiveFather",
+      "note": "本姓朱，请次于诸子后获赐名，以养亲相联系。",
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "from": "fd_wangyuanying",
+      "to": "fd_fs_wangjian",
+      "kind": "father",
+      "note": "王建次子，初名宗懿，后改元膺。",
+      "sources": [
+        "v316_chron11",
+        "v315_shu"
+      ]
     }
   ],
   "articles": [
@@ -303036,6 +304745,32 @@
             "fd_yougui",
             "fd_zhuwen"
           ]
+        },
+        {
+          "id": "fd_yougui_v317_extension",
+          "title": "从洛阳即位到改凤历，哪些人改变了态度",
+          "text": "太祖遇害前后，韩勍所领禁兵参与，朱友文被杀，百官和军队受赏。许州韩建被杀、杨师厚据魏州及朱友谦拒绝入朝都发生在朱友珪执政初。次年郊祀改凤历后不久，魏州、大梁与洛阳禁军重新结盟，朱友珪死于宫变。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_gui_reign",
+            "v317_weibo",
+            "v317_hezhong",
+            "v317_fengl",
+            "v317_gui_end"
+          ],
+          "people": [
+            "fd_zhuyouwen",
+            "fd_youzheng",
+            "t_yangshihou",
+            "fd_zhuyouqian"
+          ]
         }
       ],
       "sources": [
@@ -303044,7 +304779,12 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
       ]
     },
     {
@@ -303155,6 +304895,31 @@
             "fd_cunxu",
             "fd_youzheng"
           ]
+        },
+        {
+          "id": "fd_youzheng_v317_extension",
+          "title": "朱友贞为何在大梁接收传国宝",
+          "text": "袁象先和赵岩同魏州联络，洛阳禁军入宫，随后赴大梁迎均王。朱友贞执意在旧军府大梁即位，废朱友珪、追复朱友文，再以官爵安抚杨师厚、招抚河中。梁的军政网络随皇帝和留守所在改动，洛阳仍在梁廷管辖之内。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam",
+            "v317_youqian"
+          ],
+          "events": [
+            "v317_gui_end",
+            "v317_zhen_reign",
+            "v317_friend"
+          ],
+          "people": [
+            "fd_zhuyouwen",
+            "fd_yougui",
+            "t_yangshihou",
+            "fd_zhuyouqian"
+          ]
         }
       ],
       "sources": [
@@ -303163,7 +304928,13 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v317_youqian"
       ]
     },
     {
@@ -305121,6 +306892,32 @@
             "fd_yankeqiu",
             "t_limaozhen"
           ]
+        },
+        {
+          "id": "fd_wu_longyan_v317_extension",
+          "title": "宣州、升州与岳州在淮南军政中怎样分工",
+          "text": "广陵调兵取宣州，李遇族诛后徐知诰借机升升州刺史，访求廉吏、纳宋齐丘入幕。杨隆演先从岐得嗣吴王，后来广陵又请李俨承制加太师、吴王。吴围岳州和进入荆南的水军败退后，淮南与吴越仍在千秋岭、常州等地互用兵。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v308_wu",
+            "v309_wuyue",
+            "v316_chu"
+          ],
+          "events": [
+            "v317_xuan",
+            "v317_sheng",
+            "v317_liai",
+            "v317_yue",
+            "v317_qianqiu",
+            "v317_chang"
+          ],
+          "people": [
+            "fd_xuwen",
+            "fd_nt_bian",
+            "fd_wy_qianliu",
+            "fd_chu_mayin"
+          ]
         }
       ],
       "sources": [
@@ -305132,7 +306929,10 @@
         "v54_wudaihuiyao",
         "v315_chron07",
         "v316_chron09",
-        "v308_wu"
+        "v308_wu",
+        "v316_chron11",
+        "v309_wuyue",
+        "v316_chu"
       ]
     },
     {
@@ -308123,6 +309923,27 @@
           "people": [
             "t_weizhuang",
             "fd_fs_wangyan"
+          ]
+        },
+        {
+          "id": "fd_fs_wangjian_v317_extension",
+          "title": "七夕兵争之后，太子任命为何另有数月",
+          "text": "王元膺掌东宫亲军，唐道袭曾领枢密又复任。七夕宴席之后二人互争，王建准调宿卫，东宫兵败，太子遇害。王建先想改立王宗辂、王宗杰，徐贤妃等劝立郑王，宰相转让旧臣签署举奏，十月才正式立王宗衍。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_blockade_shu",
+            "v317_yuan_end",
+            "v317_shu_heir"
+          ],
+          "people": [
+            "fd_wangyuanying",
+            "fd_fs_wangyan",
+            "fd_duguangting"
           ]
         }
       ],
@@ -457538,6 +459359,31 @@
             "fd_zhuwen",
             "t_liu_shouwen"
           ]
+        },
+        {
+          "id": "fd_liushouguang_v317_extension",
+          "title": "幽州是怎样逐步与外援隔开的",
+          "text": "大燕称帝后谋攻易定，晋、赵、定三镇合兵自易水北上，先取祁沟关、涿州、瓦桥关。913年山后诸军失守，城内屡次议降，周德威久围未下。冬日幽州被攻克，刘守光先逃至燕乐，腊月被俘，处死又在公元914年春初。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan"
+          ],
+          "events": [
+            "v317_yishui",
+            "v317_shanbei",
+            "v317_youzhou_fall",
+            "v317_yanguards"
+          ],
+          "people": [
+            "t_liurengong",
+            "t_zhoudewei",
+            "fd_cunxu",
+            "fd_siyuan"
+          ]
         }
       ],
       "sources": [
@@ -457549,7 +459395,11 @@
         "v315_jin",
         "v315_ding",
         "v315_luo",
-        "v315_liang"
+        "v315_liang",
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez"
       ]
     },
     {
@@ -458095,6 +459945,757 @@
           "people": [
             "t_limaozhen",
             "fd_fs_wangjian"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhuyouwen",
+      "title": "朱友文怎样由梁府理财者变成争位中的博王",
+      "dek": "本名康勤，朱温养子。掌建昌宫、留守大梁，912年宫变后被杀，朱友贞即位后恢复其官爵。",
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhuyouwen_v317_1",
+          "title": "康勤如何进入朱氏家人传",
+          "text": "朱友文原姓康名勤，字德明。朱全忠收养他，梁建立后封博王。《新五代史》把他与朱友珪、朱友贞等分别列在梁家人传，说明有养子身份。朱友谦也列过诸子，另有来历。两位受赐朱姓或改用友字的人各自经历要从不同传文查。朱友文传称他好学能诗，旧史简传主要记东京留守和结局。旧史说在留守任内嗜酒怠政，新史则着眼于他办财赋助军的经历。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v315_enthrone",
+            "v317_death"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "fd_yougui",
+            "fd_zhuyouqian"
+          ]
+        },
+        {
+          "id": "fd_zhuyouwen_v317_2",
+          "title": "军府先让他管哪几种钱谷",
+          "text": "朱全忠尚领多镇之时，朱友文任度支盐铁制置使。梁军分路作战，传称他的征赋用于供军。晚唐先有军府里掌钱谷的任命，后有新朝从四镇征赋设置建昌宫。虽然名称相同的财务职能不断出现，其具体管理范围可按各任命分别辨认。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v315_kaiping",
+            "v317_guoji"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "fd_jingxiang"
+          ]
+        },
+        {
+          "id": "fd_zhuyouwen_v317_3",
+          "title": "为何在大梁能同时见到留守与建昌宫使",
+          "text": "后梁立国后，以宣武、宣义、天平、护国等镇原由太祖统领的征赋供建昌宫。朱友文主持其事。皇帝去洛阳，博王留守大梁，兼任的职务涉及东都和旧财赋。奉行官署事务和主持中央政事的权力范围，可由后来的敕令与留守职掌区分。909年太庙神主迁洛，朱温由东都赴西都，留守既与旧都的地位有关，也令朱友文在两都传召时远离寝殿。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v316_luoyang",
+            "v317_guoji"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "fd_youzheng"
+          ]
+        },
+        {
+          "id": "fd_zhuyouwen_v317_4",
+          "title": "皇帝病中传召去了哪一个都城",
+          "text": "912年朱温病危，友文还在大梁。朱温命友文之妻王氏往东都召他。朱友珪妻张氏告诉丈夫王氏带着传国宝，此语作为史书所录的宫中转述保留。史籍多称朱温属意朱友文，眼下未见立储诏册，病中处分和法定储位要分读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_death",
+            "v317_edict"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "fd_yougui"
+          ]
+        },
+        {
+          "id": "fd_zhuyouwen_v317_5",
+          "title": "为何假诏与即位同时卷入他的命运",
+          "text": "朱友珪在洛阳控制宿卫以后遣人赴大梁，令朱友贞杀友文。先行的假诏反称博王作乱，朱友珪护驾。等受命者回报友文已死才发丧。两部史书在起事、死亡、宣诏与公开即位的记录详略有别。《旧五代史》辑注还保留《五代会要》异文。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_death",
+            "v317_edict",
+            "v317_gui_reign"
+          ],
+          "people": [
+            "fd_yougui",
+            "fd_youzheng",
+            "fd_zhuwen"
+          ]
+        },
+        {
+          "id": "fd_zhuyouwen_v317_6",
+          "title": "身后复官能说明哪一层政治关系",
+          "text": "朱友贞从大梁即位后恢复朱友文官爵。其间原隶建昌宫钱谷已经移交国计使张宗奭，不因博王复爵而重还其家。实际运转的财务制度与更替之后的名誉恢复不在同一个层面。朱友珪也在第二次宫变后被废为庶人，《新五代史》将他单列在家人传而不设本纪。宗室的去留反映两次宫变如何重写前一次政令。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_guoji",
+            "v317_zhen_reign"
+          ],
+          "people": [
+            "fd_youzheng",
+            "fd_yougui",
+            "t_zhangquanyi_luoyang"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhuyouqian",
+      "title": "朱友谦为何能在梁晋之间掌住河中",
+      "dek": "初名朱简，曾镇陕州，受朱温录为子。朱友珪即位后求晋救河中，朱友贞即位又奉梁年号。",
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhuyouqian_v317_1",
+          "title": "改名录为子以前在哪里领军",
+          "text": "朱友谦初名朱简，许州人，早年辗转成为陕州军校。王珙与河中王珂相争时，陕州军中发生变乱，朱简和李璠杀王珙。李璠先获任，随后朱简逐之，朱全忠又表朱简代镇。这次争镇的两位王氏虽然彼此为亲属，所领州军却不同。河中与陕州来往的道路，又因军府支持唐廷或汴梁而反复改换。黜帅、接任和中央授官可以按三道程序分别读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_hezhong",
+            "v316_tongzhou"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "fd_zhuyouqian_v317_2",
+          "title": "朱全忠为何愿把同姓将领录作儿子",
+          "text": "朱全忠发军西攻凤翔，常往来于陕州。朱简以同姓并深受拔擢为由请改名，朱氏收之为子，改作友谦。梁建国后调他出镇河中、封冀王。朱友文原姓康，同样在家人传见为养子。两人既各有养亲，也在不同治所担负职务。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_death",
+            "v317_hezhong"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "fd_zhuyouwen"
+          ]
+        },
+        {
+          "id": "fd_zhuyouqian_v317_3",
+          "title": "友珪来诏后为何拒绝入朝",
+          "text": "朱温死讯传来，朱友珪加朱友谦官爵又叫他前往洛阳。传文载朱友谦对宫变不满，不肯亲至。梁遣兵围河中，冀王转求晋援。地方节帅如何对待新君，要同时面对军府自身安全和附近镇兵，受诏加官与亲自入觐也有分别。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_gui_reign",
+            "v317_hezhong"
+          ],
+          "people": [
+            "fd_yougui",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_zhuyouqian_v317_4",
+          "title": "从胡壁到解县发生了什么",
+          "text": "河中先由李存审等带兵应援，后李存勖亲从泽、潞入西路，梁军败于解县退走。友谦到猗氏谢援，向晋王行亲属礼。入帐、释备和宴饮在传文中特别细致。它们提供了军主往来的线索，真正控制城防与运筹粮械的军府仍归朱友谦。梁将分别由几个节镇赴战，晋军也先有少数将领入援，其后才见主帅西进，短时从军不可代替镇官任免的记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_hezhong",
+            "v317_jie"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_licunshen",
+            "fd_yougui"
+          ]
+        },
+        {
+          "id": "fd_zhuyouqian_v317_5",
+          "title": "奉梁年号以后为何还有转向余地",
+          "text": "朱友贞进据大梁，遣使招抚。编年记朱友谦恢复梁年号，欧阳修又说明他仍与晋交往。到后来朱氏子取同州，梁廷先不许兼镇，又颁许命，诏未到而河中变更所附。看当时印信和驻军时，不能只按起初所用之年号推断军令所从。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_friend",
+            "v317_zhen_reign"
+          ],
+          "people": [
+            "fd_youzheng",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_zhuyouqian_v317_6",
+          "title": "后来的李继麟是哪一个人",
+          "text": "后唐代梁后，朱友谦入洛见李存勖，受赐名李继麟，又获提高官爵。他的儿子和属将也得到多处职任。传文复记郭崇韬被杀之后，朱友谦受到告发并被族诛，新史载他入洛受赐铁券，其妻后来将铁券交给行诛的军官。赐券、改名、封王与最终族诛的时间不同，应另循后唐朝局理解。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez",
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam"
+          ],
+          "events": [
+            "v317_friend",
+            "v317_jie"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_youzheng"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_licunshen",
+      "title": "李存审怎样在幽州与河中之间领援军",
+      "dek": "本姓符，入河东军后改姓李。入李克用义儿军，912年牵制梁军攻蓨县，又奉李存勖命救河中。",
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez"
+      ],
+      "sections": [
+        {
+          "id": "fd_licunshen_v317_1",
+          "title": "符氏军人为何又称李存审",
+          "text": "《新五代史》在符存审传称他为陈州宛丘人，字德详，原从李罕之，后来转入河东，受李克用赐姓，做义儿军使。不同政权或后世书写本姓和赐姓时可能不同。编年在蓨县、赵州等军务里使用李存审，仍是同一位军人。新史本传还说明他原来单名存。李罕之在晚唐也曾参与泽、潞攻守，两人的旧关系可以在追读上党时辨清。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v317_tiao",
+            "v317_yishui"
+          ],
+          "people": [
+            "fd_li_keyong",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_licunshen_v317_2",
+          "title": "从收上党到驻守赵州",
+          "text": "他先随李嗣昭攻潞州，丁会归晋。后来复从周德威参与破围。晋赵合军对付燕时，让他驻赵州。夹寨时的任务是救已经固守的城，赵州时须防梁兵趋援燕、扰晋的南路。同一条战线内相隔数年，行军位置和上级不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v316_luzhou",
+            "v317_tiao"
+          ],
+          "people": [
+            "fd_cunxu",
+            "t_zhoudewei",
+            "fd_lisizhao"
+          ]
+        },
+        {
+          "id": "fd_licunshen_v317_3",
+          "title": "枣强和蓨县为何会同时见于梁军行动",
+          "text": "912年朱温出洛阳北征，命杨师厚攻枣强，贺德伦围蓨县。李存审驻守的赵州兵少，他判断蓨县若失，深冀也会更危急。史建瑭与李嗣肱出骑扰梁营。史书所载号称之兵、归报之语和实际出战部伍的数量分别有不同来源。编年特写梁军撤到冀州时弃下许多器械，乡民因战事而卷入追逐，和平时的赵州供粮又不是同一情况。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v317_thorn",
+            "v317_tiao"
+          ],
+          "people": [
+            "fd_zhuwen",
+            "t_yangshihou",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_licunshen_v317_4",
+          "title": "梁军撤走以后还有哪一处求援",
+          "text": "梁军撤出蓨县后，晋王又增兵周德威军，李存审在此列。夏后朱友谦求军，李存审等再援河中。南守赵州、北会幽州、西救河中各有作战对象和城镇。读到同一个名字，要循月份与任命核对所在，不能只以常驻军镇代表其活动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v317_hezhong",
+            "v317_tiao"
+          ],
+          "people": [
+            "t_zhoudewei",
+            "fd_zhuyouqian",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_licunshen_v317_5",
+          "title": "为什么在镇州又见到他与史建瑭",
+          "text": "913年梁军两路入赵境，从镇州南进，下博亦失。李存审与史建瑭守赵州，王镕向围燕的周德威告急。周德威遣骑将南来，再与成德的王德明会军。近两年仍留有让赵军不断求援的边缘地带，柏乡胜利以后兵力仍须随处调配。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v317_xiabo",
+            "v317_youzhou_fall"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "t_zhoudewei",
+            "t_yangshihou"
+          ]
+        },
+        {
+          "id": "fd_licunshen_v317_6",
+          "title": "新史本传何以把他与周德威并列",
+          "text": "欧阳修在一卷内列周德威、符存审等人。两人从河东起家，在夹寨、河朔几次有同役，当面处理的军务却各有不同。周德威在幽州受卢龙节钺，李存审并没有随之成为同镇主帅。他后来也镇幽州，应再按后唐建立后的官历接读。本传同时记了后来他已病而不愿赴卢龙，和913年周德威在刚取幽州时接任的处境也不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "events": [
+            "v317_lulong_transfer",
+            "v317_hezhong"
+          ],
+          "people": [
+            "t_zhoudewei",
+            "fd_cunxu"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_wangyuanying",
+      "title": "王元膺如何由前蜀储君走入宫城兵争",
+      "dek": "王建次子，初名王宗懿。908年立为太子，后来判六军、开永和府，913年在成都宫城冲突后被杀。",
+      "sources": [
+        "v316_chron11",
+        "v315_shu"
+      ],
+      "sections": [
+        {
+          "id": "fd_wangyuanying_v317_1",
+          "title": "曾用的几个名字如何对读",
+          "text": "王元膺是王建次子，早名宗懿。编年记宗懿先改元坦，前蜀世家作宗坦，后来都见元膺。前蜀世家早年记事中另见元懿一名。连续几年史事中的改名条与亲属、封爵可以互校，不宜因为某个字不同而另拆成另一个太子。前蜀世家把改名与王建得铜牌相联系，这属于政权解释符瑞的一段记载。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v316_shu_heir",
+            "v317_yuan_end"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_fs_wangyan"
+          ]
+        },
+        {
+          "id": "fd_wangyuanying_v317_2",
+          "title": "立储之前王建军府里还有谁争兵权",
+          "text": "前蜀建国之初，王建亲子年纪尚轻，王宗佶等功臣又以假子为名。王宗佶曾求开元帅府、总领六军，被杀后，遂王宗懿被立太子。王宗佶兵权请求与东宫后来实际领兵发生在不同年份，反映储位同军令互相牵动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v316_zongji",
+            "v316_shu_heir"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_fs_wangyan"
+          ]
+        },
+        {
+          "id": "fd_wangyuanying_v317_3",
+          "title": "判六军、开府、监国有哪些分别",
+          "text": "太子在永和府有属官，又判六军、置天武神机营。王建往利州时另有太子监国的命令。属官平时辅政，亲军听命调度，监国在君主出行时另下诏，三项权力可以并见，同在位皇帝出行的情形也多有关联。911年前蜀与岐交兵，王建到利州，东宫留在成都；前线决策则由王建和出兵诸将直接参与。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v316_yongping_break",
+            "v317_blockade_shu"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_duguangting"
+          ]
+        },
+        {
+          "id": "fd_wangyuanying_v317_4",
+          "title": "王建请杜光庭选师友是在解决什么",
+          "text": "前蜀世家记王建命杜光庭为太子师。编年又载王建让光庭择纯静有德者，杜光庭荐许寂和徐简夫。文献未详长期讲习程序，太子也没有同两位师友亲近。任官和实际参与程度各有一段史文。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_blockade_shu"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_duguangting"
+          ]
+        },
+        {
+          "id": "fd_wangyuanying_v317_5",
+          "title": "七夕那几天先有告状还是先有交兵",
+          "text": "太子请诸人宴饮，集王、潘峭等未至；次晨他向王建言及，唐道袭也入奏。王建准道袭调屯营兵防备，东宫闻讯逮数人并发兵。道袭死后太子部下又在宫内兵败。朝中互相责难与随后还击，按编年日次可以逐步追看。潘炕曾对王建主张这次冲突是太子与道袭争权，应召大臣面议。两边军士冲突之后，禁中派来的王氏诸将才将东宫兵击退。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v317_blockade_shu",
+            "v317_yuan_end"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_duguangting"
+          ]
+        },
+        {
+          "id": "fd_wangyuanying_v317_6",
+          "title": "谁杀太子与谁得储位为何分开写",
+          "text": "王元膺躲到龙跃池舟中，后被卫士杀。王建曾疑到自己使去慰抚的宗翰身上，宗翰后来奏杀下手人。秋后商定的新太子是郑王宗衍。去杀太子的卫士、当时相疑的宗室和后来在继任中得利的人，需要按各段证据分别记载。新太子受册时另建属官体系，这一安排又跨入次年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu"
+          ],
+          "events": [
+            "v317_yuan_end",
+            "v317_shu_heir"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_fs_wangyan"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_duguangting",
+      "title": "杜光庭在前蜀如何兼有道士、文臣和太子师身份",
+      "dek": "唐末入蜀，受王建礼遇，曾为太子选择师友。传世十七卷《广成集》收有大批斋醮文。",
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_collection",
+        "v317_song",
+        "v317_du_bio"
+      ],
+      "sections": [
+        {
+          "id": "fd_duguangting_v317_1",
+          "title": "唐末何以从宫观和行在走到西川",
+          "text": "清人《十国春秋》记杜光庭习经、入道，受唐僖宗召用，随乱局入蜀。它是综合诸书成篇的晚出传记，涉及早年生平要辨其所据。这部书另记他咸通中应举未第、入天台山学道，又列出缙云与长安两说，可以看到后来整理生平时仍有籍贯异文。到王建在成都建国，编年和前蜀世家已经能直接读到杜光庭的师教和议政活动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v315_shu_enthrone",
+            "v317_seal_du"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_wangyuanying"
+          ]
+        },
+        {
+          "id": "fd_duguangting_v317_2",
+          "title": "封爵官号与道门称号如何并见",
+          "text": "913年六月王建加杜光庭金紫光禄大夫、左谏议大夫等号，封蔡国公、进广成先生。此中官衔用于朝廷文书，广成先生见于道门与著述的题署。史书也说王建重其学问文辞，有时召他议事。封号和实际议事在同一人物身上并存。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_shu_heir"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_fs_wangyan"
+          ]
+        },
+        {
+          "id": "fd_duguangting_v317_3",
+          "title": "东宫任用师友的根据是什么",
+          "text": "前蜀世家记王建命杜光庭为太子师，编年写他依命荐许寂、徐简夫。王元膺后来仍掌亲军且与唐道袭争权。师臣举荐和东宫掌军是不同的职事，委任师友也不能推出太子平日如何研读道经，史书没有相应的起居记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_blockade_shu"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_wangyuanying"
+          ]
+        },
+        {
+          "id": "fd_duguangting_v317_4",
+          "title": "斋醮文章首先写给谁读",
+          "text": "杜光庭传世文集中有为特定施主、宫观与仪式写作的词章。如《谢新殿修金箓道场表》记新殿修道场七昼夜，写开坛和散坛的日序，也记供奉官按礼设拜。这样的篇章既能读措辞，还能辨认施行礼仪的人、场所和时长。朝廷文书记录关于疾病或战事的忧虑时，与礼仪中用来陈告愿望的叙法可以同读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_youzhou_fall"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_wangyuanying"
+          ]
+        },
+        {
+          "id": "fd_duguangting_v317_5",
+          "title": "同名文集为什么有一百卷和十七卷",
+          "text": "《宋史》艺文志记《广成集》一百卷。明道藏收录的传本再经涵芬楼影印，书目见十七卷，恰分三册。书目能证册数、卷次和所据版本，不凭卷数差异判定某篇真伪。后人刊刻，加上异本留存，为今天对读旧文提供了路径。卷一还有《谢恩除户部侍郎兼加阶爵表》，写到后来任户部侍郎。与913年编年记左谏议大夫恰可对读不同授官。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v317_seal_du",
+            "v317_yuan_end"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_wangyuanying"
+          ]
+        },
+        {
+          "id": "fd_duguangting_v317_6",
+          "title": "为什么旁边还可以读永陵石刻",
+          "text": "杜光庭的章表答复特定时事与祈愿，王建永陵石刻又保留了当时人熟悉的乐舞图像。二者一是可辨文辞与篇目，一是制作、埋藏于具体陵址的实物，各自提供前蜀礼仪的线索。例如朝廷授封日期见编年，葬仪所用乐舞仍应另谨慎核对。",
+          "kind": "史实与解读",
+          "sources": [
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "events": [
+            "v316_shu_altar",
+            "v317_seal_du"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "fd_fs_wangyan"
           ]
         }
       ]
@@ -500222,6 +502823,105 @@
         "v316_dez",
         "v315_jin"
       ]
+    },
+    {
+      "from": "fd_zhuwen",
+      "to": "fd_zhuyouwen",
+      "role": "养子，兼管建昌宫与东京留守",
+      "inverse": "授博王号和建昌宫使的养父",
+      "period": "912—913年",
+      "note": "本名康勤，朱温养子。掌建昌宫、留守大梁，912年宫变后被杀，朱友贞即位后恢复其官爵。",
+      "sources": [
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "from": "fd_yougui",
+      "to": "fd_zhuyouqian",
+      "role": "拒召并求晋援的河中节度使",
+      "inverse": "召冀王未果后发军围河中的梁帝",
+      "period": "912—913年",
+      "note": "初名朱简，曾镇陕州，受朱温录为子。朱友珪即位后求晋救河中，朱友贞即位又奉梁年号。",
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "from": "fd_youzheng",
+      "to": "fd_zhuyouqian",
+      "role": "受招抚恢复梁年号的河中节帅",
+      "inverse": "即位后遣使招抚河中的梁帝",
+      "period": "912—913年",
+      "note": "初名朱简，曾镇陕州，受朱温录为子。朱友珪即位后求晋救河中，朱友贞即位又奉梁年号。",
+      "sources": [
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam"
+      ]
+    },
+    {
+      "from": "fd_cunxu",
+      "to": "fd_licunshen",
+      "role": "驻赵州、赴援河中的晋臣",
+      "inverse": "遣往河北与河中应援的晋王",
+      "period": "912—913年",
+      "note": "本姓符，入河东军后改姓李。入李克用义儿军，912年牵制梁军攻蓨县，又奉李存勖命救河中。",
+      "sources": [
+        "v316_chron11",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v316_chron11",
+        "v317_youqian",
+        "v316_dez"
+      ]
+    },
+    {
+      "from": "fd_fs_wangjian",
+      "to": "fd_wangyuanying",
+      "role": "由父亲立储后兼判六军的皇太子",
+      "inverse": "授储位与军职的亲父",
+      "period": "912—913年",
+      "note": "王建次子，初名王宗懿。908年立为太子，后来判六军、开永和府，913年在成都宫城冲突后被杀。",
+      "sources": [
+        "v316_chron11",
+        "v315_shu"
+      ]
+    },
+    {
+      "from": "fd_fs_wangjian",
+      "to": "fd_duguangting",
+      "role": "受广成先生号并荐东宫师友的道士",
+      "inverse": "授官号又令为东宫择师的前蜀帝",
+      "period": "912—913年",
+      "note": "唐末入蜀，受王建礼遇，曾为太子选择师友。传世十七卷《广成集》收有大批斋醮文。",
+      "sources": [
+        "v316_chron11",
+        "v315_shu",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_collection",
+        "v317_song",
+        "v317_du_bio"
+      ]
     }
   ],
   "dynasties": [
@@ -502296,6 +504996,58 @@
             "v316_obj_music",
             "v316_obj_col"
           ]
+        },
+        {
+          "id": "fd-liang-court-hebei",
+          "title": "两都宫变与幽州长围",
+          "text": "912年晋、赵、定从易水进攻幽燕，周德威到幽州城下。朱温为牵制晋，北出洛阳攻枣强、蓨县，枣强城破后居民遭杀。蓨县守住后，梁军退回，晋军继续攻燕。军中征丁、文面和沧州兵变，也让河北的州县与军户感受到不同方向的压力。\n\n同年六月太祖朱温遇害，朱友文也死于大梁。朱友珪先在洛阳即位，次年郊祭改凤历。河中朱友谦拒召求晋、魏州杨师厚逐罗周翰，都改变了军镇对继位者的态度。913年洛阳禁兵再变，朱友贞在大梁受宝即位，恢复乾化，招抚河中。\n\n幽州之外，关隘、牧马处和诸州陆续被晋攻下，卢龙与北面援军联系中断。913年冬晋取幽州，俘刘仁恭，刘守光逃出城后才在燕乐被捕。腊月所记被俘与卢龙改任已在公元914年，结束燕政权要从攻城、失走、改任分别查看。",
+          "sources": [
+            "v316_chron11",
+            "v317_liang",
+            "v317_liang2",
+            "v317_family",
+            "v317_oldfam",
+            "v316_chron11",
+            "v317_chron14",
+            "v316_cun",
+            "v316_dez",
+            "v315_yan",
+            "v316_chron11",
+            "v317_youqian",
+            "v316_dez"
+          ],
+          "readings": [
+            "v317_obj_palace",
+            "v317_obj_hezhong",
+            "v317_obj_hebei",
+            "v317_obj_youzhou"
+          ]
+        },
+        {
+          "id": "fd-shu-southern-913",
+          "title": "广陵旧将、江陵城防与前蜀东宫",
+          "text": "广陵属下原来有杨行密留下的资深州将。宣州李遇拒绝接替，徐温于围城中控制其家属，李遇出降后被杀。迁升州的徐知诰则另选廉吏、招延士人。宋齐丘入幕，给后来南唐的僚属构成留下了可以追溯的起点。\n\n从岳州向江陵用兵，需要水军通过江口。高季昌扩筑江陵外郭，又造船、修城壕、与邻镇互通。吴、楚、荆南会兵之外，两浙还在千秋岭、常州同吴军相争。不同路线里的朝廷任命、军需和州官去留不宜归到一场战事。\n\n前蜀王元膺先获太子名位，继判六军。913年东宫与宿卫在成都相争，王元膺出逃遇害，王建于十月另立王宗衍。参与择师的杜光庭也获前蜀官号。他的《广成集》传世影印本可按目录读斋醮文书，参看成都朝廷礼制与当时文人的往来。",
+          "sources": [
+            "v316_chron11",
+            "v308_wu",
+            "v309_wuyue",
+            "v316_chu",
+            "v316_chron11",
+            "v315_shu",
+            "v316_chron11",
+            "v315_shu",
+            "v317_du_bio",
+            "v317_collection",
+            "v317_catalog",
+            "v317_collection",
+            "v317_song",
+            "v317_du_bio"
+          ],
+          "readings": [
+            "v317_obj_jiang",
+            "v317_obj_heir",
+            "v317_obj_guangcheng"
+          ]
         }
       ],
       "sources": [
@@ -502344,7 +505096,17 @@
         "v316_tomb",
         "v316_music",
         "v316_listed",
-        "v316_liu"
+        "v316_liu",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v317_chron14",
+        "v317_youqian",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_song"
       ]
     },
     {
@@ -518097,7 +520859,8 @@
         "t_aidi",
         "t_zhangwenwei",
         "fd_liuzhijun",
-        "fd_lisizhao"
+        "fd_lisizhao",
+        "fd_zhuyouwen"
       ],
       "events": [
         "v54_p01",
@@ -518135,7 +520898,12 @@
         "v316_lawmaking",
         "v316_camp",
         "v316_baix",
-        "v316_shenji_civilians"
+        "v316_shenji_civilians",
+        "v317_thorn",
+        "v317_tiao",
+        "v317_troops",
+        "v317_canals",
+        "v317_death"
       ],
       "sources": [
         "v54_new",
@@ -518167,7 +520935,13 @@
         "v315_jin",
         "v314_chron",
         "v316_chron11",
-        "v316_liu"
+        "v316_liu",
+        "v317_chron14",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v316_chu"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -518183,16 +520957,36 @@
       "people": [
         "fd_zhuwen",
         "fd_youzheng",
-        "fd_cunxu"
+        "fd_cunxu",
+        "fd_zhuyouqian"
       ],
       "events": [
         "v54_reign_fd_yougui_a",
         "v54_reign_fd_yougui_b",
-        "v54_reign_fd_youzheng_a"
+        "v54_reign_fd_youzheng_a",
+        "v317_gui_reign",
+        "v317_xuzhou_han",
+        "v317_weibo",
+        "v317_guoji",
+        "v317_longxiang",
+        "v317_hezhong",
+        "v317_jie",
+        "v317_xuanling",
+        "v317_fengl",
+        "v317_dongdu",
+        "v317_gui_end"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v315_han",
+        "v317_youqian",
+        "v316_dez"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -518208,7 +521002,8 @@
       "people": [
         "fd_cunxu",
         "fd_yougui",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "fd_zhuyouqian"
       ],
       "events": [
         "v54_p02",
@@ -518218,14 +521013,31 @@
         "v54_m02",
         "v54_e02",
         "v54_s02",
-        "v105fd_liang_exams"
+        "v105fd_liang_exams",
+        "v317_zhen_reign",
+        "v317_friend",
+        "v317_xiabo",
+        "v317_jiangling"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
         "v54_kaogu",
         "v54_old",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v316_chron11",
+        "v317_liang",
+        "v317_liang2",
+        "v317_family",
+        "v317_oldfam",
+        "v317_youqian",
+        "v317_chron14",
+        "v316_cun",
+        "v316_dez",
+        "v315_yan",
+        "v308_wu",
+        "v309_wuyue",
+        "v316_chu"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -518243,7 +521055,8 @@
         "fd_sang_weihan",
         "fd_fs_wangyan",
         "fd_wang_pu",
-        "fd_lisizhao"
+        "fd_lisizhao",
+        "fd_licunshen"
       ],
       "events": [
         "v54_p02",
@@ -518259,7 +521072,11 @@
         "v316_cun",
         "v316_sizh",
         "v316_dez",
-        "v315_jin"
+        "v315_jin",
+        "v316_chron11",
+        "v317_chron14",
+        "v315_yan",
+        "v317_youqian"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -518616,7 +521433,13 @@
         "v316_wu_selection",
         "v316_xiangya",
         "v316_qianzhou",
-        "v316_wu_title"
+        "v316_wu_title",
+        "v317_xuan",
+        "v317_sheng",
+        "v317_liai",
+        "v317_yue",
+        "v317_qianqiu",
+        "v317_chang"
       ],
       "sources": [
         "v54_new",
@@ -518626,7 +521449,10 @@
         "v54_npm",
         "v315_chron07",
         "v316_chron09",
-        "v308_wu"
+        "v308_wu",
+        "v316_chron11",
+        "v309_wuyue",
+        "v316_chu"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -519093,7 +521919,8 @@
         "v315_yue_retake",
         "v316_lang_li",
         "v316_tea_offices",
-        "v316_chu_office"
+        "v316_chu_office",
+        "v317_marriage"
       ],
       "sources": [
         "v54_new",
@@ -519108,7 +521935,9 @@
         "v309_wuyue",
         "v315_shu",
         "v316_chron09",
-        "v316_chu"
+        "v316_chu",
+        "v316_chron11",
+        "v317_chron14"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -519257,7 +522086,9 @@
       "people": [
         "fd_fs_wangyan",
         "fd_zhuwen",
-        "fd_yougui"
+        "fd_yougui",
+        "fd_wangyuanying",
+        "fd_duguangting"
       ],
       "events": [
         "v54_reign_fd_fs_wangjian_a",
@@ -519276,7 +522107,11 @@
         "v316_shu_heir",
         "v316_calendar",
         "v316_yongping_break",
-        "v316_qingni"
+        "v316_qingni",
+        "v317_seal_du",
+        "v317_blockade_shu",
+        "v317_yuan_end",
+        "v317_shu_heir"
       ],
       "sources": [
         "v54_new",
@@ -519295,7 +522130,11 @@
         "v316_chron09",
         "v316_chron11",
         "v316_liu",
-        "v315_han"
+        "v315_han",
+        "v317_du_bio",
+        "v317_collection",
+        "v317_catalog",
+        "v317_song"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },

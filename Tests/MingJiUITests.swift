@@ -6736,6 +6736,92 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV317LiangAccessionDistinguishesConcealedDeathFromEnthronement() {
+        let app = openSearchEvent("朱友珪发丧", id: "v317_gui_reign")
+        XCTAssertTrue(app.staticTexts["乾化二年六月5日（912）"].exists)
+        assertReadingText("《新五代史》家人传写六月既望", also: "采用编年的即位日", in: app)
+        shot("v317-gui-accession", app)
+        openEventGuide("v317_obj_palace", title: "后梁两次宫变怎样牵动东西两都", in: app)
+        assertReadingText("次日宫中传出假诏", also: "公开发丧并即位", in: app)
+        let person = app.buttons["explore_fd_zhuyouwen"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "朱友文")
+        shot("v317-youwen-profile", app)
+    }
+
+    @MainActor func testV317CaptureCarriesTheCivilYearAcrossLunarDecember() {
+        let app = openSearchEvent("刘守光在燕乐被捕", id: "v317_yanguards")
+        XCTAssertTrue(app.staticTexts["天祐十年十二月6日（914）"].exists)
+        shot("v317-yanguards-date", app)
+        openEventGuide("v317_obj_youzhou", title: "幽州为何守到两年后的冬天", in: app)
+        assertReadingText("梁末帝纪写在十二月", also: "已跨入公元914年", in: app)
+        shot("v317-youzhou-chronology", app)
+    }
+
+    @MainActor func testV317TombSearchRetainsRecordedCountyAndUncertainLocation() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("朱温宣陵")
+        let tomb = app.buttons["search_tomb_v317_xuanling_tomb"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("后梁宣陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["史书记作河南府伊阙县。墓室的现代确切位置另待实物证据。"].exists)
+        assertReadingText("本纪注文补古县名", also: "祔入宣陵", in: app)
+        shot("v317-xuanling", app)
+    }
+
+    @MainActor func testV317WangYuanyingLinksPalaceConflictAndPrinceProfile() {
+        let app = openSearchEvent("王元膺在龙跃池附近被杀", id: "v317_yuan_end")
+        openEventGuide("v317_obj_heir", title: "前蜀东宫为何从开府掌军走到宫城兵争", in: app)
+        assertReadingText("作元坦", also: "作宗坦", in: app)
+        assertReadingText("史书中的谋反指控", also: "当事人言辞", in: app)
+        let prince = app.buttons["explore_fd_wangyuanying"]
+        revealAboveTabBar(prince, in: app)
+        shot("v317-shu-heir", app)
+        prince.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "王元膺")
+    }
+
+    @MainActor func testV317GuangchengEditionSeparatesTheTwoVolumeCounts() {
+        let app = openSearchEvent("杜光庭进号广成先生", id: "v317_seal_du")
+        openEventGuide("v317_obj_guangcheng", title: "涵芬楼影印道藏本《广成集》", in: app)
+        assertReadingText("BA89395795", also: "影印正统道藏本", in: app)
+        assertReadingText("《广成集》一百卷", also: "现存影印本是十七卷", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let catalogue = app.buttons["source_v317_catalog"]
+        revealAboveTabBar(catalogue, in: app)
+        XCTAssertTrue(catalogue.label.contains("CiNii Books"))
+        shot("v317-guangcheng-sources", app)
+    }
+
+    @MainActor func testV317DynastyGuideLinksGarrisonAndCivilians() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-liang-court-hebei"]
+        reach(chapter, in: app, attempts: 18)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v317_obj_hebei"]
+        revealAboveTabBar(reading, in: app)
+        shot("v317-dynasty-guide", app)
+        reading.tap()
+        assertReadingText("归化军名字相近", also: "顺化", in: app)
+    }
+
     @MainActor func testV316LuzhouConnectsSiegeAndRecovery() {
         let app = openSearchEvent("晋军破上党夹寨", id: "v316_luzhou")
         XCTAssertTrue(app.staticTexts["天祐五年五月1日（908）"].exists)
