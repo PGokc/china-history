@@ -1,5 +1,5 @@
 {
-  "version": 282,
+  "version": 283,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4078,7 +4078,9 @@
         "v308_old",
         "v308_new",
         "v308_yang",
-        "v308_qi"
+        "v308_qi",
+        "v308_next",
+        "v309_old"
       ],
       "dynasty": "tang"
     },
@@ -4645,7 +4647,11 @@
         "v305_campaign",
         "v305_return",
         "v305_old",
-        "v305_cal"
+        "v305_cal",
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
       ],
       "dynasty": "tang"
     },
@@ -12440,7 +12446,9 @@
         "v307_xu_bio",
         "v308_chron",
         "v308_new",
-        "v308_wu"
+        "v308_wu",
+        "v308_next",
+        "v309_wuyue"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12508,7 +12516,10 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v308_next",
+        "v309_li_bian",
+        "v309_adoption_study"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12951,7 +12962,12 @@
         "v54_zztj",
         "v308_chron",
         "v308_hang",
-        "v308_wu_yue"
+        "v308_wu_yue",
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue",
+        "v309_iron"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13187,7 +13203,11 @@
       "note": "人物经历按正史与作品材料交叉核对，后世传说不作确定事实。",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v308_next",
+        "v308_new",
+        "v309_dong",
+        "v309_wuyue"
       ],
       "dynasty": "five_dynasties"
     },
@@ -33677,7 +33697,9 @@
         "v308_chron",
         "v308_old",
         "v308_new",
-        "v308_qi"
+        "v308_qi",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -33794,7 +33816,11 @@
         "v307_new",
         "v307_wang_bio",
         "v306_city",
-        "v307_sun"
+        "v307_sun",
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
       ]
     },
     {
@@ -33912,7 +33938,9 @@
         "v308_new",
         "v308_min",
         "v308_wang_study",
-        "v308_tomb_wang"
+        "v308_tomb_wang",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -34111,7 +34139,8 @@
         "v308_qi",
         "v307_chron",
         "v308_yang",
-        "v308_next"
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -34133,7 +34162,8 @@
         "v308_qi",
         "v306_xingyuan",
         "v308_court_bios",
-        "v308_next"
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -34192,7 +34222,9 @@
         "v308_new",
         "v308_chu",
         "v307_chron",
-        "v308_wu"
+        "v308_wu",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -34331,6 +34363,166 @@
         "v308_new",
         "v308_west_bios",
         "v307_chron"
+      ]
+    },
+    {
+      "id": "t_wangke_hezhong",
+      "name": "王珂",
+      "call": "河中军所推的王重荣嗣子",
+      "summary": "本为王重简之子，出继王重荣。王重盈卒后军中先推留后，李克用援请，朝廷稍后正式授节。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v308_new"
+      ]
+    },
+    {
+      "id": "t_wanggong_baoyi",
+      "name": "王珙",
+      "call": "以陕州保义军争河中节旄者",
+      "summary": "王重盈之子，与弟王瑶反对河中军推举王珂。获邠、岐、华三镇表荐，仍未获得河中。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v308_new"
+      ]
+    },
+    {
+      "id": "t_dongchang_zhedong",
+      "name": "董昌",
+      "call": "从浙东节帅到越州自立称帝",
+      "summary": "曾主杭州兵、领浙东军，钱镠早年是其部将。乾宁二年在越州自立，次年越州败亡，死法存异载。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue",
+        "v306_new",
+        "v308_chron",
+        "v308_new",
+        "v309_iron"
+      ]
+    },
+    {
+      "id": "t_xuewang_zhirou",
+      "name": "李知柔",
+      "call": "嗣薛王，在石门行在领中枢应急事务",
+      "summary": "兼理度支与盐铁。昭宗离京时到莎城，受命权知中书，后来又回京布置守卫，赴岭南受任曾在途中遭拒。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_noble",
+        "v307_calendar"
+      ]
+    },
+    {
+      "id": "t_lixi_zhaozong",
+      "name": "李谿",
+      "call": "任相制书曾遭拦、复命后死于都亭驿",
+      "summary": "史书也写作李磎。由翰林获制拜相，首命被阻；乾宁二年再授官，三镇入京后与韦昭度一同遇害。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ]
+    },
+    {
+      "id": "t_zhangchengye",
+      "name": "张承业",
+      "call": "从昭宗使者到河东监军",
+      "summary": "同州人，本姓康。乾宁年间受命往河东，之后在李克用及李存勖军府掌留守与财赋。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_chengye",
+        "v309_chengye_old",
+        "v309_old"
+      ]
+    },
+    {
+      "id": "t_luohongxin",
+      "name": "罗弘信",
+      "call": "由魏博牙军推立的节帅",
+      "summary": "先容河东援军借路东行，因地境被扰及汴军交涉转攻李存信部，魏博继而向汴州靠拢。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_north_bios",
+        "v309_weibo_bios",
+        "v307_calendar",
+        "v308_new"
+      ]
+    },
+    {
+      "id": "t_liurengong",
+      "name": "刘仁恭",
+      "call": "由卢龙戍将转领幽州军府",
+      "summary": "蔚州戍卒谋返，攻幽州不成，转奔河东。李克用取幽州后表他为留后，唐廷另下正式任命。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_north_bios",
+        "v308_chron",
+        "v309_weibo_bios"
       ]
     }
   ],
@@ -50216,6 +50408,84 @@
       "title": "宝鸡市文物局·李茂贞墓考古与展示说明",
       "url": "https://wwj.baoji.gov.cn/col12953/col12954/col12980/202311/t20231116_840170.html",
       "note": "区分发掘所见、景区石像生复制与增绘的墓道壁画，并说明两座墓室的不同复建情况。"
+    },
+    {
+      "id": "v309_old",
+      "title": "《旧唐书》卷二十上·昭宗本纪乾宁二年、三年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上#乾寧二年",
+      "note": "对照三镇入京、昭宗驻华州、宗庙仪礼和越州之役的纪月。"
+    },
+    {
+      "id": "v309_hezhong",
+      "title": "《旧唐书》卷一百八十二·王重荣及王珂",
+      "url": "https://zh.wikisource.org/wiki/舊唐書_(四庫全書本)/卷182",
+      "note": "写王珂出继生叔王重荣、王珙争位以及河中与河东的战时关系。"
+    },
+    {
+      "id": "v309_dong",
+      "title": "《新唐书》卷二百二十五下·董昌传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷225下#董昌",
+      "note": "查看董昌任浙东长官、向朝廷进贡、自立及败亡的另一叙法。"
+    },
+    {
+      "id": "v309_wuyue",
+      "title": "《新五代史》卷六十七·吴越世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷67",
+      "note": "对照钱镠由董昌部将到出讨越州，及其兼领两镇的过程。"
+    },
+    {
+      "id": "v309_chengye",
+      "title": "《新五代史》卷三十八·张承业传",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷38#張承業",
+      "note": "述张承业由内侍奉使入河东，以及唐亡后在晋军理财任事。"
+    },
+    {
+      "id": "v309_chengye_old",
+      "title": "《旧五代史》卷七十二·张承业传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷72",
+      "note": "核对张承业的本姓与籍贯、晚唐赴河东和任监军的经历。"
+    },
+    {
+      "id": "v309_noble",
+      "title": "《新唐书》卷八十一·薛王宗室",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷081",
+      "note": "辨李知柔的嗣薛王身份与出任清海军。"
+    },
+    {
+      "id": "v309_li_bian",
+      "title": "《新五代史》卷六十二·南唐世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷62",
+      "note": "记录李昪少孤、先后受杨行密和徐温收养，并写其随后改名。"
+    },
+    {
+      "id": "v309_adoption_study",
+      "title": "陈弱水《唐末五代政治史料中所见之民间社会情状与军中风习》",
+      "url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article%2Fpdf%2F9172#page=11",
+      "note": "第11页以李昪为例对比收养叙事的来源与可信度。"
+    },
+    {
+      "id": "v309_weibo_bios",
+      "title": "《新唐书》卷二百一十·魏博罗弘信传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷210#羅弘信",
+      "note": "交代魏博军中推立罗弘信，以及其借道、归附与授爵。"
+    },
+    {
+      "id": "v309_iron",
+      "title": "中国国家博物馆·钱镠铁券",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252287.shtml",
+      "note": "馆藏原件有实物图与尺寸，著录制于唐昭宗乾宁四年八月。"
+    },
+    {
+      "id": "v309_iron_study",
+      "title": "中国国家博物馆·《护身铁券传千载》",
+      "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33172.shtml",
+      "note": "赵永介绍铁券形制、赐予对象、铭文条款及流传经过。"
+    },
+    {
+      "id": "v309_iron_reply",
+      "title": "《全唐文》卷一百三十·钱镠《谢铁券表》",
+      "url": "https://ctext.org/wiki.pl?chapter=653342&if=gb&remap=gb",
+      "note": "这是受赐者的谢表，和当年铁券上的授予文字可相互对照。"
     }
   ],
   "relations": [
@@ -193237,7 +193507,8 @@
       ],
       "objects": [
         "v308_obj_xingyuan",
-        "v307_obj_qingzhou"
+        "v307_obj_qingzhou",
+        "v309_obj_huazhou"
       ]
     },
     {
@@ -193532,7 +193803,8 @@
         "v308_wu_yue"
       ],
       "objects": [
-        "v308_obj_city"
+        "v308_obj_city",
+        "v309_obj_dong_chang"
       ]
     },
     {
@@ -193626,7 +193898,8 @@
       ],
       "objects": [
         "v308_obj_court",
-        "v308_obj_qi_tomb"
+        "v308_obj_qi_tomb",
+        "v309_obj_huazhou"
       ]
     },
     {
@@ -193657,7 +193930,8 @@
         "v308_qi"
       ],
       "objects": [
-        "v308_obj_court"
+        "v308_obj_court",
+        "v309_obj_capital"
       ]
     },
     {
@@ -193892,7 +194166,8 @@
         "v308_chu"
       ],
       "objects": [
-        "v308_obj_huainan"
+        "v308_obj_huainan",
+        "v309_obj_tanzhou"
       ]
     },
     {
@@ -193950,7 +194225,8 @@
         "v308_old"
       ],
       "objects": [
-        "v308_obj_court"
+        "v308_obj_court",
+        "v309_obj_capital"
       ]
     },
     {
@@ -194099,9 +194375,1469 @@
       ],
       "objects": [
         "v308_obj_hebei",
-        "v308_obj_calendar_guide"
+        "v308_obj_calendar_guide",
+        "v309_obj_hezhong_succession"
       ],
       "lunarYear": 894
+    },
+    {
+      "id": "v309_hezhong_loss",
+      "kind": "历史事件",
+      "year": "乾宁二年正月（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "王重盈卒，河中军推王珂为留后",
+      "body": "护国军节度使王重盈去世，军中请以行军司马王珂知留后。王珂本为王重简子，出继王重荣。",
+      "impact": "河中旧帅的亲生子与先帅嗣子分别获得不同部众支持。",
+      "people": [
+        "t_zhaozong",
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangke_hezhong": "由军中推主军府",
+        "t_wanggong_baoyi": "王重盈子，随后争继任"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession"
+      ]
+    },
+    {
+      "id": "v309_liuren_leave",
+      "kind": "历史事件",
+      "year": "乾宁二年二月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "李克用表刘仁恭为卢龙留后",
+      "body": "河东军于前一唐历年十二月进入幽州。乾宁二年初，李克用表刘仁恭暂主卢龙，留兵驻守后回晋阳。",
+      "impact": "请封和正式任命相隔数月。",
+      "people": [
+        "t_zhaozong",
+        "t_liurengong",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liurengong": "留主幽州",
+        "t_likeyong": "表奏并留军"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_north_bios",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession",
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v309_claimants",
+      "kind": "历史事件",
+      "year": "乾宁二年二月（旧纪）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "王珙、王瑶起兵争河中节旄",
+      "body": "王重盈子王珙、王瑶反对王珂承继，举兵并上表，否认其出继资历。王珂则向李克用求援。",
+      "impact": "王氏出继关系见于列传。否认其出身是争夺者的攻讦。",
+      "people": [
+        "t_zhaozong",
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangke_hezhong": "获河中军推举",
+        "t_wanggong_baoyi": "表争河中",
+        "t_likeyong": "听王珂请援"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession"
+      ]
+    },
+    {
+      "id": "v309_li_xi_returns",
+      "kind": "历史事件",
+      "year": "乾宁二年二月（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "李谿再次受命为相",
+      "body": "此前宰相制书在殿上宣读时被刘崇鲁阻拦。昭宗重李谿文章，再授户部侍郎、同平章事。",
+      "impact": "上次制命未行，这次重新任命，继而又遭邠、岐来表反对。",
+      "people": [
+        "t_zhaozong",
+        "t_lixi_zhaozong",
+        "t_cuizhaowei"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_lixi_zhaozong": "奉诏再次入相",
+        "t_cuizhaowei": "经地方关系阻止李谿任相"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ],
+      "objects": [
+        "v309_obj_capital"
+      ]
+    },
+    {
+      "id": "v309_dong_claims",
+      "kind": "历史事件",
+      "year": "乾宁二年二月3日（编年）（895）",
+      "sortYear": 895,
+      "category": "文化",
+      "title": "董昌在越州称帝，列陈祥瑞",
+      "body": "编年在二月辛卯记董昌登越州子城门楼称帝，自号大越罗平国，改元顺天；旧纪系于三月，记罗平国、大圣。",
+      "impact": "国号、年号和庆典是自立的政治表达；奇鸟等说法来自祥瑞宣扬。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "登楼自立",
+        "fd_wy_qianliu": "稍后率军劝其退号"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_dong_chang"
+      ]
+    },
+    {
+      "id": "v309_first_yuezhou",
+      "kind": "历史事件",
+      "year": "乾宁二年二月（编年）（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "钱镠到迎恩门劝董昌归旧职",
+      "body": "钱镠先移书劝董昌，继而带兵到越州。董昌交出吴瑶等人并请待罪，向钱镠军出钱，钱镠退兵上报。",
+      "impact": "这次到越州而退早于正式讨董昌的授职。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu",
+        "t_dongchang_zhedong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "至越州后撤军",
+        "t_dongchang_zhedong": "交人请待罪"
+      },
+      "sources": [
+        "v308_next",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_dong_chang"
+      ]
+    },
+    {
+      "id": "v309_hezhong_order",
+      "kind": "历史事件",
+      "year": "乾宁二年三月（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "朝廷拟以崔胤代掌河中",
+      "body": "王珙、王瑶请另命河中节帅，昭宗一度授崔胤。李克用表请王珂，邠、岐、华方面转请以王珙代王珂。",
+      "impact": "任崔胤没有结束河中的军府争执，也未使双方停止求援。",
+      "people": [
+        "t_zhaozong",
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangke_hezhong": "仍在本镇待授",
+        "t_wanggong_baoyi": "请唐廷另定河中主",
+        "t_likeyong": "上表保荐王珂"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession"
+      ]
+    },
+    {
+      "id": "v309_hao_family",
+      "kind": "历史事件",
+      "year": "乾宁二年三月（编年）（895）",
+      "sortYear": 895,
+      "category": "社会",
+      "title": "濠州被取，李氏孤儿后来入徐温家",
+      "body": "杨行密攻濠州后，军士取得徐州李氏一子。编年在此处叙杨行密先收之、后交徐温收养，名知诰。",
+      "impact": "此人后来复本姓为李昪。两部史书的幼年叙述有差别，这里保存编年所呈现的战地收养背景。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "fd_xuwen",
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "先收养",
+        "fd_xuwen": "继为养父",
+        "fd_nt_bian": "年少进入军中家庭"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v309_li_bian",
+        "v309_adoption_study"
+      ],
+      "objects": [
+        "v309_obj_adoption"
+      ]
+    },
+    {
+      "id": "v309_shouzhou",
+      "kind": "历史事件",
+      "year": "乾宁二年四月（编年）（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "杨行密部取寿州，遣朱延寿守城",
+      "body": "朱延寿攻下寿州，杨行密使其暂主州。汴兵来攻，淮南军再守城反击。",
+      "impact": "泗州转附以后，淮南沿淮取得新据点，地方军队继续争夺沿河通道。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "主持攻守安排",
+        "t_zhuwen": "派兵反攻寿州"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v309_obj_weibo",
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v309_first_pardon",
+      "kind": "历史事件",
+      "year": "乾宁二年四月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "朝廷先释董昌，钱镠随后请求征讨",
+      "body": "有司称董昌以往勤于贡输、近日行事疑有病，朝廷命赦。钱镠又以董昌称帝为由，请用本镇兵讨伐。",
+      "impact": "昭宗先赦与准讨之间有上表往复。疾病是奏报中用来解释宽免的说法。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "先得宽免",
+        "fd_wy_qianliu": "以称帝为由请讨"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_dong_chang"
+      ]
+    },
+    {
+      "id": "v309_jianfeng_seal",
+      "kind": "历史事件",
+      "year": "乾宁二年四月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "唐廷授刘建锋武安节度使",
+      "body": "刘建锋取潭州称留后后，朝廷正式授武安节度使；马殷留在其麾下主军。",
+      "impact": "地方首领进府及受唐廷差遣各自为节点。",
+      "people": [
+        "t_zhaozong",
+        "t_liujianfeng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liujianfeng": "由留后获授旌节",
+        "fd_chu_mayin": "主内外马步军"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v308_chu"
+      ],
+      "objects": [
+        "v309_obj_tanzhou",
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v309_anfu_gate",
+      "kind": "历史事件",
+      "year": "乾宁二年五月8日（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "王行瑜、李茂贞、韩建拥兵到安福门",
+      "body": "五月甲子，三镇领兵入京，昭宗在安福门问其不俟诏命而带兵赴京的缘由。京中居民有出逃者。",
+      "impact": "三镇入京涉及河中军府，也插入朝廷任相等事务。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxingyu",
+        "t_limaozhen",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxingyu": "带邠兵入朝",
+        "t_limaozhen": "带凤翔兵入朝",
+        "t_hanjian_huazhou": "在楼下陈说缘由"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_capital",
+        "v309_obj_hezhong_succession"
+      ]
+    },
+    {
+      "id": "v309_duting",
+      "kind": "历史事件",
+      "year": "乾宁二年五月8日（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "韦昭度和李谿在都亭驿被杀",
+      "body": "三镇指责韦昭度与李谿。旧纪叙先有贬命，后遭杀害；编年称昭宗未准杀，两人当日就在都亭驿遇害。",
+      "impact": "用兵者提出的罪状与诏书程序需各据出处。",
+      "people": [
+        "t_zhaozong",
+        "t_weizhaodu",
+        "t_lixi_zhaozong",
+        "t_limaozhen",
+        "t_wangxingyu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_weizhaodu": "在驿遇害",
+        "t_lixi_zhaozong": "在驿遇害",
+        "t_limaozhen": "入京请杀二人",
+        "t_wangxingyu": "参与入朝及杀害"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ],
+      "objects": [
+        "v309_obj_capital"
+      ]
+    },
+    {
+      "id": "v309_jiangzhou",
+      "kind": "历史事件",
+      "year": "乾宁二年五月（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "李克用南下攻取绛州，王瑶死",
+      "body": "李克用出兵讨三镇，王瑶拒守绛州，城被河东军攻下，王瑶遇害。",
+      "impact": "河中继任之争发展成河东、关中之间的军事行动。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "南下取绛州",
+        "t_wangke_hezhong": "在河中获河东之援",
+        "t_wanggong_baoyi": "与王瑶共同争位"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession",
+        "v309_obj_weibei"
+      ]
+    },
+    {
+      "id": "v309_qian_campaign",
+      "kind": "历史事件",
+      "year": "乾宁二年六月（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "朝廷正式任钱镠为浙江东道招讨使",
+      "body": "唐廷五月削董昌官爵，编年和新纪在六月记钱镠受浙江东道招讨差遣，随后再发兵。",
+      "impact": "先到越州劝降、中央削董昌官、钱镠领正式招讨为不同步骤。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu",
+        "t_dongchang_zhedong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "领浙东招讨",
+        "t_dongchang_zhedong": "官爵被削"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_dong_chang",
+        "v309_obj_yuezhou"
+      ]
+    },
+    {
+      "id": "v309_kong_recalled",
+      "kind": "历史事件",
+      "year": "乾宁二年六月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "昭宗恢复孔纬部分官阶并再命入相",
+      "body": "三镇入京后，旧相孔纬、张濬又获朝命，孔纬由太子宾客、吏部尚书再进司空同平章事。",
+      "impact": "用人经过与此前讨河东战后的贬任相对照，可见中枢在不同压力下的调整。",
+      "people": [
+        "t_zhaozong",
+        "t_kongwei",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_kongwei": "由贬任重新入相",
+        "t_likeyong": "当时领河东兵南下"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v309_obj_capital"
+      ]
+    },
+    {
+      "id": "v309_market",
+      "kind": "历史事件",
+      "year": "乾宁二年七月4至5日（编年）（895）",
+      "sortYear": 895,
+      "category": "社会",
+      "title": "长安坊市遭掠，禁军争奉车驾",
+      "body": "编年先记王行约、王行实方面劫西市，继记邠、岐两方禁军争引昭宗出京，李继鹏等纵火。旧纪还另写东市被掠。",
+      "impact": "方向、日期在不同记录中各有交代，与893年备战兴平时的市民聚集是两次事件。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxingyu",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxingyu": "邠州方面在京有兵",
+        "t_limaozhen": "凤翔方面有禁军响应"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_shicheng",
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v309_refugees",
+      "kind": "历史事件",
+      "year": "乾宁二年七月6日（编年）（895）",
+      "sortYear": 895,
+      "category": "社会",
+      "title": "昭宗出启夏门，京师民众随行避兵",
+      "body": "夜间乱兵离京后，昭宗出启夏门趋南山莎城，众多居民随着车驾避乱，编年记谷口暑热、也有盗掠。",
+      "impact": "把御驾去处、百官是否赶上、普通居民如何避难并置。编年数字仍需按史书估数看。",
+      "people": [
+        "t_zhaozong",
+        "t_xuewang_zhirou",
+        "t_wangxingyu",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuewang_zhirou": "奔赴行在",
+        "t_wangxingyu": "京畿有邠兵",
+        "t_limaozhen": "京畿有凤翔军"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_shicheng"
+      ]
+    },
+    {
+      "id": "v309_shimen",
+      "kind": "历史事件",
+      "year": "乾宁二年七月9日（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "昭宗移驻石门，令李知柔回京守宫禁",
+      "body": "嗣薛王知柔先到莎城临时主中书、供顿。车驾徙石门后，知柔与刘光裕奉命回京安排守卫。",
+      "impact": "莎城安置扈从和此后的京城宫禁，各有负责官员与地点。",
+      "people": [
+        "t_zhaozong",
+        "t_xuewang_zhirou",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuewang_zhirou": "奉命安置朝廷与守宫",
+        "t_likeyong": "在关中已发兵"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_shicheng",
+        "v309_obj_huiyao"
+      ]
+    },
+    {
+      "id": "v309_wei_chengye",
+      "kind": "历史事件",
+      "year": "乾宁二年八月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "张承业奉使河东军",
+      "body": "昭宗在石门遣供奉官张承业往李克用军中。两部五代史又记张承业曾赴河东，接受监军差遣。",
+      "impact": "此次奉使时间可按编年，传记对监军任职背景与落点另有叙法。",
+      "people": [
+        "t_zhaozong",
+        "t_zhangchengye",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_zhangchengye": "奉命赴李克用军",
+        "t_likeyong": "与行在通使"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_chengye",
+        "v309_chengye_old"
+      ],
+      "objects": [
+        "v309_obj_weibei",
+        "v309_obj_shicheng"
+      ]
+    },
+    {
+      "id": "v309_back_shimen",
+      "kind": "历史事件",
+      "year": "乾宁二年八月27日（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "昭宗自石门回长安",
+      "body": "辛亥，昭宗从石门还京。李克用请还宫并留兵三桥协防，宫室未缮治，昭宗先寓尚书省。",
+      "impact": "返回朝廷驻地与恢复原宫室是不同节点。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_xuewang_zhirou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "提供护卫",
+        "t_xuewang_zhirou": "此前奉命回城筹备防守"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_shicheng",
+        "v309_obj_huiyao"
+      ]
+    },
+    {
+      "id": "v309_two_seals",
+      "kind": "历史事件",
+      "year": "乾宁二年八月（编年）（895）",
+      "sortYear": 895,
+      "category": "政治",
+      "title": "王珂和刘仁恭分别正式受节",
+      "body": "编年在昭宗回京前后记唐廷以护国留后王珂、卢龙留后刘仁恭各领本镇节度。",
+      "impact": "两人均先实际暂主本军，正式得到授节是在后。",
+      "people": [
+        "t_zhaozong",
+        "t_wangke_hezhong",
+        "t_liurengong",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangke_hezhong": "领护国军",
+        "t_liurengong": "领卢龙军",
+        "t_likeyong": "先前表请或主持其任"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v308_north_bios"
+      ],
+      "objects": [
+        "v309_obj_hezhong_succession",
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v309_advance_ning",
+      "kind": "历史事件",
+      "year": "乾宁二年十月（编年）（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "河东军攻梨园，邠宁弃多处营寨",
+      "body": "李克用诸将围梨园，王行瑜方面在守备和粮食受损后撤走。王行约、王行实随后焚宁州出奔。",
+      "impact": "营寨、州治和邠宁军府逐步失守，可分段读。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_wangxingyu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "令军进据梨园",
+        "t_wangxingyu": "失外围据点"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "objects": [
+        "v309_obj_weibei"
+      ]
+    },
+    {
+      "id": "v309_yu_dies",
+      "kind": "历史事件",
+      "year": "乾宁二年十一月（编年）（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "王行瑜弃邠州，奔庆州境被杀",
+      "body": "龙泉失利后王行瑜退入邠州，后带家人出逃，遭部下杀死。李克用进城封府库，临时派军将抚城。",
+      "impact": "新纪写丁卯王行瑜伏诛，旧纪另系壬寅出走。此条保留两者对日期的不同记法。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxingyu",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxingyu": "弃城后死于途中",
+        "t_likeyong": "入邠州并奏荐苏文建"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "objects": [
+        "v309_obj_weibei"
+      ]
+    },
+    {
+      "id": "v309_jin_wang",
+      "kind": "历史事件",
+      "year": "乾宁二年十二月13日（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "李克用进封晋王，未继续讨凤翔",
+      "body": "编年乙未记朝廷进李克用爵晋王，当时已入西历896年初。他在渭北另托李袭吉请讨李茂贞，昭宗命停兵，并免他入朝。",
+      "impact": "邠州归附以后，朝廷重新权衡凤翔与河东在关中的兵力。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "受封而奉诏还镇",
+        "t_limaozhen": "在凤翔保有兵权"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_weibei"
+      ],
+      "lunarYear": 895
+    },
+    {
+      "id": "v309_yan_yun_fields",
+      "kind": "历史事件",
+      "year": "乾宁二年末（编年）（895）",
+      "sortYear": 895,
+      "category": "经济",
+      "title": "兗、郓受兵，耕作财力受损",
+      "body": "朱全忠反复进兵，编年称州中居民失去耕稼、财力俱弊。两镇向河东告急，李克用遣史俨、李承嗣循魏博道路东援。",
+      "impact": "借道与粮产是围城能否维持的条件，城尚未破而乡里已受兵。",
+      "people": [
+        "t_zhaozong",
+        "t_zhuwen",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_zhuwen": "不断攻兗郓",
+        "t_likeyong": "遣军借魏博路增援"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v309_obj_weibo"
+      ]
+    },
+    {
+      "id": "v309_weibo_turns",
+      "kind": "历史事件",
+      "year": "乾宁三年闰正月（编年）（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "魏博袭击李存信军，借道中断",
+      "body": "罗弘信认为河东军既侵扰当地，又可能吞并魏地，趁夜击破屯莘县的李存信军；前一批援军回晋之路受阻。",
+      "impact": "编年系闰正月，旧纪系正月。魏博此后转向汴州，兗郓少一条来自河东的援路。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_luohongxin",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "所遣援军受阻",
+        "t_luohongxin": "率魏博军反击",
+        "t_zhuwen": "游说魏博转向"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_weibo"
+      ]
+    },
+    {
+      "id": "v309_yue_ren",
+      "kind": "历史事件",
+      "year": "乾宁三年二月（编年）（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "顾全武破石城，唐廷一度再赦董昌",
+      "body": "顾全武、许再思击败董昌守石城的汤臼。昭宗因杨行密请而复董昌官爵，钱镠继续出兵。",
+      "impact": "纸面的赦令没有让行营立即停战。",
+      "people": [
+        "t_zhaozong",
+        "fd_gu_cheng",
+        "fd_wy_qianliu",
+        "t_dongchang_zhedong",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_gu_cheng": "进军石城",
+        "fd_wy_qianliu": "未受停战安排",
+        "t_dongchang_zhedong": "一度复官",
+        "fd_wu_xingmi": "为董昌表请"
+      },
+      "sources": [
+        "v308_next",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_yuezhou",
+        "v309_obj_dong_chang"
+      ]
+    },
+    {
+      "id": "v309_huazhou_flood",
+      "kind": "历史事件",
+      "year": "乾宁三年四月（编年）（896）",
+      "sortYear": 896,
+      "category": "经济",
+      "title": "河涨危及滑州，朱全忠令决水分流",
+      "body": "黄河水涨危及滑州城，朱全忠令疏决分为两道，夹城向东。编年接着记水害加重。",
+      "impact": "这是一次守城条件下的河防措施；材料没给分流水道的实测宽度或受灾户数。",
+      "people": [
+        "t_zhaozong",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_zhuwen": "下令分水"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old"
+      ],
+      "objects": [
+        "v309_obj_weibo"
+      ]
+    },
+    {
+      "id": "v309_jianfeng_killed",
+      "kind": "历史事件",
+      "year": "乾宁三年四月（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "刘建锋被杀，军中先迎张佶",
+      "body": "陈赡杀刘建锋，诸将杀陈赡后请行军司马张佶为留后。张佶后因伤和军政安排，派人召仍在邵州战区的马殷。",
+      "impact": "唐廷旧任命因军变中断，孙儒旧部的继任经过另有数次推让。",
+      "people": [
+        "t_zhaozong",
+        "t_liujianfeng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liujianfeng": "在军府遇害",
+        "fd_chu_mayin": "在邵州，继而获召"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_chu"
+      ],
+      "objects": [
+        "v309_obj_tanzhou"
+      ]
+    },
+    {
+      "id": "v309_yuyao",
+      "kind": "历史事件",
+      "year": "乾宁三年四月（编年）（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "袁邠以余姚降钱镠，越州外围失守",
+      "body": "顾全武与许再思先邀击余姚援军，袁邠随后以余姚降钱镠，二将进抵越州。",
+      "impact": "越州守方先失外围驻地。次月才有外郭被破及交印。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_gu_cheng",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "外援与州境受压",
+        "fd_gu_cheng": "进抵越州",
+        "fd_wy_qianliu": "接受余姚降附"
+      },
+      "sources": [
+        "v308_next",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_yuezhou"
+      ]
+    },
+    {
+      "id": "v309_suzhou",
+      "kind": "历史事件",
+      "year": "乾宁三年五月3日（编年）（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "杨行密取苏州，钱镠拟召顾全武",
+      "body": "常熟镇使陆郢以苏州应淮南，刺史成及被俘。钱镠听说后想召顾全武，顾全武建议先取越州。",
+      "impact": "苏州与越州两地在同月相互牵动；苏州易手没有使越州攻城立刻中止。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "fd_wy_qianliu",
+        "fd_gu_cheng"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "据苏州",
+        "fd_wy_qianliu": "考虑调兵",
+        "fd_gu_cheng": "继续主攻越州"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v307_calendar",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_yuezhou",
+        "v307_obj_navy"
+      ]
+    },
+    {
+      "id": "v309_guo",
+      "kind": "历史事件",
+      "year": "乾宁三年五月15日（编年）（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "顾全武攻入越州外郭，牙城仍守",
+      "body": "甲午夜急攻，次晨乙未克外郭。《资治通鉴》记董昌仍据军府牙城，后续另列交印；新纪在乙未连书董昌伏诛。",
+      "impact": "外郭打开后，城内军府尚未立刻交出印信。",
+      "people": [
+        "t_zhaozong",
+        "fd_gu_cheng",
+        "t_dongchang_zhedong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_gu_cheng": "军队攻陷外郭",
+        "t_dongchang_zhedong": "留守牙城"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v309_dong",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_yuezhou"
+      ]
+    },
+    {
+      "id": "v309_dong_yin",
+      "kind": "历史事件",
+      "year": "乾宁三年五月18日（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "董昌交出牌印，移到清道坊",
+      "body": "编年记戊戌，钱镠令董昌旧将骆团以致仕之说劝交牌印，董昌从牙城移居清道坊。",
+      "impact": "交印在越州外郭被攻破以后、编年记董昌遇害以前。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "交牌印迁居清道坊",
+        "fd_wy_qianliu": "使骆团说降"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v309_dong",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_yuezhou"
+      ]
+    },
+    {
+      "id": "v309_dong_death",
+      "kind": "历史事件",
+      "year": "乾宁三年五月19日（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "董昌押送途中身亡，史书有不同记载",
+      "body": "编年己亥条记吴璋押董昌往杭州，途中将其杀死；《新唐书》列传亦记被杀，《新五代史》则记董昌投水而死。",
+      "impact": "外郭陷落与死法异载并列保留。旧纪将平越州系于四月。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_gu_cheng",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "被押送后身亡",
+        "fd_gu_cheng": "派兵押送",
+        "fd_wy_qianliu": "越州胜方主帅"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_dong",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_yuezhou",
+        "v309_obj_dong_chang",
+        "v54_obj_qianling"
+      ]
+    },
+    {
+      "id": "v309_rice_yue",
+      "kind": "历史事件",
+      "year": "乾宁三年五月（编年）（896）",
+      "sortYear": 896,
+      "category": "经济",
+      "title": "钱镠在越州发库赏军、开仓赈贫",
+      "body": "编年记围城之中董昌加征民间钱帛，军粮却减少。城破后钱镠分库帛犒军，取仓储赈济贫乏。",
+      "impact": "可从同一地的仓库看围城征取和战后救济；编年所述积储数量另需材料校验。",
+      "people": [
+        "t_zhaozong",
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_dongchang_zhedong": "围城中继续征敛",
+        "fd_wy_qianliu": "战后发库开仓"
+      },
+      "sources": [
+        "v308_next",
+        "v309_dong",
+        "v309_wuyue"
+      ],
+      "objects": [
+        "v309_obj_yuezhou"
+      ]
+    },
+    {
+      "id": "v309_zhangyi_yields",
+      "kind": "历史事件",
+      "year": "乾宁三年五月（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "张佶让湖南留后于马殷",
+      "body": "马殷令李琼留攻邵州，自己回潭州。张佶将他请到府上，当众交代留后事务，再回邵州参与军事。",
+      "impact": "新纪在四月记刘建锋遇害并马殷称留后，编年将实际回府交接分开。",
+      "people": [
+        "t_zhaozong",
+        "fd_chu_mayin",
+        "t_liujianfeng"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_chu_mayin": "由邵州回潭州主府",
+        "t_liujianfeng": "此前在府中遇害"
+      },
+      "sources": [
+        "v308_next",
+        "v308_new",
+        "v308_chu"
+      ],
+      "objects": [
+        "v309_obj_tanzhou"
+      ]
+    },
+    {
+      "id": "v309_xuanwei_end",
+      "kind": "历史事件",
+      "year": "乾宁三年五月（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "崔昭纬再次求援汴州，途中被诛",
+      "body": "罢相后崔昭纬再贬梧州，求援朱全忠。编年在本年五月写朝廷派使令其死，使者在荆南追上并斩之。",
+      "impact": "三镇入京的政治追责延至下一年，时间与韦昭度、李谿在京遇害不同。",
+      "people": [
+        "t_zhaozong",
+        "t_cuizhaowei",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_cuizhaowei": "贬途中遇害",
+        "t_zhuwen": "崔昭纬求援对象"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ],
+      "objects": [
+        "v309_obj_capital"
+      ]
+    },
+    {
+      "id": "v309_louguan",
+      "kind": "历史事件",
+      "year": "乾宁三年六月（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "凤翔军逼京畿，官军在娄馆败退",
+      "body": "昭宗扩充近卫并交诸王领军，李茂贞以此为威胁，请带兵入朝。凤翔军至近畿，朝廷军在娄馆战败。",
+      "impact": "部分京师居民先往山谷避兵，朝廷接着需要决定出京路线。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "率军推进",
+        "t_hanjian_huazhou": "下一阶段劝驻华州"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "objects": [
+        "v309_obj_huazhou"
+      ]
+    },
+    {
+      "id": "v309_depart_wei",
+      "kind": "历史事件",
+      "year": "乾宁三年七月13日（编年）（896）",
+      "sortYear": 896,
+      "category": "社会",
+      "title": "昭宗出长安到渭北，计划经鄜州赴河东",
+      "body": "辛卯下诏往鄜州，壬辰已至渭北。此前延王建议渡河前往太原，韩建另遣子来奏请车驾止于华州。",
+      "impact": "出京已有前往河东的考虑，到富平才改变去向。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_likeyong",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "遣子邀车驾",
+        "t_likeyong": "原拟赴河东的镇帅",
+        "t_limaozhen": "率岐兵逼京师"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_huazhou"
+      ]
+    },
+    {
+      "id": "v309_fuping",
+      "kind": "历史事件",
+      "year": "乾宁三年七月15日（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "韩建在富平劝昭宗改驻华州",
+      "body": "韩建赴富平面陈靠近宗庙园陵、有足够兵力等理由，昭宗采纳，先宿下邽，隔日到华州。",
+      "impact": "面议去留的位置、下邽途中宿处和行宫所在地有先后。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "当面劝改去向",
+        "t_likeyong": "其驻地原为目的地"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_huazhou"
+      ]
+    },
+    {
+      "id": "v309_huazhou",
+      "kind": "历史事件",
+      "year": "乾宁三年七月17日（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "昭宗至华州，以州府署为行宫",
+      "body": "编年丙申条记昭宗抵华州借衙署驻跸，韩建移在龙兴寺处理州镇事务。李茂贞进长安，宫室、市肆再遭焚毁。",
+      "impact": "州府署是临时朝廷所在，记作驻华州比迁都更准确。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_limaozhen",
+        "t_xuyanruo"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "安排府署",
+        "t_limaozhen": "进长安",
+        "t_xuyanruo": "后领京畿安抚"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_huazhou",
+        "v309_obj_huiyao"
+      ]
+    },
+    {
+      "id": "v309_grain_route",
+      "kind": "历史事件",
+      "year": "乾宁三年八月（编年）（896）",
+      "sortYear": 896,
+      "category": "经济",
+      "title": "韩建移檄各道输资粮至行在",
+      "body": "朝廷在华州处理日常政事。编年记韩建传文要求各道向行在运资粮，旧纪亦列其催促纲运等职。",
+      "impact": "这道命令记录朝廷向何处索粮，到粮和发运数另需仓运材料。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "向各道催输",
+        "t_likeyong": "得知华州动向后请兵入援"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_qi"
+      ],
+      "objects": [
+        "v309_obj_huiyao",
+        "v309_obj_huazhou"
+      ]
+    },
+    {
+      "id": "v309_fujian_army",
+      "kind": "历史事件",
+      "year": "乾宁三年九月（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "福建升为威武军，王潮受节",
+      "body": "景福二年先以王潮为福建观察使。乾宁三年另升军额，令王潮充威武节度使。",
+      "impact": "拥有州城、负观察职责与得军事节镇名号是几次不同变化。",
+      "people": [
+        "t_zhaozong",
+        "t_wangchao",
+        "fd_min_shenzhi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangchao": "由观察使受节",
+        "fd_min_shenzhi": "先前随军取福州"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_min"
+      ],
+      "objects": [
+        "v309_obj_tanzhou",
+        "v308_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v309_luoyang_proposal",
+      "kind": "历史事件",
+      "year": "乾宁三年九月（旧纪）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "朱全忠等请昭宗赴洛阳",
+      "body": "朱全忠与张全义表称修治洛阳宫室，请移车驾。韩建与朱全忠方面交涉，昭宗仍驻华州。",
+      "impact": "乾宁三年仍驻华州，实际东迁在天祐元年。",
+      "people": [
+        "t_zhaozong",
+        "t_zhuwen",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_zhuwen": "上表请往洛阳",
+        "t_hanjian_huazhou": "维持华州驻跸"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v309_obj_huazhou"
+      ]
+    },
+    {
+      "id": "v309_suspend_fengxiang",
+      "kind": "历史事件",
+      "year": "乾宁三年十月（896）",
+      "sortYear": 896,
+      "category": "军事",
+      "title": "孙偓奉命讨凤翔，李茂贞谢罪后停师",
+      "body": "朝廷命孙偓筹凤翔行营，李茂贞上表称请改过并愿出资修宫室，韩建为其周旋，军队最终未发。",
+      "impact": "停师之后凤翔军府继续保有原来的权力，修宫的承诺也须与完工分开核查。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "请罪并许出钱",
+        "t_hanjian_huazhou": "协助调停"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v309_obj_huazhou",
+        "v309_obj_huiyao"
+      ]
+    },
+    {
+      "id": "v309_east_command",
+      "kind": "历史事件",
+      "year": "乾宁三年十月（编年）（896）",
+      "sortYear": 896,
+      "category": "政治",
+      "title": "钱镠获兼两军节度，威胜改镇东",
+      "body": "越州克定后，唐廷曾另命王抟为浙东节帅。编年在当年十月记调整王抟官职，让钱镠兼领镇海、威胜，继而改威胜为镇东。",
+      "impact": "兼节在前，897年八月颁铁券在后。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "兼领镇海与镇东"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_wuyue",
+        "v309_iron"
+      ],
+      "objects": [
+        "v309_obj_yuezhou",
+        "v54_obj_qianling"
+      ]
+    },
+    {
+      "id": "v309_provisional_temple",
+      "kind": "历史事件",
+      "year": "乾宁三年十二月（旧纪）（897）",
+      "sortYear": 897,
+      "category": "文化",
+      "title": "太常礼院请在华州暂立行庙",
+      "body": "昭宗仍在华州驻跸，太常礼院奏请权立行庙，以备告飨，昭宗准行。旧纪记于乾宁三年十二月。",
+      "impact": "这一唐历月已在西历897年初。行庙用来延续祭告，和请迁国都的章表是不同事务。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "职掌华州军府与行在外护"
+      },
+      "sources": [
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_huiyao"
+      ],
+      "lunarYear": 896
+    },
+    {
+      "id": "v309_lingnan",
+      "kind": "历史事件",
+      "year": "乾宁三年十二月（编年）（897）",
+      "sortYear": 897,
+      "category": "政治",
+      "title": "李知柔赴清海途中受阻，刘隐奉迎入广州",
+      "body": "广州牙将卢琚等据地拒新节帅，知柔进至湖南。编年记刘隐先平端州、广州对抗者，随后迎知柔入府，获表任行军司马。",
+      "impact": "即使已有清海的节度任命，知柔此时才得入治所；唐历腊月已属西历897年初。",
+      "people": [
+        "t_zhaozong",
+        "t_xuewang_zhirou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuewang_zhirou": "受迎赴广州视事"
+      },
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v309_obj_huazhou",
+        "v309_obj_shicheng"
+      ],
+      "lunarYear": 896
     }
   ],
   "objects": [
@@ -196601,20 +198337,29 @@
     {
       "id": "v54_obj_qianling",
       "title": "钱镠铁券",
-      "subtitle": "唐赐铁券与吴越政治记忆",
+      "subtitle": "乾宁四年八月，唐廷授予钱镠的金书铁券",
       "symbol": "doc.text",
       "image": null,
-      "body": "唐赐铁券与吴越政治记忆。器物、城址与传世作品分别依馆藏著录和考古材料解释。",
-      "note": "作者、年代、复原与原件状态按来源保留限定。",
+      "body": "铁券何时颁下\n\n现藏中国国家博物馆的铁券制于乾宁四年（897）八月。董昌已于此前一年败亡，钱镠也分阶段取得镇海、镇东节度的朝命。越州破城、兼领两镇和获赐铁券，要分别排在战报、任命与实物纪年上。此时钱镠还是唐廷所封的彭城郡王。\n\n从实物上能看出什么\n\n铁券呈覆瓦状，通长52厘米、宽29.8厘米、厚0.4厘米。券面以金书字，列钱镠所受官爵、封邑和朝廷认定的功劳，同时记钱镠本人可免九次死罪、子孙可免三次的特许。后世称丹书铁券，此件实物是嵌金字。\n\n怎样与史书和谢表对照\n\n《新五代史》把越州改军号、钱镠兼领两镇和赐铁券一并概述；券本身的纪年则把受赐落实到翌年。钱镠另作《谢铁券表》，属于受命者向唐廷致谢的文书。连看铭文、谢表和编年，可以读出授赏者、受赏者与后来史家的不同位置。",
+      "note": "中国国家博物馆藏原件，馆藏条目可查看实物图。",
       "people": [
-        "fd_wy_qianliu"
+        "fd_wy_qianliu",
+        "t_zhaozong",
+        "t_dongchang_zhedong"
       ],
       "sources": [
-        "v54_dpm"
+        "v309_iron",
+        "v309_iron_study",
+        "v309_wuyue",
+        "v309_iron_reply",
+        "v308_next"
       ],
       "dynasties": [
+        "tang",
         "five_dynasties"
-      ]
+      ],
+      "isTopic": false,
+      "hasReadingSections": true
     },
     {
       "id": "v54_obj_lingyan",
@@ -210429,6 +212174,287 @@
         "five_dynasties"
       ],
       "hasReadingSections": true
+    },
+    {
+      "id": "v309_obj_hezhong_succession",
+      "title": "河中军府为什么出现三套继任人选",
+      "subtitle": "王氏出继、中央委任和三镇表荐",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "王珂既是王氏血亲，为何还会被问出继\n\n王珂原是王重简之子，出继生叔王重荣。王重荣去世后，其兄王重盈领河中；乾宁二年王重盈去世，军中推王珂。王重盈的儿子王珙、王瑶反对，还写信攻击他的出身。这是竞争者的说法，与史传明确记载的出继关系需并列看。\n\n朝廷派过什么人去接任\n\n朝廷曾授宰相崔胤河中，以期改由中枢派人。李克用则以王重荣此前助复长安为由请授王珂；邠、岐、华三镇请求王珙入河中、王珂改陕州。军府推立、中央任命及邻镇表荐都有各自的支持者。\n\n打仗怎样改变任命结果\n\n三镇后来领兵入长安，李克用自河东渡河，王瑶所守的绛州被攻破。昭宗回长安后，王珂正式受河中旌节。此前称留后、战时成为河东盟友与得到朝廷确认，可以按时间分别查明。",
+      "note": "",
+      "people": [
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi",
+        "t_likeyong",
+        "t_wangxingyu"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
+      ]
+    },
+    {
+      "id": "v309_obj_capital",
+      "title": "从安福门到都亭驿，三镇兵怎样介入任相",
+      "subtitle": "河中争位、李谿复命与长安士民逃散",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "大臣任免为何成为军镇争议\n\n李谿在乾宁元年第一次获制，知制诰刘崇鲁当庭哭谏，命令没有执行。次年昭宗重用李谿，邠、岐方面又针对李谿、韦昭度上表。朝廷回应军旅可与藩镇商议，任相仍当由皇帝决定。\n\n安福门面见怎么演变成遇害\n\n乾宁二年五月甲子，王行瑜、李茂贞和韩建领兵到长安，居民惧而逃散。昭宗在安福门责问不先奏请便拥兵来朝，随后仍设宴接见。三镇要求处置韦昭度、李谿，两人在都亭驿遇害。旧纪写先有贬命，编年称帝未准诛杀，程序记载存在差别。\n\n三镇节帅离京后为何再起冲突\n\n几位节帅接着离开，仍留兵京师。七月各镇部伍和两支神策军又起冲突，昭宗出京。围攻邠宁的前后，朝廷陆续为韦昭度、李谿及早前被诛贬者恢复官爵；恢复的诏文也保留了朝廷对前案的另一种说明。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_weizhaodu",
+        "t_lixi_zhaozong",
+        "t_wangxingyu",
+        "t_limaozhen",
+        "t_hanjian_huazhou"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ]
+    },
+    {
+      "id": "v309_obj_shicheng",
+      "title": "昭宗到莎城、石门时，百官与百姓在哪里",
+      "subtitle": "西市受掠、南山避兵与朝廷应急",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先看闹事的是哪几支军队\n\n同州王行约走归京师，和王行实一方劫西市。两支禁军又各欲引皇帝去邠州或凤翔，宫门起火。旧纪也记东市遭掠，爆发的日序和突出地点与编年写法有差异。离城前，昭宗曾到捧日军李筠的营地避兵。\n\n跟随车驾的人如何去南山\n\n《资治通鉴》记昭宗出启夏门，经莎城到石门；有大量居民跟随，途中遇酷暑和夜间劫掠。史籍中的人数和暑死比例可表明记述的严重程度，未留下逐户清册。莎城、石门和李筠营是这段途中不同的停留点。\n\n留在城内和在行在的职事怎样分工\n\n嗣薛王知柔先赶到莎城，受命料理中书应急事务和行在供顿；到石门后又奉命回城预备宫禁。昭宗遣使联络河东，获援兵后还京。编年记宫室被焚，皇帝暂寓尚书省，一些官员缺少朝服和车马。返回长安只是安置京师事务的开始。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_xuewang_zhirou",
+        "t_zhangchengye",
+        "t_likeyong"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ]
+    },
+    {
+      "id": "v309_obj_weibei",
+      "title": "李克用勤王后为何没有接着进攻凤翔",
+      "subtitle": "河中至渭北的军队、邠宁围困与朝廷调停",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "河东军先向哪里走\n\n李克用闻三镇入京，自河东征兵，经绛州与河中推进。朝廷在石门差人往返，张承业也奉命赴河东军。李克用先一度围华州，随后把兵移到渭桥近畿；驻屯、接受招讨差遣和请帝驾回京，编年各有记日。\n\n邠州落入河东军手中以后如何过渡\n\n王行瑜军在梨园、龙泉相继失利，最后出邠州。编年记部下在庆州境杀王行瑜，李克用入城封府库，暂命高爽巡抚，又请朝廷令苏文建赴镇。新纪、旧纪所录王行瑜死日有差异，出城以后才遭杀这一过程有编年、旧纪相参。\n\n为什么朝廷仍留李茂贞\n\n李茂贞先杀本方李继鹏并上表请罪，得到赦宥。李克用事后仍主张讨凤翔，昭宗担心河东独强等后果，没有继续准其进讨，又免李克用入朝。等河东军离开，凤翔与华州仍是关中有兵力的两镇，次年昭宗再遇出奔危机。",
+      "note": "",
+      "people": [
+        "t_likeyong",
+        "t_limaozhen",
+        "t_wangxingyu",
+        "t_hanjian_huazhou",
+        "t_zhangchengye"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi",
+        "v309_chengye"
+      ]
+    },
+    {
+      "id": "v309_obj_huazhou",
+      "title": "从预备赴河东到驻华州，昭宗在哪改了路",
+      "subtitle": "娄馆败战、富平商议与府署行宫",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么又要离开长安\n\n895年回京以后，昭宗在两神策军之外扩充亲王统率的近卫。隔年李茂贞称兵逼近，嗣覃王所率兵败于娄馆。延王建议从鄜州渡河到太原，京师民众也有往山谷躲避的。皇帝择路面临宿卫、路程与邻镇承诺几重压力。\n\n韩建在哪里说服皇帝\n\n编年在七月写行驾出至渭北、到富平见韩建；韩建以靠近长安、容易保守宗庙园陵一带为由请留，昭宗改向华州。又经下邽到州，借州府署作行宫，韩建另在龙兴寺处理军府事务。富平议路和进入华州府署之间还隔两日。\n\n外镇的请迁建议如何进入朝议\n\n杨行密请往江淮，王建请赴成都，朱全忠与张全义后来请往洛阳并称修宫阙。韩建催各镇输米粮到行在，朝廷同时考虑拱卫与供顿。华州府署并未因此变为新的唐朝都城，年底太常另请设临时行庙以行告飨。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_limaozhen",
+        "t_xuyanruo",
+        "t_xuewang_zhirou"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_qi",
+        "v307_calendar"
+      ]
+    },
+    {
+      "id": "v309_obj_dong_chang",
+      "title": "董昌何时从唐朝节帅改在越州自立",
+      "subtitle": "浙东贡赋、祥瑞宣传与称号异文",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "钱镠为何曾在董昌麾下\n\n钱镠早年在临安一带从董昌作战，两人攻取越州后分别在杭州和越州领兵。董昌由朝廷授浙东差遣，又因进贡获加衔。编年记他在常赋之外多征财物，维持密集贡运；来自越地的税和抵达唐廷的贡各有负担承担者。\n\n称号在两种史料里怎样写\n\n《资治通鉴》列乾宁二年二月辛卯，在越州子城登楼称帝，自号大越罗平国，改元顺天。旧纪在三月记罗平国，称大圣。史书里还写他拿奇鸟祥瑞为自立张目，由传说及画像帮助传播；奇鸟细节属于当时人宣称的异象。\n\n为何第一次到越州的军队又退去\n\n钱镠先遣人劝复旧职，继亲到越州城下。编年记董昌交出部分支持自立的人、犒军并请待罪，钱镠当时退兵。随后朝廷先宽免，又撤官命钱镠讨伐。次年一度再赦而钱镠不从，战争才到最后围城阶段。",
+      "note": "",
+      "people": [
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu",
+        "t_zhaozong"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue"
+      ]
+    },
+    {
+      "id": "v309_obj_yuezhou",
+      "title": "越州先破外郭，董昌后来死在何处",
+      "subtitle": "苏州被围、余姚易手、清道坊交印与仓粮赈济",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么攻越州还要看苏州\n\n杨行密派军协助董昌，安仁义一度试图渡江，淮南兵后来攻取钱镠所控制的苏州。钱镠想调回顾全武，由顾全武劝谏应继续进取越州。两处战线相互牵制，失去苏州时主军仍留在越州近处。\n\n外郭打开以后董昌还有没有兵\n\n编年记五月甲午夜开始急攻，次晨乙未夺外郭，董昌仍据牙城；戊戌才受骗交出牌印，出居清道坊。《新唐书》本纪在乙未把董昌伏诛连写，旧纪系入四月，编年将事件拆开逐日记录，适合与本纪的合写和异月并读。\n\n处死与投江两种说法各出哪里\n\n《资治通鉴》和《新唐书》列传载押送途中被杀，《新五代史》吴越世家作投水而死。编年另载城陷之前董昌仍频敛民间布帛，城陷之后钱镠发库物犒军、开仓赈贫。可据此看军需与救济的更换，史书的库存大数仍须另证。",
+      "note": "",
+      "people": [
+        "t_dongchang_zhedong",
+        "fd_wy_qianliu",
+        "fd_gu_cheng",
+        "fd_wu_xingmi"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_dong",
+        "v309_wuyue"
+      ]
+    },
+    {
+      "id": "v309_obj_weibo",
+      "title": "魏博断了借道，兗州和郓州为何少了外援",
+      "subtitle": "借道军纪、农田损失与河防决口",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "援军为什么要借魏博的路\n\n朱全忠持续进兵兗、郓。编年说两镇百姓耕作受阻，军府向河东求援。李克用派骑兵通过魏博前往东面，后又遣李存信屯莘县。能否让后送兵粮通行，系于魏博仍准许借道。\n\n罗弘信为什么改了立场\n\n朱全忠说动罗弘信提防河东控制河北，李存信部在魏地又有侵扰民户之事。魏博夜袭李存信军并断其归路，前一批已过境的援军也受阻。旧纪把莘县冲突写在正月，编年系闰正月，月序应以所据史书分别标识。\n\n滑州临河的居民又遇到什么\n\n同一时期，河水涨逼滑州，朱全忠下令分水引流绕城，编年紧接着记为害加甚。滑州的河防、魏博改向和兗郓农户受兵发生在不同地点，放在一章可比较战争阶段守城、转运与水患怎样共同消耗州县资源。",
+      "note": "",
+      "people": [
+        "t_luohongxin",
+        "t_likeyong",
+        "t_zhuwen"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_north_bios",
+        "v309_weibo_bios"
+      ]
+    },
+    {
+      "id": "v309_obj_tanzhou",
+      "title": "刘建锋遇害后，马殷如何从邵州赶回潭州",
+      "subtitle": "留后推立、旧部让位与唐廷差遣",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "894年入潭州以后何时受节\n\n刘建锋原与马殷同为孙儒部将，南走后进入潭州，先称留后。到乾宁二年，昭宗授刘建锋武安节度使，马殷在他麾下主兵。从进入州城到正式领军镇，中间还有唐廷任命和对邵州的继续争夺。\n\n张佶是谁，军士何以改迎马殷\n\n乾宁三年刘建锋被部下陈赡杀害，诸将本迎行军司马张佶。张佶因伤且认为马殷更可主事，遣人请当时仍围邵州的马殷回潭州。回来以后张佶在府上正式让留后，自己再领兵往邵州。\n\n为什么用福建同年授节作对照\n\n乾宁三年九月，马殷以湖南留后判军府，到后来才获得更完整的节度册命。同年福建升为威武军，由此前已任福建观察使的王潮领节度。两地都在调整地方军府，一地是原守军变乱后推立，另一地是在已有观察使管领之后加升军额。",
+      "note": "",
+      "people": [
+        "t_liujianfeng",
+        "fd_chu_mayin",
+        "t_wangchao",
+        "fd_min_shenzhi"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_chu",
+        "v308_min"
+      ]
+    },
+    {
+      "id": "v309_obj_adoption",
+      "title": "濠州战后，徐知诰的名字从哪里来",
+      "subtitle": "战地流离、军中收养与家世异说",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "两部史书如何交代获得孩子\n\n编年在乾宁二年攻濠州后说士卒得到一个八岁的徐州李氏男孩，杨行密先收养他。《新五代史》称其早孤、流落濠泗间，杨行密攻濠州时收养。一个强调战地的军士所得，另一个交代此前的孤儿处境；相合处是地点与后来交给徐温。\n\n为什么后来通称徐知诰\n\n两书记杨氏子弟不容，杨行密将其交徐温，后用徐姓及知诰一名。这次军中收养首先改变了这个孩子的家户和姓名。徐知诰在吴掌权、建立政权和复用李姓是多年之后的事。\n\n最初生父和世系为何仍留疑\n\n晚出的叙事又有不同籍贯或亲生家世的说法，研究者对比了产生这些说法的文本。已知军中先后收养，不足以把后来祭祀与国号解释中的唐宗室祖系填成确定的生父线。本条列可核查的徐温养子关系，保留更早身份的异说。",
+      "note": "",
+      "people": [
+        "fd_nt_bian",
+        "fd_xuwen",
+        "fd_wu_xingmi"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_li_bian",
+        "v309_adoption_study"
+      ]
+    },
+    {
+      "id": "v309_obj_huiyao",
+      "title": "从尚书省寓居到华州行庙，典礼如何接续",
+      "subtitle": "临时文书署、祭告场所和供顿",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "还京后怎么仍不居原来的殿堂\n\n乾宁二年石门还京后，编年记有宫室被焚而未修复，皇帝暂住尚书省；百官中也有人缺少官服、笏和乘用车马。同年稍后才重新入居大内。临时住所、官员复职和置办仪物都是还京后陆续处理的事务。\n\n华州官署怎样分给皇帝与节度使\n\n乾宁三年昭宗到华州，以州府衙署为行宫，韩建移在龙兴寺处理军镇事务。知柔所管供顿在上一轮莎城、石门，华州阶段则有韩建移檄各道运来资粮。两地权宜安置有相似需要，也各有不同的主持者和驻地。\n\n华州行庙是怎样设立的\n\n《旧唐书》记乾宁三年十二月，太常礼院奏请暂设行庙以备告飨，昭宗准行。这一月已在西历897年初。与僖宗自兴元归来后议借官厅行礼并读，可以见到礼官如何让祭礼在临时环境继续，这道奏请所记录的是当时华州的祭祀安排。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_xuewang_zhirou",
+        "t_hanjian_huazhou",
+        "t_xuyanruo"
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_old",
+        "v306_xingyuan"
+      ]
     }
   ],
   "sequence": [
@@ -218420,6 +220446,28 @@
       "sources": [
         "v301_chron",
         "v298_sons"
+      ]
+    },
+    {
+      "from": "t_wangke_hezhong",
+      "to": "t_wangchongrong",
+      "kind": "adoptiveFather",
+      "note": "本为王重简子，出继生叔王重荣。竞争者否认其资历的奏表另见河中争位。",
+      "sources": [
+        "v309_hezhong",
+        "v308_next",
+        "v309_old"
+      ]
+    },
+    {
+      "from": "fd_nt_bian",
+      "to": "fd_xuwen",
+      "kind": "adoptiveFather",
+      "note": "编年与南唐世家均记杨行密先收养，后交徐温为养子，改名徐知诰。有关亲生世系有异说。",
+      "sources": [
+        "v308_next",
+        "v309_li_bian",
+        "v309_adoption_study"
       ]
     }
   ],
@@ -241196,7 +243244,9 @@
         "v308_old",
         "v308_new",
         "v308_yang",
-        "v308_qi"
+        "v308_qi",
+        "v308_next",
+        "v309_old"
       ],
       "sections": [
         {
@@ -241436,6 +243486,52 @@
             "t_xuyanruo",
             "t_durangneng",
             "t_wangxingyu"
+          ]
+        },
+        {
+          "id": "t_zhaozong_v309_1",
+          "title": "从安福门到石门，车驾为何离京",
+          "text": "乾宁二年三镇介入河中继任、拥兵入长安，韦昭度和李谿遇害。随后留京军伍与两军宿卫争引车驾，昭宗暂至李筠军中，又出城经莎城、石门。嗣薛王知柔负责临时供顿，再奉命回京安顿守卫。河东援兵抵关与皇帝回到长安又有各自日期。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new"
+          ],
+          "events": [
+            "v309_anfu_gate",
+            "v309_duting",
+            "v309_refugees",
+            "v309_shimen",
+            "v309_back_shimen"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_xuewang_zhirou",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_zhaozong_v309_2",
+          "title": "次年如何决定华州驻跸",
+          "text": "娄馆战败，昭宗拟经鄜州往河东；他到富平听韩建劝说改赴华州。韩建以衙署供驻，自己移龙兴寺治事。各镇请往江淮、成都、洛阳，唐廷尚留华州，另设临时行庙。这是在地方驻地恢复政务、供顿和仪式的过程。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new"
+          ],
+          "events": [
+            "v309_louguan",
+            "v309_fuping",
+            "v309_huazhou",
+            "v309_grain_route",
+            "v309_provisional_temple"
+          ],
+          "people": [
+            "t_hanjian_huazhou",
+            "t_limaozhen",
+            "fd_fs_wangjian"
           ]
         }
       ]
@@ -244648,7 +246744,11 @@
         "v305_campaign",
         "v305_return",
         "v305_old",
-        "v305_cal"
+        "v305_cal",
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v309_hezhong"
       ],
       "sections": [
         {
@@ -244773,6 +246873,29 @@
             "t_wangchongrong",
             "t_zhuwen",
             "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_likeyong_v309_1",
+          "title": "援河中、入关与转战魏博",
+          "text": "李克用支持军中所推的王珂，经绛州进河中并屯渭北，在邠州败王行瑜。昭宗没有允许河东继续讨凤翔。次年李存信军在魏博境内被袭，李克用又进攻洹水和魏州。两轮出军分别涉及近畿中枢与河北援路，作战对象并不相同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_jiangzhou",
+            "v309_jin_wang",
+            "v309_weibo_turns"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_wangxingyu",
+            "t_limaozhen",
+            "t_luohongxin"
           ]
         }
       ]
@@ -287424,6 +289547,28 @@
             "t_sunru",
             "t_zhuwen"
           ]
+        },
+        {
+          "id": "fd_wu_xingmi_v309_1",
+          "title": "从沿淮取寿州到支援董昌",
+          "text": "杨行密取濠州、寿州后，又应董昌请求介入越州战事，曾请朝廷赦董昌，并派军攻苏州等钱镠据点。淮南新据的地方要承受汴州反击，其两浙用兵也给钱镠带来抽兵压力。寿州、苏州与越州的动作是几条不同的行营路线。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_new",
+            "v308_wu",
+            "v309_wuyue"
+          ],
+          "events": [
+            "v309_shouzhou",
+            "v309_yue_ren",
+            "v309_suzhou"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "t_dongchang_zhedong",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
@@ -287441,7 +289586,9 @@
         "v307_xu_bio",
         "v308_chron",
         "v308_new",
-        "v308_wu"
+        "v308_wu",
+        "v308_next",
+        "v309_wuyue"
       ]
     },
     {
@@ -287909,6 +290056,24 @@
             "fd_wu_pu",
             "fd_nt_bian"
           ]
+        },
+        {
+          "id": "fd_nt_bian_v309_1",
+          "title": "濠州战后，李氏幼儿怎样有了徐姓",
+          "text": "《新五代史》说李昪少孤流落濠泗，编年在杨行密取濠州时记他年约八岁。两书同叙先为杨行密收养，继交徐温，称徐知诰。军中收养反映当时人如何安置战地孤儿；其后来追述李氏祖系另存异说。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_li_bian",
+            "v309_adoption_study"
+          ],
+          "events": [
+            "v309_hao_family"
+          ],
+          "people": [
+            "fd_xuwen",
+            "fd_wu_xingmi"
+          ]
         }
       ],
       "sources": [
@@ -287917,7 +290082,10 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v308_next",
+        "v309_li_bian",
+        "v309_adoption_study"
       ]
     },
     {
@@ -291093,6 +293261,32 @@
             "t_zhaozong",
             "fd_wu_xingmi"
           ]
+        },
+        {
+          "id": "fd_wy_qianliu_v309_1",
+          "title": "从迎恩门退兵到取得镇海、镇东",
+          "text": "董昌自立后，钱镠先赴越州劝其复旧，后获任浙东招讨。杨行密取苏州时，顾全武仍劝先攻越州。破城后唐廷数次调浙东差遣，最终准钱镠兼领镇海、镇东；国博所藏铁券在翌年八月颁下。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_dong",
+            "v309_wuyue",
+            "v309_iron"
+          ],
+          "events": [
+            "v309_first_yuezhou",
+            "v309_qian_campaign",
+            "v309_suzhou",
+            "v309_dong_death",
+            "v309_east_command"
+          ],
+          "people": [
+            "t_dongchang_zhedong",
+            "fd_gu_cheng",
+            "fd_wu_xingmi",
+            "t_zhaozong"
+          ]
         }
       ],
       "sources": [
@@ -291104,7 +293298,12 @@
         "v54_wudaihuiyao",
         "v308_chron",
         "v308_hang",
-        "v308_wu_yue"
+        "v308_wu_yue",
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue",
+        "v309_iron"
       ]
     },
     {
@@ -292747,6 +294946,30 @@
             "fd_gu_cheng",
             "fd_wy_qianliu"
           ]
+        },
+        {
+          "id": "fd_gu_cheng_v309_1",
+          "title": "为什么建议先取越州再回顾苏州",
+          "text": "顾全武、许再思先处理余姚一路的州县，进围越州时听闻苏州已为淮南军取得。钱镠想调兵，顾全武认为应继续取董昌的根本州城。越州外郭破以后又经过交印与押送，他在城下所领军的职责可按几个日期分别读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_new",
+            "v309_dong",
+            "v309_wuyue"
+          ],
+          "events": [
+            "v309_yuyao",
+            "v309_suzhou",
+            "v309_guo",
+            "v309_dong_yin",
+            "v309_dong_death"
+          ],
+          "people": [
+            "t_dongchang_zhedong",
+            "fd_wy_qianliu",
+            "fd_wu_xingmi"
+          ]
         }
       ],
       "sources": [
@@ -292755,7 +294978,11 @@
         "v54_zztj",
         "v54_wudaihuiyao",
         "v54_chnm",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v308_next",
+        "v308_new",
+        "v309_dong",
+        "v309_wuyue"
       ]
     },
     {
@@ -427542,6 +429769,31 @@
             "t_wangxingyu",
             "t_yangshouliang"
           ]
+        },
+        {
+          "id": "t_limaozhen_v309_1",
+          "title": "石门后获赦与次年再逼长安",
+          "text": "同王行瑜、韩建带兵到京以后，李茂贞部下留在宫卫并参与禁军冲突。昭宗出走石门，李茂贞曾杀李继鹏请罪；打完邠宁后河东请再讨凤翔未成。次年昭宗扩大亲王统军，李茂贞又以近畿出兵相迫，战事一直推进到皇帝赴华州。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v309_anfu_gate",
+            "v309_market",
+            "v309_jin_wang",
+            "v309_louguan",
+            "v309_huazhou"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_wangxingyu",
+            "t_hanjian_huazhou",
+            "t_likeyong"
+          ]
         }
       ],
       "sources": [
@@ -427553,7 +429805,9 @@
         "v308_chron",
         "v308_old",
         "v308_new",
-        "v308_qi"
+        "v308_qi",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -428406,6 +430660,29 @@
             "t_zhaozong",
             "fd_fs_wangjian"
           ]
+        },
+        {
+          "id": "t_weizhaodu_v309_1",
+          "title": "三镇入京后为何在都亭驿遇害",
+          "text": "韦昭度此前反对王行瑜任尚书令，乾宁二年再遭邠、岐表章攻讦。三镇精兵到长安后，当面请诛韦昭度、李谿，二人遂死都亭驿。朝廷晚些恢复其官爵；旧纪叙先有一时的贬命，编年则强调未经准许而杀。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v309_anfu_gate",
+            "v309_duting",
+            "v309_yu_dies"
+          ],
+          "people": [
+            "t_wangxingyu",
+            "t_limaozhen",
+            "t_lixi_zhaozong",
+            "t_zhaozong"
+          ]
         }
       ],
       "sources": [
@@ -428414,7 +430691,11 @@
         "v307_new",
         "v307_wang_bio",
         "v306_city",
-        "v307_sun"
+        "v307_sun",
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
       ]
     },
     {
@@ -429214,6 +431495,27 @@
             "fd_min_shenzhi",
             "t_chenyan_fujian"
           ]
+        },
+        {
+          "id": "t_wangchao_v309_1",
+          "title": "何时从福建观察使升领威武军",
+          "text": "王潮攻入福州后先获福建观察使，唐廷在乾宁三年九月另升福建为威武军、授王潮节度使。这时王审知仍属福建军府的后继者，未以闽王身份出现。将福州入城、领观察和升节度三步排开，可以逐次核看唐朝如何确认福建军政。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_min",
+            "v308_chron"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer",
+            "v309_fujian_army"
+          ],
+          "people": [
+            "fd_min_shenzhi",
+            "t_zhaozong"
+          ]
         }
       ],
       "sources": [
@@ -429221,7 +431523,9 @@
         "v308_chron",
         "v308_wang_study",
         "v308_new",
-        "v308_tomb_wang"
+        "v308_tomb_wang",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -429858,6 +432162,27 @@
             "fd_chu_mayin",
             "t_zhaozong"
           ]
+        },
+        {
+          "id": "t_liujianfeng_v309_1",
+          "title": "从获授武安到军府突变",
+          "text": "刘建锋在894年夺潭州后称留后，895年才获唐廷武安节度之命。乾宁三年被部伍中的陈赡杀害，诸将先迎张佶，张佶又召马殷主府。新纪将遇害与马殷称留后合写，编年保留张佶从被迎到主动让位的过程。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_chu"
+          ],
+          "events": [
+            "v309_jianfeng_seal",
+            "v309_jianfeng_killed",
+            "v309_zhangyi_yields"
+          ],
+          "people": [
+            "fd_chu_mayin",
+            "t_zhaozong"
+          ]
         }
       ],
       "sources": [
@@ -429865,7 +432190,9 @@
         "v308_chu",
         "v307_chron",
         "v308_wu",
-        "v308_new"
+        "v308_new",
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -430655,6 +432982,28 @@
             "t_wangxingyu",
             "t_likeyong"
           ]
+        },
+        {
+          "id": "t_hanjian_huazhou_v309_1",
+          "title": "从安福门答话到富平接驾",
+          "text": "韩建曾同邠、岐介入河中争位，三镇带兵到长安时，他在安福门答复昭宗质问。次年昭宗原谋往河东，韩建自华州赴富平改请驻跸。他既提供府署，也催各道向行在输送资粮。两次会面都是在京畿军力失衡的背景下发生，所谈事项不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_qi"
+          ],
+          "events": [
+            "v309_anfu_gate",
+            "v309_fuping",
+            "v309_huazhou",
+            "v309_grain_route"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_limaozhen",
+            "t_likeyong"
+          ]
         }
       ],
       "sources": [
@@ -430664,7 +433013,8 @@
         "v307_chron",
         "v308_new",
         "v308_yang",
-        "v308_next"
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -430774,6 +433124,28 @@
             "t_limaozhen",
             "t_zhaozong"
           ]
+        },
+        {
+          "id": "t_wangxingyu_v309_1",
+          "title": "邠州弃守与庆州境遇害",
+          "text": "李克用围攻梨园与龙泉，王行瑜败走邠州，继而带家人离城，死于庆州境。旧纪、新纪所记日期不同。李克用进入邠州后封府库、派人临时巡抚，并请苏文建到任，旧镇军士的安置并没有与战败者的死亡同时结束。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v309_advance_ning",
+            "v309_yu_dies",
+            "v309_jin_wang"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_limaozhen",
+            "t_hanjian_huazhou"
+          ]
         }
       ],
       "sources": [
@@ -430783,7 +433155,8 @@
         "v306_xingyuan",
         "v308_qi",
         "v308_court_bios",
-        "v308_next"
+        "v308_next",
+        "v309_old"
       ]
     },
     {
@@ -431689,6 +434062,1076 @@
         "v308_chron",
         "v307_chron",
         "v308_old",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_wangke_hezhong",
+      "title": "王珂如何从出继嗣子成为河中节帅",
+      "dek": "本为王重简之子，出继王重荣。王重盈卒后军中先推留后，李克用援请，朝廷稍后正式授节。",
+      "sections": [
+        {
+          "id": "t_wangke_hezhong_v309_1",
+          "title": "从哪一房出继到王重荣身边",
+          "text": "王珂生父是王重简，嗣父是生叔王重荣。旧书列传在王重荣传后追叙，写明这一出继安排，因此王珂与王重盈诸子仍是王氏同辈。议论中有以家奴称他者，出于王珙等人的争位表述，与传记中出继的记载不可混用。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_loss",
+            "v309_claimants"
+          ],
+          "people": [
+            "t_wangchongrong",
+            "t_wanggong_baoyi"
+          ]
+        },
+        {
+          "id": "t_wangke_hezhong_v309_2",
+          "title": "为什么军中会先推王珂",
+          "text": "王重盈继王重荣领河中，王珂在军府任行军司马。王重盈死后驻军先推王珂暂知留后，王珙同时控制陕州保义军，王瑶在绛州，几人各有治所和所领部众。军中的推举只落实控制治所，仍可遭别州反对。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_loss",
+            "v309_claimants"
+          ],
+          "people": [
+            "t_wanggong_baoyi",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_wangke_hezhong_v309_3",
+          "title": "为什么还会任崔胤",
+          "text": "王珂寻李克用支持，王珙争取围在京畿的三镇支持。唐廷曾派在中枢做宰相的崔胤掌河中，并试图调换王氏两方任所。这些朝命和奏请并行，尚没有哪位外地新任者靠制书立即接走河中军。河东为王珂援请，更直接引出三镇的反制。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_order",
+            "v309_anfu_gate"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_wangxingyu",
+            "t_wanggong_baoyi"
+          ]
+        },
+        {
+          "id": "t_wangke_hezhong_v309_4",
+          "title": "受节为何会与河东军进关相连",
+          "text": "三镇入京之后，李克用拔绛州并至河中，王珂到路上迎接。朝廷随后给王珂正式节度差遣，编年把卢龙刘仁恭同时受节记在附近。虽然河东对两地都发挥了军事影响，一个来自王氏家族军府，另一个由河东派入幽州，两条路径是不同的。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_jiangzhou",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_liurengong",
+            "t_wanggong_baoyi"
+          ]
+        },
+        {
+          "id": "t_wangke_hezhong_v309_5",
+          "title": "婚姻是在什么时候建立的",
+          "text": "编年叙议王珂时已称李克用之婿；旧传则写王行瑜败后李克用才以女嫁王珂。河东与王珂有军事联盟、又有姻亲关系都可确认；具体成婚月日仍难依两份材料细定。前此王珂已以王重荣功劳上表争继，求援和婚姻不可简化成一件事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_hezhong",
+            "v309_old"
+          ],
+          "events": [
+            "v309_claimants",
+            "v309_yu_dies",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_wangchongrong",
+            "t_likeyong",
+            "t_wanggong_baoyi"
+          ]
+        },
+        {
+          "id": "t_wangke_hezhong_v309_6",
+          "title": "获河东支持是否能一直守住河中",
+          "text": "后来朱全忠派军夺晋、绛，军援难到，王珂求救无着。旧传写他妻子致书其父李克用，担心被俘入汴；李克用回称道路被阻、兵力不能相及。王珂最后出迎朱全忠。这个后段能与当年河东能自由经绛州入援的形势对照。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_hezhong",
+            "v308_next"
+          ],
+          "events": [
+            "v309_jiangzhou",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen",
+            "t_wanggong_baoyi"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_wanggong_baoyi",
+      "title": "王珙从陕州争河中，谁支持他的继任",
+      "dek": "王重盈之子，与弟王瑶反对河中军推举王珂。获邠、岐、华三镇表荐，仍未获得河中。",
+      "sections": [
+        {
+          "id": "t_wanggong_baoyi_v309_1",
+          "title": "王重盈死后何以出现两个王氏军府",
+          "text": "王珙为王重盈之子，已领陕州保义军。王重盈死前领河中，军人随后拥立王珂。史书记王珂本是王重简子，继给王重荣。王重盈的亲子和王重荣的嗣子，所承认的先帅与所能调动的军队都有不同。陕州能支持王珙出兵，并不自动让河中部曲归他。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_loss",
+            "v309_claimants"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_wangchongrong"
+          ]
+        },
+        {
+          "id": "t_wanggong_baoyi_v309_2",
+          "title": "他如何试图否认王珂的资格",
+          "text": "王珙与同方的王瑶表称王珂不是王氏，私信朱全忠更直接贬低他的出身。和旧传的出继线索对读，攻击可确认是一项政治行动，难当作生父记载。正因为双方都能以王家旧帅名义争继，为谁的继嗣就变成各地表章所争的问题。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_claimants",
+            "v309_hezhong_order"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_wanggong_baoyi_v309_3",
+          "title": "为何邠、岐、华会替他上表",
+          "text": "三镇节帅不愿河中继承完全依李克用意见。王珙借其请奏，希望让王珂改去陕州、自己领河中。朝廷一度让崔胤出镇，又称此前已允李克用的请求，未行三镇方案。王珙的在地兵马与三镇借官名争取河中的举动，分别在两道战线上。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_order",
+            "v309_anfu_gate"
+          ],
+          "people": [
+            "t_wangxingyu",
+            "t_hanjian_huazhou",
+            "t_limaozhen",
+            "t_wangke_hezhong"
+          ]
+        },
+        {
+          "id": "t_wanggong_baoyi_v309_4",
+          "title": "河东先夺绛州意味着什么",
+          "text": "李克用出军以后攻破王瑶所在绛州，再至河中见王珂。王珙失去近处的联军节点，唐廷最后又正授王珂节度。此后王珙仍在陕州，与王珂军之间还有战事。王珙继续以原有保义军与王珂相抗。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_new",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_jiangzhou",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_wangke_hezhong"
+          ]
+        },
+        {
+          "id": "t_wanggong_baoyi_v309_5",
+          "title": "后来谁在保义军中接了位",
+          "text": "旧传写王珙多次与王珂交战不利，对部属峻严，光化二年被部将李璠所杀。王珙被杀是军府内部的再一次易手，已晚于乾宁二年争河中。其早年的继任主张可由奏表和军镇行动解释，后来的个人结局还要放到战败和原有部众转向之后看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_hezhong",
+            "v308_next"
+          ],
+          "events": [
+            "v309_hezhong_order",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_wanggong_baoyi_v309_6",
+          "title": "换镇的奏请落实了吗",
+          "text": "三镇请求珂出领陕州、珙赴河中，只能证明三镇提出这个方案。河中军依然拥王珂，王珙仍能从陕州发军。编年稍后记王珂获护国旌节，有实际差遣可查。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_hezhong"
+          ],
+          "events": [
+            "v309_hezhong_order",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_dongchang_zhedong",
+      "title": "董昌从浙东贡主到越州称帝",
+      "dek": "曾主杭州兵、领浙东军，钱镠早年是其部将。乾宁二年在越州自立，次年越州败亡，死法存异载。",
+      "sections": [
+        {
+          "id": "t_dongchang_zhedong_v309_1",
+          "title": "钱镠过去如何在他的军中任事",
+          "text": "董昌早年从临安一带领地方军，在杭州与钱镠共事。两方合兵抗越州观察使刘汉宏以后，董昌赴越州，钱镠渐据杭州。两人由原有部属关系变为各持一方军镇。后来的越州围城是在较早同军积累之后发生的决裂。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_dong",
+            "v309_wuyue",
+            "v306_new"
+          ],
+          "events": [
+            "v309_dong_claims",
+            "v309_first_yuezhou"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_dongchang_zhedong_v309_2",
+          "title": "唐廷为何一度倚赖浙东贡输",
+          "text": "《新唐书》列传说昭宗朝中枢从董昌方面得到贡物，董昌历加官至太尉、同平章事。编年还写他另加赋、课民输财，运贡士卒难免受雨雪和路程影响。唐廷以收到的贡衡量其服从，浙东居民在其中同时承担本地军需与继续上供的负担。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_dong",
+            "v309_old",
+            "v308_chron"
+          ],
+          "events": [
+            "v309_first_pardon",
+            "v309_rice_yue"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_dongchang_zhedong_v309_3",
+          "title": "顺天与大圣为何并见",
+          "text": "乾宁二年董昌在越州登子城门楼，展示祥瑞并自行立号。编年记大越罗平国、顺天，旧纪作罗平国、大圣。临近州县不一定同时奉其命；即使见有奇鸟画像与谣谶，也应注明是当时拥立宣传的一部分。越州的仪节与权力实际所达范围可以分别叙。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_dong"
+          ],
+          "events": [
+            "v309_dong_claims",
+            "v309_first_yuezhou"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "fd_gu_cheng",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_dongchang_zhedong_v309_4",
+          "title": "为什么两次宽免仍没有结束用兵",
+          "text": "钱镠初次到迎恩门劝其退号，董昌交出部分自立近臣并请待罪。昭宗先免罪又命征讨；次年听杨行密请求，一度恢复董昌官爵，钱镠仍发兵。城外战事取决于两浙和淮南的攻守，并不总随朝廷对董昌的书面命令同步变化。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_dong",
+            "v309_wuyue"
+          ],
+          "events": [
+            "v309_first_pardon",
+            "v309_qian_campaign",
+            "v309_yue_ren"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "fd_wu_xingmi",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_dongchang_zhedong_v309_5",
+          "title": "外郭失守后如何交出牌印",
+          "text": "顾全武等先取外围、再入越州外城。董昌仍守牙城，过数日才听旧部骆团之言交印、移到清道坊。编年后来记董昌押赴杭州途中被杀，新书列传亦载斩于途中，而吴越世家说他投小江而死。次年颁给钱镠的铁券则记录唐廷事后褒功。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_dong",
+            "v309_wuyue",
+            "v309_iron"
+          ],
+          "events": [
+            "v309_guo",
+            "v309_dong_yin",
+            "v309_dong_death"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "fd_gu_cheng"
+          ]
+        },
+        {
+          "id": "t_dongchang_zhedong_v309_6",
+          "title": "城破之前积粮如何分用",
+          "text": "编年特别写董昌在围城时仍日征民间钱帛，却削守军口粮。破越州以后，钱镠一面移出库中钱帛分赏，一面启仓赈贫。将奉贡时多征和临围再征分在两个阶段，可以看到同类财货如何从输唐廷变成维持城防。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_dong",
+            "v309_wuyue"
+          ],
+          "events": [
+            "v309_rice_yue",
+            "v309_east_command"
+          ],
+          "people": [
+            "fd_gu_cheng",
+            "fd_wy_qianliu"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_next",
+        "v309_dong",
+        "v309_wuyue",
+        "v306_new",
+        "v309_old",
+        "v308_chron",
+        "v308_new",
+        "v309_iron"
+      ]
+    },
+    {
+      "person": "t_xuewang_zhirou",
+      "title": "李知柔如何让行在与京城并行办事",
+      "dek": "兼理度支与盐铁。昭宗离京时到莎城，受命权知中书，后来又回京布置守卫，赴岭南受任曾在途中遭拒。",
+      "sections": [
+        {
+          "id": "t_xuewang_zhirou_v309_1",
+          "title": "嗣薛王是怎样的身份",
+          "text": "新书宗室传将李知柔列入薛王一支，他袭封嗣薛王，也任宗正等官。昭宗朝他还管理京兆事务、财赋与盐铁转运。亲王身份与兼任的财政职官分属两类，在皇帝出京时，组织临时供顿需要的是他能够调度的官署与人员。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_noble",
+            "v308_next",
+            "v309_old"
+          ],
+          "events": [
+            "v309_refugees",
+            "v309_shimen"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_xuyanruo"
+          ]
+        },
+        {
+          "id": "t_xuewang_zhirou_v309_2",
+          "title": "为什么他来得比百官早",
+          "text": "禁军相争以后，昭宗出长安入南山。编年说多数百官没有赶上，知柔较早到莎城，受命权知中书并办置顿。临时政务涉及安排行止、供人食宿、传文书和受章表。安排行军队伍与留在长安的官员继续通讯，是行在受命者的当务之急。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new"
+          ],
+          "events": [
+            "v309_market",
+            "v309_refugees",
+            "v309_shimen"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_zhangchengye"
+          ]
+        },
+        {
+          "id": "t_xuewang_zhirou_v309_3",
+          "title": "从石门奉命回城需办什么",
+          "text": "由莎城移石门后，知柔与刘光裕被派回长安安置宫城守卫。此时皇帝仍在外，李克用还与行在通信。让中枢的人先回京布置，有助理解为什么还都时仍会暂住尚书省：守住出入口、修宫殿和能正常举行朝仪，事情可以一项项开始。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new"
+          ],
+          "events": [
+            "v309_shimen",
+            "v309_back_shimen"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_xuewang_zhirou_v309_4",
+          "title": "清海任命在文书中何时出现",
+          "text": "编年在895年石门驻跸时已写将来让知柔赴清海并办京兆、盐铁等事；旧纪在次年正月明确列刺史、观察和清海节度的完整授职。知柔后来赴广州还要经过湖南，可以对照石门时期受命、颁制与进入州府各自的日期。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_noble"
+          ],
+          "events": [
+            "v309_shimen",
+            "v309_back_shimen",
+            "v309_lingnan"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_hanjian_huazhou",
+            "t_xuyanruo"
+          ]
+        },
+        {
+          "id": "t_xuewang_zhirou_v309_5",
+          "title": "为什么岭南还需另有人迎接",
+          "text": "知柔南下抵湖南时，广州牙将卢琚等拒绝他赴任。编年记封州刺史刘隐解决了端州和广州的对抗者，再迎知柔主持州务，后由知柔表刘隐为行军司马。这项腊月事件在西历已至897年。与华州韩建出迎车驾不同，此回到任的是新授清海节度使。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_noble",
+            "v307_calendar"
+          ],
+          "events": [
+            "v309_huazhou",
+            "v309_lingnan"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_hanjian_huazhou"
+          ]
+        },
+        {
+          "id": "t_xuewang_zhirou_v309_6",
+          "title": "为什么有的诏令写有留待还京的条件",
+          "text": "石门时朝廷尚难确定短期内能否入京。授远镇的命令若保留还京后赴任条款，知柔就得先维持京兆与度支事务。对读命令中的前后条件和岭南受迎的实际经过，比单列一份节度使名单更能说明其调任。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_noble"
+          ],
+          "events": [
+            "v309_shimen",
+            "v309_back_shimen",
+            "v309_lingnan"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_xuyanruo"
+          ]
+        }
+      ],
+      "sources": [
+        "v309_noble",
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v307_calendar"
+      ]
+    },
+    {
+      "person": "t_lixi_zhaozong",
+      "title": "李谿的两道拜相制书为何有不同结果",
+      "dek": "史书也写作李磎。由翰林获制拜相，首命被阻；乾宁二年再授官，三镇入京后与韦昭度一同遇害。",
+      "sections": [
+        {
+          "id": "t_lixi_zhaozong_v309_1",
+          "title": "同一人为什么还有李磎写法",
+          "text": "编年常写李谿，昭宗的本纪又多用李磎。官职经过和同在都亭驿遇害的同僚，可以用来确认两种写法指向同一人。编年还说昭宗向他的文章取法，这一私人赏识解释了皇帝为何宁愿在反对声中再降一道任命。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v308_li_document",
+            "v309_li_xi_returns"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_cuizhaowei"
+          ]
+        },
+        {
+          "id": "t_lixi_zhaozong_v309_2",
+          "title": "第一次什么人在宣制时作梗",
+          "text": "乾宁元年授李谿拜相诏正宣读时，知制诰刘崇鲁出班哭谏，指责李谿与内臣有旧。随后李谿改官，并多次上表自辨。背后是否由崔昭纬直接指使，编年与旧传都有判断；谏辞所列罪名和制书未行的结果应分别读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v308_li_document",
+            "v309_li_xi_returns"
+          ],
+          "people": [
+            "t_cuizhaowei",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_lixi_zhaozong_v309_3",
+          "title": "第二次为何仍遭外镇反对",
+          "text": "次年昭宗复以李谿同平章事，韦昭度已经是参与朝政的旧相。邠、岐方面上表反对，崔昭纬一方也借军镇关系传达意见。昭宗曾强调任命宰相有自己的决定，反对声仍一直持续到李谿出相位。史书先后保留了授命、反对奏章和去位，可以逐条核对。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v309_li_xi_returns",
+            "v309_anfu_gate"
+          ],
+          "people": [
+            "t_cuizhaowei",
+            "t_weizhaodu",
+            "t_wangxingyu",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_lixi_zhaozong_v309_4",
+          "title": "都亭驿事件有几层责任",
+          "text": "三镇带兵到京以后要求惩处二相。旧纪有先贬的叙述，编年记皇帝不准诛杀而两人遇害。各书都记三镇兵很快杀害二人，对皇帝是否准奏、是否先行贬官则有异说。读日期可确认在乾宁二年五月。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v309_anfu_gate",
+            "v309_duting"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_wangxingyu",
+            "t_hanjian_huazhou",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_lixi_zhaozong_v309_5",
+          "title": "事后如何重新评价旧案",
+          "text": "邠宁王行瑜败亡后，朝廷为韦昭度、李谿等恢复官爵。旧纪所录诏书评价李谿文章，并归其遇害与朋党争斗有关。读这类死后敕书时宜与当初的反对奏论对照，先后的文书分别反映入京将领的指控和朝廷事后的昭雪。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v309_duting",
+            "v309_yu_dies",
+            "v309_xuanwei_end"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_zhaozong",
+            "t_cuizhaowei"
+          ]
+        },
+        {
+          "id": "t_lixi_zhaozong_v309_6",
+          "title": "为什么任相会牵动河中以外的军镇",
+          "text": "邠、岐、华入京时带有河中争位的军事压力，同时反对韦昭度、李谿的人事决定。前一项关乎谁握附近兵粮，后一项关乎谁向皇帝进言、发制。两件事在同一次面见交织，仍要分别按各镇奏表和实际处置说明。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v309_hezhong_order",
+            "v309_anfu_gate",
+            "v309_duting"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_weizhaodu",
+            "t_wangxingyu"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_new",
+        "v308_court_bios"
+      ]
+    },
+    {
+      "person": "t_zhangchengye",
+      "title": "张承业从昭宗使者如何留在河东",
+      "dek": "同州人，本姓康。乾宁年间受命往河东，之后在李克用及李存勖军府掌留守与财赋。",
+      "sections": [
+        {
+          "id": "t_zhangchengye_v309_1",
+          "title": "他何时以同州内侍的身份出现",
+          "text": "新、旧五代史都为张承业立传，旧传称他本姓康、同州人。晚唐内侍常受命在宫中服事，又能奉诏赴地方军府。张承业的同州背景与他后来多次在关、河之间往返相接，具体差遣仍要逐年查。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_chengye",
+            "v309_chengye_old",
+            "v308_next"
+          ],
+          "events": [
+            "v309_shimen",
+            "v309_wei_chengye"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_zhangchengye_v309_2",
+          "title": "石门怎样联系渭北援军",
+          "text": "乾宁二年朝廷在石门，派使者访问李克用。编年在八月条写张承业携诏至河东军，并说他屡次出使、因此留下监军。使者在两边通报联络，河东又陆续派兵卫驾。昭宗得以还京这一结果与留任监军可以属于同一变化过程，史书着重处仍各有不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_chengye",
+            "v309_chengye_old"
+          ],
+          "events": [
+            "v309_shimen",
+            "v309_wei_chengye",
+            "v309_back_shimen"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong",
+            "t_xuewang_zhirou"
+          ]
+        },
+        {
+          "id": "t_zhangchengye_v309_3",
+          "title": "传记如何写到太原的起点",
+          "text": "《新五代史》把留监军叙在昭宗受李茂贞威迫、计划奔太原的语境。次年从鄜州渡河入太原的计划在富平改议华州。读编年可具体指出895年石门已遣张承业；传记在概述置监军时又和拟往河东的时局并述，宜保留差遣和叙事落点之间的差别。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_chengye",
+            "v309_chengye_old"
+          ],
+          "events": [
+            "v309_wei_chengye",
+            "v309_depart_wei",
+            "v309_fuping"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong",
+            "t_hanjian_huazhou"
+          ]
+        },
+        {
+          "id": "t_zhangchengye_v309_4",
+          "title": "唐亡以后还在河东时负责什么",
+          "text": "两书继续写李克用晚年以张承业参与留守，事李存勖时又管太原财用、供给出师。军粮、钱帛和留守是长期事务，已和石门时携诏短程往返的任务不同。现存官传较重人事和供军，要查特定州县实际征收，还需逐年的财赋记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_chengye",
+            "v309_chengye_old"
+          ],
+          "events": [
+            "v309_wei_chengye",
+            "v309_jin_wang"
+          ],
+          "people": [
+            "t_likeyong",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "t_zhangchengye_v309_5",
+          "title": "为什么他反对李存勖立刻称帝",
+          "text": "新五代史写张承业晚年认为晋军起事原为恢复唐室，应先平梁，再议后续名位。他向李存勖进言，未能阻止后来政权称帝。回看乾宁年间他仍为昭宗送诏，和后来劝说继续使用唐室名义，可以把人事合作与个人政治表述连着读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_chengye",
+            "v309_chengye_old"
+          ],
+          "events": [
+            "v309_wei_chengye",
+            "v309_jin_wang"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "t_zhangchengye_v309_6",
+          "title": "唐廷敕使和留后监军做的是哪些事",
+          "text": "奉诏到河东时，张承业负责传递皇帝希望如何调军守卫的意思。长留之后，传记把他同时放在中枢监督与河东实际财赋岗位之间。从一趟奉使至多年驻留，张承业的职责也从传诏扩展到督军、支给。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_chengye",
+            "v309_chengye_old"
+          ],
+          "events": [
+            "v309_wei_chengye",
+            "v309_back_shimen",
+            "v309_jin_wang"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_likeyong"
+          ]
+        }
+      ],
+      "sources": [
+        "v309_chengye",
+        "v309_chengye_old",
+        "v308_next",
+        "v309_old"
+      ]
+    },
+    {
+      "person": "t_liurengong",
+      "title": "刘仁恭怎样从蔚州戍将变成卢龙留后",
+      "dek": "蔚州戍卒谋返，攻幽州不成，转奔河东。李克用取幽州后表他为留后，唐廷另下正式任命。",
+      "sections": [
+        {
+          "id": "t_liurengong_v309_1",
+          "title": "蔚州驻兵为何要回幽州",
+          "text": "李匡威在幽州用刘仁恭任将，后来使其戍蔚州。编年和《新五代史》写戍兵过期未代、士卒思归。值李匡筹夺幽州，戍卒拥刘仁恭回军，到居庸关败退。他从本军出去时还没有控制幽州，与原节帅之间是失利部曲与本镇长官的关系。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_north_bios",
+            "v308_chron"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_youzhou_taken"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_likuangchou"
+          ]
+        },
+        {
+          "id": "t_liurengong_v309_2",
+          "title": "入河东以后靠什么获得兵力",
+          "text": "刘仁恭投河东后向李克用近臣盖寓述幽州虚实，希望借兵攻卢龙。李克用先有小规模用兵未成，后来出兵入幽州，李匡筹出走。换主是河东进军后实现的，此前戍军思归和逃亡将领献策解释了攻城前积累的变化。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_north_bios",
+            "v308_chron"
+          ],
+          "events": [
+            "v308_youzhou_taken",
+            "v309_liuren_leave"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_likuangchou"
+          ]
+        },
+        {
+          "id": "t_liurengong_v309_3",
+          "title": "为何要分开留后与受节",
+          "text": "《新五代史》把李克用留刘仁恭于幽州和为他请节连写，编年在乾宁二年二月记李克用表他为留后，八月才载以卢龙留后为节度使。旧纪又在上一年的年底即写河东留用。各书都能确认实际先领其部、后获唐廷名命，月份可按不同记录核订。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v309_liuren_leave",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhaozong",
+            "t_wangke_hezhong"
+          ]
+        },
+        {
+          "id": "t_liurengong_v309_4",
+          "title": "高氏兄弟为何先任将后受罚",
+          "text": "河东为了掌握幽州军用当地有名望的高思继兄弟分统燕兵。编年称河东留下的军人侵横，高氏兄弟以军法处置，李克用迁怒；刘仁恭随后另抚其后人。降城后的权力分配还在继续，北地军将和外来驻兵受不同的指挥系统制约。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v309_liuren_leave",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_liurengong_v309_5",
+          "title": "何时与河东又起冲突",
+          "text": "后来李克用要求刘仁恭为对魏博用兵提供部队，刘拒绝，继而杀留在本地的河东亲信，李克用再出军。卢龙刚获得唐廷任命时仍有河东留下的监督人员，关系破裂却显示它后来能另行组织本军。把最初领幽州与后来决裂分开，才看得出这一任命如何逐步转化为地方自主。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_north_bios",
+            "v308_next",
+            "v309_weibo_bios"
+          ],
+          "events": [
+            "v309_two_seals",
+            "v309_weibo_turns"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_luohongxin"
+          ]
+        },
+        {
+          "id": "t_liurengong_v309_6",
+          "title": "幽州何以与河中同记授节",
+          "text": "编年把两个留后正式领本镇的诏命接在昭宗回京和崔昭纬罢相以后。朝廷在同一条记结果。刘仁恭是河东选派的军将，王珂是河中推举的王氏嗣子。两个任命的来历由先前几条进兵和推立分别交代。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v309_liuren_leave",
+            "v309_back_shimen",
+            "v309_two_seals"
+          ],
+          "people": [
+            "t_wangke_hezhong",
+            "t_likeyong",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_next",
+        "v308_north_bios",
+        "v308_chron",
+        "v309_old",
+        "v309_weibo_bios"
+      ]
+    },
+    {
+      "person": "t_luohongxin",
+      "title": "罗弘信如何让魏博由借道转向汴州",
+      "dek": "先容河东援军借路东行，因地境被扰及汴军交涉转攻李存信部，魏博继而向汴州靠拢。",
+      "sections": [
+        {
+          "id": "t_luohongxin_v309_1",
+          "title": "为什么能被魏博军推出来",
+          "text": "旧史记罗弘信原名宗弁，在魏州军中任马牧监事。乐彦祯父子因牙军与亲军相争失势，小校赵文建也未能稳住军情，于是罗弘信被拥立留后，唐廷再行授节。军中能够废置主帅、重新选择节帅，是他任官时的魏博背景。",
+          "kind": "史实与解读",
+          "sources": [
+            "v309_weibo_bios",
+            "v308_north_bios",
+            "v309_old"
+          ],
+          "events": [
+            "v309_yan_yun_fields",
+            "v309_weibo_turns"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_luohongxin_v309_2",
+          "title": "起初为何能让河东骑兵通过",
+          "text": "朱全忠围攻兗、郓时，两镇向李克用告急。魏博位于援军可以通行的道路上，罗弘信起先容许河东部队从这里过境。前一批史俨、李承嗣已经过去，后续李存信又驻莘县。通行一次和允许外军在当地长期屯留，给州民、军粮和治安带来的负担并不相同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_weibo_bios"
+          ],
+          "events": [
+            "v309_yan_yun_fields",
+            "v309_weibo_turns"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_luohongxin_v309_3",
+          "title": "罗弘信何时决定袭击驻军",
+          "text": "李存信军约束不足，扰及魏地居民。朱全忠派人劝罗弘信提防河东在援救结束以后再图魏博。罗弘信出兵，夜袭莘县驻军，余部转保洺州，后批受挫也阻隔了前批回路。编年系闰正月、旧纪系正月，可在年代一致的基础上保留月序异文。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_weibo_bios",
+            "v307_calendar"
+          ],
+          "events": [
+            "v309_weibo_turns",
+            "v309_yan_yun_fields"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_luohongxin_v309_4",
+          "title": "为何请汴军再来援助魏州",
+          "text": "河东在莘县失利后攻击洹水和魏州附近诸邑，朱全忠从郓州方向调葛从周增援。编年记李克用之子落落被俘、交到罗弘信一方遭杀。此前魏博允许援军过境，而今联汴抵河东，选兵和保城已经同地方居民的安危绑在一起。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_weibo_bios"
+          ],
+          "events": [
+            "v309_weibo_turns",
+            "v309_huazhou_flood"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_luohongxin_v309_5",
+          "title": "与朱全忠互赠财物有什么作用",
+          "text": "编年记朱全忠厚礼魏使、以年长者之礼相待，旧史同叙两方频繁赠遗。魏博安定一侧，汴州即可更加专心向兗、郓进兵。罗弘信死后儿子罗绍威接位，魏博仍有独立军镇形态；更彻底的牙军清洗与朱全忠干预是下一代发生的。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_north_bios",
+            "v309_weibo_bios"
+          ],
+          "events": [
+            "v309_yan_yun_fields",
+            "v309_weibo_turns"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_luohongxin_v309_6",
+          "title": "魏博与滑州的地方条件各有哪些",
+          "text": "罗弘信关闭魏博路后，升高了河东往兗、郓送兵粮的代价。黄河水涨时，朱全忠在另一处滑州决定分流护城。把两件事分别定位在魏博和滑州，有助于解释东面各镇的联系同时受军镇控制和水陆条件限制。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v309_weibo_bios"
+          ],
+          "events": [
+            "v309_weibo_turns",
+            "v309_huazhou_flood"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhuwen"
+          ]
+        }
+      ],
+      "sources": [
+        "v309_weibo_bios",
+        "v308_north_bios",
+        "v309_old",
+        "v308_next",
+        "v307_calendar",
         "v308_new"
       ]
     }
@@ -472699,6 +476142,111 @@
         "v308_new",
         "v308_chu"
       ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_wangke_hezhong",
+      "role": "由河中军推举、继获昭宗授节的节帅",
+      "inverse": "批准河中旌节的皇帝",
+      "note": "王重荣为嗣父，婚期异载仍保留。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_wanggong_baoyi",
+      "role": "曾上表争河中节度的保义节帅",
+      "inverse": "收到两支王氏表章的皇帝",
+      "note": "同时涉及王珂和河中三军推立，王珙未赴任。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_hezhong"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_dongchang_zhedong",
+      "role": "曾获授浙东、后在越州自立的节镇长官",
+      "inverse": "先后有赦、撤官和征讨之命的皇帝",
+      "note": "越州陷落、交印、死亡的叙法各别。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_dong",
+        "v309_wuyue"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_xuewang_zhirou",
+      "role": "昭宗到莎城后主供顿的宗室",
+      "inverse": "令知柔暂领中书后又回京守卫的皇帝",
+      "note": "华州与岭南受职日期和实际到治所不同时。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_noble"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_lixi_zhaozong",
+      "role": "两度获任而在都亭驿遇害的宰相",
+      "inverse": "两次下诏任用李谿的皇帝",
+      "note": "初次宣制受阻，后次与韦昭度遇害。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_court_bios"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_zhangchengye",
+      "role": "受昭宗命赴河东传诏的供奉官",
+      "inverse": "在石门遣张承业赴李克用军的皇帝",
+      "note": "置监军在编年和传记中的叙事位置有差别。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_chengye",
+        "v309_chengye_old"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_liurengong",
+      "role": "乾宁二年由留后正式领卢龙的军将",
+      "inverse": "为幽州新任节帅授旌节的皇帝",
+      "note": "李克用先取得幽州并表其为留后。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v308_north_bios"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_luohongxin",
+      "role": "在昭宗时由魏博军推举的节帅",
+      "inverse": "在罗弘信掌魏博时在位的皇帝",
+      "note": "河东借道冲突主要受魏、汴、晋之间的军事条件制约。",
+      "period": "乾宁二年至三年",
+      "sources": [
+        "v308_next",
+        "v309_old",
+        "v309_weibo_bios"
+      ]
     }
   ],
   "dynasties": [
@@ -473881,6 +477429,54 @@
             "v308_obj_calendar_guide",
             "v308_obj_qi_tomb"
           ]
+        },
+        {
+          "id": "tang-qianning-hezhong-and-huazhou",
+          "title": "乾宁二、三年的河中争位与两次出京",
+          "text": "895年，河中军府在王重盈去世后推王珂，王珙、王瑶反对，朝廷又尝试以崔胤接替。不同请命激化为三镇带兵入京，韦昭度、李谿死于都亭驿。李克用由河东出兵，先攻绛州、至河中，继到关中。\n\n长安禁军分头接应邠州、凤翔，昭宗经莎城到石门，京中居民也有人避兵入山。嗣薛王知柔先掌临时供顿，又奉命回京守宫。李克用援朝廷并攻下邠州，昭宗同年还京，备办宫室和官署事务尚需时日。\n\n次年凤翔再逼长安，昭宗原拟赴河东，到富平与韩建当面商议后改往华州，借州府署为行宫。唐廷此后收到不同外镇往江淮、成都、洛阳的建议，继续在华州办理催粮和任官，并开设临时行庙以续祭告。",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_hezhong",
+            "v309_noble",
+            "v308_qi",
+            "v309_chengye"
+          ],
+          "readings": [
+            "v309_obj_hezhong_succession",
+            "v309_obj_capital",
+            "v309_obj_shicheng",
+            "v309_obj_weibei",
+            "v309_obj_huazhou",
+            "v309_obj_huiyao"
+          ]
+        },
+        {
+          "id": "tang-qianning-huainan-and-yuezhou",
+          "title": "乾宁二、三年的沿淮战事、越州与潭州",
+          "text": "乾宁二年，淮南军取濠州、寿州，汴兵在兗、郓继续出动。徐州李氏孤儿在濠州战后由杨行密交徐温收养，史书所称的徐知诰从此进入军府家庭。次年魏博反击借道的河东军，兗、郓通向太原的援路受阻，滑州水害又让黄河沿线居民承受另一项损失。\n\n越州董昌自立以后，钱镠先从杭州进入越州近郊劝其退号，后奉唐廷差遣出讨。杨行密援越并得苏州时，顾全武仍留兵在越州，依次迫近外郭、牙城。董昌死法有异说，钱镠兼节度之后获赐的铁券有不同的实物纪年。\n\n更南面的潭州，刘建锋受武安节度之命后遇害。张佶先获推、后召回仍在邵州作战的马殷，交代军府。同一年福建观察使王潮领升格后的威武军，由此可对照先据一州、再得到更高官命的几条不同路径。",
+          "sources": [
+            "v308_next",
+            "v309_old",
+            "v308_new",
+            "v309_dong",
+            "v309_wuyue",
+            "v309_iron",
+            "v309_li_bian",
+            "v309_adoption_study",
+            "v308_chu",
+            "v308_min",
+            "v309_weibo_bios"
+          ],
+          "readings": [
+            "v309_obj_weibo",
+            "v309_obj_adoption",
+            "v309_obj_dong_chang",
+            "v309_obj_yuezhou",
+            "v54_obj_qianling",
+            "v309_obj_tanzhou"
+          ]
         }
       ],
       "sources": [
@@ -474119,7 +477715,18 @@
         "v308_yang",
         "v308_qi",
         "v308_almanac",
-        "v308_tomb_qi"
+        "v308_tomb_qi",
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v309_noble",
+        "v309_chengye",
+        "v309_dong",
+        "v309_wuyue",
+        "v309_iron",
+        "v309_li_bian",
+        "v309_adoption_study",
+        "v309_weibo_bios"
       ]
     },
     {
@@ -484338,7 +487945,15 @@
         "t_wangxiancheng",
         "t_yangshouliang",
         "t_xuyanruo",
-        "t_liujianfeng"
+        "t_liujianfeng",
+        "t_wangke_hezhong",
+        "t_wanggong_baoyi",
+        "t_dongchang_zhedong",
+        "t_xuewang_zhirou",
+        "t_lixi_zhaozong",
+        "t_zhangchengye",
+        "t_liurengong",
+        "t_luohongxin"
       ],
       "events": [
         "v43t_zhaozong_heir",
@@ -484450,7 +488065,56 @@
         "v308_yang_dead",
         "v308_tax_relief",
         "v308_pizhou_tea",
-        "v308_youzhou_taken"
+        "v308_youzhou_taken",
+        "v309_hezhong_loss",
+        "v309_liuren_leave",
+        "v309_claimants",
+        "v309_li_xi_returns",
+        "v309_dong_claims",
+        "v309_first_yuezhou",
+        "v309_hezhong_order",
+        "v309_hao_family",
+        "v309_shouzhou",
+        "v309_first_pardon",
+        "v309_jianfeng_seal",
+        "v309_anfu_gate",
+        "v309_duting",
+        "v309_jiangzhou",
+        "v309_qian_campaign",
+        "v309_kong_recalled",
+        "v309_market",
+        "v309_refugees",
+        "v309_shimen",
+        "v309_wei_chengye",
+        "v309_back_shimen",
+        "v309_two_seals",
+        "v309_advance_ning",
+        "v309_yu_dies",
+        "v309_jin_wang",
+        "v309_yan_yun_fields",
+        "v309_weibo_turns",
+        "v309_yue_ren",
+        "v309_huazhou_flood",
+        "v309_jianfeng_killed",
+        "v309_yuyao",
+        "v309_suzhou",
+        "v309_guo",
+        "v309_dong_yin",
+        "v309_dong_death",
+        "v309_rice_yue",
+        "v309_zhangyi_yields",
+        "v309_xuanwei_end",
+        "v309_louguan",
+        "v309_depart_wei",
+        "v309_fuping",
+        "v309_huazhou",
+        "v309_grain_route",
+        "v309_fujian_army",
+        "v309_luoyang_proposal",
+        "v309_suspend_fengxiang",
+        "v309_east_command",
+        "v309_provisional_temple",
+        "v309_lingnan"
       ],
       "sources": [
         "v43t_jts20a",
@@ -484478,7 +488142,15 @@
         "v308_wu",
         "v308_chu",
         "v308_min",
-        "v308_almanac"
+        "v308_almanac",
+        "v308_next",
+        "v309_old",
+        "v309_hezhong",
+        "v309_noble",
+        "v309_dong",
+        "v309_wuyue",
+        "v309_chengye",
+        "v309_weibo_bios"
       ],
       "note": "900—901年间一度被废而后复位，李裕短暂被立的经过见事件；总在位年代不表示亲政从未中断。"
     },

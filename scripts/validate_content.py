@@ -1564,7 +1564,8 @@ if d['version'] >= 74:
  deepened=['fd_zhuwen','fd_cunxu','fd_siyuan','fd_jingtang','fd_zhiyuan','fd_guowei','fd_chairong','fd_wy_qianliu','fd_min_shenzhi','fd_nt_yu']
  for pid in deepened:
   article=articles[pid]
-  baseline_sections = [section for section in article['sections'] if f'{pid}_v308_' not in section['id']]
+  baseline_sections = [section for section in article['sections'] if not any(
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1765,6 +1766,8 @@ if d['version']>=95:
   expected_sections.append('tang-longji-dashun-and-chengdu')
  if d['version'] >= 282:
   expected_sections.extend(('tang-jingfu-jianghuai-and-coast', 'tang-jingfu-xingyuan-and-xingping'))
+ if d['version'] >= 283:
+  expected_sections.extend(('tang-qianning-hezhong-and-huazhou', 'tang-qianning-huainan-and-yuezhou'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7597,11 +7600,11 @@ if d['version'] >= 282:
   assert not item['isTopic'] and item['symbol'] == 'building.columns'
   assert 'v308_' + src in item['sources'] and host in sources_by_id['v308_' + src]['url']
  for pid in ('t_wangchao', 't_gaoxu', 't_wangxiancheng', 't_yangshouliang', 't_xuyanruo', 't_liujianfeng'):
-  sections = articles[pid]['sections']
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(f'{pid}_v308_')]
   assert pid in context['people'] and len(sections) == 6
   assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in sections)
  stage_biographies = [row for row in articles.values() if row['sections'] and
-                     all('_v308_' in section['id'] for section in row['sections'])]
+                     '_v308_' in row['sections'][0]['id']]
  assert len(stage_biographies) == 22 and all(len(row['sections']) >= 5 for row in stage_biographies)
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
  chapters = ('tang-jingfu-jianghuai-and-coast', 'tang-jingfu-xingyuan-and-xingping')
@@ -7613,3 +7616,53 @@ if d['version'] >= 282:
  assert all(items[e]['hasReadingSections'] and len(items[e]['body'].split('\n\n')) == 6 and
             any(e in records[event]['objects'] for event in additions) for e in flattened)
  print('V282 PASS: 50 events, 12 readings across two chapters, 22 biographies, two tombs, intercalary dates and three civil-year transitions')
+
+if d['version'] >= 283:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ additions = {identifier for identifier in records if identifier.startswith('v309_')}
+ context = contexts['t_zhaozong']
+ assert len(additions) == 49 and additions <= set(context['events'])
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and
+            set(records[e]['peopleRoles']) == set(records[e]['people']) for e in additions)
+ for name, date in [('anfu_gate', '五月8日'), ('refugees', '七月6日'), ('shimen', '七月9日'),
+                    ('jin_wang', '十二月13日'), ('weibo_turns', '闰正月'), ('guo', '五月15日'), ('dong_yin', '五月18日'),
+                    ('dong_death', '五月19日'), ('fuping', '七月15日'), ('huazhou', '七月17日')]:
+  assert date in records['v309_' + name]['year'], name
+ for name, year in [('jin_wang', 896), ('lingnan', 897), ('provisional_temple', 897)]:
+  event = records['v309_' + name]
+  assert (event['sortYear'], event['lunarYear']) == (year, year - 1), name
+ for name, subjects in {
+  'hezhong_succession': ('王重简之子', '中央任命', '王珂正式受河中旌节'),
+  'shicheng': ('莎城', '东市', '尚书省'),
+  'huazhou': ('富平', '下邽', '龙兴寺'),
+  'adoption': ('八岁', '徐温', '生父线'),
+  'dong_chang': ('大越罗平国', '顺天', '大圣'),
+  'yuezhou': ('乙未夺外郭', '戊戌', '投水而死', '开仓赈贫'),
+ }.items():
+  assert all(word in items['v309_obj_' + name]['body'] for word in subjects), name
+ subjects = {'t_wangke_hezhong', 't_wanggong_baoyi', 't_dongchang_zhedong', 't_xuewang_zhirou',
+             't_lixi_zhaozong', 't_zhangchengye', 't_liurengong', 't_luohongxin'}
+ assert subjects <= set(context['people'])
+ for pid in subjects:
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(f'{pid}_v309_')]
+  assert len(chapters) == 6 and all(row['events'] and row['sources'] and len(row['people']) >= 2
+                                    for row in chapters), pid
+ for child, parent in [('t_wangke_hezhong', 't_wangchongrong'), ('fd_nt_bian', 'fd_xuwen')]:
+  links = [entry for entry in d['familyLinks'] if (entry['from'], entry['to']) == (child, parent)]
+  assert len(links) == 1 and links[0]['kind'] == 'adoptiveFather' and links[0]['sources'], child
+ iron = items['v54_obj_qianling']
+ assert set(iron['dynasties']) == {'tang', 'five_dynasties'} and not iron['isTopic'] and iron['hasReadingSections']
+ assert all(text in iron['body'] for text in ('乾宁四年（897）八月', '52厘米', '29.8厘米', '子孙可免三次'))
+ assert {'v309_iron', 'v309_iron_study'} <= set(iron['sources'])
+ assert 'chnmuseum.cn/zp/' in next(row['url'] for row in d['sources'] if row['id'] == 'v309_iron')
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter_ids = ('tang-qianning-hezhong-and-huazhou', 'tang-qianning-huainan-and-yuezhou')
+ guides = [next(row['readings'] for row in tang['sections'] if row['id'] == sid) for sid in chapter_ids]
+ assert all(len(links) == 6 for links in guides)
+ topics = {key for key in items if key.startswith('v309_obj_')}
+ assert {key for links in guides for key in links} == topics | {iron['id']}
+ assert len(topics) == 11 and all(items[e]['isTopic'] and items[e]['hasReadingSections'] and
+      any(e in records[ev]['objects'] for ev in additions) for e in topics)
+ print('V283 PASS: 49 events, 11 topics, eight biographies, two adoptive relationships, a museum artefact and civil-year chronology')

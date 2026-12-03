@@ -6704,6 +6704,100 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV309TangQianningChapterOpensTheMuseumIronCertificate() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-qianning-huainan-and-yuezhou"]
+        reach(chapter, in: app, attempts: 16)
+        chapter.tap()
+        let iron = app.buttons["dynastyReading_v54_obj_qianling"]
+        revealAboveTabBar(iron, in: app)
+        shot("v309-tang-southern-readings", app)
+        iron.tap()
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("乾宁四年（897）八月", also: "彭城郡王", in: app)
+        assertReadingText("宽29.8厘米", also: "子孙可免三次", in: app)
+        shot("v309-iron-certificate", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let original = app.buttons["source_v309_iron"]
+        revealAboveTabBar(original, in: app)
+        XCTAssertTrue(original.label.contains("中国国家博物馆"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v309_iron"].label.contains("文博机构"))
+        shot("v309-iron-museum-source", app)
+    }
+
+    @MainActor func testV309HezhongSuccessionLeadsToTheAdoptiveFather() {
+        let app = openSearchEvent("王重盈卒，河中军推王珂为留后", id: "v309_hezhong_loss")
+        openEventGuide("v309_obj_hezhong_succession", title: "河中军府为什么出现三套继任人选", in: app)
+        assertReadingText("王重简之子", also: "出继生叔王重荣", in: app)
+        assertReadingText("授宰相崔胤河中", also: "王珙入河中", in: app)
+        let portrait = app.buttons["explore_t_wangke_hezhong"]
+        revealAboveTabBar(portrait, in: app)
+        portrait.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "王珂")
+        let relations = app.buttons["category_relationships"]
+        revealAboveTabBar(relations, in: app)
+        relations.tap()
+        let father = app.buttons["parent_t_wangchongrong"]
+        XCTAssertTrue(father.waitForExistence(timeout: 5))
+        XCTAssertTrue(father.label.contains("嗣父"))
+        shot("v309-hezhong-adoptive-father", app)
+    }
+
+    @MainActor func testV309HuazhouDistinguishesDepartureMeetingAndArrival() {
+        let app = openSearchEvent("昭宗至华州，以州府署为行宫", id: "v309_huazhou")
+        XCTAssertTrue(app.staticTexts["乾宁三年七月17日（编年）（896）"].exists)
+        openEventGuide("v309_obj_huazhou", title: "从预备赴河东到驻华州，昭宗在哪改了路", in: app)
+        assertReadingText("富平见韩建", also: "又经下邽到州", in: app)
+        assertReadingText("龙兴寺", also: "府署", in: app)
+        shot("v309-huazhou-route", app)
+    }
+
+    @MainActor func testV309YuezhouKeepsTheGateSealAndDeathAccountsSeparate() {
+        let app = openSearchEvent("董昌押送途中身亡", id: "v309_dong_death")
+        XCTAssertTrue(app.staticTexts["乾宁三年五月19日（编年）（896）"].exists)
+        openEventGuide("v309_obj_yuezhou", title: "越州先破外郭，董昌后来死在何处", in: app)
+        assertReadingText("次晨乙未夺外郭", also: "戊戌才受骗交出牌印", in: app)
+        assertReadingText("吴越世家作投水而死", also: "钱镠发库物犒军", in: app)
+        shot("v309-yuezhou-variants", app)
+    }
+
+    @MainActor func testV309RefugeesAndEmergencyAdministrationReadTogether() {
+        let app = openSearchEvent("昭宗出启夏门，京师民众随行避兵", id: "v309_refugees")
+        XCTAssertTrue(app.staticTexts["乾宁二年七月6日（编年）（895）"].exists)
+        openEventGuide("v309_obj_shicheng", title: "昭宗到莎城、石门时，百官与百姓在哪里", in: app)
+        assertReadingText("途中遇酷暑和夜间劫掠", also: "未留下逐户清册", in: app)
+        assertReadingText("皇帝暂寓尚书省", also: "官员缺少朝服和车马", in: app)
+        shot("v309-shicheng-civilians", app)
+    }
+
+    @MainActor func testV309JinWangDateKeepsTheLunarYearWhileSortingIn896() {
+        let app = openSearchEvent("李克用进封晋王", id: "v309_jin_wang")
+        XCTAssertTrue(app.staticTexts["乾宁二年十二月13日（编年）（896）"].exists)
+        openEventGuide("v309_obj_weibei", title: "李克用勤王后为何没有接着进攻凤翔", in: app)
+        assertReadingText("李克用事后仍主张讨凤翔", also: "没有继续准其进讨", in: app)
+        shot("v309-jin-wang-year-boundary", app)
+    }
+
+    @MainActor func testV309HuazhouTemporaryTempleCarriesInto897() {
+        let app = openSearchEvent("太常礼院请在华州暂立行庙", id: "v309_provisional_temple")
+        XCTAssertTrue(app.staticTexts["乾宁三年十二月（旧纪）（897）"].exists)
+        openEventGuide("v309_obj_huiyao", title: "从尚书省寓居到华州行庙，典礼如何接续", in: app)
+        assertReadingText("太常礼院奏请暂设行庙", also: "西历897年初", in: app)
+        shot("v309-huazhou-temporary-temple", app)
+    }
+
     @MainActor func testV308TangJingfuChapterOpensTheWangChaoTomb() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]
