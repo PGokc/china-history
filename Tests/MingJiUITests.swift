@@ -6614,6 +6614,116 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV294LawBookKeepsBothCounts() {
+        let app = openSearchEvent("刘瑑进《大中刑法统类》", id: "v294_legal_book_induction")
+        XCTAssertTrue(app.staticTexts["大中五年四月（851）"].exists)
+        shot("v294-law-event", app)
+        let guide = app.buttons["eventObject_v294_obj_law"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["刘瑑的《大中刑法统类》怎样编成"].waitForExistence(timeout: 8))
+        let evidence = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "二千一百六十五条")).firstMatch
+        reach(evidence, in: app)
+        XCTAssertTrue(evidence.label.contains("二千八百六十五条"))
+        shot("v294-law-variants", app)
+    }
+
+    @MainActor func testV294CaseReportingConnectsToStoneGuide() {
+        let app = openSearchEvent("刘蒙奏把十一件申案条目刻在州府", id: "v294_case_stone")
+        XCTAssertTrue(app.staticTexts["大中四年七月（850）"].exists)
+        let guide = app.buttons["eventObject_v294_obj_petitions"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["唐代州县判案怎样写成案牍"].waitForExistence(timeout: 8))
+        let first = app.staticTexts["粉壁文字为何改刻石"]
+        reach(first, in: app)
+        XCTAssertTrue(first.exists)
+        shot("v294-case-stone", app)
+    }
+
+    @MainActor func testV294GrainGuideShowsDifferenceBetweenLoadedAndLanded() {
+        let app = openSearchEvent("裴休掌盐铁转运，调查江淮漕粮损耗", id: "v294_pei_transit")
+        let guide = app.buttons["eventObject_v294_obj_boats"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["从江淮到渭仓，粮船损失怎样算"].waitForExistence(timeout: 8))
+        let numbers = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "领使三年")).firstMatch
+        reach(numbers, in: app)
+        XCTAssertTrue(numbers.label.contains("每年到仓数"))
+        shot("v294-grain", app)
+    }
+
+    @MainActor func testV294TempleLimitsConnectJuneJulyAndOctober() {
+        let app = openSearchEvent("州府旧寺准完工，远县得一寺，乡村不再增设", id: "v294_temple_final")
+        XCTAssertTrue(app.staticTexts["大中五年十月（851）"].exists)
+        let guide = app.buttons["eventObject_v294_obj_temple"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["宣宗怎样限制州县再修新寺"].waitForExistence(timeout: 8))
+        let july = app.staticTexts["七月先要求节省"]
+        reach(july, in: app)
+        XCTAssertTrue(july.exists)
+        shot("v294-temple-limits", app)
+    }
+
+    @MainActor func testV294SunQiaoOpensDocumentReadingAndBiography() {
+        let app = openSearchEvent("孙樵写《读开元杂报》，记校勘旧文书", id: "v294_news_reading")
+        XCTAssertTrue(app.staticTexts["大中五年（851）"].exists)
+        let guide = app.buttons["eventObject_v294_obj_news"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["孙樵怎样校读《开元杂报》"].waitForExistence(timeout: 8))
+        shot("v294-gazette", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        let person = app.buttons["explore_t_sunqiao_tang"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "孙樵")
+        openArticle(in: app)
+        let section = app.staticTexts["先从自序认一认孙樵"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v294-sun-reader", app)
+    }
+
+    @MainActor func testV294PeiXiuSteleLinksToMuseumRubbingRecord() {
+        let app = openSearchEvent("裴休撰书圭峰定慧禅师碑", id: "v294_zongmi_stele")
+        XCTAssertTrue(app.staticTexts["大中九年（855）"].exists)
+        let guide = app.buttons["eventObject_v294_obj_stele"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["故宫藏《圭峰定慧禅师碑》明拓"].waitForExistence(timeout: 8))
+        shot("v294-stele", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v294_stele"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertTrue(app.staticTexts["sourceKind_v294_stele"].label.contains("dpm.org.cn"))
+        shot("v294-stele-sources", app)
+    }
+
+    @MainActor func testV294LinghuAppointmentConnectsToHisFather() {
+        let app = openSearchEvent("令狐绹由户部、翰林履历入相", id: "v294_ling_chancellor")
+        XCTAssertTrue(app.staticTexts["大中四年十至十一月（850）"].exists)
+        app.swipeUp()
+        let person = app.buttons["explore_t_linghutao_tang"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "令狐绹")
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        let father = app.buttons["parent_t_linghuchu"]
+        XCTAssertTrue(father.waitForExistence(timeout: 5))
+        XCTAssertTrue(father.label.contains("令狐楚"))
+        shot("v294-linghu-family", app)
+    }
+
     @MainActor func testV293ThreePrefecturesLeadToSeparateGuideFromShazhou() {
         let app = openSearchEvent("三州七关来降，陆耽奉使应接", id: "v293_pass_offer")
         XCTAssertTrue(app.staticTexts["大中三年正至二月（849）"].exists)

@@ -6848,3 +6848,40 @@ if d['version'] >= 267:
      (row['from'], row['to'], row['kind']) for row in d['familyLinks']
  }
  print('V267 PASS: 47 events, dated stages and variants, Dunhuang and settlement readings, six biographies and linked family')
+
+if d['version'] >= 268:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xuan = contexts['t_xuanzong_late']
+ additions = {key for key in records if key.startswith('v294_')}
+ assert len(additions) == 44 and additions <= set(xuan['events'])
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('case_stone', '大中四年七月（850）'), ('legal_book_induction', '大中五年四月（851）'),
+  ('pei_transit', '大中五年二月（851）'), ('ban_cattle', '大中五年正月1日（851）'),
+  ('sha_report', '大中五年二月（851）'), ('sun_objection', '大中五年六月（851）'),
+  ('temple_pause', '大中五年七月（851）'), ('temple_final', '大中五年十月（851）'),
+  ('zongmi_stele', '大中九年（855）'),
+ ]:
+  assert records['v294_' + key]['year'] == label
+ assert all(term in items['v294_obj_law']['body'] for term in ('二千一百六十五条', '二千八百六十五条', '六百四十六门'))
+ assert all(term in items['v294_obj_boats']['body'] for term in ('到仓数', '领使三年', '斛', '石'))
+ assert all(term in items['v294_obj_temple']['body'] for term in ('州府已有工程', '远的大县得设一寺', '乡村不得再置'))
+ assert items['v294_obj_stele']['sources'][0] == 'v294_stele'
+ assert 'v294_obj_temple' in records['v292_temple_provinces']['objects']
+ for key in ('law', 'petitions', 'exile', 'boats', 'animals', 'border', 'temple',
+             'news', 'history', 'accounts', 'stele', 'lulong'):
+  item = items['v294_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections'] is True
+  sections = item['body'].split('\n\n')
+  assert len(sections) == 6 and min(map(len, sections[1::2])) > 45
+  assert any(item['id'] in records[eid]['objects'] for eid in additions)
+ for pid in ('t_liuzhuan_tang', 't_sunqiao_tang', 't_linghutao_tang', 't_cuiguicong_tang', 't_zhangyunshen'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v294_')]
+  assert len(chapters) == 6 and pid in xuan['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ assert any(row['from'] == 't_linghutao_tang' and row['to'] == 't_linghuchu' and row['kind'] == 'father'
+            for row in d['familyLinks'])
+ print('V268 PASS: 44 events, legal and grain record variants, temple sequence, museum evidence and five biographies')
