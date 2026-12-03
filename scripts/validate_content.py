@@ -111,7 +111,12 @@ if d['version'] >= 2:
  for pid,a in articles.items():
   assert pid in people and a['sections']
   chars=sum(len(re.findall(r'[\u4e00-\u9fff]',s['text'])) for s in a['sections'])
-  assert chars >= (1200 if pid in legacy_emperors else 650 if pid in emperors else 500),(pid,'article too short',chars)
+  # The two extant accounts give only succession order, early death and posthumous titles for these princes.
+  concise_prince = pid in {'v349_prince_wen','v349_prince_chang','v349_prince_xin','v349_prince_qin'}
+  minimum_chars = 150 if concise_prince else 1200 if pid in legacy_emperors else 650 if pid in emperors else 500
+  assert chars >= minimum_chars,(pid,'article too short',chars)
+  if concise_prince:
+   assert len(a['sections'])==3 and {'v349_princes','v349_dongdu'}<=set(a['sources']),pid
   assert len({s['id'] for s in a['sections']})==len(a['sections'])
   assert set(a['sources'])<=sources.keys()
   for s in a['sections']:
@@ -1985,6 +1990,8 @@ if d['version']>=99:
   expected.extend(['slxj-jingde-campaign-and-envoys-1004-1005','slxj-jingde-markets-and-returning-farmers-1005-1006','slxj-jingde-western-negotiations-and-records-1004-1006'])
  if d['version']>=322:
   expected.extend(['slxj-xiangfu-debate-1007-1009','slxj-xiangfu-rites-1007-1009','slxj-xiangfu-after-1007-1009'])
+ if d['version']>=323:
+  expected.extend(['slxj-xiangfu-neighbours-1010-1012','slxj-xiangfu-relief-1010-1012','slxj-xiangfu-household-1010-1012'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9281,3 +9288,38 @@ if d['version'] >= 322:
   sections=articles[pid]['sections']
   assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
  print('V322 PASS: dated Fengshan stages, court biographies, work and fiscal decrees, frontier records and documented stele verified')
+
+
+if d['version'] >= 323:
+ added={eid:row for eid,row in events.items() if eid.startswith('v349_')}
+ assert len(added)==38 and {row['sortYear'] for row in added.values()}=={1007,1010,1011,1012}
+ assert {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['objects'] and row['sources'] and row['peopleRoles'] for row in added.values())
+ for code,date in {
+  'birth':'大中祥符三年四月14日辛酉（1010）',
+  'empress':'大中祥符五年十二月24日丁亥（1012年系年）',
+  'gang_capture':'高丽显宗元年十一月24日己亥（1011）',
+  'gaegyeong':'高丽显宗二年正月1日乙亥（1011）',
+  'fen_rite':'大中祥符四年二月17日辛酉（1011）',
+ }.items():
+  assert added['v349_'+code]['year']==date,code
+ assert added['v349_gang_capture']['lunarYear']==1010
+ assert {'v349_liao15','v349_goryeo_jan'}<=set(added['v349_gaegyeong']['sources'])
+ assert {'v349_viet_annals','v349_viet_museum'}<=set(added['v349_thang_long']['sources'])
+ sons=sorted((row['birthOrder'],row['name']) for row in d['people'] if row.get('parent')=='s_zhenzong')
+ assert sons==list(enumerate(['赵禔','赵祐','赵祗','赵祉','赵祈','赵祯'],1))
+ kinship={(r['from'],r['to'],r['kind']) for r in d['familyLinks']}
+ assert {('s_renzong','v349_li_chenfei','mother'),('s_renzong','v349_liu_empress','adoptiveMother'),
+         ('v349_prince_you','v349_guo_empress','mother')}<=kinship
+ assert not any(r['to']=='v349_yang_shufei' and r['from']=='s_renzong' for r in d['familyLinks'])
+ for code,asset,credit,sources_needed in (
+  ('portrait','heritage_song_zhenzong_empress_npm','CC BY 4.0',{'v349_portrait','v349_portrait_license'}),
+  ('phoenix','heritage_viet_ly_phoenix_cc','Damian Vo 摄',{'v349_phoenix_photo','v349_photo_license','v349_phoenix_register'}),
+ ):
+  obj=objects['v349_obj_'+code]
+  assert obj['image']==asset and credit in obj['note'] and sources_needed<=set(obj['sources'])
+ assert '考订此幅为李皇后像' in objects['v349_obj_portrait']['body']
+ for name in ('liu_empress','li_chenfei','sun_shi','li_gongyun','wang_xun'):
+  sections=articles['v349_'+name]['sections']
+  assert len(sections)==5 and all(row['people'] and row['events'] and row['sources'] for row in sections)
+ print('V323 PASS: Song–Liao–Goryeo and Ly chronologies, Fenyin, six sons, consort roles and attributed images verified')

@@ -6801,6 +6801,106 @@ final class MingJiUITests: XCTestCase {
         shot("v344-tomb", app)
     }
 
+    @MainActor func testV349RenzongShowsBirthMotherAndFosterMother() {
+        let app = openSearchEvent("李氏生皇子赵受益", id: "v349_birth")
+        XCTAssertTrue(app.staticTexts["大中祥符三年四月14日辛酉（1010）"].exists)
+        openEventGuide("v349_obj_family", title: "仁宗的生母与真宗册立刘氏", in: app)
+        assertReadingText("李氏生育、刘氏主理抚养", also: "杨氏保视", in: app)
+        let renzong = app.buttons["explore_s_renzong"]
+        revealAboveTabBar(renzong, in: app)
+        renzong.tap()
+        let relationships = app.buttons["category_relationships"]
+        revealAboveTabBar(relationships, in: app)
+        relationships.tap()
+        let mother = app.buttons["parent_v349_li_chenfei"]
+        let fosterMother = app.buttons["parent_v349_liu_empress"]
+        revealAboveTabBar(mother, in: app)
+        XCTAssertTrue(mother.label.contains("母亲"))
+        revealAboveTabBar(fosterMother, in: app)
+        XCTAssertTrue(fosterMother.label.contains("嗣母"))
+        shot("v349-renzong-parents", app)
+    }
+
+    @MainActor func testV349ZhenzongShowsSixSonsAndGuosSon() {
+        let app = openSearchEvent("真宗立刘德妃为皇后", id: "v349_empress")
+        openEventGuide("v349_obj_family", title: "仁宗的生母与真宗册立刘氏", in: app)
+        assertReadingText("十二月丁亥立为皇后", also: "相隔两年有余", in: app)
+        let zhenzong = app.buttons["explore_s_zhenzong"]
+        revealAboveTabBar(zhenzong, in: app)
+        zhenzong.tap()
+        let relationships = app.buttons["category_relationships"]
+        revealAboveTabBar(relationships, in: app)
+        relationships.tap()
+        let children = app.buttons["allChildren"]
+        revealAboveTabBar(children, in: app)
+        XCTAssertTrue(children.label.contains("收录6位"))
+        children.tap()
+        let prince = app.staticTexts["赵祐"]
+        reach(prince, in: app)
+        XCTAssertTrue(app.staticTexts["赵禔"].exists)
+        XCTAssertTrue(app.staticTexts["赵祯"].exists)
+        shot("v349-zhenzong-sons", app)
+        prince.tap()
+        let hero = app.buttons["personHero"]
+        revealAboveTabBar(hero, in: app)
+        hero.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "赵祐")
+        revealAboveTabBar(relationships, in: app)
+        relationships.tap()
+        let mother = app.buttons["parent_v349_guo_empress"]
+        revealAboveTabBar(mother, in: app)
+        XCTAssertTrue(mother.label.contains("郭皇后"))
+        XCTAssertTrue(mother.label.contains("母亲"))
+        mother.tap()
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["从郭家到襄邸"].waitForExistence(timeout: 5))
+        shot("v349-guo-reading", app)
+    }
+
+    @MainActor func testV349PortraitPreservesMuseumAttribution() {
+        let app = openSearchEvent("李氏生皇子赵受益", id: "v349_birth")
+        openEventGuide("v349_obj_portrait", title: "宋真宗后坐像", in: app)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v349-portrait", app)
+        assertReadingText("根据王恽书画目录", also: "考订此幅为李皇后像", in: app)
+        assertReadingText("国立故宫博物院，台北", also: "CC BY 4.0", in: app)
+    }
+
+    @MainActor func testV349ThangLongConnectsToExcavatedRoofDecoration() {
+        let app = openSearchEvent("李公蕴从华闾迁都升龙", id: "v349_thang_long")
+        openEventGuide("v349_obj_phoenix", title: "升龙皇城李朝凤纹陶饰", in: app)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v349-phoenix", app)
+        assertReadingText("顺天元年迁都以后", also: "具体制作年份并未见记载", in: app)
+        assertReadingText("Damian Vo 摄", also: "CC BY-SA 4.0", in: app)
+    }
+
+    @MainActor func testV349GoryeoAndLiaoAccountsRemainDistinguishable() {
+        let app = openSearchEvent("辽军进入高丽开京", id: "v349_gaegyeong")
+        XCTAssertTrue(app.staticTexts["高丽显宗二年正月1日乙亥（1011）"].exists)
+        openEventGuide("v349_obj_war", title: "辽军渡鸭绿江与高丽都城失守", in: app)
+        assertReadingText("乙酉渡江、丙戌擒康肇", also: "己亥康兆在通州被擒", in: app)
+        assertReadingText("高丽境内的广州", also: "次年正月朔明记班师", in: app)
+        shot("v349-goryeo", app)
+    }
+
+    @MainActor func testV349FenyinReadingConnectsSunShiMemorialToRites() {
+        let app = openSearchEvent("真宗在汾阴祭后土地祇", id: "v349_fen_rite")
+        XCTAssertTrue(app.staticTexts["大中祥符四年二月17日辛酉（1011）"].exists)
+        openEventGuide("v349_obj_west", title: "从泰山东封读到汾阴祀后土", in: app)
+        assertReadingText("西行将举、京师近郡旱而粮贵", also: "远离京师及动用民力", in: app)
+        assertReadingText("宝鼎县建为庆成军", also: "免役减赋", in: app)
+        shot("v349-fenyin", app)
+    }
+
+    @MainActor func testV349CharcoalReadsPriceAndCrowdMeasures() {
+        let app = openSearchEvent("东京严寒时发官炭半价卖给居民", id: "v349_charcoal")
+        openEventGuide("v349_obj_relief", title: "从粮仓分场到冬季平价售炭", in: app)
+        assertReadingText("原来的七处有拥堵", also: "朝廷增至十四处", in: app)
+        assertReadingText("按市价一半发卖库炭", also: "加派军校巡护", in: app)
+        shot("v349-relief", app)
+    }
+
     @MainActor func testV348FengshanReadsTheTwoRitesOnSeparateDays() {
         let app = openSearchEvent("宋真宗在社首山禅祭皇地祇", id: "v348_shan")
         XCTAssertTrue(app.staticTexts["大中祥符元年十月25日壬子（1008）"].exists)
