@@ -701,16 +701,16 @@ struct CollectionPage: View {
 }
 
 enum CollectionCategory: String, CaseIterable, Identifiable {
-    case ideas, objects, texts, architecture, tombs
+    case ideas, objects, texts, architecture, tombs, topics
     var id: String { rawValue }
     var title: String {
-        switch self { case .ideas: return "思想与变革"; case .objects: return "器物"; case .texts: return "典籍文书"; case .architecture: return "建筑与纪念"; case .tombs: return "帝王陵寝" }
+        switch self { case .ideas: return "思想与变革"; case .objects: return "器物"; case .texts: return "典籍文书"; case .architecture: return "建筑与纪念"; case .tombs: return "帝王陵寝"; case .topics: return "历史专题" }
     }
     var detailNoteTitle: String {
-        switch self { case .ideas: return "理解线索"; case .texts: return "阅读线索"; default: return "观看提示" }
+        switch self { case .ideas: return "理解线索"; case .texts, .topics: return "阅读线索"; default: return "观看提示" }
     }
     var note: String {
-        switch self { case .ideas: return "观念如何形成，又如何改变时代"; case .objects: return "器物中的工艺、生活与交流"; case .texts: return "制度、知识与艺术文本"; case .architecture: return "宫殿、寺院与纪念空间"; case .tombs: return "陵区、墓主与皇位传承" }
+        switch self { case .ideas: return "观念如何形成，又如何改变时代"; case .objects: return "器物中的工艺、生活与交流"; case .texts: return "制度、知识与艺术文本"; case .architecture: return "宫殿、寺院与纪念空间"; case .tombs: return "陵区、墓主与皇位传承"; case .topics: return "从史事、人物与文献理解一个时期" }
     }
 }
 
@@ -722,9 +722,9 @@ private struct CollectionCategoryPage: View {
     private var artifacts: [Artifact] {
         store.objects(in: dynastyID).filter { $0.collectionCategory == category }
     }
-    private var areaOrder: [String] {
+    private func areaOrder(for tombs: [Tomb]) -> [String] {
         let preferred = dynastyID == "qing" ? ["沈阳 · 盛京三陵", "河北 · 清东陵", "河北 · 清西陵", "特殊安葬"] : ["南京 · 明孝陵", "北京 · 明十三陵", "北京 · 景泰陵", "尚无定论"]
-        let actual = store.tombs(in: dynastyID).map(\.area)
+        let actual = tombs.map(\.area)
         return (preferred + actual).reduce(into: [String]()) { result, area in
             if actual.contains(area) && !result.contains(area) { result.append(area) }
         }
@@ -774,9 +774,11 @@ private struct CollectionCategoryPage: View {
         }.padding(.horizontal, 24).padding(.top, 10).padding(.bottom, Theme.pageBottom)
     }
     private var tombList: some View {
-        LazyVStack(alignment: .leading, spacing: 42) {
-            ForEach(areaOrder, id: \.self) { area in
-                let tombs = store.tombs(in: dynastyID).filter { $0.area == area }
+        let tombs = store.tombs(in: dynastyID)
+        let grouped = Dictionary(grouping: tombs, by: \.area)
+        return VStack(alignment: .leading, spacing: 42) {
+            ForEach(areaOrder(for: tombs), id: \.self) { area in
+                let tombs = grouped[area, default: []]
                 let heading = areaParts(area)
                 if !tombs.isEmpty {
                     VStack(alignment: .leading, spacing: 0) {

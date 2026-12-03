@@ -30,7 +30,7 @@ struct DetailScreen: View {
             block("改变与影响", e.impact)
             if let objectIDs = e.objects, !objectIDs.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    sectionTitle("相关遗珍")
+                    sectionTitle("相关阅读")
                     ForEach(objectIDs, id: \.self) { id in
                         if let object = store.content.objects.first(where: { $0.id == id }) {
                             NavigationRow(title: object.title, subtitle: object.subtitle, symbol: object.symbol,

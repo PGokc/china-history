@@ -1758,6 +1758,8 @@ if d['version']>=95:
   expected_sections.append('tang-guangming-changan-and-chengdu')
  if d['version'] >= 279:
   expected_sections.append('tang-zhonghe-recovery-and-guangqi')
+ if d['version'] >= 280:
+  expected_sections.append('tang-xingyuan-jianzhen-and-wende')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7463,3 +7465,49 @@ if d['version'] >= 279:
  chapter = next(row for row in tang['sections'] if row['id'] == 'tang-zhonghe-recovery-and-guangqi')
  assert chapter['readings'] == ['v305_obj_' + suffix for suffix in reading_terms]
  print('V279 PASS: 52 dated events, eleven readings, six biographies, Dunhuang witnesses and the Guangqi civil-year transition')
+
+if d['version'] >= 280:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ additions = {identifier for identifier in records if identifier.startswith('v306_')}
+ xi, zhao = (contexts[pid] for pid in ('t_xizong', 't_zhaozong'))
+ assert len(additions) == 47 and additions <= set(xi['events'] + zhao['events'])
+ assert {records[e]['sortYear'] for e in additions} == {886, 887, 888}
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and
+            set(records[e]['peopleRoles']) == set(records[e]['people']) for e in additions)
+ for name in ('reversal', 'winter_civilians', 'yun_death', 'yun_ritual'):
+  assert (records['v306_' + name]['sortYear'], records['v306_' + name]['lunarYear']) == (887, 886)
+ for name in ('crown', 'death', 'enthronement', 'burial'):
+  assert 'v306_' + name in xi['events'] and 'v306_' + name in zhao['events']
+ topics = ('road', 'jianzheng', 'courtfinance', 'reckoning', 'temple', 'yangzhou', 'shu', 'succession', 'caizhou', 'southeast', 'sun')
+ assert all(items['v306_obj_' + name]['isTopic'] is True for name in topics)
+ assert items['v306_obj_jade']['isTopic'] is False
+ assert all(items['v305_obj_' + name]['isTopic'] is True for name in
+            ('capital', 'city_siege', 'death', 'offices', 'salt', 'sha', 'shu', 'guards', 'printing'))
+ assert all(not items['v305_obj_' + name].get('isTopic') for name in ('edict', 'poem'))
+ for name, terms in {
+  'jianzheng': ('四月', '五月庚辰', '冬十月'),
+  'courtfinance': ('拒绝', '十五万斛', '十万匹'),
+  'yangzhou': ('西寨米', '犀带换米', '命令带有强制意味'),
+  'succession': ('三月六日', '八日柩前即位', '癸卯', '即三月九日'),
+  'jade': ('十月辛卯', '文德元年十二月', '1995年'),
+  'sun': ('孙璨', '两川', '山陵', '郊礼'),
+ }.items():
+  assert all(term in items['v306_obj_' + name]['body'] for term in terms), name
+ identifiers = tuple('v306_obj_' + name for name in (*topics, 'jade'))
+ for identifier in identifiers:
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and len(item['sources']) >= 2, identifier
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ tomb = next(row for row in d['tombs'] if row['id'] == 'v306_jingling_tomb')
+ assert tomb['person'] == 't_xizong' and {'v306_new', 'v306_old', 'v306_county', 'v306_jing'} <= set(tomb['sources'])
+ for pid in ('t_zhumei', 't_liyun_xiang', 't_yangfugong', 't_durangneng', 't_limaozhen', 't_bishiduo',
+             't_qinyan_huainan', 't_sunru'):
+  chapters = articles[pid]['sections']
+  assert pid in xi['people'] and len(chapters) >= 6
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters)
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-xingyuan-jianzhen-and-wende')
+ assert tuple(chapter['readings']) == identifiers
+ print('V280 PASS: 47 events, twelve readings, eight biographies, topical labels, variant dates and a sourced tomb')

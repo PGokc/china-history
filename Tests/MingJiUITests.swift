@@ -6704,6 +6704,133 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV306TangChapterShowsBothDatesForJianzhen() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-xingyuan-jianzhen-and-wende"]
+        reach(chapter, in: app)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v306_obj_jianzheng"]
+        revealAboveTabBar(reading, in: app)
+        shot("v306-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["历史专题"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["建贞改元为什么有两种记法"].exists)
+        assertReadingText("五月庚辰", also: "冬十月", in: app)
+        shot("v306-jianzhen-variants", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV306GrainRequisitionLinksToDuBiography() {
+        let app = openSearchEvent("兴元诏调河中谷十五万斛", id: "v306_grain_order")
+        XCTAssertTrue(app.staticTexts["相关阅读"].exists)
+        openEventGuide("v306_obj_courtfinance", title: "兴元行在为何等不到河中的粮", in: app)
+        assertReadingText("十五万斛是诏命数量", also: "王重荣以田令孜未被诛为由拒绝", in: app)
+        assertReadingText("王重荣转而献绢十万匹", also: "前一笔被拒的军谷", in: app)
+        shot("v306-xingyuan-grain", app)
+        let person = app.buttons["explore_t_durangneng"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "杜让能")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["杜让能在兴元如何维持朝廷运转"].exists)
+        shot("v306-du-rangneng-longread", app)
+    }
+
+    @MainActor func testV306WinterRiotRetainsCivilYearAndCalendarVariants() {
+        let app = openSearchEvent("王行瑜自凤州回长安，杀朱玫", id: "v306_reversal")
+        XCTAssertTrue(app.staticTexts["光启二年十二月（甲寅或辛酉）（887）"].exists)
+        openEventGuide("v306_obj_reckoning", title: "朱玫败亡后，兴元怎样处置襄王旧臣", in: app)
+        assertReadingText("旧纪说辛酉", also: "公历为887年1月", in: app)
+        assertReadingText("殷盈孙以宗室礼法为由反对", also: "就地收葬", in: app)
+        shot("v306-winter-riot-and-rites", app)
+    }
+
+    @MainActor func testV306GuanglingFamineShowsExchangeAndForcedMigration() {
+        let app = openSearchEvent("海陵兵民被令迁往广陵", id: "v306_hailing")
+        openEventGuide("v306_obj_yangzhou", title: "广陵围城时，城里的粮从哪里来", in: app)
+        assertReadingText("犀带换米、锦衾换糠", also: "不同场景", in: app)
+        assertReadingText("运西寨米救济", also: "命令带有强制意味", in: app)
+        shot("v306-guangling-food-and-resettlement", app)
+    }
+
+    @MainActor func testV306WendeHandoffRetainsNamedSources() {
+        let app = openSearchEvent("寿王李杰受立为皇太弟", id: "v306_crown")
+        openEventGuide("v306_obj_succession", title: "寿王监国、僖宗去世和昭宗即位", in: app)
+        assertReadingText("三月六日立皇太弟、八日柩前即位", also: "即三月九日", in: app)
+        assertReadingText("吉王李保", also: "杨复恭则力主由寿王接掌", in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let biography = app.buttons["source_v306_successor"]
+        revealAboveTabBar(biography, in: app)
+        XCTAssertTrue(biography.label.contains("昭宗本纪"))
+        shot("v306-wende-source-end", app)
+    }
+
+    @MainActor func testV306CollectionSeparatesTopicsAndJadeRecord() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let heritage = app.tabBars.buttons["遗珍"]
+        XCTAssertTrue(heritage.waitForExistence(timeout: 10))
+        heritage.tap()
+        let topics = app.buttons["collectionCategory_topics"]
+        revealAboveTabBar(topics, in: app)
+        shot("v306-tang-collection-categories", app)
+        topics.tap()
+        let guide = app.buttons["artifact_v305_obj_capital"]
+        reach(guide, in: app)
+        XCTAssertLessThan(guide.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["历史专题"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["长安收复后，居民何时能回来"].exists)
+        shot("v306-reclassified-changan-topic", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        app.navigationBars.buttons.firstMatch.tap()
+        let texts = app.buttons["collectionCategory_texts"]
+        reach(texts, in: app)
+        texts.tap()
+        XCTAssertTrue(app.navigationBars["典籍文书"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["artifact_v305_obj_capital"].exists)
+    }
+
+    @MainActor func testV306JinglingTombAndJadeReadingRetainBurialVariants() {
+        let app = openSearchEvent("僖宗葬靖陵，下葬月次有异记", id: "v306_burial")
+        openEventGuide("v306_obj_jade", title: "靖陵出土的哀册玉残片", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        assertReadingText("十月辛卯", also: "文德元年十二月", in: app)
+        assertReadingText("1995年经批准发掘", also: "哀册玉残片", in: app)
+        shot("v306-jingling-jade", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let newHistory = app.buttons["source_v306_new"]
+        revealAboveTabBar(newHistory, in: app)
+        XCTAssertTrue(newHistory.label.contains("《新唐书》卷十·昭宗本纪"))
+        shot("v306-jingling-sources", app)
+        app.tabBars.buttons["遗珍"].tap()
+        let category = app.buttons["collectionCategory_tombs"]
+        revealAboveTabBar(category, in: app)
+        category.tap()
+        let tomb = app.buttons["v306_jingling_tomb"]
+        revealAboveTabBar(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["靖陵"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["陕西省咸阳市乾县南陵村一带"].exists)
+        shot("v306-jingling-tomb", app)
+    }
+
     @MainActor func testV305TangChapterOpensDunhuangPoem() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

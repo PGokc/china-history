@@ -114,7 +114,9 @@ struct Artifact: Codable, Identifiable {
     let people, sources: [String]
     let dynasties: [String]?
     let hasReadingSections: Bool?
+    let isTopic: Bool?
     var collectionCategory: CollectionCategory {
+        if isTopic == true { return .topics }
         if symbol == "brain.head.profile" { return .ideas }
         if ["book.closed", "music.note", "doc.text"].contains(symbol) { return .texts }
         if symbol.hasPrefix("building.columns") { return .architecture }
