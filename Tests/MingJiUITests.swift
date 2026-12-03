@@ -6704,6 +6704,114 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV303CalendarSeparatesUseYearAndPrintingPlace() {
+        let app = openSearchEvent("敦煌印本历日留存乾符四年", id: "v303_calendar")
+        XCTAssertTrue(app.staticTexts["乾符四年（历日所记）（877）"].exists)
+        openEventGuide("v303_obj_calendar", title: "乾符四年丁酉岁印本历日", in: app)
+        assertReadingText("Or.8210/P.6", also: "不能据藏经洞位置确定作坊", in: app)
+        assertReadingText("835年", also: "成都樊赏家", in: app)
+        shot("v303-qianfu-printed-calendar", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let catalog = app.buttons["source_v303_calendar_catalog"]
+        revealAboveTabBar(catalog, in: app)
+        XCTAssertTrue(app.staticTexts["sourceKind_v303_calendar_catalog"].label.contains("图像与档案"))
+        shot("v303-calendar-collection-source", app)
+    }
+
+    @MainActor func testV303TangChapterOpensDaibeiGrainReading() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-qianfu-from-daibei-to-guangzhou"]
+        reach(chapter, in: app)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v303_obj_daibei"]
+        revealAboveTabBar(reading, in: app)
+        shot("v303-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["代北军粮从何处断供"].waitForExistence(timeout: 5))
+        assertReadingText("代北连年饥荒", also: "缩减士卒衣米", in: app)
+        assertReadingText("斗鸡台", also: "朝廷未准", in: app)
+        assertReadingText("借商人钱助军", also: "旧纪", in: app)
+        shot("v303-daibei-grain", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV303GuangzhouGlassUsesMuseumEvidence() {
+        let app = openSearchEvent("于琮以广州市舶宝货为由", id: "v303_port_offices")
+        openEventGuide("v303_obj_glass", title: "广州宫署遗址出土唐代玻璃碗", in: app)
+        assertReadingText("南越国宫署遗址", also: "口径7.7厘米", in: app)
+        assertReadingText("伊斯兰玻璃", also: "化学成分", in: app)
+        assertReadingText("不能将它定到879年围城", also: "不能用碗估计", in: app)
+        shot("v303-guangzhou-glass", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let collection = app.buttons["source_v303_glass"]
+        revealAboveTabBar(collection, in: app)
+        XCTAssertTrue(collection.label.contains("南越王博物院"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v303_glass"].label.contains("文博机构"))
+        shot("v303-glass-museum-source", app)
+    }
+
+    @MainActor func testV303ForeignMerchantsFiguresStayAttributed() {
+        let app = openSearchEvent("广州城中外来商人受到攻城冲击", id: "v303_guangzhou_people")
+        openEventGuide("v303_obj_merchants", title: "广州破城如何见于海商世界的记述", in: app)
+        assertReadingText("阿布·宰德·西拉菲", also: "现无可验的同时期名单", in: app)
+        assertReadingText("数字很可能夸大", also: "航路调整", in: app)
+        shot("v303-guangzhou-merchant-evidence", app)
+    }
+
+    @MainActor func testV303ShangJunchangConflictingReportsLeadToYangArticle() {
+        let app = openSearchEvent("尚君长案奉诏勘问未明", id: "v303_shang_conflicting")
+        openEventGuide("v303_obj_hearing", title: "尚君长为何同时见于降书和捷报", in: app)
+        assertReadingText("颍州西南作战生擒", also: "宋威遣兵在途中截取", in: app)
+        assertReadingText("归仁绍", also: "未能查明", in: app)
+        shot("v303-shang-surrender-and-hearing", app)
+        let person = app.buttons["explore_t_yangfuguang"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "杨复光")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["杨复光怎样在行营招降与朝廷调查之间行事"].exists)
+        shot("v303-yang-fuguang-longread", app)
+    }
+
+    @MainActor func testV303WangXianzhiDeathKeepsBattleVariants() {
+        let app = openSearchEvent("编年载曾元裕在黄梅破王仙芝", id: "v303_huangmei")
+        openEventGuide("v303_obj_huangmei", title: "从申州东到黄梅，王仙芝余部往哪里去", in: app)
+        assertReadingText("申州东大破王仙芝", also: "罢病中的宋威", in: app)
+        assertReadingText("黄梅胜捷并传首", also: "宋威援洪州", in: app)
+        shot("v303-huangmei-battle-variants", app)
+    }
+
+    @MainActor func testV303NanzhaoGarrisonReductionPrecedesProtocolTalks() {
+        let app = openSearchEvent("唐廷准辛谠所请", id: "v303_yong_relief")
+        openEventGuide("v303_obj_southwest", title: "邕州撤戍之后，南诏和唐廷争议什么", in: app)
+        assertReadingText("饷费沉重", also: "仍留部分军队", in: app)
+        assertReadingText("徐云虔抵善阐", also: "仍未奉表称贡", in: app)
+        shot("v303-yongzhou-and-shanchen", app)
+    }
+
+    @MainActor func testV303JingmenKeepsTwoPursuitsSeparate() {
+        let app = openSearchEvent("刘巨容、曹全晸败黄巢于荆门", id: "v303_jingmen")
+        openEventGuide("v303_obj_north", title: "由桂州北上之后，荆门战果为何未能扩大", in: app)
+        assertReadingText("刘汉宏在黄巢军抵达前", also: "大雪", in: app)
+        assertReadingText("刘氏因担心事毕受冷待", also: "曹氏追过江后", in: app)
+        shot("v303-jingmen-pursuits", app)
+    }
+
     @MainActor func testV302TangChapterOpensChengduArchaeology() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

@@ -28,7 +28,8 @@ enum SourceProvenance: String {
         let museumHosts = [
             "dpm.org.cn", "chnmuseum.cn", "npm.gov.tw", "metmuseum.org", "chinamuseum.org.cn",
             "chnmus.net", "gansumuseum.com", "njmuseum.com", "hnmuseum.com", "beilin-museum.com",
-            "bmy.com.cn", "sxhm.com", "kzbwg.cn", "kyuhaku.jp", "npm.edu.tw", "hylae.com", "artmuseum.cuhk.edu.hk"
+            "bmy.com.cn", "sxhm.com", "kzbwg.cn", "kyuhaku.jp", "npm.edu.tw", "hylae.com", "artmuseum.cuhk.edu.hk",
+            "nywmuseum.org.cn"
         ]
         if museumHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || title.contains("博物馆") || title.contains("museum") { return .museum }
 
@@ -38,11 +39,11 @@ enum SourceProvenance: String {
         let archiveHosts = [
             "nlc.cn", "ncl.edu.tw", "loc.gov", "fjlib.net", "commons.wikimedia.org", "saac.gov.cn",
             "nbdaj.gov.cn", "sdaj.hunan.gov.cn", "library.metro.tokyo.lg.jp", "gpi.culture.tw",
-            "otdo.aa-ken.jp", "bl.uk", "digicoll.lib.berkeley.edu"
+            "otdo.aa-ken.jp", "bl.uk", "bnf.fr", "digicoll.lib.berkeley.edu"
         ]
         if archiveHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.contains("archive") || sourceHost.hasPrefix("lib.") || sourceHost.hasPrefix("memory.") { return .archive }
 
-        let scholarshipHosts = ["cssn.cn", "nopss.gov.cn", "cambridge.org", "academic.oup.com", "plato.stanford.edu", "britannica.com", "qinghistory.cn", "cuhk.edu.hk"]
+        let scholarshipHosts = ["cssn.cn", "nopss.gov.cn", "cambridge.org", "academic.oup.com", "nyupress.org", "plato.stanford.edu", "britannica.com", "qinghistory.cn", "cuhk.edu.hk"]
         if scholarshipHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.hasSuffix(".edu.cn") || sourceHost.hasSuffix(".ac.cn") || sourceHost.hasSuffix(".cas.cn") || sourceHost.hasSuffix(".sinica.edu.tw") || sourceHost.hasSuffix(".harvard.edu") || sourceHost.hasSuffix(".uchicago.edu") { return .scholarship }
 
         let newsHosts = ["chinanews.com.cn", "xinhuanet.com", "people.com.cn"]

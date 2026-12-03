@@ -1752,6 +1752,8 @@ if d['version']>=95:
   expected_sections.append('tang-xiantong-relic-transition')
  if d['version']>=276:
   expected_sections.append('tang-qianfu-relief-and-mobilization')
+ if d['version']>=277:
+  expected_sections.append('tang-qianfu-from-daibei-to-guangzhou')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7300,3 +7302,55 @@ if d['version'] >= 276:
  chapter = next(row for row in tang['sections'] if row['id'] == 'tang-qianfu-relief-and-mobilization')
  assert chapter['readings'] == ['v302_obj_' + suffix for suffix in ('famine', 'crossing', 'luocheng', 'changyuan', 'yi', 'qi')]
  print('V276 PASS: 52 dated events, ten readings, ten biographies, corroborated archaeological evidence and divergent chronologies')
+
+if d['version'] >= 277:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xi = contexts['t_xizong']
+ additions = {identifier for identifier in records if identifier.startswith('v303_')}
+ assert len(additions) == 50 and additions <= set(xi['events'])
+ assert {records[e]['sortYear'] for e in additions} == {877, 878, 879}
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and records[e]['peopleRoles'] for e in additions)
+ for suffix, year in {
+  'songzhou_relief': '乾符四年七月（877）', 'shang_conflicting': '乾符四年十二月（编年）（877）',
+  'shen_east': '乾符五年正月（878）', 'huangmei': '乾符五年二月（编年）（878）',
+  'fuzhou_taken': '乾符五年十二月（编年）（878）', 'shanchen': '乾符六年二月（879）',
+  'port_letter': '乾符六年六月（编年）（879）', 'guangzhou': '乾符六年九月（编年）（879）',
+  'jingmen': '乾符六年十一月（879）',
+ }.items():
+  assert records['v303_' + suffix]['year'] == year, suffix
+ for suffix, terms in {
+  'calendar': ('Or.8210/P.6', '877', '835年', '樊赏家'),
+  'water': ('鲁寔', '宋皓', '宋威', '朱实', '粮帛'),
+  'songzhou': ('漕运', '四千付宋威', '三千由张自勉', '皇帝未决'),
+  'hearing': ('请降', '生擒', '归仁绍', '未能查明', '878年二月'),
+  'huangmei': ('申州东', '黄梅', '宋威援洪州', '冲天大将军', '王霸'),
+  'daibei': ('连年饥荒', '缩减士卒衣米', '斗鸡台', '朝廷未准', '借商人钱'),
+  'fuzhou': ('南陵', '没有攻克宣州', '五百里', '七百里', '十二月甲戌'),
+  'southwest': ('戍邕', '未奉表称臣', '善阐', '未奉表称贡'),
+  'port': ('天平节度', '广州节度', '六月准授率府率', '九月', '李岩'),
+  'glass': ('南越国宫署遗址', '口径7.7厘米', '高3.8厘米', '成分', '西亚', '不能将它定到879年围城'),
+  'merchants': ('十世纪', '十二万', '无可验的同时期名单', '数字很可能夸大'),
+  'north': ('桂州', '先', '刘汉宏', '刘氏因担心', '曹氏追过江'),
+ }.items():
+  identifier = 'v303_obj_' + suffix
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6, identifier
+  assert item['dynasties'] == ['tang'] and len(item['sources']) >= 3, identifier
+  assert item['symbol'] == ('shippingbox' if suffix == 'glass' else 'book.closed'), identifier
+  assert all(term in item['body'] for term in terms), identifier
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ assert 'v303_glass' in items['v303_obj_glass']['sources']
+ assert {'v303_arabic', 'v303_merchant'} <= set(items['v303_obj_merchants']['sources'])
+ for pid in ('t_shangrang', 't_yangfuguang', 't_zhangzimian', 't_peiqu_zhenhai',
+             't_liujurong', 't_duanwenchu', 't_wangduo_tang', 't_litiao_lingnan'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v303_')]
+  assert pid in xi['people'] and len(chapters) == 6, pid
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters), pid
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-qianfu-from-daibei-to-guangzhou')
+ assert chapter['readings'] == ['v303_obj_' + suffix for suffix in
+                                ('water', 'songzhou', 'hearing', 'huangmei', 'daibei', 'fuzhou',
+                                 'southwest', 'port', 'glass', 'merchants', 'north', 'calendar')]
+ print('V277 PASS: 50 dated events, twelve readings, eight biographies, archaeological provenance and contested accounts')
