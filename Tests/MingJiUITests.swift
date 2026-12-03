@@ -6736,6 +6736,114 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV323JingnanReadsTheGorgesAndTheRainAtJiangling() {
+        let app = openSearchEvent("久雨断粮", id: "v323_jiangling_retreat")
+        XCTAssertTrue(app.staticTexts["天成二年五月20日（927）"].exists)
+        openEventGuide("v323_obj_gorges", title: "荆南为什么能守江陵，却难保峡江三州", in: app)
+        assertReadingText("由自己任命刺史", also: "涪州是另行攻取而未得的目标", in: app)
+        assertReadingText("围攻遇久雨", also: "吴军溯江难以及时抵达", in: app)
+        shot("v323-gorges", app)
+    }
+
+    @MainActor func testV323JingnanSuccessionKeepsBothCalendarAccounts() {
+        let app = openSearchEvent("高季兴在江陵去世", id: "v54_reign_fd_jn_jichang_b")
+        XCTAssertTrue(app.staticTexts["天成三年十二月15日（929）"].exists)
+        openEventGuide("v323_obj_gorges", title: "荆南为什么能守江陵，却难保峡江三州", in: app)
+        assertReadingText("天成三年腊月高季兴去世", also: "南平世家系其事于长兴元年正月", in: app)
+        shot("v323-jingnan-succession", app)
+    }
+
+    @MainActor func testV323DingzhouReadsWestGateSuppliesAndTheOpeningOfTheCity() {
+        let app = openSearchEvent("马让能开门纳军", id: "v323_ding_fall")
+        XCTAssertTrue(app.staticTexts["天成四年二月13日（929）"].exists)
+        openEventGuide("v323_obj_ding", title: "定州围城，城外的粮从哪里来", in: app)
+        assertReadingText("增修西关城", also: "三州所纳赋税", in: app)
+        assertReadingText("未给出城内的粮账", also: "马让能从里面开门", in: app)
+        shot("v323-dingzhou", app)
+    }
+
+    @MainActor func testV323SaltGuideDistinguishesTheTaxMarketsAndSaltOffices() {
+        let app = openSearchEvent("云安等十三盐监改隶西川", id: "v323_salt_posts")
+        openEventGuide("v323_obj_two", title: "争盐的两川为何合兵，又为何先分攻遂州、阆州", in: app)
+        assertReadingText("汉州设三个税场", also: "云安等十三盐监", in: app)
+        assertReadingText("山道狭窄", also: "转输中的民户逃入山谷", in: app)
+        shot("v323-sichuan-salt", app)
+    }
+
+    @MainActor func testV323TaxReadingContinuesFromYeastToHouseholdGrainPrices() {
+        let app = openSearchEvent("后唐许民制曲", id: "v323_yeast")
+        openEventGuide("v323_obj_accounts", title: "馆券、酒曲和谷价怎样进入明宗朝奏议", in: app)
+        assertReadingText("沿途使用官设馆驿的凭证", also: "由户部发给", in: app)
+        assertReadingText("在秋税中按亩征五钱", also: "实际制曲者", in: app)
+        assertReadingText("丰年谷价低", also: "卖新丝、新谷", in: app)
+        shot("v323-accounts", app)
+    }
+
+    @MainActor func testV323HelingSearchIdentifiesTheChengduTomb() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("孟知祥和陵")
+        let tomb = app.buttons["search_tomb_v323_meng_tomb"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示孟知祥和陵") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["四川省成都市北郊磨盘山南麓"].exists)
+        assertReadingText("长兴间在两川用兵", also: "934年", in: app)
+        assertReadingText("成都的孟知祥墓", also: "河南的唐昭宗和陵", in: app)
+        shot("v323-heling", app)
+    }
+
+    @MainActor func testV323DynastyContentsOpensTheTwoSichuans() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-two-sichuans-930"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v323_obj_mausoleum"]
+        revealAboveTabBar(reading, in: app)
+        shot("v323-dynasty-guide", app)
+        reading.tap()
+        assertReadingText("国务院公布的第六批", also: "唐昭宗的和陵在河南", in: app)
+    }
+
+    @MainActor func testV323SunGuangxianLongReadOpensFromSearch() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("孙光宪")
+        let result = app.buttons["search_person_fd_sunguangxian"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示孙光宪") }
+        reach(result, in: app)
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["有了战船，为何劝高季兴暂缓攻楚"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("居民刚得喘息", also: "同楚开战", in: app)
+        shot("v323-sun-guangxian", app)
+    }
+
+    @MainActor func testV323SouthernCourtsDistinguishTheChuPatentFromWuAccession() {
+        let app = openSearchEvent("杨溥在江都即皇帝位", id: "v323_wu_emperor")
+        XCTAssertTrue(app.staticTexts["天成二年十一月3日（927）"].exists)
+        openEventGuide("v323_obj_south", title: "同在927年，长沙受册与江都称帝有何不同", in: app)
+        assertReadingText("马殷依国王之制置官", also: "后唐仍保留", in: app)
+        assertReadingText("养子徐知诰继续在江都", also: "徐知询握金陵兵权", in: app)
+        shot("v323-southern-courts", app)
+    }
+
     @MainActor func testV322FiscalReadingLinksSilkLoansAndMilitaryFood() {
         let app = openSearchEvent("汴州春霜损桑", id: "v322_silk_loan")
         openEventGuide("v322_obj_fiscal", title: "庄宗的朝廷为什么有钱也难发军粮", in: app)

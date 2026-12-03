@@ -1577,7 +1577,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1819,6 +1819,8 @@ if d['version']>=96:
   expected.extend(['fd-chengde-dingzhou-922','fd-tongguang-923'])
  if d['version']>=296:
   expected.extend(['fd-court-and-shu-925','fd-luoyang-min-926'])
+ if d['version']>=297:
+  expected.extend(['fd-dingzhou-and-jingnan-929','fd-two-sichuans-930'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -8249,7 +8251,7 @@ if d['version'] >= 295:
  assert all(term in records['v321_chengde_entry']['impact'] for term in ('李再丰', '李冲', '二十九日'))
  assert all(term in items['v321_obj_courts']['body'] for term in ('定州敕库', '《律令格式》', '改用皇帝致书吴国主'))
  for pid in ('fd_zhangwenli', 'fd_wangdu', 'fd_licunjin', 'fd_guochongtao'):
-  sections = articles[pid]['sections']
+  sections = [row for row in articles[pid]['sections'] if row['id'] != f'{pid}_v323_extension']
   assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
                                    for section in sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
@@ -8318,3 +8320,46 @@ if d['version'] >= 296:
  assert all(row['hasReadingSections'] and len(row['body'].split('\n\n')) == 6 and
             any(eid in event['objects'] for event in records.values()) for eid, row in items.items())
  print('V296 PASS: 45 new events, paired Min epitaphs, four biographies, six topics, and three chapters spanning Later Tang, Min and Dongdan')
+
+if d['version'] >= 297:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v323_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v323_')}
+ assert len(records) == 46 and len(items) == 6
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and set(row['people']) == set(row['peopleRoles']) and 'v307_calendar' in row['sources']
+            for row in records.values())
+ for eid, date, lunar_year in [
+  ('v54_reign_fd_jn_jichang_b', '天成三年十二月15日（929）', 928),
+  ('v54_reign_fd_jn_conghui_a', '天成三年十二月（929）', 928),
+  ('v323_ding_fall', '天成四年二月13日（929）', None),
+  ('v323_two_union', '天成四年十二月（930）', 929),
+  ('v323_two_petition', '天成五年二月18日（930）', None),
+  ('v323_changxing', '长兴元年二月21日（930）', None),
+  ('v323_jianzhou', '长兴元年十二月6日（930）', None),
+  ('v323_western_transport', '长兴元年十二月23日（931）', 930),
+  ('v54_reign_fd_chu_mayin_b', '长兴元年十一月10日（930）', None),
+  ('v54_reign_fd_chu_xisheng_a', '长兴元年十一月27日（930）', None),
+ ]:
+  assert events[eid]['year'] == date and events[eid].get('lunarYear') == lunar_year, eid
+ assert '长兴元年正月' in records['v323_jh_tang']['impact']
+ assert {'v323_chron_27', 'v323_jingnan'} <= set(records['v323_jh_tang']['sources'])
+ assert all(term in items['v323_obj_ding']['body'] for term in ('西关城', '三州', '马让能'))
+ assert all(term in items['v323_obj_two']['body'] for term in ('汉州', '十三盐监', '剑州'))
+ assert {eid for eid, row in items.items() if not row['isTopic']} == {'v323_obj_mausoleum'}
+ assert {'v323_he_register', 'v323_shu'} <= set(items['v323_obj_mausoleum']['sources'])
+ assert all(term in items['v323_obj_mausoleum']['body'] for term in ('唐昭宗', '934年'))
+ grave = next(row for row in d['tombs'] if row['id'] == 'v323_meng_tomb')
+ assert grave['person'] == 'fd_ls_zhixiang' and '磨盘山' in grave['location']
+ assert not (records.keys() & set(contexts['fd_ls_zhixiang']['events']))
+ for pid in ('fd_wangyanqiu', 'fd_renhuan', 'fd_dongzhang', 'fd_sunguangxian'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
+ chapter_ids = {'fd-dingzhou-and-jingnan-929', 'fd-two-sichuans-930'}
+ linked = [item for profile in d['dynastyProfiles'] for row in profile['sections'] if row['id'] in chapter_ids
+           for item in row['readings']]
+ assert len(linked) == len(items) and set(linked) == items.keys()
+ assert all(row['hasReadingSections'] and len(row['body'].split('\n\n')) == 6 and
+            any(eid in event['objects'] for event in records.values()) for eid, row in items.items())
+ print('V297 PASS: 46 new events, four biographies, five topics, two chapters, the Chengdu Heling tomb and dated Jingnan succession')
