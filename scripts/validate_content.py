@@ -1849,6 +1849,8 @@ if d['version']>=96:
   expected.extend(['fd-taiyuan-succession-968-969','fd-southern-han-port-and-palace-970-971'])
  if d['version']>=310:
   expected.extend(['fd-nantang-diplomacy-and-land-972-974','fd-nantang-capital-last-days-975-976'])
+ if d['version']>=311:
+  expected.extend(['fd-wuyue-and-quanzhou-submission-978','fd-northern-han-fall-and-jinyang-979'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1955,6 +1957,8 @@ if d['version']>=99:
   expected.extend(['slxj-taiyuan-liao-war-968-970','slxj-guangzhou-ports-and-taxes-971'])
  if d['version']>=310:
   expected.extend(['slxj-southern-tang-through-the-yangtze-974-975','slxj-jiangnan-after-jinling-976'])
+ if d['version']>=311:
+  expected.extend(['slxj-song-turns-to-liao-979','slxj-annexation-households-and-catalogues-977-979'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -1994,7 +1998,7 @@ if d['version']>=100:
   sections=article['sections']
   sections=[section for section in sections if not section['id'].startswith(f'{pid}_v318_')]
   sections = [section for section in sections
-              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension')]
+              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension', f'{pid}_v337_extension')]
   assert len(sections)==5 and all(section['id']==f'{pid}-v126-{index}' for index,section in enumerate(sections,1)),(pid,'wrong section structure')
   assert all(section['title'] not in seen_titles for section in sections),(pid,'cross-person repeated title')
   seen_titles.update(section['title'] for section in sections)
@@ -8865,3 +8869,33 @@ if d['version'] >= 310:
   assert len(sections)==6 and all(row['id'].startswith(f'{pid}_v336_') and row['events'] for row in sections)
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
  print('V310 PASS: 39 new events, four dynasty chapters, three biographies and two museum letters; calendar rollover and reign links verified')
+
+if d['version'] >= 311:
+ records={eid: row for eid,row in events.items() if eid.startswith('v337_')}
+ assert len(records)==38 and {row['category'] for row in records.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in records.values())
+ for eid,date in {
+  'v337_chen_submit':'太平兴国三年四月25日（978）',
+  'v54_p10':'太平兴国三年五月1日（978）',
+  'v337_petition':'太平兴国四年五月5日（979）',
+  'v54_reign_fd_nh_jiyuan_b':'太平兴国四年五月6日（979）',
+  'v55_m01':'太平兴国四年七月6日（979）',
+ }.items():
+  assert events[eid]['year']==date,eid
+ assert {'v337_petition','v54_reign_fd_nh_jiyuan_b','v337_yang_join'}<=set(contexts['fd_nh_jiyuan']['events'])
+ assert not {'v54_c08','v54_e10'}.intersection(contexts['fd_nh_jiyuan']['events'])
+ for oid,terms in {
+  'v337_obj_ports':('钱惟治','图籍','库钥'),
+  'v337_obj_taiyuan':('白马岭','石岭关南','仍需别证'),
+  'v337_obj_yan':('辽南京在今北京','高梁河交战','明载败绩'),
+  'v337_obj_jinyang':('太原晋源区','榆次新并州','地层'),
+  'v337_obj_leifeng':('1924年','975年','银鎏金阿育王塔'),
+ }.items():
+  assert all(term in objects[oid]['body'] for term in terms),oid
+ assert objects['v337_obj_jinyang']['symbol']=='building.columns'
+ assert objects['v337_obj_leifeng']['symbol']=='doc.text'
+ for pid in ('v337_chen_hongjin','v337_yang_ye','v337_guo_jin'):
+  sections=articles[pid]['sections']
+  assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
+ print('V311 PASS: 38 new events, four dynasty chapters, three biographies, and nine readings; surrender dates and disputed locations verified')

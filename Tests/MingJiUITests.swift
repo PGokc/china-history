@@ -6736,6 +6736,84 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV337CoastalSubmissionsKeepTheirSeparateDates() {
+        let app = openSearchEvent("陈洪进奉表献泉漳两州", id: "v337_chen_submit")
+        openEventGuide("v337_obj_ports", title: "陈洪进和钱弘俶为何先后来到开封", in: app)
+        assertReadingText("四月二十五日陈洪进奉表献漳、泉", also: "五月初一钱弘俶献所管十三州", in: app)
+        shot("v337-coastal-submissions", app)
+    }
+
+    @MainActor func testV337CoastalTaxReliefShowsBothOrders() {
+        let app = openSearchEvent("宋赦两浙并给复一年", id: "v54_e10")
+        openEventGuide("v337_obj_subjects", title: "纳土诏书到了沿海各州，谁还要交税", in: app)
+        assertReadingText("赦漳泉并给复一年", also: "又赦两浙各州并给复一年", in: app)
+        shot("v337-coastal-taxes", app)
+    }
+
+    @MainActor func testV337NorthernHanPetitionPrecedesTheRulersSurrender() {
+        let app = openSearchEvent("刘继元夜遣李勋递降表", id: "v337_petition")
+        XCTAssertTrue(app.staticTexts["太平兴国四年五月5日（979）"].waitForExistence(timeout: 5))
+        openEventGuide("v337_obj_gate", title: "刘继元夜里奉表，何时亲自出降", in: app)
+        assertReadingText("五月初五癸未", also: "初六甲申，刘继元才率官属素服出见", in: app)
+        shot("v337-northern-han", app)
+    }
+
+    @MainActor func testV337ReliefArmyReadingRetainsBothPlaceNames() {
+        let app = openSearchEvent("宋辽在太原援路交战", id: "v337_baima")
+        openEventGuide("v337_obj_taiyuan", title: "围晋阳之外，宋军为什么先盯住石岭关", in: app)
+        assertReadingText("白马岭", also: "石岭关南是否指", in: app)
+        shot("v337-relief-army", app)
+    }
+
+    @MainActor func testV337GaoliangRiverShowsTheDefeatAfterTaiyuan() {
+        let app = openSearchEvent("高梁河之战", id: "v55_m01")
+        XCTAssertTrue(app.staticTexts["太平兴国四年七月6日（979）"].waitForExistence(timeout: 5))
+        openEventGuide("v337_obj_yan", title: "太原归宋后，宋军为何退离幽州", in: app)
+        assertReadingText("七月初六宋辽于高梁河交战", also: "《宋史》明载败绩", in: app)
+        shot("v337-gaoliang-river", app)
+    }
+
+    @MainActor func testV337YangYeBiographyPresentsTheConflictingAccounts() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杨业")
+        let result = app.buttons["search_person_v337_yang_ye"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示杨业") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["劝降还是在城内坚持，各书怎样说"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("杨业劝刘继元出降以护居民", also: "仍战，又经劝召才释甲", in: app)
+        shot("v337-yang-ye", app)
+    }
+
+    @MainActor func testV337DynastyReadingOpensJinyangAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-northern-han-fall-and-jinyang-979"]
+        reach(chapter, in: app, attempts: 36)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v337_obj_jinyang"]
+        revealAboveTabBar(reading, in: app)
+        shot("v337-jinyang-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["晋阳古城二号建筑基址"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        assertReadingText("今太原晋源区", also: "榆次新并州不能混用", in: app)
+        shot("v337-jinyang", app)
+    }
+
     @MainActor func testV336LandRegistersShowImplementationAndCancellation() {
         let app = openSearchEvent("潘佑请清土地", id: "v336_field")
         openEventGuide("v336_obj_farm", title: "潘佑的田籍和牛籍为什么办不下去", in: app)
