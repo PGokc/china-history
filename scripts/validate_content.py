@@ -1750,6 +1750,8 @@ if d['version']>=95:
   expected_sections.append('tang-xiantong-soldiers-print')
  if d['version']>=275:
   expected_sections.append('tang-xiantong-relic-transition')
+ if d['version']>=276:
+  expected_sections.append('tang-qianfu-relief-and-mobilization')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7236,7 +7238,7 @@ if d['version'] >= 275:
  for pid in ('t_ludan_tang', 't_wuxinglu_tang', 't_yanqingfu_tang', 't_guo_shufei_tang', 't_liuzhan_tang',
              't_zhengtian_tang', 't_likeji_tang', 't_hanyunzhong_weibo', 't_zhanghuaishen',
              't_wang_huian', 't_wang_gongxian', 't_libao_ji', 't_liyi_mu'):
-  chapters = articles[pid]['sections']
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v301_')]
   assert 6 <= len(chapters) <= 7
   assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters), pid
  family_links = {(row['from'], row['to'], row['kind']) for row in d['familyLinks'] if row['sources']}
@@ -7247,7 +7249,54 @@ if d['version'] >= 275:
  assert tomb['person'] == 't_yizong' and '874年二月' in tomb['status'] and '富平县' in tomb['location']
  assert {'v301_child', 'v301_jianling', 'v301_protected'} <= set(tomb['sources'])
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
- assert tang['sections'][-1]['id'] == 'tang-xiantong-relic-transition'
- assert tang['sections'][-1]['readings'] == ['v301_obj_rong', 'v301_obj_xusi', 'v301_obj_tong_death',
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-xiantong-relic-transition')
+ assert chapter['readings'] == ['v301_obj_rong', 'v301_obj_xusi', 'v301_obj_tong_death',
                                            'v60_obj_famen', 'v301_obj_inventory', 'v301_obj_tea', 'v301_obj_succession']
  print('V275 PASS: 51 dated events across two reigns, 12 readings, 13 biographies, dated relic evidence, Jianling and maternal links')
+
+if d['version'] >= 276:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xi = contexts['t_xizong']
+ additions = {identifier for identifier in records if identifier.startswith('v302_')}
+ assert len(additions) == 52 and additions <= set(xi['events'])
+ assert {records[e]['sortYear'] for e in additions} == {874, 875, 876}
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and records[e]['peopleRoles'] for e in additions)
+ for suffix, year in {
+  'granary_order': '乾符元年正月（874）', 'rename_qianfu': '乾符元年十一月（874）',
+  'changyuan_first': '乾符元年年末（编年）（874）', 'puzhou_first': '乾符二年五月（旧纪）（875）',
+  'cao_pu': '乾符二年六月（875）', 'guard_purge': '乾符二年六月（875）',
+  'false_victory': '乾符三年七月（876）', 'wall_works': '乾符三年八月至十一月（876）',
+  'ruzhou': '乾符三年九月（876）', 'qi_split': '乾符三年十二月段（编年）（876）',
+ }.items():
+  assert records['v302_' + suffix]['year'] == year, suffix
+ for suffix, terms in {
+  'famine': ('蓬实', '槐叶', '有司不能执行'),
+  'crossing': ('翌年正月列节度使任命', '只明确停止河东兵', '长武军到蜀后才返'),
+  'soldiers': ('承诺恢复职名与衣粮', '四月', '六月', '王殷'),
+  'changyuan': ('年末（874）', '五月（875）', '六月', '冤句'),
+  'depots': ('长安两市', '五日一报', '上供钱米'),
+  'runzhou': ('六十九人', '875年四月', '876年二月', '望海镇使'),
+  'yi': ('沂州', '王仙芝尚在', '只得再征', '王镣'),
+  'qi': ('王镣', '王铎', '左神策军押牙', '未受命'),
+  'luocheng': ('散水', '内外包砖', '净众寺', '十日'),
+  'titles': ('十一月', '韩简', '李可举'),
+ }.items():
+  identifier = 'v302_obj_' + suffix
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6, identifier
+  assert item['dynasties'] == ['tang'] and len(item['sources']) >= 3, identifier
+  assert item['symbol'] == ('building.columns' if suffix == 'luocheng' else 'book.closed'), identifier
+  assert all(term in item['body'] for term in terms), identifier
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ for pid in ('t_wangxianzhi', 't_shangjunzhang', 't_songwei_tang', 't_zengyuanyu',
+             't_wangying_zhexi', 't_luxie_tang', 't_yangqingfu_tang', 't_huangjingfu',
+             't_wangliao_tang', 't_limaoxun'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v302_')]
+  assert pid in xi['people'] and len(chapters) == 6, pid
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters), pid
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-qianfu-relief-and-mobilization')
+ assert chapter['readings'] == ['v302_obj_' + suffix for suffix in ('famine', 'crossing', 'luocheng', 'changyuan', 'yi', 'qi')]
+ print('V276 PASS: 52 dated events, ten readings, ten biographies, corroborated archaeological evidence and divergent chronologies')

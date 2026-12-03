@@ -6704,6 +6704,110 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV302TangChapterOpensChengduArchaeology() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-qianfu-relief-and-mobilization"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v302_obj_luocheng"]
+        revealAboveTabBar(reading, in: app)
+        shot("v302-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["成都罗城城垣遗址"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        assertReadingText("从八月至十一月筑罗城", also: "役者十日以内轮换", in: app)
+        assertReadingText("墙体内外包砖", also: "砖石散水", in: app)
+        assertReadingText("通锦路唐净众寺园林遗址", also: "城墙外", in: app)
+        shot("v302-luocheng-archaeology", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let fieldStudy = app.buttons["source_v302_wall"]
+        revealAboveTabBar(fieldStudy, in: app)
+        XCTAssertTrue(fieldStudy.label.contains("中国国家博物馆"))
+        shot("v302-luocheng-sources", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV302GrainReliefDistinguishesApprovalAndImplementation() {
+        let app = openSearchEvent("卢携请停催旧欠", id: "v302_granary_order")
+        XCTAssertTrue(app.staticTexts["乾符元年正月（874）"].exists)
+        openEventGuide("v302_obj_famine", title: "从蓬实和槐叶读关东灾荒", in: app)
+        assertReadingText("贫家磨蓬实充面", also: "贮槐叶作菜", in: app)
+        assertReadingText("朝廷允准", also: "有司不能执行", in: app)
+        shot("v302-famine-evidence", app)
+        let person = app.buttons["explore_t_luxie_tang"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["卢携的关东赈荒奏怎样进入朝议"].exists)
+        shot("v302-luxie-longread", app)
+    }
+
+    @MainActor func testV302ChangyuanDatesDoNotMergeGatheringAndCapture() {
+        let app = openSearchEvent("编年把王仙芝在长垣聚兵", id: "v302_changyuan_first")
+        XCTAssertTrue(app.staticTexts["乾符元年年末（编年）（874）"].exists)
+        openEventGuide("v302_obj_changyuan", title: "王仙芝何时起于长垣，黄巢何时响应", in: app)
+        assertReadingText("乾符元年年末（874）", also: "乾符二年五月（875）", in: app)
+        assertReadingText("冤句人黄巢起众响应", also: "同一部军长", in: app)
+        shot("v302-changyuan-chronology", app)
+    }
+
+    @MainActor func testV302IssueOfReinforcementsDistinguishesRequestAndOrder() {
+        let app = openSearchEvent("西川请省三路援军", id: "v302_shorten_reinforcement")
+        openEventGuide("v302_obj_crossing", title: "从扼守大渡河到成都开门复业", in: app)
+        assertReadingText("翌年正月列节度使任命", also: "开门", in: app)
+        assertReadingText("只明确停止河东兵", also: "长武军到蜀后才返", in: app)
+        shot("v302-chengdu-reopens", app)
+    }
+
+    @MainActor func testV302GarrisonSeparatesStipendsAndLaterDiscipline() {
+        let app = openSearchEvent("编年载成都突将及家属", id: "v302_guard_purge")
+        XCTAssertTrue(app.staticTexts["乾符二年六月（875）"].exists)
+        openEventGuide("v302_obj_soldiers", title: "成都突将的职名和衣粮为何引发争执", in: app)
+        assertReadingText("870年成都被围", also: "缴回职牒", in: app)
+        assertReadingText("王殷劝止株连", also: "名单逐项复核", in: app)
+        shot("v302-chengdu-garrison", app)
+    }
+
+    @MainActor func testV302YizhouVictoryAndCorrectionBothAppear() {
+        let app = openSearchEvent("宋威奏沂州捷", id: "v302_false_victory")
+        XCTAssertTrue(app.staticTexts["乾符三年七月（876）"].exists)
+        openEventGuide("v302_obj_yi", title: "沂州奏捷为何导致二次征兵", in: app)
+        assertReadingText("在上年末任命后", also: "乾符三年七月", in: app)
+        assertReadingText("宋威报其已死", also: "只得再征", in: app)
+        shot("v302-yizhou-report", app)
+    }
+
+    @MainActor func testV302QizhouOfferIsNotAnAcceptedCommission() {
+        let app = openSearchEvent("汝州王镣联络裴渥", id: "v302_xia_qi")
+        openEventGuide("v302_obj_qi", title: "蕲州议授官后，两军为何分道", in: app)
+        assertReadingText("所执王镣联络", also: "王铎则在朝", in: app)
+        assertReadingText("左神策军押牙兼监察御史", also: "本人受命", in: app)
+        assertReadingText("王仙芝当时未受命", also: "尚君长仍随仙芝", in: app)
+        shot("v302-qizhou-negotiation", app)
+    }
+
+    @MainActor func testV302WangYingFollowsWaterRouteAndNegotiation() {
+        let app = openSearchEvent("狼山镇将王郢因赏给争议", id: "v302_wangying_start")
+        openEventGuide("v302_obj_runzhou", title: "王郢如何从狼山兵变走向江海", in: app)
+        assertReadingText("王郢等六十九人", also: "876年二月", in: app)
+        assertReadingText("乘船泛江入海", also: "福建", in: app)
+        assertReadingText("王郢拥兵迁延", also: "望海镇使", in: app)
+        shot("v302-wangying-shipping", app)
+    }
+
     @MainActor func testV301TangChapterOpensFamenAndKeepsPlace() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

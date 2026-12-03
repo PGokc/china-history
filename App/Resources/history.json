@@ -1,5 +1,5 @@
 {
-  "version": 275,
+  "version": 276,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4015,7 +4015,15 @@
         "v301_child",
         "v301_prince_edict",
         "v301_queen",
-        "v301_famen_inscription"
+        "v301_famen_inscription",
+        "v302_chron",
+        "v302_new",
+        "v302_lu_bio",
+        "v302_old",
+        "v302_tian_old",
+        "v302_tian_new",
+        "v302_compare",
+        "v302_wang_paper"
       ],
       "dynasty": "tang",
       "birthOrder": 5
@@ -4391,7 +4399,11 @@
       "parent": null,
       "sources": [
         "v43t_jts184",
-        "v43t_xts208"
+        "v43t_xts208",
+        "v302_old",
+        "v302_chron",
+        "v302_tian_old",
+        "v302_tian_new"
       ],
       "dynasty": "tang"
     },
@@ -4503,7 +4515,12 @@
       "note": "重要任事据正史核查；宫廷指控、史家评价及神异叙事不作为无争议事实。",
       "parent": null,
       "sources": [
-        "v43t_jts200b"
+        "v43t_jts200b",
+        "v302_chron",
+        "v302_old",
+        "v302_compare",
+        "v302_huang_old",
+        "v302_wang_paper"
       ],
       "dynasty": "tang"
     },
@@ -17265,7 +17282,12 @@
         "v300_old",
         "v300_early",
         "v300_stele",
-        "v300_hai"
+        "v300_hai",
+        "v302_chron",
+        "v302_old",
+        "v301_chron",
+        "v302_wall",
+        "v302_garden"
       ],
       "dynasty": "tang"
     },
@@ -32554,7 +32576,8 @@
       "sources": [
         "v301_chron",
         "v301_old",
-        "v300_chron"
+        "v300_chron",
+        "v302_old"
       ]
     },
     {
@@ -32618,7 +32641,9 @@
         "v301_old",
         "v300_chron",
         "v301_zheng",
-        "v301_child"
+        "v301_child",
+        "v302_chron",
+        "v302_new"
       ]
     },
     {
@@ -32638,7 +32663,10 @@
         "v301_old",
         "v301_chron",
         "v301_child",
-        "v301_liu"
+        "v301_liu",
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
       ]
     },
     {
@@ -32681,7 +32709,9 @@
         "v299_chengde",
         "v300_early",
         "v301_child",
-        "v299_he"
+        "v299_he",
+        "v302_chron",
+        "v302_new"
       ]
     },
     {
@@ -32783,6 +32813,205 @@
         "v298_sons",
         "v300_new",
         "v301_queen"
+      ]
+    },
+    {
+      "id": "t_wangxianzhi",
+      "name": "王仙芝",
+      "call": "由长垣聚兵、活动于曹濮汝州和江淮的领袖",
+      "summary": "编年将长垣聚兵系于874年，旧纪在875年五月连叙聚众与陷濮。876年蕲州议纳官后，未受命而与黄巢分兵。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_huang_old",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "id": "t_shangjunzhang",
+      "name": "尚君长",
+      "call": "与王仙芝一同见于曹濮战事的首领",
+      "summary": "乾符二年与王仙芝并见于两唐书和编年，次年蕲州议降后仍从王仙芝。尚让为其弟。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare",
+        "v302_huang_old",
+        "v302_old",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "id": "t_songwei_tang",
+      "name": "宋威",
+      "call": "领诸道招讨、乾符三年七月奏沂州捷的平卢节度使",
+      "summary": "曾参与援蜀，后统多道官军。沂州胜后误报王仙芝已死，官军一度遣散后重新征发。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v301_chron",
+        "v302_wang_paper",
+        "v301_zheng"
+      ]
+    },
+    {
+      "id": "t_zengyuanyu",
+      "name": "曾元裕",
+      "call": "乾符年间以招讨副使参与东都防守",
+      "summary": "新纪乾符三年三月列为诸道招讨副使。编年八月又载其防守东都，后参与围剿王仙芝。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper",
+        "v301_zheng"
+      ]
+    },
+    {
+      "id": "t_wangying_zhexi",
+      "name": "王郢",
+      "call": "由浙西狼山镇将起兵的水上武装首领",
+      "summary": "乾符二年因赏职不继给衣粮而起事，乘船往返江海。乾符三年曾经温州刺史联络乞降。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_hu_notes"
+      ]
+    },
+    {
+      "id": "t_luxie_tang",
+      "name": "卢携",
+      "call": "僖宗初翰林学士，上疏请求停催旧税、开义仓",
+      "summary": "乾符元年查陈关东旱后民食与催征，奏请救荒。同年入相，后来又参与对黄巢用兵和南诏交涉的争论。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_lu_bio",
+        "v301_zheng",
+        "v302_old"
+      ]
+    },
+    {
+      "id": "t_yangqingfu_tang",
+      "name": "杨庆复",
+      "call": "在成都募突将、参与两次西川守备",
+      "summary": "咸通十一年与吴行鲁整顿成都防务，乾符初仍参与西川军务。与城外援军主将颜庆复是两人。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v301_chron"
+      ]
+    },
+    {
+      "id": "t_huangjingfu",
+      "name": "黄景复",
+      "call": "乾符元年率军守大渡河的黎州刺史",
+      "summary": "编年记其先拒南诏渡河，期间修补城栅，在对方增兵而西川援未至后溃退。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v301_chron"
+      ]
+    },
+    {
+      "id": "t_wangliao_tang",
+      "name": "王镣",
+      "call": "乾符三年汝州失守后参与蕲州斡旋的刺史",
+      "summary": "先任汝州刺史，被王仙芝部所执，后联络蕲州刺史裴渥。与当时宰相王铎为同族亲属，二人所处位置不同。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_wang_paper",
+        "v302_old",
+        "v302_compare"
+      ]
+    },
+    {
+      "id": "t_limaoxun",
+      "name": "李茂勋",
+      "call": "乾符二年取代张公素领卢龙的军将",
+      "summary": "编年载其原系回鹘降人，积边功获赐名姓。逐帅后先留后、继为节度，次年请求由子李可举接班。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v300_li_family",
+        "v301_chron"
       ]
     }
   ],
@@ -48110,6 +48339,78 @@
       "title": "《敦煌本〈张淮深变文〉研究》",
       "url": "https://ccj.pku.edu.cn/Article/DownLoad?id=271015525&type=ArticleFile#page=1",
       "note": "研究者以敦煌变文和其他写卷互考张淮深任内西桐海等战事。"
+    },
+    {
+      "id": "v302_chron",
+      "title": "《资治通鉴》卷二百五十二·乾符元至三年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷252",
+      "note": "关东灾况、西川军务、长垣起事、沂州复征及蕲州交涉的编年。"
+    },
+    {
+      "id": "v302_old",
+      "title": "《旧唐书》卷十九下·僖宗本纪乾符初年",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷19下#乾符元年",
+      "note": "五月长垣条、四月王郢条、高骈转镇、田令孜任官和高骈议省援卒。"
+    },
+    {
+      "id": "v302_new",
+      "title": "《新唐书》卷九·僖宗本纪乾符初年",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷009#僖宗",
+      "note": "曹濮失守、浙东西免税、汝州及郢复战事，与旧纪、编年相校。"
+    },
+    {
+      "id": "v302_compare",
+      "title": "《资治通鉴考异》卷二十四",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑考異/卷24",
+      "note": "比较沂州战事日期、招讨换帅与实际任事、蕲州两军分道的异说。"
+    },
+    {
+      "id": "v302_hu_notes",
+      "title": "《资治通鉴》卷二百五十二·胡注与考异",
+      "url": "https://ctext.org/wiki.pl?chapter=366656&if=en&remap=gb",
+      "note": "保留长垣军情、王郢起事与实录月份的差异，说明所记阶段和所用史料。"
+    },
+    {
+      "id": "v302_huang_old",
+      "title": "《旧唐书》卷二百下·黄巢",
+      "url": "https://www.shidianguji.com/book/LS0016/chapter/1kgiaykd8vg9u",
+      "note": "官修史的数字转录。可对读王仙芝、尚氏兄弟、黄巢经历与起事叙法。"
+    },
+    {
+      "id": "v302_tian_old",
+      "title": "《旧唐书》卷一百八十四·田令孜",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷184#田令孜",
+      "note": "记内侍入仕、知枢密、右军中尉及后来的神策军调动。"
+    },
+    {
+      "id": "v302_tian_new",
+      "title": "《新唐书》卷二百八·田令孜",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷208#田令孜",
+      "note": "记普王旧侍及即位后任事，传中道德评断与官职须分读。"
+    },
+    {
+      "id": "v302_lu_bio",
+      "title": "《新唐书》卷一百八十四·卢携",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷184#卢携",
+      "note": "可核从府幕、台省入翰林及后与郑畋、高骈等议战事。"
+    },
+    {
+      "id": "v302_wang_paper",
+      "title": "黄清连《王铎与晚唐政局——以讨伐黄巢之乱为中心》",
+      "url": "https://www1.ihp.sinica.edu.tw/jp/Publications/Bulletin/129/Article/479",
+      "note": "中央研究院历语所集刊。考王铎、王镣关系，将招抚和各路军行动分阶段比较，附进兵路线示意。"
+    },
+    {
+      "id": "v302_wall",
+      "title": "中国国家博物馆·《唐末成都罗城城垣的考古学观察》",
+      "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_36626.shtml",
+      "note": "考古研究记录墙基、夯筑、砖石散水与包砖，提出工期和砖料尚待解释的问题。"
+    },
+    {
+      "id": "v302_garden",
+      "title": "成都文物考古研究院·《成都通锦路唐净众寺园林遗址》",
+      "url": "https://www.ecsponline.com/goods.php?id=193437",
+      "note": "科学出版社刊田野发掘报告。公布唐代寺院园林与其所在的成都罗城附郭区域。"
     }
   ],
   "relations": [
@@ -55263,6 +55564,10 @@
       ],
       "sources": [
         "v43t_jts19b"
+      ],
+      "objects": [
+        "v302_obj_changyuan",
+        "v302_obj_qi"
       ]
     },
     {
@@ -57558,22 +57863,34 @@
       "year": "874—875年",
       "sortYear": 874,
       "title": "连年凶荒与黄巢起事的社会背景",
-      "body": "乾符年间河南等地连年凶荒，饥民、盐贩和地方武装汇入反抗力量。黄巢集团随后跨区域流动，战争规模远超最初的地方危机。",
-      "impact": "饥荒是动员条件之一，却不能单独解释叛乱；盐政、地方军事失控、官府应对和既有流动网络共同推动局势扩大。",
+      "body": "874年正月卢携奏称关东前一年歉收、催税与流移加重，请停催旧欠并发义仓。编年记敕从其言而有司未能施行。史书接续记长垣聚众、曹濮失守、黄巢在冤句响应。各地投奔者、被掳丁壮和原有武装不尽相同。",
+      "impact": "凶荒、旧欠、各镇军务和盐贸等生业共同构成起兵前的环境。旱灾奏疏与战报可以交叉阅读，不用一个数字概括所有加入者。",
       "people": [
         "t_xizong",
-        "t_huangchao"
+        "t_huangchao",
+        "t_luxie_tang",
+        "t_wangxianzhi"
       ],
       "sources": [
         "v43t_jts19b",
-        "v43t_jts200b"
+        "v43t_jts200b",
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare"
       ],
       "kind": "灾荒与社会",
       "category": "社会",
       "peopleRoles": {
-        "t_xizong": "在位皇帝",
-        "t_huangchao": "起事首领"
-      }
+        "t_xizong": "当时在位者",
+        "t_luxie_tang": "奏请关东赈济",
+        "t_wangxianzhi": "在长垣聚众的首领",
+        "t_huangchao": "后来起众响应"
+      },
+      "objects": [
+        "v302_obj_famine",
+        "v302_obj_changyuan"
+      ]
     },
     {
       "id": "v47s_yellow_river",
@@ -179858,7 +180175,8 @@
       },
       "objects": [
         "v300_obj_supply",
-        "v299_obj_relief"
+        "v299_obj_relief",
+        "v302_obj_soldiers"
       ],
       "sources": [
         "v300_chron",
@@ -180723,7 +181041,9 @@
         "t_wuxinglu_tang": "受召入城的地方官"
       },
       "objects": [
-        "v301_obj_rong"
+        "v301_obj_rong",
+        "v302_obj_crossing",
+        "v302_obj_luocheng"
       ],
       "sources": [
         "v301_chron",
@@ -180752,7 +181072,8 @@
         "t_yanqingfu_tang": "另一路援军的将领"
       },
       "objects": [
-        "v301_obj_rong"
+        "v301_obj_rong",
+        "v302_obj_soldiers"
       ],
       "sources": [
         "v301_chron"
@@ -181129,7 +181450,8 @@
         "t_kangchengxun": "上年领行营诸军"
       },
       "objects": [
-        "v301_obj_xusi"
+        "v301_obj_xusi",
+        "v302_obj_depots"
       ],
       "sources": [
         "v301_chron"
@@ -182067,6 +182389,1406 @@
         "v301_child",
         "v301_famen_inscription",
         "v301_famen_tea"
+      ]
+    },
+    {
+      "id": "v302_grain_grievance",
+      "kind": "历史事件",
+      "year": "乾符元年正月（874）",
+      "sortYear": 874,
+      "category": "社会",
+      "title": "卢携疏陈关东灾后以蓬实、槐叶度饥",
+      "body": "卢携在僖宗初说上年关东旱灾后，麦和秋稼歉收，民间以蓬实磨面、槐叶为齑。求食有近乡亦饥、无地可投的困难。",
+      "impact": "这是奏疏对饥民处境的陈述，农业歉收不能折算为准确的全国灾民人数。",
+      "people": [
+        "t_xizong",
+        "t_luxie_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_luxie_tang": "上疏者"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_famine"
+      ]
+    },
+    {
+      "id": "v302_granary_order",
+      "kind": "历史事件",
+      "year": "乾符元年正月（874）",
+      "sortYear": 874,
+      "category": "经济",
+      "title": "卢携请停催旧欠、发义仓，编年记未能施行",
+      "body": "卢携请先停征残税，待蚕麦，再发所在义仓。编年写敕从其言，而有司未能施行。",
+      "impact": "批准、开仓、发粮到户分别需要证据。此条可确认奏疏获准以及编年的执行评价。",
+      "people": [
+        "t_xizong",
+        "t_luxie_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_luxie_tang": "提出缓征与开仓"
+      },
+      "sources": [
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_famine"
+      ]
+    },
+    {
+      "id": "v302_lu_yan_end",
+      "kind": "历史事件",
+      "year": "乾符元年正月（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "路岩行至江陵后再遭远贬并被赐死",
+      "body": "编年记路岩从西川调荆南后，在江陵被削官爵、流儋州，不久赐死。西川亲吏亦被拘问。",
+      "impact": "可确知的是任免与处死。史家的私人恩怨、言行细节与朝廷处分仍须分开。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengtian_tang": "同朝入中枢的文官"
+      },
+      "sources": [
+        "v302_chron",
+        "v300_wei_bio"
+      ],
+      "objects": [
+        "v301_obj_tong_death"
+      ]
+    },
+    {
+      "id": "v302_famen_sealed",
+      "kind": "历史事件",
+      "year": "乾符元年正月前后（874）",
+      "sortYear": 874,
+      "category": "文化",
+      "title": "唐法门寺舍利送还后，地宫封藏",
+      "body": "僖宗遣还诏在上年十二月。法门寺志文与衣物帐及考古材料，把安奉与封藏接到次年874年。",
+      "impact": "封藏时间提供器物入地宫的年代界标；茶具的制作、使用与最终入藏仍是不同环节。",
+      "people": [
+        "t_xizong",
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_yizong": "上年下令迎请者"
+      },
+      "sources": [
+        "v301_chron",
+        "v301_famen_inscription",
+        "v301_famen_tea"
+      ],
+      "objects": [
+        "v60_obj_famen",
+        "v301_obj_inventory",
+        "v301_obj_tea"
+      ]
+    },
+    {
+      "id": "v302_jianling_burial",
+      "kind": "历史事件",
+      "year": "乾符元年二月（874）",
+      "sortYear": 874,
+      "category": "文化",
+      "title": "唐懿宗葬于富平简陵",
+      "body": "新、旧唐书与编年都记874年二月葬于简陵。富平县志可补陵址与紫金山地名。",
+      "impact": "懿宗崩于873年七月，次年举行安葬。遗诏要求节用，不能据此复原地宫陈设。",
+      "people": [
+        "t_xizong",
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_yizong": "安葬于简陵的旧君"
+      },
+      "sources": [
+        "v301_chron",
+        "v301_child",
+        "v301_jianling",
+        "v301_old"
+      ],
+      "objects": [
+        "v301_obj_succession"
+      ]
+    },
+    {
+      "id": "v302_liu_returns",
+      "kind": "历史事件",
+      "year": "乾符元年二月（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "刘瞻由虢州刺史召为刑部尚书",
+      "body": "编年记刘瞻由虢州被召回长安，市人集资拟请百戏相迎，他得知后改道入城。",
+      "impact": "召为刑部尚书与复相各有日期。市人迎接的描写可与先前同昌案贬谪并读。",
+      "people": [
+        "t_xizong",
+        "t_liuzhan_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_liuzhan_tang": "自虢州召还者"
+      },
+      "sources": [
+        "v302_chron",
+        "v301_liu"
+      ],
+      "objects": [
+        "v301_obj_tong_death"
+      ]
+    },
+    {
+      "id": "v302_gao_west_old",
+      "kind": "历史事件",
+      "year": "乾符元年四月（旧纪）（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "旧纪载高骈自天平授成都尹与西川节度职",
+      "body": "旧唐书僖宗纪在乾符元年四月列高骈自天平改授西川，编年先在冬记制置，翌年正月写节度职。",
+      "impact": "读任命应保留史书记法，并另外核查高骈前往当地、命开城门和议撤援军的先后。",
+      "people": [
+        "t_xizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "官书所记西川新帅"
+      },
+      "sources": [
+        "v302_old",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_liu_second",
+      "kind": "历史事件",
+      "year": "乾符元年五月（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "裴坦去世，刘瞻再任同平章事",
+      "body": "编年及新纪记裴坦五月卒，刘瞻由刑部尚书复入中书。",
+      "impact": "同昌公主案之后，刘瞻的召还在二月，拜相在五月。两项任命保障的职掌不同。",
+      "people": [
+        "t_xizong",
+        "t_liuzhan_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_liuzhan_tang": "第二次入相的朝臣"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v301_liu"
+      ],
+      "objects": [
+        "v301_obj_tong_death"
+      ]
+    },
+    {
+      "id": "v302_liu_death",
+      "kind": "历史事件",
+      "year": "乾符元年八月（874）",
+      "sortYear": 874,
+      "category": "社会",
+      "title": "刘瞻复相数月后病逝",
+      "body": "新纪载刘瞻八月卒。编年称他在盐铁院饮宴后得病，当时有人怀疑刘邺下毒。",
+      "impact": "卒期有不同纪传可核，毒杀属于当时猜测，不能用饮宴与病亡的先后直接确定死因。",
+      "people": [
+        "t_xizong",
+        "t_liuzhan_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_liuzhan_tang": "病亡的宰相"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v301_liu"
+      ],
+      "objects": [
+        "v301_obj_tong_death"
+      ]
+    },
+    {
+      "id": "v302_lu_cabinet",
+      "kind": "历史事件",
+      "year": "乾符元年十月（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "卢携与郑畋进入中枢议政",
+      "body": "新纪在十月叙郑畋升兵部侍郎、卢携入相，二人此后分别参与唐廷调军与西南边务讨论。",
+      "impact": "卢携年初上疏时尚是翰林学士，后来有宰相差遣，不能倒用其后头衔。",
+      "people": [
+        "t_xizong",
+        "t_luxie_tang",
+        "t_zhengtian_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_luxie_tang": "以翰林承旨入相",
+        "t_zhengtian_tang": "同一阶段进入中枢的朝臣"
+      },
+      "sources": [
+        "v302_new",
+        "v302_old",
+        "v302_lu_bio",
+        "v301_zheng"
+      ],
+      "objects": [
+        "v302_obj_famine",
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_dadu_guard",
+      "kind": "历史事件",
+      "year": "乾符元年冬前后（874）",
+      "sortYear": 874,
+      "category": "军事",
+      "title": "黄景复在大渡河先拒渡、后因援不至退守",
+      "body": "编年记南诏反复争渡，黎州刺史黄景复迎战一度得手，修补城栅。对方再获增援、西川援军迟未至时，守军溃。",
+      "impact": "几次交战在不同阶段，不能把一度得手概括为大渡河一线此后未再失守。",
+      "people": [
+        "t_xizong",
+        "t_huangjingfu",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangjingfu": "当时守河军将",
+        "t_shilong_nanzhao": "南诏君主"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_rename_qianfu",
+      "kind": "历史事件",
+      "year": "乾符元年十一月（874）",
+      "sortYear": 874,
+      "category": "文化",
+      "title": "僖宗受尊号并改元乾符",
+      "body": "新纪列十一月庚寅改元并上尊号。编年采用乾符元年名目来回叙本年的正月至岁末。",
+      "impact": "回记年号与诏令颁行时间是两个层面。僖宗即位是在873年七月。",
+      "people": [
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝"
+      },
+      "sources": [
+        "v302_new",
+        "v302_old",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_titles",
+        "v301_obj_succession"
+      ]
+    },
+    {
+      "id": "v302_han_son",
+      "kind": "历史事件",
+      "year": "乾符元年十一月至岁末（874）",
+      "sortYear": 874,
+      "category": "政治",
+      "title": "韩允中去世，韩简接掌魏博留后",
+      "body": "新纪记韩允中卒后其子韩简自称留后；编年在岁末列朝廷以韩简为留后。",
+      "impact": "韩允中即先前的韩君雄。军内接任和朝廷授予具体差遣是两个可追查的时点。",
+      "people": [
+        "t_xizong",
+        "t_hanyunzhong_weibo"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_hanyunzhong_weibo": "此年去世的魏博节帅"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v301_chron"
+      ],
+      "objects": [
+        "v302_obj_titles",
+        "v301_obj_weibo"
+      ]
+    },
+    {
+      "id": "v302_city_fires",
+      "kind": "历史事件",
+      "year": "乾符元年十二月（874）",
+      "sortYear": 874,
+      "category": "社会",
+      "title": "黎雅告急后成都城郊被焚，居民避入城内",
+      "body": "编年记南诏军乘胜陷黎州、逼雅州时，成都居民再度争入城或北逃。牛丛担心来兵，预先焚去城外居民房屋。",
+      "impact": "870年围城时也曾出现进城避难。两次避战各有年次，不能混写成同一场围城。",
+      "people": [
+        "t_xizong",
+        "t_huangjingfu",
+        "t_shilong_nanzhao",
+        "t_yangqingfu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangjingfu": "此前守大渡河",
+        "t_shilong_nanzhao": "南诏军主",
+        "t_yangqingfu_tang": "参与成都守务"
+      },
+      "sources": [
+        "v302_chron",
+        "v301_chron"
+      ],
+      "objects": [
+        "v302_obj_crossing",
+        "v301_obj_rong"
+      ]
+    },
+    {
+      "id": "v302_changyuan_first",
+      "kind": "历史事件",
+      "year": "乾符元年年末（编年）（874）",
+      "sortYear": 874,
+      "category": "军事",
+      "title": "编年把王仙芝在长垣聚兵系于乾符元年",
+      "body": "资治通鉴在874年年末载濮州人王仙芝起于长垣，旧纪把聚兵与进陷濮州放在875年五月。",
+      "impact": "同一种起事可被史书分写为聚众、进攻、报闻诸段。没有精确到同日同月的完整兵籍。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi",
+        "t_shangjunzhang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "在长垣聚众者",
+        "t_shangjunzhang": "随后见于曹濮战事"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_changyuan",
+        "v302_obj_famine"
+      ]
+    },
+    {
+      "id": "v302_gaoping_mission",
+      "kind": "历史事件",
+      "year": "乾符元年十二月（编年）（874）",
+      "sortYear": 874,
+      "category": "军事",
+      "title": "编年载唐廷命高骈赴西川制置南诏事",
+      "body": "黎、雅战报告急，朝廷命河东等道调兵，并令原任天平节度使高骈入蜀，处理西川边务。",
+      "impact": "制置是处理一路军务的命令。节度使头衔在旧纪、编年的不同条目里出现。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "奉命入蜀",
+        "t_shilong_nanzhao": "南诏军主"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_chengdu_gate",
+      "kind": "历史事件",
+      "year": "乾符二年正月（875）",
+      "sortYear": 875,
+      "category": "社会",
+      "title": "高骈遣使开成都城门，避兵者出城复业",
+      "body": "编年载高骈抵剑州即先遣使开门，理由包括春暖后城中人群拥挤，担忧疾疫。居民随后出城。",
+      "impact": "这是关于开门和复业的当时叙事，不能把疾疫顾虑理解为成都已有一场可确诊的疫病。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_yangqingfu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "发令开门",
+        "t_yangqingfu_tang": "曾在城内主持募兵"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_shorten_reinforcement",
+      "kind": "历史事件",
+      "year": "乾符二年正月前后（875）",
+      "sortYear": 875,
+      "category": "经济",
+      "title": "西川请省三路援军，朝廷明确停发河东兵",
+      "body": "高骈请勒还长武、鄜坊、河东军，称道路、馆驿与调粮成本过重。诏只明确免河东出兵，长武部后来到蜀而返。",
+      "impact": "应分读奏请的三道、批准停止的一道和已经在途的援兵。",
+      "people": [
+        "t_xizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "主张减少转输与援卒"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_tian_right",
+      "kind": "历史事件",
+      "year": "乾符二年正月（875）",
+      "sortYear": 875,
+      "category": "政治",
+      "title": "田令孜由知内枢密任右神策军中尉",
+      "body": "旧纪列田令孜乾符二年正月任右军中尉。其在普王邸已受亲信，登基后先做内枢密差遣。",
+      "impact": "旧邸侍奉、枢密传奏和右军中尉是不同角色，后世作者所引的亲昵称呼不是正式官称。",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_tianlingzi": "由知枢密掌右军"
+      },
+      "sources": [
+        "v302_old",
+        "v302_tian_old",
+        "v302_tian_new",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_depots"
+      ]
+    },
+    {
+      "id": "v302_market_levy",
+      "kind": "历史事件",
+      "year": "乾符二年编年正月段（875）",
+      "sortYear": 875,
+      "category": "经济",
+      "title": "编年载将长安两市商货纳内库之议",
+      "body": "编年在田令孜掌事的叙述下写他提议将两市商旅的珍货纳内库，并写商人申诉面对的风险。",
+      "impact": "叙述未给出逐日征货清册。这一做法与沿汴泗所运上供钱米是不同财赋来源。",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_tianlingzi": "编年记其献议"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_tian_old",
+        "v302_tian_new"
+      ],
+      "objects": [
+        "v302_obj_depots"
+      ]
+    },
+    {
+      "id": "v302_guard_stipend",
+      "kind": "历史事件",
+      "year": "乾符二年春（875）",
+      "sortYear": 875,
+      "category": "经济",
+      "title": "高骈入蜀后收突将职牒、暂止衣粮",
+      "body": "编年回叙杨庆复在围城时募突将并优给粮赏，高骈入蜀后令交回职牒，借地方尚未恢复生业停给。",
+      "impact": "军职和衣粮须分别办。兵士的实得收入既关联军府财政，也关联家庭生计。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_yangqingfu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "下令停给",
+        "t_yangqingfu_tang": "原募突将参与守成都"
+      },
+      "sources": [
+        "v302_chron",
+        "v301_chron"
+      ],
+      "objects": [
+        "v302_obj_soldiers"
+      ]
+    },
+    {
+      "id": "v302_guard_dispute",
+      "kind": "历史事件",
+      "year": "乾符二年四月（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "成都突将入府争给，军府许复职与衣粮",
+      "body": "编年写突将因待遇进入军府闹事，监军许恢复职名和衣粮后才返营。其间有修球场役夫被杀，军报却称诛平作乱者。",
+      "impact": "在服役的居民和入府的士卒不是同一批人。四月复给与六月另行捕杀也必须区分。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_yangqingfu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "西川节帅",
+        "t_yangqingfu_tang": "此前以粮赏招募突将"
+      },
+      "sources": [
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_soldiers"
+      ]
+    },
+    {
+      "id": "v302_wangying_start",
+      "kind": "历史事件",
+      "year": "乾符二年四月（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "狼山镇将王郢因赏给争议起兵",
+      "body": "新、旧纪在875年四月记王郢事；编年写王郢等六十九人获职名后未得衣粮，诉告不成，取库兵攻剽郡邑。",
+      "impact": "胡注引实录在876年二月报告劫库，不能据奏到日期便把其他史书所记四月事全部移后。",
+      "people": [
+        "t_xizong",
+        "t_wangying_zhexi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangying_zhexi": "狼山镇将"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_hu_notes"
+      ],
+      "objects": [
+        "v302_obj_runzhou",
+        "v302_obj_depots"
+      ]
+    },
+    {
+      "id": "v302_wu_east",
+      "kind": "历史事件",
+      "year": "乾符二年四月（875）",
+      "sortYear": 875,
+      "category": "政治",
+      "title": "吴行鲁由点检兵马使接领东川",
+      "body": "旧纪四月列吴行鲁由东川点检兵马使授梓州刺史、东川节度使。",
+      "impact": "此时任东川，与他五年前由成都守备接领西川的两道命令分别在不同阶段。",
+      "people": [
+        "t_xizong",
+        "t_wuxinglu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wuxinglu_tang": "受任东川节度使"
+      },
+      "sources": [
+        "v302_old",
+        "v301_chron"
+      ],
+      "objects": [
+        "v302_obj_crossing",
+        "v301_obj_dingbian_end"
+      ]
+    },
+    {
+      "id": "v302_song_hao_sea",
+      "kind": "历史事件",
+      "year": "乾符二年五月（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "新纪载宋皓奉命讨王郢",
+      "body": "王郢部已沿江入海，新纪五月记右龙武军大将军宋皓受命讨捕。",
+      "impact": "宋皓所办为江南水陆军务，与后来在沂州对王仙芝作战的宋威是两人。",
+      "people": [
+        "t_xizong",
+        "t_wangying_zhexi",
+        "t_songwei_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangying_zhexi": "被招讨一方",
+        "t_songwei_tang": "同一时期另任平卢的宋威"
+      },
+      "sources": [
+        "v302_new",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_runzhou"
+      ]
+    },
+    {
+      "id": "v302_puzhou_first",
+      "kind": "历史事件",
+      "year": "乾符二年五月（旧纪）（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "旧纪载王仙芝自长垣进陷濮州",
+      "body": "旧纪五月叙长垣聚众三千、进陷濮州。新纪六月则并记曹濮两州被王仙芝和尚君长攻下。",
+      "impact": "旧纪此条的数千是聚众叙述，所掳丁壮另列，不应用其中一个数字表示整支军队始末。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi",
+        "t_shangjunzhang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "由长垣进军",
+        "t_shangjunzhang": "新纪同列陷曹濮的首领"
+      },
+      "sources": [
+        "v302_old",
+        "v302_new",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_changyuan"
+      ]
+    },
+    {
+      "id": "v302_guard_purge",
+      "kind": "历史事件",
+      "year": "乾符二年六月（875）",
+      "sortYear": 875,
+      "category": "社会",
+      "title": "编年载成都突将及家属遭捕杀",
+      "body": "四月曾议复给，六月编年却记高骈捕杀突将及亲属。亲吏王殷劝止继续株连不在场的戍归者。",
+      "impact": "这是性质与四月完全不同的处分。叙事保留家属受害和军中劝谏，人数仍应按史书说法陈述。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_yangqingfu_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "主持军府捕杀",
+        "t_yangqingfu_tang": "早先参与招募突将"
+      },
+      "sources": [
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_soldiers"
+      ]
+    },
+    {
+      "id": "v302_cao_pu",
+      "kind": "历史事件",
+      "year": "乾符二年六月（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "曹、濮两州失守，王仙芝和尚君长并见军报",
+      "body": "新纪六月列曹、濮陷落，编年载王仙芝与尚君长部扩大，并有本地官军出击失败。",
+      "impact": "守军长官、攻城日期在不同纪传中有异记。攻取的州城与长垣起事地不可视作同一地点。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi",
+        "t_shangjunzhang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "领军攻州",
+        "t_shangjunzhang": "与王仙芝共同见于此事"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_old"
+      ],
+      "objects": [
+        "v302_obj_changyuan"
+      ]
+    },
+    {
+      "id": "v302_huang_answers",
+      "kind": "历史事件",
+      "year": "乾符二年六月段（编年）（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "冤句人黄巢聚众响应王仙芝",
+      "body": "编年在曹、濮失守之后接叙黄巢从冤句聚众响应。《考异》采实录，也将响应放在乾符二年。",
+      "impact": "两部人马先各自集结，后有联合也有分道。不能把黄巢后来的统兵身份提前归入长垣集结。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_wangxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "在冤句聚众",
+        "t_wangxianzhi": "先于其起事"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_huang_old"
+      ],
+      "objects": [
+        "v302_obj_changyuan"
+      ]
+    },
+    {
+      "id": "v302_lulong_change",
+      "kind": "历史事件",
+      "year": "乾符二年六月（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "李茂勋逐张公素，卢龙先授留后",
+      "body": "编年记军将李茂勋逐卢龙节帅张公素，军中推之掌事，朝廷授以留后。",
+      "impact": "卢龙此次由军变更换长官，与若干年前张允伸请子接班的情形不同。",
+      "people": [
+        "t_xizong",
+        "t_limaoxun"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_limaoxun": "获任留后的军将"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v301_chron"
+      ],
+      "objects": [
+        "v302_obj_titles"
+      ]
+    },
+    {
+      "id": "v302_locust",
+      "kind": "历史事件",
+      "year": "乾符二年七月（875）",
+      "sortYear": 875,
+      "category": "社会",
+      "title": "蝗灾由东进西，朝廷避正殿减膳",
+      "body": "编年记蝗从东而来、沿途伤稼，又记京兆奏称入京畿的蝗不食稼。新纪记当月僖宗避正殿、减膳。",
+      "impact": "报祥、朝廷礼仪与各地真实受灾程度是不同记录，不能把京兆说法推广为全境灾情。",
+      "people": [
+        "t_xizong",
+        "t_luxie_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_luxie_tang": "此前上疏论关东灾情"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_famine"
+      ]
+    },
+    {
+      "id": "v302_lulong_post",
+      "kind": "历史事件",
+      "year": "乾符二年八月（875）",
+      "sortYear": 875,
+      "category": "政治",
+      "title": "卢龙留后李茂勋成为节度使",
+      "body": "编年八月列李茂勋授卢龙节度使，六月军中换帅时任的是留后。",
+      "impact": "军中推立与正式授节间隔数月，其后又把交接请求上报朝廷。",
+      "people": [
+        "t_xizong",
+        "t_limaoxun"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_limaoxun": "由留后升为节度使"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_titles"
+      ]
+    },
+    {
+      "id": "v302_attack_commands",
+      "kind": "历史事件",
+      "year": "乾符二年十二月（编年）（875）",
+      "sortYear": 875,
+      "category": "军事",
+      "title": "平卢宋威奉命统诸道行营招讨",
+      "body": "编年称王仙芝寇沂州，宋威请以本道和援军招讨，获诸道使职。新纪另在876年三月并列宋威与副使曾元裕。",
+      "impact": "调军奏请、实授使职与沂州次年的战果可区分，不能以任使当日推定已经交战。",
+      "people": [
+        "t_xizong",
+        "t_songwei_tang",
+        "t_wangxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_songwei_tang": "诸道行营招讨使",
+        "t_wangxianzhi": "官军主要追讨对象"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
+      ],
+      "objects": [
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_mobility",
+      "kind": "历史事件",
+      "year": "乾符三年正月（876）",
+      "sortYear": 876,
+      "category": "社会",
+      "title": "天平军归程再奉调，义桥军士不肯留戍",
+      "body": "编年记天平援沂州部众返回，行至义桥又命留守北境。军士不从，地方都将以俸钱供酒食安抚。",
+      "impact": "外援到期能否还乡仍有争议。此事可与咸通年间桂州部众欠代对照，结局不同。",
+      "people": [
+        "t_xizong",
+        "t_songwei_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_songwei_tang": "在沂州方向领军"
+      },
+      "sources": [
+        "v302_chron",
+        "v300_chron"
+      ],
+      "objects": [
+        "v302_obj_yi",
+        "v300_obj_supply"
+      ]
+    },
+    {
+      "id": "v302_village_watch",
+      "kind": "历史事件",
+      "year": "乾符三年二月（876）",
+      "sortYear": 876,
+      "category": "社会",
+      "title": "朝廷令乡村置警备，南方诸道训练士卒",
+      "body": "编年载福建、江西、湖南诸道受命训练士卒，又下令各乡村备巡守器具与告警鼓板。",
+      "impact": "州道调军和村落自卫是两个层级，诏令不能证明各家都可以出钱或已经从事夜巡。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "其部众已跨州活动"
+      },
+      "sources": [
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_changyuan",
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_zeng_deputy",
+      "kind": "历史事件",
+      "year": "乾符三年三月（新纪）（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "新纪列宋威任招讨、曾元裕为副",
+      "body": "新纪三月记宋威指挥诸道、曾元裕副之；编年将宋威受招讨见于上年末。",
+      "impact": "两条任命不能算作两次立刻动兵。曾元裕拥有副使身份，后来又奉调保卫东都。",
+      "people": [
+        "t_xizong",
+        "t_songwei_tang",
+        "t_zengyuanyu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_songwei_tang": "诸道招讨使",
+        "t_zengyuanyu": "副使"
+      },
+      "sources": [
+        "v302_new",
+        "v302_chron",
+        "v302_compare"
+      ],
+      "objects": [
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_lulong_son",
+      "kind": "历史事件",
+      "year": "乾符三年三月（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "李茂勋请退，李可举获卢龙留后",
+      "body": "编年记李茂勋请让其子李可举主持幽州，朝廷诏令茂勋致仕、可举领留后。",
+      "impact": "父亲此前经军变上任，这一次以申请退休的文书完成初步交接，五月另有正式授节。",
+      "people": [
+        "t_xizong",
+        "t_limaoxun"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_limaoxun": "请退并请求由子接办"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_titles"
+      ]
+    },
+    {
+      "id": "v302_envoy_liyao",
+      "kind": "历史事件",
+      "year": "乾符三年三月（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "南诏遣还李瑶，高骈转送京师",
+      "body": "编年记李瑶在此前交趾失守时被俘，南诏遣还她并送交文书，高骈将李瑶转送长安。",
+      "impact": "两国往来既有使节又有俘还人。可以证实她的行程与宗室身份，尚难查知日常生活及未来处遇。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "转送入京",
+        "t_shilong_nanzhao": "在位的南诏君主"
+      },
+      "sources": [
+        "v302_chron",
+        "v298_south"
+      ],
+      "objects": [
+        "v302_obj_crossing"
+      ]
+    },
+    {
+      "id": "v302_ships",
+      "kind": "历史事件",
+      "year": "乾符三年四月（876）",
+      "sortYear": 876,
+      "category": "经济",
+      "title": "汴泗上供钱米令五日一报平安",
+      "body": "编年记朝廷发给宣武、感化与泗州防御使密诏，令选兵护送纲船，五日一报上供钱米是否安全。",
+      "impact": "这是报告周期和运输防护要求，不能据五日通报推断每五日必有一批船抵京。",
+      "people": [
+        "t_xizong",
+        "t_wangying_zhexi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangying_zhexi": "同时期活动于江海的武装首领"
+      },
+      "sources": [
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_depots"
+      ]
+    },
+    {
+      "id": "v302_tax_two_zhe",
+      "kind": "历史事件",
+      "year": "乾符三年五月（876）",
+      "sortYear": 876,
+      "category": "经济",
+      "title": "新纪载免浙西、浙东一年税",
+      "body": "新纪在五月庚子记以旱理囚，并免浙东西一岁税。此前僖宗已批准关东缓征、开义仓的请求。",
+      "impact": "两浙一岁免税与关东缓催远非同地同月，命令涉及的人群和落实取决于当地税籍。",
+      "people": [
+        "t_xizong",
+        "t_luxie_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_luxie_tang": "此前奏请关东救荒"
+      },
+      "sources": [
+        "v302_new",
+        "v302_chron"
+      ],
+      "objects": [
+        "v302_obj_famine",
+        "v302_obj_depots"
+      ]
+    },
+    {
+      "id": "v302_sea_watch",
+      "kind": "历史事件",
+      "year": "乾符三年七月（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "朝廷命高杰为沿海水军都知兵马使",
+      "body": "编年列高杰由前岩州刺史受沿海水军差遣，以讨从江入海的王郢部。",
+      "impact": "沿海水军是在先遣讨捕之后再设的任务，沿江与海上交通皆可能因战事变化。",
+      "people": [
+        "t_xizong",
+        "t_wangying_zhexi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangying_zhexi": "被讨捕的浙西军将"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_runzhou"
+      ]
+    },
+    {
+      "id": "v302_false_victory",
+      "kind": "历史事件",
+      "year": "乾符三年七月（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "宋威奏沂州捷并报王仙芝已死",
+      "body": "编年记宋威在沂州城下击败王仙芝，后者逃去。宋威上报已死，将各道援军放还。三日后另有州县报其仍在。",
+      "impact": "胜负已经分出，主将死讯却有误。复征各镇士卒说明前一道遣军准备不足。",
+      "people": [
+        "t_xizong",
+        "t_songwei_tang",
+        "t_wangxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_songwei_tang": "奏捷并遣还援军",
+        "t_wangxianzhi": "败走后继续活动"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_wang_paper"
+      ],
+      "objects": [
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_defend_luoyang",
+      "kind": "历史事件",
+      "year": "乾符三年八月（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "曾元裕和诸道兵奉调保东都",
+      "body": "编年载王仙芝军夺阳翟、郏城，朝廷令忠武军出击，曹翔等警卫东都，曾元裕以招讨副使守洛阳。",
+      "impact": "朝廷在京师东方布置不止一路兵力，各道防汝、邓、陕州、潼关的任务有别。",
+      "people": [
+        "t_xizong",
+        "t_zengyuanyu",
+        "t_wangxianzhi",
+        "t_songwei_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zengyuanyu": "受命守东都",
+        "t_wangxianzhi": "在汝州周边继续进军",
+        "t_songwei_tang": "先前奏沂州捷的主将"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
+      ],
+      "objects": [
+        "v302_obj_yi"
+      ]
+    },
+    {
+      "id": "v302_wall_works",
+      "kind": "历史事件",
+      "year": "乾符三年八月至十一月（876）",
+      "sortYear": 876,
+      "category": "经济",
+      "title": "成都筑罗城并规定差役轮换",
+      "body": "编年把工程从八月起算、十一月完工，记景仙参与规度，州县调役，役者不逾十日轮换。",
+      "impact": "史书记工期、轮代与取土规定。考古出土的夯筑基础、包砖和散水用于核对营建方式。",
+      "people": [
+        "t_xizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "西川节度使，主持营建"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_wall",
+        "v302_garden"
+      ],
+      "objects": [
+        "v302_obj_luocheng"
+      ]
+    },
+    {
+      "id": "v302_ruzhou",
+      "kind": "历史事件",
+      "year": "乾符三年九月（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "汝州失守，刺史王镣被执",
+      "body": "新纪和编年九月记王仙芝攻陷汝州，刺史王镣被执；编年见东都居民携家避兵。",
+      "impact": "王镣后来代为联络裴渥，宰相王铎则在京参与议授官。两人同族、分任不同职官。",
+      "people": [
+        "t_xizong",
+        "t_wangliao_tang",
+        "t_wangxianzhi",
+        "t_zengyuanyu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangliao_tang": "被执的汝州刺史",
+        "t_wangxianzhi": "率军入汝州",
+        "t_zengyuanyu": "此前奉命防东都"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_wang_paper"
+      ],
+      "objects": [
+        "v302_obj_yi",
+        "v302_obj_qi"
+      ]
+    },
+    {
+      "id": "v302_amnesty",
+      "kind": "历史事件",
+      "year": "乾符三年九月（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "朝廷向王仙芝和尚君长提出赦罪与授官",
+      "body": "编年在汝州陷落之后载乙酉降敕，准赦王仙芝、尚君长之罪，拟除官招谕。",
+      "impact": "发布招抚报令不等于已经放下武装、受官并赴任。蕲州还有新的接触与争执。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi",
+        "t_shangjunzhang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "接触招抚的一方",
+        "t_shangjunzhang": "并列受招抚者"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_compare"
+      ],
+      "objects": [
+        "v302_obj_qi"
+      ]
+    },
+    {
+      "id": "v302_jingxian",
+      "kind": "历史事件",
+      "year": "乾符三年秋冬（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "筑城期间使景仙往南诏接洽",
+      "body": "编年载高骈在筑城期间奏遣僧景仙，与南诏围绕交聘礼节商议，还以婚议作谈判条件。",
+      "impact": "提出条件与落实政治婚姻分属两层证据。此时成都的徭役、边务传讯与礼节交涉同时发生。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "奏遣使者",
+        "t_shilong_nanzhao": "与使者接触的南诏君主"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_wall"
+      ],
+      "objects": [
+        "v302_obj_luocheng"
+      ]
+    },
+    {
+      "id": "v302_ying_prefecture",
+      "kind": "历史事件",
+      "year": "乾符三年十一月（新纪）（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "王仙芝进攻郢、复二州",
+      "body": "新纪在十一月列王仙芝陷郢、复，编年相近段落记其自河南南下至两州。",
+      "impact": "同一年秋天王仙芝先在汝州一线作战，后向江淮转移，区域扩张不是单次战斗的结果。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "领军从河南转南"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_yi",
+        "v302_obj_qi"
+      ]
+    },
+    {
+      "id": "v302_w_ying_offer",
+      "kind": "历史事件",
+      "year": "乾符三年年末（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "王郢经温州刺史鲁寔联络乞降",
+      "body": "编年记鲁寔代为上奏，朝廷命王郢赴阙。他请做望海镇使、拥兵迁延；朝廷另有授右率府率和令补军职的安排。",
+      "impact": "提出归顺和缴械、受官、赴阙不在同一时点，海上军务并没有因此立即结束。",
+      "people": [
+        "t_xizong",
+        "t_wangying_zhexi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangying_zhexi": "通过温州上奏乞降"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new"
+      ],
+      "objects": [
+        "v302_obj_runzhou"
+      ]
+    },
+    {
+      "id": "v302_xia_qi",
+      "kind": "历史事件",
+      "year": "乾符三年十二月段（编年）（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "汝州王镣联络裴渥，朝廷拟招抚王仙芝",
+      "body": "编年说王镣致书蕲州刺史裴渥，裴渥奏请给官。朝廷使人带来告身，拟授王仙芝左神策军押牙兼监察御史。",
+      "impact": "王铎在朝请准授官，王镣在地方辗转递信。赴城会谈不等于领受官命。",
+      "people": [
+        "t_xizong",
+        "t_wangliao_tang",
+        "t_wangxianzhi",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangliao_tang": "为两方传书",
+        "t_wangxianzhi": "拟授官者",
+        "t_huangchao": "到蕲州的同盟首领"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_wang_paper"
+      ],
+      "objects": [
+        "v302_obj_qi"
+      ]
+    },
+    {
+      "id": "v302_qi_split",
+      "kind": "历史事件",
+      "year": "乾符三年十二月段（编年）（876）",
+      "sortYear": 876,
+      "category": "军事",
+      "title": "蕲州议官未成，王仙芝与黄巢分道",
+      "body": "编年载黄巢反对王仙芝独受官；王仙芝未受命，两军后来劫城分兵，尚君长仍随王仙芝。",
+      "impact": "分兵人数在编年是一时队伍规模，不能拿来否定早期大批人口曾加入又散去。会谈细节另有学者考辨。",
+      "people": [
+        "t_xizong",
+        "t_wangxianzhi",
+        "t_huangchao",
+        "t_shangjunzhang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangxianzhi": "未受官的首领",
+        "t_huangchao": "另率一部离去",
+        "t_shangjunzhang": "仍随王仙芝"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_wang_paper"
+      ],
+      "objects": [
+        "v302_obj_qi",
+        "v302_obj_changyuan"
+      ]
+    },
+    {
+      "id": "v302_zheng_command",
+      "kind": "历史事件",
+      "year": "乾符三年十二月（876）",
+      "sortYear": 876,
+      "category": "政治",
+      "title": "郑畋请更置诸道招讨，新纪与考异所记不同",
+      "body": "郑畋不满宋威误奏死讯及诸军迟滞，请以崔安潜、张自勉等接办。新纪即列数项任命，《考异》据后来文书认为旧使、副仍在。",
+      "impact": "提出方案、诏命和谁真的接管军行要分别查证。不能只用一条新纪抹去次年仍见旧职的证据。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang",
+        "t_songwei_tang",
+        "t_zengyuanyu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengtian_tang": "奏议改派",
+        "t_songwei_tang": "被建议更换者",
+        "t_zengyuanyu": "当时招讨副使"
+      },
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare",
+        "v301_zheng"
+      ],
+      "objects": [
+        "v302_obj_yi",
+        "v302_obj_qi"
       ]
     }
   ],
@@ -196505,6 +198227,240 @@
         "v301_famen_tea",
         "v301_famen_inscription",
         "v60_famen"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_famine",
+      "title": "从蓬实和槐叶读关东灾荒",
+      "subtitle": "卢携奏疏、旧税催征与义仓救济",
+      "symbol": "book.closed",
+      "body": "灾民春天以前靠什么吃饭\n\n乾符元年正月，卢携说前一年关东大旱，麦与秋稼减收，冬菜稀少。奏疏写贫家磨蓬实充面、贮槐叶作菜，并盼春深后可以采木芽、桑椹。这是一个官员陈述的灾时食谱，不能据此推算全境每家的收成。\n\n为什么催征和粮食短缺会同时加重\n\n卢携称地方州县承受京师上供与三司财赋压力，仍向户内催征旧税，有些家庭为筹资拆屋。奏疏又把赋外的徭役划出来。欠税、州县承担的上供额度与家庭实际可交的钱不能彼此替换。\n\n义仓救济实际到户了吗\n\n他请暂缓旧欠，待蚕麦成熟，再开义仓赈济。编年明记朝廷允准，而有司不能执行。乾符三年另见浙东西免一年税，这是不同地域和时间的诏令，也不能反过来证明关东这一批粮食已发。",
+      "note": "",
+      "people": [
+        "t_luxie_tang",
+        "t_xizong"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_crossing",
+      "title": "从扼守大渡河到成都开门复业",
+      "subtitle": "渡河战事、围城风险和援兵支给",
+      "symbol": "book.closed",
+      "body": "此前成都城外怎样再告急\n\n874年南诏军数次渡大渡河，黄景复一度挫其攻势并修城栅；再遇对方援兵增至、西川援军未到后，守军溃退。其后黎州、邛峡关和雅州陆续告急，居民有的入成都，有的北走。\n\n高骈何时受命，何时命开城门\n\n旧纪乾符元年四月已列高骈兼成都尹和西川节度等职，冬季又记来自西川的罢援奏。编年先载年末令他往西川制置，翌年正月列节度使任命。到剑州后先遣使令成都开门，并把城内拥挤、天暖后可能发生疾疫列为缘由。\n\n哪些援卒真正免于出发\n\n高骈指出馆驿、军粮与远程运输耗费，请停发或勒回长武、鄜坊、河东援军。诏只明确停止河东兵。旧纪还记长武军到蜀后才返，说明奏请省费与军队实际转向须分别核实。",
+      "note": "",
+      "people": [
+        "t_gaopian",
+        "t_yangqingfu_tang",
+        "t_huangjingfu",
+        "t_shilong_nanzhao"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v301_chron"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_soldiers",
+      "title": "成都突将的职名和衣粮为何引发争执",
+      "subtitle": "咸通旧募、乾符停给、复职及后续株连",
+      "symbol": "book.closed",
+      "body": "这些士卒原来如何得到职名\n\n870年成都被围，杨庆复等以实职、粮赏募城军，号突将。乾符年间高骈入蜀，编年记他要求缴回职牒，并以蜀中未复业停其支给。职衔意味着在军府的身份，衣粮才会落实到日常生活。\n\n退回职牒之后发生了什么\n\n875年四月，突将进入西川府廷闹事，监军承诺恢复职名与衣粮才使局势暂止。编年把援军杀害城北役夫并冒报平乱列在此事中，居民服役与士卒争取待遇原是不同人群的遭遇。\n\n四月争执和六月捕杀怎样区分\n\n六月编年另记突将及亲属遭大规模捕杀，王殷劝止株连在外未归部众。记载可说明军府先抚后杀的次序与家庭受害范围；叙事中的临刑言语与人数均缺少同年名单逐项复核。",
+      "note": "",
+      "people": [
+        "t_gaopian",
+        "t_yangqingfu_tang",
+        "t_wuxinglu_tang",
+        "t_xizong"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v301_chron"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_changyuan",
+      "title": "王仙芝何时起于长垣，黄巢何时响应",
+      "subtitle": "874与875异记、曹濮失守和聚众口径",
+      "symbol": "book.closed",
+      "body": "为何会看到两个起兵年份\n\n《资治通鉴》将长垣聚众列在乾符元年年末（874），《旧唐书》僖宗纪把长垣聚众并进陷濮州叙在乾符二年五月（875）。新纪二年六月记曹、濮两州陷落。聚集、正式进军和朝廷得报并不总在同月，各书的记录不能拼成一个精确日。\n\n曹濮和冤句的军队为什么分别写\n\n新纪以王仙芝、尚君长为陷曹、濮者。编年在875年六月战事下接记冤句人黄巢起众响应，胡注和《考异》有取舍说明。黄巢不是在长垣一开始便以同一部军长身份见于本纪。\n\n盐贩、灾民和被掳者不是一类人\n\n史书将私盐贸易列为两位领袖早期生业，并写官府重征、粮馑和部众扩充。旧纪说又俘丁壮，编年则有百姓主动加入。参与动机并不相同，起事初期的数千、扩大后的数万及随队人口也不属同一统计。",
+      "note": "",
+      "people": [
+        "t_wangxianzhi",
+        "t_shangjunzhang",
+        "t_huangchao",
+        "t_luxie_tang"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_huang_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_depots",
+      "title": "从两市商货到漕船报平安",
+      "subtitle": "内库、上供和军府的水上输送",
+      "symbol": "book.closed",
+      "body": "两市商货为什么出现在内库记载\n\n旧书列田令孜由知内枢密任右军中尉；编年又记他建议取长安两市商旅货物纳内库。商货和内库支用属于京师财政一侧，不能将这一记录直接算为各道租税或盐铁收入。\n\n地方为何要报告船队\n\n876年四月编年记宣武、感化军及泗州官长奉密诏派兵巡视运输，五日一报上供钱米平安。京师所要钱粮能否入库，取决于外地的装船、沿途防护和报告。各地战争未必都在同一运线上。\n\n镇将给了职名，军士为何仍请给粮\n\n浙西的王郢等按编年先有战功，拿到职名却没得到衣粮，论诉不成后反。从军府发名号到出粮财是一段容易失约的行政流程。此例与成都突将的争执相似，王郢后来的行动却转为沿江入海。",
+      "note": "",
+      "people": [
+        "t_tianlingzi",
+        "t_xizong",
+        "t_wangying_zhexi"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_tian_old",
+        "v302_tian_new"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_runzhou",
+      "title": "王郢如何从狼山兵变走向江海",
+      "subtitle": "军中赏给、苏常攻剽和温州停战交涉",
+      "symbol": "book.closed",
+      "body": "狼山镇出现了什么争议\n\n编年称镇遏使王郢等六十九人获军职却无相应衣粮，向赵隐申诉未果，劫兵库起事。旧、新纪都在875年四月见王郢事。胡注引实录在876年二月作浙西奏劫库兵，奏报所记时点与起兵记录可能错开。\n\n何以能从苏常行到福建\n\n编年记苏、常一带受攻，王郢军乘船泛江入海，攻掠两浙并及福建。唐廷起用讨捕诸军，后来又设沿海水军的差遣。从镇海军内部争执转为水上问题后，战事波及沿海州县与航路，不限于一镇的军营。\n\n乞降和正式赴阙是一回事吗\n\n876年编年载温州刺史鲁寔代陈乞降。朝廷令赴阙，王郢拥兵迁延，并请求望海镇使；拟给予的则是其他职衔和军中差遣。官书出现招降和取得身份的条件，还不表示已经解兵交船或赴长安。",
+      "note": "",
+      "people": [
+        "t_wangying_zhexi",
+        "t_xizong"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_hu_notes"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_yi",
+      "title": "沂州奏捷为何导致二次征兵",
+      "subtitle": "宋威奏报、军队遣返与汝州失守",
+      "symbol": "book.closed",
+      "body": "任招讨和在沂州打仗分别在哪年\n\n编年乾符二年末列平卢宋威受诸道招讨，新纪三年三月又列宋威和副使曾元裕。战胜王仙芝的军中消息，《考异》说实录连在上年末任命后，编年则放在乾符三年七月。职位与战事可分别有多条史料。\n\n奏捷和实际战果为什么对不上\n\n沂州城下王仙芝败走，宋威报其已死，并遣散各道援军。数日后州县报王仙芝尚在继续攻剽，朝廷只得再征。编年记军人对刚获休息又转而出征多有怨言。此事亦反映获捷、确认死讯与停止调兵并非同一步。\n\n汝州失守让东都怎样应对\n\n876年九月，王仙芝破汝州并执刺史王镣，编年记洛阳居民挈家出走。朝廷此前已调曾元裕及诸镇兵分守东都和关隘。王镣随后从被俘者转为蕲州交涉中的联络者，不能和在长安参与决策的王铎混认。",
+      "note": "",
+      "people": [
+        "t_songwei_tang",
+        "t_wangxianzhi",
+        "t_zengyuanyu",
+        "t_wangliao_tang"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_qi",
+      "title": "蕲州议授官后，两军为何分道",
+      "subtitle": "王镣、裴渥的联络和未接受的官命",
+      "symbol": "book.closed",
+      "body": "是谁递送了书信\n\n编年在876年末载王仙芝向蕲州推进，所执王镣联络刺史裴渥。裴渥请朝廷给官，获准后一度在城中招待来者。王镣是汝州失守后被俘的官员，王铎则在朝参加议论，二人有亲缘而不在同一地点。\n\n朝廷提出什么条件\n\n按编年，朝廷派中使送告身，拟授王仙芝左神策军押牙兼监察御史。先有求官和发给告身，随后仍要本人受命。黄巢未获同样授官，对离众入军提出异议，记载所传双方言语可作一方叙述来读。\n\n拟议招抚后来是否落实\n\n编年明确写王仙芝当时未受命，城中遭劫，两军分道，尚君长仍随仙芝。黄清连对不同史料、攻州时间和招降过程另作考辨，不宜把后世重构写成精确的逐日会谈记录。",
+      "note": "",
+      "people": [
+        "t_wangxianzhi",
+        "t_huangchao",
+        "t_shangjunzhang",
+        "t_wangliao_tang",
+        "t_xizong"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_wang_paper",
+        "v302_huang_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_luocheng",
+      "title": "成都罗城城垣遗址",
+      "subtitle": "乾符三年筑城与夯土、包砖的考古证据",
+      "symbol": "building.columns",
+      "body": "史书如何记工期与差役\n\n《资治通鉴》记乾符三年从八月至十一月筑罗城，并称周二十五里，由僧景仙参与规度。州县征役，编年称役者十日以内轮换，又写取土后整平土地。周长是史书所载唐里，不能由一处残墙测出全城长度。\n\n挖到的墙体为何能说明工艺\n\n国家博物馆刊载的考古研究对照多处墙垣资料，可见夯土与卵石构成基础，墙体内外包砖，并有砖石散水。建筑组成能核查城垣怎样筑起，砖料的具体来源与各段完工时点仍须比较发掘和文献。\n\n附郭寺院还提供什么线索\n\n成都文物考古研究院公布通锦路唐净众寺园林遗址，位于后来罗城西北城墙外。寺院园林和城墙属于不同发掘地点，联读可见罗城以前和以后，城外水系、寺院及居民空间并非随着一道筑城诏令同时从无到有。",
+      "note": "",
+      "people": [
+        "t_gaopian",
+        "t_yangqingfu_tang",
+        "t_xizong"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_wall",
+        "v302_garden",
+        "v301_chron"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v302_obj_titles",
+      "title": "改元、追谥和地方继任怎样对读",
+      "subtitle": "乾符元年十一月、魏博与卢龙交接",
+      "symbol": "book.closed",
+      "body": "为什么正月史事也列作乾符元年\n\n新纪在874年十一月载改元乾符。后来的编年把当年正月以来一并列在乾符元年；这是一种回编纪年的方式，不能误作正月已经实际颁行乾符年号。\n\n魏博失去长官后是谁接手\n\n韩允中原名韩君雄，874年去世，其子韩简接领魏博。新纪作十一月自称留后，编年在岁末记朝廷任其留后，军中自主推领和朝廷确认可以相接。\n\n卢龙接替是否总能沿亲属进行\n\n875年张公素被李茂勋取代，后者先留后、八月正式领镇。次年李茂勋以病请退，并请由儿子李可举接续。两次交替的做法不同，应查军中变动、家属关系与朝廷的授命。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_hanyunzhong_weibo",
+        "t_limaoxun"
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v301_chron"
       ],
       "dynasties": [
         "tang"
@@ -226773,7 +228729,15 @@
         "v301_child",
         "v301_prince_edict",
         "v301_queen",
-        "v301_famen_inscription"
+        "v301_famen_inscription",
+        "v302_chron",
+        "v302_new",
+        "v302_lu_bio",
+        "v302_old",
+        "v302_tian_old",
+        "v302_tian_new",
+        "v302_compare",
+        "v302_wang_paper"
       ],
       "sections": [
         {
@@ -226937,6 +228901,71 @@
             "v43t_huangchao_end"
           ],
           "people": [
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_xizong_v302_grain_grievance",
+          "title": "灾后停征获准，义仓救济为何未能施行",
+          "text": "卢携在乾符元年正月以关东前一年旱为由，请停催旧欠并开义仓。奏疏提到家庭磨蓬实、储槐叶，也说明上供和三司债赋仍推动催征。编年明确区分获准与有司未能执行。这条材料可与乾符三年两浙另免一年税对照，分别查其人群和地域。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_grain_grievance",
+            "v302_granary_order",
+            "v302_tax_two_zhe"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_lu_bio"
+          ],
+          "people": [
+            "t_luxie_tang",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_xizong_v302_tian_right",
+          "title": "普王旧侍如何掌兵，内库如何取货",
+          "text": "田令孜在普王时期已接近李儇，即位后先以知内枢密参与传奏，乾符二年正月任右军中尉。编年将两市商货与内库相联系，另有沿汴泗上供钱米五日报平安的命令。前者是宫廷取用，后者是地方输送，须分清经办与受益者。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_tian_right",
+            "v302_market_levy",
+            "v302_ships"
+          ],
+          "sources": [
+            "v302_old",
+            "v302_chron",
+            "v302_tian_old",
+            "v302_tian_new"
+          ],
+          "people": [
+            "t_tianlingzi",
+            "t_luxie_tang"
+          ]
+        },
+        {
+          "id": "t_xizong_v302_false_victory",
+          "title": "王仙芝何以逃过一次已经上报的战果",
+          "text": "沂州城下宋威击败王仙芝，却误报其死，朝廷接受奏捷并让各道兵休息。州县新报抵京后，重发诸军，地方守备和供粮都被重新动员。王仙芝随后到汝州、再进至江淮，蕲州拟授官也未履行。胜报、换帅和招抚各有文书，不能串成顺利执行的一条线。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_false_victory",
+            "v302_defend_luoyang",
+            "v302_xia_qi",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_songwei_tang",
+            "t_wangxianzhi",
+            "t_wangliao_tang",
             "t_huangchao"
           ]
         }
@@ -229114,11 +231143,54 @@
           "events": [
             "v43t_xizong_flight"
           ]
+        },
+        {
+          "id": "t_tianlingzi_v302_tian_right",
+          "title": "从知内枢密到右军中尉",
+          "text": "田令孜在李儇为普王时已在王邸侍奉。编年记即位后使知枢密，旧纪乾符二年正月载田令孜任右军中尉，前任韩文约早已请退。枢密传奏与主持神策军分属不同职责，传记里的亲昵称谓是与皇帝关系的一种写法，不能列为任命。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_tian_right",
+            "v301_heir"
+          ],
+          "sources": [
+            "v302_old",
+            "v302_chron",
+            "v302_tian_old",
+            "v302_tian_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_luxie_tang"
+          ]
+        },
+        {
+          "id": "t_tianlingzi_v302_market_levy",
+          "title": "两市商旅货物与内库支出",
+          "text": "编年在右军中尉任内叙田令孜请把两市商旅珍货输内库，并写有人陈诉可能被京兆治罪。史书未提供完整扣取清册，部分叙事也带道德评判。不过从记载可以观察宫内需求如何向市场延伸，又与外道水运上供形成两套不同安排。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_market_levy",
+            "v302_ships"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_tian_old",
+            "v302_tian_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_wangying_zhexi"
+          ]
         }
       ],
       "sources": [
         "v43t_jts184",
-        "v43t_xts208"
+        "v43t_xts208",
+        "v302_old",
+        "v302_chron",
+        "v302_tian_old",
+        "v302_tian_new"
       ]
     },
     {
@@ -229728,10 +231800,58 @@
           "events": [
             "v43t_huangchao_end"
           ]
+        },
+        {
+          "id": "t_huangchao_v302_changyuan_first",
+          "title": "冤句响应在何时，起事是否同日",
+          "text": "编年在乾符二年曹濮战事中接记冤句人黄巢聚众响应，《考异》取实录说。王仙芝在长垣另有874与875的史书记法。早期的联系可见于共同作战与转进，不能把黄巢后来任事提前写进一开始的长垣聚集。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_changyuan_first",
+            "v302_cao_pu",
+            "v302_huang_answers"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_compare",
+            "v302_huang_old"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_shangjunzhang",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_huangchao_v302_xia_qi",
+          "title": "蕲州的授官条件为何使两军分开",
+          "text": "编年写蕲州地方官接洽后，朝廷拟给王仙芝神策军押牙等职。黄巢不满自己和部众没被计入，公开反对；王仙芝没有受命，双方最后各分一路。传中所记人数和谈判言语可与考异及现代研究比照，不能把一次分兵解释为从此始终敌对。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_xia_qi",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper",
+            "v302_huang_old"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_wangliao_tang",
+            "t_shangjunzhang"
+          ]
         }
       ],
       "sources": [
-        "v43t_jts200b"
+        "v43t_jts200b",
+        "v302_chron",
+        "v302_old",
+        "v302_compare",
+        "v302_huang_old",
+        "v302_wang_paper"
       ]
     },
     {
@@ -306475,7 +308595,12 @@
         "v300_old",
         "v300_early",
         "v300_stele",
-        "v300_hai"
+        "v300_hai",
+        "v302_chron",
+        "v302_old",
+        "v301_chron",
+        "v302_wall",
+        "v302_garden"
       ],
       "sections": [
         {
@@ -306668,6 +308793,66 @@
             "v300_early",
             "v300_stele",
             "v300_hai"
+          ]
+        },
+        {
+          "id": "t_gaopian_v302_city_fires",
+          "title": "开成都城门与请减援军分别解决何事",
+          "text": "编年写高骈从剑州先遣使令成都开城，理由是春暖后城内人群过多，容易发生疾疫。此前城外曾被焚，有人需重整居业。高骈又因远道援军的军粮和转输成本请求免发三路，诏只明免河东。城内居民如何复业和军队是否按原令抵达蜀中，是并行的两件事。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_city_fires",
+            "v302_chengdu_gate",
+            "v302_shorten_reinforcement"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_huangjingfu",
+            "t_yangqingfu_tang",
+            "t_shilong_nanzhao"
+          ]
+        },
+        {
+          "id": "t_gaopian_v302_guard_stipend",
+          "title": "从突将的欠给到六月捕杀",
+          "text": "杨庆复旧募守城军卒，高骈到任后收其职牒、停衣粮。四月突将进入军府争取复给，监军允诺；六月编年又记捕杀军士及家属。军中的承诺、此前的给付和之后的处分冲突，不能靠一个胜绩或对高骈的后世评价概括。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_guard_stipend",
+            "v302_guard_dispute",
+            "v302_guard_purge"
+          ],
+          "sources": [
+            "v302_chron",
+            "v301_chron"
+          ],
+          "people": [
+            "t_yangqingfu_tang",
+            "t_wuxinglu_tang",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_gaopian_v302_wall_works",
+          "title": "成都罗城怎样由官书与考古合读",
+          "text": "乾符三年高骈筑成都罗城。编年载八月至十一月、僧景仙参与规度、轮役以十日为限。考古研究公开土石夯筑、砖石散水、墙体包砖，尚不能据一段墙体独证所有材料和工期。通锦路净众寺发掘又让罗城外围的空间有了独立证据。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_wall_works",
+            "v302_jingxian"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_wall",
+            "v302_garden"
+          ],
+          "people": [
+            "t_yangqingfu_tang",
+            "t_shilong_nanzhao",
+            "t_xizong"
           ]
         }
       ]
@@ -405663,12 +407848,31 @@
             "t_ludan_tang",
             "t_yanqingfu_tang"
           ]
+        },
+        {
+          "id": "t_wuxinglu_tang_v302_wu_east",
+          "title": "任东川时已离开成都旧守备",
+          "text": "吴行鲁在咸通十一年先守成都，并先后获西川留后和节度使。乾符二年四月旧纪记其从东川点检兵马使转梓州刺史、东川节度使。两道治军地区与受任日期可以分别读，不能看到剑南二字就把梓州差遣写在成都。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_wu_east",
+            "v301_wu_confirmed"
+          ],
+          "sources": [
+            "v302_old",
+            "v301_chron"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_yangqingfu_tang"
+          ]
         }
       ],
       "sources": [
         "v301_chron",
         "v301_old",
-        "v300_chron"
+        "v300_chron",
+        "v302_old"
       ]
     },
     {
@@ -406041,6 +408245,26 @@
             "t_wenzhang_tang",
             "t_zhengtian_tang"
           ]
+        },
+        {
+          "id": "t_liuzhan_tang_v302_liu_returns",
+          "title": "召回、再相和病亡分别有记载",
+          "text": "乾符元年二月由虢州召为刑部尚书，五月裴坦去世后再次入相，八月卒。编年写他在盐铁院饮宴后得疾，并记当时对刘邺的怀疑；新纪只记卒日。史书能核对官员返朝和卒期，传说中的毒杀没有独立确证。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_liu_returns",
+            "v302_liu_second",
+            "v302_liu_death"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v301_liu"
+          ],
+          "people": [
+            "t_xizong",
+            "t_zhengtian_tang"
+          ]
         }
       ],
       "sources": [
@@ -406049,7 +408273,9 @@
         "v300_chron",
         "v301_old",
         "v301_zheng",
-        "v301_child"
+        "v301_child",
+        "v302_chron",
+        "v302_new"
       ]
     },
     {
@@ -406182,6 +408408,27 @@
             "t_xizong",
             "t_yizong"
           ]
+        },
+        {
+          "id": "t_zhengtian_tang_v302_false_victory",
+          "title": "沂州误报以后，他提出怎样更换将领",
+          "text": "乾符三年十二月，郑畋奏称宋威、曾元裕迟缓，拟由崔安潜等统领诸道。新纪列具体差遣，《考异》却指出后来仍见宋威和曾元裕为主副使。兼读奏议和行营所办事项，方可判断是议过统率变化还是已实际交权。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_false_victory",
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_compare",
+            "v301_zheng"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang",
+            "t_zengyuanyu"
+          ]
         }
       ],
       "sources": [
@@ -406189,7 +408436,10 @@
         "v301_chron",
         "v301_old",
         "v301_liu",
-        "v301_child"
+        "v301_child",
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
       ]
     },
     {
@@ -406442,6 +408692,25 @@
             "t_xizong",
             "t_wangjingchong_chengde"
           ]
+        },
+        {
+          "id": "t_hanyunzhong_weibo_v302_han_son",
+          "title": "魏博由韩简领事的先后",
+          "text": "韩允中自韩君雄获赐名后继续治魏博。新纪记乾符元年十一月卒、其子韩简自称留后，编年在年末列朝廷命韩简为留后。两条文字可见家族接续与朝廷任免两个时间点，并不等于魏博的军府长期只由这一家控制。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_han_son",
+            "v301_han_name"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v301_chron"
+          ],
+          "people": [
+            "t_xizong",
+            "t_limaoxun"
+          ]
         }
       ],
       "sources": [
@@ -406452,7 +408721,9 @@
         "v300_new",
         "v300_early",
         "v301_child",
-        "v299_he"
+        "v299_he",
+        "v302_chron",
+        "v302_new"
       ]
     },
     {
@@ -407147,6 +409418,1268 @@
         "v298_sons",
         "v300_new",
         "v301_queen"
+      ]
+    },
+    {
+      "person": "t_wangxianzhi",
+      "title": "王仙芝从长垣聚众到蕲州分兵",
+      "dek": "编年将长垣聚兵系于874年，旧纪在875年五月连叙聚众与陷濮。876年蕲州议纳官后，未受命而与黄巢分兵。",
+      "sections": [
+        {
+          "id": "t_wangxianzhi_v302_1",
+          "title": "长垣最初一段为何有两个年份",
+          "text": "编年在乾符元年年末载濮州人王仙芝起于长垣，旧纪在乾符二年五月将聚众与进陷濮州相接。两部官书以不同方式组织前线消息。可把874年与875年两处据载并列，再分别核查曹濮攻陷和黄巢响应，现有记录不足以确定同一个精确起兵日。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_changyuan_first",
+            "v302_puzhou_first",
+            "v302_cao_pu"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new"
+          ],
+          "people": [
+            "t_shangjunzhang",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangxianzhi_v302_2",
+          "title": "谁的生计被卷进最早的运动",
+          "text": "编年称王仙芝、黄巢早年贩私盐，同时将乾符年前后的旱涝、征输和地方无援写在聚众之前。旧纪还写长垣军掳走丁壮。加入者可能主动响应，也可能被裹挟。史书没有逐营名册，不能把他们都定为饥民、盐贩或同一州籍。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_grain_grievance",
+            "v302_changyuan_first"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_huang_old"
+          ],
+          "people": [
+            "t_luxie_tang",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangxianzhi_v302_3",
+          "title": "曹濮攻取与冤句聚兵",
+          "text": "新纪记王仙芝和尚君长进陷曹、濮，编年随后写黄巢由冤句聚众应之。《考异》明确取实录的乾符二年条。响应时已经有地方武装和官军交战，黄巢仍有自己的队伍。不能将后来称王的经历提前套给此时的联合队伍。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_cao_pu",
+            "v302_huang_answers"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_new"
+          ],
+          "people": [
+            "t_shangjunzhang",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangxianzhi_v302_4",
+          "title": "一场胜仗为何没有结束战事",
+          "text": "乾符三年七月宋威在沂州获捷，王仙芝败走而不死。宋威以为敌首已亡，遣各道部队归镇，州县新报抵朝使诏令又要求调兵。王仙芝继续进到阳翟、郏城和汝州，沂州战果和后来东都面对的实际压力可以同时成立。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_false_victory",
+            "v302_defend_luoyang",
+            "v302_ruzhou"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_songwei_tang",
+            "t_zengyuanyu",
+            "t_wangliao_tang"
+          ]
+        },
+        {
+          "id": "t_wangxianzhi_v302_5",
+          "title": "王镣如何转为书信的联络人",
+          "text": "汝州失守后刺史王镣被执。编年在蕲州叙王镣向裴渥送书，裴渥开城接洽并奏官。长安宰相王铎参与同意拟授条件，与在蕲州附近的王镣是两个人。招抚需要地方书信、中使告身和本人受命，此段史书可见几个环节并不都完成。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ruzhou",
+            "v302_xia_qi"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangliao_tang",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangxianzhi_v302_6",
+          "title": "蕲州没有受命后的队伍走向",
+          "text": "按编年，王仙芝曾得拟官告身，却在黄巢反对与众人压力下未接受。队伍掠城后分开走，尚君长仍同王仙芝一部。编年所列分队人数是该时点的状态，不会消除此前扩军所见的不同人数。是否有人曾想受官，也要和最终有没有进入神策军任职分别看。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_amnesty",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_shangjunzhang",
+            "t_huangchao"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_huang_old",
+        "v302_compare",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "person": "t_shangjunzhang",
+      "title": "尚君长在曹濮与蕲州的任事",
+      "dek": "乾符二年与王仙芝并见于两唐书和编年，次年蕲州议降后仍从王仙芝。尚让为其弟。",
+      "sections": [
+        {
+          "id": "t_shangjunzhang_v302_1",
+          "title": "最早在何处与王仙芝同见",
+          "text": "新唐书僖宗纪列乾符二年六月王仙芝、尚君长陷曹濮，《资治通鉴》在同年战事中也并称两人。先识读这段活动，再处理何时自长垣起兵的异记。尚君长并非后来的尚让，两兄弟所见地点和向官军接触的时点尤其需要分别核查。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_changyuan_first",
+            "v302_cao_pu"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_old",
+            "v302_compare"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_shangjunzhang_v302_2",
+          "title": "不同记载怎样描述队伍扩充",
+          "text": "旧纪在陷濮州时叙王仙芝所聚部众和所掳丁壮，编年又写原有几路军队扩为数万。尚君长在曹濮见于军报，不能用后来蕲州的分兵数字倒填早期出战人数。把总人数拆成首领、起事人、投奔者和被迫卷入的人，比较纪年更有凭据。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_puzhou_first",
+            "v302_cao_pu"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_shangjunzhang_v302_3",
+          "title": "赦免招谕为何先点其名",
+          "text": "乾符三年汝州告急以后，编年记朝廷下诏赦王仙芝与尚君长之罪，并提出除官招谕。两人同列在命令中，与稍后的蕲州告身只拟给王仙芝是两层安排。公文写拟置何官并不表示收信者已正式进入官军。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_amnesty",
+            "v302_xia_qi"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_wangliao_tang"
+          ]
+        },
+        {
+          "id": "t_shangjunzhang_v302_4",
+          "title": "与尚让是什么关系",
+          "text": "编年在这一年底另载杨复光奏尚让据查牙山，明记为尚君长弟。《考异》比较几部材料在尚让、黄巢何年同守山地的问题。兄弟关系可确定，不能因为两人名字同姓便把查牙山位置、蕲州谈判和后年的归降交涉都放到尚君长身上。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_amnesty",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_huang_old"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_shangjunzhang_v302_5",
+          "title": "蕲州分兵时仍从哪一军",
+          "text": "编年叙王仙芝不接受告身之后，双方劫城并分为两部，尚君长仍随王仙芝，黄巢率另一部。关于首领被授什么官、谁受命以及和谁同行，要追溯各自来源；分兵后两路活动也不会因这次会谈突然停止。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_xia_qi",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao",
+            "t_wangliao_tang"
+          ]
+        },
+        {
+          "id": "t_shangjunzhang_v302_6",
+          "title": "其后招降为何仍有反复",
+          "text": "新纪到乾符四年十一月才另载尚君长归降、宋威将其处死，《考异》也用这个年份来辨早先叙事。它和乾符三年朝廷对两位首领发招谕是不同的回合。军中交涉、纳降和处分未必由同一层级主持，不能把早先的赦敕理解成后来一定获得保全。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_amnesty",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_new",
+            "v302_compare",
+            "v302_chron"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_songwei_tang",
+            "t_xizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_old",
+        "v302_compare",
+        "v302_wang_paper",
+        "v302_huang_old"
+      ]
+    },
+    {
+      "person": "t_songwei_tang",
+      "title": "宋威从援蜀到沂州奏捷",
+      "dek": "曾参与援蜀，后统多道官军。沂州胜后误报王仙芝已死，官军一度遣散后重新征发。",
+      "sections": [
+        {
+          "id": "t_songwei_tang_v302_1",
+          "title": "援成都时是什么职任",
+          "text": "咸通十一年南诏军围成都，编年先记颜庆复奉命统援，宋威后来领忠武军到新都会师。前来接应的军队原分各道，远非全由一人调集。宋威后来有平卢节度和诸道招讨职，这与成都时的军职和所辖区域不能混同。",
+          "kind": "史实与解读",
+          "events": [
+            "v301_xindu_aid",
+            "v301_siege_over"
+          ],
+          "sources": [
+            "v301_chron",
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_songwei_tang_v302_2",
+          "title": "何时成为对王仙芝的诸道招讨",
+          "text": "编年在875年十二月载宋威请求以步骑及本道兵讨捕，朝廷使他统指行营。新纪876年三月才列宋威与曾元裕的一主一副。不同官书选择记录调军奏和任命的时点不同，任命所辖未必等于每一路已到战场。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_attack_commands",
+            "v302_zeng_deputy"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_compare"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_zengyuanyu"
+          ]
+        },
+        {
+          "id": "t_songwei_tang_v302_3",
+          "title": "沂州会战为何另系乾符三年七月",
+          "text": "《考异》引实录在前年十二月任使后接写击败，认为战事当在乾符三年七月。实际任命和出战间隔数月。官军击败王仙芝军后对主将行踪仍不清楚，从前方搜验到送捷报途中，误认和延迟都可能影响朝廷调度。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_attack_commands",
+            "v302_false_victory"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_zengyuanyu"
+          ]
+        },
+        {
+          "id": "t_songwei_tang_v302_4",
+          "title": "为什么一次遣返变成二次征调",
+          "text": "编年写宋威报王仙芝死，放各镇兵回去，州县数日后报敌尚在。朝廷再发兵时，各镇官兵才得到休息，有所怨怼。奏捷本可使州镇卸下并行作战压力，但若死讯有误，沿途运输、粮给以及休养都会重新承受要求。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_false_victory",
+            "v302_defend_luoyang"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_zengyuanyu",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_songwei_tang_v302_5",
+          "title": "东都由谁来守，汝州由谁来守",
+          "text": "曾元裕受命防东都，曹翔等军与义成兵也上阵警卫，汝州刺史是王镣。多道守军未必都承担追击，这与宋威身处平卢同时参与河南调兵的安排不同。汝州后来告失，王镣被执，说明收束外围州县仍费时。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_defend_luoyang",
+            "v302_ruzhou"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangliao_tang",
+            "t_zengyuanyu"
+          ]
+        },
+        {
+          "id": "t_songwei_tang_v302_6",
+          "title": "新纪究竟写他何时被代",
+          "text": "郑畋十二月奏改各路主将，列崔安潜、张自勉。新纪接列新差遣，《考异》却说次年仍见宋威与曾元裕继续为使、副。这一史料冲突关系主将是否立即换人，也关系后面诸道胜负该记给谁。应以同时段具体差遣和军报再查。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_defend_luoyang",
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_compare",
+            "v301_zheng"
+          ],
+          "people": [
+            "t_zhengtian_tang",
+            "t_zengyuanyu"
+          ]
+        }
+      ],
+      "sources": [
+        "v301_chron",
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper",
+        "v301_zheng"
+      ]
+    },
+    {
+      "person": "t_zengyuanyu",
+      "title": "曾元裕怎样从招讨副使接办东都防务",
+      "dek": "新纪乾符三年三月列为诸道招讨副使。编年八月又载其防守东都，后参与围剿王仙芝。",
+      "sections": [
+        {
+          "id": "t_zengyuanyu_v302_1",
+          "title": "曾元裕何时列为副使",
+          "text": "新纪乾符三年三月，曾元裕以检校左散骑常侍为宋威副使。编年先在上年末写宋威受招讨，而北方许多镇早有奉命出兵。从朝廷为一路设主副将、到各兵马进入行营，出发时间、编组和粮饷都可能不一致。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_attack_commands",
+            "v302_zeng_deputy"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_compare"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang"
+          ]
+        },
+        {
+          "id": "t_zengyuanyu_v302_2",
+          "title": "沂州误报怎样改变副使的任务",
+          "text": "宋威在沂州取胜却误以为已杀王仙芝，一度让诸军返回。新报扭转朝廷判断后，重新调军不等于以原样恢复全部队伍。曾元裕随后奉命保障东都一带，地点和任务与副使通常随行并不完全相同，需结合每道诏命判断。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_false_victory",
+            "v302_defend_luoyang"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare"
+          ],
+          "people": [
+            "t_songwei_tang",
+            "t_wangxianzhi"
+          ]
+        },
+        {
+          "id": "t_zengyuanyu_v302_3",
+          "title": "东都警戒为何派出各镇兵",
+          "text": "编年写王仙芝部陷阳翟、郏城后，忠武军出击，曹翔率昭义及义成兵卫东都，另调山南东道守汝邓要路。曾元裕以副使守东都。由此能看到同一阶段城内守备与外围路径拦截同时存在，不能将每一路归为同一个战队。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_defend_luoyang"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_songwei_tang",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_zengyuanyu_v302_4",
+          "title": "汝州失守以后居民的举动",
+          "text": "汝州刺史王镣被执，编年又记东都很多士民携家走避。调兵令说明朝廷有守城打算，居民的出走表现他们仍担心城池受攻。主将与副将分赴不同地点，既要防军事进攻，也必须面对交通与民众转移带来的拥挤影响。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_defend_luoyang",
+            "v302_ruzhou"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_wangliao_tang"
+          ]
+        },
+        {
+          "id": "t_zengyuanyu_v302_5",
+          "title": "郑畋准备怎样换掉现任副使",
+          "text": "郑畋不满意沂州报捷后的形势，认为宋威、曾元裕迟滞，提出由崔安潜等负责统军，并以张自勉接副使。两唐书和编年对任免有不同侧重。《考异》特别指出次年仍有旧将履职，这关系到如何看待这些建议是否当即实行。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_new",
+            "v301_zheng"
+          ],
+          "people": [
+            "t_songwei_tang",
+            "t_zhengtian_tang"
+          ]
+        },
+        {
+          "id": "t_zengyuanyu_v302_6",
+          "title": "真正领诸道招讨要到何时",
+          "text": "新纪乾符五年初列曾元裕在申州方向迎战并接招讨，宋威罢任。此人先副使、后守东都、又作主将的变化，说明唐末战局下军令常随地域转移与作战结果调整。新纪把他升为正使与张自勉任副列在一起，这与乾符三年已有的副使安排相隔两年。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_zeng_deputy",
+            "v302_defend_luoyang",
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_new",
+            "v302_chron",
+            "v302_compare"
+          ],
+          "people": [
+            "t_songwei_tang",
+            "t_wangxianzhi"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper",
+        "v301_zheng"
+      ]
+    },
+    {
+      "person": "t_wangying_zhexi",
+      "title": "王郢如何从狼山镇行至两浙与福建",
+      "dek": "乾符二年因赏职不继给衣粮而起事，乘船往返江海。乾符三年曾经温州刺史联络乞降。",
+      "sections": [
+        {
+          "id": "t_wangying_zhexi_v302_1",
+          "title": "狼山军将从何种赏给起争",
+          "text": "编年称王郢原在浙西狼山任镇遏使。包括他在内一批人有战功，赵隐给了职名而未落实衣粮，几次申诉未果。前线获得名号和实际俸粮不是同一件事。这种差别在成都突将一案也有相似记录，但两支队伍的来处、路线各不相同。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_wangying_start",
+            "v302_guard_stipend"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_wangying_zhexi_v302_2",
+          "title": "为什么有两部书把奏报放在不同年",
+          "text": "乾符二年四月旧纪、新纪都见王郢，编年详述劫库与苏常战事。胡注引实录在乾符三年二月才有浙西奏王郢等劫库兵。若从官书抽出年月，须问先有事发、后有奏报，还是同一作者重排；本地日记无存，不能只认其中一条。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_wangying_start"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new",
+            "v302_hu_notes"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang"
+          ]
+        },
+        {
+          "id": "t_wangying_zhexi_v302_3",
+          "title": "陆地上的军变怎样转到水上",
+          "text": "从苏州、常州一带，王郢军得以取船入江海，往返两浙并行及福建。官书用攻剽概括这段过程，记录很少能补到每户商人损失。但航程本身说明对付一个江岸镇将不能只把兵置在一城，朝廷因而先后给予不同招讨差遣。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_wangying_start",
+            "v302_song_hao_sea",
+            "v302_sea_watch"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang"
+          ]
+        },
+        {
+          "id": "t_wangying_zhexi_v302_4",
+          "title": "盐米上供和海船往来如何相互影响",
+          "text": "乾符三年发布保护纲船的军令，宣武与汴泗一线有各自防守责任。此时另有沿海水军追王郢，主官高杰。两条命令都与水道有关，保护京师上供和沿海封堵兵船仍是两项事务。各道商货是否因同一战事而停运，需要具体地点的资料。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ships",
+            "v302_sea_watch"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_wangying_zhexi_v302_5",
+          "title": "温州刺史为什么成为居间人",
+          "text": "编年写温州刺史鲁寔多次为王郢上奏，朝廷即下赴阙命令。王郢却要求望海镇使，率部拖延；朝廷另拟右率府率及神策军中的实职。是否到长安、以何名号行事和持有多少船只是不同问题。正因身份未落实，招抚之后仍有讨捕。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_w_ying_offer"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_wangying_zhexi_v302_6",
+          "title": "如何核对下一阶段的战事",
+          "text": "新纪乾符三年七月还载裴璩对王郢作战，编年较后又写温州接洽。两使间的胜负不是王郢此时已经完全退出沿海的证据。应核查他何时受官、船与人员如何安置、各州恢复港道怎样登记。现有编年所载出入有先后，而且记事受不同军府军报影响。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_sea_watch",
+            "v302_w_ying_offer"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_old",
+            "v302_hu_notes"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_hu_notes"
+      ]
+    },
+    {
+      "person": "t_luxie_tang",
+      "title": "卢携的关东赈荒奏怎样进入朝议",
+      "dek": "乾符元年查陈关东旱后民食与催征，奏请救荒。同年入相，后来又参与对黄巢用兵和南诏交涉的争论。",
+      "sections": [
+        {
+          "id": "t_luxie_tang_v302_1",
+          "title": "写奏疏时担任何职",
+          "text": "《资治通鉴》在乾符元年正月称卢携为翰林学士。《新唐书》传记列他从幕府、台省升至翰林，僖宗时再入中书。需要先记这一刻的身份，不能把他后来治理前线、议南诏来书的权力提前放进这一次救荒奏疏。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_grain_grievance",
+            "v302_lu_cabinet"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_lu_bio"
+          ],
+          "people": [
+            "t_xizong",
+            "t_zhengtian_tang"
+          ]
+        },
+        {
+          "id": "t_luxie_tang_v302_2",
+          "title": "为什么从麦子与秋稼说起",
+          "text": "他把歉收的春麦、秋季粮作和冬菜并列，接着说乡里家户只能从蓬实与槐叶求食。食物来源、耕作季节和邻州是否能投奔是具体的民生问题。奏疏的议论是要促成减征与救济，所列比率和例子仍应按陈情性质读取。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_grain_grievance"
+          ],
+          "sources": [
+            "v302_chron"
+          ],
+          "people": [
+            "t_xizong",
+            "t_wangxianzhi"
+          ]
+        },
+        {
+          "id": "t_luxie_tang_v302_3",
+          "title": "州县为什么在缺粮时仍催旧欠",
+          "text": "卢携指出旧欠催征与上供、三司钱相连，地方经办人奔走，家庭花出的财物未必真正送进库。除租税还可能承受杂徭。缓征是处理旧账，开义仓是先救手边缺粮，两件事并不需要等待下一季收获后才区分。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_grain_grievance",
+            "v302_granary_order"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_luxie_tang_v302_4",
+          "title": "等蚕麦究竟在等什么",
+          "text": "他提出暂缓旧欠到蚕麦成熟之前，并从地方义仓取存粮赶紧救济。这把一段春初的青黄不接看成有限时段，既不能以春桑将熟替代眼下的食物，也不能由皇帝允准判断仓里还有多少粮。编年直接记有司未能施行。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_granary_order"
+          ],
+          "sources": [
+            "v302_chron"
+          ],
+          "people": [
+            "t_xizong",
+            "t_zhengtian_tang"
+          ]
+        },
+        {
+          "id": "t_luxie_tang_v302_5",
+          "title": "为什么两浙免税另有一个日期",
+          "text": "乾符三年五月新纪载以旱理囚并免两浙一年税，这是不同地区、另一次财政命令。卢携最早请的是关东缓催旧欠与义仓出粮，不等于一年全免两税。比较两个措施能识别朝廷到底在处理哪些钱粮、哪些家的生计。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_granary_order",
+            "v302_tax_two_zhe"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_wangying_zhexi"
+          ]
+        },
+        {
+          "id": "t_luxie_tang_v302_6",
+          "title": "从赈济奏疏到中书议兵",
+          "text": "同年十月，纪传列卢携从翰林进入中枢；后来与郑畋对如何利用高骈等兵力有不同意见。处理赈荒、内外财政和调军都是朝廷需要决断的事。赈荒奏若已获准却没有施行，既能帮助理解百姓为何仍承受催征，也不能因此概括他此后每一项政策。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_lu_cabinet",
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_lu_bio",
+            "v302_new",
+            "v302_chron",
+            "v301_zheng"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_zhengtian_tang",
+            "t_xizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_lu_bio",
+        "v302_old",
+        "v301_zheng"
+      ]
+    },
+    {
+      "person": "t_yangqingfu_tang",
+      "title": "杨庆复在成都募突将与护城",
+      "dek": "咸通十一年与吴行鲁整顿成都防务，乾符初仍参与西川军务。与城外援军主将颜庆复是两人。",
+      "sections": [
+        {
+          "id": "t_yangqingfu_tang_v302_1",
+          "title": "如何在城里辨认两位庆复",
+          "text": "咸通十一年南诏兵抵成都，前泸州刺史杨庆复在城内配合卢耽与吴行鲁，颜庆复则领城外诸镇援兵。相同的名不代表是同一军将。两条线为成都百姓在子城避战、城里守军和新都援军提供了三个不同位置。",
+          "kind": "史实与解读",
+          "events": [
+            "v301_city_recruit",
+            "v301_xindu_aid"
+          ],
+          "sources": [
+            "v301_chron",
+            "v302_chron"
+          ],
+          "people": [
+            "t_wuxinglu_tang",
+            "t_yanqingfu_tang"
+          ]
+        },
+        {
+          "id": "t_yangqingfu_tang_v302_2",
+          "title": "为何实职和衣粮一起给",
+          "text": "编年说原西川将士多虚衔，无稟给；成都需要急募壮勇时，杨庆复等给实职、粮赏，号突将。新兵的保障和军府的支出随围城持续发生。挑选、取得名位和落实可以养家的收入三项合在一起，才解释将领为何能够募人守城。",
+          "kind": "史实与解读",
+          "events": [
+            "v301_city_recruit",
+            "v302_guard_stipend"
+          ],
+          "sources": [
+            "v301_chron",
+            "v302_chron"
+          ],
+          "people": [
+            "t_wuxinglu_tang",
+            "t_gaopian"
+          ]
+        },
+        {
+          "id": "t_yangqingfu_tang_v302_3",
+          "title": "黎州告急时成都再遇什么问题",
+          "text": "乾符元年，黄景复在大渡河失利，成都再次有百姓入城避兵。牛丛畏敌至，先焚郊外住家。编年写南诏投书借道时，杨庆复明确反对。应把两次成都防守分开，同名地方和部分同一官员并不表示城内外态势完全相同。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard",
+            "v302_city_fires"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v301_chron"
+          ],
+          "people": [
+            "t_huangjingfu",
+            "t_shilong_nanzhao"
+          ]
+        },
+        {
+          "id": "t_yangqingfu_tang_v302_4",
+          "title": "高骈入蜀后如何处置旧募兵",
+          "text": "编年载高骈以当地还没充分恢复生业为由，让突将缴职牒、停稟给。被招募时的承诺与数年后军府的新决定能互相对照。高骈同时主张省下部分远程援军的转输，这又是另一份涉及待遇和军粮的安排。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_guard_stipend",
+            "v302_shorten_reinforcement"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_huangjingfu"
+          ]
+        },
+        {
+          "id": "t_yangqingfu_tang_v302_5",
+          "title": "原来的突将何以发动府廷争执",
+          "text": "乾符二年四月突将入府，监军说可以恢复职名和衣粮，队伍才退回。编年另记城北役夫遭杀，反被当作平乱结果上报。突将、军府调动的天平所部、城北服役人员是不同人群，应尽量分辨各自所承受的损失。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_guard_dispute"
+          ],
+          "sources": [
+            "v302_chron"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_wuxinglu_tang"
+          ]
+        },
+        {
+          "id": "t_yangqingfu_tang_v302_6",
+          "title": "记录中的六月又能补出什么",
+          "text": "突将一时得到复职和衣粮，却在六月遭到捕杀，亲属被波及。编年的哀诉不能据以逐字复原当事人口语，但说明处理对象从军人扩到家属。早年的募兵政策若仅以守城告捷概括，就看不见事后怎样改变这些人的俸给与生活。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_guard_dispute",
+            "v302_guard_purge"
+          ],
+          "sources": [
+            "v302_chron",
+            "v301_chron"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_xizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v301_chron",
+        "v302_chron",
+        "v302_old"
+      ]
+    },
+    {
+      "person": "t_huangjingfu",
+      "title": "黄景复怎样在大渡河反复守御",
+      "dek": "编年记其先拒南诏渡河，期间修补城栅，在对方增兵而西川援未至后溃退。",
+      "sections": [
+        {
+          "id": "t_huangjingfu_v302_1",
+          "title": "一位黎州刺史为何负责大渡河",
+          "text": "乾符元年编年称黄景复为黎州刺史、知防河兵马。大渡河是南诏军自南向成都推进的一段水障，沿线城栅和渡口各有守军。黄景复的差遣说明他负责河防，并不等同于坐镇成都的西川节度使，也不能以这个差遣推得他主持后来所有西南战事。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_shilong_nanzhao",
+            "t_gaopian"
+          ]
+        },
+        {
+          "id": "t_huangjingfu_v302_2",
+          "title": "第一次渡河为什么不是结局",
+          "text": "南诏初渡时黄景复带兵抵挡，对方一度退回。不同部分又在上下游推进，史书仍另有交战与毁坏城栅。叙事能确认战线多次变化，不能把某次守住河岸的效果推到整个冬季。应接读撤兵、修补工事与对方再聚的几段记录。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard",
+            "v302_city_fires"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new"
+          ],
+          "people": [
+            "t_shilong_nanzhao",
+            "t_yangqingfu_tang"
+          ]
+        },
+        {
+          "id": "t_huangjingfu_v302_3",
+          "title": "增援没有赶到时发生什么",
+          "text": "编年记南诏与新到部队会合，再到河边。西川援兵始终未至，黄景复部难以抵挡，后来的溃兵进邛州。先修城栅再失守并不矛盾，守军所面对的援卒与声势在几次交战间并不相同。官书详细描述部分行动，但没有各队伤亡全册。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard",
+            "v302_gaoping_mission"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_shilong_nanzhao",
+            "t_gaopian"
+          ]
+        },
+        {
+          "id": "t_huangjingfu_v302_4",
+          "title": "前线失守怎么影响成都的住户",
+          "text": "黎州、邛峡关和雅州相继告急，百姓有的入城避难，有的北走。牛丛又令焚城外民居，防守判断和居民财产的毁失同时发生。读黄景复的战事若只追踪渡河的成功与失败，就容易漏掉城外人家之后还要重新居住和复业的问题。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_city_fires",
+            "v302_chengdu_gate"
+          ],
+          "sources": [
+            "v302_chron",
+            "v301_chron"
+          ],
+          "people": [
+            "t_yangqingfu_tang",
+            "t_gaopian"
+          ]
+        },
+        {
+          "id": "t_huangjingfu_v302_5",
+          "title": "高骈接替后并未要求所有援军继续前进",
+          "text": "旧纪把高骈省援奏列于乾符元年冬，编年接到下一年开城之后。诏书只明确停止河东援兵，长武部到了再回。黄景复守河时遇援军不至，后来成都已经需要衡量其他地方的援军量，两条史事着眼的地点和时段不同。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard",
+            "v302_shorten_reinforcement"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_old"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_huangjingfu_v302_6",
+          "title": "为何不能把西南战争只讲成川城得失",
+          "text": "河岸作战、黎州防务、成都开门和边地再通文书各有后续。次年后南诏又遣还李瑶，表明军事对立之外还有俘者与使者往来。黄景复留在史书中的重点是河防，不应将官方所载礼节交涉或后来修筑罗城都算作他的任事。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_dadu_guard",
+            "v302_envoy_liyao",
+            "v302_wall_works"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_shilong_nanzhao",
+            "t_gaopian"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v301_chron"
+      ]
+    },
+    {
+      "person": "t_wangliao_tang",
+      "title": "王镣如何从汝州刺史成为蕲州联络人",
+      "dek": "先任汝州刺史，被王仙芝部所执，后联络蕲州刺史裴渥。与当时宰相王铎为同族亲属，二人所处位置不同。",
+      "sections": [
+        {
+          "id": "t_wangliao_tang_v302_1",
+          "title": "何时在本纪里见到这个名字",
+          "text": "旧纪乾符二年六月有王镣职名，到次年新纪写汝州失守，他已为刺史。编年又说明同在官书出现的宰相王铎是其族亲。二人任所在外与中枢，后来的奏请常见两名同时出现，分清手中的职务才能追查是谁起草、谁送信。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ruzhou"
+          ],
+          "sources": [
+            "v302_old",
+            "v302_new",
+            "v302_chron",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_xizong",
+            "t_songwei_tang"
+          ]
+        },
+        {
+          "id": "t_wangliao_tang_v302_2",
+          "title": "汝州陷落以后他尚能做什么",
+          "text": "王仙芝军进攻汝州，王镣被执而仍活着。后来编年把他放在王仙芝一侧活动，并提到他向蕲州刺史裴渥递信。官书称其被拘，说明他并非仍然自由运用原有州府权力。为何能传书与后来结局都要随具体叙事推求。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ruzhou",
+            "v302_xia_qi"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_zengyuanyu"
+          ]
+        },
+        {
+          "id": "t_wangliao_tang_v302_3",
+          "title": "要联络裴渥时官府有什么选择",
+          "text": "裴渥在蕲州接到信息，编年说曾承诺奏请授官，以争取不战。王镣接连劝说王仙芝，王铎又在长安力请。由被执刺史发信、蕲州长官具奏与中枢同意之间隔着许多环节，折冲与正式任命尤其不能混为一谈。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_amnesty",
+            "v302_xia_qi"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangliao_tang_v302_4",
+          "title": "拟授的官告对被俘者如何有用",
+          "text": "中使带来拟授王仙芝的告身，准以神策军押牙及监察御史任之。王镣希望其接受，朝廷此时未同时安置黄巢的人马。官书所谓会谈结局也体现集体如何处置剩余队伍，王仙芝个人能否获得官衔并不能解决所有部众去处。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_xia_qi",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangliao_tang_v302_5",
+          "title": "分道以后他的处境为何仍不明朗",
+          "text": "编年写蕲州遭劫，敕使、刺史逃离，王镣仍被拘。后世研究对蕲州战事的日期和黄巢有无亲到也互校。即使确认被俘与居间传书，仍无法据官书为王镣写下一套自由参与的个人动机。他的命运与汝州军情、京师朝议及两个首领的决断都有关。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ruzhou",
+            "v302_qi_split"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_compare",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_wangliao_tang_v302_6",
+          "title": "为何不能把斡旋结果改记为王铎战功",
+          "text": "黄清连从王铎入手对读王镣在各州的遭遇以及朝廷多次招抚，注明史书叙事的先后差异。王铎后来又出任诸道行营差遣，那是另一时段。对同姓近亲分别核对官职和位置，才能避免将宰相亲自带兵或被俘斡旋的故事写在同一人身上。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_ruzhou",
+            "v302_xia_qi",
+            "v302_zheng_command"
+          ],
+          "sources": [
+            "v302_wang_paper",
+            "v302_chron",
+            "v302_compare"
+          ],
+          "people": [
+            "t_wangxianzhi",
+            "t_xizong",
+            "t_zhengtian_tang"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_old",
+        "v302_new",
+        "v302_chron",
+        "v302_wang_paper",
+        "v302_compare"
+      ]
+    },
+    {
+      "person": "t_limaoxun",
+      "title": "李茂勋两年内如何两次交接卢龙",
+      "dek": "编年载其原系回鹘降人，积边功获赐名姓。逐帅后先留后、继为节度，次年请求由子李可举接班。",
+      "sections": [
+        {
+          "id": "t_limaoxun_v302_1",
+          "title": "编年怎样记其早年军职来源",
+          "text": "《资治通鉴》记李茂勋本属回鹘阿布思一族，战中降于张仲武，被令戍边，又因积功获赐名姓。被招置于边军与日后掌卢龙并非同一个任命。与沙陀军部分人物同姓李也不能视为同族，须逐人核对出身与军籍。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_lulong_change"
+          ],
+          "sources": [
+            "v302_chron",
+            "v300_li_family"
+          ],
+          "people": [
+            "t_xizong",
+            "t_liguochang"
+          ]
+        },
+        {
+          "id": "t_limaoxun_v302_2",
+          "title": "这次军变前由谁掌卢龙",
+          "text": "乾符二年前卢龙节度使张公素，咸通末在张允伸去世后领镇。编年称军士后来对他的统军不满，李茂勋与幽州旧部军将争夺指挥。接任经过有军报和地方叙事，史家描述军将性格并非详实审理材料。",
+          "kind": "史实与解读",
+          "events": [
+            "v301_lulong",
+            "v302_lulong_change"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v301_chron"
+          ],
+          "people": [
+            "t_xizong",
+            "t_hanyunzhong_weibo"
+          ]
+        },
+        {
+          "id": "t_limaoxun_v302_3",
+          "title": "军中被推主持后为何尚是留后",
+          "text": "六月李茂勋入幽州，原任节帅离去，朝廷因军中推举命其为留后。八月编年才另有正式节度使任命。留后与节度使在此是同一人先后获得的两个名号，允许区分他接手当地事务和使符正式下达的时间。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_lulong_change",
+            "v302_lulong_post"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_hanyunzhong_weibo"
+          ]
+        },
+        {
+          "id": "t_limaoxun_v302_4",
+          "title": "次年如何提出儿子接任",
+          "text": "乾符三年三月李茂勋请求退休，举本府左司马李可举接掌，诏准其致仕并给可举留后。父子关系明确见诸编年，此时儿子已经在军府有实际差遣，不宜理解为刚到任即获父爵或幽州军职一律世袭。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_lulong_son"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_hanyunzhong_weibo"
+          ]
+        },
+        {
+          "id": "t_limaoxun_v302_5",
+          "title": "三月请退和五月授节有什么区别",
+          "text": "可举三月受留后，五月编年为其正式授节。对照李茂勋上年六月、八月可以看到，地方发生过逐帅与请退两种交接，但朝廷同样可能先给临时职、再落实节度。比较同一镇两年任免，比据单条褒贬推断军士态度可靠。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_lulong_change",
+            "v302_lulong_post",
+            "v302_lulong_son"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new"
+          ],
+          "people": [
+            "t_xizong",
+            "t_hanyunzhong_weibo"
+          ]
+        },
+        {
+          "id": "t_limaoxun_v302_6",
+          "title": "卢龙与同期魏博传给子弟的不同处",
+          "text": "魏博韩允中去世后由韩简留后，新纪记自称，编年又载诏命形式。卢龙则由在世的节度使主动请退，请儿子代领。两镇都可核亲子关系与留后，但继任由推立、请求还是敕任形成，必须看当时军府和朝廷分别做了什么。父子相续只涉及这一回交接，不能取代对卢龙此前多次军变的具体叙述。",
+          "kind": "史实与解读",
+          "events": [
+            "v302_han_son",
+            "v302_lulong_son"
+          ],
+          "sources": [
+            "v302_chron",
+            "v302_new",
+            "v301_chron"
+          ],
+          "people": [
+            "t_hanyunzhong_weibo",
+            "t_xizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v302_chron",
+        "v300_li_family",
+        "v302_new",
+        "v301_chron"
       ]
     }
   ],
@@ -447011,6 +450544,196 @@
         "v301_huai_text",
         "v300_dunhuang_zhang"
       ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_wangxianzhi",
+      "role": "由长垣聚众并进军汝州、蕲州的王仙芝",
+      "inverse": "先征讨、又拟授官招抚的皇帝",
+      "note": "拟官没有落实为王仙芝赴任。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_shangjunzhang",
+      "role": "与王仙芝共同起兵的尚君长",
+      "inverse": "颁令招谕尚氏的僖宗",
+      "note": "与其弟尚让是两人。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_songwei_tang",
+      "role": "领诸道招讨、误报沂州死讯的宋威",
+      "inverse": "以宋威领行营的僖宗",
+      "note": "沂州胜负与死讯须分开。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_zengyuanyu",
+      "role": "招讨副使、后奉命守东都的曾元裕",
+      "inverse": "调曾元裕守东都的皇帝",
+      "note": "后期另为诸道招讨。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_wangying_zhexi",
+      "role": "从狼山镇起兵、曾经温州乞降的王郢",
+      "inverse": "征调沿海水军并准接洽的皇帝",
+      "note": "命赴阙与王郢到阙不同。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_old",
+        "v302_new"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_luxie_tang",
+      "role": "上疏关东救荒、后任相的卢携",
+      "inverse": "允准缓征与开义仓的皇帝",
+      "note": "编年记命令未能施行。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_lu_bio"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_yangqingfu_tang",
+      "role": "早先募集成都突将的军将",
+      "inverse": "在西川再告急时的皇帝",
+      "note": "勿混写为援蜀的颜庆复。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v301_chron"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_huangjingfu",
+      "role": "大渡河抗击南诏的黎州刺史",
+      "inverse": "西川调援时在位的皇帝",
+      "note": "守河、后退与成都告急分别有纪年。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_old"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_wangliao_tang",
+      "role": "汝州失守后参与蕲州斡旋的刺史",
+      "inverse": "同意拟授王仙芝官命的僖宗",
+      "note": "王镣与宰相王铎不可混同。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_limaoxun",
+      "role": "先逐张公素、后请由子接掌的卢龙节帅",
+      "inverse": "先授李茂勋、后允其请退的皇帝",
+      "note": "留后、授节和致仕各见相关条目。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new"
+      ]
+    },
+    {
+      "from": "t_wangxianzhi",
+      "to": "t_shangjunzhang",
+      "role": "同进曹濮、蕲州分兵后仍同行",
+      "inverse": "曹濮作战与蕲州分兵的领军者",
+      "note": "并见于纪传和编年。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_new",
+        "v302_compare"
+      ]
+    },
+    {
+      "from": "t_wangxianzhi",
+      "to": "t_huangchao",
+      "role": "由冤句响应、后在蕲州议官时分兵的黄巢",
+      "inverse": "先在长垣聚众、蕲州议授官的王仙芝",
+      "note": "响应与分兵有不同时间。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_compare",
+        "v302_huang_old"
+      ]
+    },
+    {
+      "from": "t_songwei_tang",
+      "to": "t_zengyuanyu",
+      "role": "指挥诸道期间的副使",
+      "inverse": "曾元裕在任副使时期的招讨主将",
+      "note": "郑畋一度请更换二人，落实有异记。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_new",
+        "v302_chron",
+        "v302_compare"
+      ]
+    },
+    {
+      "from": "t_wangliao_tang",
+      "to": "t_wangxianzhi",
+      "role": "在汝州失守后拘系王镣、又与其联络裴渥的首领",
+      "inverse": "战中被执，后参与传书的刺史",
+      "note": "蕲州招抚未完成。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "from": "t_gaopian",
+      "to": "t_yangqingfu_tang",
+      "role": "先募成都突将的杨庆复",
+      "inverse": "入蜀后改变突将衣粮办法的节帅",
+      "note": "两人参与的是先后两任军府。",
+      "period": "乾符元至三年",
+      "sources": [
+        "v302_chron",
+        "v301_chron"
+      ]
     }
   ],
   "dynasties": [
@@ -447979,6 +451702,28 @@
             "v301_obj_tea",
             "v301_obj_succession"
           ]
+        },
+        {
+          "id": "tang-qianfu-relief-and-mobilization",
+          "title": "关东赈济、成都罗城和长垣聚兵",
+          "text": "僖宗即位不久，卢携以关东歉收和催征为由，请暂缓旧欠、开义仓。编年记准许以后有司未能实行。同期南诏数次争渡大渡河，成都居民再次进城避战，高骈遣使开城，又请撤去远道援兵。开门后仍有原募突将争职名与粮赏的冲突，后来军府处置波及他们的家庭。\n\n长垣聚兵有874与875的异记。曹濮失守后，冤句人黄巢聚众响应。到876年宋威报沂州捷时，误报首领已经身亡又导致部众被遣返并重新征发；王仙芝继续进至汝州与蕲州。蕲州拟授官却未受命，几部史书的纪年、投奔和分兵人数应分别识读。\n\n这些年朝廷命人护送上供纲船，还须处理沿海王郢部的活动。成都罗城从八月至十一月修筑，史书写徭役和取土，考古则能看到夯土、散水和包砖。民众缴税、避兵与重新返回城郊的经历，可借奏疏、编年与出土材料合读。",
+          "sources": [
+            "v302_chron",
+            "v302_old",
+            "v302_new",
+            "v302_compare",
+            "v302_wang_paper",
+            "v302_wall",
+            "v302_garden"
+          ],
+          "readings": [
+            "v302_obj_famine",
+            "v302_obj_crossing",
+            "v302_obj_luocheng",
+            "v302_obj_changyuan",
+            "v302_obj_yi",
+            "v302_obj_qi"
+          ]
         }
       ],
       "sources": [
@@ -448155,7 +451900,14 @@
         "v301_liu",
         "v301_famen_inscription",
         "v301_famen_tea",
-        "v60_famen"
+        "v60_famen",
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper",
+        "v302_wall",
+        "v302_garden"
       ]
     },
     {
@@ -457987,7 +461739,17 @@
         "t_gaopian",
         "t_wang_huian",
         "t_hanyunzhong_weibo",
-        "t_zhengtian_tang"
+        "t_zhengtian_tang",
+        "t_wangxianzhi",
+        "t_shangjunzhang",
+        "t_songwei_tang",
+        "t_zengyuanyu",
+        "t_wangying_zhexi",
+        "t_luxie_tang",
+        "t_yangqingfu_tang",
+        "t_huangjingfu",
+        "t_wangliao_tang",
+        "t_limaoxun"
       ],
       "events": [
         "v43t_huangchao_changan",
@@ -458005,7 +461767,59 @@
         "v301_han_name",
         "v301_wei_first_fall",
         "v301_wei_second_fall",
-        "v301_relic_return"
+        "v301_relic_return",
+        "v302_grain_grievance",
+        "v302_granary_order",
+        "v302_lu_yan_end",
+        "v302_famen_sealed",
+        "v302_jianling_burial",
+        "v302_liu_returns",
+        "v302_gao_west_old",
+        "v302_liu_second",
+        "v302_liu_death",
+        "v302_lu_cabinet",
+        "v302_dadu_guard",
+        "v302_rename_qianfu",
+        "v302_han_son",
+        "v302_city_fires",
+        "v302_changyuan_first",
+        "v302_gaoping_mission",
+        "v302_chengdu_gate",
+        "v302_shorten_reinforcement",
+        "v302_tian_right",
+        "v302_market_levy",
+        "v302_guard_stipend",
+        "v302_guard_dispute",
+        "v302_wangying_start",
+        "v302_wu_east",
+        "v302_song_hao_sea",
+        "v302_puzhou_first",
+        "v302_guard_purge",
+        "v302_cao_pu",
+        "v302_huang_answers",
+        "v302_lulong_change",
+        "v302_locust",
+        "v302_lulong_post",
+        "v302_attack_commands",
+        "v302_mobility",
+        "v302_village_watch",
+        "v302_zeng_deputy",
+        "v302_lulong_son",
+        "v302_envoy_liyao",
+        "v302_ships",
+        "v302_tax_two_zhe",
+        "v302_sea_watch",
+        "v302_false_victory",
+        "v302_defend_luoyang",
+        "v302_wall_works",
+        "v302_ruzhou",
+        "v302_amnesty",
+        "v302_jingxian",
+        "v302_ying_prefecture",
+        "v302_w_ying_offer",
+        "v302_xia_qi",
+        "v302_qi_split",
+        "v302_zheng_command"
       ],
       "sources": [
         "v43t_jts19b",
@@ -458020,7 +461834,13 @@
         "v301_old",
         "v301_child",
         "v301_queen",
-        "v301_famen_inscription"
+        "v301_famen_inscription",
+        "v302_chron",
+        "v302_old",
+        "v302_new",
+        "v302_compare",
+        "v302_wang_paper",
+        "v302_wall"
       ],
       "note": ""
     },
