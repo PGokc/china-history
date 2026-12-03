@@ -6607,6 +6607,73 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV284HeirCeremonyLinksToLiYongReading() {
+        let app = openSearchEvent("在宣政殿正式册命李永", id: "v284_heir_ceremony")
+        XCTAssertTrue(app.staticTexts["太和七年八月（833）"].exists)
+        shot("v284-heir-event", app)
+
+        let person = app.buttons["explore_t_liyong_wenzong"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李永")
+        shot("v284-heir-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["鲁王是怎样的身份"], in: app)
+        shot("v284-heir-reading", app)
+    }
+
+    @MainActor func testV284SchoolDecreeLeadsToStoneInscription() {
+        let app = openSearchEvent("诏设五经博士", id: "v284_school_decree")
+        let object = app.buttons["eventObject_v43t_kaicheng_object"]
+        reach(object, in: app)
+        object.tap()
+        XCTAssertTrue(app.staticTexts["开成石经"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "837年刻成")).firstMatch, in: app)
+        shot("v284-stone-reading", app)
+    }
+
+    @MainActor func testV284ExamChangeKeepsChronicleAndAnnalsEvidence() {
+        let app = openSearchEvent("进士试法变更", id: "v284_exam_change")
+        let reading = app.buttons["eventObject_v284_obj_school"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["册太子诏里的国学与进士试法"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "略问大义")).firstMatch, in: app)
+        shot("v284-school-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v284_stone"]
+        app.swipeUp()
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v284-school-sources", app)
+    }
+
+    @MainActor func testV284TianpingRemittanceSeparatesTwoRegions() {
+        let app = openSearchEvent("天平三州自太和七年起岁供", id: "v284_tianping_remit")
+        let reading = app.buttons["eventObject_v284_obj_tax"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["天平与平卢怎样重新向中央上供"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "粟五万石")).firstMatch, in: app)
+        shot("v284-tax-reading", app)
+    }
+
+    @MainActor func testV284SpringTeaLinksToRuralWorkReading() {
+        let app = openSearchEvent("吴蜀贡新茶改在立春后", id: "v284_tea_spring")
+        let reading = app.buttons["eventObject_v284_obj_farm_work"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["贡茶改期、停监牧与河阳渠堰"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "不宜扩展为禁止民间冬季生产")).firstMatch, in: app)
+        shot("v284-tea-reading", app)
+    }
+
     @MainActor func testV283SongCasePreservesReviewRequestAndDisposition() {
         let app = openSearchEvent("请交法司覆核宋申锡案", id: "v283_cui_review")
         XCTAssertTrue(app.staticTexts["太和五年二至三月（831）"].exists)

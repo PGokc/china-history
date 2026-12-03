@@ -6509,3 +6509,29 @@ if d['version'] >= 257:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V257 PASS: court procedure, Shu returnees, Xingyuan recruitment, relief categories and seven readings verified')
+
+if d['version'] >= 258:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wenzong')
+ additions = [row for row in records.values() if row['id'].startswith('v284_')]
+ assert len(additions) == 40 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v284_heir_decree']['year'] == '太和六年十月（832）'
+ assert records['v284_heir_ceremony']['year'] == '太和七年八月（833）'
+ assert '意见未定' in records['v284_princes_out']['body']
+ assert 'v43t_kaicheng_object' in records['v284_stone_start']['objects']
+ assert {'t_liyong_wenzong'} <= set(records['v283_lu_king']['people'])
+ assert any(row['from'] == 't_liyong_wenzong' and row['to'] == 't_wenzong' and row['kind'] == 'father' for row in d['familyLinks'])
+ assert all(fragment in items['v284_obj_tax']['body'] for fragment in ('平卢五州','天平三州','十五万贯','粟五万石'))
+ for pid in ('t_liyong_wenzong','t_lizongmin','t_zhengtan_tang','t_wangyanwei','t_peixiu_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v284_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('heir','school','relief','tax','farm_work','archives'):
+  item = items['v284_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V258 PASS: Li Yong succession stages, education, stone inscription, disaster relief and separate remittances verified')

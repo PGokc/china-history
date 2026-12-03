@@ -1,5 +1,5 @@
 {
-  "version": 257,
+  "version": 258,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -29853,7 +29853,8 @@
         "v279_chron",
         "v280_wen",
         "v281_tong",
-        "v282_chron"
+        "v282_chron",
+        "v283_wen"
       ]
     },
     {
@@ -30047,6 +30048,105 @@
       "sources": [
         "v283_ya",
         "v283_wen"
+      ]
+    },
+    {
+      "id": "t_liyong_wenzong",
+      "name": "李永",
+      "call": "文宗长子，先封鲁王，后立为太子",
+      "summary": "太和四年封鲁王，六年朝廷换王府师傅并下诏立储，七年在宣政殿行册礼。开成三年去世，谥庄恪。",
+      "note": "封王、立储诏、册礼和身后谥号各有记录。",
+      "parent": "t_wenzong",
+      "dynasty": "tang",
+      "era": "唐文宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v284_sons",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "id": "t_lizongmin",
+      "name": "李宗闵",
+      "call": "由进士及制科入仕，文宗朝入相，后出镇兴元",
+      "summary": "曾应制科，在淮西行营任事。文宗朝入相并推荐牛僧孺。太和七年李德裕入相数月后，李宗闵改领山南西道。",
+      "note": "朝中互相指为朋党是史料中的立场，官历可以逐次核实。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐文宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v284_zong",
+        "v283_wen",
+        "v282_chron",
+        "v281_fen",
+        "v284_tan"
+      ]
+    },
+    {
+      "id": "t_zhengtan_tang",
+      "name": "郑覃",
+      "call": "以经学侍讲，历任御史大夫，倡校经勒石",
+      "summary": "曾任京兆尹和侍讲，太和七年改任御史大夫。其本传记倡议校定儒经后刻石，开成石经后来立成。",
+      "note": "本传系任御史大夫于五月，本纪与编年记为六月。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐文宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v284_tan",
+        "v283_wen",
+        "v282_chron",
+        "v284_stone",
+        "v284_zong"
+      ]
+    },
+    {
+      "id": "t_wangyanwei",
+      "name": "王彦威",
+      "call": "礼官出身，曾任史馆修撰，后来进呈财计图",
+      "summary": "从太常搜集典章，编《元和新礼》。太和六年任史馆修撰，后来参与度支，以图文汇陈供军和国家经费。",
+      "note": "财计图数字按其覆盖的地区与年份使用。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐文宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v284_yan",
+        "v283_wen",
+        "v284_xiu",
+        "v281_yin"
+      ]
+    },
+    {
+      "id": "t_peixiu_tang",
+      "name": "裴休",
+      "call": "进士及制科出身，文宗朝任史官，后来典盐铁漕运",
+      "summary": "太和二年制科中第。参与请求覆核宋申锡案，太和六年与王彦威等同任史馆修撰，后来掌盐铁转运并议漕运。",
+      "note": "应举、修史和整顿漕运分属不同阶段。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "唐文宗时期",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v284_xiu",
+        "v283_wen",
+        "v282_chron",
+        "v283_song",
+        "v281_fen",
+        "v284_yan",
+        "v283_ya"
       ]
     }
   ],
@@ -43910,6 +44010,42 @@
       "title": "《旧唐书》卷一百七十四·李德裕传",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷174",
       "note": "载李德裕任西川及奏议，和编年及本人事状对勘。"
+    },
+    {
+      "id": "v284_sons",
+      "title": "《旧唐书》卷一百七十五·文宗二子",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷175#文宗子",
+      "note": "载鲁王永的家世、择傅、立储及庄恪谥号。"
+    },
+    {
+      "id": "v284_zong",
+      "title": "《旧唐书》卷一百七十六·李宗闵传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷176#李宗閔",
+      "note": "记其制科、朝中任用及出镇兴元。"
+    },
+    {
+      "id": "v284_tan",
+      "title": "《旧唐书》卷一百七十三·郑覃传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷173#鄭覃",
+      "note": "载郑覃侍讲、奏请校经及后来参与刻经。"
+    },
+    {
+      "id": "v284_yan",
+      "title": "《旧唐书》卷一百五十七·王彦威传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷157#王彥威",
+      "note": "载其《元和新礼》、历职及《度支占额图》和《供军图》。"
+    },
+    {
+      "id": "v284_xiu",
+      "title": "《旧唐书》卷一百七十七·裴休传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷177#裴休",
+      "note": "载裴休应举、任史官及后来典盐铁漕运。"
+    },
+    {
+      "id": "v284_stone",
+      "title": "西安碑林博物馆《开成石经》出版事项论证会资料",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=1868&c=View&m=home",
+      "note": "馆方注明始刻于太和七年，开成二年刻成。"
     }
   ],
   "relations": [
@@ -153807,7 +153943,8 @@
         "v280_wen"
       ],
       "objects": [
-        "v281_obj_exam"
+        "v281_obj_exam",
+        "v284_obj_school"
       ]
     },
     {
@@ -155120,16 +155257,21 @@
       "body": "文宗纪记封长男永为鲁王，另记其母王氏为昭仪。",
       "impact": "鲁王是此时封爵；李永立为太子另在太和六年。",
       "people": [
-        "t_wenzong"
+        "t_wenzong",
+        "t_liyong_wenzong"
       ],
       "peopleRoles": {
-        "t_wenzong": "在位时所记"
+        "t_wenzong": "在位时所记",
+        "t_liyong_wenzong": "获封鲁王"
       },
       "sources": [
         "v283_wen",
-        "v282_chron"
+        "v282_chron",
+        "v284_sons"
       ],
-      "objects": []
+      "objects": [
+        "v284_obj_heir"
+      ]
     },
     {
       "id": "v283_xing_release",
@@ -155863,7 +156005,9 @@
       "sources": [
         "v283_wen"
       ],
-      "objects": []
+      "objects": [
+        "v284_obj_archives"
+      ]
     },
     {
       "id": "v283_temple_repair",
@@ -156001,7 +156145,8 @@
         "v283_zao"
       ],
       "objects": [
-        "v281_obj_fields"
+        "v281_obj_fields",
+        "v284_obj_farm_work"
       ]
     },
     {
@@ -156103,7 +156248,976 @@
         "v283_wen"
       ],
       "objects": [
-        "v283_obj_granaries"
+        "v283_obj_granaries",
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_snow_relief",
+      "year": "太和六年正月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "久雪后诏以常平、义仓粮赈京畿",
+      "body": "大雪延续，文宗令京畿诸县用常平及义仓粮赈恤，京兆尹另核京城无资自活者。",
+      "impact": "县仓赈恤与城内分别核给在同诏中安排，具体到户数量未见于此条。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_prison_weather",
+      "year": "太和六年正月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "文宗因寒灾降部分系囚刑等",
+      "body": "本纪载因久雪降刑，官吏犯赃与故意杀人被列为例外。",
+      "impact": "赈粮与减刑虽同诏，适用对象、核定程序各别。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_yin_tianping",
+      "year": "太和六年二月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "殷侑由义昌改领天平军，辖郓曹濮",
+      "body": "文宗命殷侑由义昌节度转为天平节度及郓曹濮观察使，代令狐楚。",
+      "impact": "换防使履历从沧州复耕接到天平财赋，属于两次任职。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命改领天平",
+        "t_yinyou_tang": "从义昌移天平"
+      },
+      "sources": [
+        "v283_wen",
+        "v281_yin"
+      ],
+      "objects": [
+        "v284_obj_tax"
+      ]
+    },
+    {
+      "id": "v284_suhu_rice",
+      "year": "太和六年二月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "苏州、湖州水灾，发常平义仓米赈济",
+      "body": "本纪记苏、湖水灾，用本州常平、义仓赈米二十二万石。",
+      "impact": "合记数不能视为每州各发同样的量。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_tuntian",
+      "year": "太和六年二月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷准王起请于邠宁、灵武置营田务",
+      "body": "户部尚书、判度支王起奏请在邠宁、灵武设营田事务，文宗准奏。",
+      "impact": "有设置和举奏者的记录，实际开垦规模仍需另查。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_farm_work"
+      ]
+    },
+    {
+      "id": "v284_xuzhou_switch",
+      "year": "太和六年三月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王智兴改忠武，李听获武宁任命后未赴",
+      "body": "编年记王智兴改领忠武，李听获命后因武宁军中生变而辞，朝廷再选人。",
+      "impact": "任命不等于接任。名为武宁节度而未能入镇有另外的军情。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_qionglai",
+      "year": "太和六年五月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李德裕奏修邛崃关，并议徙巂州治所",
+      "body": "编年记李德裕为西川节度使时奏修邛崃关，将巂州治所迁台登城。",
+      "impact": "奏报关防和治所调整与上年维州接收、退还为不同政务。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时收到奏报",
+        "t_lideyu": "就西川关防及治所上奏"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v284_historians",
+      "year": "太和六年七月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "王彦威、裴休等四人同任史馆修撰",
+      "body": "文宗纪记王彦威、杨汉公、苏涤、裴休同时受任史馆修撰，旧例常为两三人，时有非议。",
+      "impact": "四人同任有记录，未见四人分别负责哪一卷。",
+      "people": [
+        "t_wenzong",
+        "t_wangyanwei",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命四人任史职",
+        "t_wangyanwei": "兼任史馆修撰",
+        "t_peixiu_tang": "由右补阙兼任修撰"
+      },
+      "sources": [
+        "v283_wen",
+        "v284_yan",
+        "v284_xiu"
+      ],
+      "objects": [
+        "v284_obj_archives"
+      ]
+    },
+    {
+      "id": "v284_pinglu_tax",
+      "year": "太和六年九月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "淄青五州初定两税额，开始上供",
+      "body": "文宗纪记淄青五州初定两税额约十九万四千贯，并记自此开始上供。",
+      "impact": "史书记的是定额与上供起点，定额、实际征收及运达额各有口径。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_tax"
+      ]
+    },
+    {
+      "id": "v284_yong_tutors",
+      "year": "太和六年年内（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "文宗更择鲁王傅及王府其他官属",
+      "body": "李永本传载文宗询问原王傅和元亮，后任庾敬休兼王傅，另置长史郑肃、司马李践方。",
+      "impact": "教师和官属属王府阶段。选傅、立储诏和正式册礼可顺次查。",
+      "people": [
+        "t_wenzong",
+        "t_liyong_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "命更择王傅",
+        "t_liyong_wenzong": "为鲁王时另得师傅和属官"
+      },
+      "sources": [
+        "v284_sons",
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_heir",
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_heir_decree",
+      "year": "太和六年十月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "文宗下诏，命册鲁王李永为皇太子",
+      "body": "文宗纪系立储诏于太和六年十月。李永此前已经封鲁王。",
+      "impact": "十月先决定人选。次年八月在宣政殿正式行册礼。",
+      "people": [
+        "t_wenzong",
+        "t_liyong_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下命册太子的诏",
+        "t_liyong_wenzong": "获立为储君"
+      },
+      "sources": [
+        "v283_wen",
+        "v284_sons",
+        "v282_chron"
+      ],
+      "objects": [
+        "v284_obj_heir"
+      ]
+    },
+    {
+      "id": "v284_niuwei",
+      "year": "太和六年十一至十二月（832—833）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "维州处置再入朝议，牛僧孺随后出镇淮南",
+      "body": "史书记监军王践言谈及交还降人之失，文宗对先前决定起疑。牛僧孺后来请罢，十二月出镇。",
+      "impact": "编年同时保存各方对僧孺的评价。任免时点与具体动机宜分别核。",
+      "people": [
+        "t_wenzong",
+        "t_niusengru"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "再次听取维州意见并调任宰相",
+        "t_niusengru": "由中枢出镇淮南"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_wen"
+      ],
+      "objects": [
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v284_dey_returns",
+      "year": "太和六年十二月（832—833）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "段文昌接西川后，李德裕归任兵部尚书",
+      "body": "朝廷十一月任段文昌为西川节度使，十二月命前西川节度李德裕为兵部尚书。",
+      "impact": "结束西川任职、归朝任兵部和后来入相三事各有日期。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "令李德裕归朝",
+        "t_lideyu": "从西川归任兵部"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_dey"
+      ],
+      "objects": [
+        "v283_obj_returnees"
+      ]
+    },
+    {
+      "id": "v284_du_dies",
+      "year": "太和六年十二月（832—833）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杜元颖卒于循州贬所，获赠湖州刺史",
+      "body": "本纪载杜元颖以循州司马身份卒，身后获赠湖州刺史。",
+      "impact": "去世距南诏入蜀、杜元颖被贬约三年，身后赠官与生前任事有别。",
+      "people": [
+        "t_wenzong",
+        "t_duyuanying"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时加身后赠官",
+        "t_duyuanying": "在贬所去世"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v282_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v284_tea_spring",
+      "year": "太和七年正月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "文宗诏吴蜀贡新茶改在立春后制作",
+      "body": "本纪记原先吴蜀冬中制新茶进贡，文宗令等到立春后再制作所供新茶。",
+      "impact": "诏文涉及进贡的茶及制茶时间，实际地方采茶日仍需别据。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_farm_work"
+      ]
+    },
+    {
+      "id": "v284_pasture_stop",
+      "year": "太和七年正月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "裴度奏请停临汉监牧，朝廷答允",
+      "body": "本纪说襄州裴度上奏停临汉监牧。文书提到此前所养马和所占百姓田地，朝廷准奏。",
+      "impact": "停监牧的决定可查，撤后具体退田安排不在本条。",
+      "people": [
+        "t_wenzong",
+        "t_peidu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "批准停监牧",
+        "t_peidu": "以占用民田等上请"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_farm_work"
+      ]
+    },
+    {
+      "id": "v284_dry_store",
+      "year": "太和七年正月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "关辅、河东前秋旱歉，朝廷分府州赈粟",
+      "body": "文宗纪列京兆、河南府、河中府、绛州及同、华等州的分别赈粟数，用常平义仓粮接济。",
+      "impact": "赈令按府州列数。各府州是否足额安排与最终到户，要查别处记录。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_tianping_remit",
+      "year": "太和七年年内（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "殷侑请天平三州自太和七年起岁供钱粟",
+      "body": "殷侑传记他上请郓、曹、濮岁供两税、榷酒等钱及粟，朝廷嘉其奏。",
+      "impact": "出自天平节镇的上供方案，须与太和六年淄青五州定额分读。",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "朝廷接受天平上供奏报",
+        "t_yinyou_tang": "请自本年起岁供钱、粟"
+      },
+      "sources": [
+        "v281_yin",
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_tax"
+      ]
+    },
+    {
+      "id": "v284_dey_in",
+      "year": "太和七年二月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "文宗以李德裕为同平章事",
+      "body": "李德裕自西川归朝任兵部尚书后，二月获授同平章事。",
+      "impact": "入相之后有与李宗闵的朝议，也有新一轮任免。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "任命李德裕入相",
+        "t_lideyu": "由兵部尚书入相"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_dey"
+      ],
+      "objects": [
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_yang_appointment",
+      "year": "太和七年二月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杨志诚由检校工部尚书改检校吏部尚书",
+      "body": "卢龙节度使杨志诚获加检校吏部尚书，进奏官徐迪随后述军中不愿受此改衔。",
+      "impact": "原本改变的是检校官衔，节镇并未因此更换主帅。",
+      "people": [
+        "t_wenzong",
+        "t_yangzhicheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "颁诏改检校官衔",
+        "t_yangzhicheng": "受改衔诏"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_yang"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v284_lulong_envoys",
+      "year": "太和七年三月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "卢龙留朝廷使者，并遣人入朝辞官告",
+      "body": "编年记杨志诚不满加衔，扣留数名使者，并派王文颖赴朝让官。",
+      "impact": "正式改衔和军中拒受发生于不同月份，八月有另行加官。",
+      "people": [
+        "t_wenzong",
+        "t_yangzhicheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时处理卢龙辞官",
+        "t_yangzhicheng": "留使者并遣人入朝"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_yang"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v284_yongqiao",
+      "year": "太和七年三月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷复于埇桥置宿州，划三县属之",
+      "body": "本纪记在埇桥恢复宿州，割徐州符离、蕲县和泗州虹县归其治，授盐铁院官吴季真为刺史。",
+      "impact": "复置州城、调整属县及新刺史任命是同一次区划调整。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_annan",
+      "year": "太和七年三月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "安南报金龙州遭袭，邻近部众出兵",
+      "body": "文宗纪记安南上奏金龙州遇袭，另有当地部众联合出兵。",
+      "impact": "只存唐廷收到的安南奏报，史书族群称谓和各方自称须分开。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_huihu",
+      "year": "太和七年四月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "遣唐弘实赴回鹘册立新可汗",
+      "body": "文宗纪记唐弘实任使，册回鹘新可汗。前一位可汗更替另有上一年编年。",
+      "impact": "使职和此次册命都能定位，不能由册命推断两方往来止于一次仪式。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "派使行册命"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_bai_east",
+      "year": "太和七年四月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "白居易由河南尹改太子宾客，分司东都",
+      "body": "本纪记白居易改任太子宾客、分司东都，之前任河南尹。",
+      "impact": "此处太子宾客是所授官名，不能径解为白居易已在宣政殿参加太子册礼。",
+      "people": [
+        "t_wenzong",
+        "t_baijuyi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "官调白居易",
+        "t_baijuyi": "改太子宾客分司"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_zai_hedong",
+      "year": "太和七年六月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李载义由兴元移河东，兼太原尹",
+      "body": "朝廷以山南西道节度使李载义充太原尹、北都留守、河东节度使。",
+      "impact": "卢龙、山南西道、河东是三段任职。编年另写他晚年接待回鹘使。",
+      "people": [
+        "t_wenzong",
+        "t_lizaiyi"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "调任河东",
+        "t_lizaiyi": "由兴元移镇"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v284_tan_censor",
+      "year": "太和七年五至六月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郑覃由工部尚书任御史大夫",
+      "body": "本纪和编年系任命于六月，《旧唐书》本传系于五月。编年另叙李宗闵、李德裕议郑覃和殷侑的意见。",
+      "impact": "保留各书记月。经学侍讲与监察任命是两个不同职掌。",
+      "people": [
+        "t_wenzong",
+        "t_zhengtan_tang",
+        "t_lizongmin",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "任郑覃为御史大夫",
+        "t_zhengtan_tang": "受命任御史大夫",
+        "t_lizongmin": "见编年所载的朝议",
+        "t_lideyu": "见编年所载的朝议"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v284_tan"
+      ],
+      "objects": [
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_zong_out",
+      "year": "太和七年六月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李宗闵出镇为兴元尹、山南西道节度使",
+      "body": "朝廷使李宗闵离开中枢主持政事，出任兴元尹、山南西道节度，同时带同平章事。",
+      "impact": "在朝执政与外任带同平章事须按任地分读，同一称号不说明仍在原岗位。",
+      "people": [
+        "t_wenzong",
+        "t_lizongmin"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "改派李宗闵领兴元",
+        "t_lizongmin": "离开中枢出镇"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v284_zong"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_river_dam",
+      "year": "太和七年六月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "河阳修治防口堰，本纪称灌田五千余顷",
+      "body": "本纪记河阳修防口堰，列五县。温造本传所述枋口堰列四县。",
+      "impact": "两数来自不同史条，文献所列役工与灌田规模不能直接当作逐户记录。",
+      "people": [
+        "t_wenzong",
+        "t_wenzao_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时有河阳修堰记载",
+        "t_wenzao_tang": "本传亦载其河阳任内奏浚堰渠"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_zao"
+      ],
+      "objects": [
+        "v284_obj_farm_work",
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_ya_in",
+      "year": "太和七年七月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "王涯入相，仍领盐铁等财计事",
+      "body": "本纪称王涯入相而所领盐铁如故，编年还列度支。",
+      "impact": "官职和主管钱粮的使职可以并兼。各书详略不同。",
+      "people": [
+        "t_wenzong",
+        "t_wangya_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "授王涯同平章事",
+        "t_wangya_tang": "入相仍管财计"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v283_ya"
+      ],
+      "objects": [
+        "v284_obj_tax"
+      ]
+    },
+    {
+      "id": "v284_song_dies",
+      "year": "太和七年七月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宋申锡卒于开州，朝廷许归葬",
+      "body": "文宗纪及本传记开州司马宋申锡去世，诏许归乡安葬。同年七月崔玄亮也去世。",
+      "impact": "许可归葬与开成元年的追复官爵相隔数年。",
+      "people": [
+        "t_wenzong",
+        "t_songshenxi",
+        "t_cuixuanliang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "准归葬",
+        "t_songshenxi": "去世",
+        "t_cuixuanliang": "同月去世但另有官历"
+      },
+      "sources": [
+        "v283_wen",
+        "v283_song"
+      ],
+      "objects": [
+        "v283_obj_song_case"
+      ]
+    },
+    {
+      "id": "v284_drought_cuts",
+      "year": "太和七年闰七月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "久旱下诏，减膳、停乐与暂缓不急营造",
+      "body": "本纪记文宗因旱减供膳、暂停教坊乐及非急修造，另有遣出宫人和缩减廄马等条。",
+      "impact": "闰月的宫中减省和正月的各地仓粮赈令，各有对象。",
+      "people": [
+        "t_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时所记"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_relief"
+      ]
+    },
+    {
+      "id": "v284_heir_ceremony",
+      "year": "太和七年八月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "文宗在宣政殿正式册命李永",
+      "body": "文宗纪八月记文宗御宣政殿册皇太子永，与上年十月下诏相隔数月。",
+      "impact": "册礼同日另发有关国学、应举和诸王的敕令，可分别阅读。",
+      "people": [
+        "t_wenzong",
+        "t_liyong_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在宣政殿行册礼",
+        "t_liyong_wenzong": "正式受册为太子"
+      },
+      "sources": [
+        "v283_wen",
+        "v284_sons",
+        "v282_chron"
+      ],
+      "objects": [
+        "v284_obj_heir",
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_school_decree",
+      "year": "太和七年八月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "诏设五经博士，并规定士族子弟应举前习业",
+      "body": "册礼同日，诏国子学选五经博士，公卿士族子弟次年起先入国学习业方许应明经、进士。",
+      "impact": "规定针对特定家庭的子弟，实际入学和应举名单尚需查。",
+      "people": [
+        "t_wenzong",
+        "t_liyong_wenzong"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "颁国学与应举诏",
+        "t_liyong_wenzong": "其册礼当日有诏"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": [
+        "v284_obj_school",
+        "v43t_kaicheng_object"
+      ]
+    },
+    {
+      "id": "v284_exam_change",
+      "year": "太和七年八月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "进士试法变更，本纪记先试帖经并问大义",
+      "body": "《旧唐书》本纪保存先试帖经、略问大义的规定，《资治通鉴》记李德裕请不试诗赋和诏停诗赋。",
+      "impact": "同次改制有考查内容及减停科目两个方面，实际取中仍需看榜次和试文。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "颁进士试法",
+        "t_lideyu": "提出考查经义等见解"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": [
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_princes_out",
+      "year": "太和七年八月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "册礼同日诏诸王出阁，授官方案后来未行",
+      "body": "本纪所录诏令拟让诸王相次出阁任州官。编年另记有关具体官职的意见未定，终于未行。",
+      "impact": "可同时确认有诏和出阁方案未按拟议落实。",
+      "people": [
+        "t_wenzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下诏拟调整诸王安排",
+        "t_lideyu": "主张部分宗室出阁"
+      },
+      "sources": [
+        "v283_wen",
+        "v282_chron"
+      ],
+      "objects": [
+        "v284_obj_heir",
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_yang_promoted",
+      "year": "太和七年八月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷加杨志诚检校右仆射，另遣使慰谕",
+      "body": "此前杨志诚不满改吏部尚书并留使，编年记八月另加检校右仆射。",
+      "impact": "加衔与他在卢龙的节度任职相区别。此前官诰争执另有时序。",
+      "people": [
+        "t_wenzong",
+        "t_yangzhicheng"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "另授兼衔",
+        "t_yangzhicheng": "获加检校右仆射"
+      },
+      "sources": [
+        "v282_chron",
+        "v283_yang"
+      ],
+      "objects": [
+        "v283_obj_lulong"
+      ]
+    },
+    {
+      "id": "v284_celebration",
+      "year": "太和七年十月（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "文宗生日改定为庆成节",
+      "body": "文宗纪记路随等进议，以十月十日生日定名庆成节，文宗同意。",
+      "impact": "此前有僧道在麟德殿讲论，节名变更与礼仪实际调整须分读。",
+      "people": [
+        "t_wenzong",
+        "t_lusui"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "准定庆成节",
+        "t_lusui": "与同僚提出改名"
+      },
+      "sources": [
+        "v283_wen"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v284_stone_start",
+      "year": "太和七年年内（833）",
+      "sortYear": 833,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "《开成石经》开始刻石",
+      "body": "西安碑林博物馆资料记石经太和七年始刻。郑覃本传载有校定经书并勒石的奏议和组织校经者。",
+      "impact": "倡议、校经、刻石和开成二年刻成分属阶段。石经现藏西安碑林博物馆。",
+      "people": [
+        "t_wenzong",
+        "t_zhengtan_tang"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "在位时经籍刻石",
+        "t_zhengtan_tang": "建议校定并勒石"
+      },
+      "sources": [
+        "v284_tan",
+        "v284_stone"
+      ],
+      "objects": [
+        "v43t_kaicheng_object",
+        "v284_obj_school"
+      ]
+    },
+    {
+      "id": "v284_yan_out",
+      "year": "太和六年十月（832）",
+      "sortYear": 832,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王彦威由谏议大夫出为河中少尹",
+      "body": "本纪记王彦威因论上官兴案改授河中少尹，七月兼修史馆在先。",
+      "impact": "诏中所载缘由与实际案情须分读，本条能确认的为任免。",
+      "people": [
+        "t_wenzong",
+        "t_wangyanwei"
+      ],
+      "peopleRoles": {
+        "t_wenzong": "下令改任",
+        "t_wangyanwei": "由谏职改到河中"
+      },
+      "sources": [
+        "v283_wen",
+        "v284_yan"
+      ],
+      "objects": [
+        "v284_obj_archives"
       ]
     }
   ],
@@ -156675,10 +157789,13 @@
       "body": "《开成石经》于837年刻成，原立长安国子监，宋代迁至今西安碑林。唐代原刻包含《周易》《尚书》《诗经》等十二种经书，以石面保存经文，供学习与校读参考。经书不只是私家藏书，也借国家教育机构和石刻成为可共同参照的文本。\n\n将经典刻石，需要选择文本、书写和镌刻等环节。石经把知识传承与文字形制结合起来：读者既能研究经文内容，也能观察当时怎样把大规模文本固定在耐久材料上。石刻的存在并不意味着抄本差异从此消失，传世文献仍需彼此校核。\n\n今天所见经石经历迁移、损伤与修补，清代补刻的《孟子》并不属于唐代原刻。辨认原刻与后世增刻，可以避免把不同年代的实物合成一个静止面貌，也能看见经典在长期保存过程中的变化。",
       "note": "唐代石刻与后世增刻并存；不将全部现存经石视为同一时期制作。",
       "people": [
-        "t_wenzong"
+        "t_wenzong",
+        "t_zhengtan_tang"
       ],
       "sources": [
-        "v43t_beilin_stone"
+        "v43t_beilin_stone",
+        "v284_tan",
+        "v284_stone"
       ],
       "dynasties": [
         "tang"
@@ -166498,6 +167615,139 @@
         "v283_wen",
         "v283_ya"
       ]
+    },
+    {
+      "id": "v284_obj_heir",
+      "title": "李永的王府师傅、立储诏与册礼",
+      "subtitle": "鲁王改置官属以后，哪一年决定立他，哪一年正式册命",
+      "people": [
+        "t_liyong_wenzong",
+        "t_wenzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "鲁王的官属先怎样更换\n\n李永是文宗长子，太和四年封鲁王。六年文宗询问王傅和元亮，随后换庾敬休为王傅，并命郑肃、李践方兼王府长史、司马。王府官属经历在立储前。\n\n十月诏与次年八月礼\n\n太和六年十月有命册李永为皇太子的诏。七年八月文宗在宣政殿行册礼。诏令确定人选，后来举行册命仪式，阅读纪年可顺查这两条。\n\n先前的人选与后来结果\n\n《资治通鉴》记文宗曾考虑敬宗长子李普，李普去世以后久未言储。李永为太子后亦未继位，开成三年先于文宗去世，本传载有哀册。",
+      "note": "据《旧唐书》文宗纪、文宗子传与《资治通鉴》。",
+      "sources": [
+        "v284_sons",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "id": "v284_obj_school",
+      "title": "册太子诏里的国学与进士试法",
+      "subtitle": "东宫讲经、应举前习业与考试内容各要求什么",
+      "people": [
+        "t_liyong_wenzong",
+        "t_wenzong",
+        "t_lideyu",
+        "t_zhengtan_tang",
+        "t_liufen_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "谁要先入国学习业\n\n太和七年宣政殿册命同日，诏在国子学选五经博士，且要求公卿士族子弟次年起先入国学习业才可应明经、进士。文书也写皇太子从师傅传授六经，再设想入国学。\n\n考什么有两种记法\n\n《旧唐书》本纪记进士先试帖经并略问大义。《资治通鉴》记李德裕主张试论议，诏停诗赋。前者保存操作规定，后者着重取士争论，不能把奏议与实际每场考试合为一路。\n\n刻经和考试可以怎样并读\n\n郑覃传载校经勒石建议。西安碑林博物馆记石经在太和七年始刻，开成二年完成。这些事都涉及经籍，但试法改变、国学用书和刻石是三项工作。",
+      "note": "据文宗纪、编年、郑覃传以及西安碑林博物馆馆方资料。",
+      "sources": [
+        "v283_wen",
+        "v282_chron",
+        "v284_tan",
+        "v284_stone"
+      ]
+    },
+    {
+      "id": "v284_obj_relief",
+      "title": "从苏湖水灾到关河旱灾的仓粮调拨",
+      "subtitle": "常平仓和义仓怎样进入两年的救荒记录",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "苏、湖为何合记一项赈米\n\n太和六年苏州、湖州水灾，文宗纪载发米二十二万石，由本州常平、义仓出给。这个数是文书所载两州合记的赈粮，不能直接按县或按户分摊。\n\n次年赈粮怎样分列额度\n\n太和七年正月诏回顾关辅、河东旱害秋稼，列京兆与同、华等州府的赈粟额度，仍用常平、义仓。各地名下额度不同；所记是应拨数量，难据此确认实到。\n\n减宫中开支属于另一项措施\n\n同年闰七月旱，记文宗减膳、暂停若干营造并裁减宫中供给。诏书同时陈经济支出和礼仪举措，但没有说明减少的物资全部用于同一笔赈济。",
+      "note": "据《旧唐书》文宗纪太和六、七年。",
+      "sources": [
+        "v283_wen"
+      ]
+    },
+    {
+      "id": "v284_obj_tax",
+      "title": "天平与平卢怎样重新向中央上供",
+      "subtitle": "军镇本地留用、两税、榷酒和上供为何要分别算",
+      "people": [
+        "t_wenzong",
+        "t_yinyou_tang",
+        "t_wangya_tang",
+        "t_wangyanwei"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "平卢五州的两税\n\n文宗纪在太和六年九月记淄青初定五州两税额并开始上供。这里的淄青指当时相关州镇的财赋记载，不能从称呼推回李师道旧领十二州的范围。\n\n天平三州的上供\n\n殷侑传记鄆、曹、濮部分收入先留养军，后来殷侑请自太和七年起岁供两税、榷酒等钱十五万贯、粟五万石。是天平三州的另一份奏请，来源和单位都须注明。\n\n为何不能合成一份总账\n\n本纪的平卢两税、列传的天平钱粟和王涯负责的盐铁转运各有口径。王彦威后来呈图也区分地方留用和上供。留用有自己的常例，上供是入中央之数，其中也会指定军用。",
+      "note": "据《旧唐书》文宗纪、殷侑传、王彦威传。",
+      "sources": [
+        "v283_wen",
+        "v281_yin",
+        "v284_yan",
+        "v283_ya"
+      ]
+    },
+    {
+      "id": "v284_obj_farm_work",
+      "title": "贡茶改期、停监牧与河阳渠堰",
+      "subtitle": "三项不同地方政务如何牵涉农时、田地和用水",
+      "people": [
+        "t_wenzong",
+        "t_peidu",
+        "t_wenzao_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "新茶为何延后\n\n本纪称吴蜀过去在冬中以办法做新贡茶，文宗命贡新茶在立春后制。令文涉及地方贡茶制作时点，不宜扩展为禁止民间冬季生产。\n\n襄州为什么请停监牧\n\n裴度奏停临汉监牧，本纪记其占用百姓田地、停之为便，朝廷同意。载有此前养马与占田之数，停后各户如何受地需另证。\n\n河阳修的堰怎样记载\n\n温造传记枋口堰所灌涉及四县。本纪太和七年河阳修防口堰条列五县，役工、灌田面积相近。两处可对读，但县名和数量宜各从来源，不强作一套名册。",
+      "note": "据《旧唐书》文宗纪、温造传。",
+      "sources": [
+        "v283_wen",
+        "v283_zao"
+      ]
+    },
+    {
+      "id": "v284_obj_archives",
+      "title": "太和年间的时政记与史馆修撰",
+      "subtitle": "从按季送档到任命四位史官，朝廷怎样留下记录",
+      "people": [
+        "t_wenzong",
+        "t_wangyanwei",
+        "t_peixiu_tang",
+        "t_songshenxi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "诏令要求谁记什么\n\n太和五年诏令中书门下在办理有关政刑的议事时记录，按季送史馆。政事过程的记录与后日撰史分属不同工作。\n\n太和六年新任了谁\n\n太和六年七月，本纪记王彦威、杨汉公、苏涤、裴休同任史馆修撰，并记有人认为以往通常只有两三人。任四人与批评意见可同时查到。\n\n史馆修撰与财计图有何区别\n\n王彦威做过礼官，后来典财计，撰《供军图》等。裴休此后才任盐铁转运。这些人并非只有史官身份，按日期可辨史馆任职与之后的政务著述。",
+      "note": "据《旧唐书》文宗纪、王彦威传及裴休传。",
+      "sources": [
+        "v283_wen",
+        "v284_yan",
+        "v284_xiu"
+      ]
     }
   ],
   "sequence": [
@@ -174079,6 +175329,16 @@
         "v280_liu"
       ],
       "note": "《旧唐书》在刘悟传后记其子刘从谏接掌昭义。"
+    },
+    {
+      "from": "t_liyong_wenzong",
+      "to": "t_wenzong",
+      "kind": "father",
+      "sources": [
+        "v284_sons",
+        "v283_wen"
+      ],
+      "note": "李永为文宗长子。"
     }
   ],
   "articles": [
@@ -198157,6 +199417,27 @@
             "v283_wen",
             "v282_chron",
             "v283_wei",
+            "v283_dey"
+          ]
+        },
+        {
+          "id": "t_lideyu_v284_1",
+          "title": "入相后为什么同日议及考试和宗室",
+          "text": "李德裕自西川归朝后入相，建议进士改重经义及论议，也建议年长或属疏的宗室有机会出阁。文宗在册太子同日颁相关诏令。编年又记诸王出阁的授官议未定而罢。先看提出、颁诏，再看实际实行，就能读出两类政务各自走到哪里。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyong_wenzong",
+            "t_lizongmin"
+          ],
+          "events": [
+            "v284_dey_in",
+            "v284_exam_change",
+            "v284_princes_out"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_wen",
             "v283_dey"
           ]
         }
@@ -357235,6 +358516,25 @@
             "v281_yin",
             "v280_wen"
           ]
+        },
+        {
+          "id": "t_yinyou_tang_v284_1",
+          "title": "从义昌调天平以后为何又有上供奏请",
+          "text": "殷侑曾在沧州任事，太和六年改领天平，后来请从七年起上供郓、曹、濮三州钱粟。两次任地不同，沧州战后赋入逐步负担驻军，与天平重新划出部分两税、榷酒等上供不能按同一账目。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangya_tang"
+          ],
+          "events": [
+            "v284_yin_tianping",
+            "v284_tianping_remit",
+            "v284_pinglu_tax"
+          ],
+          "sources": [
+            "v281_yin",
+            "v283_wen"
+          ]
         }
       ],
       "sources": [
@@ -357242,7 +358542,8 @@
         "v279_chron",
         "v280_wen",
         "v281_tong",
-        "v282_chron"
+        "v282_chron",
+        "v283_wen"
       ]
     },
     {
@@ -358410,6 +359711,25 @@
             "v280_zai",
             "v282_chron"
           ]
+        },
+        {
+          "id": "t_yangzhicheng_v284_1",
+          "title": "从吏部尚书到右仆射为何两次发诏",
+          "text": "太和七年唐廷先给杨志诚改检校官衔，卢龙留使并让官告，八月另加检校右仆射。节度实际任职与等级荣衔各有手续，此时朝廷的让步应和先前他在军中逐帅、先为留后后授节度分开读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lizaiyi"
+          ],
+          "events": [
+            "v284_yang_appointment",
+            "v284_lulong_envoys",
+            "v284_yang_promoted"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_yang"
+          ]
         }
       ],
       "sources": [
@@ -358535,6 +359855,654 @@
       "sources": [
         "v283_ya",
         "v283_wen"
+      ]
+    },
+    {
+      "person": "t_liyong_wenzong",
+      "title": "李永从鲁王到皇太子经历了哪些步骤",
+      "dek": "太和四年封鲁王，六年朝廷换王府师傅并下诏立储，七年在宣政殿行册礼。开成三年去世，谥庄恪。",
+      "sections": [
+        {
+          "id": "t_liyong_wenzong_v284_1",
+          "title": "鲁王是怎样的身份",
+          "text": "李永是唐文宗长子，本传称其母为王德妃。太和四年正月封他为鲁王，文宗纪在这段还记王氏为昭仪。王爵和后来的太子名位各有诏命，母亲的宫中称号也有不同阶段。兄弟及亲属应依宗室传记核对，不能以封王推定此时储位已经确定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_jingzong"
+          ],
+          "events": [
+            "v283_lu_king",
+            "v284_heir_decree"
+          ],
+          "sources": [
+            "v284_sons",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_liyong_wenzong_v284_2",
+          "title": "为何在立储前先换师傅",
+          "text": "本传叙文宗召问鲁王原来的傅和元亮，对其不能回答所问不满意，遂命庾敬休兼作王傅，又用郑肃、李践方任王府长史与司马。三人原有朝中职务，兼领王府事务。此举在六年十月立储诏以前，从官署设置可见文宗如何先安排王府教导。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_jingzong"
+          ],
+          "events": [
+            "v284_yong_tutors",
+            "v284_heir_decree"
+          ],
+          "sources": [
+            "v284_sons",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_liyong_wenzong_v284_3",
+          "title": "先前考虑过谁",
+          "text": "《资治通鉴》与文宗诸子传都提到文宗曾考虑敬宗长子李普，认为其谨愿。李普去世以后，储位之议一度停下。太和六年文宗才下命立鲁王永。有关李普的文字是经历和史书所述意向，不能把他生前未受的储位当作已正式册立。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_jingzong"
+          ],
+          "events": [
+            "v281_era",
+            "v284_heir_decree"
+          ],
+          "sources": [
+            "v282_chron",
+            "v284_sons"
+          ]
+        },
+        {
+          "id": "t_liyong_wenzong_v284_4",
+          "title": "立储诏和宣政殿册礼差了多久",
+          "text": "文宗纪在太和六年十月记命册李永，又在太和七年八月记宣政殿亲行册礼。前一条确认人选和名位，后一条记录仪式。册礼当日另有朝廷诏令，涉及东宫习经、国学、选举与诸王出阁。几项命令虽同载一日，执行对象和结果应依条文分别查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v284_heir_decree",
+            "v284_heir_ceremony",
+            "v284_school_decree"
+          ],
+          "sources": [
+            "v283_wen",
+            "v284_sons",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_liyong_wenzong_v284_5",
+          "title": "为什么册礼还提到六经",
+          "text": "本纪录诏说太子正从师傅学习六经，随后拟入国学，并要求设置各经博士。经学教育牵涉东宫和国学，但任职的教师、授课内容、入学计划与进士考试并非一项事。文献可以说明朝廷准备怎样培养太子，其入学计划仍须查实际行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_zhengtan_tang"
+          ],
+          "events": [
+            "v284_heir_ceremony",
+            "v284_school_decree",
+            "v284_exam_change"
+          ],
+          "sources": [
+            "v283_wen",
+            "v284_sons"
+          ]
+        },
+        {
+          "id": "t_liyong_wenzong_v284_6",
+          "title": "庄恪是何时得的谥号",
+          "text": "李永没有成为皇帝。开成三年他在文宗在位时去世，宗室传收哀册，写少阳院去世、后行册谥，所用谥号为庄恪。早先的鲁王与皇太子是生前获任，庄恪为身后所定。先读两次立储材料，再核哀册，可把人物一生的身份分段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_zhengtan_tang"
+          ],
+          "events": [
+            "v284_heir_decree",
+            "v284_heir_ceremony"
+          ],
+          "sources": [
+            "v284_sons",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v284_sons",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "person": "t_lizongmin",
+      "title": "李宗闵如何由制科走到文宗朝相位",
+      "dek": "曾应制科，在淮西行营任事。文宗朝入相并推荐牛僧孺。太和七年李德裕入相数月后，李宗闵改领山南西道。",
+      "sections": [
+        {
+          "id": "t_lizongmin_v284_1",
+          "title": "进士和制科怎样同时见于履历",
+          "text": "李宗闵字损之，为唐宗室远支，先登进士，后与牛僧孺同应制科。本传叙其对策直陈时政，并记录朝议牵连考官。几项材料的作用不一，有获第事实，也有史家所记争执。与太和年间刘蕡制科落第并读，两人跨进士、制科的经历可各自辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liufen_tang",
+            "t_niusengru"
+          ],
+          "events": [
+            "v284_dey_in",
+            "v281_exam_result"
+          ],
+          "sources": [
+            "v284_zong",
+            "v281_fen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_lizongmin_v284_2",
+          "title": "淮西行营和长庆贡举怎样进入官历",
+          "text": "裴度平淮西时曾奏李宗闵为幕僚，后来他入朝知制诰。穆宗朝钱徽贡举受复试，李宗闵的女婿在复试中落第，李宗闵也因所涉请托被贬。旧传把这一事件与后来嫌隙相联，史料既有任免结果，也有参与者互相指摘，不宜笼统定作固定集团。",
+          "kind": "史实与解读",
+          "people": [
+            "t_peidu",
+            "t_lideyu"
+          ],
+          "events": [
+            "v284_zong_out",
+            "v284_dey_in"
+          ],
+          "sources": [
+            "v284_zong",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_lizongmin_v284_3",
+          "title": "先入相以后又曾荐谁",
+          "text": "李宗闵在文宗太和三年拜相，次年引荐牛僧孺由武昌入朝。朝廷同时有其他任免，李德裕后来出镇西川。旧传把某些人事决定归在彼此相排之下，读取时可先核任命日期、谁被引入及所任职，再看史家如何解释亲疏与去留。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_niusengru",
+            "t_lideyu"
+          ],
+          "events": [
+            "v283_niu_in",
+            "v283_deyu_shu"
+          ],
+          "sources": [
+            "v284_zong",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_lizongmin_v284_4",
+          "title": "郑覃任命争论中说了什么",
+          "text": "太和七年郑覃任御史大夫。编年在此旁记朝中议论，李宗闵肯定郑覃与殷侑通经，对其议论有保留，李德裕则说皇帝希望听他们发言。各人所说见于编年转述，不等于任命诏文。此次朝议与后来李宗闵离中书在同年，但须分别核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu",
+            "t_zhengtan_tang",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v284_tan_censor",
+            "v284_zong_out"
+          ],
+          "sources": [
+            "v282_chron",
+            "v284_zong",
+            "v284_tan"
+          ]
+        },
+        {
+          "id": "t_lizongmin_v284_5",
+          "title": "为何出为节帅仍有同平章事",
+          "text": "太和七年六月文宗使李宗闵出为兴元尹、山南西道节度使，官书仍列同平章事。这是外镇任命所带官衔，不能照此前在京处理朝议理解。兴元在李绛、温造、李载义之后另有接任。将所在地与官名一起看，读者才能辨认是朝中职位还是外任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lizaiyi",
+            "t_lideyu"
+          ],
+          "events": [
+            "v284_zai_hedong",
+            "v284_zong_out"
+          ],
+          "sources": [
+            "v284_zong",
+            "v283_wen",
+            "v282_chron"
+          ]
+        },
+        {
+          "id": "t_lizongmin_v284_6",
+          "title": "朋党之说怎样核查",
+          "text": "《旧唐书》李宗闵本传多以党争叙人事，对归附、排挤和荐举作了自己的解释。具体可核的还有李德裕二月入相、郑覃五月或六月改御史大夫，以及宗闵六月出镇。把可查的官命放在前，再读列传与编年对原因的说明，便于分辨事实和评价。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu",
+            "t_zhengtan_tang"
+          ],
+          "events": [
+            "v284_dey_in",
+            "v284_tan_censor",
+            "v284_zong_out"
+          ],
+          "sources": [
+            "v282_chron",
+            "v283_wen",
+            "v284_zong",
+            "v284_tan"
+          ]
+        }
+      ],
+      "sources": [
+        "v284_zong",
+        "v281_fen",
+        "v282_chron",
+        "v283_wen",
+        "v284_tan"
+      ]
+    },
+    {
+      "person": "t_zhengtan_tang",
+      "title": "郑覃如何从宫廷讲经走到校经刻石",
+      "dek": "曾任京兆尹和侍讲，太和七年改任御史大夫。其本传记倡议校定儒经后刻石，开成石经后来立成。",
+      "sections": [
+        {
+          "id": "t_zhengtan_tang_v284_1",
+          "title": "监察、州府与侍讲是不同职掌",
+          "text": "郑覃由弘文馆校理等职入仕，曾任谏议大夫、京兆尹，文宗朝又作侍讲学士。谏议大夫可以向朝廷陈政，京兆尹掌京畿事务，侍讲则为宫中讲经。不同官职会改变接触政务的方式，读石经之前可先看他何以能为朝廷讲论典籍。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyong_wenzong"
+          ],
+          "events": [
+            "v284_tan_censor",
+            "v284_school_decree"
+          ],
+          "sources": [
+            "v284_tan",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_zhengtan_tang_v284_2",
+          "title": "宫廷讲经为何会牵动任用",
+          "text": "本传说李宗闵曾不满郑覃在禁中言事，奏罢侍讲，文宗后来还召他。编年同时记宰相如何评价郑覃和殷侑。一方说明经学素养，一方说明朝廷是否愿听意见。几条都是史书所传的政治过程，不能把后来的官命归于单一私人关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu",
+            "t_yinyou_tang",
+            "t_lizongmin"
+          ],
+          "events": [
+            "v284_dey_in",
+            "v284_tan_censor",
+            "v284_zong_out"
+          ],
+          "sources": [
+            "v284_tan",
+            "v282_chron",
+            "v284_zong"
+          ]
+        },
+        {
+          "id": "t_zhengtan_tang_v284_3",
+          "title": "御史大夫一任如何核月",
+          "text": "郑覃由工部尚书任御史大夫，《旧唐书》本纪和《资治通鉴》记六月，本传作五月。可以确定的是李德裕入相之后郑覃任监察长官，预先的侍讲任事另计。本传述及争论未必逐日，相关读法保留不同月次，避免把其中一种写作唯一日期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu",
+            "t_lizongmin"
+          ],
+          "events": [
+            "v284_dey_in",
+            "v284_tan_censor"
+          ],
+          "sources": [
+            "v283_wen",
+            "v282_chron",
+            "v284_tan"
+          ]
+        },
+        {
+          "id": "t_zhengtan_tang_v284_4",
+          "title": "勒石之前为何先校定经籍",
+          "text": "本传载郑覃上奏经籍文字传写多误，建议召博学者校正，效法后汉写刻经书置太学。校经会涉及采用文本、核对异字和负责的官员，勒石是校定后的工作。郑覃所说经学主张和谁实际书写石面都可再据文献查，不宜把多人工作统称为他写了所有字。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v284_school_decree",
+            "v284_stone_start"
+          ],
+          "sources": [
+            "v284_tan",
+            "v284_stone"
+          ]
+        },
+        {
+          "id": "t_zhengtan_tang_v284_5",
+          "title": "石经始刻和落成怎样相接",
+          "text": "西安碑林博物馆资料记太和七年始刻、开成二年完成。文宗七年八月诏令又提出国学博士与考试要求，可和石经并读。前者记刻石年代，后者记录学校和取士政策，不能以其中一事代替另一事。现存实物可以帮助读者把制度叙述与经文载体联系起来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyong_wenzong"
+          ],
+          "events": [
+            "v284_exam_change",
+            "v284_stone_start",
+            "v43t_kaicheng_stone"
+          ],
+          "sources": [
+            "v283_wen",
+            "v284_tan",
+            "v284_stone"
+          ]
+        },
+        {
+          "id": "t_zhengtan_tang_v284_6",
+          "title": "从经籍到教与考要经过哪些环节",
+          "text": "郑覃传还记后来请置博士、给禄及校定经字。国学师职关乎传习，试法规定关乎如何应举，碑刻则保留文本。三者可以互相参看。今日从遗珍进入开成石经，仍可回到太和阶段的讲官、议政与书籍校定，免将不同年代的提议和完成日期合在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liyong_wenzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v284_school_decree",
+            "v284_exam_change",
+            "v284_stone_start"
+          ],
+          "sources": [
+            "v284_tan",
+            "v283_wen",
+            "v284_stone"
+          ]
+        }
+      ],
+      "sources": [
+        "v284_tan",
+        "v283_wen",
+        "v282_chron",
+        "v284_zong",
+        "v284_stone"
+      ]
+    },
+    {
+      "person": "t_wangyanwei",
+      "title": "王彦威如何用典章与图账解释制度",
+      "dek": "从太常搜集典章，编《元和新礼》。太和六年任史馆修撰，后来参与度支，以图文汇陈供军和国家经费。",
+      "sections": [
+        {
+          "id": "t_wangyanwei_v284_1",
+          "title": "从太常散吏到编辑新礼",
+          "text": "王彦威出自太原，少时通三礼，入京后曾在太常任事。传记说他搜集隋以来朝廷礼仪沿革，按吉凶等门类编成《元和新礼》。这是整理既有典礼记录，日后的史馆修撰和度支图又有不同材料。由著述可回看一个礼官怎样接触官署档案。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peixiu_tang"
+          ],
+          "events": [
+            "v284_historians",
+            "v283_court_record"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangyanwei_v284_2",
+          "title": "宪宗庙号为何交礼官议",
+          "text": "宪宗去世后曾有人建议尊称祖，王彦威按旧制认为宜称宗，《旧唐书》记朝廷从其议。庙号论证引用前代制度，也涉及唐朝本朝先例。此事在王彦威任太常官时发生，从奏议可读到如何援引先例，再看他后来如何从礼官转为史官。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peixiu_tang"
+          ],
+          "events": [
+            "v284_historians"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangyanwei_v284_3",
+          "title": "四位修撰同任意味着什么",
+          "text": "太和六年七月，王彦威与杨汉公、苏涤、裴休同任修撰。文宗纪以往往仅两三人指出当时有人非议任员过多。四人同任是可核的名单，具体每人在何书何卷所用材料则不见本条。史馆工作与上年要求中书门下按季送时政记也宜分别看。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peixiu_tang"
+          ],
+          "events": [
+            "v283_court_record",
+            "v284_historians"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen",
+            "v284_xiu"
+          ]
+        },
+        {
+          "id": "t_wangyanwei_v284_4",
+          "title": "由史官调任和后来的入度支",
+          "text": "文宗纪记太和六年十月王彦威因论一案被改授河中少尹。传记后又记他审看钱谷簿书、汇成度支图。史馆、地方任职和财计官职按年递变。后来的统计性记载不应当成他仍在史馆之时写出的逐城实录，也不应由转任推定一切与某案相关。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peixiu_tang"
+          ],
+          "events": [
+            "v284_historians",
+            "v284_yan_out"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_wangyanwei_v284_5",
+          "title": "《供军图》为什么要分列款项",
+          "text": "本传所录《供军图》叙各镇兵额、租赋以及上供、留州和留使钱物。兵员与财赋覆盖的时段有别，图的用意是向皇帝说明供军所需。读者可以用天平奏请和平卢两税两条检验地方上供的不同口径，不能把图中统计从各年代摘出来直接相加。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_yinyou_tang",
+            "t_wangya_tang"
+          ],
+          "events": [
+            "v284_pinglu_tax",
+            "v284_tianping_remit",
+            "v284_ya_in"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen",
+            "v281_yin"
+          ]
+        },
+        {
+          "id": "t_wangyanwei_v284_6",
+          "title": "礼书、史书和财计图各留下什么",
+          "text": "《元和新礼》据仪礼材料分类，史馆依文书撰史，财计图旨在解释国家用度。三类记载后来都与王彦威相关，但生成方式不同。比较相同的官署名称在诏令、史书、图记中怎样被使用，可帮助读者分清季度档案、后来整理的典章和某年所记经费。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_peixiu_tang",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v284_historians",
+            "v284_dry_store",
+            "v284_pinglu_tax"
+          ],
+          "sources": [
+            "v284_yan",
+            "v283_wen"
+          ]
+        }
+      ],
+      "sources": [
+        "v284_yan",
+        "v283_wen",
+        "v284_xiu",
+        "v281_yin"
+      ]
+    },
+    {
+      "person": "t_peixiu_tang",
+      "title": "裴休怎样从制科、史馆走到江淮漕运",
+      "dek": "太和二年制科中第。参与请求覆核宋申锡案，太和六年与王彦威等同任史馆修撰，后来掌盐铁转运并议漕运。",
+      "sections": [
+        {
+          "id": "t_peixiu_tang_v284_1",
+          "title": "两场考试怎样留下不同记录",
+          "text": "裴休字公美，河内济源人。后来同兄弟登进士，裴休又应贤良方正。《资治通鉴》太和二年录他为中第者之一。刘蕡同场写策而落第，裴休进入录取名单。进士与制科各有考试途径，这一段可以在人物长读和制科放榜事件之间来回核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_liufen_tang"
+          ],
+          "events": [
+            "v281_exam_result",
+            "v284_historians"
+          ],
+          "sources": [
+            "v283_wen",
+            "v284_xiu",
+            "v282_chron",
+            "v281_fen"
+          ]
+        },
+        {
+          "id": "t_peixiu_tang_v284_2",
+          "title": "在宋申锡案中为什么见到他",
+          "text": "太和五年宋申锡被告发，史书记崔玄亮等人请将案交外廷，裴休列在同时进言者之中。此时他以补阙身份参与意见。是否查实和最后如何处分，仍要查宋申锡本传及文宗纪。这里能核见的，是裴休参与请求复核，尚不足以知道他单独说了哪些话。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_songshenxi",
+            "t_cuixuanliang"
+          ],
+          "events": [
+            "v283_cui_review",
+            "v283_song_exiled"
+          ],
+          "sources": [
+            "v283_song",
+            "v282_chron",
+            "v283_wen",
+            "v284_xiu"
+          ]
+        },
+        {
+          "id": "t_peixiu_tang_v284_3",
+          "title": "为何与王彦威同见史馆名单",
+          "text": "太和六年七月裴休任史馆修撰，王彦威等三人同列。文宗纪还记时论觉得名额太多。裴休本传将监察御史、右补阙及修撰连记。把列传官历和本纪的同日任命相互参照，可以知道他与谁同时受命，仍未能逐篇确定个人撰写的部分。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangyanwei"
+          ],
+          "events": [
+            "v284_historians"
+          ],
+          "sources": [
+            "v284_xiu",
+            "v284_yan",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_peixiu_tang_v284_4",
+          "title": "史馆官和盐铁转运使之间隔了多久",
+          "text": "裴休曾在会昌间历任州郡，大中初才领盐铁转运，随后入相而领使如故。他在文宗朝作史官与后来主持江淮漕运相隔多年。要查某项漕运建议，应从本传进入大中时期，不能把当时那套钱粮办法提前到太和六年任修撰的时候。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_wangya_tang",
+            "t_wangyanwei"
+          ],
+          "events": [
+            "v284_historians",
+            "v284_ya_in"
+          ],
+          "sources": [
+            "v284_xiu",
+            "v283_wen"
+          ]
+        },
+        {
+          "id": "t_peixiu_tang_v284_5",
+          "title": "后来漕运整顿有哪些账目",
+          "text": "裴休本传写他让沿河县令参与督漕，调查沉舟、迟到和环节中的侵取，奏行漕运新条，又另有税茶办法。文书中的运量和费用都是特定时期的数字。与太和时王涯等人分掌盐铁、东南上供的材料相比，可看到转运制度和地方责任发生变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangya_tang",
+            "t_yinyou_tang"
+          ],
+          "events": [
+            "v284_ya_in",
+            "v284_pinglu_tax"
+          ],
+          "sources": [
+            "v284_xiu",
+            "v283_wen",
+            "v283_ya"
+          ]
+        },
+        {
+          "id": "t_peixiu_tang_v284_6",
+          "title": "奏称运量增加能说明到什么程度",
+          "text": "本传以到仓米数和沉船记事说明漕务变化，数字按在任数年合计。各年水运、不同仓口和路途损耗并无同一份完整账册。读具体成果时，可以承认奏报展示了改动，又把史书转述、民间实际负担和后人的评价分开，避免轻易推广到其他年份。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangya_tang",
+            "t_wangyanwei",
+            "t_wenzong"
+          ],
+          "events": [
+            "v284_historians",
+            "v284_ya_in"
+          ],
+          "sources": [
+            "v284_xiu",
+            "v284_yan"
+          ]
+        }
+      ],
+      "sources": [
+        "v283_wen",
+        "v284_xiu",
+        "v282_chron",
+        "v281_fen",
+        "v283_song",
+        "v284_yan",
+        "v283_ya"
       ]
     }
   ],
@@ -396045,6 +398013,83 @@
         "v282_guo",
         "v282_chron"
       ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_liyong_wenzong",
+      "role": "其长子，先封鲁王，后为皇太子",
+      "inverse": "其父，命择师并册立为储",
+      "note": "先立储诏，后行宣政殿册礼。",
+      "period": "太和六至七年",
+      "sources": [
+        "v284_sons",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_lizongmin",
+      "role": "先任相后出镇兴元的朝臣",
+      "inverse": "在位时任相及改任兴元的皇帝",
+      "note": "出任山南西道节度使仍带同平章事。",
+      "period": "太和六至七年",
+      "sources": [
+        "v284_zong",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_zhengtan_tang",
+      "role": "由工部改任御史大夫、后来主持校经刻石的朝臣",
+      "inverse": "听经并命其任监察长官的皇帝",
+      "note": "本纪、编年与本传月次不同。",
+      "period": "太和六至七年",
+      "sources": [
+        "v284_tan",
+        "v283_wen",
+        "v282_chron",
+        "v284_stone"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_wangyanwei",
+      "role": "被任史馆修撰的谏议大夫",
+      "inverse": "命四人同任史馆修撰的皇帝",
+      "note": "后来有《度支占额图》《供军图》。",
+      "period": "太和六至七年",
+      "sources": [
+        "v284_yan",
+        "v283_wen"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_peixiu_tang",
+      "role": "从制科中第到任史馆修撰的言官",
+      "inverse": "任其兼史馆修撰的皇帝",
+      "note": "同任四人中有王彦威。",
+      "period": "太和六至七年",
+      "sources": [
+        "v284_xiu",
+        "v283_wen",
+        "v282_chron"
+      ]
+    },
+    {
+      "from": "t_wenzong",
+      "to": "t_yangzhicheng",
+      "role": "与朝廷争检校官衔的卢龙节帅",
+      "inverse": "先授一衔、后改加右仆射的皇帝",
+      "note": "八月另加官衔。",
+      "period": "太和六至七年",
+      "sources": [
+        "v283_yang",
+        "v282_chron"
+      ]
     }
   ],
   "dynasties": [
@@ -405531,7 +407576,12 @@
         "t_wangya_tang",
         "t_niusengru",
         "t_lijiang",
-        "t_liugongchuo"
+        "t_liugongchuo",
+        "t_liyong_wenzong",
+        "t_lizongmin",
+        "t_zhengtan_tang",
+        "t_wangyanwei",
+        "t_peixiu_tang"
       ],
       "events": [
         "v43t_jingzong_killed",
@@ -405658,7 +407708,47 @@
         "v283_weizhou_surrender",
         "v283_weizhou_reverse",
         "v283_qingshui_move",
-        "v283_tax_request"
+        "v283_tax_request",
+        "v284_snow_relief",
+        "v284_prison_weather",
+        "v284_yin_tianping",
+        "v284_suhu_rice",
+        "v284_tuntian",
+        "v284_xuzhou_switch",
+        "v284_qionglai",
+        "v284_historians",
+        "v284_pinglu_tax",
+        "v284_yong_tutors",
+        "v284_heir_decree",
+        "v284_niuwei",
+        "v284_dey_returns",
+        "v284_du_dies",
+        "v284_tea_spring",
+        "v284_pasture_stop",
+        "v284_dry_store",
+        "v284_tianping_remit",
+        "v284_dey_in",
+        "v284_yang_appointment",
+        "v284_lulong_envoys",
+        "v284_yongqiao",
+        "v284_annan",
+        "v284_huihu",
+        "v284_bai_east",
+        "v284_zai_hedong",
+        "v284_tan_censor",
+        "v284_zong_out",
+        "v284_river_dam",
+        "v284_ya_in",
+        "v284_song_dies",
+        "v284_drought_cuts",
+        "v284_heir_ceremony",
+        "v284_school_decree",
+        "v284_exam_change",
+        "v284_princes_out",
+        "v284_yang_promoted",
+        "v284_celebration",
+        "v284_stone_start",
+        "v284_yan_out"
       ],
       "sources": [
         "v43t_jts17a",
@@ -405704,7 +407794,13 @@
         "v283_yang",
         "v283_ya",
         "v283_wei",
-        "v283_dey"
+        "v283_dey",
+        "v284_sons",
+        "v284_zong",
+        "v284_tan",
+        "v284_yan",
+        "v284_xiu",
+        "v284_stone"
       ],
       "note": ""
     },
