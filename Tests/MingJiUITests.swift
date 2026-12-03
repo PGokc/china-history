@@ -6736,6 +6736,121 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV322FiscalReadingLinksSilkLoansAndMilitaryFood() {
+        let app = openSearchEvent("汴州春霜损桑", id: "v322_silk_loan")
+        openEventGuide("v322_obj_fiscal", title: "庄宗的朝廷为什么有钱也难发军粮", in: app)
+        assertReadingText("州县上供归外府", also: "方镇贡献多入内府", in: app)
+        assertReadingText("春霜伤桑", also: "租庸机关催令", in: app)
+        assertReadingText("道路水潦和漕运迟滞", also: "罢租庸使及内勾司", in: app)
+        shot("v322-fiscal", app)
+    }
+
+    @MainActor func testV322ShuSurrenderRetainsTheNextDayEntry() {
+        let app = openSearchEvent("王衍在升迁桥出降", id: "v54_reign_fd_fs_wangyan_b")
+        XCTAssertTrue(app.staticTexts["同光三年十一月27日（925）"].exists)
+        openEventGuide("v322_obj_shu", title: "从散关到成都，前蜀的降表怎样送到唐军", in: app)
+        assertReadingText("凤翔输送已难继续支持", also: "绵州一带的仓库、民房和浮梁遭毁", in: app)
+        assertReadingText("十一月丙辰在升迁桥", also: "翌日大军才进入成都", in: app)
+        shot("v322-shu-surrender", app)
+    }
+
+    @MainActor func testV322ChengduReadingDistinguishesTheEmpressOrderAndLaterEdict() {
+        let app = openSearchEvent("郭崇韬在成都遇害", id: "v322_guo_death")
+        XCTAssertTrue(app.staticTexts["同光四年正月7日（926）"].exists)
+        openEventGuide("v322_obj_aftermath", title: "成都受降后，为什么唐军迟迟不能东返", in: app)
+        assertReadingText("马彦珪带到成都的是皇后教", also: "李崧等又造敕以安军", in: app)
+        assertReadingText("部下河中兵担心回朝也被杀", also: "孟知祥安抚西川吏民", in: app)
+        shot("v322-chengdu", app)
+    }
+
+    @MainActor func testV322PalaceReadingSeparatesYeLuoyangAndAccession() {
+        let app = openSearchEvent("兴教门兵变", id: "v54_reign_fd_cunxu_b")
+        XCTAssertTrue(app.staticTexts["同光四年四月1日（926）"].exists)
+        openEventGuide("v322_obj_palace", title: "邺都军变、洛阳兵变和李嗣源即位是怎样相接的", in: app)
+        assertReadingText("返经贝州又奉命停留", also: "二月入邺都", in: app)
+        assertReadingText("四月朔郭从谦率从马直攻兴教门", also: "庄宗中箭去世", in: app)
+        assertReadingText("四月丙午李嗣源在庄宗柩前即位", also: "其后改元天成", in: app)
+        shot("v322-palace", app)
+    }
+
+    @MainActor func testV322MinEpitaphMatchesTheAnnalsWithoutShiftingCivilYear() {
+        let app = openSearchEvent("闽王王审知去世", id: "v54_reign_fd_min_shenzhi_b")
+        XCTAssertTrue(app.staticTexts["同光三年十二月12日（925）"].exists)
+        openEventGuide("v322_obj_epitaph", title: "王审知墓志与任内明墓志", in: app)
+        assertReadingText("出土王审知墓志和夫人任内明墓志", also: "墓葬地点和展示地点", in: app)
+        assertReadingText("和编年写的辛未相合", also: "仍属公元925年", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v322_min_grave"]
+        revealAboveTabBar(chronicle, in: app)
+        XCTAssertTrue(chronicle.label.contains("福州市地方志"))
+        shot("v322-min-epitaph", app)
+    }
+
+    @MainActor func testV322MinTombSeparatesTheGraveAndExhibitionLocations() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("闽王王审知墓")
+        let tomb = app.buttons["search_tomb_v322_min_tomb"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示闽王王审知墓") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["福建省福州市晋安区新店镇斗顶山一带"].exists)
+        assertReadingText("王审知初葬之地与迁葬之地不同", also: "现墓址采用地方志", in: app)
+        assertReadingText("闽王祠陈列的墓志", also: "斗顶山墓址在不同地点", in: app)
+        shot("v322-min-tomb", app)
+    }
+
+    @MainActor func testV322MinSuccessionCarriesLunarDecemberIntoTheCivilYear() {
+        let app = openSearchEvent("王延禀先入福州", id: "v54_reign_fd_min_yanhan_b")
+        XCTAssertTrue(app.staticTexts["天成元年十二月8日（927）"].exists)
+        openEventGuide("v322_obj_min", title: "王审知去世后，福州与建州的兵怎样重新站队", in: app)
+        assertReadingText("说延钧同日到", also: "翌日到", in: app)
+        assertReadingText("属于当时的指控", also: "墓志只能核卒日", in: app)
+        shot("v322-min-succession", app)
+    }
+
+    @MainActor func testV322DongdanReadingKeepsWarAndAdministrationDistinct() {
+        let app = openSearchEvent("忽汗改称天福", id: "v96s_liao_bohai")
+        XCTAssertTrue(app.staticTexts["天显元年二月（926）"].exists)
+        openEventGuide("v322_obj_dongdan", title: "渤海王出降后，东丹为何还需要再置官", in: app)
+        assertReadingText("之后城内仍有抵抗", also: "围忽汗", in: app)
+        assertReadingText("二月丙午记改渤海为东丹", also: "契丹宗室、大臣和渤海旧臣", in: app)
+        shot("v322-dongdan", app)
+    }
+
+    @MainActor func testV322KhitanSuccessionRetainsTheChronicleAndDongdanRoute() {
+        let app = openSearchEvent("阿保机在扶余府去世", id: "v55_reign_s_liao_taizu_b")
+        XCTAssertTrue(app.staticTexts["天显元年七月（926）"].exists)
+        assertReadingText("次日壬午皇后称制", also: "人皇王的耶律倍", in: app)
+        openEventGuide("v322_obj_dongdan", title: "渤海王出降后，东丹为何还需要再置官", in: app)
+        assertReadingText("耶律倍留治东丹", also: "继位人选", in: app)
+        shot("v322-liao-succession", app)
+    }
+
+    @MainActor func testV322DynastyContentsOpenTheChengduHandover() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-court-and-shu-925"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v322_obj_aftermath"]
+        revealAboveTabBar(reading, in: app)
+        shot("v322-dynasty-guide", app)
+        reading.tap()
+        assertReadingText("让任圜暂管事务以待新帅", also: "后唐另任孟知祥", in: app)
+    }
+
     @MainActor func testV321ChengdeReadingShowsTwoAppointmentsAndTheSiege() {
         let app = openSearchEvent("镇州夜纳晋军", id: "v321_chengde_entry")
         XCTAssertTrue(app.staticTexts["天祐十九年九月29日（922）"].exists)

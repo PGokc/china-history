@@ -490,6 +490,7 @@ if d['version'] >= 22:
    if '年代' in label and years:years.append(max(years)+9)
    century=re.search(r'(\d{1,2})世纪',label)
    if not years and century:years=[(int(century[1])-1)*100+1,int(century[1])*100]
+   if 'lunarYear' in events[eid]:years.append(events[eid]['lunarYear'])
    assert years and any(min(years)<=max(p['start'],p['end']) and max(years)>=min(p['start'],p['end']) for p in c['periods']),(pid,eid,'outside reign')
  # Calendar-year overlap alone cannot distinguish an accession within that year.
  excluded={
@@ -908,7 +909,8 @@ if d['version'] >= 38:
   article=articles[pid]
   chars=sum(len(re.findall(r'[\u4e00-\u9fff]',x['text'])) for x in article['sections'])
   assert chars>=700,(pid,'V38 curated reading depth',chars)
-  assert len(article['sections'])==5 and all(x['sources'] and x.get('events') and x.get('people') for x in article['sections'])
+  baseline_sections = [x for x in article['sections'] if x['id'] != 's_liao_yelubei_v322_extension']
+  assert len(baseline_sections)==5 and all(x['sources'] and x.get('events') and x.get('people') for x in article['sections'])
  for ruler,figures in {
   's_liao_daozong':{'s_liao_xiaoguanyin','s_liao_yeluyixin'},
   's_xia_huizong':{'s_xia_liangtaihou','s_xia_liangyimai'},
@@ -1467,7 +1469,13 @@ if d['version'] >= 58:
 if d['version'] >= 59:
  context_only=[(c['person'],eid) for c in d['reignContexts'] for eid in c['events'] if c['person'] not in events[eid]['people']]
  assert context_only and len(context_only)>=190
- assert all(any(min([int(y) for y in re.findall(r'\d{1,4}',events[eid]['year'])] or [10**9])<=max(p['start'],p['end']) and max([int(y) for y in re.findall(r'\d{1,4}',events[eid]['year'])] or [-10**9])>=min(p['start'],p['end']) for p in contexts[pid]['periods']) for pid,eid in context_only if '世纪' not in events[eid]['year'])
+ for pid,eid in context_only:
+  event=events[eid]
+  if '世纪' in event['year']:continue
+  years=[int(y) for y in re.findall(r'\d{1,4}',event['year'])]
+  if 'lunarYear' in event:years.append(event['lunarYear'])
+  assert years and any(min(years)<=max(p['start'],p['end']) and max(years)>=min(p['start'],p['end'])
+                       for p in contexts[pid]['periods']),(pid,eid,'outside contextual reign')
  print('V59 PASS: period-context links remain distinct from direct personal participation and overlap the displayed reign')
 
 def durable_coverage(dynasties):
@@ -1569,7 +1577,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1809,6 +1817,8 @@ if d['version']>=96:
   expected.extend(['fd-desheng-tongzhou-920','fd-wu-shu-920'])
  if d['version']>=295:
   expected.extend(['fd-chengde-dingzhou-922','fd-tongguang-923'])
+ if d['version']>=296:
+  expected.extend(['fd-court-and-shu-925','fd-luoyang-min-926'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1891,6 +1901,8 @@ if d['version']>=99:
  expected=['slxj-world','slxj-governance','slxj-networks','slxj-society','slxj-transition']
  if d['version']>=292:
   expected.append('slxj-khitan-founding')
+ if d['version']>=296:
+  expected.append('slxj-dongdan-926')
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -8255,3 +8267,54 @@ if d['version'] >= 295:
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(eid in row['objects'] for row in records.values()) for eid, item in items.items())
  print('V295 PASS: 45 new linked events, three revised events, four biographies, five topics, epitaph, tomb and two dynasty chapters')
+
+if d['version'] >= 296:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v322_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v322_')}
+ assert len(records) == 45 and len(items) == 7
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and 'v307_calendar' in row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for eid, label in {
+  'v322_sacrifice': '同光二年二月1日（924）', 'v322_expedition': '同光三年九月10日（925）',
+  'v54_reign_fd_fs_wangyan_b': '同光三年十一月27日（925）', 'v54_m03': '同光三年十一月28日（925）',
+  'v54_reign_fd_min_shenzhi_b': '同光三年十二月12日（925）', 'v322_shu_new': '同光三年十二月17日（926）',
+  'v322_officials': '同光三年闰十二月9日（926）', 'v322_guo_death': '同光四年正月7日（926）',
+  'v322_ye_mutiny': '同光四年二月5日（926）', 'v96s_liao_bohai': '天显元年二月（926）',
+  'v54_reign_fd_cunxu_b': '同光四年四月1日（926）', 'v322_regency': '同光四年四月8日（926）',
+  'v54_reign_fd_siyuan_a': '同光四年四月20日（926）', 'v322_era': '天成元年四月28日（926）',
+  'v54_reign_fd_min_yanhan_b': '天成元年十二月8日（927）', 'v54_reign_fd_min_yanjun_a': '天成元年十二月（927）',
+ }.items():
+  assert events[eid]['year'] == label, eid
+ assert {eid: row['lunarYear'] for eid, row in records.items() if 'lunarYear' in row} == dict.fromkeys(
+  ('v322_shu_new', 'v322_tax_reform', 'v322_officials', 'v322_yue_trade_stop'), 925)
+ assert events['v54_reign_fd_min_yanhan_b']['lunarYear'] == events['v54_reign_fd_min_yanjun_a']['lunarYear'] == 926
+ assert records['v322_tax_reform']['lunarDayBefore'] == 9 and records['v322_jiji_end']['lunarDayBefore'] == 16
+ assert all(word in items['v322_obj_aftermath']['body'] for word in ('皇后教', '李崧等又造敕', '没有主上的敕'))
+ assert all(word in items['v322_obj_min']['body'] for word in ('925年', '同日到', '翌日到', '指控'))
+ assert 'v322_regency' not in contexts['fd_siyuan']['events']
+ assert 'v322_zhixiang' not in contexts['fd_ls_zhixiang']['events']
+ assert {'v54_reign_fd_siyuan_a', 'v322_era', 'v322_court_shu'} <= set(contexts['fd_siyuan']['events'])
+ assert {'v322_fuyu', 'v322_bohai_yield', 'v96s_liao_bohai', 'v55_reign_s_liao_taizu_b'} <= set(contexts['s_liao_taizu']['events'])
+ assert 'v322_min_proclaim' in contexts['fd_min_yanhan']['events']
+ assert {'v322_min_grave', 'v322_min_register'} <= set(items['v322_obj_epitaph']['sources'])
+ assert '任内明墓志' in items['v322_obj_epitaph']['body']
+ assert [eid for eid, row in items.items() if not row['isTopic']] == ['v322_obj_epitaph']
+ for pid in ('fd_lijiji', 'fd_wangzongbi', 'fd_guocongqian', 'fd_min_yanbin_adopted'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
+ family = {(row['from'], row['to'], row['kind']) for row in d['familyLinks']}
+ assert {('fd_lijiji', 'fd_cunxu', 'father'), ('fd_wangzongbi', 'fd_fs_wangjian', 'adoptiveFather'),
+         ('fd_min_yanbin_adopted', 'fd_min_shenzhi', 'adoptiveFather')} <= family
+ assert people['fd_wangzongbi']['parent'] is None and people['fd_min_yanbin_adopted']['parent'] is None
+ grave = next(row for row in d['tombs'] if row['id'] == 'v322_min_tomb')
+ assert grave['person'] == 'fd_min_shenzhi' and '斗顶山' in grave['location'] and '迁葬' in grave['body']
+ chapter_ids = {'fd-court-and-shu-925', 'fd-luoyang-min-926', 'slxj-dongdan-926'}
+ linked = [item for profile in d['dynastyProfiles'] for row in profile['sections'] if row['id'] in chapter_ids
+           for item in row['readings']]
+ assert len(linked) == len(items) and set(linked) == items.keys()
+ assert all(row['hasReadingSections'] and len(row['body'].split('\n\n')) == 6 and
+            any(eid in event['objects'] for event in records.values()) for eid, row in items.items())
+ print('V296 PASS: 45 new events, paired Min epitaphs, four biographies, six topics, and three chapters spanning Later Tang, Min and Dongdan')
