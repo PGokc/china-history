@@ -6736,6 +6736,118 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV326KaifengCapitalLeadsToTheWeiboSettlement() {
+        let app = openSearchEvent("汴州为东京开封府", id: "v326_kaifeng_capital")
+        XCTAssertTrue(app.staticTexts["天福三年十月（938）"].exists)
+        openEventGuide("v326_obj_weibo", title: "广晋降后，后晋怎样分魏博", in: app)
+        assertReadingText("相州设彰德军", also: "贝州设永清军", in: app)
+        shot("v326-kaifeng-weibo", app)
+    }
+
+    @MainActor func testV326LandLaborAndCoinageStaySeparate() {
+        let app = openSearchEvent("垦田满五顷", id: "v326_land_labor")
+        openEventGuide("v326_obj_coin_land", title: "县里何时征役，铜钱由谁铸", in: app)
+        assertReadingText("垦田达到五顷以上", also: "县里征徭的建议", in: app)
+        assertReadingText("939年诏令指出私钱掺铅锡", also: "恢复官铸", in: app)
+        shot("v326-land-coins", app)
+    }
+
+    @MainActor func testV326NanTangDistinguishesSurnameAndGivenName() {
+        let app = openSearchEvent("金陵允复李姓", id: "v326_restore_li")
+        XCTAssertTrue(app.staticTexts["天福四年正月23日（939）"].exists)
+        openEventGuide("v326_obj_jinling", title: "李昪复姓以后，如何处置吴室与淮南边事", in: app)
+        assertReadingText("939年正月允复李姓", also: "三月追尊唐吴王李恪", in: app)
+        shot("v326-nantang", app)
+    }
+
+    @MainActor func testV326FuzhouPalaceFireKeepsItsIntercalaryDate() {
+        let app = openSearchEvent("福州两都兵夜攻长春宫", id: "v54_reign_fd_min_jipeng_b")
+        XCTAssertTrue(app.staticTexts["天福四年闰七月12日（939）"].exists)
+        openEventGuide("v326_obj_fujian", title: "福州换主后，建州何以能分庭抗礼", in: app)
+        assertReadingText("闰七月辛巳夜", also: "起火原因仍无确证", in: app)
+        shot("v326-fuzhou", app)
+    }
+
+    @MainActor func testV326KanglingBurialShowsTheCivilYearAndKilnReading() {
+        let app = openSearchEvent("马氏入葬吴越康陵", id: "v326_ma_burial")
+        XCTAssertTrue(app.staticTexts["天福四年十二月25日（940）"].exists)
+        openEventGuide("v326_obj_bowl", title: "吴越康陵出土越窑青瓷盂托", in: app)
+        XCTAssertTrue(app.staticTexts["器物"].exists)
+        assertReadingText("阅读图十五", also: "盂身和承托部分", in: app)
+        assertReadingText("公元年，卒于939年", also: "落在940年", in: app)
+        shot("v326-kangling-bowl", app)
+    }
+
+    @MainActor func testV326KanglingSearchOpensTheDocumentedTomb() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("吴越康陵")
+        let tomb = app.buttons["search_tomb_v326_wy_kangling"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示吴越康陵") }
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["浙江省杭州市临安区玲珑街道祥里村"].exists)
+        assertReadingText("墓志自铭康陵", also: "恭穆夫人身份", in: app)
+        shot("v326-kangling-tomb", app)
+    }
+
+    @MainActor func testV326XizhouCopperPillarConnectsTheSurrenderAndOath() {
+        let app = openSearchEvent("马楚与溪州立铜柱", id: "v326_cast_column")
+        openEventGuide("v326_obj_column", title: "溪州铜柱", in: app)
+        assertReadingText("三州印", also: "彭士愁为溪州刺史", in: app)
+        assertReadingText("原立地一带", also: "土司官制分别理解", in: app)
+        shot("v326-xizhou", app)
+    }
+
+    @MainActor func testV326LiaoCourtRuleShowsCivilYearAndScope() {
+        let app = openSearchEvent("辽诏契丹人授汉官", id: "v326_liao_court_rules")
+        XCTAssertTrue(app.staticTexts["辽会同三年十二月25日（941）"].exists)
+        openEventGuide("v326_obj_conference", title: "十六州移交后，谁有权安排边镇和部落", in: app)
+        assertReadingText("契丹人授汉官者从汉仪", also: "领汉官的一类人", in: app)
+        shot("v326-liao", app)
+    }
+
+    @MainActor func testV326DynastyContentsOpenTangHistoryReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-weibo-kaifeng-938-941"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v326_obj_tang_book"]
+        revealAboveTabBar(reading, in: app)
+        shot("v326-dynasty", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["后晋修唐史，怎样从诏命到成书"].waitForExistence(timeout: 8))
+        assertReadingText("《旧五代史》记945年六月", also: "今天读到的书名", in: app)
+    }
+
+    @MainActor func testV326FanYanguangLongReadOpensFromSearch() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("范延光")
+        let person = app.buttons["search_person_v326_fan_yanguang"]
+        guard person.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示范延光") }
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["从围城到素服出迎"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("朱宪和刘处让传话", also: "给铁券", in: app)
+        shot("v326-fan", app)
+    }
+
     @MainActor func testV325JinanReadingDistinguishesTheTwoSieges() {
         let app = openSearchEvent("晋安寨粮尽", id: "v325_jinan_camp")
         XCTAssertTrue(app.staticTexts["清泰三年闰十一月9日（936）"].exists)

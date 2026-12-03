@@ -58,6 +58,8 @@ assert people['gaoxu']['parent']==people['gaochi']['parent']=='di'
 documented_non_reigning_tomb_owners = {'t_liuyin_qinghai'} if d['version'] >= 293 else set()
 if d['version'] >= 295:
  documented_non_reigning_tomb_owners.add('t_wangchuzhi')
+if d['version'] >= 300:
+ documented_non_reigning_tomb_owners.add('v326_gongmu_ma')
 assert legacy_emperors <= {t['person'] for t in d['tombs']} <= emperors | documented_non_reigning_tomb_owners
 assert len({t['person'] for t in d['tombs']})==len(d['tombs'])
 assert len([t for t in d['tombs'] if t['area']=='北京 · 明十三陵'])==13
@@ -1577,7 +1579,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1825,6 +1827,8 @@ if d['version']>=96:
   expected.extend(['fd-shu-realignment-931-934','fd-luoyang-933-934','fd-southeast-931-934'])
  if d['version']>=299:
   expected.extend(['fd-taiyuan-luoyang-936','fd-jiangdu-jinling-937'])
+ if d['version']>=300:
+  expected.extend(['fd-weibo-kaifeng-938-941','fd-min-jiangnan-wuyue-938-941'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1911,6 +1915,8 @@ if d['version']>=99:
   expected.append('slxj-dongdan-926')
  if d['version']>=299:
   expected.append('slxj-yanyun-handoff-936-938')
+ if d['version']>=300:
+  expected.append('slxj-officials-on-border-939-941')
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -8464,3 +8470,47 @@ if d['version'] >= 299:
  assert items.keys() == linked
  assert all(any(eid in event.get('objects', []) for event in d['events']) for eid in items)
  print('V299 PASS: 43 new events, four biographies, three chapters, dating variants, and catalogued Nan Tang tombs and figurines')
+
+if d['version'] >= 300:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v326_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v326_obj_')}
+ assert len(records) == 49 and len(items) == 9
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and set(row['people']) == set(row['peopleRoles']) and 'v307_calendar' in row['sources']
+            for row in records.values())
+ for eid, date, civil, lunar in [
+  ('v326_kaifeng_capital', '天福三年十月（938）', 938, None),
+  ('v326_yang_pu_dies', '天福三年十二月28日（939）', 939, 938),
+  ('v326_restore_li', '天福四年正月23日（939）', 939, None),
+  ('v326_name_bian', '天福四年二月18日（939）', 939, None),
+  ('v54_reign_fd_min_jipeng_b', '天福四年闰七月12日（939）', 939, None),
+  ('v326_ma_burial', '天福四年十二月25日（940）', 940, 939),
+  ('v326_wujiang', '天福五年十二月5日（941）', 941, 940),
+  ('v326_liao_court_rules', '辽会同三年十二月25日（941）', 941, 940),
+  ('v326_zongcheng', '天福六年十二月13日（942）', 942, 941),
+ ]:
+  assert (events[eid]['year'], events[eid]['sortYear'], events[eid].get('lunarYear')) == (date, civil, lunar), eid
+ assert 'v326_kaifeng_record' in records['v326_kaifeng_capital']['sources']
+ assert records['v326_land_labor']['category'] == '社会'
+ assert records['v326_copper_issued']['category'] == records['v326_end_private_coin']['category'] == '经济'
+ assert '五顷' in records['v326_land_labor']['body'] and '三年' in records['v326_land_labor']['body']
+ assert {eid for eid, row in items.items() if not row['isTopic']} == {'v326_obj_bowl', 'v326_obj_column'}
+ grave = next(row for row in d['tombs'] if row['id'] == 'v326_wy_kangling')
+ assert grave['person'] == 'v326_gongmu_ma' and '祥里村' in grave['location']
+ assert {'v326_excavation', 'v326_kangling_register'} <= set(grave['sources'])
+ assert items['v326_obj_bowl']['symbol'] == 'cup.and.saucer'
+ assert {'v326_excavation', 'v326_porcelain'} <= set(items['v326_obj_bowl']['sources'])
+ assert {'v326_copper', 'v326_preservation'} <= set(items['v326_obj_column']['sources'])
+ assert any(row['from'] == 'fd_wy_yuanguan' and row['to'] == grave['person'] and row['kind'] == 'spouse'
+            for row in d['familyLinks'])
+ added_people = {'v326_fan_yanguang', 'v326_yang_guangyuan', 'v326_li_jinquan', 'v326_gongmu_ma', 'v326_peng_shichou'}
+ assert added_people == {pid for pid in people if pid.startswith('v326_')}
+ assert all(len(articles[pid]['sections']) == 5 for pid in added_people)
+ chapters = {'fd-weibo-kaifeng-938-941', 'fd-min-jiangnan-wuyue-938-941', 'slxj-officials-on-border-939-941'}
+ linked = {item for profile in d['dynastyProfiles'] for row in profile['sections'] if row['id'] in chapters
+           for item in row['readings']}
+ assert items.keys() <= linked
+ assert all(any(oid in event.get('objects', []) for event in d['events']) for oid in items)
+ assert all(all(eid in events for eid in section['events'])
+            for pid in added_people for section in articles[pid]['sections'])
+ print('V300 PASS: 49 new events, five biographies, three macro readings, two artefacts, Kangling and crossover dates')
