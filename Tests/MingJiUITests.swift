@@ -6614,6 +6614,98 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV290TaiyuanSeparatesMutinyFromSupplyDispute() {
+        let app = openSearchEvent("杨弁率军士据太原", id: "v290_yang_mutiny")
+        XCTAssertTrue(app.staticTexts["会昌四年正月1日（844）"].exists)
+        shot("v290-taiyuan-event", app)
+        let reading = app.buttons["eventObject_v290_obj_taiyuan"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["从少发一匹绢到太原兵变"].waitForExistence(timeout: 8))
+        let families = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "殃及家人")).firstMatch
+        reach(families, in: app)
+        XCTAssertTrue(families.label.contains("正月收城"))
+        shot("v290-taiyuan-reading", app)
+    }
+
+    @MainActor func testV290ZhaoyiReliefDistinguishesPrefecturesFromRoute() {
+        let app = openSearchEvent("昭义五州给复一年", id: "v290_relief_orders")
+        XCTAssertTrue(app.staticTexts["会昌四年八月（844）"].exists)
+        let reading = app.buttons["eventObject_v290_obj_relief"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["昭义战后，哪些赋税和差役得到减免"].waitForExistence(timeout: 8))
+        let body = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "免军队所过州县当年秋税")).firstMatch
+        reach(body, in: app)
+        XCTAssertTrue(body.label.contains("回乡务农"))
+        shot("v290-relief-reading", app)
+    }
+
+    @MainActor func testV290OfficialCountShowsBothNumbersAndLinkedBiography() {
+        let app = openSearchEvent("柳仲郢核减官额", id: "v290_posts_audit")
+        XCTAssertTrue(app.staticTexts["会昌四年六月至七月（844）"].exists)
+        let count = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "一千二百一十四员")).firstMatch
+        XCTAssertTrue(count.label.contains("一千一百一十四员"))
+        shot("v290-official-count", app)
+        let person = app.buttons["explore_t_liuzhongying"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "柳仲郢")
+        openArticle(in: app)
+        let section = app.staticTexts["从江夏幕府进入御史台"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v290-liu-reading", app)
+    }
+
+    @MainActor func testV290ThreePrefecturesShowsDistinctRecipients() {
+        let app = openSearchEvent("邢州闭城改向成德请降", id: "v290_xing_defects")
+        XCTAssertTrue(app.staticTexts["会昌四年七月及闰七月（844）"].exists)
+        let reading = app.buttons["eventObject_v290_obj_three"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["邢、洺、磁三州为什么相继归降"].waitForExistence(timeout: 8))
+        let body = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "折成绢价取十分之二")).firstMatch
+        reach(body, in: app)
+        XCTAssertTrue(body.label.contains("磁州安玉"))
+        shot("v290-three-reading", app)
+    }
+
+    @MainActor func testV290TempleFestivalLinksEnninDiarySource() {
+        let app = openSearchEvent("圆仁记长安寺院七月供品移往兴唐观", id: "v290_festival_offerings")
+        XCTAssertTrue(app.staticTexts["会昌四年七月15日（844）"].exists)
+        let reading = app.buttons["eventObject_v290_obj_temples"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["会昌四年的钟声、巡礼与七月供养"].waitForExistence(timeout: 8))
+        shot("v290-temple-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let diary = app.buttons["source_v287_diary4"]
+        reach(diary, in: app)
+        XCTAssertLessThan(diary.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v290-temple-sources", app)
+    }
+
+    @MainActor func testV290DuMuCongratulationsLinksOriginalWork() {
+        let app = openSearchEvent("杜牧作《贺中书门下平泽潞启》", id: "v290_dumu_congratulates")
+        let reading = app.buttons["eventObject_v290_obj_writing"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["从杜牧的贺启看晚唐怎样书写战功"].waitForExistence(timeout: 8))
+        shot("v290-dumu-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let original = app.buttons["source_v290_congratulations"]
+        reach(original, in: app)
+        XCTAssertLessThan(original.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertEqual(app.staticTexts["sourceKind_v290_congratulations"].label, "古籍转录　shidianguji.com")
+    }
+
     @MainActor func testV289PrincessReturnShowsConflictingMonthsAndTitles() {
         let app = openSearchEvent("太和公主入长安", id: "v289_prin_return")
         XCTAssertTrue(app.staticTexts["会昌三年二至三月（843）"].exists)

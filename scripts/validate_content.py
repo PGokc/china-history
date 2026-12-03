@@ -6692,3 +6692,38 @@ if d['version'] >= 263:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V263 PASS: separated return dates, military reassignment reports, source conflicts, temple households, army stipends and five biographies')
+
+if d['version'] >= 264:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wuzong')
+ additions = [row for row in records.values() if row['id'].startswith('v290_')]
+ assert len(additions) == 45
+ assert {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} | {'v43t_zhaoyi'} <= set(ctx['events'])
+ assert all(row['sortYear'] == (843 if row['id'] in ('v290_xuan_in','v290_dumu_letter') else 844)
+            and row['peopleRoles'] and row['sources'] for row in additions)
+ assert records['v290_yang_mutiny']['year'] == '会昌四年正月1日（844）'
+ assert records['v290_taiyuan_recovered']['year'] == '会昌四年正月（844）'
+ assert records['v290_yang_execution']['year'] == '会昌四年二至三月（844）'
+ assert records['v290_three_report']['year'] == '会昌四年八月（844）'
+ assert records['v290_guo_execution']['year'] == '会昌四年九月（844）'
+ assert '成德王元逵' in records['v290_xing_defects']['body'] and '何弘敬' in records['v290_ming_defects']['body']
+ assert all(piece in items['v290_obj_relief']['body'] for piece in ('五州给复一年','免军队所过州县当年秋税','土团'))
+ assert all(piece in items['v290_obj_finance']['body'] for piece in ('一千一百一十四','一千二百一十四','每冬'))
+ assert '未得书信' in records['v290_niu_probe']['body']
+ assert '刘濛' in records['v290_hehuang']['body'] and 'v290_compare' in records['v290_hehuang']['sources']
+ assert 't_lujun_tang' in records['v290_leniency']['people']
+ assert 'v290_congratulations' in items['v290_obj_writing']['sources']
+ assert 'v290_obj_taiyuan' in records['v289_taiyuan_pay']['objects']
+ assert 'v290_obj_temples' in records['v43t_huichang_buddhism']['objects']
+ for key in ('taiyuan','three','surrender','relief','finance','temples','examine','after','writing'):
+  item = items['v290_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ for pid in ('t_ducong_tang','t_liuzhongying','t_wangyuankui','t_cuixuan_tang','t_guoyi_zhaoyi','t_dumu_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v290_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ print('V264 PASS: Taiyuan dates, three prefectures, surrender and sentencing, tax relief, competing count records and six biographies')
