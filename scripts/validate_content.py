@@ -6761,3 +6761,51 @@ if d['version'] >= 265:
   assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
  print('V265 PASS: distinct census, decree and travel dates, money and relief links, sourced count variants, guide headings and five biographies')
+
+if d['version'] >= 266:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ wu = contexts['t_wuzong']
+ xuan = contexts['t_xuanzong_late']
+ additions = {key for key in records if key.startswith('v292_')}
+ assert len(additions) == 54
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert additions <= set(wu['events'] + xuan['events'])
+ assert not additions.intersection(wu['events'], xuan['events'])
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] for key in additions)
+ for key, date, context in [
+  ('uncle_regent', '会昌六年三月20日（846）', wu),
+  ('wuzong_death', '会昌六年三月23日（846）', wu),
+  ('enthronement', '会昌六年三月26日（846）', xuan),
+  ('capital_temples', '会昌六年五月（846）', xuan),
+  ('temple_provinces', '大中元年闰三月（847）', xuan),
+  ('longdong_inscription', '大中元年二月10日（847）', xuan),
+  ('blocked_passage', '大中元年闰三月（847）', xuan),
+  ('ennin_lands', '大中元年九月10日（847）', xuan),
+  ('ennin_lodges', '大中元年九月19日（847）', xuan),
+  ('wu_petition', '大中元年九月（847）', xuan),
+  ('wu_report', '大中元年十二月（847）', xuan),
+ ]:
+  assert records['v292_' + key]['year'] == date
+  assert 'v292_' + key in context['events']
+ for key in ('handoff', 'restore', 'relief', 'cash', 'route', 'longdong', 'rites',
+             'review', 'exams', 'grain', 'duanling'):
+  item = items['v292_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections'] is True
+  sections = item['body'].split('\n\n')
+  assert len(sections) == 6 and min(map(len, sections[1::2])) > 45
+  assert any(item['id'] in records[eid]['objects'] for eid in additions)
+ assert items['v292_obj_route']['symbol'] == 'doc.text'
+ assert items['v292_obj_longdong']['sources'][:2] == ['v292_longdong', 'v292_rubbing']
+ assert {'v292_obj_cash', 'v291_obj_coin'} <= set(records['v292_new_coin']['objects'])
+ assert any(row['person'] == 't_wuzong' and row['id'] == 'v292_duanling' and
+            'v292_tomb' in row['sources'] for row in d['tombs'])
+ assert any(row['from'] == 't_xuanzong_late' and row['to'] == 't_zheng_xiaoming' and
+            row['kind'] == 'mother' for row in d['familyLinks'])
+ for pid in ('t_zheng_xiaoming', 't_wang_xianfei_wuzong', 't_lushang_tang', 't_mazhi_tang',
+             't_wuruna', 't_zhangyong_ennin'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v292_')]
+  assert len(chapters) == 6 and pid in xuan['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ print('V266 PASS: 54 chronologically assigned events, 11 guides, six biographies, Duanling and sourced chronology variants')

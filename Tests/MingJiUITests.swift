@@ -6614,6 +6614,117 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV292SuccessionKeepsAccessionAndDeathSeparate() {
+        let app = openSearchEvent("编年记宣宗丁卯即位", id: "v292_enthronement")
+        XCTAssertTrue(app.staticTexts["会昌六年三月26日（846）"].exists)
+        shot("v292-accession", app)
+        let guide = app.buttons["eventObject_v292_obj_handoff"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["皇太叔怎样接掌军国政事"].waitForExistence(timeout: 8))
+        let death = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "至甲子，武宗去世")).firstMatch
+        reach(death, in: app)
+        XCTAssertTrue(death.exists)
+        shot("v292-succession-guide", app)
+    }
+
+    @MainActor func testV292TempleEdictsSeparateCapitalAndProvincialRepair() {
+        let app = openSearchEvent("诏准州府旧寺依条件复修住持", id: "v292_temple_provinces")
+        XCTAssertTrue(app.staticTexts["大中元年闰三月（847）"].exists)
+        let guide = app.buttons["eventObject_v292_obj_restore"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["宣宗复寺分几步"].waitForExistence(timeout: 8))
+        let capital = app.staticTexts["会昌六年先调整京师"]
+        reach(capital, in: app)
+        XCTAssertTrue(capital.exists)
+        shot("v292-temple-edicts", app)
+    }
+
+    @MainActor func testV292LongdongLinksToMuseumResearch() {
+        let app = openSearchEvent("荣县龙洞弥勒像记题作会昌七年", id: "v292_longdong_inscription")
+        XCTAssertTrue(app.staticTexts["大中元年二月10日（847）"].exists)
+        let guide = app.buttons["eventObject_v292_obj_longdong"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["荣县龙洞题记为何写会昌七年"].waitForExistence(timeout: 8))
+        reach(app.staticTexts["再对读两个纪年"], in: app)
+        shot("v292-longdong-guide", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v292_longdong"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertTrue(app.staticTexts["sourceKind_v292_longdong"].label.contains("dpm.org.cn"))
+        shot("v292-longdong-sources", app)
+    }
+
+    @MainActor func testV292CashOrdersSeparatePayAndCirculation() {
+        let app = openSearchEvent("官俸用钱调整从三月一日起算", id: "v292_cash_pay")
+        XCTAssertTrue(app.staticTexts["会昌六年三月1日（846）"].exists)
+        let guide = app.buttons["eventObject_v292_obj_cash"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["会昌末钱令如何落地"].waitForExistence(timeout: 8))
+        let circulation = app.staticTexts["拟改何时通行的旧钱"]
+        reach(circulation, in: app)
+        XCTAssertTrue(circulation.exists)
+        shot("v292-cash-guide", app)
+    }
+
+    @MainActor func testV292DuanlingCanBeFoundInSearch() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("唐武宗端陵")
+        let tomb = app.buttons["search_tomb_v292_duanling"]
+        guard tomb.waitForExistence(timeout: 10) else { return XCTFail("唐武宗端陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 8))
+        let location = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "三原县徐木原")).firstMatch
+        reach(location, in: app)
+        XCTAssertTrue(location.exists)
+        shot("v292-duanling", app)
+    }
+
+    @MainActor func testV292EnninArrivalKeepsAshoreAndLodgingSeparate() {
+        let app = openSearchEvent("圆仁在博多入住鸿胪馆", id: "v292_ennin_lodges")
+        XCTAssertTrue(app.staticTexts["大中元年九月19日（847）"].exists)
+        let guide = app.buttons["eventObject_v292_obj_route"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts["圆仁最后一次出海怎样成行"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        let arrival = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "十九日方入住鸿胪馆")).firstMatch
+        reach(arrival, in: app)
+        XCTAssertTrue(arrival.label.contains("十日在日本肥前松浦"))
+        shot("v292-ennin-arrival", app)
+    }
+
+    @MainActor func testV292WuRunaPetitionOpensBiography() {
+        let app = openSearchEvent("吴汝纳申诉，请召原覆按官对辨", id: "v292_wu_petition")
+        XCTAssertTrue(app.staticTexts["大中元年九月（847）"].exists)
+        let person = app.buttons["explore_t_wuruna"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "吴汝纳")
+        openArticle(in: app)
+        let section = app.staticTexts["吴湘案之前可知的任职"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v292-wuruna-reader", app)
+    }
+
     @MainActor func testV291TempleCensusLinksToSeparateDecreeStages() {
         let app = openSearchEvent("祠部清查寺院、兰若与僧尼", id: "v291_temple_census")
         XCTAssertTrue(app.staticTexts["会昌五年四至五月（845）"].exists)
