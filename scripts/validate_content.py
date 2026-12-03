@@ -1979,6 +1979,8 @@ if d['version']>=99:
   expected.extend(['slxj-zhidao-lingzhou-and-fuzhou-995-997','slxj-zhidao-recovery-and-supply-995-997','slxj-zhidao-accession-and-rubbings-995-997'])
  if d['version']>=319:
   expected.extend(['slxj-xianping-relief-and-money-998-1000','slxj-xianping-archives-and-northern-front-998-1000','slxj-xianping-chengdu-and-lingzhou-998-1000'])
+ if d['version']>=320:
+  expected.extend(['slxj-xianping-qingyuan-and-lingzhou-1001-1003','slxj-xianping-xiongzhou-and-wangdu-1001-1003','slxj-xianping-prefectural-government-and-books-1001-1003'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9184,3 +9186,33 @@ if d['version'] >= 319:
   sections=articles['v345_'+code]['sections']
   assert len(sections)==count and all(row['events'] and row['sources'] for row in sections)
  print('V319 PASS: Xianping events, dynasty chapters, biographies, conflicting war records and coin provenance verified')
+
+
+if d['version'] >= 320:
+ added={eid:row for eid,row in events.items() if eid.startswith('v346_')}
+ assert len(added)==46 and {event['sortYear'] for event in added.values()}=={1001,1002,1003}
+ assert {event['category'] for event in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(event['objects'] and event['peopleRoles'] and event['sources'] for event in added.values())
+ for eid, date in {
+  'qingyuan':'咸平四年九月乙亥（1001）',
+  'lingzhou':'咸平五年三月丁酉（《宋史》）（1002）',
+  'ling_liao':'统和二十年六月（1002）',
+  'market_open':'咸平五年四月癸巳（1002）',
+  'market_close':'咸平六年五月丙申（1003）',
+  'wang_posthumous':'咸平六年五月丁酉（1003）',
+  'three_bureaus':'咸平六年六月丁亥（1003）',
+ }.items():
+  assert added['v346_'+eid]['year']==date,eid
+ assert '白城' in added['v346_wangdu']['body'] and '四子' in added['v346_wang_posthumous']['body']
+ assert '户部使' in added['v346_wang_liao']['body'] and 'v346_liao81' in added['v346_wang_liao']['sources']
+ assert '上一年四月' in added['v346_sick']['impact']
+ assert '糊名' in added['v346_examination']['body']
+ stele=objects['v346_obj_stele']
+ assert set(stele['dynasties'])=={'qin','song_liao_xia_jin'} and not stele['isTopic']
+ assert stele['image']=='heritage_song_yishan_stele_cc' and 'CC BY-SA 4.0' in stele['note']
+ assert {'v346_stele','v346_register','v346_stele_photo','v346_stele_license'}<=set(stele['sources'])
+ assert 'v346_obj_stele' in events['v48q_fengshan']['objects']
+ for code in ('zheng_wenbao','pei_ji','he_chengju','wang_jizhong'):
+  sections=articles['v346_'+code]['sections']
+  assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
+ print('V320 PASS: 46 sourced events, sequenced frontier trade and campaigns, four biographies, eight readings and the licensed Yishan stele verified')

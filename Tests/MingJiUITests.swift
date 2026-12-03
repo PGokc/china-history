@@ -6801,6 +6801,63 @@ final class MingJiUITests: XCTestCase {
         shot("v344-tomb", app)
     }
 
+    @MainActor func testV346LingzhouReadingSeparatesFortressesFallAndReporting() {
+        let app = openSearchEvent("李继迁攻陷灵州，知州裴济身死", id: "v346_lingzhou")
+        XCTAssertTrue(app.staticTexts["咸平五年三月丁酉（《宋史》）（1002）"].exists)
+        openEventGuide("v346_obj_west", title: "从清远军失守到灵州城陷", in: app)
+        assertReadingText("1001年李继迁先围清远军", also: "青冈寨守军", in: app)
+        assertReadingText("1002年李继迁攻陷灵州", also: "裴济曾整合外围八镇", in: app)
+        shot("v346-lingzhou", app)
+    }
+
+    @MainActor func testV346MarketReadingSeparatesOpeningClosureAndTradingAtFuzhou() {
+        let app = openSearchEvent("宋罢雄州榷场", id: "v346_market_close")
+        XCTAssertTrue(app.staticTexts["咸平六年五月丙申（1003）"].exists)
+        openEventGuide("v346_obj_trade", title: "雄州榷场为何一度重开，又在次年停办", in: app)
+        assertReadingText("辽新城都监种坚来文", also: "在四月准雄州复市", in: app)
+        assertReadingText("五月诏罢雄州榷场", also: "唐龙镇居民到府州互市", in: app)
+        shot("v346-market", app)
+    }
+
+    @MainActor func testV346WangReadingLinksPosthumousOfficeWithCaptivity() {
+        let app = openSearchEvent("宋廷依战报追赠王继忠", id: "v346_wang_posthumous")
+        openEventGuide("v346_obj_wangdu", title: "望都陷敌后，宋廷为何追赠王继忠", in: app)
+        assertReadingText("以王继忠已经阵亡处置", also: "被俘后受萧太后授职", in: app)
+        assertReadingText("宋方后来收到王继忠传来的通和消息", also: "1004年传达和议", in: app)
+        shot("v346-wangdu", app)
+    }
+
+    @MainActor func testV346JailReadingPreservesBothDatesAndReviewProcedure() {
+        let app = openSearchEvent("王禹偁建议置病囚院", id: "v346_sick")
+        openEventGuide("v346_obj_jail", title: "困病的囚人，州县怎样安排", in: app)
+        assertReadingText("把这一条系在1001年", also: "1000年四月已置病囚院", in: app)
+        assertReadingText("长吏与佐职官同录问", also: "复核案情与囚供", in: app)
+        shot("v346-jail", app)
+    }
+
+    @MainActor func testV346SchoolReadingDistinguishesTestsAndPrefecturalMaps() {
+        let app = openSearchEvent("宋廷殿试糊名校卷", id: "v346_examination")
+        openEventGuide("v346_obj_books", title: "从九经赐书到糊名校卷", in: app)
+        assertReadingText("陈恕知贡举", also: "王曾又得甲科", in: app)
+        assertReadingText("建议闰年图由职方收存", also: "每十年画全路图", in: app)
+        shot("v346-books", app)
+    }
+
+    @MainActor func testV346QinTourOpensSongSteleAndPhotoCredit() {
+        let app = openSearchEvent("泰山封禅与东方巡行", id: "v48q_fengshan")
+        openEventGuide("v346_obj_stele", title: "北宋重刻峄山刻石", in: app)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v346-stele", app)
+        assertReadingText("993年郑文宝", also: "宋代新刻石面", in: app)
+        assertReadingText("摄影 Kcx36", also: "CC BY-SA 4.0", in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let license = app.buttons["source_v346_stele_license"]
+        revealAboveTabBar(license, in: app)
+        shot("v346-stele-license", app)
+    }
+
     @MainActor func testV345DynastyContentsSearchAndOpenCoinReading() {
         let app = launch(enterFamily: false)
         let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
