@@ -6736,6 +6736,103 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV314WhiteHorseSeparatesNamedDecreeAndChronicleCount() {
+        let app = openSearchEvent("朝廷下七臣赐死诏", id: "v314_baima")
+        XCTAssertTrue(app.staticTexts["天祐二年六月1日（905）"].exists)
+        shot("v314-baima-event", app)
+        openEventGuide("v314_obj_baima", title: "从太常任命到白马驿，洛阳朝班怎样被清洗", in: app)
+        assertReadingText("整饬文武俸料", also: "贬官名录", in: app)
+        assertReadingText("七名可以逐一核对", also: "没有随附全名册", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let chronicle = app.buttons["source_v314_chron"]
+        revealAboveTabBar(chronicle, in: app)
+        XCTAssertTrue(chronicle.label.contains("《资治通鉴》"))
+        shot("v314-baima-source", app)
+    }
+
+    @MainActor func testV314SikongCollectionSeparatesEditionAndAttribution() {
+        let app = openSearchEvent("司空图被召到洛阳", id: "v314_sikong")
+        openEventGuide("v314_obj_collected", title: "南宋眉山刻本《司空表圣文集》", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("第01069号", also: "宋中期四川眉山刻", in: app)
+        assertReadingText("长期题为司空图", also: "作者均有争论", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        shot("v314-sikong-edition", app)
+        sources.tap()
+        let catalogue = app.buttons["source_v314_rare"]
+        revealAboveTabBar(catalogue, in: app)
+        XCTAssertTrue(catalogue.label.contains("国家珍贵古籍"))
+        shot("v314-sikong-catalogue", app)
+    }
+
+    @MainActor func testV314HelingSearchShowsBurialWithoutExactModernPin() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("唐昭宗和陵")
+        let tomb = app.buttons["search_tomb_v314_heli_tomb"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("唐昭宗和陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["唐河南府缑氏县令兼掌和陵。今陵址有待考古资料互证。"].exists)
+        assertReadingText("均记昭宗葬于和陵", also: "兼和陵台令", in: app)
+        shot("v314-heling", app)
+    }
+
+    @MainActor func testV314RitualCancellationKeepsLunarAndCivilYears() {
+        let app = openSearchEvent("郊礼改期之后终被罢停", id: "v314_cancel")
+        XCTAssertTrue(app.staticTexts["天祐二年十二月27日（906）"].exists)
+        openEventGuide("v314_obj_rites", title: "昭宗葬仪和哀帝郊祀为何走向不同", in: app)
+        let heading = app.staticTexts["谁负责秋季郊祀的用具"]
+        revealAboveTabBar(heading, in: app)
+        assertReadingText("张文蔚、杨涉分掌祭器", also: "车辂与仪仗", in: app)
+        shot("v314-ritual-materials", app)
+        assertReadingText("原定十月，后来改十一月", also: "正式下诏罢郊", in: app)
+    }
+
+    @MainActor func testV314RegionalReadingShowsWhereTheZhaoBrothersWent() {
+        let app = openSearchEvent("赵匡明退出江陵", id: "v314_jiang_move")
+        XCTAssertTrue(app.staticTexts["天祐二年九月11日（905）"].exists)
+        openEventGuide("v314_obj_xiangyang", title: "襄阳与江陵为什么在同一秋先后易手", in: app)
+        assertReadingText("在阴谷口一带架浮梁", also: "襄阳城外迎战", in: app)
+        assertReadingText("赵匡凝沿汉水转往广陵", also: "终于抵成都", in: app)
+        let zhao = app.buttons["explore_t_zhaokuangming"]
+        revealAboveTabBar(zhao, in: app)
+        shot("v314-xiangyang-journeys", app)
+        zhao.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "赵匡明")
+        shot("v314-zhao-profile", app)
+    }
+
+    @MainActor func testV314TangChapterLeadsToTributeAndMilitarySupply() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_tang-aidi-regions-905"]
+        reach(chapter, in: app, attempts: 22)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v314_obj_grain"]
+        revealAboveTabBar(reading, in: app)
+        shot("v314-tang-chapter", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["从福建停贡橄榄到淮上雨潦，军政如何支用物资"].waitForExistence(timeout: 8))
+        assertReadingText("继续供进蜡面茶", also: "橄榄子", in: app)
+        assertReadingText("未拿到冬服", also: "缺木材", in: app)
+        shot("v314-tribute-and-supply", app)
+    }
+
     @MainActor func testV313ForcedMigrationLinksResidentsAndTimberRoutes() {
         let app = openSearchEvent("长安士民被驱东迁", id: "v313_civilian_removal")
         XCTAssertTrue(app.staticTexts["天复四年正月22日（904）"].exists)

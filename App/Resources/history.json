@@ -1,5 +1,5 @@
 {
-  "version": 287,
+  "version": 288,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4097,7 +4097,13 @@
       "parent": "t_zhaozong",
       "sources": [
         "v43t_jts20b",
-        "v43t_jwds143"
+        "v43t_jwds143",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ],
       "dynasty": "tang"
     },
@@ -4599,7 +4605,13 @@
       "parent": null,
       "sources": [
         "v43t_jts179",
-        "v43t_jts20b"
+        "v43t_jts20b",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ],
       "dynasty": "tang"
     },
@@ -12465,7 +12477,12 @@
       "parent": "fd_wu_xingmi",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue"
       ],
       "dynasty": "five_dynasties"
     },
@@ -34547,7 +34564,13 @@
         "v310_old",
         "v308_new",
         "v310_consorts",
-        "v310_princes"
+        "v310_princes",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ]
     },
     {
@@ -34567,7 +34590,10 @@
         "v310_old",
         "v308_new",
         "v310_consorts",
-        "v310_princes"
+        "v310_princes",
+        "v314_chron",
+        "v314_old",
+        "v314_new"
       ]
     },
     {
@@ -35128,7 +35154,12 @@
         "v313_liang",
         "v313_cui",
         "v313_late",
-        "v313_pei"
+        "v313_pei",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li"
       ]
     },
     {
@@ -35149,7 +35180,13 @@
         "v308_new",
         "v313_liang",
         "v313_cui",
-        "v313_late"
+        "v313_late",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ]
     },
     {
@@ -35212,6 +35249,155 @@
         "v313_liang",
         "v313_cui",
         "v313_zhu"
+      ]
+    },
+    {
+      "id": "t_lizhen_xuanwu",
+      "name": "李振",
+      "call": "从汴州掌书记到出镇青州的朱全忠幕僚",
+      "summary": "参与昭宗遇害前的洛阳密议，905年出管青州，又为诛逐朝士献议。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_wang"
+      ]
+    },
+    {
+      "id": "t_zhangwenwei",
+      "name": "张文蔚",
+      "call": "主管度支、参与郊礼筹备的哀帝朝宰相",
+      "summary": "天祐二年入相，判度支，参与核办郊祀用器。旧五代史记他曾为一批遭贬的朝臣申解。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
+      ]
+    },
+    {
+      "id": "t_zhangtingfan",
+      "name": "张廷范",
+      "call": "从汴州军吏到掌太常礼乐的朝臣",
+      "summary": "迁洛时督办御营。天祐二年出任太常卿，参与修乐悬和预备仪仗车辂，后来与柳璨同被贬杀。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_chron"
+      ]
+    },
+    {
+      "id": "t_sikongtu",
+      "name": "司空图",
+      "call": "归居王官谷、以辨味论诗的晚唐文人",
+      "summary": "曾任礼部员外郎知制诰，归居王官谷。哀帝时一度被召到洛阳，又获准返乡。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate"
+      ]
+    },
+    {
+      "id": "t_zhaokuangning",
+      "name": "赵匡凝",
+      "call": "由襄阳主持忠义军、败后奔广陵的节帅",
+      "summary": "继赵德諲领襄州，继续向唐廷纳贡。朱全忠发兵攻襄阳，兵败后沿汉水避往淮南。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "id": "t_zhaokuangming",
+      "name": "赵匡明",
+      "call": "受命主江陵、撤军后入西川的荆南将领",
+      "summary": "赵匡凝之弟。903年后主持荆南军府，905年撤出江陵，由西川王建接纳。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "id": "t_yangshihou",
+      "name": "杨师厚",
+      "call": "从青州围军转攻荆襄的汴将",
+      "summary": "参与进取青州，905年为朱全忠前军渡汉水夺襄阳，后掌山南东道。",
+      "dynasty": "tang",
+      "era": "晚唐五代",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v313_wang"
       ]
     }
   ],
@@ -51499,6 +51685,84 @@
       "title": "洛阳市考古研究院·含嘉仓、回洛仓窖保护",
       "url": "https://lykgyjy.cn/wenwubaohu/710.html",
       "note": "介绍两处仓储遗址及保护工程。"
+    },
+    {
+      "id": "v314_chron",
+      "title": "《资治通鉴》卷二六五·天祐二年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+      "note": "记天祐二年诸王遇害、白马驿、荆襄易手、淮南交接和岁末停郊。"
+    },
+    {
+      "id": "v314_old",
+      "title": "《旧唐书》卷二十下·哀帝本纪",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷20下",
+      "note": "载和陵葬仪、诏令、官员调动、福建贡物和东都礼仪的变更。"
+    },
+    {
+      "id": "v314_new",
+      "title": "《新唐书》卷十·哀帝本纪",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷010#哀帝",
+      "note": "对读宗室遇害、贬杀大臣、新旧宫名与年末停郊的纪事。"
+    },
+    {
+      "id": "v314_zhao",
+      "title": "《新唐书》卷一八六·赵匡凝传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷186#趙匡凝",
+      "note": "记赵氏兄弟分领襄阳、江陵、运输贡赋及各自出奔。"
+    },
+    {
+      "id": "v314_yang",
+      "title": "《旧五代史》卷二十二·杨师厚传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷22#楊師厚",
+      "note": "载任汴军牙将、攻青州与沿汉水攻取襄阳。"
+    },
+    {
+      "id": "v314_li",
+      "title": "《旧五代史》卷十八·李振与张文蔚传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷18",
+      "note": "对照李振与白马驿、张文蔚入相及后来参与传禅的记载。"
+    },
+    {
+      "id": "v314_court",
+      "title": "《新唐书》卷二二三下·柳璨传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷223下#柳璨",
+      "note": "记柳璨入相、以灾异劾官及被杀。"
+    },
+    {
+      "id": "v314_cui",
+      "title": "《新唐书》卷一九四·司空图传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷194#司空圖",
+      "note": "记其科第、仕宦、去居王官谷及朱全忠代唐前后两次征召。"
+    },
+    {
+      "id": "v314_letters",
+      "title": "司空图《与李生论诗书》·四部丛刊本",
+      "url": "https://www.shidianguji.com/book/SBCK176/chapter/SBCK176_18",
+      "note": "收于《司空表圣文集》卷二，讨论诗歌的辨味及全篇的得失。"
+    },
+    {
+      "id": "v314_rare",
+      "title": "第一批国家珍贵古籍名录·01069",
+      "url": "https://guji.library.hb.cn/gywm/gjzggjml/202401/P020240123406888489282.pdf#page=105",
+      "note": "著录国家图书馆藏南宋中期四川眉山刻唐六十家集本《司空表圣文集》十卷。"
+    },
+    {
+      "id": "v314_debate",
+      "title": "陈尚君《〈二十四诗品〉伪书说再证》",
+      "url": "https://www.gdwx.fudan.edu.cn/b5/fe/c3811a112126/page.htm",
+      "note": "从早期书目、征引和相关版本出发，质疑《二十四诗品》的司空图署名。"
+    },
+    {
+      "id": "v314_white",
+      "title": "《太平寰宇记》卷九·滑州与白马县",
+      "url": "https://ctext.org/wiki.pl?chapter=189707&if=gb&remap=gb",
+      "note": "宋代地理记载，可查白马县、白马津和古滑城的关系。"
+    },
+    {
+      "id": "v314_walls",
+      "title": "湖北省文化和旅游厅·省级文物保护单位名录",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202306/t20230625_4721281.shtml",
+      "note": "名录列襄阳城现存城墙为明代，注明其以襄阳城墙之名列全国重点文物保护单位。"
     }
   ],
   "relations": [
@@ -58755,7 +59019,9 @@
       "objects": [
         "v313_obj_migration",
         "v313_obj_luoyang",
-        "v216_obj_gate"
+        "v216_obj_gate",
+        "v314_obj_heli",
+        "v314_obj_rites"
       ]
     },
     {
@@ -58773,6 +59039,9 @@
       ],
       "sources": [
         "v43t_jts20b"
+      ],
+      "objects": [
+        "v314_obj_baima"
       ]
     },
     {
@@ -74901,7 +75170,10 @@
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v314_obj_huainan"
+      ]
     },
     {
       "id": "v54_reign_fd_wu_wo_a",
@@ -74923,7 +75195,10 @@
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v314_obj_huainan"
+      ]
     },
     {
       "id": "v54_reign_fd_wu_wo_b",
@@ -202772,7 +203047,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v313_obj_jiangling"
+        "v313_obj_jiangling",
+        "v314_obj_xiangyang"
       ]
     },
     {
@@ -203318,7 +203594,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v313_obj_jiangling"
+        "v313_obj_jiangling",
+        "v314_obj_xiangyang"
       ]
     },
     {
@@ -203475,7 +203752,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v313_obj_luoyang"
+        "v313_obj_luoyang",
+        "v314_obj_baima"
       ]
     },
     {
@@ -203509,6 +203787,1621 @@
         "v312_obj_qinghai"
       ],
       "lunarYear": 904
+    },
+    {
+      "id": "v314_runzhou",
+      "kind": "历史事件",
+      "year": "天祐二年正月（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "润州城破，安仁义被送广陵处死",
+      "body": "安仁义与田頵起兵后守润州，杨行密劝降，许给行军副使而不让掌兵，安仁义未应。王茂章部终于攻入城中。",
+      "impact": "李德诚参与收降，安仁义与其子被押往广陵并处死。此前安与田頵起兵已有一年多。",
+      "people": [
+        "t_aidi",
+        "fd_wu_xingmi",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_wu_xingmi": "招降并围攻润州",
+        "fd_xuwen": "曾与王茂章合兵攻安仁义"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan",
+        "v313_obj_xuanzhou"
+      ]
+    },
+    {
+      "id": "v314_mu",
+      "kind": "历史事件",
+      "year": "天祐二年正月（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "陶雅救睦州，两浙将领多人被俘",
+      "body": "钱镠围睦州陈询，淮南派陶雅来救。顾全武、王球和钱氏从弟钱镒等进兵，两浙军战败，钱镒、王球被俘。",
+      "impact": "睦州陈询与降于淮南的衢州陈璋是两人，后来陶雅与陈璋又有婺州战事。",
+      "people": [
+        "t_aidi",
+        "t_taoya",
+        "fd_wy_qianliu",
+        "fd_gu_cheng",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_taoya": "淮南救兵主将",
+        "fd_wy_qianliu": "发两浙军攻睦州",
+        "fd_gu_cheng": "参与抵御陶雅",
+        "fd_wu_xingmi": "派陶雅救睦州"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_qing_replace",
+      "kind": "历史事件",
+      "year": "天祐二年正月11日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "朱全忠命李振代王师范主持青州",
+      "body": "王师范败降后曾权领淄青，仍在青州。天祐二年正月朱全忠命李振知青州事，另一道军府随后由李振实际主持。",
+      "impact": "请降、留下权领、派人接替三个阶段相距一年有余。师范到905年才离开青州。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "t_lizhen_xuanwu",
+        "t_wangshifan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "发换帅命令",
+        "t_lizhen_xuanwu": "奉命知青州事",
+        "t_wangshifan": "卸去青州军务"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_wang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima",
+        "v313_obj_qingzhou"
+      ]
+    },
+    {
+      "id": "v314_qing_move",
+      "kind": "历史事件",
+      "year": "天祐二年二月（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "王师范一家离青州西迁",
+      "body": "李振到青州后，王师范举家西行，过濮阳以素服乘驴，抵大梁见朱全忠。三月又领河阳节度。",
+      "impact": "他及家眷的移居与青州军府交给李振相连。王师范的个人任官后续另有朝诏可查。",
+      "people": [
+        "t_aidi",
+        "t_wangshifan",
+        "t_lizhen_xuanwu",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_wangshifan": "携家人西迁",
+        "t_lizhen_xuanwu": "到青州接管",
+        "t_zhuwen": "在大梁接待王师范"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_wang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v313_obj_qingzhou",
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_princes",
+      "kind": "历史事件",
+      "year": "天祐二年二月9日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "德王李裕等在洛阳九曲池遇害",
+      "body": "朱全忠命蒋玄晖宴昭宗诸子于九曲池并杀害。《资治通鉴》明列德王李裕等九人。《旧唐书》也记九王，未留葬所。",
+      "impact": "《新唐书》本纪列出七名，和编年详略有异。宴杀与昭宗葬和陵属于两件相隔不远的事。",
+      "people": [
+        "t_aidi",
+        "t_dewang_yu",
+        "t_jiangxuanhui",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_dewang_yu": "在九曲池遇害",
+        "t_jiangxuanhui": "召诸王赴宴并杀害",
+        "t_zhuwen": "下令处置昭宗诸子"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court",
+        "v314_obj_heli"
+      ]
+    },
+    {
+      "id": "v314_mourning_music",
+      "kind": "历史事件",
+      "year": "天祐二年二月10日（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "昭宗葬事期间，洛阳坊市停奏音乐",
+      "body": "旧纪录诏称启大行皇帝攒宫须按旧例禁坊市音乐，待二十日掩玄宫后恢复。诏令涉及京城里的公共音乐活动。",
+      "impact": "这组纪日可用于辨明停乐的时段，不能据诏令推定每一家场所执行情况。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_peishu_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "以皇太后身份参加后来发引祭礼",
+        "t_peishu_zhaozong": "此前受山陵礼仪使之命"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_heli"
+      ]
+    },
+    {
+      "id": "v314_e_taken",
+      "kind": "历史事件",
+      "year": "天祐二年二月11日（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "刘存攻下鄂州，杜洪失守",
+      "body": "朱全忠遣曹延祚助杜洪守鄂。淮南刘存继李神福主持围城后攻下鄂州，杜洪、曹延祚等被押往广陵处死。",
+      "impact": "《资治通鉴》详记押去广陵，《新唐书》只概括城陷及杜洪死。随后刘存出领鄂岳观察使。",
+      "people": [
+        "t_aidi",
+        "fd_wu_xingmi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_wu_xingmi": "遣刘存围城并授观察使",
+        "t_zhuwen": "遣曹延祚助守"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan",
+        "v313_obj_jiangling"
+      ]
+    },
+    {
+      "id": "v314_send",
+      "kind": "历史事件",
+      "year": "天祐二年二月18日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "昭宗灵驾发引，帝与太后门外送祭",
+      "body": "据旧纪，灵车起行，濮王以下从行，李柷和何太后在长乐门外祭奠后还宫。",
+      "impact": "此处史籍所称长乐门在随后五月门名诏中复名光政门。发引和抵陵不在同一天。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_he_zhaozong",
+        "t_zhangtingfan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "送葬于和陵的先帝",
+        "t_he_zhaozong": "门外参与祭礼",
+        "t_zhangtingfan": "先前奉命主持桥道与顿递"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_heli",
+        "v314_obj_rites",
+        "v216_obj_gate"
+      ]
+    },
+    {
+      "id": "v314_burial",
+      "kind": "历史事件",
+      "year": "天祐二年二月20日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "昭宗葬于和陵",
+      "body": "昭宗遇害后次年二月，两唐本纪和编年均记己酉葬和陵。旧纪还存庙乐和祔太庙记录。",
+      "impact": "和陵是官书所载陵号。随后缑氏县令兼陵台令，葬礼与日常管护的任命各有时间。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_he_zhaozong",
+        "t_peishu_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "葬于和陵",
+        "t_he_zhaozong": "参加发引送祭",
+        "t_peishu_zhaozong": "曾为山陵礼仪使"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_heli",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_musical_temple",
+      "kind": "历史事件",
+      "year": "天祐二年二月30日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "昭宗神主入太庙，礼院议庙舞",
+      "body": "旧纪记议迁太庙顺宗一室后，昭宗神主祔太庙，礼院奏用《咸宁之舞》。",
+      "impact": "神主祔庙、庙舞定名和遗体葬入和陵有不同的仪式目的和日期。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_peishu_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "神主祔庙",
+        "t_peishu_zhaozong": "襄办先帝陵事"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_heli"
+      ]
+    },
+    {
+      "id": "v314_reassign",
+      "kind": "历史事件",
+      "year": "天祐二年三月5日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "裴枢、崔远罢相，张文蔚参与政务",
+      "body": "旧纪同日载裴枢、崔远出知左、右仆射，独孤损出领静海，张文蔚入相判度支、杨涉判户部。《资治通鉴》分戊寅、甲申记数项任命。",
+      "impact": "这里用旧纪列三月制命。编年把裴枢对太常卿人选的反对，与数人先后失相职相联系。",
+      "people": [
+        "t_aidi",
+        "t_peishu_zhaozong",
+        "t_zhangwenwei",
+        "t_liucan",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_peishu_zhaozong": "罢相为左仆射",
+        "t_zhangwenwei": "入相兼判度支",
+        "t_liucan": "继续理政",
+        "t_zhuwen": "对裴枢的意见表示不满"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_ritual_office",
+      "kind": "历史事件",
+      "year": "天祐二年三月13日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "张廷范受太常卿之命，裴枢先前持议",
+      "body": "旧纪载和王傅张廷范为太常卿，四月又追叙裴枢反对他出掌太常。编年说裴枢认为张廷范以勋劳宜任方镇。",
+      "impact": "现存叙述可确定人选曾遭反对和最后成功受命，数道任命的解释应结合旧纪与列传。",
+      "people": [
+        "t_aidi",
+        "t_zhangtingfan",
+        "t_peishu_zhaozong",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhangtingfan": "由和王傅入掌太常",
+        "t_peishu_zhaozong": "反对任命",
+        "t_liucan": "借此争论中伤数名大臣"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_liguan",
+      "kind": "历史事件",
+      "year": "天祐二年四月（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "盖寓遗书劝李克用省营缮、薄赋敛",
+      "body": "河东都押牙盖寓病逝之前留书，劝李克用减少营建、减轻征敛并延纳才俊。据编年确记其卒及遗书。",
+      "impact": "这是幕僚对河东的政务建议。没有相应州县赋册，不能量化建议落实后的征收。",
+      "people": [
+        "t_aidi",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_likeyong": "收到盖寓遗书"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain"
+      ]
+    },
+    {
+      "id": "v314_guardian",
+      "kind": "历史事件",
+      "year": "天祐二年四月4日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "缑氏县令兼任和陵台令",
+      "body": "旧纪说朝廷令河南府缑氏县令兼充和陵台令、将所辖县升为赤县，距昭宗下葬未久。",
+      "impact": "能由诏书确定当时的责任归属。官署的职责不能直接指认今天地下墓室的位置。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "该陵所葬昭宗"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_heli",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_salary",
+      "kind": "历史事件",
+      "year": "天祐二年四月5日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "唐廷诏令文武官料钱从均，外差依次",
+      "body": "旧纪载诏以文武同体为由，称过去以所谓清浊区分文武，令逐月料钱均平，赴诸道差使依轮次安排。",
+      "impact": "这是具体的薪给和外差政令，所附朝议又涉及裴枢等人与朱全忠在任命上的冲突。",
+      "people": [
+        "t_aidi",
+        "t_peishu_zhaozong",
+        "t_liucan",
+        "t_zhangtingfan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_peishu_zhaozong": "诏文背景为太常任命争议",
+        "t_liucan": "以新诏斥裴枢等旧臣",
+        "t_zhangtingfan": "任命争论所指人选"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain",
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_drought",
+      "kind": "历史事件",
+      "year": "天祐二年四月7日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "宿麦未收且久旱，哀帝令减常膳",
+      "body": "旧纪录诏说秋播越冬的麦尚未收，天久不雨，担心祭礼所用谷物不够。自当月八日起避正殿、减通常御膳。",
+      "impact": "诏书说明朝廷对谷物收成与祭祀供需的担心，未载实收或百姓为此收到多少赈粮。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "受同月因宫中修缮而延后的册礼"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_comet",
+      "kind": "历史事件",
+      "year": "天祐二年四月12日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "西北见彗星，洛阳朝廷筹祈禳",
+      "body": "编年记庚子西北见彗星。旧纪另在五月朔记朝廷以星变不视朝，令在太清宫设黄箓道场、由三司支给。",
+      "impact": "星象的记载、官方祈禳与后来借灾异贬官是不同的行动，首先可核对记事时间和牵涉机构。",
+      "people": [
+        "t_aidi",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_liucan": "后来用占验主张贬逐朝士"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_gates",
+      "kind": "历史事件",
+      "year": "天祐二年五月4日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "洛阳宫门复旧名，长乐门改称光政门",
+      "body": "旧纪录改名诏，将长乐门复名光政、光范门称应天、重明门称兴教。另有宣仁、乾元等门与贞观殿的命名。",
+      "impact": "同一诏列出光政和应天两座门。前一年本纪用光政门书赦仪，结合宫城平面资料可辨两门方位，旧称也见于本纪。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_he_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "迁洛后曾在光政门赦改",
+        "t_he_zhaozong": "所居宫殿在当月完工"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v216_obj_gate"
+      ]
+    },
+    {
+      "id": "v314_queen_hall",
+      "kind": "历史事件",
+      "year": "天祐二年五月8日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "太后宫修毕，诏称积善宫",
+      "body": "旧纪先记四月因宫殿未完及暑热，何太后请延册期。五月有司报太后宫修毕，中书荐以积善为宫名。",
+      "impact": "积善宫名、太后册礼和同年岁末宫中遇害，各有具体日期。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_zhangtingfan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "新宫命名并待行册礼",
+        "t_zhangtingfan": "同日受命修郊祀所陈乐悬"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_court"
+      ]
+    },
+    {
+      "id": "v314_cheng_shrine",
+      "kind": "历史事件",
+      "year": "天祐二年五月9日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "赵匡凝请为故荆南帅成汭立祠",
+      "body": "赵匡凝为成汭请立祠宇，朝廷准行。此前成汭自江陵赴鄂败死，赵氏接领荆南。",
+      "impact": "这是一道准许立祠的记载。次年旧纪又载追赠成汭和杜洪并建祠的诏令，实际营建须另有材料。",
+      "people": [
+        "t_aidi",
+        "t_zhaokuangning",
+        "t_chengrui_jingnan",
+        "t_zhaokuangming"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaokuangning": "奏请为旧镇帅立祠",
+        "t_chengrui_jingnan": "拟奉祀的荆南前帅",
+        "t_zhaokuangming": "其时主持荆南"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang",
+        "v313_obj_jiangling"
+      ]
+    },
+    {
+      "id": "v314_ritual_materials",
+      "kind": "历史事件",
+      "year": "天祐二年五月12日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "朝廷分派祭服、祭器和仪仗的备办",
+      "body": "旧纪载南郊原定十月初九，柳璨掌制祭服，张文蔚、杨涉分掌祭器，太常卿张廷范负责仪仗与车辂。",
+      "impact": "典礼准备分由中书和太常等多处筹办，举行时间随后一再变更。",
+      "people": [
+        "t_aidi",
+        "t_zhangwenwei",
+        "t_zhangtingfan",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhangwenwei": "奉命分掌祭器",
+        "t_zhangtingfan": "掌仪仗及车辂",
+        "t_liucan": "掌祭衣祭服"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_grain"
+      ]
+    },
+    {
+      "id": "v314_demotions",
+      "kind": "历史事件",
+      "year": "天祐二年五月14日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "独孤损、裴枢、崔远等先遭贬逐",
+      "body": "旧纪在壬申录独孤损贬棣州、裴枢登州、崔远莱州制命。编年放在癸酉，之后再报多人贬外州和三人又贬远州。",
+      "impact": "此条采用旧纪纪日，具体罪名取自诏文，和柳璨、李振以官望及占验立论的记载有不同叙述角度。",
+      "people": [
+        "t_aidi",
+        "t_peishu_zhaozong",
+        "t_liucan",
+        "t_lizhen_xuanwu"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_peishu_zhaozong": "由仆射贬登州",
+        "t_liucan": "主张肃清朝臣",
+        "t_lizhen_xuanwu": "同朱全忠议逐朝官"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_baima",
+      "kind": "历史事件",
+      "year": "天祐二年六月1日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "朝廷下七臣赐死诏，滑州白马驿杀贬官",
+      "body": "六月朔诏裴枢、独孤损、崔远、陆扆、王溥、赵崇、王赞所在州县赐自尽。《旧唐书》记七人已到滑州，与《资治通鉴》所记对白马驿的处置相合。",
+      "impact": "编年另说三十余人同被杀投河。诏书七名和史家所述遇害规模可并列，其他受害者仍缺可核查的完整名单。",
+      "people": [
+        "t_aidi",
+        "t_peishu_zhaozong",
+        "t_zhuwen",
+        "t_lizhen_xuanwu",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_peishu_zhaozong": "七名有诏者之一",
+        "t_zhuwen": "下令处置贬官",
+        "t_lizhen_xuanwu": "献议排逐朝士",
+        "t_liucan": "此前借星变进言"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v314_white",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_official_travel",
+      "kind": "历史事件",
+      "year": "天祐二年六月5日（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "避乱官员受催，州县须派人监送入朝",
+      "body": "旧纪载朝令新任和曾任京官接诏三日内启行，所在州县不得留住，须派人监送。编年记李德裕孙李延古住平泉庄，逾期未到被责授。",
+      "impact": "京官入朝受户籍地和州县官约束，亲族还有因既有牵连再遭降级的案例。",
+      "people": [
+        "t_aidi",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_liucan": "当时仍居相位并主持太微宫"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_olives",
+      "kind": "历史事件",
+      "year": "天祐二年六月9日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "福建常贡停橄榄，保留蜡面茶",
+      "body": "旧纪录敕说过去由内侍在闽、因嗜好形成贡物，现恐劳民，今后停橄榄子，仍按例进蜡面茶。",
+      "impact": "停的是一项岁贡。《旧唐书》未录茶的贡额，此条不由品名推断整个产区负担。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "当时掌军政的梁王"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain"
+      ]
+    },
+    {
+      "id": "v314_lakes",
+      "kind": "历史事件",
+      "year": "天祐二年六月15日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "马殷修洞庭、青草旧祠后请赐额",
+      "body": "旧纪记湖南马殷修整岳州洞庭、青草一带四座旧祠，差人奏请名额，朝廷准若干所改定祠名。",
+      "impact": "这是唐廷与地方军府在祠庙礼制上的往来。现见同名祠址可能历代重修，原建筑要看建筑或考古年代。",
+      "people": [
+        "t_aidi",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_chu_mayin": "修旧祠并申请名额"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_expense",
+      "kind": "历史事件",
+      "year": "天祐二年七月4日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "朱全忠进钱助郊礼，朝廷赐记功碑文",
+      "body": "旧纪同日写颁《迎銮记功碑文》，令立于洛阳。朱全忠又进助郊礼钱三万贯。",
+      "impact": "这是传载一笔资助的数额，不能直接当成全次郊礼所费。郊礼后来罢行，材料如何处置仍有待别证。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "t_zhangwenwei"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "受碑文并出资助礼",
+        "t_zhangwenwei": "当时分掌郊祀祭器"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_wei_revolt",
+      "kind": "历史事件",
+      "year": "天祐二年七月13日（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "魏博牙将李公佺谋乱，焚府奔沧州",
+      "body": "编年记七月庚午夜，天雄军牙将李公佺与牙军谋乱。罗绍威察觉后，李公佺焚府并抢掠，出奔沧州。",
+      "impact": "这是随后魏博牙军大变以前的事件，军府城中的掠夺在罗氏掌镇时已经发生。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "与天雄节镇往来，后来介入魏博"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_chron",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court"
+      ]
+    },
+    {
+      "id": "v314_queen_book",
+      "kind": "历史事件",
+      "year": "天祐二年七月25日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "积善宫行皇太后册礼",
+      "body": "先前因修宫与暑热延期的太后册礼，于七月在积善宫举行，柳璨、苏循为使，礼后哀帝前往称贺。",
+      "impact": "随后太常奏请每月朔望起居之仪，册礼与平日的定期谒见另有安排。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "受册的皇太后",
+        "t_liucan": "任册礼使"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_court"
+      ]
+    },
+    {
+      "id": "v314_xiang_attack",
+      "kind": "历史事件",
+      "year": "天祐二年八月9日（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "杨师厚领前军攻荆襄，朱全忠继进",
+      "body": "朱全忠以赵匡凝东通淮南、西结王建为由，发武宁杨师厚先攻。己亥又自领大军随后进发。",
+      "impact": "同一月王建亦攻金州，不同军队在汉水与峡江附近争取据点，出兵并非起自一处。",
+      "people": [
+        "t_aidi",
+        "t_yangshihou",
+        "t_zhaokuangning",
+        "t_zhaokuangming",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_yangshihou": "统前军",
+        "t_zhaokuangning": "领襄州忠义军",
+        "t_zhaokuangming": "掌荆南军",
+        "fd_fs_wangjian": "同赵氏结盟"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang"
+      ]
+    },
+    {
+      "id": "v314_sikong",
+      "kind": "历史事件",
+      "year": "天祐二年八月（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "司空图被召到洛阳，后来归王官谷",
+      "body": "司空图此前弃官居虞乡王官谷，柳璨以诏相召。编年写司空图入朝坠笏失仪，后被诏放还。《新唐书》将其衰态记作自晦。",
+      "impact": "这是哀帝朝的一次征召。有关他在后梁建立前后受召的另一次叙述，可与传记分开读。",
+      "people": [
+        "t_aidi",
+        "t_sikongtu",
+        "t_liucan",
+        "t_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_sikongtu": "赴洛阳见后归山",
+        "t_liucan": "先召后奏放还",
+        "t_zhaozong": "在位时亦曾征用司空图"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate",
+        "v314_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_collected",
+        "v314_obj_baima"
+      ]
+    },
+    {
+      "id": "v314_han_bridge",
+      "kind": "历史事件",
+      "year": "天祐二年九月5日（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "杨师厚在阴谷口一带搭浮梁渡汉水",
+      "body": "先取唐、邓等七州后，朱全忠命杨师厚作浮梁，癸亥引军过汉。次日赵匡凝列兵抗击，未守住汉滨。",
+      "impact": "架梁、渡江与城外迎击各有纪日。荆襄治所的史书称谓不宜套用到今天现存城垣。",
+      "people": [
+        "t_aidi",
+        "t_yangshihou",
+        "t_zhaokuangning",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_yangshihou": "造浮梁、统兵渡汉",
+        "t_zhaokuangning": "列兵汉滨迎击",
+        "t_zhuwen": "命作浮梁"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v314_walls",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang"
+      ]
+    },
+    {
+      "id": "v314_burn_xiang",
+      "kind": "历史事件",
+      "year": "天祐二年九月8日（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "赵匡凝败走，焚襄阳府城",
+      "body": "赵匡凝在汉滨失利后焚毁府城，当夜带族属与所部沿汉水奔广陵。次日杨师厚入襄阳。",
+      "impact": "本纪、传记对随行规模写法不同。可以确认军府失去治所，以及赵氏部分家人和旧部依附淮南。",
+      "people": [
+        "t_aidi",
+        "t_zhaokuangning",
+        "t_yangshihou",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaokuangning": "败后携人往广陵",
+        "t_yangshihou": "随后入襄阳",
+        "fd_wu_xingmi": "安置赵匡凝"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang"
+      ]
+    },
+    {
+      "id": "v314_jiang_move",
+      "kind": "历史事件",
+      "year": "天祐二年九月11日（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "赵匡明退出江陵，所部随后入蜀",
+      "body": "荆南军失去襄州援助后，赵匡明率部离开江陵。传记称其子承规劝他不与兄同奔广陵，转往成都。",
+      "impact": "编年另载十一月到成都，王建以客礼相待。江陵随后由汴方贺瑰知留后。",
+      "people": [
+        "t_aidi",
+        "t_zhaokuangming",
+        "t_zhaokuangning",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaokuangming": "离荆南，后由王建接纳",
+        "t_zhaokuangning": "兄长先奔广陵",
+        "fd_fs_wangjian": "在成都接待赵匡明"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang"
+      ]
+    },
+    {
+      "id": "v314_wu_west",
+      "kind": "历史事件",
+      "year": "天祐二年九月（905）",
+      "sortYear": 905,
+      "category": "军事",
+      "title": "陶雅与陈璋得婺州，淮南分授新任",
+      "body": "陶雅与陈璋攻克婺州，俘刺史沈夏，随后被分别授歙、婺、衢、睦观察及副招讨的差遣。陈璋再攻暨阳时被两浙方习击退。",
+      "impact": "失守、接收州署与周边战事持续三个层面可以分开，不能据一次攻陷推称两浙全境归淮南。",
+      "people": [
+        "t_aidi",
+        "t_taoya",
+        "fd_wu_xingmi",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_taoya": "淮南攻婺州主将",
+        "fd_wu_xingmi": "分授州镇差遣",
+        "fd_wy_qianliu": "其部争婺州及暨阳"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_marshal",
+      "kind": "历史事件",
+      "year": "天祐二年十月1日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "朱全忠受诸道兵马元帅之命，别开幕府",
+      "body": "旧纪与编年记十月朔任朱全忠为诸道元帅并准另开府。敬翔劝其暂罢兵，朱全忠却由荆襄转向淮南。",
+      "impact": "十月元帅任命先于十一月议封魏国，诏书未使诸军镇实际停止相抗。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "受元帅命并继续南征",
+        "fd_wu_xingmi": "其军府成为汴军下一攻击方向"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court",
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_rain",
+      "kind": "历史事件",
+      "year": "天祐二年十月7日（905）",
+      "sortYear": 905,
+      "category": "经济",
+      "title": "枣阳雨潦，汴军乏冬衣与后续营材",
+      "body": "朱全忠赴淮，至枣阳遇大雨，又从申州向光州行进。编年说道路窄泞、士卒未着冬服而逃亡者多。后来接近寿州，清野又使筑围所需木料难得。",
+      "impact": "军期受衣服、运输和营材共同约束。史书没有可查总运量，本条据记述复原困难的先后。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "领军由荆襄赴淮",
+        "fd_wu_xingmi": "其所领州军据守光、寿"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v314_yang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_grain",
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_rename",
+      "kind": "历史事件",
+      "year": "天祐二年十月12日（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "太常议改昭宗谥号与庙号",
+      "body": "起居郎苏楷请重新议先帝谥，张廷范经太常上奏，唐廷从议，将昭宗庙号改为襄宗、另改谥号。",
+      "impact": "和陵安葬仍见当时所用昭宗庙号，后唐又恢复旧号。称谓、陵号、下葬时间要分别查读。",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_zhangtingfan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaozong": "先帝庙号被改",
+        "t_zhangtingfan": "以太常卿上奏新谥"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_heli",
+        "v314_obj_rites"
+      ]
+    },
+    {
+      "id": "v314_arrive_wo",
+      "kind": "历史事件",
+      "year": "天祐二年十月16日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "杨渥自宣州归广陵，先受淮南留后",
+      "body": "杨行密病重，周隐原劝宿将暂摄军府。严可求和徐温促派人到宣州召杨渥，杨渥到广陵后由父亲承制任为留后。",
+      "impact": "留后在杨行密尚在时授出。后来的正式节度使差遣，另经使者李俨承制。",
+      "people": [
+        "t_aidi",
+        "fd_wu_xingmi",
+        "fd_wu_wo",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_wu_xingmi": "命召长子并授留后",
+        "fd_wu_wo": "从宣州到广陵受命",
+        "fd_xuwen": "促发召牒"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_settle_shu",
+      "kind": "历史事件",
+      "year": "天祐二年十一月18日（905）",
+      "sortYear": 905,
+      "category": "社会",
+      "title": "赵匡明到成都，王建以客礼接纳",
+      "body": "编年先记九月赵匡明离荆南，十一月记抵成都。《新唐书》还叙其军分编诸都及王建授职。",
+      "impact": "出走、落脚与重新编入西川军队各有记录，不能从一次接见推定所有江陵居民都随之迁离。",
+      "people": [
+        "t_aidi",
+        "t_zhaokuangming",
+        "fd_fs_wangjian",
+        "t_zhaokuangning"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhaokuangming": "由荆南到成都",
+        "fd_fs_wangjian": "以宾客礼待来投者",
+        "t_zhaokuangning": "已走另一条路往淮南"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_xiangyang"
+      ]
+    },
+    {
+      "id": "v314_refuse_envoy",
+      "kind": "历史事件",
+      "year": "天祐二年十一月（905）",
+      "sortYear": 905,
+      "category": "文化",
+      "title": "韦庄拟辞，西川拒接唐廷告哀使",
+      "body": "昭宗死后，赴蜀告哀使司马卿到这一年冬才进入蜀境。编年载韦庄替王建筹划，由王宗绾向使者陈说此前奏表不得回报，司马卿遂返。",
+      "impact": "告哀是朝廷向地方传递大丧的公事。西川的答辞、记述中的表章数目和使节无法继续行进可分别核对。",
+      "people": [
+        "t_aidi",
+        "fd_fs_wangjian",
+        "t_weizhuang",
+        "t_zhaozong"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_fs_wangjian": "拒接由洛阳来的告哀使",
+        "t_weizhuang": "为回辞筹划",
+        "t_zhaozong": "告哀所指已故先帝"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_heli",
+        "v314_obj_court"
+      ]
+    },
+    {
+      "id": "v314_huainan_succession",
+      "kind": "历史事件",
+      "year": "天祐二年十一月26日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "杨行密去世，李俨承制授杨渥节度",
+      "body": "吴王杨行密卒，诸将请宣谕使李俨承制授杨渥淮南节度使、东南诸道行营都统等职，并封弘农郡王。",
+      "impact": "《新五代史》记杨渥以弘农郡王继统，史书后来的吴君称号与这道授权的官职需要区分。",
+      "people": [
+        "t_aidi",
+        "fd_wu_xingmi",
+        "fd_wu_wo",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "fd_wu_xingmi": "卒于淮南",
+        "fd_wu_wo": "由留后受正式差遣",
+        "fd_xuwen": "参与军府更替"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_huainan"
+      ]
+    },
+    {
+      "id": "v314_nine",
+      "kind": "历史事件",
+      "year": "天祐二年十一月27日（905）",
+      "sortYear": 905,
+      "category": "政治",
+      "title": "朝命以二十一道为魏国，并加九锡",
+      "body": "唐廷诏朱全忠为相国，拟以宣武、天平、天雄等二十一道为魏国，进魏王并加九锡。朱全忠以进程迟缓为由辞让。",
+      "impact": "魏国是此时文书所拟封域，受禅建梁尚在后来。诏列诸道和当地实际听令程度有别。",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "t_liucan",
+        "t_jiangxuanhui"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhuwen": "受议封魏王、辞九锡",
+        "t_liucan": "参与拟议",
+        "t_jiangxuanhui": "参与安排名号和礼序"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court"
+      ]
+    },
+    {
+      "id": "v314_petition_abdication",
+      "kind": "历史事件",
+      "year": "天祐二年十二月10日（906）",
+      "sortYear": 906,
+      "category": "政治",
+      "title": "柳璨携传禅意赴大梁，朱全忠拒受",
+      "body": "朱全忠先怒于进号仪式的耗时，又疑元帅属官商议推迟。哀帝命柳璨前往大梁转达传禅之意，朱全忠未受。",
+      "impact": "时间虽属天祐二年十二月，甲午已经在西历906年初。真正交出帝位在天祐四年。",
+      "people": [
+        "t_aidi",
+        "t_liucan",
+        "t_zhuwen",
+        "t_jiangxuanhui"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_liucan": "赴大梁转达传禅意向",
+        "t_zhuwen": "拒受",
+        "t_jiangxuanhui": "此前往大梁说明缘由"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court"
+      ],
+      "lunarYear": 905
+    },
+    {
+      "id": "v314_jiang_killed",
+      "kind": "历史事件",
+      "year": "天祐二年十二月11—13日（906）",
+      "sortYear": 906,
+      "category": "政治",
+      "title": "蒋玄晖得罪被杀，枢密重作安排",
+      "body": "《旧唐书》在乙未写处斩之敕，《通鉴》则记乙未收狱、丁酉处死。同案的丰德库使应顼与尚食使朱建武亦遭杀。",
+      "impact": "诏与执行可按两种纪载分读。朝廷随后另安排宣徽及枢密公事，参与昭宗遇害的蒋玄晖也在改朝以前被杀。",
+      "people": [
+        "t_aidi",
+        "t_jiangxuanhui",
+        "t_zhuwen",
+        "t_liucan"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_jiangxuanhui": "先被捕，旋遭杀",
+        "t_zhuwen": "不信其说明并下令清洗",
+        "t_liucan": "一同受到告发"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court"
+      ],
+      "lunarYear": 905
+    },
+    {
+      "id": "v314_no_dispatch",
+      "kind": "历史事件",
+      "year": "天祐二年十二月17日（906）",
+      "sortYear": 906,
+      "category": "社会",
+      "title": "朝令宫人停止传诏和参随视朝",
+      "body": "旧纪以重定延英视事的日子为由另立规则，编年同日明确记罢宫人宣传诏命及参随。此事跟随枢密、宣徽机关调整。",
+      "impact": "903年诛逐宦官之后，宫人曾负传诏之责。到此时她们进出议事和传递文书的权力又被收回。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "当时仍在宫中",
+        "t_zhuwen": "控制调整中的朝廷近职"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v312_chron",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court",
+        "v313_obj_capital"
+      ],
+      "lunarYear": 905
+    },
+    {
+      "id": "v314_he_death",
+      "kind": "历史事件",
+      "year": "天祐二年十二月24—25日（906）",
+      "sortYear": 906,
+      "category": "政治",
+      "title": "何太后在积善宫遇害",
+      "body": "《新唐书》记戊申朱全忠弑皇太后，《通鉴》记己酉朱全忠密令人害太后于积善宫。宫人阿秋、阿虔也遭处死。",
+      "impact": "处死日期两书相差一天。宫人参与向蒋玄晖传话的记载与对太后的诬告应区分阅读。",
+      "people": [
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_he_zhaozong": "在积善宫被杀",
+        "t_zhuwen": "据编年密令其党行事"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court",
+        "v314_obj_rites"
+      ],
+      "lunarYear": 905
+    },
+    {
+      "id": "v314_cancel",
+      "kind": "历史事件",
+      "year": "天祐二年十二月27日（906）",
+      "sortYear": 906,
+      "category": "文化",
+      "title": "郊礼改期之后终被罢停",
+      "body": "朝廷以宫禁内乱为由，停止原定来年正月上辛日谒郊庙之礼。该礼最初已备祭服、祭器和车辂，又数次更期。",
+      "impact": "准备礼器、排定礼日和举行礼仪各有证据，天祐二年所准备的这场郊礼最终取消。",
+      "people": [
+        "t_aidi",
+        "t_zhangtingfan",
+        "t_zhangwenwei",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_zhangtingfan": "此前负责仪仗及车辂",
+        "t_zhangwenwei": "此前分掌祭器",
+        "t_zhuwen": "质疑是否借行礼延迟传禅"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_rites",
+        "v314_obj_court"
+      ],
+      "lunarYear": 905
+    },
+    {
+      "id": "v314_end_can",
+      "kind": "历史事件",
+      "year": "天祐二年十二月30日（906）",
+      "sortYear": 906,
+      "category": "政治",
+      "title": "柳璨与张廷范同日被杀",
+      "body": "前一日，柳璨贬登州刺史，张廷范贬莱州司户。甲寅柳璨在上东门外被斩、张廷范在市中被杀。",
+      "impact": "两人先前参与太常与传禅礼议，处分发生于何太后遇害、罢郊礼之后。",
+      "people": [
+        "t_aidi",
+        "t_liucan",
+        "t_zhangtingfan",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_aidi": "在位皇帝",
+        "t_liucan": "贬后遇害",
+        "t_zhangtingfan": "贬后被杀",
+        "t_zhuwen": "主导清除近臣"
+      },
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v314_obj_court",
+        "v314_obj_baima"
+      ],
+      "lunarYear": 905
     }
   ],
   "objects": [
@@ -221316,6 +223209,235 @@
         "v313_zhang",
         "v216_gate"
       ]
+    },
+    {
+      "id": "v314_obj_baima",
+      "title": "从太常任命到白马驿，洛阳朝班怎样被清洗",
+      "subtitle": "裴枢、柳璨、李振与诏令留下的次序",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "一项太常卿任命为何引发争议\n\n张廷范受朱全忠信任，有军府经历，又被旧纪记为熟悉音律。裴枢认为可使其领方镇，对任他掌太常有异议。三月裴枢、崔远去相职，独孤损出领静海。旧官没有同时下狱，仍有一段降调和继续承担差事的过程。\n\n从彗星到贬书，朝中怎样形成罪名\n\n彗星既见，礼仪机关组织祈禳。编年写柳璨借占验指斥大臣，李振也向朱全忠主张排斥朝士。《旧唐书》还保存整饬文武俸料的诏文，批判以门第和清浊区别待人。将诏文和贬官名录放在一起，可区分政令词句和被波及的人。\n\n白马驿的名单和人数怎样读\n\n六月朔诏令分处赐死裴枢等七人，《旧唐书》称七人已到滑州，同死白马驿。编年另记贬官三十余人一夕被杀、投尸黄河。七名可以逐一核对，三十余人的叙述没有随附全名册。白马津与滑城的地理可借宋代地志参看。",
+      "note": "",
+      "people": [
+        "t_peishu_zhaozong",
+        "t_liucan",
+        "t_lizhen_xuanwu",
+        "t_zhangwenwei",
+        "t_zhangtingfan",
+        "t_zhuwen",
+        "t_aidi"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v314_white"
+      ]
+    },
+    {
+      "id": "v314_obj_rites",
+      "title": "昭宗葬仪和哀帝郊祀为何走向不同",
+      "subtitle": "和陵发引、坊市禁乐、祭服祭器与停郊",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "洛阳坊市何时禁乐\n\n《旧唐书》载二月启昭宗攒宫，诏令坊市暂禁音乐。皇帝、太后在长乐门外祭奠，百官送灵。己酉安葬和陵后，礼院另议太庙神主和庙乐。禁乐所覆盖的街市、出门行祭的亲属、负责典礼的官员各有记载。\n\n谁负责秋季郊祀的用具\n\n朝廷按新帝即位应祀南郊的成例选择日期。柳璨掌祭衣祭服，张文蔚、杨涉分掌祭器，张廷范负责车辂与仪仗，另命他修乐悬。朱全忠进钱助礼，祭礼准备牵动财政、乐工和各部门分工。\n\n器具已在备办，祭礼为什么最后停了\n\n原定十月，后来改十一月，再拟来年正月。史载朱全忠怀疑近臣以郊祀拖延传禅。积善宫事件以后，正式下诏罢郊。安葬、册礼曾举行，郊祀在人事撤换和宫中暴力之后停止，须按事件所到的阶段分别写。",
+      "note": "",
+      "people": [
+        "t_aidi",
+        "t_zhaozong",
+        "t_he_zhaozong",
+        "t_zhangtingfan",
+        "t_liucan",
+        "t_zhangwenwei",
+        "t_zhuwen"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate",
+        "v314_court"
+      ]
+    },
+    {
+      "id": "v314_obj_court",
+      "title": "梁王进号、九锡与郊祀为何反复拖延",
+      "subtitle": "元帅幕府、二十一道魏国与年末宫廷清洗",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先是元帅，随后才有魏王九锡\n\n十月朝命朱全忠为诸道兵马元帅，准另开幕府。蒋玄晖、柳璨参照前代受禅顺序，主张先封大国、加九锡。十一月诏拟相国、以二十一道为魏国并封魏王。此时他仍是梁王，所拟封国、九锡和后梁建国分属不同阶段。\n\n为什么预备南郊也被看成政治阻力\n\n对唐廷礼官，南郊是即位礼仪的延续。对急于改朝的朱全忠，百官习礼却可能被解释为延宕。使者自大梁带回不满后，礼期再次改动。王殷、赵殷衡告发蒋玄晖等，指控逐步牵连积善宫。\n\n从岁末到次年初，哪些人事先后改变\n\n旧纪在腊月乙未记录处死蒋玄晖之敕。编年写该日收捕，到丁酉才处死。接着是宣徽、枢密与宫人传命的调整，何太后、柳璨、张廷范也先后遇害。腊月不少事件折算已进入西历906年，仍属天祐二年。",
+      "note": "",
+      "people": [
+        "t_zhuwen",
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_jiangxuanhui",
+        "t_liucan",
+        "t_zhangtingfan"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
+      ]
+    },
+    {
+      "id": "v314_obj_xiangyang",
+      "title": "襄阳与江陵为什么在同一秋先后易手",
+      "subtitle": "汉水浮梁、赵氏兄弟和沿江军府的贡赋",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "襄阳与江陵原来谁在治理\n\n赵匡凝掌襄州忠义军，弟弟赵匡明则在成汭兵败后接领江陵。两镇上下游位置不同，专传写赵氏向唐廷上供，又同西川和淮南来往。杨行密后来质疑匡凝向汴军送财，匡凝以贡赋是奉天子之职回应。\n\n州地失守和渡河决战有哪些先后\n\n杨师厚先夺唐、邓、复、郢、随、均、房等州，随后在阴谷口一带架浮梁。其军渡汉后，赵匡凝在襄阳城外迎战失利，当夜焚府而去。今可见襄阳城墙有后代营造，不能由今天的城垣复原905年的围攻路线。\n\n两家退向哪里，谁继任地方\n\n赵匡凝沿汉水转往广陵，赵匡明离江陵后西奔，终于抵成都。前者受杨行密安置，后者受王建客礼。襄州由杨师厚主持，江陵由汴方贺瑰权领。不能因兄弟都由军府出走，就把其军队和家属的行路写成一支。",
+      "note": "",
+      "people": [
+        "t_zhaokuangning",
+        "t_zhaokuangming",
+        "t_yangshihou",
+        "t_zhuwen",
+        "fd_wu_xingmi",
+        "fd_fs_wangjian"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v314_walls"
+      ]
+    },
+    {
+      "id": "v314_obj_grain",
+      "title": "从福建停贡橄榄到淮上雨潦，军政如何支用物资",
+      "subtitle": "贡茶、俸料、礼费与沿途宿粮",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "福建少贡一物，朝廷留下什么\n\n旧纪载六月敕停福建进贡橄榄子，继续供进蜡面茶。敕书解释橄榄原由内廷的闽人嗜好成为常贡，停止是为了避免累民。它变动的是朝廷要求地方经常供应的品目，民间买卖是否随之改变，现有文字无法判断。\n\n俸料与郊祀费用如何记载\n\n四月诏称文武官逐月支给的料钱应从均，并依轮次外差。七月又见朱全忠进助郊礼钱三万贯。前者是朝廷发放薪料的规定，后者是具体一笔对典礼的资助。其中实给多少、礼仪终止后的结余都要另查账目。\n\n为何占了襄阳仍不能长期围寿州\n\n入秋汴军自襄州经枣阳、申州赴淮，编年写雨潦、人马疲乏，军人尚未拿到冬服而有人逃散。接近寿州时，城中又清野，围军缺木材。秋冬交战所耗的衣服、粮、牲畜和营材，就地补办受到道路与守方处分的限制。",
+      "note": "",
+      "people": [
+        "t_aidi",
+        "t_zhuwen",
+        "fd_chu_mayin",
+        "fd_wu_xingmi",
+        "t_zhangwenwei"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue"
+      ]
+    },
+    {
+      "id": "v314_obj_huainan",
+      "title": "从鄂州撤围到广陵交接，淮南怎么维持军府",
+      "subtitle": "润州、鄂州、浙西与杨渥继任",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "两个久围的城镇如何告终\n\n润州安仁义随田頵起兵后固守逾年，淮南最终攻克润州，家属也受牵连。此前李神福围鄂州，病后由刘存接替。905年鄂州失守，杜洪等被送到广陵杀死。两城所属、发兵缘由、战后接管人不同。\n\n浙西战事为何牵连不同州军\n\n淮南支持来自两浙的降附力量，陶雅在睦州救陈询，击败钱镠派来的兵。其后陶雅与陈璋又攻取婺州。降将保留本地兵力，淮南再授歙、婺等州差遣。此处的陈询是睦州叛将，陈璋是衢州刺史，两人各有行动。\n\n从宣州召嫡长子为什么有阻力\n\n杨行密病重，拟召在宣州的杨渥。周隐建议先由宿将刘威权领，徐温、张颢主张仍传杨氏，严可求与徐温推动派人送牒。杨渥先获留后，父死后又经宣谕使李俨承制授节。宣州的地方差遣、留后和正式军府任命各有一步。",
+      "note": "",
+      "people": [
+        "fd_wu_xingmi",
+        "fd_wu_wo",
+        "fd_xuwen",
+        "t_taoya",
+        "fd_wy_qianliu",
+        "t_lishenfu"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue"
+      ]
+    },
+    {
+      "id": "v314_obj_collected",
+      "title": "南宋眉山刻本《司空表圣文集》",
+      "subtitle": "国家图书馆藏　十卷　国家珍贵古籍",
+      "isTopic": false,
+      "symbol": "doc.text",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "名录登记的是哪一种版本\n\n第一批国家珍贵古籍名录第01069号，著录国图所藏十卷《司空表圣文集》，为南宋中期四川眉山刻唐六十家集本。它保留唐人作品在宋代结集刻印的线索。可通读的四部丛刊影旧钞本另有传承，二者各有版本身份。\n\n《与李生论诗书》怎样看诗句和全篇\n\n卷二可读司空图致李生的论诗书。他从读诗所得之味说起，以贾岛为例说明偶得好诗句，还要顾及全篇的情意和气格。信中自引诗句是论证的一部分，读时可看例句在整封信中怎样承接判断。\n\n传统题名与版本研究各提供什么证据\n\n《二十四诗品》以二十四种风格传世，长期题为司空图。近现代研究者从著录年代、引文和流传版本质疑这一署名，成书与作者均有争论。读司空图的诗论可从这部文集所收的书信入手，再查《二十四诗品》的版本研究。",
+      "note": "",
+      "people": [
+        "t_sikongtu"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate"
+      ]
+    },
+    {
+      "id": "v314_obj_heli",
+      "title": "唐昭宗和陵与天祐二年的葬仪",
+      "subtitle": "史书所载陵号、礼制和营奉职掌",
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "hasReadingSections": true,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "陵号和安葬时间怎样确认\n\n两唐本纪与《资治通鉴》均载天祐二年二月己酉葬昭宗和陵。《旧唐书》并记二月禁乐的期限与发引安排。现在能直接说明的是当年陵名、旧纪日期与营奉手续。\n\n缑氏县令为何兼有陵职\n\n旧纪四月诏河南府缑氏县令兼和陵台令。此前分置山陵、礼仪、卤簿、桥道等职务，有官员因营奉获荫。修路、安排送葬、守陵祭奉各有主管，葬事完毕后地方官仍承担管理。\n\n葬礼和其后更改尊号有何关系\n\n安葬时使用昭宗庙号。秋后苏楷请重新议谥，太常再议，庙号被改为襄宗。后唐又恢复旧号。与称谓有关的几次更改有各自纪年。本条依有明确年代的官书介绍葬礼，现代所指墓址仍待与考古资料进一步互证。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_aidi",
+        "t_he_zhaozong",
+        "t_zhangtingfan",
+        "t_peishu_zhaozong",
+        "t_zhangquanyi_luoyang"
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v313_gates",
+        "v216_gate"
+      ]
     }
   ],
   "sequence": [
@@ -225415,6 +227537,21 @@
         "v306_jing",
         "v306_register"
       ]
+    },
+    {
+      "id": "v314_heli_tomb",
+      "person": "t_zhaozong",
+      "title": "和陵",
+      "area": "河南 · 唐代洛阳",
+      "location": "唐河南府缑氏县令兼掌和陵。今陵址有待考古资料互证。",
+      "status": "唐昭宗李晔陵，官书记天祐二年二月己酉下葬。",
+      "body": "《旧唐书》《新唐书》与《资治通鉴》均记昭宗葬于和陵。旧纪另记送灵时哀帝、何太后祭于长乐门外，四月又命缑氏县令兼和陵台令。陵号、下葬日和负责奉守的官职各有文献可查。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new"
+      ],
+      "note": "史籍所载陵名与现代遗址定位属于两类证据。"
     }
   ],
   "familyLinks": [
@@ -252502,7 +254639,13 @@
       "sources": [
         "v43t_jts20a",
         "v43t_jts20b",
-        "v43t_jwds143"
+        "v43t_jwds143",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ],
       "sections": [
         {
@@ -252574,6 +254717,56 @@
             "t_zhaozong",
             "t_zhuwen",
             "t_liucan"
+          ]
+        },
+        {
+          "id": "t_aidi_v314_1",
+          "title": "父皇下葬，母后受册",
+          "text": "天祐二年二月李柷与母何太后出长乐门送祭，昭宗随后葬和陵。朝廷另议神主及庙舞。四月原拟册礼因宫殿未完与暑热延后，七月才在积善宫举行。少年皇帝的政权受汴军制约，但用于辨亲属、继位和祖庙的各项日常典礼仍见于官书。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_send",
+            "v314_burial",
+            "v314_queen_book"
+          ],
+          "people": [
+            "t_he_zhaozong",
+            "t_zhaozong",
+            "t_zhangtingfan"
+          ]
+        },
+        {
+          "id": "t_aidi_v314_2",
+          "title": "太常、度支和一场未成的郊礼",
+          "text": "春夏间，张廷范得掌太常，张文蔚入相掌度支，先支领祭器与仪从等工作，后来朱全忠进钱助礼。另一面，裴枢等因政争贬逐，在白马驿遇害。即位南郊与先帝葬礼各行其议，郊祀虽反复择日，到年底仍因宫禁事件被罢。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_baima",
+            "v314_ritual_materials",
+            "v314_expense",
+            "v314_cancel"
+          ],
+          "people": [
+            "t_peishu_zhaozong",
+            "t_zhangtingfan",
+            "t_zhangwenwei",
+            "t_zhuwen"
           ]
         }
       ]
@@ -255578,11 +257771,43 @@
           "events": [
             "v43t_baimayi"
           ]
+        },
+        {
+          "id": "t_liucan_v314_1",
+          "title": "怎样由掌祭服走到罢郊之夜",
+          "text": "柳璨在白马驿之祸以后仍任相并领礼仪差事，先主祭服，岁末又奉命传递哀帝欲禅之意。朱全忠不肯照拟定方案受封，蒋玄晖因近臣告发遭杀。何太后遇害后，柳璨被贬登州，和张廷范同日被杀。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_ritual_materials",
+            "v314_baima",
+            "v314_petition_abdication",
+            "v314_end_can"
+          ],
+          "people": [
+            "t_aidi",
+            "t_zhuwen",
+            "t_jiangxuanhui",
+            "t_zhangtingfan"
+          ]
         }
       ],
       "sources": [
         "v43t_jts179",
-        "v43t_jts20b"
+        "v43t_jts20b",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ]
     },
     {
@@ -298658,6 +300883,28 @@
             "fd_wu_wo",
             "fd_wu_xingmi"
           ]
+        },
+        {
+          "id": "fd_wu_wo_v314_1",
+          "title": "从宣州到广陵要经过什么手续",
+          "text": "杨渥原在宣州任观察使。父亲杨行密病重后，周隐主张由宿将暂摄，徐温、张颢请保留父子继承，严可求促发召令。到广陵先受留后，扬州将吏后来请宣谕使李俨承制授节度及弘农郡王。杨渥的基业、临时交接和唐名义授职须分别读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v308_wu",
+            "v309_wuyue"
+          ],
+          "events": [
+            "v314_arrive_wo",
+            "v314_huainan_succession"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "fd_xuwen",
+            "t_aidi"
+          ]
         }
       ],
       "sources": [
@@ -298666,7 +300913,12 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v308_wu",
+        "v309_wuyue"
       ]
     },
     {
@@ -444251,6 +446503,30 @@
             "t_aidi",
             "t_zhuwen"
           ]
+        },
+        {
+          "id": "t_he_zhaozong_v314_1",
+          "title": "积善宫的册礼与岁末的宫中告发",
+          "text": "何太后在昭宗发引时同李柷门外行祭，四月因大内修葺和暑热延后册礼，七月才受册。岁末她托阿秋、阿虔向蒋玄晖问禅让后母子安置，随后因王殷等告发被杀。两唐本纪与编年可互证事程，死亡纪日有一日之差。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_send",
+            "v314_queen_book",
+            "v314_he_death"
+          ],
+          "people": [
+            "t_aidi",
+            "t_jiangxuanhui",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
@@ -444258,7 +446534,13 @@
         "v310_old",
         "v308_new",
         "v310_consorts",
-        "v310_princes"
+        "v310_princes",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ]
     },
     {
@@ -444392,6 +446674,27 @@
             "t_aidi",
             "t_zhuwen"
           ]
+        },
+        {
+          "id": "t_dewang_yu_v314_1",
+          "title": "九曲池宴杀有几位可以核名",
+          "text": "《资治通鉴》列李裕及其兄弟九人，旧纪同样记九王却不详列全名，新纪只列七名。九曲池宴杀有多种史籍互证，名字和事件后葬所的材料不足以逐一复原。不能把昭宗后来安葬的和陵当作诸王共同葬处。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new"
+          ],
+          "events": [
+            "v314_princes",
+            "v314_burial"
+          ],
+          "people": [
+            "t_aidi",
+            "t_zhaozong",
+            "t_jiangxuanhui",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
@@ -444399,7 +446702,10 @@
         "v310_old",
         "v308_new",
         "v310_consorts",
-        "v310_princes"
+        "v310_princes",
+        "v314_chron",
+        "v314_old",
+        "v314_new"
       ]
     },
     {
@@ -448419,6 +450725,31 @@
             "t_aidi",
             "t_zhuwen"
           ]
+        },
+        {
+          "id": "t_peishu_zhaozong_v314_1",
+          "title": "赐死诏七人与编年三十余人",
+          "text": "裴枢在昭宗和陵葬礼前后仍有差遣，政事失势后朝廷先后贬他去登州与远州。旧纪六月朔诏中列裴枢等七人，写至滑州同死白马驿。编年另写一夕杀贬官三十余人。可以点名的部分与史书记叙的规模应各自注明。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_burial",
+            "v314_reassign",
+            "v314_demotions",
+            "v314_baima"
+          ],
+          "people": [
+            "t_lizhen_xuanwu",
+            "t_liucan",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
@@ -448428,7 +450759,12 @@
         "v313_liang",
         "v313_cui",
         "v313_late",
-        "v313_pei"
+        "v313_pei",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li"
       ]
     },
     {
@@ -448571,6 +450907,30 @@
             "t_zhuwen",
             "t_liucan"
           ]
+        },
+        {
+          "id": "t_jiangxuanhui_v314_1",
+          "title": "收狱与处死的日期为什么不同",
+          "text": "年底诏令和编年所录在乙未分别写处斩命令、收狱，编年另将真正行刑系丁酉。蒋玄晖遇害后，朝廷再次改任枢密与宣徽，并停止宫人传诏。每道人事、行刑与撤改机构的命令各有时序，不应只以蒋玄晖之死概括。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_jiang_killed",
+            "v314_no_dispatch",
+            "v314_he_death"
+          ],
+          "people": [
+            "t_he_zhaozong",
+            "t_zhuwen",
+            "t_liucan"
+          ]
         }
       ],
       "sources": [
@@ -448579,7 +450939,13 @@
         "v308_new",
         "v313_liang",
         "v313_cui",
-        "v313_late"
+        "v313_late",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
       ]
     },
     {
@@ -449023,6 +451389,1072 @@
         "v313_liang",
         "v313_cui",
         "v313_zhu"
+      ]
+    },
+    {
+      "person": "t_lizhen_xuanwu",
+      "title": "李振从汴州幕府走到青州与洛阳",
+      "dek": "参与昭宗遇害前的洛阳密议，905年出管青州，又为诛逐朝士献议。",
+      "sections": [
+        {
+          "id": "t_lizhen_xuanwu_v314_1",
+          "title": "由唐朝任命转入汴州幕府",
+          "text": "李振字兴绪，《旧五代史》记他为李抱真曾孙，先为唐朝武职，后改台州刺史，未能到任。他西行过汴州，向朱全忠陈说方略，因而留在汴方幕府。其从地方任官到幕僚的转折与晚唐赴任道路受阻有关。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_qing_replace"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_wangshifan"
+          ]
+        },
+        {
+          "id": "t_lizhen_xuanwu_v314_2",
+          "title": "先做使府差使，后参与洛阳宫廷事务",
+          "text": "李振曾在天平军任副使，也奉朱全忠之命赴湖南干预马殷与雷满的冲突。洛阳迁都之后，他由汴州到朝廷活动，史书特记其荐黜之权。904年昭宗遇害前，他又自朱全忠所在处到洛阳，与近臣商议行事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v313_murder",
+            "v313_guard_posts"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_jiangxuanhui",
+            "fd_chu_mayin"
+          ]
+        },
+        {
+          "id": "t_lizhen_xuanwu_v314_3",
+          "title": "青州换帅如何移动军府与家属",
+          "text": "王师范请降以后仍留青州。到天祐二年朱全忠遣李振代之，王师范家人西去，李振才实际接管青州。两书可并看军府奉调的先后，也可见降附以后官员及家属仍可能在下一次任免中变更住所。青州的差遣并没有随前任一起带到河阳。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_qing_replace",
+            "v314_qing_move"
+          ],
+          "people": [
+            "t_wangshifan",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_lizhen_xuanwu_v314_4",
+          "title": "白马驿记载中的李振",
+          "text": "《资治通鉴》记柳璨借灾异疏列大臣，李振则向朱全忠主张排斥士族朝臣。《旧五代史》以他过去多次举进士未第解释态度，并记以清流、浊流作比的说法。这段带评判色彩的传记，当同当时颁发的贬书和赐死名单分开读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_demotions",
+            "v314_baima"
+          ],
+          "people": [
+            "t_liucan",
+            "t_peishu_zhaozong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_lizhen_xuanwu_v314_5",
+          "title": "为什么白马驿有两组人数",
+          "text": "旧纪说有诏赐死者七名，编年记在白马驿遇害三十余人。李振传详列若干遇害大臣而没有一份完整名册。李振参与出主意有交叉记录，具体收捕和受害范围则不能全由传记所记一句进言推出。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_baima",
+            "v314_official_travel"
+          ],
+          "people": [
+            "t_peishu_zhaozong",
+            "t_zhangwenwei",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_lizhen_xuanwu_v314_6",
+          "title": "朱全忠称帝后仍起用李振",
+          "text": "后梁受禅后李振任殿中监，后为户部尚书。朱友珪掌权时曾让他代敬翔掌崇政院。旧史将他和敬翔都列为汴军谋臣，两人后来在后梁末期应对不同。回读天祐旧事，可见他既担任地方接管事宜，也往来于汴洛议夺政权。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_nine",
+            "v314_qing_replace"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_jiangxuanhui"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_wang"
+      ]
+    },
+    {
+      "person": "t_zhangwenwei",
+      "title": "张文蔚从盐铁巡官到掌度支的宰相",
+      "dek": "天祐二年入相，判度支，参与核办郊祀用器。旧五代史记他曾为一批遭贬的朝臣申解。",
+      "sections": [
+        {
+          "id": "t_zhangwenwei_v314_1",
+          "title": "从河间科名进入盐铁使府",
+          "text": "张文蔚字右华，河间人。《旧五代史》记其乾符初中进士，由判盐铁的裴坦聘为巡官。僖宗在蜀，转运移到扬州支应军用，他又入转运幕。一开始接触的是税场、运使和支用所需的文书，后来才转入京官班列。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_salary",
+            "v314_ritual_materials"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_aidi"
+          ]
+        },
+        {
+          "id": "t_zhangwenwei_v314_2",
+          "title": "由起居与制诰进入翰林",
+          "text": "回长安后张文蔚经御史、起居舍人等职位，后来任知制诰、中书舍人及翰林承旨。其传称他所发诏令措辞得中，反映五代史家对旧唐文吏的评价。可查到的职责是起居、草诏和承旨，不能把所有东迁诏令都归于他。其传又记他一度由翰林出为礼部侍郎，这属于入相以前的另一份差遣。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v313_enter_luo",
+            "v314_reassign"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_zhangwenwei_v314_3",
+          "title": "裴枢罢相后，他掌哪一项财政",
+          "text": "旧纪三月录张文蔚入相而判度支，杨涉分掌户部。此前盐铁又曾由裴枢兼领，诸人升降后另有改授。判断何人掌财用，宜认清判度支、判户部和盐铁转运使各自的名目，不能只按同为宰相合并。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_reassign",
+            "v314_salary"
+          ],
+          "people": [
+            "t_peishu_zhaozong",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_zhangwenwei_v314_4",
+          "title": "九锡之外，礼器也有专人经办",
+          "text": "南郊筹备时，张文蔚与杨涉分办祭器，张廷范主管仪仗车辆，柳璨掌祭服。不同于名号和诏书，祭器与车驾需要造办、调度和保管。这些事务在六月清洗前已经分派，后来祭日又数次改更，最终没有举行。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_ritual_materials",
+            "v314_expense",
+            "v314_cancel"
+          ],
+          "people": [
+            "t_zhangtingfan",
+            "t_liucan",
+            "t_aidi"
+          ]
+        },
+        {
+          "id": "t_zhangwenwei_v314_5",
+          "title": "在白马驿杀人后曾为谁申解",
+          "text": "旧五代史说柳璨还欲倾陷十数人，得张文蔚强为申解方止。《资治通鉴》也记他出面，但未留下全体姓名或处分明细。能确认他在已有杀戮后曾参与阻止扩大，其中后来哪些官员由此得免，仍缺可对比的名单。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_baima",
+            "v314_official_travel"
+          ],
+          "people": [
+            "t_liucan",
+            "t_peishu_zhaozong",
+            "t_lizhen_xuanwu"
+          ]
+        },
+        {
+          "id": "t_zhangwenwei_v314_6",
+          "title": "为何在唐梁交替时又读到他的名字",
+          "text": "天祐二年朱全忠拟受魏王九锡，朝中议礼屡变。到907年，张文蔚又作为唐方册礼使携册赴大梁。唐廷祭器的调度、拟加九锡和末后传禅各有职掌与日期，可由他早年草制经历理解为何会被派办理册命。礼部尚书苏循在最后受禅仪式中另为副使，这次使团的职任比天祐二年筹郊时的档案又多出了一组。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei"
+          ],
+          "events": [
+            "v314_nine",
+            "v314_petition_abdication"
+          ],
+          "people": [
+            "t_aidi",
+            "t_zhuwen"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
+      ]
+    },
+    {
+      "person": "t_zhangtingfan",
+      "title": "张廷范如何由汴军掌宫苑、桥道与太常",
+      "dek": "迁洛时督办御营。天祐二年出任太常卿，参与修乐悬和预备仪仗车辂，后来与柳璨同被贬杀。",
+      "sections": [
+        {
+          "id": "t_zhangtingfan_v314_1",
+          "title": "早年见于汴州军府",
+          "text": "张廷范在朱全忠部下任事。《资治通鉴》称他原为乐人，《旧唐书》也提到通音律、由汴将转任礼官。凤翔解围后，朱全忠留人分掌京师，张廷范任宫苑使，与管皇城街巷及宿卫者的职务相连。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v313_guard_posts",
+            "v313_court_nine"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_jiangxuanhui"
+          ]
+        },
+        {
+          "id": "t_zhangtingfan_v314_2",
+          "title": "御营为何负责拆运长安建筑",
+          "text": "朱全忠迫昭宗迁洛时，用张廷范为御营使，督毁宫署、坊中住屋并取材循渭河浮运。他随后又在洛阳受任金吾将军兼街使。御营要办东行临时军务，街使则有京城日常辖务，两个名称在本纪中出现于不同阶段。张廷范在迁都时负责一部分材料和人员的组织，东都建筑营修则有张全义等另外经办。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v313_floating_timber",
+            "v313_enter_luo"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_zhangquanyi_luoyang"
+          ]
+        },
+        {
+          "id": "t_zhangtingfan_v314_3",
+          "title": "送葬和陵时为什么又有桥道使",
+          "text": "昭宗遇害以后，唐廷分置山陵、卤簿、按行、桥道多种差使。旧纪起先置韦震掌桥道，又改张廷范兼顿递与陵下应接。官书列职分，可见护送、道路及送葬供给由不同职员协作安排。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v314_send",
+            "v314_burial",
+            "v314_guardian"
+          ],
+          "people": [
+            "t_aidi",
+            "t_peishu_zhaozong",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_zhangtingfan_v314_4",
+          "title": "太常卿任命为何成为朝中争论",
+          "text": "裴枢认为方镇差遣更合张廷范军功，持议反对入掌太常。朱全忠闻之大怒，柳璨以此借力排斥数名大臣。旧纪三月确有张廷范为太常卿之命，年龄身世与个人好恶无法单凭事后争执说明，需看当时礼官和勋臣界线。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v314_ritual_office",
+            "v314_reassign",
+            "v314_salary"
+          ],
+          "people": [
+            "t_peishu_zhaozong",
+            "t_zhuwen",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_zhangtingfan_v314_5",
+          "title": "什么是修乐悬与掌车辂",
+          "text": "诏令张廷范整备乐悬，即用于典礼的成列钟磬等，又掌仪仗和礼车。张文蔚、杨涉另分管祭器。筹备越具体，议礼越牵动多个主管，后来停郊不能倒推为从未备办，也没有材料统计已制作的器具数目。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v314_queen_hall",
+            "v314_ritual_materials",
+            "v314_cancel"
+          ],
+          "people": [
+            "t_aidi",
+            "t_zhangwenwei",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_zhangtingfan_v314_6",
+          "title": "同柳璨一道被贬杀",
+          "text": "宫中近臣相互告发，朱全忠处置蒋玄晖与宫人后，又贬柳璨、张廷范，次日处死。由掌乐用器到参与拟进魏王名号，张廷范是军府亲信进入朝中礼官的例子，年末仍随准备受禅的旧班遭到清洗。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v313_chron"
+          ],
+          "events": [
+            "v314_jiang_killed",
+            "v314_end_can"
+          ],
+          "people": [
+            "t_jiangxuanhui",
+            "t_liucan",
+            "t_zhuwen"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_chron"
+      ]
+    },
+    {
+      "person": "t_sikongtu",
+      "title": "司空图在晚唐官署、王官谷与书信之间",
+      "dek": "曾任礼部员外郎知制诰，归居王官谷。哀帝时一度被召到洛阳，又获准返乡。",
+      "sections": [
+        {
+          "id": "t_sikongtu_v314_1",
+          "title": "由河中虞乡入仕",
+          "text": "司空图字表圣，河中虞乡人。其父司空舆曾办理安邑两池盐务。司空图自己在咸通末中进士，受王凝器重。王凝往宣歙领事时，司空图进入其幕。后被征为殿中侍御史，因未离幕府受到弹劾，另一段洛阳官职由此开始。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v312_salt_quota",
+            "v314_sikong"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_wangke_hezhong"
+          ]
+        },
+        {
+          "id": "t_sikongtu_v314_2",
+          "title": "僖宗还京前，他怎样追赴行在",
+          "text": "黄巢军入长安后，司空图辗转到河中。僖宗在凤翔，司空图往行在授知制诰，后任中书舍人。僖宗再西行宝鸡时没能随驾，又回河中。这些变动可和僖宗屡次离京的年月并读，书信里的仕宦也有一段战乱背景。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v312_arrive",
+            "v314_sikong"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_sikongtu_v314_3",
+          "title": "归居王官谷后如何应对征召",
+          "text": "昭宗初年一度仍用他旧职。景福中授谏议大夫而未赴，后以户部侍郎相召，他曾到阙下又很快离开。两唐书记其在王官谷先人田居住、作休休亭。数次奉召与退居有来回过程。《新唐书》又说他为王重荣一方写过碑，退居者依然可能与河中军府发生来往。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v314_sikong",
+            "v314_official_travel"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_liucan"
+          ]
+        },
+        {
+          "id": "t_sikongtu_v314_4",
+          "title": "哀帝时受诏又怎样脱身",
+          "text": "迁洛后柳璨召司空图入见。传记记他故意坠笏以现老衰，编年还保存准许退归的制辞。可以证实的是到洛阳和后来返回乡里。他每次动作时的内心打算，只能从史家事后叙事理解。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v314_sikong",
+            "v314_baima"
+          ],
+          "people": [
+            "t_liucan",
+            "t_aidi"
+          ]
+        },
+        {
+          "id": "t_sikongtu_v314_5",
+          "title": "诗信怎样从单句读到全篇",
+          "text": "《与李生论诗书》用咸酸等味讨论诗之辨味，既自举诗句，也评论贾岛虽常有警句而全篇未必相称。书信收在《司空表圣文集》，传世刻抄本体例可查。借一首诗的整体和得句分别看，更适合进入司空图的文学判断。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v314_sikong",
+            "v314_refuse_envoy"
+          ],
+          "people": [
+            "t_weizhuang",
+            "t_aidi"
+          ]
+        },
+        {
+          "id": "t_sikongtu_v314_6",
+          "title": "文集的版本与《二十四诗品》的署名",
+          "text": "南宋眉山刻本据国家珍贵古籍名录属十卷文集。传题为司空图的《二十四诗品》另有传播与署名争议，陈尚君等以晚出的著录、征引与版本比较提出质疑。读可据书目和影旧钞本的诗书，与读后世署名有争议的文本分属两道证据。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate"
+          ],
+          "events": [
+            "v314_sikong",
+            "v314_official_travel"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_liucan"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate"
+      ]
+    },
+    {
+      "person": "t_zhaokuangning",
+      "title": "赵匡凝如何经营襄阳，败后为何去广陵",
+      "dek": "继赵德諲领襄州，继续向唐廷纳贡。朱全忠发兵攻襄阳，兵败后沿汉水避往淮南。",
+      "sections": [
+        {
+          "id": "t_zhaokuangning_v314_1",
+          "title": "由赵德諲部下继领襄州",
+          "text": "赵匡凝属于原从蔡州一系进入襄州的赵氏。父赵德諲归唐以后领忠义军，去世后军中推赵匡凝知留后，朝廷又授节度。由州军推举到给节是一段程序，掌军后仍要同汴方以及周围各镇维系关系。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v313_jingnan_revenue",
+            "v314_xiang_attack"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_zhaokuangning_v314_2",
+          "title": "谁替他处理江陵军府",
+          "text": "成汭赴鄂战死之后，赵匡凝发兵入荆南，用弟赵匡明理江陵，唐廷另有官命。朝廷则在905年答应为成汭立祠。接收地盘、承认赵氏任职、为旧帅请祀分别是军政和礼制行为。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v313_junshan",
+            "v314_cheng_shrine"
+          ],
+          "people": [
+            "t_zhaokuangming",
+            "t_chengrui_jingnan",
+            "t_aidi"
+          ]
+        },
+        {
+          "id": "t_zhaokuangning_v314_3",
+          "title": "为什么他坚持对朝廷的贡赋名义",
+          "text": "专传说诸镇多停向洛阳输财，赵匡凝保持贡献。朱全忠欲其停止，淮南杨行密后来又质疑这批金帛流入汴军。赵匡凝答说军镇岁输天子是职分。两段话提示进贡的名义与途中最后由谁支配可能不同，需察来源。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v313_jingnan_revenue",
+            "v314_xiang_attack"
+          ],
+          "people": [
+            "t_zhuwen",
+            "fd_wu_xingmi"
+          ]
+        },
+        {
+          "id": "t_zhaokuangning_v314_4",
+          "title": "楚王封号和军府防御如何衔接",
+          "text": "专传记赵匡凝天祐元年封楚王。来年朱全忠以他与杨行密来往、与王建结亲为由出兵，前军杨师厚先攻多州。此楚王是唐廷给赵匡凝的封爵，此时马殷还主持湖南并另有受封时期。史籍又列赵匡凝为忠义节度使，楚王并不表示他在襄州建立了独立于唐朝的楚国。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_xiang_attack",
+            "v314_han_bridge"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_yangshihou",
+            "fd_chu_mayin"
+          ]
+        },
+        {
+          "id": "t_zhaokuangning_v314_5",
+          "title": "汉滨败走如何影响家属",
+          "text": "杨师厚由阴谷口附近架浮梁渡汉，赵匡凝率兵迎战失利，回城后焚府。编年写他带族属和部伍下汉水奔广陵，专传重在他由夜间小舟离开。可辨目的地和军中家属遭际，人数则不能由不同记述直接合计。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_han_bridge",
+            "v314_burn_xiang"
+          ],
+          "people": [
+            "t_yangshihou",
+            "fd_wu_xingmi",
+            "t_zhaokuangming"
+          ]
+        },
+        {
+          "id": "t_zhaokuangning_v314_6",
+          "title": "为什么两兄弟没有在一个军府落脚",
+          "text": "赵匡凝进广陵后受到杨行密接纳。赵匡明从荆南撤出时听从儿子意见，改投成都王建。襄州和江陵分别换帅，两位原镇主各依不同的邻镇。兄弟在失城前共倚相邻州地，失城后则有不同的行路及重新安置办法。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_burn_xiang",
+            "v314_jiang_move",
+            "v314_settle_shu"
+          ],
+          "people": [
+            "t_zhaokuangming",
+            "fd_wu_xingmi",
+            "fd_fs_wangjian"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "person": "t_zhaokuangming",
+      "title": "赵匡明从江陵主持军府到率部入蜀",
+      "dek": "赵匡凝之弟。903年后主持荆南军府，905年撤出江陵，由西川王建接纳。",
+      "sections": [
+        {
+          "id": "t_zhaokuangming_v314_1",
+          "title": "赵氏兄弟怎样进入不同治所",
+          "text": "赵匡明是赵匡凝之弟，早期在其兄掌握的襄州军府任事。成汭兵败后江陵几经易手，赵匡凝发兵入荆南，并表赵匡明知留后，唐廷又授军方职任。留后的称呼表明他负责军府事务，名号仍要看对应诏令。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v313_jingnan_revenue",
+            "v314_cheng_shrine"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "t_chengrui_jingnan",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_zhaokuangming_v314_2",
+          "title": "夔州与江陵之间已有冲突",
+          "text": "赵氏取得江陵，向西仍需过峡中州县才能接近西川。904年忠义军水军溯江攻夔州，被王建一方守军击败。两镇后来通好联络。因争夺水路长期令州军相遇，不能从终局一次投奔反推此前已是同一方。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v313_cliff_defense",
+            "v314_xiang_attack"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "fd_fs_wangjian"
+          ]
+        },
+        {
+          "id": "t_zhaokuangming_v314_3",
+          "title": "襄阳为何先从赵氏手中失去",
+          "text": "朱全忠令杨师厚由北进攻，先夺若干州，随后以浮梁渡汉水。赵匡凝在城外失利，焚府出走。襄州作为哥哥所领的大镇，一旦失守，江陵同汴军接触的距离和援兵条件都变了，史书从襄州转入叙江陵的处置。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_han_bridge",
+            "v314_burn_xiang"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "t_yangshihou",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_zhaokuangming_v314_4",
+          "title": "儿子的建议怎样改变目的地",
+          "text": "《新唐书》说赵匡明最初考虑和兄长一样投淮南，但其子赵承规援引诸葛氏分仕的先例，担心同入扬州会遭猜忌，所以改变去向。传中记录的劝辞能说明史家如何解释选择，对话细字却无其他同期记录来逐字核实。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_jiang_move",
+            "v314_burn_xiang"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "fd_wu_xingmi",
+            "fd_fs_wangjian"
+          ]
+        },
+        {
+          "id": "t_zhaokuangming_v314_5",
+          "title": "西行与成都接纳相隔多久",
+          "text": "编年记天祐二年九月赵匡明弃江陵，十一月才到成都。宋人编史把出奔和受到王建客礼分别系在两月。到成都后的军队去向还有分编诸都等安排，足见同去的旧军、主将和家属需要各自重新安置。传中列到崇义、勇义等新军名号，与江陵旧时荆南兵伍的名籍有别。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_jiang_move",
+            "v314_settle_shu"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_zhaokuangming_v314_6",
+          "title": "新职与江陵旧部是否等于原军府续存",
+          "text": "赵匡明到西川后另获军职，其部一部分编入王建军中。据赵氏传，旧荆南则实际落在朱全忠一方，贺瑰参与接管。两个任命服务不同军府，把入蜀当成原江陵政权整体搬家会忽略部众分置和失去州城的事实。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu"
+          ],
+          "events": [
+            "v314_jiang_move",
+            "v314_settle_shu"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "t_yangshihou",
+            "fd_fs_wangjian"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "person": "t_yangshihou",
+      "title": "杨师厚怎样由平卢战事进入荆襄",
+      "dek": "参与进取青州，905年为朱全忠前军渡汉水夺襄阳，后掌山南东道。",
+      "sections": [
+        {
+          "id": "t_yangshihou_v314_1",
+          "title": "何时加入汴军",
+          "text": "杨师厚是颍州人。旧五代史曾记他随李罕之活动，李罕之兵势受挫后，杨师厚等投朱全忠，先在忠武军任牙将，经多处军职任用。军将从地方兵伍转入汴方以后，才逐步取得跨州领兵的职位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v313_surrender_qing",
+            "v314_xiang_attack"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_zhaokuangning"
+          ]
+        },
+        {
+          "id": "t_yangshihou_v314_2",
+          "title": "平卢受围时他如何接替前军",
+          "text": "朱友宁死于石楼以后，朱全忠再攻青州，留下杨师厚等围城。杨师厚在临朐伏击王师范，随后接纳青州乞降。战场上的旧将转入平卢管理，继而又西南出兵，串连汴军接管州地的人事调动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v313_shilou",
+            "v313_surrender_qing"
+          ],
+          "people": [
+            "t_wangshifan",
+            "t_zhuwen",
+            "t_lizhen_xuanwu"
+          ]
+        },
+        {
+          "id": "t_yangshihou_v314_3",
+          "title": "攻荆襄先解决河两侧哪些州",
+          "text": "天祐二年八月，朱全忠令杨师厚领前锋。编年说其军先后取得唐、邓等七州，朱全忠进驻汉水以北。史书先列州名，再说造梁渡汉，因此襄阳城外的决战是之前多处州城失守后的下一环。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_xiang_attack",
+            "v314_han_bridge"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_yangshihou_v314_4",
+          "title": "为何浮梁是这一段战事的具体节点",
+          "text": "九月先有伐木备梁，汴军随后过汉水，赵匡凝列兵汉滨又失利。旧五代史和通鉴可就渡河一事对看。今襄阳城墙另有历代修筑，汉水和治所能够提供空间参照，不能根据现存城垣复原当日每处交战位置。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_han_bridge",
+            "v314_burn_xiang"
+          ],
+          "people": [
+            "t_zhaokuangning",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_yangshihou_v314_5",
+          "title": "襄州换帅与江陵换帅为何分开",
+          "text": "赵匡凝出奔后，杨师厚入襄州，朱全忠任他为山南东道留后，后又奏正式节度。赵匡明离江陵后，汴军另用贺瑰主荆南。杨师厚的功劳主要系于攻占襄州，两处留后任命各有其人。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_burn_xiang",
+            "v314_jiang_move"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_zhaokuangning",
+            "t_zhaokuangming"
+          ]
+        },
+        {
+          "id": "t_yangshihou_v314_6",
+          "title": "为何不能由襄阳之胜直接进据淮南",
+          "text": "胜军余部转而进兵光、寿，敬翔曾建议先休兵，当时雨潦和缺衣使后军不继，城中又清野。拿襄阳的旧功并不能减少到淮上所需的舟楫、军衣和营材，这也解释朱全忠虽然增领大镇，仍在杨行密军府之外受阻。编年另记柴再用在汴军撤过淮河时袭击其后队并获辎重，最后到大梁的是撤回的军队，光、寿二州仍为淮南守住。",
+          "kind": "史实与解读",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v313_wang"
+          ],
+          "events": [
+            "v314_marshal",
+            "v314_rain"
+          ],
+          "people": [
+            "t_zhuwen",
+            "fd_wu_xingmi"
+          ]
+        }
+      ],
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v313_wang"
       ]
     }
   ],
@@ -490721,6 +494153,136 @@
         "v308_new",
         "v313_liang"
       ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_lizhen_xuanwu",
+      "role": "从汴州掌书记到出镇青州的朱全忠幕僚",
+      "inverse": "在位时李振接管青州并献议诛逐朝士的皇帝",
+      "period": "天祐二年",
+      "note": "参与昭宗遇害前的洛阳密议，905年出管青州，又为诛逐朝士献议。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_wang"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_zhangwenwei",
+      "role": "主管度支、参与郊礼筹备的哀帝朝宰相",
+      "inverse": "任他为宰相判度支的皇帝",
+      "period": "天祐二年",
+      "note": "天祐二年入相，判度支，参与核办郊祀用器。旧五代史记他曾为一批遭贬的朝臣申解。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_zhangtingfan",
+      "role": "从汴州军吏到掌太常礼乐的朝臣",
+      "inverse": "命其掌太常并筹办郊礼的皇帝",
+      "period": "天祐二年",
+      "note": "迁洛时督办御营。天祐二年出任太常卿，参与修乐悬和预备仪仗车辂，后来与柳璨同被贬杀。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v313_chron"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_sikongtu",
+      "role": "归居王官谷、以辨味论诗的晚唐文人",
+      "inverse": "在位时司空图入洛后复归王官谷的皇帝",
+      "period": "天祐二年",
+      "note": "曾任礼部员外郎知制诰，归居王官谷。哀帝时一度被召到洛阳，又获准返乡。",
+      "sources": [
+        "v314_chron",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_zhaokuangning",
+      "role": "由襄阳主持忠义军、败后奔广陵的节帅",
+      "inverse": "赵匡凝奔往广陵时的唐帝",
+      "period": "天祐二年",
+      "note": "继赵德諲领襄州，继续向唐廷纳贡。朱全忠发兵攻襄阳，兵败后沿汉水避往淮南。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_zhaokuangming",
+      "role": "受命主江陵、撤军后入西川的荆南将领",
+      "inverse": "赵匡明退出江陵入蜀时的唐帝",
+      "period": "天祐二年",
+      "note": "赵匡凝之弟。903年后主持荆南军府，905年撤出江陵，由西川王建接纳。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
+    },
+    {
+      "from": "t_aidi",
+      "to": "t_yangshihou",
+      "role": "从青州围军转攻荆襄的汴将",
+      "inverse": "杨师厚取得襄阳、受山南东道任命时的唐帝",
+      "period": "天祐二年",
+      "note": "参与进取青州，905年为朱全忠前军渡汉水夺襄阳，后掌山南东道。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v313_wang"
+      ]
+    },
+    {
+      "from": "t_zhaokuangning",
+      "to": "t_zhaokuangming",
+      "role": "接掌江陵的弟弟",
+      "inverse": "领襄州、表弟弟主持荆南的兄长",
+      "period": "天祐二年",
+      "note": "赵匡凝与赵匡明兄弟分领忠义、荆南。失城后分赴广陵与成都。",
+      "sources": [
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu"
+      ]
     }
   ],
   "dynasties": [
@@ -492186,6 +495748,61 @@
             "v216_obj_gate",
             "v313_obj_granary"
           ]
+        },
+        {
+          "id": "tang-aidi-court-905",
+          "title": "从昭宗和陵到白马驿与未成的郊礼",
+          "text": "905年二月，昭宗灵驾发引，洛阳坊市遵令暂禁乐声，李柷与何太后在长乐门外送祭。先帝归葬和陵，神主入太庙另有纪日。朝廷下诏令缑氏县令兼陵台令。洛阳几座宫门同年恢复旧名，长乐、光政的称谓又有可查的对应。\n\n裴枢等因太常人选发生争执，三月离开相位。彗星出现后有祈禳，也被利用为贬逐官员的理由。六月朔朝廷明令赐死七臣，编年记白马驿遇害者较多，名单无法尽核。司空图在避乱文士被催入朝的背景下自王官谷到洛阳，此后返乡。他的传世文集和诗论书信使这一时期的文人也能从作品读起。\n\n即位后的南郊典礼曾分派祭服、祭器、仪仗等，何太后也在积善宫受册。入冬朱全忠辞魏王九锡，疑礼议延迟传禅。蒋玄晖、何太后和柳璨等随后先后遭到杀害，南郊礼最终取消。腊月后段按历表已到西历906年，诏令仍用天祐二年。",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_court",
+            "v314_li",
+            "v313_pei",
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v313_gates",
+            "v216_gate",
+            "v314_chron",
+            "v314_cui",
+            "v314_letters",
+            "v314_rare",
+            "v314_debate",
+            "v314_white"
+          ],
+          "readings": [
+            "v314_obj_heli",
+            "v314_obj_rites",
+            "v314_obj_baima",
+            "v314_obj_collected",
+            "v314_obj_court"
+          ]
+        },
+        {
+          "id": "tang-aidi-regions-905",
+          "title": "荆襄易手、淮南换帅与物资支用",
+          "text": "天祐二年初，杨行密连下润州、鄂州，李神福病后所留下的围鄂军务由刘存接续。淮南另沿歙、睦、衢、婺数州与钱镠争持，陶雅既出兵救睦州，也同地方来的降将去取婺州。到冬季杨行密病重，杨渥由宣州回广陵，先留后、后经李俨承制正式授节。\n\n另一方向，赵匡凝在襄阳、赵匡明在江陵。两兄弟原有向唐廷上供、同邻镇交往的记录。杨师厚度汉前架设浮梁，汴军先后接掌襄州和江陵。匡凝率族属往广陵，匡明后来到成都，原部被西川重编。现存襄阳城墙的时代晚于这次争城，地理参照与营造年代均有出处。\n\n秋冬朱全忠试从荆襄续攻淮南，雨泞、冬衣不足和围材难得阻断行军。同时唐廷另有文武官料钱诏、福建停橄榄而保留蜡面茶、助郊礼钱三项记载。它们使年内的物资供给可以循制度与军旅两条线分别查读。",
+          "sources": [
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v314_zhao",
+            "v314_yang",
+            "v310_shu",
+            "v314_chron",
+            "v314_old",
+            "v314_new",
+            "v308_wu",
+            "v309_wuyue",
+            "v314_walls"
+          ],
+          "readings": [
+            "v314_obj_xiangyang",
+            "v314_obj_huainan",
+            "v314_obj_grain"
+          ]
         }
       ],
       "sources": [
@@ -492481,7 +496098,21 @@
         "v216_gate",
         "v313_late",
         "v313_granary",
-        "v313_site"
+        "v313_site",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v313_pei",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate",
+        "v314_white",
+        "v314_zhao",
+        "v314_yang",
+        "v314_walls"
       ]
     },
     {
@@ -503216,14 +506847,70 @@
         "t_he_zhaozong",
         "t_zhangquanyi_luoyang",
         "t_peishu_zhaozong",
-        "t_jiangxuanhui"
+        "t_jiangxuanhui",
+        "t_lizhen_xuanwu",
+        "t_zhangwenwei",
+        "t_zhangtingfan",
+        "t_sikongtu",
+        "t_zhaokuangning",
+        "t_zhaokuangming",
+        "t_yangshihou"
       ],
       "events": [
         "v43t_baimayi",
         "v43t_tang_end",
         "v313_enthroned",
         "v313_enquiry",
-        "v313_qinghai"
+        "v313_qinghai",
+        "v314_runzhou",
+        "v314_mu",
+        "v314_qing_replace",
+        "v314_qing_move",
+        "v314_princes",
+        "v314_mourning_music",
+        "v314_e_taken",
+        "v314_send",
+        "v314_burial",
+        "v314_musical_temple",
+        "v314_reassign",
+        "v314_ritual_office",
+        "v314_liguan",
+        "v314_guardian",
+        "v314_salary",
+        "v314_drought",
+        "v314_comet",
+        "v314_gates",
+        "v314_queen_hall",
+        "v314_cheng_shrine",
+        "v314_ritual_materials",
+        "v314_demotions",
+        "v314_baima",
+        "v314_official_travel",
+        "v314_olives",
+        "v314_lakes",
+        "v314_expense",
+        "v314_wei_revolt",
+        "v314_queen_book",
+        "v314_xiang_attack",
+        "v314_sikong",
+        "v314_han_bridge",
+        "v314_burn_xiang",
+        "v314_jiang_move",
+        "v314_wu_west",
+        "v314_marshal",
+        "v314_rain",
+        "v314_rename",
+        "v314_arrive_wo",
+        "v314_settle_shu",
+        "v314_refuse_envoy",
+        "v314_huainan_succession",
+        "v314_nine",
+        "v314_petition_abdication",
+        "v314_jiang_killed",
+        "v314_no_dispatch",
+        "v314_he_death",
+        "v314_cancel",
+        "v314_end_can"
       ],
       "sources": [
         "v43t_jts20b",
@@ -503231,7 +506918,23 @@
         "v312_old",
         "v308_new",
         "v313_liang",
-        "v313_pei"
+        "v313_pei",
+        "v314_chron",
+        "v314_old",
+        "v314_new",
+        "v314_court",
+        "v314_li",
+        "v314_zhao",
+        "v314_yang",
+        "v310_shu",
+        "v308_wu",
+        "v309_wuyue",
+        "v313_gates",
+        "v216_gate",
+        "v314_cui",
+        "v314_letters",
+        "v314_rare",
+        "v314_debate"
       ],
       "note": ""
     },

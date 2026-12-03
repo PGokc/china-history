@@ -1776,6 +1776,8 @@ if d['version']>=95:
   expected_sections.extend(('tang-tianfu-hezhong-and-fengxiang', 'tang-tianfu-southern-networks'))
  if d['version'] >= 287:
   expected_sections.extend(('tang-fengxiang-to-yanzhou', 'tang-luoyang-and-yangtze-903-904'))
+ if d['version'] >= 288:
+  expected_sections.extend(('tang-aidi-court-905', 'tang-aidi-regions-905'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7843,9 +7845,51 @@ if d['version'] >= 287:
  biographies = [pid for pid, article in articles.items() if article['sections'] and
                 article['sections'][0]['id'].startswith(pid + '_v313_')]
  assert len(biographies) == 8 and set(biographies) <= set(contexts['t_zhaozong']['people'])
- assert all(len(articles[pid]['sections']) == 6 and all(section['sources'] and section['events']
-            and len(section['people']) >= 2 for section in articles[pid]['sections']) for pid in biographies)
+ for pid in biographies:
+  sections = [section for section in articles[pid]['sections'] if section['id'].startswith(pid + '_v313_')]
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
  for kind, parent in [('father', 't_zhaozong'), ('mother', 't_he_zhaozong')]:
   assert any(link['from'] == 't_pingyuan_zhaozong' and link['to'] == parent and link['kind'] == kind
              and 'v313_princess' in link['sources'] for link in d['familyLinks'])
  print('V287 PASS: 56 sourced events, eight biographies, eight guides, one archaeological object, lunar chronology and separate reign handoff')
+
+if d['version'] >= 288:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v314_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v314_')}
+ context = contexts['t_aidi']
+ assert len(records) == 49 and records.keys() <= set(context['events'])
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for name, date in [
+  ('burial', '二月20日'), ('gates', '五月4日'), ('baima', '六月1日'), ('olives', '六月9日'),
+  ('han_bridge', '九月5日'), ('huainan_succession', '十一月26日'), ('nine', '十一月27日'),
+  ('jiang_killed', '十二月11—13日'), ('he_death', '十二月24—25日'), ('cancel', '十二月27日'),
+ ]:
+  assert date in records['v314_' + name]['year'], name
+ rollover = {'petition_abdication', 'jiang_killed', 'no_dispatch', 'he_death', 'cancel', 'end_can'}
+ assert {eid for eid, row in records.items() if row.get('lunarYear') == 905 and row['sortYear'] == 906} == {
+  'v314_' + name for name in rollover
+ }
+ assert all(name in records['v314_baima']['body'] for name in ('裴枢', '独孤损', '崔远', '陆扆', '王溥', '赵崇', '王赞'))
+ assert '三十余人' in records['v314_baima']['impact']
+ tomb = next(row for row in d['tombs'] if row['person'] == 't_zhaozong')
+ assert tomb['title'] == '和陵' and '陵址有待' in tomb['location'] and '缑氏县令' in tomb['body']
+ artifact = items['v314_obj_collected']
+ assert artifact['symbol'] == 'doc.text' and not artifact['isTopic'] and 'v314_rare' in artifact['sources']
+ assert '第01069号' in artifact['body'] and '署名' in artifact['body']
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ linked = [item for row in tang['sections'] if row['id'] in {'tang-aidi-court-905', 'tang-aidi-regions-905'}
+           for item in row['readings']]
+ assert len(linked) == 8 and set(linked) == items.keys()
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(key in event['objects'] for event in records.values()) for key, item in items.items())
+ biographies = [pid for pid, article in articles.items() if article['sections'] and
+                article['sections'][0]['id'].startswith(pid + '_v314_')]
+ assert len(biographies) == 7 and set(biographies) <= set(context['people'])
+ for pid in biographies:
+  sections = [section for section in articles[pid]['sections'] if section['id'].startswith(pid + '_v314_')]
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+ print('V288 PASS: 49 events, seven biographies, seven guides, one book edition, one tomb record and six lunar year rollovers')
