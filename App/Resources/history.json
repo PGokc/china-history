@@ -1,5 +1,5 @@
 {
-  "version": 297,
+  "version": 298,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12347,7 +12347,15 @@
         "v322_ming",
         "v323_chron_27",
         "v323_wang",
-        "v323_chron_30"
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12364,7 +12372,11 @@
       "parent": "fd_siyuan",
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12381,7 +12393,11 @@
       "parent": null,
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13093,7 +13109,9 @@
         "v323_chron_27",
         "v323_chron_30",
         "v323_dong",
-        "v323_shu"
+        "v323_shu",
+        "v324_c278",
+        "v324_c279"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13169,7 +13187,15 @@
         "v308_wu",
         "v309_wuyue",
         "v320_wuyue",
-        "v320_star"
+        "v320_star",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
       ],
       "dynasty": "five_dynasties"
     },
@@ -36438,6 +36464,84 @@
         "v323_jingnan",
         "v323_sun"
       ]
+    },
+    {
+      "id": "fd_anchonghui",
+      "name": "安重诲",
+      "call": "由明宗藩邸近臣升任枢密使",
+      "summary": "在李嗣源出镇时已掌亲近事务。明宗朝参与地方军镇调动、两川用兵与吴越使节争议，931年罢枢密后死于河中。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27"
+      ]
+    },
+    {
+      "id": "fd_zhaojiliang",
+      "name": "赵季良",
+      "call": "从朝廷理财使者转为西川副使、后蜀宰相",
+      "summary": "奉后唐三司之命至成都处理钱物，留任西川军府。参与两川谋议，后任后蜀宰相，在孟知祥死后参与迎立孟昶。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu"
+      ]
+    },
+    {
+      "id": "fd_congrong",
+      "name": "李从荣",
+      "call": "掌洛阳军卫、受任天下兵马大元帅的秦王",
+      "summary": "明宗第二子，历领魏州、太原与洛阳。933年明宗病重时率牙兵赴宫门，兵败被杀，从厚随后入洛。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": "fd_siyuan",
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
+      ]
+    },
+    {
+      "id": "fd_liyu",
+      "name": "李愚",
+      "call": "与冯道推动国子监刻《九经》的后唐宰相",
+      "summary": "早年以文章受知，随唐军入蜀。明宗朝任宰相，与冯道倡校经刻版，历闵帝、潞王更替。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v323_ren"
+      ]
     }
   ],
   "sources": [
@@ -53402,6 +53506,78 @@
       "title": "新华社·成都孟知祥墓址报道",
       "url": "https://www.xinhuanet.com/politics/2016-12/08/c_1120082607.htm",
       "note": "报道成都北郊磨盘山南麓的和陵所在，所述修复计划属于报道当年。"
+    },
+    {
+      "id": "v324_c278",
+      "title": "《资治通鉴》卷二七八·后唐纪七",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷278",
+      "note": "载933年洛阳继承、闽称帝、蜀受王册与夏州之役。"
+    },
+    {
+      "id": "v324_c279",
+      "title": "《资治通鉴》卷二七九·后唐纪八",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷279",
+      "note": "载凤翔至洛阳的兵变、征敛赏军和后蜀高祖传位。"
+    },
+    {
+      "id": "v324_an",
+      "title": "《旧五代史》卷六十六·安重诲、朱弘昭",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷66",
+      "note": "对读明宗亲信与枢密使的选任、赴蜀督军和安重诲案。"
+    },
+    {
+      "id": "v324_princes",
+      "title": "《旧五代史》卷五十一·后唐宗室",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷51",
+      "note": "载明宗诸子、秦王府及洛阳宫门之变。"
+    },
+    {
+      "id": "v324_ming932",
+      "title": "《旧五代史》卷四十三·唐明宗纪九",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷43",
+      "note": "载长兴三年二月中书请依石经文字刻《九经》印板。"
+    },
+    {
+      "id": "v324_lib",
+      "title": "《五代会要》卷八·经籍",
+      "url": "https://www.shidianguji.com/book/SK1139/chapter/1llmqomg8l7a3",
+      "note": "记西京石经校读、募匠刻印和后周广顺三年田敏进献。"
+    },
+    {
+      "id": "v324_study",
+      "title": "全国哲学社会科学工作办公室·《唐五代经学史》成果介绍",
+      "url": "https://www.nopss.gov.cn/n1/2024/0523/c373410-40242013.html",
+      "note": "说明932年起议、953年完成，以及后蜀石经和五代监本等不同经书形态。"
+    },
+    {
+      "id": "v324_wytomb",
+      "title": "杭州市台办·临安钱王陵",
+      "url": "https://stb.hangzhou.gov.cn/art/2020/7/23/art_1229052385_52354100.html",
+      "note": "确认钱镠墓址为临安钱王陵，提供古冢及地望线索。"
+    },
+    {
+      "id": "v324_wyreg",
+      "title": "国务院第六批全国重点文物保护单位通知·吴越国王陵",
+      "url": "https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694678.htm",
+      "note": "载吴汉月墓并入第五批临安吴越国王陵，合并后名称为吴越国王陵。"
+    },
+    {
+      "id": "v324_wyarch",
+      "title": "浙江省社科联·临安衣锦城与吴越国王陵",
+      "url": "https://www.zjskw.gov.cn/art/2024/8/29/art_1229515903_60323.html",
+      "note": "从钱镠墓、衣锦军遗址和太庙山说明临安早期城市地理。"
+    },
+    {
+      "id": "v324_wyyearbook",
+      "title": "《临安年鉴》2022·钱武肃王陵变迁",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2242/site/attach/0/cf7538b12ae440858cd1d7ba989640ce.pdf",
+      "note": "载钱镠卒日一说、移灵与934年安葬及陵园后世修缮。"
+    },
+    {
+      "id": "v324_fuzhou",
+      "title": "《新五代史》卷六十八·闽世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷68",
+      "note": "闽世家记王氏军府更迭、宝皇宫与闽王延钧称帝的经过。"
     }
   ],
   "relations": [
@@ -75594,23 +75770,35 @@
     },
     {
       "id": "v54_c01",
-      "year": "932",
+      "year": "长兴三年二月19日（932）",
       "sortYear": 932,
-      "title": "国子监刻九经",
-      "body": "冯道等主持雕版刊刻儒家经典，工程历时多朝。",
-      "impact": "作品与技术经后世摹写、刊刻和著录流传，作者与年代须保留证据边界。",
+      "title": "后唐令国子监校定《九经》，雕版印行",
+      "body": "冯道、李愚等奏请依西京石经校定经文。国子监组织读校，招募工匠雕成印板，按相关规定印售。",
+      "impact": "这一天可核准开端，广顺三年田敏进书已是953年。唐代开成石经和五代印本属两种载体。",
       "people": [
-        "fd_fengdao"
+        "fd_siyuan",
+        "fd_fengdao",
+        "fd_liyu"
       ],
       "peopleRoles": {
-        "fd_fengdao": "相关行动者或在位者"
+        "fd_siyuan": "允中书所请",
+        "fd_fengdao": "参与奏请",
+        "fd_liyu": "参与奏请"
       },
       "sources": [
-        "v54_zztj",
-        "v54_kaogu"
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "文化"
+      "category": "文化",
+      "objects": [
+        "v54_obj_jiujing",
+        "v43t_kaicheng_object"
+      ]
     },
     {
       "id": "v54_c02",
@@ -76473,91 +76661,117 @@
     },
     {
       "id": "v54_reign_fd_siyuan_b",
-      "year": "933",
+      "year": "长兴四年十一月26日（933）",
       "sortYear": 933,
-      "title": "李嗣源统治终结",
-      "body": "李嗣源在933年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "明宗在洛阳病逝，宋王随后抵达",
+      "body": "明宗病重后发生秦王兵变，接着发使召天雄军节度使宋王李从厚。明宗戊戌去世，当时宋王还在赴洛途中。",
+      "impact": "宋王在辛丑抵达洛阳，十二月初一才公布明宗丧事、行即位程序。",
       "people": [
         "fd_siyuan",
-        "fd_cunxu"
-      ],
-      "peopleRoles": {
-        "fd_siyuan": "本政权在位者或前任",
-        "fd_cunxu": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_conghou_a",
-      "year": "933",
-      "sortYear": 933,
-      "title": "李从厚进入统治序列",
-      "body": "明宗子，调动藩镇失败后被废杀",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_conghou",
-        "fd_siyuan"
-      ],
-      "peopleRoles": {
-        "fd_conghou": "本政权在位者或前任",
-        "fd_siyuan": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_conghou_b",
-      "year": "934",
-      "sortYear": 934,
-      "title": "李从厚统治终结",
-      "body": "李从厚在934年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_conghou",
-        "fd_siyuan"
-      ],
-      "peopleRoles": {
-        "fd_conghou": "本政权在位者或前任",
-        "fd_siyuan": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_congke_a",
-      "year": "934",
-      "sortYear": 934,
-      "title": "李从珂进入统治序列",
-      "body": "起兵夺位，契丹扶植石敬瑭后自焚",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
-        "fd_congke",
         "fd_conghou"
       ],
       "peopleRoles": {
-        "fd_congke": "本政权在位者或前任",
-        "fd_conghou": "本政权在位者或前任"
+        "fd_siyuan": "在洛阳病逝",
+        "fd_conghou": "奉召往洛阳"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_court"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_conghou_a",
+      "year": "长兴四年十二月1日（933）",
+      "sortYear": 933,
+      "title": "宋王李从厚在洛阳即帝位",
+      "body": "明宗死后，朝廷十二月朔正式发丧，李从厚即位。次年正月才改元应顺。",
+      "impact": "即位仍用长兴四年纪年，此日属公元933年。朱弘昭、冯赟等在新朝仍掌中枢。",
+      "people": [
+        "fd_conghou",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_conghou": "在洛阳即位",
+        "fd_siyuan": "此日发丧"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v324_obj_court"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_conghou_b",
+      "year": "应顺元年四月9日（934）",
+      "sortYear": 934,
+      "title": "被废的李从厚在卫州遇害",
+      "body": "李从厚已从洛阳出走，在卫州被留。李从珂派王峦往卫州，李从厚被缢杀。",
+      "impact": "废为鄂王在先，卫州身亡在后。遇害地点和洛阳诰令所处地点不同。",
+      "people": [
+        "fd_conghou",
+        "fd_congke"
+      ],
+      "peopleRoles": {
+        "fd_conghou": "在卫州被杀",
+        "fd_congke": "遣使赴卫州"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v324_obj_court"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_congke_a",
+      "year": "应顺元年四月6日（934）",
+      "sortYear": 934,
+      "title": "李从珂在明宗灵柩前即皇帝位",
+      "body": "李从珂入洛后，曹太后先令废李从厚为鄂王、以潞王知军国事，再令潞王即皇帝位。",
+      "impact": "洛阳废立分别有诰令。李从珂此时尚未改元清泰，仍以应顺标明即位日。",
+      "people": [
+        "fd_congke",
+        "fd_conghou",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_congke": "柩前即皇帝位",
+        "fd_conghou": "此前被废为鄂王",
+        "fd_siyuan": "柩前即位所祭之先帝"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v324_obj_court"
+      ]
     },
     {
       "id": "v54_reign_fd_congke_b",
@@ -77883,47 +78097,63 @@
     },
     {
       "id": "v54_reign_fd_chu_xisheng_b",
-      "year": "932",
+      "year": "长兴三年七月11日（932）",
       "sortYear": 932,
-      "title": "马希声统治终结",
-      "body": "马希声在932年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "马希声去世，楚将往朗州迎马希范",
+      "body": "马希声在湖南连年旱时曾下令关闭南岳及境内神祠。辛卯去世，袁诠、潘约等往朗州迎其弟马希范。",
+      "impact": "旱情和关祠是编年所叙的背景，迎立与新主到长沙袭位不在同月。",
       "people": [
         "fd_chu_xisheng",
-        "fd_chu_mayin"
+        "fd_chu_xifan"
       ],
       "peopleRoles": {
-        "fd_chu_xisheng": "本政权在位者或前任",
-        "fd_chu_mayin": "本政权在位者或前任"
+        "fd_chu_xisheng": "去世",
+        "fd_chu_xifan": "在朗州获迎"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_southern"
+      ]
     },
     {
       "id": "v54_reign_fd_chu_xifan_a",
-      "year": "932",
+      "year": "长兴三年八月12日（932）",
       "sortYear": 932,
-      "title": "马希范进入统治序列",
-      "body": "扩建长沙宫室，财政负担加重",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "马希范抵长沙后正式承接楚政",
+      "body": "马希范八月庚申到长沙，辛酉袭位。后唐九月授武安节度使，直到934年又封楚王。",
+      "impact": "朗州军镇出身和在长沙接管楚政是相连的变动，唐廷册命另有程序。",
       "people": [
         "fd_chu_xifan",
         "fd_chu_xisheng"
       ],
       "peopleRoles": {
-        "fd_chu_xifan": "本政权在位者或前任",
-        "fd_chu_xisheng": "本政权在位者或前任"
+        "fd_chu_xifan": "抵长沙袭位",
+        "fd_chu_xisheng": "前一月去世"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_southern"
+      ]
     },
     {
       "id": "v54_reign_fd_chu_xifan_b",
@@ -78203,43 +78433,63 @@
     },
     {
       "id": "v54_reign_fd_ls_zhixiang_a",
-      "year": "934",
+      "year": "应顺元年闰正月28日（934）",
       "sortYear": 934,
-      "title": "孟知祥进入统治序列",
-      "body": "脱离后唐称帝，同年去世",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "孟知祥在成都即皇帝位",
+      "body": "孟知祥受蜀王册后的次年，听将吏劝进，在成都即皇帝位，国号蜀。",
+      "impact": "即位落在后唐历应顺元年闰正月，四月才见后蜀改元明德。",
       "people": [
-        "fd_ls_zhixiang"
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
       ],
       "peopleRoles": {
-        "fd_ls_zhixiang": "本政权在位者或前任"
+        "fd_ls_zhixiang": "在成都即皇帝位",
+        "fd_zhaojiliang": "其后任后蜀宰相"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_shu",
+        "v323_obj_mausoleum"
+      ]
     },
     {
       "id": "v54_reign_fd_ls_zhixiang_b",
-      "year": "934",
+      "year": "明德元年七月26日（934）",
       "sortYear": 934,
-      "title": "孟知祥统治终结",
-      "body": "孟知祥在934年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "孟知祥立孟仁赞为太子，当晚去世",
+      "body": "孟知祥病势加重，令当时领东川的儿子孟仁赞为太子并监国，请赵季良等受遗命。当天夜里在成都去世。",
+      "impact": "群臣暂缓发丧，随后宣读遗制并令太子更名孟昶，再行即位礼。",
       "people": [
-        "fd_ls_zhixiang"
+        "fd_ls_zhixiang",
+        "fd_ls_mengchang",
+        "fd_zhaojiliang"
       ],
       "peopleRoles": {
-        "fd_ls_zhixiang": "本政权在位者或前任"
+        "fd_ls_zhixiang": "立太子并去世",
+        "fd_ls_mengchang": "受命监国",
+        "fd_zhaojiliang": "受遗命辅政"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_shu",
+        "v323_obj_mausoleum"
+      ]
     },
     {
       "id": "v54_reign_fd_ls_mengchang_a",
@@ -78311,47 +78561,68 @@
     },
     {
       "id": "v54_reign_fd_wy_qianliu_b",
-      "year": "932",
+      "year": "长兴三年三月（932）",
       "sortYear": 932,
-      "title": "钱镠统治终结",
-      "body": "钱镠在932年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "钱镠去世，此前已将印钥交钱传瓘",
+      "body": "钱镠病中向将吏询问继承军府者，在众人推举后把印钥交给领两镇的钱传瓘。庚戌钱镠卒。",
+      "impact": "《通鉴》日为庚戌，《临安年鉴》记三月二十六。钱传瓘继领军府后改名元瓘，唐授吴王、吴越王另有年月。",
       "people": [
-        "fd_wy_qianliu"
+        "fd_wy_qianliu",
+        "fd_wy_yuanguan"
       ],
       "peopleRoles": {
-        "fd_wy_qianliu": "本政权在位者或前任"
+        "fd_wy_qianliu": "病中授印并去世",
+        "fd_wy_yuanguan": "获军府印钥"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v324_obj_southern",
+        "v324_obj_qian_tomb"
+      ]
     },
     {
       "id": "v54_reign_fd_wy_yuanguan_a",
-      "year": "932",
+      "year": "长兴三年三月（932）",
       "sortYear": 932,
-      "title": "钱元瓘进入统治序列",
-      "body": "维持与中原政权关系并继续水利建设",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "钱传瓘承吴越军府，改名钱元瓘",
+      "body": "钱传瓘从先王手中接印，承掌吴越后改名元瓘，初用藩镇之仪。",
+      "impact": "三月所记是承掌军府，后唐七月加中书令，次年封吴王，934年再授吴越王。",
       "people": [
         "fd_wy_yuanguan",
         "fd_wy_qianliu"
       ],
       "peopleRoles": {
-        "fd_wy_yuanguan": "本政权在位者或前任",
-        "fd_wy_qianliu": "本政权在位者或前任"
+        "fd_wy_yuanguan": "承接军府",
+        "fd_wy_qianliu": "将军府印交给继任者"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
       ],
       "kind": "历史事件",
       "category": "政治",
       "objects": [
-        "v320_obj_star"
+        "v324_obj_southern",
+        "v324_obj_qian_tomb"
       ]
     },
     {
@@ -218672,7 +218943,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v323_obj_accounts"
+        "v323_obj_accounts",
+        "v324_obj_land"
       ],
       "year": "天成三年七月16日（928）",
       "sortYear": 928
@@ -219037,7 +219309,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v323_obj_south"
+        "v323_obj_south",
+        "v324_obj_southern"
       ],
       "year": "天成四年十一月（929）",
       "sortYear": 929
@@ -219359,7 +219632,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v323_obj_two"
+        "v323_obj_two",
+        "v324_obj_shu"
       ],
       "year": "长兴元年十二月6日（930）",
       "sortYear": 930
@@ -219389,11 +219663,1199 @@
       ],
       "objects": [
         "v323_obj_two",
-        "v323_obj_accounts"
+        "v323_obj_accounts",
+        "v324_obj_an",
+        "v324_obj_shu"
       ],
       "year": "长兴元年十二月23日（931）",
       "sortYear": 931,
       "lunarYear": 930
+    },
+    {
+      "id": "v324_suizhou_falls",
+      "title": "遂州失守，守将夏鲁奇自杀",
+      "body": "西川将领李仁罕攻入遂州，夏鲁奇身死。围城从前一年十月开始。",
+      "impact": "遂、阆均失使石敬瑭难以在沿途获得接应。孟知祥后来收葬夏鲁奇，编年将收葬和陷城分别叙述。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "遣兵围攻",
+        "fd_jingtang": "主持后唐征蜀军"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴二年正月11日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_jianmen_withdraws",
+      "title": "石敬瑭焚营北归，剑门战事结束",
+      "body": "后唐军得剑门后在剑州再战失利，遂州、阆州已陷，军粮难以为继，石敬瑭于二月朔烧营北撤。",
+      "impact": "撤军后两川兵追至利州。西线战役的退却与当年两川反目是两段进程。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "领军撤回",
+        "fd_ls_zhixiang": "随后遣兵追击",
+        "fd_zhaojiliang": "以道路和粮运判断唐军难坚持"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu",
+        "v324_obj_an"
+      ],
+      "year": "长兴二年二月1日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_lizhou",
+      "title": "两川军入利州，赵廷隐暂掌昭武军",
+      "body": "唐军北撤，昭武节度使李彦琦离城，两川合军进城。孟知祥命西川将领赵廷隐为留后。",
+      "impact": "利州处通向兴元的路上，暂置留后后还涉及两方兵力驻防和城池修缮。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_dongzhang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "任赵廷隐为留后",
+        "fd_dongzhang": "两川联军另一镇主"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴二年二月6日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_an_out",
+      "title": "安重诲离枢密院，出任护国节度使",
+      "body": "安重诲奉召自蜀北返回，朝廷任其出镇河中。赵凤为安重诲申说仍不能打消疑虑。",
+      "impact": "距请自往前线只数月，职务从洛阳掌枢密转成河中节镇，致仕和遇害发生在后来。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_anchonghui",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_anchonghui": "出镇河中",
+        "fd_siyuan": "改任其官职"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_an"
+      ],
+      "year": "长兴二年二月13日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_salt_recaptured",
+      "title": "西川军在攻取万州后取云安盐监",
+      "body": "李仁罕领水军下峡，先取忠、万，翌日攻下云安盐监，稍后再进夔州。",
+      "impact": "明宗上一年允西川以云安等盐监收入供应夔州屯军，这一次是军队实际占领盐监。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_dongzhang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "遣西川水军下峡",
+        "fd_dongzhang": "当时与西川合兵抗唐"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu",
+        "v323_obj_two"
+      ],
+      "year": "长兴二年三月2日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_cash_king_restored",
+      "title": "后唐复授钱镠吴越国王等官爵",
+      "body": "明宗恢复钱镠此前失去的王爵、元帅等职，遣使赴吴越解释。",
+      "impact": "《通鉴》记三月已有恢复官爵之命，安重诲被杀在闰五月。吴越世家把复官与安案相连，叙述先后有异。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_qianliu",
+        "fd_anchonghui",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_wy_qianliu": "复得后唐官爵",
+        "fd_anchonghui": "奉命解释时被归责",
+        "fd_siyuan": "颁授复官诏"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v323_chron_27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern",
+        "v324_obj_an"
+      ],
+      "year": "长兴二年三月27日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_li_councillor",
+      "title": "李愚由太常卿入相",
+      "body": "朝廷授李愚中书侍郎、同平章事。李愚曾从征前蜀，此后参与明宗朝校印经书的奏请。",
+      "impact": "入相后有职权组织文教，实际写样、校书仍需国子监博士、儒徒与工匠。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_liyu",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_liyu": "获授宰相职",
+        "fd_siyuan": "颁授官命"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v323_ren",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v54_obj_jiujing"
+      ],
+      "year": "长兴二年三月29日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_min_second_siege",
+      "title": "王延禀再自建州水攻福州",
+      "body": "王延禀与子王继雄分攻福州西、东两门。王延钧命王仁达率楼船相拒，继雄被杀，延禀次日被擒。",
+      "impact": "延禀早年曾帮助延钧掌握福州，这次反过来进攻后被杀，建州亲属和追随者另有流亡。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanjun",
+        "fd_min_yanbin_adopted"
+      ],
+      "peopleRoles": {
+        "fd_min_yanjun": "遣人守福州",
+        "fd_min_yanbin_adopted": "自建州率军来攻"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern",
+        "v322_obj_min"
+      ],
+      "year": "长兴二年四月15日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_rural_brewing",
+      "title": "后唐罢田亩曲钱，准乡村自造",
+      "body": "后唐不再按亩征酒曲钱，城市售官曲减价一半，乡村可由民户自行制曲。",
+      "impact": "三年前按亩征钱的办法由此调整，城内外分别采取官曲减价和民造。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "改定酒曲政策"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land",
+        "v323_obj_accounts"
+      ],
+      "year": "长兴二年五月10日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_an_retirement",
+      "title": "安重诲以太子太师致仕",
+      "body": "安重诲在河中自请退职。制命以太子太师致仕，当天两子离京投河中，朝廷很快另派人接管节镇。",
+      "impact": "致仕是正式解除职事的手续，当事人其后仍受到朝廷的追查。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_anchonghui",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_anchonghui": "离开河中节镇职务",
+        "fd_siyuan": "下制准其致仕"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_an"
+      ],
+      "year": "长兴二年闰五月3日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_an_death_report",
+      "title": "安重诲遇害的奏报入朝，朝廷下诏问罪",
+      "body": "李从璋入安重诲私第，杀其与其妻张氏。己亥明宗朝接报后列举两川、吴越及兵权问题为罪，并令诛二子。",
+      "impact": "己亥是奏到及诏令记日。《通鉴》认为征淮南图兵柄一说属诬，河中遇害确日应与奏到分开。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_anchonghui",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_anchonghui": "此前在河中遇害",
+        "fd_siyuan": "接报后颁罪诏"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_an"
+      ],
+      "year": "长兴二年闰五月12日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_two_envoys",
+      "title": "明宗遣苏愿、刘澄分赴西川与东川",
+      "body": "朝廷将征讨归于安重诲专命，令西川进奏官苏愿和东川军将刘澄分归本道传谕。",
+      "impact": "苏愿抵成都后，孟知祥知亲属尚安，曾请与梓州共同谢罪。董璋在洛阳的亲族已经遭诛。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_ls_zhixiang",
+        "fd_dongzhang"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "遣两方使者回镇",
+        "fd_ls_zhixiang": "后来有意复交",
+        "fd_dongzhang": "后来拒绝联署"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_an",
+        "v324_obj_shu"
+      ],
+      "year": "长兴二年闰五月19日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_field_equalization",
+      "title": "明宗命诸道均民田税",
+      "body": "后唐向各道发出均平民田税的命令。此前在曲钱上已改按城乡不同办法管理。",
+      "impact": "编年在此只记颁令，田地等级、税额调整和执行范围需另据各地档案认识。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "发均税令"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴二年六月20日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_falcon_release",
+      "title": "后唐纵放五坊鹰隼，理由及于践踏秋稼",
+      "body": "明宗诏放五坊所蓄鹰隼，禁止再次进献，并向冯道回忆早年逐兽时收成将熟的田地受踏。",
+      "impact": "这是皇帝以个人经历解释停罢鹰隼的奏对，可见围猎可能伤及收成，不能推定所有州镇同时停猎。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_fengdao"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "撤停五坊进鹰",
+        "fd_fengdao": "参与奏对"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴二年九月27日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_shu_envoy_divide",
+      "title": "苏愿抵成都，董璋拒同西川向唐谢罪",
+      "body": "西川收到朝廷招抚，孟知祥希望由两镇联合上表。董璋以在朝亲族已死为由拒绝。",
+      "impact": "与上一轮两川联合上表抗增兵对读，可以看出朝廷招抚与个人亲属处境如何改变盟约。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_dongzhang",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "拟合表谢罪",
+        "fd_dongzhang": "谢绝联署",
+        "fd_siyuan": "在此前再遣使招抚"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu",
+        "v324_obj_an"
+      ],
+      "year": "长兴二年十一月10日（931）",
+      "sortYear": 931
+    },
+    {
+      "id": "v324_iron_tools",
+      "title": "后唐准民自铸铁器，夏秋按亩输农具钱",
+      "body": "朝廷允许民户自铸农具及其他铁器，规定每两亩田夏秋输农具钱三文。",
+      "impact": "编年所说是官府按田亩征收的办法，许可个人制铁与田赋是否实际减轻仍需另外判断。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "施行农具铁器新令"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴二年十二月1日（932）",
+      "sortYear": 932,
+      "lunarYear": 931
+    },
+    {
+      "id": "v324_min_ritual_retreat",
+      "title": "王延钧受道箓，王继鹏暂掌闽军府",
+      "body": "陈守元等称王延钧避位受道后可为天子。王延钧命子王继鹏权主军府，暂退修道，道号玄锡。",
+      "impact": "神示属于当时臣下的说辞，兵权暂交和后来的返位可依纪年分开。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanjun"
+      ],
+      "peopleRoles": {
+        "fd_min_yanjun": "暂退修道并交军府事务"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern"
+      ],
+      "year": "长兴二年十二月23日（932）",
+      "sortYear": 932,
+      "lunarYear": 931
+    },
+    {
+      "id": "v324_li_hao",
+      "title": "李昊往梓州劝董璋复通后唐",
+      "body": "孟知祥先数次遣使，仍未能与董璋商定如何上表，又遣李昊赴梓州。董璋拒不从，李昊归后劝西川有所备。",
+      "impact": "传文中的谋图成都先是李昊的判断，董璋正式进军汉州在其后。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_dongzhang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "遣西川幕僚出使",
+        "fd_dongzhang": "拒绝联合上表"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴三年三月19日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_qian_land",
+      "title": "吴越减免荒绝田租，设置择能院",
+      "body": "钱元瓘初掌军府，照先王遗命调整礼仪，免荒绝民田租税，并令沈崧掌择能院。",
+      "impact": "租税施于土地，择能院负责选举与考第，均见于继掌军府之初的记载。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_yuanguan"
+      ],
+      "peopleRoles": {
+        "fd_wy_yuanguan": "减免田租并设择能院"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern"
+      ],
+      "year": "长兴三年三月（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_jizong_bridge",
+      "title": "董璋在汉州弥牟镇鸡踪桥一带兵败",
+      "body": "董璋由梓州入西川，先破赤水、取汉州。赵廷隐在弥牟镇列阵，张公铎部后继反击。董璋兵败退回梓州。",
+      "impact": "赵季良留守成都，孟知祥亲到前线。董璋随后为部下所杀，东川军府的接替另有安排。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_dongzhang",
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
+      ],
+      "peopleRoles": {
+        "fd_dongzhang": "领东川兵进攻并败退",
+        "fd_ls_zhixiang": "赴汉州督军",
+        "fd_zhaojiliang": "留下守成都"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴三年五月3日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_merges",
+      "title": "赵季良等请孟知祥兼领东川",
+      "body": "收梓州后，赵廷隐与李仁罕对领东川各有打算。李昊劝孟知祥亲领，赵季良又率将吏提出兼镇，孟知祥允。",
+      "impact": "军府已经实际接管东西两川，后唐正式授权兼领两川要到次年二月。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhaojiliang",
+        "fd_ls_zhixiang",
+        "fd_dongzhang"
+      ],
+      "peopleRoles": {
+        "fd_zhaojiliang": "率将吏请兼镇",
+        "fd_ls_zhixiang": "允兼领东西川",
+        "fd_dongzhang": "此前所领东川改归西川"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴三年六月7日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_lu_lung",
+      "title": "卢龙筑三河城，保护运粮至蓟州的道路",
+      "body": "赵德钧此前筑阎沟、潞县，护涿州往幽州粮路。再于三河筑城，保护从幽州往蓟州的运路。",
+      "impact": "编年还记近州民可恢复耕作。不同城点护持不同路线，筑三河完毕在此日奏报。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "收到毕工奏报"
+      },
+      "sources": [
+        "v324_c278",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴三年九月1日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_appointments_local",
+      "title": "后唐许孟知祥在两川差罢官员后奏闻",
+      "body": "李存瓘奉诏赴成都，许孟知祥对从节度使起的两川官职依本地需要差罢再奏，朝廷不再另派。",
+      "impact": "唐没有答应发送戍兵妻子前往，驻蜀士兵本人也未再被征回。官员除授、军籍和军属分开处置。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "准成都权任当地官",
+        "fd_ls_zhixiang": "取得差罢权限",
+        "fd_zhaojiliang": "当时列于两川军府官员"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴三年十月1日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_prince_poems",
+      "title": "李嗣源教秦王用心经义",
+      "body": "秦王府内常设宴赋诗，李从荣与高辇等唱和。明宗入见时提到自己喜听儒生讲解经义，告诫从荣读书不应只为作诗。",
+      "impact": "君臣父子的说法来自编年。王府文士的位置可以和其后选傅及兵变后的处分相互参看。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_congrong",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_congrong": "任秦王，聚幕僚作诗",
+        "fd_siyuan": "面诫从荣"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "长兴三年十月4日（932）",
+      "sortYear": 932
+    },
+    {
+      "id": "v324_min_emperor",
+      "title": "王延钧在福州称帝，改元龙启",
+      "body": "延钧至宝皇宫受册，随即入府即皇帝位，国号大闽，改元龙启并更名。又追尊父祖，另置中央官署。",
+      "impact": "《通鉴》写更名璘，《新五代史》作鏻。龙见与宝皇示意是史书所记的祥瑞说辞。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanjun"
+      ],
+      "peopleRoles": {
+        "fd_min_yanjun": "称帝，改元龙启"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern"
+      ],
+      "year": "长兴四年正月（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_shu_black_edict",
+      "title": "孟知祥用墨制授赵季良等五镇节度使",
+      "body": "两川此前由留后分掌多镇，孟知祥以墨制确定五人所领节度。赵季良领武泰。",
+      "impact": "墨制在此是地方军府先行发布的任官命令，洛阳方面三月才下制授五人。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "以墨制授诸镇",
+        "fd_zhaojiliang": "在五镇之列"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴四年二月2日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_shu_king",
+      "title": "后唐封孟知祥为蜀王，命兼东西川",
+      "body": "明宗朝以孟知祥为东西川节度使、蜀王，随后发制确认赵季良等五镇节度使。",
+      "impact": "颁命与八月使者抵达成都后受册是两回事。孟知祥次年在成都即帝位。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_ls_zhixiang"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "下制封蜀王",
+        "fd_ls_zhixiang": "受封并兼两川"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴四年二月17日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_xia_camp_retreat",
+      "title": "夏州粮道难继，明宗令安从进撤军",
+      "body": "朝廷欲移定难军留后李彝超去延州。李彝超据夏州，党项骑兵截饷，关中民户经险路转送粟与草料，军费难支。",
+      "impact": "安从进所部奉诏回军。李彝超随后获授定难军节度使，先前唯恐其家通契丹的奏报也见异说。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "下诏撤兵",
+        "fd_jingtang": "当时另镇河东"
+      },
+      "sources": [
+        "v324_c278",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴四年七月8日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_wu_king",
+      "title": "后唐授钱元瓘吴王",
+      "body": "钱元瓘承吴越军府已经一年有余，朝廷这时用吴王为册授称号。",
+      "impact": "同时江都还有号吴的杨溥政权，地名、诏封和各国实际官称需各按当事人辨认。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_yuanguan",
+        "fd_siyuan",
+        "fd_wu_pu"
+      ],
+      "peopleRoles": {
+        "fd_wy_yuanguan": "受封吴王",
+        "fd_siyuan": "封爵",
+        "fd_wu_pu": "同时治江都的吴国皇帝"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern"
+      ],
+      "year": "长兴四年七月13日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_shu_ceremony",
+      "title": "孟知祥在成都驿馆受蜀王册",
+      "body": "后唐派卢文纪等至成都行册礼。孟知祥着冕服备仪，往驿中降阶按礼受册，再乘车回军府。",
+      "impact": "二月颁封王制书，八月在成都行受册礼。受王册时，孟知祥仍以唐的蜀王名义领两川。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "在成都受王册",
+        "fd_siyuan": "派唐使行册礼"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "长兴四年八月4日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_prince_marshal",
+      "title": "秦王李从荣受任天下兵马大元帅",
+      "body": "何泽请早立太子，李从荣以愿学治军民辞其名，私下又担心失去兵柄。宰辅转奏，明宗授天下兵马大元帅。",
+      "impact": "大元帅与皇太子是不同任命。当时未见诏立从荣为太子。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congrong",
+        "fd_siyuan"
+      ],
+      "peopleRoles": {
+        "fd_congrong": "获授元帅职",
+        "fd_siyuan": "任其领兵"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "长兴四年八月27日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_merchant_horses",
+      "title": "后唐将择买马匹的职事交边地镇戍",
+      "body": "范延光、冯赟认为西北商人售马频繁，支绢过重，请由沿边镇戍挑选好马，给券后上报数量。",
+      "impact": "这是军马贸易费用和经手权限的调整。奏中耗绢数字系官员当时估计。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_congrong"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "准边地先择马",
+        "fd_congrong": "同时领天下兵马大元帅"
+      },
+      "sources": [
+        "v324_c278",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_land"
+      ],
+      "year": "长兴四年十月12日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_qin_gate",
+      "title": "秦王兵至天津桥，宫门守军反击",
+      "body": "明宗病重时，从荣疑父已去世，率兵从河南府到天津桥，宫中命亲军拒御。李从荣部溃，他退而被杀。",
+      "impact": "明宗尚活着。党羽的降黜和李从荣追废庶人的诏令均出现在兵变之后。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congrong",
+        "fd_siyuan",
+        "fd_conghou"
+      ],
+      "peopleRoles": {
+        "fd_congrong": "领秦府牙兵赴桥",
+        "fd_siyuan": "尚在世，后召见百官",
+        "fd_conghou": "当时仍在天雄军"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "长兴四年十一月20日（933）",
+      "sortYear": 933
+    },
+    {
+      "id": "v324_restart_king",
+      "title": "后唐改封钱元瓘吴越王",
+      "body": "闵帝改元应顺后，先封高从诲为南平王、马希范为楚王，随后以钱元瓘为吴越王。",
+      "impact": "从承接军府到吴王、再到吴越王可分年核对。册授王号并不表示钱元瓘此时才接掌两镇。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_yuanguan",
+        "fd_conghou"
+      ],
+      "peopleRoles": {
+        "fd_wy_yuanguan": "受封吴越王",
+        "fd_conghou": "在位时下诏封爵"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_southern",
+        "v324_obj_qian_tomb"
+      ],
+      "year": "应顺元年正月23日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_qian_burial",
+      "title": "钱镠葬于临安衣锦乡",
+      "body": "《临安年鉴》记钱镠去世后先移灵衣锦军，934年正月下葬于安国县衣锦乡茅山之原，今临安太庙山一带。",
+      "impact": "卒年为932年，安葬与军府交接相距近两年，保护名录所述为今墓址与保护范围。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_qianliu",
+        "fd_wy_yuanguan"
+      ],
+      "peopleRoles": {
+        "fd_wy_qianliu": "墓主人",
+        "fd_wy_yuanguan": "当时已继领吴越"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_qian_tomb"
+      ],
+      "year": "应顺元年正月（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_transfer_west",
+      "title": "后唐拟调李从珂、石敬瑭和范延光三镇",
+      "body": "朱弘昭、冯赟调潞王从凤翔赴太原，石敬瑭赴成德，范延光赴天雄，派使持宣监送。",
+      "impact": "这次未发制书，李从珂随后拒命，朝廷派兵围凤翔。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_conghou"
+      ],
+      "peopleRoles": {
+        "fd_congke": "被调离凤翔",
+        "fd_jingtang": "被调离太原",
+        "fd_conghou": "后唐在位皇帝"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "应顺元年二月9日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_fengxiang_defects",
+      "title": "围凤翔军哗变，部分官军转从潞王",
+      "body": "朝廷军先取东西关城，次日进攻时张虔钊强驱登城，部下反击主将。杨思权领兵入城归李从珂。",
+      "impact": "围城兵一部倒向潞王，其他人退离。决裂后才有潞王整军东进，并沿路吸纳降兵。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_conghou"
+      ],
+      "peopleRoles": {
+        "fd_congke": "守城并接纳降军",
+        "fd_conghou": "遣官军讨凤翔"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "应顺元年三月16日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_rent",
+      "title": "洛阳为筹军赏，向居民预借五个月租直",
+      "body": "李从珂在凤翔答应厚赏入洛士卒，检点左藏才知库中不足。执政提出按房屋筹五个月租直，自住和租屋者均在列。",
+      "impact": "编年不记此议确日，事在即位后、改元前。所需数额是史书所载朝廷估算，不能看成普遍城市租价。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_conghou"
+      ],
+      "peopleRoles": {
+        "fd_congke": "准向洛阳居民预借",
+        "fd_conghou": "此前为后唐皇帝"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "应顺元年四月（934）",
+      "sortYear": 934,
+      "lunarDayBefore": 9
+    },
+    {
+      "id": "v324_mingde",
+      "title": "成都大赦，后蜀改元明德",
+      "body": "孟知祥在成都即帝位后，到四月大赦改元，开始使用明德纪年。",
+      "impact": "从蜀王受册、即皇帝位到改用自己的年号分属三处时间。与洛阳清泰并行。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_zhaojiliang"
+      ],
+      "peopleRoles": {
+        "fd_ls_zhixiang": "大赦并改元",
+        "fd_zhaojiliang": "时任后蜀宰相"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "明德元年四月12日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_qingtai",
+      "title": "李从珂改元清泰并大赦",
+      "body": "李从珂从凤翔入洛，在明宗柩前即位，到乙酉改元清泰。",
+      "impact": "这一天另于即位的乙亥，后蜀四月也已采用明德年号。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke"
+      ],
+      "peopleRoles": {
+        "fd_congke": "改元大赦"
+      },
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court"
+      ],
+      "year": "清泰元年四月16日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_meng_chang",
+      "title": "孟昶在成都即位，沿用明德年号",
+      "body": "赵季良与王处回商量先安军心，丙寅公开遗制，太子更名昶，丁卯即皇帝位。",
+      "impact": "更名、即位和改元不可混为一日，此时后蜀仍行明德年号。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_ls_mengchang",
+        "fd_zhaojiliang",
+        "fd_ls_zhixiang"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "在成都即皇帝位",
+        "fd_zhaojiliang": "参与奉遗命迎立",
+        "fd_ls_zhixiang": "此前病逝"
+      },
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_shu"
+      ],
+      "year": "明德元年七月29日（934）",
+      "sortYear": 934
+    },
+    {
+      "id": "v324_arrears",
+      "title": "后唐核销长兴以前难以实征的逋租",
+      "body": "判三司刘昫令人重核旧簿，有多年未能征收的陈欠，还为吏员留下催索名目。朝廷诏免长兴以前大批难征税。",
+      "impact": "编年所列数额是账上陈欠，整理文簿不等于从国库实发相应数量钱帛。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke"
+      ],
+      "peopleRoles": {
+        "fd_congke": "下诏蠲免陈欠"
+      },
+      "sources": [
+        "v324_c279",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v324_obj_court",
+        "v324_obj_land"
+      ],
+      "year": "清泰元年八月2日（934）",
+      "sortYear": 934
     }
   ],
   "objects": [
@@ -219977,7 +221439,8 @@
         "v286_catalog"
       ],
       "dynasties": [
-        "tang"
+        "tang",
+        "five_dynasties"
       ]
     },
     {
@@ -221832,21 +223295,29 @@
     },
     {
       "id": "v54_obj_jiujing",
-      "title": "五代监本九经传统",
-      "subtitle": "雕版印刷与经典传播",
+      "title": "五代国子监校刻《九经》",
+      "subtitle": "以西京石经校文，另刻木版印行",
       "symbol": "books.vertical",
       "image": null,
-      "body": "雕版印刷与经典传播。器物、城址与传世作品分别依馆藏著录和考古材料解释。",
-      "note": "作者、年代、复原与原件状态按来源保留限定。",
+      "body": "洛阳为何要找西京的石经\n\n长兴三年二月，中书省奏请依西京石经文字刻《九经》的印板。西京指长安。唐代开成石经立在国学，五代已历迁移，仍可据以校文。唐石经原有十二经，后唐诏书所说九经另有经目，不能把刻石上所有经文都当作932年印行的清单。\n\n谁负责转写，又由谁刻出木板\n\n《五代会要》记国子监集合博士与儒徒，分头抄录所习诸经，详读校定，再雇工匠刻字。《旧五代史》列冯道、李愚参与奏请，田敏在今存记录中承担校刻相关职掌，后来又进书。石上文字通过抄写、校订及再雕版，成为可印行的书本。\n\n为什么要读到后周广顺三年\n\n932年是见于诏书的开端。953年田敏进《九经》及字样等印本，前后经历四朝。今天西安碑林能见唐代《开成石经》，石刻是校文的实物线索；此处的五代监本用文献说明刻印过程。木版、印出的纸本与唐代碑石要按载体分别辨认。",
+      "note": "",
       "people": [
-        "fd_fengdao"
+        "fd_fengdao",
+        "fd_liyu",
+        "fd_siyuan"
       ],
       "sources": [
-        "v54_old"
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum"
       ],
       "dynasties": [
         "five_dynasties"
-      ]
+      ],
+      "isTopic": true,
+      "hasReadingSections": true
     },
     {
       "id": "v54_obj_yueyao",
@@ -239240,6 +240711,165 @@
         "v323_he_register",
         "v323_he_location"
       ]
+    },
+    {
+      "id": "v324_obj_shu",
+      "title": "从两川罢兵到成都建蜀，任官权怎样移动",
+      "subtitle": "遂州失守、鸡踪桥之战、墨制与蜀王册命",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "唐军撤离后，为何梓州与成都起了争执\n\n遂州失守，石敬瑭驻剑门一带的军队粮运不继，烧营北归。明宗遣使向两川解释出兵，并希望恢复臣属关系。孟知祥在北方的亲属得保，董璋在洛阳的儿子和家人此前被杀，双方对复交有不同打算。932年董璋进兵汉州，在弥牟镇鸡踪桥一带败北。\n\n何谓用墨制，和洛阳的册书有什么差别\n\n孟知祥接管两川后的留后大多是领兵取城的军将。他希望由成都先任用官员，再报告后唐朝廷。932年朝廷允许成都自行差遣刺史等官，另留下东兵家属问题未准。933年孟知祥以墨制任赵季良等五镇节度使；二月得蜀王名号，三月唐正式任五镇节度使，八月册礼使才抵成都行礼。\n\n成为蜀王后，何时才出现后蜀自己的年号\n\n明宗去世后，孟知祥于934年闰正月在成都即帝位，四月大赦改元明德。从唐西川节度使到两川兼镇、再到蜀王与皇帝，有军府实力、朝廷任命和本地礼仪几道手续。孟知祥同年七月去世，赵季良等先立孟昶以安诸军，然后公开发丧。",
+      "note": "",
+      "people": [
+        "fd_ls_zhixiang",
+        "fd_dongzhang",
+        "fd_zhaojiliang",
+        "fd_siyuan",
+        "fd_jingtang",
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu"
+      ]
+    },
+    {
+      "id": "v324_obj_court",
+      "title": "秦王宫门兵变与潞王从凤翔东进",
+      "subtitle": "禁军、太后诰令和洛阳赏军钱",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "明宗生病时，秦王凭什么调兵\n\n李从荣已经判六军诸卫事，后来又为天下兵马大元帅。立太子的议论出现时，他担心被收兵权，未做成册立。933年十一月，他误以为明宗已死，以侍疾为名率府兵到天津桥一带。宫门守军拒绝，从荣兵败被杀。明宗仍在世，后来召李从厚自魏州入洛。\n\n军队围了凤翔，为何又加入潞王\n\n闵帝即位后，执政者要移动太原、镇州、凤翔几个大镇的人事，李从珂在凤翔拒命。诸道官军到城下，强迫士兵登城引起哗变，部分将领转降。闵帝令康义诚率侍卫军迎战，军中又多降。太后随后下令废闵帝，使潞王知军国事，再令即位。\n\n新皇帝答应的钱，为什么要向洛阳民户预借\n\n李从珂先答应给进洛军士赏钱，入城检点才知左藏存物不够。执政请按房屋向住户预借五个月的租直，编年又记百般劝率与囚逼。城内有住在自家房屋的人，也有租房者，均会被纳入征收。宫廷还动用器服，初许的赏钱与最后筹得的钱相差很大。",
+      "note": "",
+      "people": [
+        "fd_siyuan",
+        "fd_congrong",
+        "fd_conghou",
+        "fd_congke",
+        "fd_jingtang",
+        "fd_fengdao"
+      ],
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
+      ]
+    },
+    {
+      "id": "v324_obj_an",
+      "title": "安重诲离开枢密院之前，受命做了什么",
+      "subtitle": "西行督饷、河中罢职与两川招抚",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "枢密使为何要亲赴兴元方向\n\n朝廷以为两川割据威胁郡县任官，先分驻军，后遣石敬瑭征蜀。前锋取剑门，关右长途转运仍无法支撑。安重诲请求西行督战，案牍后又见朱弘昭和军前担心他到来影响军权的说法。史书把运粮、领兵和朝内对他的疑惧写在同一阶段。\n\n回洛以后，为什么又见他到河中\n\n朝廷召回安重诲，二月改授护国节度使。其后他以太子太师致仕，两个儿子逃往河中。明宗遣人前往，李从璋进入私第杀安重诲及其妻。《通鉴》接着记到奏报入朝及下诏处死其子，不能将所有人遇害都定在同一日。\n\n发新诏书给两川，是怎样改变战后关系\n\n朝廷以征讨出于安重诲专命为说，遣苏愿与刘澄返回西、东川。指控安重诲的诏书含有先前求征淮南之说，史书判断有诬词。安重诲曾是明宗亲信，也是许多政策的经手人，战后归责与政策当时如何决策，是两层证据。",
+      "note": "",
+      "people": [
+        "fd_anchonghui",
+        "fd_siyuan",
+        "fd_jingtang",
+        "fd_renhuan",
+        "fd_dongzhang",
+        "fd_ls_zhixiang"
+      ],
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27",
+        "v324_c279",
+        "v323_shu"
+      ]
+    },
+    {
+      "id": "v324_obj_southern",
+      "title": "福州、长沙和钱塘，三种更立怎样并存",
+      "subtitle": "建州兵再至福州、长沙交接与吴越王册",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "建州军为何第二次沿水路到福州\n\n王延禀闻王延钧有疾，与儿子王继雄领兵来攻。两军分趋福州两门，王仁达率楼船出战。继雄战死，延禀被俘，而王延政随后奉命招抚建州。到933年延钧以大闽名号称帝，用龙启年号。史书写宝皇示意等言论，所能证明的是当时有人以此言说服君主。\n\n长沙人从何处迎来马希范\n\n马希声在湖南连旱之际去世，掌兵将领往朗州迎其弟马希范。马希范到长沙袭位后，先受唐授节度使，934年再受楚王号。地方兵府拥立与后唐承认各出自不同机构。吴国徐知诰则镇金陵，以子徐景通留江都辅政，吴主杨溥的帝位仍在。\n\n钱传瓘改名以后，何时才再获吴越王爵\n\n钱镠病中把印钥交给已领两镇的钱传瓘。钱传瓘继掌军府，改名元瓘，暂用藩镇仪，减免荒绝田租，置择能院。后唐先封吴王，934年再封吴越王。地方继承、旌节官职、王爵和国内礼仪可沿各年分别查阅。",
+      "note": "",
+      "people": [
+        "fd_min_yanjun",
+        "fd_min_yanbin_adopted",
+        "fd_chu_xisheng",
+        "fd_chu_xifan",
+        "fd_wy_qianliu",
+        "fd_wy_yuanguan",
+        "fd_wu_pu",
+        "fd_nt_bian"
+      ],
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu"
+      ]
+    },
+    {
+      "id": "v324_obj_land",
+      "title": "从许自制铁器到撤夏州军，田户承担哪些费用",
+      "subtitle": "田亩折钱、塞边戍兵和民力",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "村里可以自己做酒曲和农具了吗\n\n931年朝廷罢按亩征酒曲钱，在城中将官曲价减半，村落允许民户自造。十二月又许民自铸农具、杂铁器，但按田亩在夏秋缴农具钱。两项办法都涉及产用自主和国家收入，规定按田亩交钱的，也包括未必亲自铸铁的耕户。\n\n为什么要在三河和阎沟筑城\n\n卢龙的粮由涿州运幽州，契丹游骑曾在阎沟伏击运粮者。赵德钧先筑阎沟与潞县，后到三河筑城以接通蓟州运输线路，编年说靠近幽州的居民也因此较能下田。筑城的用处可以由粮道和耕地范围解释，离城更远的地方并无同等把握。\n\n千里之役要花掉多少转输人力\n\n933年后唐欲将李彝超移镇，围夏州时粮道屡被劫，无法就地放牧，关中民户为军队运送粟和蒿草。《通鉴》记录单位物资的运费说法，并记朝廷最终撤军，另授李彝超定难节度使。这里的花费是战时记载，不能推广为平时的粮价。",
+      "note": "",
+      "people": [
+        "fd_siyuan",
+        "fd_fengdao"
+      ],
+      "sources": [
+        "v323_chron_30",
+        "v324_c278"
+      ]
+    },
+    {
+      "id": "v324_obj_qian_tomb",
+      "title": "临安钱镠墓",
+      "subtitle": "从钱王陵看吴越衣锦城",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "哪里是钱王陵，哪里是衣锦城\n\n钱王陵所在为临安，墓主是吴越国开创者钱镠。衣锦城维系着钱氏祖居和早期军府的地理，钱王陵、太庙山和功臣山各有不同所指。凭这些地点可以理解早期吴越的故里和统治中心钱塘之间的联系。\n\n为什么名录所说王陵包括几座墓\n\n全国重点文物保护单位原称临安吴越国王陵。第六批保护名单又将吴汉月墓并入，合称吴越国王陵。合并指文物保护范围，钱镠与钱元瓘墓所出的器物或墓室构件仍要按墓主逐一核对。\n\n正史中的印钥，和陵墓里的证据各回答什么\n\n钱镠在932年病中把印钥交给钱传瓘，随后去世。史书据此写军府如何接管，陵墓资料则用于辨明墓址、陵园和历次管理。钱镠的卒年可由编年核查，《临安年鉴》依据地方资料记载，钱镠卒后移灵衣锦军，至934年正月才葬于安国县衣锦乡。年鉴所说卒日是三月二十六，编年记三月庚戌，两说并存。",
+      "note": "",
+      "people": [
+        "fd_wy_qianliu",
+        "fd_wy_yuanguan"
+      ],
+      "sources": [
+        "v323_chron_30",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
+      ]
     }
   ],
   "sequence": [
@@ -243475,6 +245105,23 @@
         "v323_he_register",
         "v323_he_location"
       ]
+    },
+    {
+      "id": "v324_qianling",
+      "person": "fd_wy_qianliu",
+      "title": "临安钱王陵",
+      "area": "浙江杭州",
+      "location": "浙江省杭州市临安区太庙山南麓",
+      "status": "吴越国王陵全国重点文物保护单位的组成部分。",
+      "body": "墓主为吴越国首位君主钱镠。历史上的衣锦城连接临安的早期地方军府与钱氏故里，太庙山南麓为钱王陵所在。2001年同部分钱氏家族墓葬作为临安吴越国王陵公布，2006年另并入吴汉月墓并调整保护单位名称。",
+      "note": "钱元瓘墓石刻星图出自钱元瓘墓。",
+      "sources": [
+        "v323_chron_30",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
+      ]
     }
   ],
   "familyLinks": [
@@ -247646,6 +249293,15 @@
         "v322_min_stele"
       ],
       "note": "王延禀本姓周，是王审知养子，曾任建州刺史。"
+    },
+    {
+      "from": "fd_congrong",
+      "to": "fd_siyuan",
+      "kind": "father",
+      "sources": [
+        "v324_princes"
+      ],
+      "note": "秦王李从荣为唐明宗第二子。"
     }
   ],
   "articles": [
@@ -315917,6 +317573,35 @@
             "fd_wangyanqiu",
             "fd_jingtang"
           ]
+        },
+        {
+          "id": "fd_siyuan_v324_extension",
+          "title": "明宗晚年的刻经、调镇与继承",
+          "text": "后唐准国子监校刻经书，也调整乡村制曲、铸铁和赴边军费。闰五月的安重诲案与两川战后招谕相关。晚年李从荣获元帅之职，却在明宗病重时率兵趋宫门，兵败遇杀。明宗其后去世，宋王在后唐仍用长兴纪年时即位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v54_c01",
+            "v324_an_death_report",
+            "v324_qin_gate",
+            "v54_reign_fd_conghou_a"
+          ],
+          "people": [
+            "fd_anchonghui",
+            "fd_congrong",
+            "fd_conghou",
+            "fd_liyu"
+          ]
         }
       ],
       "sources": [
@@ -315931,7 +317616,15 @@
         "v322_ming",
         "v323_chron_27",
         "v323_wang",
-        "v323_chron_30"
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ]
     },
     {
@@ -316042,6 +317735,29 @@
             "fd_conghou",
             "fd_siyuan"
           ]
+        },
+        {
+          "id": "fd_conghou_v324_extension",
+          "title": "从魏州入洛，到卫州遇害",
+          "text": "秦王兵变败后，李从厚被明宗召，从魏州赴洛，即位仍在长兴四年十二月。次年朝廷谋调河东、凤翔等几处节镇，围凤翔的军队转而降潞王。李从厚由洛阳走到卫州，先受曹太后诰降为鄂王，继而被从珂所遣之人杀害。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_qin_gate",
+            "v54_reign_fd_conghou_a",
+            "v324_transfer_west",
+            "v54_reign_fd_conghou_b"
+          ],
+          "people": [
+            "fd_congke",
+            "fd_congrong",
+            "fd_jingtang"
+          ]
         }
       ],
       "sources": [
@@ -316050,7 +317766,11 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ]
     },
     {
@@ -316161,6 +317881,29 @@
             "fd_jingtang",
             "fd_congke"
           ]
+        },
+        {
+          "id": "fd_congke_v324_extension",
+          "title": "凤翔降兵和洛阳赏军之间",
+          "text": "奉命移镇时李从珂拒命，攻凤翔的官军一部倒向自己。他从凤翔到洛阳，沿途接收军队和府库，曹太后连续颁令，准其行军国事、再即帝位。先许军赏不足兑现，后来从库藏、贡献、民财与宫廷日用器服筹办。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_fengxiang_defects",
+            "v54_reign_fd_congke_a",
+            "v324_rent",
+            "v324_arrears"
+          ],
+          "people": [
+            "fd_conghou",
+            "fd_jingtang",
+            "fd_siyuan"
+          ]
         }
       ],
       "sources": [
@@ -316169,7 +317912,11 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
       ]
     },
     {
@@ -321252,6 +322999,30 @@
             "fd_dongzhang",
             "fd_jingtang"
           ]
+        },
+        {
+          "id": "fd_ls_zhixiang_v324_extension",
+          "title": "受封蜀王、在成都即位和改元",
+          "text": "两川兼领的事实形成于932年，次年由后唐封蜀王和命领东西川，八月才在成都受册。934年闰正月称帝，四月改元明德，七月病重立孟仁赞为太子。明德纪年延续到下一位君主，不能把后蜀历年都当作孟知祥在位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v324_merges",
+            "v324_shu_ceremony",
+            "v54_reign_fd_ls_zhixiang_a",
+            "v324_mingde",
+            "v324_meng_chang"
+          ],
+          "people": [
+            "fd_zhaojiliang",
+            "fd_ls_mengchang",
+            "fd_dongzhang"
+          ]
         }
       ],
       "sources": [
@@ -321272,7 +323043,9 @@
         "v323_chron_27",
         "v323_chron_30",
         "v323_dong",
-        "v323_shu"
+        "v323_shu",
+        "v324_c278",
+        "v324_c279"
       ]
     },
     {
@@ -321754,6 +323527,35 @@
             "fd_pengyanzhang",
             "fd_xuwen"
           ]
+        },
+        {
+          "id": "fd_wy_yuanguan_v324_extension",
+          "title": "承印、改名与两次王爵",
+          "text": "钱镠把印钥交给钱传瓘，去世后传瓘继掌两镇，改名元瓘并调整国内官署礼仪。后唐先加中书令，再封吴王，至934年才见吴越王诏命。钱氏父子的墓葬以及钱元瓘墓室的星图另有可查的地点和材料。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v324_fuzhou",
+            "v320_wuyue",
+            "v308_wu",
+            "v323_chron_30",
+            "v324_wytomb",
+            "v324_wyreg",
+            "v324_wyarch",
+            "v324_wyyearbook"
+          ],
+          "events": [
+            "v54_reign_fd_wy_qianliu_b",
+            "v54_reign_fd_wy_yuanguan_a",
+            "v324_wu_king",
+            "v324_restart_king"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "fd_wu_pu"
+          ]
         }
       ],
       "sources": [
@@ -321768,7 +323570,15 @@
         "v308_wu",
         "v309_wuyue",
         "v320_wuyue",
-        "v320_star"
+        "v320_star",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
       ]
     },
     {
@@ -475739,6 +477549,559 @@
           ]
         }
       ]
+    },
+    {
+      "person": "fd_anchonghui",
+      "title": "安重诲如何在朝廷与藩镇之间掌枢密",
+      "dek": "在李嗣源出镇时已掌亲近事务。明宗朝参与地方军镇调动、两川用兵与吴越使节争议，931年罢枢密后死于河中。",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27"
+      ],
+      "sections": [
+        {
+          "id": "fd_anchonghui_v324_1",
+          "title": "他何时成为李嗣源的近臣",
+          "text": "李嗣源还在唐末晋军中历任时，安重诲就在左右供职。《旧五代史》记李嗣源镇邢州时，安重诲任中门使，随征十余年。邺都军变及洛阳换主后，他入掌枢密。中门使参与藩府进出和通报，枢密则经营国政，两处机关的范围随李嗣源身份变化。枢密使接触军镇奏报和皇帝的命令，后来处理的使臣、饷粮和调镇都与这种位置相关。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v322_era",
+            "v324_an_out"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_renhuan"
+          ]
+        },
+        {
+          "id": "fd_anchonghui_v324_2",
+          "title": "馆驿凭券的争论为何发生在宫前",
+          "text": "任圜判三司时，馆券原由户部出，安重诲主张由宫中发。任圜当面坚持旧制，明宗最终采用安重诲的意见。列传又写两人平日不合，后来的罢相和赐死发生在不同月份。馆券的争论具体关系到官使在各地的住宿及供给由谁调度。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v323_vouchers",
+            "v323_ren_death"
+          ],
+          "people": [
+            "fd_renhuan",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_anchonghui_v324_3",
+          "title": "想压住两川的军镇，对哪些州加过兵",
+          "text": "孟知祥杀监军李严以后，朝廷所派一批地方官有配发军队的安排。阆州设置保宁军，随李仁矩赴任的有兵，绵、遂等处也有调整；董璋、孟知祥因为原辖州和军队可能被分割而走到一起。安重诲参与筹策，几支驻军何时到位还得分州查。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v323_baoning",
+            "v323_two_union",
+            "v324_two_envoys"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_ls_zhixiang",
+            "fd_dongzhang"
+          ]
+        },
+        {
+          "id": "fd_anchonghui_v324_4",
+          "title": "为何亲自去督军，又走不到军前",
+          "text": "石敬瑭所率招讨军入蜀，虽曾取得剑门，仍难用关中远输供应诸营。安重诲自请督战，行经凤翔后朱弘昭给朝廷及军前的报告却称安到营会动摇谕令或争兵权。石敬瑭也请求召回。编年写到安在三泉接到诏书，另记石在剑门焚营北归，不能仅据一封信推定全军退败理由。安到凤翔时受厚礼招待，回程却无法入城，此一变化见于安、朱的列传，也表明行营之外还有地方将帅各自的判断。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v323_western_transport",
+            "v324_jianmen_withdraws"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "fd_anchonghui_v324_5",
+          "title": "致仕何以未能让家人回到私第生活",
+          "text": "安重诲调河中后以太子太师致仕。两子逃到他的驻地，他扣下两人并上表向朝廷说明，李从璋等很快奉派去河中。安与妻张氏先在私第被杀，奏到入朝后明宗才颁诏列罪并处置两子。编年所记己亥为奏到之日，较早的实际死亡时间不能由此精确到日。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v324_an_out",
+            "v324_an_retirement",
+            "v324_an_death_report"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "fd_anchonghui_v324_6",
+          "title": "后唐如何在诏书中向地方解释这桩事",
+          "text": "吴越复爵与两川招谕都涉及朝廷如何说明此前政策。《新五代史》吴越世家把钱镠复官写在安死以后，编年三月已见复官诏。待安死后，两川受告说征讨出自他专命。把朝廷当时的命令和事后分派的责任分开，可看出皇帝、中枢和战地都曾参与决策。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "events": [
+            "v324_cash_king_restored",
+            "v324_two_envoys"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "fd_siyuan",
+            "fd_ls_zhixiang"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhaojiliang",
+      "title": "赵季良如何由转运使者成为成都宰相",
+      "dek": "奉后唐三司之命至成都处理钱物，留任西川军府。参与两川谋议，后任后蜀宰相，在孟知祥死后参与迎立孟昶。",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhaojiliang_v324_1",
+          "title": "最初朝廷让赵季良带什么到成都",
+          "text": "后唐灭前蜀后，任圜判三司，遣赵季良携册命入西川，并督调旧库钱物、制置两川税赋。孟知祥同意送出库物，不肯交出为西川养兵的常税。《通鉴》强调季良最终只调库存，《新五代史》还有孟知祥拒命的记述。两项要求在传文中应分别理解。两书都可看出赵在两方之间往来，使者履行调运职事的经历，和他后来持节任地方官之间尚有数年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v322_military_taxes_shu"
+          ],
+          "people": [
+            "fd_renhuan",
+            "fd_ls_zhixiang"
+          ]
+        },
+        {
+          "id": "fd_zhaojiliang_v324_2",
+          "title": "如何从奉洛阳之命变成西川副使",
+          "text": "赵季良同孟知祥有旧，后来经奏请留为节度副使。《新五代史》记明宗另授赵季良果州团练使，又派何瓒接其职，孟知祥请求留用，终获同意。节度副使是军府高级职位，这次调动反复，可以看见中央命官与地方用人意愿的不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v322_military_taxes_shu",
+            "v323_two_union"
+          ],
+          "people": [
+            "fd_ls_zhixiang",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_zhaojiliang_v324_3",
+          "title": "判断剑门胜负时为什么先计算粮",
+          "text": "赵季良曾离开成都往梓州修好，对董璋并不放心。石敬瑭在剑门进退，赵以唐军跨山远道而来、粮食耗尽难续作判断。932年董璋来攻，又有如何应对其锋锐的争议，赵支持出战，并留守成都。实际交战地在汉州方向，不全由成都府内决定。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v324_jianmen_withdraws",
+            "v324_jizong_bridge"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_dongzhang",
+            "fd_ls_zhixiang"
+          ]
+        },
+        {
+          "id": "fd_zhaojiliang_v324_4",
+          "title": "收取东川为何不直接交给一位有功将领",
+          "text": "两川战胜后，李仁罕和赵廷隐各有功，也都对东川去向有意见。李昊劝孟知祥自行兼领，赵季良再联合众将吏正式请兼镇。赵季良其后领武泰军，经历从留后到节度使的任命变化，地方墨制和朝廷正式制命也出现在不同月份。赵季良任武泰军的名号与驻地相关，东川和宁江军的主官另有其人，不能把他一人当作所有新占地区的统帅。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v324_merges",
+            "v324_shu_black_edict",
+            "v324_shu_king"
+          ],
+          "people": [
+            "fd_dongzhang",
+            "fd_ls_zhixiang",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_zhaojiliang_v324_5",
+          "title": "为何从武泰节度使又进到成都中枢",
+          "text": "孟知祥在明宗死后于成都称帝，新朝以赵季良兼任司空、宰相，仍领武泰。新设的中枢与原有地方军镇没有同时撤换。赵既可参与成都议政，又在军镇有正式职名。这一经历可和此前后唐遣他调蜀中旧库与赋税时的身份对看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v324_shu_king",
+            "v324_mingde"
+          ],
+          "people": [
+            "fd_ls_zhixiang",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_zhaojiliang_v324_6",
+          "title": "孟知祥去世当晚，谁决定先定嗣位",
+          "text": "孟知祥病中立孟仁赞为太子，请赵季良等受顾命。当夜皇帝去世，王处回来报，赵认为有强将握兵，应当尽快确定嗣君。随后公开遗制，仁赞更名昶并即位。两部史书都把赵参与立嗣写在发丧过程里，孟昶在即位后仍沿用明德纪年。赵在朝支持完成继位手续，这与他在战时参与分派驻军、在对唐往来中任地方军府职事，是三个先后不同的场合。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu"
+          ],
+          "events": [
+            "v54_reign_fd_ls_zhixiang_b",
+            "v324_meng_chang"
+          ],
+          "people": [
+            "fd_ls_zhixiang",
+            "fd_ls_mengchang"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_congrong",
+      "title": "李从荣怎样从镇将成为秦王，又败在宫门外",
+      "dek": "明宗第二子，历领魏州、太原与洛阳。933年明宗病重时率牙兵赴宫门，兵败被杀，从厚随后入洛。",
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
+      ],
+      "sections": [
+        {
+          "id": "fd_congrong_v324_1",
+          "title": "先领哪些地方，才进入洛阳军府",
+          "text": "李从荣是李嗣源的第二子。明宗初年使其领天雄军、留守邺都，又调河东并留守太原，随后入为河南尹、判六军诸卫事。一人不断换镇涉及地方留守和京畿军卫的不同分工。弟弟李从厚也曾领河东和天雄，两人职事与册立太子的礼制有别。李嗣源曾选儒者辅佐从荣，说明皇子任镇也有教育和文书事务。幕府亲信后来能否左右朝廷，仍取决于其当时掌握的兵力和职权。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_prince_poems",
+            "v324_prince_marshal"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_conghou"
+          ]
+        },
+        {
+          "id": "fd_congrong_v324_2",
+          "title": "秦王府宴饮作诗，为何引来明宗劝诫",
+          "text": "史书记秦王善作诗，常召高辇等唱和，也让幕下文士草拟檄书。明宗说他乐于听儒生讲经，希望儿子也借经学理解政事；王府还一度请刘瓒当师傅。现有这些记载常出于批评秦王性格的史家，但同时留下幕僚能参与撰写哪些文书。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_prince_poems",
+            "v324_prince_marshal"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_fengdao"
+          ]
+        },
+        {
+          "id": "fd_congrong_v324_3",
+          "title": "获任大元帅是否等同于确定继承",
+          "text": "何泽在明宗患病时上表请立秦王为太子。李从荣辞让之余，又担心被移置东宫便会失去军权，转与范延光等说起顾虑。朝廷最后任其为天下兵马大元帅，另议百官相见的礼节。这个任命增加领兵权势，并未颁出立皇太子的文书。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_prince_marshal"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_conghou"
+          ]
+        },
+        {
+          "id": "fd_congrong_v324_4",
+          "title": "天津桥上的牙兵来自哪里",
+          "text": "秦王获元帅职后曾请亲军单位为府兵。明宗病情加重，李从荣入问疾病，听见宫中哭声误以为父亲已死，随后以入宫侍疾为由将所部列于天津桥一带。牙兵是随府的军士，宫门内另有守兵。只领王府所部到达宫城，并没有控制禁军各部。兵变当日，宰辅也派人向宫中报告，从荣所发动与宫内是否准其入门，是两处并行的行动，最后宫中调出亲军还击。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_qin_gate"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_conghou"
+          ]
+        },
+        {
+          "id": "fd_congrong_v324_5",
+          "title": "他身死之后，是谁分别解释责任",
+          "text": "秦王兵败被杀，明宗尚在世，朝廷另诏追废其为庶人。冯道论及秦王官属时说有些人疾病在家，有些刚到任，奏议后部分人改作流贬。关于秦王行事应否按大逆论，列传和在朝者的说法也有差异。军中处分和宫廷后来处理流言另有过程。李从厚即位后又追查司衣王氏私语，争议从朝臣该否因隶属王府获罪，延伸到宫人怎样转述先前之事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v324_qin_gate",
+            "v54_reign_fd_siyuan_b"
+          ],
+          "people": [
+            "fd_fengdao",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_congrong_v324_6",
+          "title": "魏州的宋王为何后来才进洛",
+          "text": "宫门兵变之后使者奉命去魏州召宋王。李嗣源先死，宋王后抵洛，再于十二月初一发丧即位。秦王失势不能用一句话概括继任，宋王进京用了数天，停灵、正式公布和即位礼另有各自安排。新君继位后又遇到凤翔调镇，引发另一轮更立。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an"
+          ],
+          "events": [
+            "v54_reign_fd_siyuan_b",
+            "v54_reign_fd_conghou_a",
+            "v324_transfer_west"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_conghou",
+            "fd_congke"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_liyu",
+      "title": "李愚怎样从幕府文书走到国子监校经",
+      "dek": "早年以文章受知，随唐军入蜀。明宗朝任宰相，与冯道倡校经刻版，历闵帝、潞王更替。",
+      "sources": [
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v323_ren"
+      ],
+      "sections": [
+        {
+          "id": "fd_liyu_v324_1",
+          "title": "早年为何在河朔、关中辗转",
+          "text": "《旧五代史》称李愚早年家贫，在沧州卢彦威幕下先做安陵簿。赴长安应试时逢关辅战乱、贡举停辍，寓居华、蒲一带。他曾致书华州韩建，批评宦官废唐昭宗的举动。读这种列传记载，可以知道文士谋生、应试和进言有时不得不经过方镇。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v324_li_councillor"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_fengdao"
+          ]
+        },
+        {
+          "id": "fd_liyu_v324_2",
+          "title": "随军入蜀时，怎么用到文官的判断",
+          "text": "庄宗时李愚已经入为翰林学士。魏王李继岌征蜀，他请求以都统判官随军，郭崇韬曾问他如何越险。列传称他说前蜀政令失人心，宜先到险口争取主动，接着记军粮有获。列传还说当时军书、羽檄多由他起草，动兵之前要有命令，动兵之后又需文告和交通。这些正是随军的判官在军中的实际工作。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v322_shu_new",
+            "v322_jiji_end"
+          ],
+          "people": [
+            "fd_lijiji",
+            "fd_guochongtao"
+          ]
+        },
+        {
+          "id": "fd_liyu_v324_3",
+          "title": "何时以宰相身份提出校经",
+          "text": "明宗长兴二年三月任李愚为同平章事。次年二月中书奏请依石经文字校定诸经，随后安排雕板。《旧五代史》将冯道、李愚并列，后世有时只就冯道一人立传而提起此事。了解奏请者所任官，以及国子监主办的职掌，可以区分提出议案和实际校刻。李愚在传记里同时承担过贡举和内廷文书，与校经制度的联系不能只从一次联署奏议推算。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v324_li_councillor",
+            "v54_c01"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_fengdao"
+          ]
+        },
+        {
+          "id": "fd_liyu_v324_4",
+          "title": "印出一部经书要先过哪些关口",
+          "text": "《五代会要》说国子监令博士、儒徒按经目从西京石经本抄写、详读，再召匠人刻版。校经关乎不同字样和句读如何决定，刻印则包括木版书写和印造。长安唐石经原刻有十二经，五代所称九经有自己的经目，石与木是不同媒介。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v54_c01"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_fengdao"
+          ]
+        },
+        {
+          "id": "fd_liyu_v324_5",
+          "title": "为何修刻会拖过好几个政权",
+          "text": "李愚参与奏定时后唐仍由明宗在位，随后洛阳先后换主。国子监计划自932年起，到后周953年才有田敏进九经与字样等书的记录。两处年份分别能证明立案及进书，中间有哪些板片曾翻修、在何地制成，就此数条文献无法逐块确认。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v54_c01",
+            "v54_reign_fd_conghou_a",
+            "v324_qingtai"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_conghou",
+            "fd_congke",
+            "fd_fengdao"
+          ]
+        },
+        {
+          "id": "fd_liyu_v324_6",
+          "title": "闵帝读前朝书和国子监刻经有何关联",
+          "text": "闵帝服丧依易月之制，期满召学士读《贞观政要》及《太宗实录》；李愚对同列谈到年轻君主很少咨询宰臣的担忧。宫廷讲读服务于当时君臣政事，经籍校刻又要把书本传向更多使用者。两条线并行，可看到文官并不只在一项印书事务中出场。若要辨李愚对闵帝朝用人和政事的意见，还需结合洛阳中枢当时任用近官、调出旧僚的具体过程。",
+          "kind": "史实与解读",
+          "sources": [
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum",
+            "v323_ren"
+          ],
+          "events": [
+            "v54_reign_fd_conghou_a",
+            "v54_c01"
+          ],
+          "people": [
+            "fd_conghou",
+            "fd_fengdao"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -518312,6 +520675,77 @@
         "v323_jingnan",
         "v323_sun"
       ]
+    },
+    {
+      "from": "fd_siyuan",
+      "to": "fd_anchonghui",
+      "role": "从藩邸随从升为枢密使",
+      "inverse": "其在藩邸和在位时所事之主",
+      "period": "931—934年",
+      "note": "在李嗣源出镇时已掌亲近事务。明宗朝参与地方军镇调动、两川用兵与吴越使节争议，931年罢枢密后死于河中。",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_an",
+        "v323_chron_27"
+      ]
+    },
+    {
+      "from": "fd_siyuan",
+      "to": "fd_congrong",
+      "role": "其第二子，领军卫后任天下兵马大元帅",
+      "inverse": "授其镇职、军卫与元帅之职的父亲",
+      "period": "931—934年",
+      "note": "明宗第二子，历领魏州、太原与洛阳。933年明宗病重时率牙兵赴宫门，兵败被杀，从厚随后入洛。",
+      "sources": [
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an"
+      ]
+    },
+    {
+      "from": "fd_siyuan",
+      "to": "fd_liyu",
+      "role": "在位时任相并参与奏请校印九经",
+      "inverse": "授其相位并准许校印九经之君",
+      "period": "931—934年",
+      "note": "早年以文章受知，随唐军入蜀。明宗朝任宰相，与冯道倡校经刻版，历闵帝、潞王更替。",
+      "sources": [
+        "v323_chron_30",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum"
+      ]
+    },
+    {
+      "from": "fd_ls_zhixiang",
+      "to": "fd_zhaojiliang",
+      "role": "从军镇副使进为后蜀宰相",
+      "inverse": "请留他在西川任节度副使，称帝后任相",
+      "period": "931—934年",
+      "note": "奉后唐三司之命至成都处理钱物，留任西川军府。参与两川谋议，后任后蜀宰相，在孟知祥死后参与迎立孟昶。",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu"
+      ]
+    },
+    {
+      "from": "fd_ls_mengchang",
+      "to": "fd_zhaojiliang",
+      "role": "奉孟知祥遗命参与迎立新君",
+      "inverse": "其在成都参与迎立的后蜀君主",
+      "period": "931—934年",
+      "note": "奉后唐三司之命至成都处理钱物，留任西川军府。参与两川谋议，后任后蜀宰相，在孟知祥死后参与迎立孟昶。",
+      "sources": [
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu"
+      ]
     }
   ],
   "dynasties": [
@@ -520721,6 +523155,68 @@
             "v323_obj_accounts",
             "v323_obj_mausoleum"
           ]
+        },
+        {
+          "id": "fd-shu-realignment-931-934",
+          "title": "从剑门撤兵到成都建蜀",
+          "text": "后唐军先取剑门，遂州与阆州却丢失，粮草不能持续送到剑州。931年石敬瑭焚营北归，西、东川兵追入利州，西川水军又循峡江夺取云安盐监等地。明宗改任安重诲至河中，其后诛其家，并遣两路使者劝两川复通唐廷。\n\n董璋在洛阳的亲属此前已经被杀，孟知祥的亲属保全，两人对谢罪并不一致。董璋进取汉州后在弥牟镇败北。孟知祥随后兼领两川。以墨制任五镇节度使、获后唐封蜀王、在成都受册，是933年的三步。在朝的册封和地方已有的差遣权互相配合，却不能据此提前称其为皇帝。\n\n后唐明宗死后，孟知祥于934年闰正月在成都即帝位，四月改元明德，七月立孟仁赞为太子并去世。赵季良从唐廷转运使到西川副使、再到后蜀宰相的履历，贯穿了旧税如何分配、各镇官员由谁差遣和继位时怎样安定诸军等变化。",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v323_shu",
+            "v324_an",
+            "v323_chron_27"
+          ],
+          "readings": [
+            "v324_obj_shu",
+            "v324_obj_an",
+            "v323_obj_mausoleum"
+          ]
+        },
+        {
+          "id": "fd-luoyang-933-934",
+          "title": "洛阳两次更立与民户用度",
+          "text": "明宗病重后，李从荣已为大元帅。他认为自己可能无法承位，以侍疾为名让牙兵到天津桥。宫城守兵反击，从荣败亡，明宗随后去世。宋王自魏州赴洛，即位后改元应顺。未过数月，朝议调动几处节镇，凤翔拒命。围军由强攻转为倒戈，李从珂带军东进，在曹太后诰令下入继。\n\n李从珂许下军赏，入洛时发现左藏没有足数，京中住户被要求按房屋筹措五个月租直。供军和欠税的处理又有先后，八月朝廷核查旧账，豁免累年难征的陈欠。较早的明宗朝已准乡村自制酒曲，也让民间自铸铁器而按田亩输农具钱；不同办法各有征收对象。\n\n同一时期，冯道、李愚等奏请国子监校定九经。西京石经供国子监参校，书手、博士和工匠有各自工作。后唐发生更立后，官刻工程仍见于后周进书的记录；九经刻版一路经历的朝廷变动，多于一个人的传记所能涵盖。",
+          "sources": [
+            "v324_c278",
+            "v324_c279",
+            "v324_princes",
+            "v324_an",
+            "v323_chron_30",
+            "v324_ming932",
+            "v324_lib",
+            "v324_study",
+            "v286_museum"
+          ],
+          "readings": [
+            "v324_obj_court",
+            "v324_obj_land",
+            "v54_obj_jiujing",
+            "v43t_kaicheng_object"
+          ]
+        },
+        {
+          "id": "fd-southeast-931-934",
+          "title": "福州、长沙和钱塘的继承",
+          "text": "闽国的建州与福州在王审知死后数次改换关系。王延禀曾助王延钧入主福州，931年又与儿子率水军来攻，最终被俘而死。到933年王延钧在福州称帝，用龙启年号。宝皇宫受册属于闽王所行仪礼，史书写的神灵授意则是当时臣下言辞。\n\n吴越的钱镠在病中把印钥交钱传瓘，传瓘继领军府，改名元瓘。其后唐廷先封吴王，至934年另封吴越王。此时吴国杨溥仍在江都，徐知诰经营金陵，两国的官号相近却各有自己的宫城、财税和军府。若从临安钱王陵和钱元瓘的墓室星图入读，两处遗存也要依墓主分别辨认。\n\n湖南马希声在连年旱情中去世，掌军者赴朗州迎马希范，马希范到长沙后始正式袭位，唐廷又接着授节。三个政权不是同一种承袭。守住治所、继承军府印信、重设礼仪以及获较远朝廷承认，是要逐项查到史事上的动作。",
+          "sources": [
+            "v323_chron_30",
+            "v324_c278",
+            "v324_c279",
+            "v324_fuzhou",
+            "v320_wuyue",
+            "v308_wu",
+            "v324_wytomb",
+            "v324_wyreg",
+            "v324_wyarch",
+            "v324_wyyearbook"
+          ],
+          "readings": [
+            "v324_obj_southern",
+            "v324_obj_qian_tomb",
+            "v320_obj_star"
+          ]
         }
       ],
       "sources": [
@@ -520835,7 +523331,20 @@
         "v323_wang",
         "v323_dong",
         "v323_shu",
-        "v323_ren"
+        "v323_ren",
+        "v324_c278",
+        "v324_c279",
+        "v324_an",
+        "v324_princes",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v324_fuzhou",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
       ]
     },
     {
@@ -537013,7 +539522,10 @@
         "fd_zhuwen",
         "fd_wangyanqiu",
         "fd_renhuan",
-        "fd_dongzhang"
+        "fd_dongzhang",
+        "fd_anchonghui",
+        "fd_congrong",
+        "fd_liyu"
       ],
       "events": [
         "v54_reign_fd_siyuan_a",
@@ -537060,7 +539572,37 @@
         "v323_suizhou",
         "v323_jianmen",
         "v323_jianzhou",
-        "v323_western_transport"
+        "v323_western_transport",
+        "v324_suizhou_falls",
+        "v324_jianmen_withdraws",
+        "v324_lizhou",
+        "v324_an_out",
+        "v324_salt_recaptured",
+        "v324_cash_king_restored",
+        "v324_li_councillor",
+        "v324_rural_brewing",
+        "v324_an_retirement",
+        "v324_an_death_report",
+        "v324_two_envoys",
+        "v324_field_equalization",
+        "v324_falcon_release",
+        "v324_shu_envoy_divide",
+        "v324_iron_tools",
+        "v54_c01",
+        "v324_li_hao",
+        "v324_jizong_bridge",
+        "v324_merges",
+        "v324_lu_lung",
+        "v324_appointments_local",
+        "v324_prince_poems",
+        "v324_shu_black_edict",
+        "v324_shu_king",
+        "v324_xia_camp_retreat",
+        "v324_wu_king",
+        "v324_shu_ceremony",
+        "v324_prince_marshal",
+        "v324_merchant_horses",
+        "v324_qin_gate"
       ],
       "sources": [
         "v54_new",
@@ -537082,7 +539624,17 @@
         "v323_ren",
         "v308_wu",
         "v323_wang",
-        "v321_wang_new"
+        "v321_wang_new",
+        "v324_c278",
+        "v324_c279",
+        "v324_an",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v324_ming932",
+        "v324_lib",
+        "v324_study",
+        "v286_museum",
+        "v324_princes"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -537103,11 +539655,23 @@
       "events": [
         "v54_reign_fd_conghou_a",
         "v54_reign_fd_conghou_b",
-        "v54_reign_fd_congke_a"
+        "v54_reign_fd_congke_a",
+        "v324_restart_king",
+        "v324_transfer_west",
+        "v324_fengxiang_defects"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar",
+        "v323_chron_30",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -537129,11 +539693,19 @@
         "v54_m04",
         "v54_reign_fd_congke_a",
         "v54_reign_fd_congke_b",
-        "v54_reign_fd_jingtang_a"
+        "v54_reign_fd_jingtang_a",
+        "v324_rent",
+        "v324_qingtai",
+        "v324_arrears"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c278",
+        "v324_c279",
+        "v324_princes",
+        "v324_an",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -537873,7 +540445,10 @@
         "v96fd_min_court",
         "v105fd_min_coup",
         "v323_min_patent",
-        "v323_min_monks"
+        "v323_min_monks",
+        "v324_min_second_siege",
+        "v324_min_ritual_retreat",
+        "v324_min_emperor"
       ],
       "sources": [
         "v54_new",
@@ -537882,7 +540457,13 @@
         "v322_chron_26",
         "v307_calendar",
         "v323_chron_27",
-        "v308_min"
+        "v308_min",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538075,7 +540656,11 @@
         "v323_chron_27",
         "v323_chron_30",
         "v308_wu",
-        "v307_calendar"
+        "v307_calendar",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538105,7 +540690,14 @@
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538342,16 +540934,23 @@
       "people": [
         "fd_ls_mengchang",
         "fd_zhuwen",
-        "fd_yougui"
+        "fd_yougui",
+        "fd_zhaojiliang"
       ],
       "events": [
         "v54_reign_fd_ls_zhixiang_a",
         "v54_reign_fd_ls_zhixiang_b",
-        "v54_reign_fd_ls_mengchang_a"
+        "v54_reign_fd_ls_mengchang_a",
+        "v324_mingde"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538368,7 +540967,8 @@
         "fd_chairong",
         "fd_nt_jing",
         "fd_wy_hongchu",
-        "fd_sh_liu_chang"
+        "fd_sh_liu_chang",
+        "fd_zhaojiliang"
       ],
       "events": [
         "v54_m06",
@@ -538376,12 +540976,18 @@
         "v54_s05",
         "v54_reign_fd_ls_mengchang_a",
         "v54_reign_fd_ls_mengchang_b",
-        "v54_c04"
+        "v54_c04",
+        "v324_meng_chang"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v323_shu",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538427,7 +541033,8 @@
         "v321_wuyue_charter",
         "v322_yue_grant",
         "v322_yue_dispatch",
-        "v322_yue_trade_stop"
+        "v322_yue_trade_stop",
+        "v324_cash_king_restored"
       ],
       "sources": [
         "v54_new",
@@ -538457,7 +541064,16 @@
         "v322_chron_24",
         "v322_chron_25",
         "v322_chron_26",
-        "v322_ming"
+        "v322_ming",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v323_chron_27",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -538482,12 +541098,27 @@
         "v54_reign_fd_wy_hongzuo_a",
         "v54_m04",
         "v54_c02",
-        "v54_s03"
+        "v54_s03",
+        "v324_qian_land",
+        "v324_wu_king",
+        "v324_restart_king",
+        "v324_qian_burial"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v323_chron_30",
+        "v324_c278",
+        "v324_c279",
+        "v324_fuzhou",
+        "v320_wuyue",
+        "v308_wu",
+        "v307_calendar",
+        "v324_wytomb",
+        "v324_wyreg",
+        "v324_wyarch",
+        "v324_wyyearbook"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },

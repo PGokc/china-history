@@ -6736,6 +6736,96 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV324ShuReadingSeparatesLocalAppointmentsAndTheRoyalPatent() {
+        let app = openSearchEvent("孟知祥用墨制", id: "v324_shu_black_edict")
+        XCTAssertTrue(app.staticTexts["长兴四年二月2日（933）"].exists)
+        openEventGuide("v324_obj_shu", title: "从两川罢兵到成都建蜀，任官权怎样移动", in: app)
+        assertReadingText("以墨制任赵季良等五镇节度使", also: "八月册礼使才抵成都行礼", in: app)
+        assertReadingText("闰正月在成都即帝位", also: "四月大赦改元明德", in: app)
+        shot("v324-shu", app)
+    }
+
+    @MainActor func testV324AnChonghuiRecordsTheReportDateAndItsLimits() {
+        let app = openSearchEvent("安重诲遇害的奏报", id: "v324_an_death_report")
+        XCTAssertTrue(app.staticTexts["长兴二年闰五月12日（931）"].exists)
+        openEventGuide("v324_obj_an", title: "安重诲离开枢密院之前，受命做了什么", in: app)
+        assertReadingText("李从璋进入私第", also: "不能将所有人遇害都定在同一日", in: app)
+        assertReadingText("遣苏愿与刘澄", also: "史书判断有诬词", in: app)
+        shot("v324-an", app)
+    }
+
+    @MainActor func testV324ClassicsReadingDistinguishesStoneWoodAndPaper() {
+        let app = openSearchEvent("后唐令国子监校定", id: "v54_c01")
+        XCTAssertTrue(app.staticTexts["长兴三年二月19日（932）"].exists)
+        openEventGuide("v54_obj_jiujing", title: "五代国子监校刻《九经》", in: app)
+        assertReadingText("唐石经原有十二经", also: "后唐诏书所说九经另有经目", in: app)
+        assertReadingText("953年田敏进", also: "石刻是校文的实物线索", in: app)
+        shot("v324-classics", app)
+    }
+
+    @MainActor func testV324LuoyangFundingConnectsTheArmyToHouseholds() {
+        let app = openSearchEvent("洛阳为筹军赏", id: "v324_rent")
+        openEventGuide("v324_obj_court", title: "秦王宫门兵变与潞王从凤翔东进", in: app)
+        assertReadingText("他误以为明宗已死", also: "明宗仍在世", in: app)
+        assertReadingText("预借五个月的租直", also: "住在自家房屋的人", in: app)
+        shot("v324-luoyang", app)
+    }
+
+    @MainActor func testV324MinReadingDistinguishesCoronationFromPortents() {
+        let app = openSearchEvent("王延钧在福州称帝", id: "v324_min_emperor")
+        openEventGuide("v324_obj_southern", title: "福州、长沙和钱塘，三种更立怎样并存", in: app)
+        assertReadingText("用龙启年号", also: "当时有人以此言说服君主", in: app)
+        assertReadingText("后唐先封吴王", also: "934年再封吴越王", in: app)
+        shot("v324-south", app)
+    }
+
+    @MainActor func testV324TombGuideSeparatesBurialFromTheSuccession() {
+        let app = openSearchEvent("钱镠葬于临安衣锦乡", id: "v324_qian_burial")
+        openEventGuide("v324_obj_qian_tomb", title: "临安钱镠墓", in: app)
+        assertReadingText("第六批保护名单", also: "吴汉月墓", in: app)
+        assertReadingText("至934年正月才葬", also: "编年记三月庚戌", in: app)
+        shot("v324-qianling", app)
+    }
+
+    @MainActor func testV324LiCongrongLongReadExplainsThePrinceAndTheMarshal() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李从荣")
+        let result = app.buttons["search_person_fd_congrong"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示李从荣") }
+        reach(result, in: app)
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["获任大元帅是否等同于确定继承"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("失去军权", also: "未颁出立皇太子的文书", in: app)
+        shot("v324-li-congrong", app)
+    }
+
+    @MainActor func testV324DynastyContentsOpenTheClassicsReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-luoyang-933-934"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v54_obj_jiujing"]
+        revealAboveTabBar(reading, in: app)
+        shot("v324-guide", app)
+        reading.tap()
+        assertReadingText("中书省奏请依西京石经", also: "西京指长安", in: app)
+    }
+
     @MainActor func testV323JingnanReadsTheGorgesAndTheRainAtJiangling() {
         let app = openSearchEvent("久雨断粮", id: "v323_jiangling_retreat")
         XCTAssertTrue(app.staticTexts["天成二年五月20日（927）"].exists)
