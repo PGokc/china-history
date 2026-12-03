@@ -1250,8 +1250,9 @@ if d['version'] >= 51:
  assert all(e['sources'] and e.get('peopleRoles') and e.get('impact') and len(re.findall(r'[\u4e00-\u9fff]',e['body']+e['impact']))>=80 for e in added_events)
  for pid in added_people:
   article=articles[pid]
-  assert len(article['sections'])==4 and all(s['sources'] and s.get('events') and len(s.get('people',[]))>=2 for s in article['sections'])
-  assert sum(len(re.findall(r'[\u4e00-\u9fff]',s['text'])) for s in article['sections'])>=600
+  original_sections=[s for s in article['sections'] if not (pid=='t_gaopian' and s['id'].startswith('t_gaopian_v299_'))]
+  assert len(original_sections)==4 and all(s['sources'] and s.get('events') and len(s.get('people',[]))>=2 for s in original_sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]',s['text'])) for s in original_sections)>=600
   assert any(pid in e['people'] for e in added_events)
  source_ids={'v51t_jts164','v51t_jts182','v51s_ss328','v51s_menglianglu'}
  source_map={s['id']:s for s in d['sources'] if s['id'] in source_ids}
@@ -1743,6 +1744,8 @@ if d['version']>=95:
   expected_sections.append('tang-dazhong-xiantong')
  if d['version']>=272:
   expected_sections.append('tang-xiantong-networks')
+ if d['version']>=273:
+  expected_sections.append('tang-xiantong-reconstruction')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7075,3 +7078,58 @@ if d['version'] >= 272:
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
  assert any(row['id'] == 'tang-xiantong-networks' and 'v298_liang' in row['sources'] for row in tang['sections'])
  print('V272 PASS: 41 events, ten sourced readings, fourteen biographies, three family links and independent dates for Liangzhou and Jiaozhi')
+
+if d['version'] >= 273:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ yi = contexts['t_yizong']
+ added = {identifier for identifier in records if identifier.startswith('v299_')}
+ assert len(added) == 41 and added <= set(yi['events'])
+ assert {records[e]['category'] for e in added} == {'政治', '军事', '经济', '文化', '社会'}
+ for field in ('peopleRoles', 'sources', 'objects'):
+  assert all(records[e][field] for e in added)
+ dates = {
+  'inn_money': '咸通五年五月（864）', 'xu_recruit': '咸通五年五月（864）',
+  'hongzhou_army': '咸通六年五月（865）', 'two_princes': '咸通六年七月（865）',
+  'dowager_death': '咸通六年十二月（865）', 'dowager_burial': '咸通七年五月（866）',
+  'wei_reinforcements': '咸通七年六月（866）', 'retake': '咸通七年十月（866）',
+  'jinghai': '咸通七年十一月（866）', 'ren_full': '咸通七年十二月（866）',
+ }
+ assert all(records['v299_' + e]['year'] == date for e, date in dates.items())
+ for name, expected in {
+  'haimen': ('张茵', '高骈', '李维周', '韦仲宰'),
+  'reports': ('王晏权', '咸通六年秋', '七年十月', '十一月置静海军'),
+  'dala': ('黄耀街18号', '5.9米', '灰砖', '排水沟'),
+  'relief': ('三万贯', '盐铁巡院', '每满五百', '收瘗'),
+  'hongzhou': ('两河军士', '洪州', '严譔'),
+  'envoys': ('董成', '李福', '通译', '刘潼'),
+  'chengde': ('寿安公主', '六月', '八月', '十二月'),
+  'he_stele': ('万堤农场', '三月', '七月'),
+  'mourning': ('宪宗室', '景陵旁园', '别庙'),
+  'northcourt': ('BD11287', '866至876年', '轮台'),
+ }.items():
+  item = items['v299_obj_' + name]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections']
+  assert all(text in item['body'] for text in expected), name
+  assert len(item['body'].split('\n\n')) == 6
+  assert any(item['id'] in records[e]['objects'] for e in added), name
+ for pid in ('t_yangshou_tang', 't_liweizhou_tang', 't_weizhongzai_tang', 't_wangjingchong_chengde',
+             't_shouan_gongzhu', 't_wangshaoyi_chengde', 't_hequanhao_weibo', 't_likan_wei'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in sections)
+ for pid, order in [('t_likan_wei', 4), ('t_xizong', 5)]:
+  assert people[pid]['birthOrder'] == order and pid in records['v299_two_princes']['people']
+ assert articles['t_xizong']['sections'][0]['id'] == 't_xizong_v299_1'
+ for profile in d['dynastyProfiles']:
+  for section in profile['sections']:
+   readings = section.get('readings', [])
+   assert len(readings) == len(set(readings))
+   assert all(profile['id'] in items[identifier]['dynasties'] for identifier in readings)
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ endings = {row['id']: row.get('readings') for row in tang['sections'][-3:]}
+ assert endings == {
+  'tang-dazhong-xiantong': ['v297_obj_succession', 'v297_obj_relief'],
+  'tang-xiantong-networks': ['v298_obj_liang', 'v298_obj_routes'],
+  'tang-xiantong-reconstruction': ['v299_obj_reports', 'v299_obj_dala', 'v299_obj_chengde'],
+ }
+ print('V273 PASS: 41 events, ten topic readings, eight new biographies, dated transfers and archaeology, and seven same-dynasty reading links')

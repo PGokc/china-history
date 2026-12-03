@@ -23,7 +23,7 @@ struct DynastyDetailPage: View {
                     if dynastyID == "zhou", let guide = store.zhouGuide {
                         ZhouGuideEntry(guide: guide)
                     }
-                    DynastyInterpretationEntry(store: store, dynasty: dynasty, profile: profile)
+                    DynastyInterpretationEntry(dynasty: dynasty, profile: profile)
                 }.padding(.horizontal, 24).padding(.top, 22).padding(.bottom, Theme.pageBottom)
             }
             .background(Theme.paper)
@@ -37,14 +37,11 @@ struct DynastyDetailPage: View {
 }
 
 private struct DynastyInterpretationEntry: View {
-    let store: HistoryStore
     let dynasty: Dynasty
     let profile: DynastyProfile
 
     var body: some View {
-        NavigationLink {
-            DynastyInterpretationPage(store: store, dynasty: dynasty, profile: profile)
-        } label: {
+        NavigationLink(value: DetailRoute.dynastyInterpretation(dynasty.id)) {
             VStack(alignment: .leading, spacing: 8) {
                 Text("理解\(dynasty.name)代")
                     .font(.system(.title2, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
@@ -64,7 +61,7 @@ private struct DynastyInterpretationEntry: View {
     }
 }
 
-private struct DynastyInterpretationPage: View {
+struct DynastyInterpretationPage: View {
     let store: HistoryStore
     let dynasty: Dynasty
     let profile: DynastyProfile
@@ -86,12 +83,26 @@ private struct DynastyInterpretationPage: View {
                             VStack(alignment: .leading, spacing: 10) {
                                 Text(section.title)
                                     .font(.system(.title3, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
+                                    .accessibilityIdentifier("dynastyInterpretationSection_\(section.id)")
                                 Text(section.text)
                                     .font(.body).foregroundStyle(Theme.text).lineSpacing(7)
+                                ForEach(section.readings ?? [], id: \.self) { id in
+                                    if let reading = store.content.objects.first(where: { $0.id == id }) {
+                                        NavigationLink(value: DetailRoute.object(id)) {
+                                            Text(reading.title)
+                                                .font(.subheadline.weight(.medium))
+                                                .foregroundStyle(Theme.cinnabar)
+                                                .fixedSize(horizontal: false, vertical: true)
+                                                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                                                .contentShape(Rectangle())
+                                        }
+                                        .buttonStyle(QuietRowStyle())
+                                        .accessibilityIdentifier("dynastyReading_\(id)")
+                                    }
+                                }
                             }
                             .padding(.vertical, 20)
                             .id(section.id)
-                            .accessibilityIdentifier("dynastyInterpretationSection_\(section.id)")
                             if section.id != profile.sections.last?.id {
                                 Divider().overlay(Theme.line.opacity(0.55))
                             }

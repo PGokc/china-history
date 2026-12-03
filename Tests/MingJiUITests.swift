@@ -6642,6 +6642,131 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor private func revealAboveTabBar(_ row: XCUIElement, in app: XCUIApplication) {
+        let tabBar = app.tabBars.firstMatch
+        for _ in 0..<6 {
+            if row.isHittable && row.frame.maxY < tabBar.frame.minY - 12 { break }
+            app.swipeUp()
+        }
+        XCTAssertTrue(row.isHittable)
+        XCTAssertLessThan(row.frame.maxY, tabBar.frame.minY - 12)
+    }
+
+    @MainActor func testV299TangChapterOpensArchaeology() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        XCTAssertTrue(tang.waitForExistence(timeout: 5))
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-xiantong-reconstruction"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts["从海门进军到大罗营建"].isHittable)
+        let reading = app.buttons["dynastyReading_v299_obj_dala"]
+        revealAboveTabBar(reading, in: app)
+        shot("v299-tang-related-readings", app)
+        reading.tap()
+        guard app.staticTexts["河内大罗时期砖瓦与水井"].waitForExistence(timeout: 5) else {
+            return XCTFail("朝代专题未打开大罗时期遗存条目")
+        }
+        assertReadingText("一口深约5.9米", also: "排水沟", in: app)
+        assertReadingText("来自一个较长时期", also: "推考性质", in: app)
+        shot("v299-dala-archaeology", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let fieldReport = app.buttons["source_v299_layer"]
+        reach(fieldReport, in: app)
+        XCTAssertTrue(fieldReport.isHittable)
+        shot("v299-dala-excavation-sources", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.waitForExistence(timeout: 5))
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV299PrinceAccountShowsBothRoyalTitles() {
+        let app = openSearchEvent("李侃封郢王", id: "v299_two_princes")
+        XCTAssertTrue(app.staticTexts["咸通六年七月（865）"].exists)
+        let prince = app.buttons["explore_t_likan_wei"]
+        revealAboveTabBar(prince, in: app)
+        prince.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        XCTAssertEqual(name.label, "李侃")
+        openArticle(in: app)
+        assertReadingText("把李侃受封郢王和李儼受封普王同列", also: "僖宗原名儼", in: app)
+        shot("v299-ying-and-pu-titles", app)
+    }
+
+    @MainActor func testV299JiaozhiSeparatesSiegeCaptureAndJinghai() {
+        let app = openSearchEvent("新纪载高骈克安南", id: "v299_retake")
+        XCTAssertTrue(app.staticTexts["咸通七年十月（866）"].exists)
+        openEventGuide("v299_obj_reports", title: "交趾捷报为何影响主帅更换", in: app)
+        assertReadingText("旧纪把收复安南写在咸通六年秋", also: "十一月置静海军", in: app)
+        assertReadingText("得到的是高骈停留峰州的报告", also: "王晏权接替", in: app)
+        shot("v299-jiaozhi-dates-and-reports", app)
+    }
+
+    @MainActor func testV299RecruitmentPreservesSupplyAndReliefTerms() {
+        let app = openSearchEvent("徐泗募兵分批赴邕管戍守", id: "v299_xu_recruit")
+        XCTAssertTrue(app.staticTexts["咸通五年五月（864）"].exists)
+        openEventGuide("v299_obj_relief", title: "战时馆驿、商船和戍兵如何分担", in: app)
+        assertReadingText("潭、桂各赐三万贯", also: "馆驿息利本钱", in: app)
+        assertReadingText("每满五百", also: "替换", in: app)
+        shot("v299-mobilization-relief", app)
+    }
+
+    @MainActor func testV299ShouanOpensSuccessionEvidenceAndBiography() {
+        let app = openSearchEvent("寿安公主为成德接任上表", id: "v299_shouan_petition")
+        XCTAssertTrue(app.staticTexts["咸通七年四月（866）"].exists)
+        openEventGuide("v299_obj_chengde", title: "寿安公主怎样为成德接任上表", in: app)
+        assertReadingText("编年六月写王景崇为留后", also: "十二月正式授为节度使", in: app)
+        shot("v299-chengde-transfer", app)
+        let princess = app.buttons["explore_t_shouan_gongzhu"]
+        reach(princess, in: app)
+        princess.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "寿安公主")
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let answerChapter = app.buttons["上表得到怎样的答复"]
+        XCTAssertTrue(answerChapter.waitForExistence(timeout: 5))
+        answerChapter.tap()
+        assertReadingText("相关恩命还待处置", also: "待祔庙礼成", in: app)
+        shot("v299-shouan-biography", app)
+    }
+
+    @MainActor func testV299WeiBoEpitaphKeepsDeathAndHandoffSeparate() {
+        let app = openSearchEvent("魏博军中推何全皞", id: "v299_he_handoff")
+        openEventGuide("v299_obj_he_stele", title: "何弘敬墓志留下哪些魏博线索", in: app)
+        assertReadingText("万堤农场", also: "青石志盖", in: app)
+        assertReadingText("编年六月", also: "系于三月", in: app)
+        shot("v299-weibo-epitaph", app)
+    }
+
+    @MainActor func testV299MourningSeparatesGardenAndTemple() {
+        let app = openSearchEvent("孝明郑皇后葬于景陵旁园", id: "v299_dowager_burial")
+        XCTAssertTrue(app.staticTexts["咸通七年五月（866）"].exists)
+        openEventGuide("v299_obj_mourning", title: "两位皇后的庙礼与景陵旁园", in: app)
+        assertReadingText("咸通六年正月载懿安郭皇后始配享", also: "王皞", in: app)
+        assertReadingText("七年五月葬于景陵侧", also: "神主入别庙", in: app)
+        shot("v299-jingling-and-ancestral-rites", app)
+    }
+
+    @MainActor func testV299HongzhouReadingConnectsRegionalGrainAndTroops() {
+        let app = openSearchEvent("洪州置镇南军", id: "v299_hongzhou_army")
+        XCTAssertTrue(app.staticTexts["咸通六年五月（865）"].exists)
+        openEventGuide("v299_obj_hongzhou", title: "江西镇南军能怎样接济岭南", in: app)
+        assertReadingText("以洪州为节点", also: "严譔", in: app)
+        assertReadingText("运米至广州", also: "训练和存粮", in: app)
+        shot("v299-hongzhou-supplies", app)
+    }
+
     @MainActor func testV298LiangzhouKeepsAllThreeDates() {
         let app = openSearchEvent("敦煌奏文回记张议潮克凉州", id: "v298_liang_action")
         XCTAssertTrue(app.staticTexts["咸通二年（861）"].exists)

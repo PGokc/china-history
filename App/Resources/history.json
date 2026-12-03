@@ -1,5 +1,5 @@
 {
-  "version": 272,
+  "version": 273,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3970,7 +3970,13 @@
         "v298_south",
         "v298_fanchuo",
         "v298_later_decree",
-        "v298_xiao"
+        "v298_xiao",
+        "v299_old",
+        "v299_chron",
+        "v299_yang",
+        "v299_compare",
+        "v299_zheng",
+        "v299_marriage"
       ],
       "dynasty": "tang"
     },
@@ -3986,9 +3992,14 @@
       "note": "黄巢战争中离开长安，恢复京城后又被军阀冲突迫使出走，朝廷控制范围不断缩小。",
       "parent": "t_yizong",
       "sources": [
-        "v43t_jts19b"
+        "v43t_jts19b",
+        "v43t_jts200b",
+        "v299_chron",
+        "v297_new",
+        "v298_sons"
       ],
-      "dynasty": "tang"
+      "dynasty": "tang",
+      "birthOrder": 5
     },
     {
       "id": "t_zhaozong",
@@ -17216,7 +17227,15 @@
       "sources": [
         "v51t_jts182",
         "v43t_jts19a",
-        "v43t_jts19b"
+        "v43t_jts19b",
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v297_new",
+        "v298_south",
+        "v299_layer",
+        "v299_walls",
+        "v299_unesco"
       ],
       "dynasty": "tang"
     },
@@ -30855,7 +30874,10 @@
         "v289_ann",
         "v289_chron",
         "v289_hui_mission",
-        "v289_zai"
+        "v289_zai",
+        "v299_chron",
+        "v299_he",
+        "v299_he_date"
       ]
     },
     {
@@ -31114,7 +31136,10 @@
         "v292_hou",
         "v292_oldhou",
         "v292_xuan",
-        "v292_chron"
+        "v292_chron",
+        "v299_old",
+        "v299_chron",
+        "v299_zheng"
       ]
     },
     {
@@ -31550,7 +31575,9 @@
       "sources": [
         "v295_chron",
         "v295_tong",
-        "v293_chron"
+        "v293_chron",
+        "v299_chron",
+        "v298_south"
       ]
     },
     {
@@ -32089,6 +32116,168 @@
         "v298_prince_order"
       ],
       "birthOrder": 3
+    },
+    {
+      "id": "t_yangshou_tang",
+      "name": "杨收",
+      "call": "唐懿宗时参与议置镇南军的宰相",
+      "summary": "咸通年间任相，建议在洪州积粮、近地募兵以应接岭南。后来出镇宣歙，相关人事争议见于纪传。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_yang",
+        "v299_chron",
+        "v299_old",
+        "v298_south",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "t_liweizhou_tang",
+      "name": "李维周",
+      "call": "海门监军",
+      "summary": "高骈进兵时留在海门掌余军。编年又记双方就援军、军情奏报与交接指令发生冲突。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "t_weizhongzai_tang",
+      "name": "韦仲宰",
+      "call": "由监陈敕使率援军到峰州",
+      "summary": "咸通七年领军支援高骈。高骈一度奉召北还时，将围城军务交给了他。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v298_south",
+        "v297_new",
+        "v299_old"
+      ]
+    },
+    {
+      "id": "t_wangjingchong_chengde",
+      "name": "王景崇",
+      "call": "由成德留后受命为节度使",
+      "summary": "王绍鼎之子。咸通七年在叔父王绍懿去世后接办成德，地方推戴、留后和朝廷正式授节各有记载。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chengde",
+        "v299_chron",
+        "v299_old",
+        "v299_marriage",
+        "v299_he",
+        "v299_zhengding"
+      ]
+    },
+    {
+      "id": "t_shouan_gongzhu",
+      "name": "寿安公主",
+      "call": "绛王李悟之女，成德节度使王元逵之妻",
+      "summary": "文宗时下嫁成德。咸通七年为孙王景崇的任命上表请入朝，懿宗答诏暂缓。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chengde",
+        "v299_old",
+        "v299_marriage",
+        "v299_zhengding",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "t_wangshaoyi_chengde",
+      "name": "王绍懿",
+      "call": "王元逵之子，继兄掌成德",
+      "summary": "在王绍鼎去世后领镇。咸通七年病重，编年记他将军政交还给兄长的儿子王景崇。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chengde",
+        "v299_chron",
+        "v299_old",
+        "v299_marriage",
+        "v299_he"
+      ]
+    },
+    {
+      "id": "t_hequanhao_weibo",
+      "name": "何全皞",
+      "call": "何弘敬之子，魏博留后",
+      "summary": "咸通七年军中推领魏博，次年朝廷正式任节度使。父亲墓志和官书留下不同层面的方镇承接材料。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_he",
+        "v299_he_date",
+        "v299_chron",
+        "v297_new",
+        "v299_chengde",
+        "v299_old",
+        "v299_marriage"
+      ]
+    },
+    {
+      "id": "t_likan_wei",
+      "name": "李侃",
+      "call": "唐懿宗之子，先封郢王，后封威王",
+      "summary": "咸通六年受封郢王，后徙威王。宗室传又有偘字写法，不宜和后来即位的普王李儼混为一人。",
+      "note": "",
+      "parent": "t_yizong",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "皇子",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v299_chron",
+        "v297_new",
+        "v298_sons",
+        "v298_sons_old",
+        "v298_prince_order"
+      ],
+      "birthOrder": 4
     }
   ],
   "sources": [
@@ -47127,6 +47316,90 @@
       "title": "《新唐书》卷九·僖宗乾符六年",
       "url": "https://zh.wikisource.org/zh-hant/新唐書/卷009#僖宗",
       "note": "乾符六年下，正月见魏王佾去世，四月见凉王侹去世。"
+    },
+    {
+      "id": "v299_chron",
+      "title": "《资治通鉴》卷二百五十·咸通五至七年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷250",
+      "note": "按年追查邕州防务、海门奏报、安南设军、河朔接任与河西消息。"
+    },
+    {
+      "id": "v299_old",
+      "title": "《旧唐书》卷十九上·咸通五至七年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷19上#咸通五年",
+      "note": "载五月优恤诏、咸通六年秋收复安南之说，以及郑氏之丧和寿安公主上表。"
+    },
+    {
+      "id": "v299_compare",
+      "title": "《资治通鉴》卷二百五十·胡注与考异",
+      "url": "https://ctext.org/wiki.pl?chapter=608797&if=en&remap=gb",
+      "note": "相关注文比较实录、旧纪、高骈传和编年对海门进兵及安南易手的差异。"
+    },
+    {
+      "id": "v299_layer",
+      "title": "升龙河内遗产保护中心·前升龙文化层",
+      "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+      "note": "记录黄耀街18号大罗时期建筑基址、木柱、排水沟、灰砖井及砖瓦。"
+    },
+    {
+      "id": "v299_walls",
+      "title": "升龙河内遗产保护中心·前升龙城垒",
+      "url": "https://hoangthanhthanglong.vn/nguoc-dong-lich-su-ha-noi-thoi-ky-tien-thang-long-ky-2-he-thong-thanh-luy/",
+      "note": "展示大罗时期建筑陶，并说明不同城墙路线与相对位置来自文献和历史地理推考。"
+    },
+    {
+      "id": "v299_unesco",
+      "title": "联合国教科文组织·河内升龙皇城中心区",
+      "url": "https://whc.unesco.org/en/list/1328/",
+      "note": "区分早期城址、黄耀街考古叠层与11世纪越南李朝的皇城建设。"
+    },
+    {
+      "id": "v299_yang",
+      "title": "《新唐书》卷一百八十四·杨收",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷184#杨收",
+      "note": "记杜悰幕府、财计差遣、江西募兵与泛舟馈粮，也记录杨收出镇。"
+    },
+    {
+      "id": "v299_zheng",
+      "title": "《新唐书》卷七十七·宪宗孝明郑皇后",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷077#宪宗孝明郑皇后",
+      "note": "载早年不同说法、两次受尊、身后谥册与景陵旁园。"
+    },
+    {
+      "id": "v299_chengde",
+      "title": "《新唐书》卷二百一十一·成德列传",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷211",
+      "note": "记王元逵尚寿安公主、王绍鼎与王绍懿先后掌军及王景崇接任。"
+    },
+    {
+      "id": "v299_zhengding",
+      "title": "正定县文化广电体育和旅游局·王氏家族墓地",
+      "url": "https://www.zd.gov.cn/columns/43963463-a71c-430f-9175-f99b70dc4417/202005/07/1a4cd075-2550-48d3-a0f4-eef876998f80.html",
+      "note": "公布木庄王元逵墓清理范围及王元逵、王士真墓志等发现。"
+    },
+    {
+      "id": "v299_marriage",
+      "title": "秦中亮·论唐代皇室与河朔节度使家族的联姻",
+      "url": "https://www.xsyk021.com/fileXSYK/journal/article/xsyk/2021/10/PDF/202110qinzhongliang.pdf#page=10",
+      "note": "对读王氏墓志与官书记载，讨论寿安公主的婚姻、家族职任及奏请入朝。"
+    },
+    {
+      "id": "v299_he",
+      "title": "上海市民族和宗教事务局转载·何弘敬墓志与何氏家族",
+      "url": "https://mzzj.sh.gov.cn/2021xwzx_rdyw/20240528/c0d8a7f9d625404c94cbf39b01daee18.html",
+      "note": "有河北大名出土背景、墓志与墓志盖、石刻纹饰和藏展线索。"
+    },
+    {
+      "id": "v299_he_date",
+      "title": "贾晋华·临济义玄平生事迹考辨",
+      "url": "https://cbhc.crs.cuhk.edu.hk/main2/wp-content/uploads/2019/07/8.-%E8%B3%88%E6%99%89%E8%8F%AF.pdf#page=12",
+      "note": "以墓志等材料讨论何弘敬任官与辞世月份，和编年六月条有异。"
+    },
+    {
+      "id": "v299_bd",
+      "title": "台湾大学佛学数字图书馆·BD11287号文书研究书目",
+      "url": "https://dlbs.liberal.ntu.edu.tw/jp/search/search_detail.jsp?comefrom=authorinfo&seq=565196",
+      "note": "收研究摘要，以国图敦煌文书对比咸通、乾符间西州回鹘材料。"
     }
   ],
   "relations": [
@@ -54204,7 +54477,8 @@
       ],
       "objects": [
         "v297_obj_appointments",
-        "v298_obj_xuzhou"
+        "v298_obj_xuzhou",
+        "v299_obj_relief"
       ]
     },
     {
@@ -84222,7 +84496,10 @@
       },
       "objects": [
         "v298_obj_jiaozhi",
-        "v298_obj_routes"
+        "v298_obj_routes",
+        "v299_obj_haimen",
+        "v299_obj_reports",
+        "v299_obj_dala"
       ]
     },
     {
@@ -177147,7 +177424,8 @@
         "t_gaopian": "后来参与夺回交州城"
       },
       "objects": [
-        "v298_obj_jiaozhi"
+        "v298_obj_jiaozhi",
+        "v299_obj_haimen"
       ],
       "sources": [
         "v298_chron",
@@ -177198,7 +177476,9 @@
         "t_chenpanshi": "提出改用海路的润州人"
       },
       "objects": [
-        "v298_obj_routes"
+        "v298_obj_routes",
+        "v299_obj_relief",
+        "v299_obj_hongzhou"
       ],
       "sources": [
         "v298_chron",
@@ -177224,7 +177504,8 @@
       },
       "objects": [
         "v298_obj_routes",
-        "v298_obj_trade"
+        "v298_obj_trade",
+        "v299_obj_relief"
       ],
       "sources": [
         "v298_chron",
@@ -177445,6 +177726,1108 @@
       "sources": [
         "v298_old",
         "v43t_xts148"
+      ]
+    },
+    {
+      "id": "v299_cancel_reception",
+      "year": "咸通五年正月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "因用兵暂停元日朝会",
+      "body": "旧纪载咸通五年元日因用兵停元会。裴坦又劝懿宗勿在大规模调兵、财赋紧张时过多兴建佛寺。",
+      "impact": "停朝会的直接缘由是用兵。裴坦的奏疏另保留当时官员对财政支出的意见。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v299_obj_relief",
+        "v298_obj_ordination"
+      ],
+      "sources": [
+        "v299_old"
+      ]
+    },
+    {
+      "id": "v299_zhangyin",
+      "year": "咸通五年正月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "张茵兼理交州，海门增守兵",
+      "body": "编年记容管经略使张茵兼办交州，朝廷补充海门驻军并命其进取安南。",
+      "impact": "海门所在地仍是战时寄治之处。征调额度和前线所到兵力需分别核对。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v299_obj_haimen",
+        "v298_obj_jiaozhi"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_xi_works",
+      "year": "咸通五年正月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "颜庆复请筑新安、遏戎防南诏",
+      "body": "编年载西川报嶲州事，调神策与诸道士兵戍守，忠武将领颜庆复建议筑两城，获准。",
+      "impact": "建议、批准和竣工各有时间。次年旧纪另记牛丛报筑城工程告成。",
+      "people": [
+        "t_yizong",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_shilong_nanzhao": "同期南诏君主"
+      },
+      "objects": [
+        "v299_obj_envoys"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old"
+      ]
+    },
+    {
+      "id": "v299_liu_demoted",
+      "year": "咸通五年正月前后（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "令狐绹申诉后，刘蜕与张云遭贬",
+      "body": "编年在咸通五年初记令狐绹为子申诉，刘蜕出任华阴令，张云任兴元少尹。",
+      "impact": "贬官体现争议的处分结果。刘蜕、张云先前奏章中的对令狐氏指控仍须另据证据判断。",
+      "people": [
+        "t_yizong",
+        "t_liutui_tang",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_liutui_tang": "被贬华阴令",
+        "t_linghutao_tang": "为子申诉"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old"
+      ]
+    },
+    {
+      "id": "v299_comet",
+      "year": "咸通五年三月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "司天官奏彗星为含誉星",
+      "body": "编年与新纪载彗星见于娄宿，编年还记司天监据星书把它解释为吉兆，获准留在史册。",
+      "impact": "观测天象和解释吉凶是两层记录。此条也显示呈报、解读与收录分别经过不同环节。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v298_obj_ordination"
+      ],
+      "sources": [
+        "v299_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_yong_defense",
+      "year": "咸通五年三至四月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "邕州守军解围，军中对奏功有异议",
+      "body": "编年记邕州早期外援受损，节度副使李行素整备防守，城内将士随后出击，围军退去。康承训上报战功并受赏。",
+      "impact": "编年也保留出战将校未受相应赏赐的异议。加衔、奏捷和战场实际功劳宜分别理解。",
+      "people": [
+        "t_yizong",
+        "t_kangchengxun",
+        "t_weizhou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_kangchengxun": "西道节度使",
+        "t_weizhou_tang": "后来向宰相转告邕州军情"
+      },
+      "objects": [
+        "v299_obj_relief"
+      ],
+      "sources": [
+        "v299_chron",
+        "v43t_xts148",
+        "v299_old"
+      ]
+    },
+    {
+      "id": "v299_gao_yong",
+      "year": "咸通五年四月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "旧纪载高骈率禁军赴邕管",
+      "body": "旧纪把秦州经略使高骈领禁军赴邕列在四月。编年中，他受命经略安南另在张茵长期未进之后。",
+      "impact": "赴邕管援防和继领安南是不同差遣，不能将两处任命写成同一日期。",
+      "people": [
+        "t_yizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "旧纪载自秦州经略使赴南方"
+      },
+      "objects": [
+        "v299_obj_haimen"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_xiao_cabinet",
+      "year": "咸通五年四月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "判户部萧寘入相",
+      "body": "编年与新纪均把萧寘进同平章事放在咸通五年四月。此前后妃传还有萧寘为晁氏撰铭的记载。",
+      "impact": "判户部、入相及较早的翰林撰铭来自不同材料。萧寘与曾进谏的萧倣也须分辨。",
+      "people": [
+        "t_yizong",
+        "t_chao_yuanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_chao_yuanzhao": "萧寘早年曾奉命为其撰铭"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v299_chron",
+        "v297_new",
+        "v297_women"
+      ]
+    },
+    {
+      "id": "v299_inn_money",
+      "year": "咸通五年五月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷给潭桂军费并置馆驿本钱",
+      "body": "五月诏称潭州和桂州在兵马、粮运经过之处，沿途供应与差配较重。各给三万贯，并准江陵、江西、鄂州视情况安排。",
+      "impact": "诏内包括助军与馆驿用钱，未按驿站逐笔列支。此处可接读863年的军粮运输。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v299_obj_relief",
+        "v298_obj_routes"
+      ],
+      "sources": [
+        "v299_old",
+        "v298_later_decree"
+      ]
+    },
+    {
+      "id": "v299_shipping_limit",
+      "year": "咸通五年五月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "诏限淮南两浙额外扣留商船",
+      "body": "五月诏提到船被阻留与岸上货物散失，要求按运米数量报盐铁巡院配船，运力已足时不得再以备船为由扣夺。",
+      "impact": "官府由临时征取转向定额安排的意图可见于诏，实际运价、雇船数和损失尚须其他材料。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v299_obj_relief",
+        "v298_obj_routes"
+      ],
+      "sources": [
+        "v299_old",
+        "v298_later_decree"
+      ]
+    },
+    {
+      "id": "v299_burials",
+      "year": "咸通五年五月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "下诏收瘗邕州以西战事死者",
+      "body": "五月诏记黎、嶲界内相互杀伤，令本道收埋死者，并酌设祭奠。",
+      "impact": "诏书保留了战后安葬命令与大致地域，未列可核对的性别、人数或家庭去向。",
+      "people": [
+        "t_yizong",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_shilong_nanzhao": "当时南诏君主"
+      },
+      "objects": [
+        "v299_obj_relief"
+      ],
+      "sources": [
+        "v299_old",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_xu_recruit",
+      "year": "咸通五年五月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "徐泗募兵分批赴邕管戍守",
+      "body": "诏令选募三千，按每满五百由军将押送，并明载粮料赏给及局势转安后替换归还。",
+      "impact": "召募、行程与之后的戍期是不同环节。这道敕命给出了人数目标，未记最终的实到人数。",
+      "people": [
+        "t_yizong",
+        "t_kangchengxun"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_kangchengxun": "邕管此前由其领防"
+      },
+      "objects": [
+        "v299_obj_relief",
+        "v298_obj_xuzhou"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "v299_gao_recommended",
+      "year": "咸通五年七月后（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "编年载夏侯孜荐高骈经略安南",
+      "body": "编年在张茵改任西道、久未进军的叙述后载夏侯孜举荐高骈，朝廷令其领安南并将张茵所部交给他。新纪另在四年二月已列经略招讨使。",
+      "impact": "保留任命先后异记。高骈实际自海门先渡，又在编年次年章节。",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_xiahouzi"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "受命统兵",
+        "t_xiahouzi": "向朝廷举荐"
+      },
+      "objects": [
+        "v299_obj_haimen"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_lu_cabinet",
+      "year": "咸通五年十一月（864）",
+      "sortYear": 864,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "夏侯孜出镇河东，路岩入相",
+      "body": "编年以夏侯孜带同平章事出镇河东，另记翰林学士承旨路岩获相衔，新纪亦列路岩入相。",
+      "impact": "带相衔出守一镇与留在长安议政有别，可与此前夏侯孜主持的安南用人相连。",
+      "people": [
+        "t_yizong",
+        "t_xiahouzi"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_xiahouzi": "由中枢出镇河东"
+      },
+      "objects": [
+        "v299_obj_haimen",
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v299_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_guo_temple",
+      "year": "咸通六年正月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "懿安郭皇后始配享宪宗室",
+      "body": "编年记王皞重申原议，朝廷准郭氏配享。她是穆宗生母，庙礼发生在她去世多年之后。",
+      "impact": "配享所指为宗庙祭祀，和皇后入葬、后代获尊各是不同礼仪。",
+      "people": [
+        "t_yizong",
+        "t_guo_yian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_guo_yian": "配享于宪宗室的皇后"
+      },
+      "objects": [
+        "v299_obj_mourning"
+      ],
+      "sources": [
+        "v299_chron",
+        "v292_hou"
+      ]
+    },
+    {
+      "id": "v299_xi_forts_done",
+      "year": "咸通六年四月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "旧纪载牛丛奏边城筑成",
+      "body": "旧纪记西川节度使牛丛报告新城、安城与遏戎州等工事完毕，又记当地再有南诏兵事。",
+      "impact": "竣工奏与上年编年所载请筑可对照，名称与工事数按各自文字，不以工程告成推定战事结束。",
+      "people": [
+        "t_yizong",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_shilong_nanzhao": "同期南诏君主"
+      },
+      "objects": [
+        "v299_obj_envoys"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "v299_hong_grain_plan",
+      "year": "咸通六年四至五月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "杨收请江西积粮近地募兵",
+      "body": "杨收以长途戍守岭南、军士多病为由，建议江西积粟、募兵并设节镇。其传又写从水路转粮给南方。",
+      "impact": "军队从何处招募与谷物从何处装运可以分别辨认，不能用史书的病亡比例推算户口。",
+      "people": [
+        "t_yizong",
+        "t_yangshou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_yangshou_tang": "提出积粟和征募方案"
+      },
+      "objects": [
+        "v299_obj_hongzhou"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_yang",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_hongzhou_army",
+      "year": "咸通六年五月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "洪州置镇南军",
+      "body": "编年在咸通六年五月载置镇南军于洪州，并记严譔由桂管观察使调任镇南节度使。",
+      "impact": "镇名、治所及任命能分别核对，筹粮训练与实际各期军费仍需更多文书。",
+      "people": [
+        "t_yizong",
+        "t_yangshou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_yangshou_tang": "提出在江西设镇的宰相"
+      },
+      "objects": [
+        "v299_obj_hongzhou"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_yang"
+      ]
+    },
+    {
+      "id": "v299_xi_falls",
+      "year": "咸通六年五月前后（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "嶲州失守，地方部众出现不同选择",
+      "body": "编年记喻士珍侵掠两林人，南诏再进时两林有人开城接纳，喻士珍降。次年又载地方各部与唐及南诏关系发生变化。",
+      "impact": "史书中的各部有不同处境。州城失守与地方归附不能写成一场态度一致的行动。",
+      "people": [
+        "t_yizong",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_shilong_nanzhao": "当时南诏君主"
+      },
+      "objects": [
+        "v299_obj_envoys"
+      ],
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_two_princes",
+      "year": "咸通六年七月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李侃封郢王，编年同月载李儼封普王",
+      "body": "编年同时记郢王侃、普王儼。新纪懿宗条同月列李侃，新纪僖宗条说明李儼之后承继帝位时改名儇。",
+      "impact": "郢王后来改封威王。两位皇子的封爵、改名和承统各有时间。",
+      "people": [
+        "t_yizong",
+        "t_likan_wei",
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_likan_wei": "初封郢王",
+        "t_xizong": "此时名儼，受封普王"
+      },
+      "objects": [
+        "v298_obj_princes"
+      ],
+      "sources": [
+        "v299_chron",
+        "v297_new",
+        "v298_sons"
+      ]
+    },
+    {
+      "id": "v299_separate_march",
+      "year": "咸通六年秋（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "高骈由海门先渡，李维周未续发兵",
+      "body": "编年记高骈先领部分部队渡进，与监军李维周约定后援，但对方没有遣留余士兵继进。",
+      "impact": "这条说到前进和后援脱节。其后由韦仲宰到峰州增援是另一次派遣。",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_liweizhou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "先领军渡进",
+        "t_liweizhou_tang": "留海门掌余军"
+      },
+      "objects": [
+        "v299_obj_haimen",
+        "v299_obj_reports"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_nanding_grain",
+      "year": "咸通六年九月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "编年载高骈于南定获粮给军",
+      "body": "编年记高骈到南定，遇峰州一支兵众正在收获田谷，战后取所获供给军队。",
+      "impact": "这是战时在前线取得食粮的一条记载，不能替代区域粮产量或日常军粮来源。",
+      "people": [
+        "t_yizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "所领军队就地获粮"
+      },
+      "objects": [
+        "v299_obj_haimen",
+        "v299_obj_hongzhou"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_dowager_death",
+      "year": "咸通六年十二月（865）",
+      "sortYear": 865,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "太皇太后郑氏去世",
+      "body": "编年与懿宗本纪都把郑氏去世放在咸通六年十二月。郑氏是宣宗生母，懿宗在位时为太皇太后。",
+      "impact": "此为唐历岁末，公历换算另考。次年停元会、下葬和附入别庙是随后三项礼仪安排。",
+      "people": [
+        "t_yizong",
+        "t_zheng_xiaoming",
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_zheng_xiaoming": "懿宗祖母",
+        "t_xuanzong_late": "郑氏所生的宣宗"
+      },
+      "objects": [
+        "v299_obj_mourning"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_zheng",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_mourning_court",
+      "year": "咸通七年正月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "因孝明太后之丧，朝廷罢元会",
+      "body": "《旧唐书》咸通七年正月记因太皇太后丧停当年的元会。",
+      "impact": "可与咸通五年因用兵停元会相比较，两次停会的直接理由不同。",
+      "people": [
+        "t_yizong",
+        "t_zheng_xiaoming"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_zheng_xiaoming": "身后丧仪引出的停会"
+      },
+      "objects": [
+        "v299_obj_mourning"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "v299_gucun",
+      "year": "咸通七年二月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "张议潮奏北庭回鹘固俊克数城",
+      "body": "编年二月记张议潮奏称固俊克西州、北庭、轮台、清镇等地。敦煌文书研究常以仆固俊为名和相关事件对照。",
+      "impact": "此条以奏报的月份入年序。不同城的变化与西州回鹘此后发展要各自核查。",
+      "people": [
+        "t_yizong",
+        "t_zhangyichao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_zhangyichao": "将西域军情奏报朝廷"
+      },
+      "objects": [
+        "v299_obj_northcourt",
+        "v298_obj_liang"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_bd"
+      ]
+    },
+    {
+      "id": "v299_chengde_heir",
+      "year": "咸通七年三月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王绍懿去世，成德军推王景崇接办",
+      "body": "编年写王绍懿病重时将军政交给兄王绍鼎的儿子王景崇，旧纪写三军推举。",
+      "impact": "王景崇处置军务在前，朝廷留后与正式授节在后。前任、继任与军中参与者要分别记。",
+      "people": [
+        "t_yizong",
+        "t_wangshaoyi_chengde",
+        "t_wangjingchong_chengde"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_wangshaoyi_chengde": "成德前任",
+        "t_wangjingchong_chengde": "地方接办军政"
+      },
+      "objects": [
+        "v299_obj_chengde"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_chengde"
+      ]
+    },
+    {
+      "id": "v299_liu_envoy",
+      "year": "咸通七年三月前后（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘潼到西川后释还南诏使者董成",
+      "body": "编年回叙董成与李福争见面礼仪后被拘系。刘潼接镇，释放使者并奏遣还；唐廷后来另召其入京见礼。",
+      "impact": "争礼、拘留、释放和长安接见不是一处发生。官书又保留了两边的礼仪说辞。",
+      "people": [
+        "t_yizong",
+        "t_liutong_tang",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_liutong_tang": "接任后释放来使",
+        "t_shilong_nanzhao": "使者所奉的南诏君主"
+      },
+      "objects": [
+        "v299_obj_envoys"
+      ],
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_shouan_petition",
+      "year": "咸通七年四月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "寿安公主为成德接任上表请入朝",
+      "body": "旧纪载寿安请来朝，理由与王景崇的任命尚未下达有关。懿宗答称随孝明太后园寝礼成后再办。",
+      "impact": "答诏保存公主关切和朝廷程序。请入朝的文书不能证明她当月已启程。",
+      "people": [
+        "t_yizong",
+        "t_shouan_gongzhu",
+        "t_wangjingchong_chengde",
+        "t_zheng_xiaoming"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_shouan_gongzhu": "上表的王景崇祖母",
+        "t_wangjingchong_chengde": "尚候朝命的成德接办者",
+        "t_zheng_xiaoming": "园寝礼程所及"
+      },
+      "objects": [
+        "v299_obj_chengde",
+        "v299_obj_mourning"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_marriage",
+        "v299_chengde"
+      ]
+    },
+    {
+      "id": "v299_dowager_burial",
+      "year": "咸通七年五月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "孝明郑皇后葬于景陵旁园",
+      "body": "新唐书后妃传和编年相互印证，郑氏葬于宪宗景陵之侧，编年又记神主入别庙。",
+      "impact": "旁园葬处和神主配祀是不同记录，可与前一年郭氏配享宪宗室对读。",
+      "people": [
+        "t_yizong",
+        "t_zheng_xiaoming",
+        "t_guo_yian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_zheng_xiaoming": "葬景陵旁园的皇后",
+        "t_guo_yian": "上一年配享宪宗室"
+      },
+      "objects": [
+        "v299_obj_mourning"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_zheng",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_ren_acting",
+      "year": "咸通七年六月至八月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "王景崇获成德留后任命",
+      "body": "编年在六月列成德留后，旧纪八月又载王景崇受一组官衔并任成德节度观察留后。",
+      "impact": "两种材料的官衔和月份保留原样。到十二月朝廷又改授正式节度使。",
+      "people": [
+        "t_yizong",
+        "t_wangjingchong_chengde",
+        "t_shouan_gongzhu"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_wangjingchong_chengde": "受留后任命",
+        "t_shouan_gongzhu": "此前为其请朝觐"
+      },
+      "objects": [
+        "v299_obj_chengde"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_chengde"
+      ]
+    },
+    {
+      "id": "v299_wei_reinforcements",
+      "year": "咸通七年六月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "韦仲宰至峰州增援，高骈围交趾",
+      "body": "编年记监陈敕使韦仲宰率军赴峰州，高骈得援后进击至交趾。南诏另派杨缉思协助段酋迁守城。",
+      "impact": "此处是进击与围城阶段，后来的换帅、改命和夺城须按后续文书阅读。",
+      "people": [
+        "t_yizong",
+        "t_weizhongzai_tang",
+        "t_gaopian",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_weizhongzai_tang": "从后方率军支援",
+        "t_gaopian": "率军进击",
+        "t_shilong_nanzhao": "南诏另派援军时期的君主"
+      },
+      "objects": [
+        "v299_obj_haimen",
+        "v299_obj_reports"
+      ],
+      "sources": [
+        "v299_chron",
+        "v298_south",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_intercepted",
+      "year": "咸通七年围城前后（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "海门扣留奏捷文书，朝廷命王晏权代领",
+      "body": "编年记李维周扣留送京的奏捷文书，并报告高骈驻峰州未进。朝廷据此另任王晏权，召高骈回京。",
+      "impact": "这一往返提供了军情中转如何改变任命的实例。具体动机来自史家解释，个人奏牍未完整保存。",
+      "people": [
+        "t_yizong",
+        "t_liweizhou_tang",
+        "t_gaopian",
+        "t_weizhongzai_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_liweizhou_tang": "掌海门并奏军情的监军",
+        "t_gaopian": "接到召还命令",
+        "t_weizhongzai_tang": "随后接办围城军务"
+      },
+      "objects": [
+        "v299_obj_reports"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_he_handoff",
+      "year": "咸通七年六月至七月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "魏博军中推何全皞，朝廷授留后",
+      "body": "编年六月将何弘敬去世和军中推子何全皞合载，七月列何全皞为留后。现代研究据墓志等材料另定何弘敬卒于三月。",
+      "impact": "此条以魏博承接及留后命令入时序。去世的异月不宜用七月受任反推，正式授节还在次年。",
+      "people": [
+        "t_yizong",
+        "t_hehongjing",
+        "t_hequanhao_weibo"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_hehongjing": "魏博前任",
+        "t_hequanhao_weibo": "被推为留后的儿子"
+      },
+      "objects": [
+        "v299_obj_he_stele",
+        "v299_obj_chengde"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_he",
+        "v299_he_date",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_report_arrives",
+      "year": "咸通七年秋冬（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "前线另遣使者报捷，懿宗命高骈复镇",
+      "body": "编年记韦仲宰与高骈所遣使者绕过监军一行，把捷报送达京师，高骈获准折返安南。",
+      "impact": "送报的是围城期间的军情。该条与最终城破、正式设静海军各有先后。",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_weizhongzai_tang",
+        "t_liweizhou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "接到复镇命令后折返",
+        "t_weizhongzai_tang": "派人送报",
+        "t_liweizhou_tang": "随新经略使行进的监军"
+      },
+      "objects": [
+        "v299_obj_reports"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_yang_leaves",
+      "year": "咸通七年十月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杨收离相位出镇宣歙",
+      "body": "编年十月记杨收由宰臣转任宣歙观察使，新纪也列其罢相。列传保存其与杨玄价关系变化等说法。",
+      "impact": "离相、赴地方和以后受到追究有先后，可从后续年代继续核查。",
+      "people": [
+        "t_yizong",
+        "t_yangshou_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_yangshou_tang": "离开中枢出镇"
+      },
+      "objects": [
+        "v299_obj_hongzhou",
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_yang",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_retake",
+      "year": "咸通七年十月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "新纪载高骈克安南，交趾回到唐军控制",
+      "body": "新纪系于咸通七年十月，编年在召还、复镇后叙重攻交趾并克之。旧纪则把收复概写于咸通六年秋。",
+      "impact": "年序保留两说，并区分七年六月围城、十月克城及十一月置静海军。",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_weizhongzai_tang",
+        "t_shilong_nanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "夺城主将",
+        "t_weizhongzai_tang": "此前参与援军和围城",
+        "t_shilong_nanzhao": "南诏当时君主"
+      },
+      "objects": [
+        "v299_obj_reports",
+        "v299_obj_dala"
+      ],
+      "sources": [
+        "v299_old",
+        "v299_chron",
+        "v299_compare",
+        "v297_new",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_jinghai",
+      "year": "咸通七年十一月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷置静海军，高骈任节度使",
+      "body": "编年在克交趾后载置静海军，并令高骈掌军镇。高骈在此之前已有安南都护等差遣。",
+      "impact": "军镇建置与原都护府职任既有承接也有区别，十一月设军日期不必向前移写。",
+      "people": [
+        "t_yizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "新设静海军节度使"
+      },
+      "objects": [
+        "v299_obj_dala",
+        "v299_obj_reports"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "id": "v299_dala_city",
+      "year": "咸通七年十一月前后（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "高骈筑安南城与后世大罗城遗址",
+      "body": "编年将筑安南城与设静海军相连。河内保护机构报告大罗时期的水井、排水设施及建筑陶构件。",
+      "impact": "旧城的确切线路以及某件砖瓦是否来自866年的工程，仍要从地层、遗址范围和营建记录判断。",
+      "people": [
+        "t_yizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_gaopian": "编年记其筑城"
+      },
+      "objects": [
+        "v299_obj_dala"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_layer",
+        "v299_walls",
+        "v299_unesco"
+      ]
+    },
+    {
+      "id": "v299_stop_attacks",
+      "year": "咸通七年十一月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "诏诸军各守疆域，令刘潼向南诏传达和意",
+      "body": "编年记同时命安南、邕州、西川各守疆，不再进攻南诏，授权刘潼就恢复旧好说明条件。",
+      "impact": "诏令表达收兵和重开交涉意向。双方互使与以后的战争另有阶段。",
+      "people": [
+        "t_yizong",
+        "t_liutong_tang",
+        "t_shilong_nanzhao",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_liutong_tang": "奉诏向南诏开谕",
+        "t_shilong_nanzhao": "交涉对方的南诏君主",
+        "t_gaopian": "新任静海军节度使"
+      },
+      "objects": [
+        "v299_obj_envoys"
+      ],
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_dues",
+      "year": "咸通七年十一月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "新纪载大赦，免咸通三年以前逋负",
+      "body": "新纪在高骈克安南后次月书赦天下、蠲咸通三年以前拖欠款项，并给官员加赏。",
+      "impact": "此处是按欠缴情形与截止年给予宽免，和安南遭劫地本户免两年税丁钱不同。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝"
+      },
+      "objects": [
+        "v299_obj_relief",
+        "v298_obj_trade"
+      ],
+      "sources": [
+        "v297_new",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "v299_ren_full",
+      "year": "咸通七年十二月（866）",
+      "sortYear": 866,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "成德留后王景崇正式获授节度使",
+      "body": "编年十二月记王景崇从留后改授成德节度使。旧纪先前记录了家族主政、军中推举与公主请觐。",
+      "impact": "地方推领、朝廷过渡任命和正式授旄分开读，有助于比较成德和魏博的承接。",
+      "people": [
+        "t_yizong",
+        "t_wangjingchong_chengde",
+        "t_shouan_gongzhu"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位皇帝",
+        "t_wangjingchong_chengde": "正式受命为节度使",
+        "t_shouan_gongzhu": "前曾上表的祖母"
+      },
+      "objects": [
+        "v299_obj_chengde",
+        "v299_obj_he_stele"
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_chengde",
+        "v299_marriage"
       ]
     }
   ],
@@ -191178,6 +192561,246 @@
         "v298_prince_order"
       ],
       "body": "本纪分别写下三个封号\n\n咸通三年十月，《新唐书》懿宗纪载李佾封魏、李侹封凉、李佶封蜀。编年也在同月列三项。姓与名、王号和封命时间可以分别查到，同日受封不等于同日出生或同时离京。\n\n宗室列传能证实哪些亲缘\n\n《新唐书·懿宗子》把三人列为懿宗子，另明记僖宗、昭宗为惠安王皇后、恭宪王皇后所生。《唐会要》还按魏、凉、蜀三王的封号标了长子、第二子和第三子的排行。宗室传未载三人的生母。\n\n列传篇幅为什么不相等\n\n宗室传留下凉王乾符六年去世的记录，写蜀王则仅有姓名、封号。这一差距反映传世所见材料有多有少。王号可帮助查找分封诏与后继记载，不能据此写出相应州镇的执政生涯。"
+    },
+    {
+      "id": "v299_obj_haimen",
+      "title": "从海门到交趾，高骈怎样接手",
+      "subtitle": "张茵、高骈与监军各掌什么",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_liweizhou_tang",
+        "t_weizhongzai_tang",
+        "t_xiahouzi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "张茵接办的时候，署府在哪\n\n交趾失守以后，唐廷把行交州寄治在海门。咸通五年初，张茵兼管交州事务，朝廷增补海门守兵并命他进军。说到官署和部队驻地，仍应与交趾城区别。\n\n高骈何时真正向前推进\n\n几部官书所记授高骈安南差遣的时点不同。编年把夏侯孜荐用高骈放在咸通五年，次年记高骈由海门先渡、在南定一带获粮。职位任命、离开海门和首次展开作战各有条目。\n\n到了峰州之后，援军从哪边来\n\n编年记高骈先行后，李维周没有派剩余军士跟上。次年韦仲宰率兵到峰州增援。把两次增援分别列出，才能看清军队为何分驻海门、峰州和交趾。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_obj_reports",
+      "title": "交趾捷报为何影响主帅更换",
+      "subtitle": "军书滞留、另遣使者与夺城纪年",
+      "people": [
+        "t_yizong",
+        "t_gaopian",
+        "t_liweizhou_tang",
+        "t_weizhongzai_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "谁能把军情传回长安\n\n编年写高骈奏捷的文书到海门后被李维周扣留。朝廷另询海门，得到的是高骈停留峰州的报告，遂命王晏权接替。京师的判断一时依赖掌握中转的人。\n\n前线怎样把消息另送出去\n\n围城期间高骈接到交接文牒，一度交军务给韦仲宰。后者与高骈所派的两名使者在途中避过新到的大军，另把捷报送京。编年记懿宗随即命高骈复镇安南。\n\n865和866年各见于哪里\n\n旧纪把收复安南写在咸通六年秋，新纪在七年十月记高骈克安南。编年叙七年六月进击围城，秋冬更换主将后再克交趾，十一月置静海军。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v297_new",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_obj_dala",
+      "title": "河内大罗时期砖瓦与水井",
+      "subtitle": "黄耀街18号考古所见",
+      "people": [
+        "t_gaopian",
+        "t_yizong"
+      ],
+      "symbol": "building.columns",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "脚下的文化层怎样辨认\n\n黄耀街18号考古区的底部文化层是前升龙时期的遗存，越南保护机构亦称大罗时期或安南都护府时期。叠压在它上方的建筑层属于更晚时期。城内曾因不同政权的使用反复营建。\n\n灰砖井为何值得看\n\n保护机构公布一口深约5.9米的大罗时期井，用灰砖按一层竖砌、四层横砌的方式叠筑，砖缝紧密。邻近地层还发现木柱、建筑基址、排水沟、铺地砖与瓦当，材料能帮助观察水与建筑如何组织。\n\n遗物能落实到866年哪座建筑吗\n\n文献记高骈在866年设军后筑安南城。考古层所见砖瓦和水井来自一个较长时期，具体建造者和旧城垣范围还要查地层与记录。保护机构发布的旧城垣线路也保留推考性质。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_layer",
+        "v299_walls",
+        "v299_unesco",
+        "v299_chron"
+      ]
+    },
+    {
+      "id": "v299_obj_relief",
+      "title": "战时馆驿、商船和戍兵如何分担",
+      "subtitle": "864年五月诏的四项办法",
+      "people": [
+        "t_yizong",
+        "t_weizhou_tang",
+        "t_kangchengxun"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为何潭州、桂州另拨钱\n\n诏书称军人和粮运屡经潭、桂，路上的驿站接待与供给又牵涉当地差派。潭、桂各赐三万贯，兼顾军费和馆驿息利本钱，江陵、江西、鄂州按实际轻重另定。\n\n如何限制额外扣留商船\n\n为海运取船曾妨碍商业，货物被卸到岸边也有散失。诏令规定先按搬运米数报盐铁巡院，配足后不得以备用为由多扣商船。小船到江口、使司另有船时也有豁免规定。\n\n募到多少人才能启程\n\n徐泗团练选募三千赴邕管防戍，敕令每满五百便遣军将押送，并写下粮料赏给和岭外平定后替换的条件。另令当地收瘗邕州以西黎、嶲之间的死者。两部分处理的是不同人群的损失与负担。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_old",
+        "v299_chron",
+        "v298_later_decree"
+      ]
+    },
+    {
+      "id": "v299_obj_hongzhou",
+      "title": "江西镇南军能怎样接济岭南",
+      "subtitle": "洪州积粮、就近征募与行军负担",
+      "people": [
+        "t_yizong",
+        "t_yangshou_tang",
+        "t_gaopian"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "旧的远程戍守费在哪里\n\n杨收说两河军士赴岭南后病死者多，建议在江西备粮征募。史书给出的是奏议中的严重程度，缺少全体军士名册时，不宜替这个比例换算死亡人数。\n\n在洪州设军与从近处积粮\n\n编年记咸通六年五月置镇南军，以洪州为节点，后用严譔。《新唐书》杨收传写练强弩、泛舟馈给，南诏传与编年所录募额并不一致。各道兵粮仍要按来源与目的地看。\n\n与海上运米有哪些联系\n\n运米至广州对应岭南港口，洪州设置军镇则可同时筹集人员、训练和存粮。把两项办法相连，能看出唐廷为何尝试调整补给起点。敕置军镇可确证，逐年供粮量则另需账簿。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v299_yang",
+        "v298_south",
+        "v299_old"
+      ]
+    },
+    {
+      "id": "v299_obj_envoys",
+      "title": "董成为何与西川节度使争礼",
+      "subtitle": "南诏使节、成都馆舍和长安接见",
+      "people": [
+        "t_shilong_nanzhao",
+        "t_liutong_tang",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "争的是以谁的身份见面\n\n南诏遣清平官董成等赴成都。编年记李福要求按原例拜见，董成一行要求按对等礼节相见。礼仪涉及南诏新称号、唐廷承认和地方军府权限。\n\n译者为什么往返多次\n\n南诏传说双方由通译往返沟通，礼节未定，李福命人将使者拘系。该段材料使用唐方史家的表述，在史书保留的来使话语中，也能看到南诏方面怎样解释自己的资格。\n\n放还与后来停攻如何接上\n\n刘潼继任西川后释使，上奏遣还。朝廷又召董成等到长安接见。十一月另有安南、邕州、西川各守疆域的命令，并让刘潼向南诏传达重修旧好的条件。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "id": "v299_obj_chengde",
+      "title": "寿安公主怎样为成德接任上表",
+      "subtitle": "王氏亲缘、三军推戴与懿宗授节",
+      "people": [
+        "t_shouan_gongzhu",
+        "t_wangshaoyi_chengde",
+        "t_wangjingchong_chengde",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先受军中推举的是谁\n\n王绍鼎去世后，成德先由其弟王绍懿主持。编年写王绍懿病重时把军政交还给兄长之子王景崇；旧纪又记三军推举。家族承接和军中确认各占一环。\n\n祖母为什么请到长安\n\n寿安公主是王元逵之妻、王景崇祖母。旧纪存四月答诏，提到王景崇尚候朝命，公主请入朝觐见。懿宗以孝明太后即将下葬、有关事务暂缓为由答复。\n\n上表、留后和节度使分在哪几月\n\n编年六月写王景崇为留后，旧纪八月又有以多重官衔承领留后的记载。编年十二月正式授为节度使。可对照同年魏博的过渡，辨认地方推领和朝廷授命的不同阶段。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_old",
+        "v299_chron",
+        "v299_chengde",
+        "v299_marriage",
+        "v299_zhengding"
+      ]
+    },
+    {
+      "id": "v299_obj_he_stele",
+      "title": "何弘敬墓志留下哪些魏博线索",
+      "subtitle": "河北大名出土石刻、家族承接与纪年",
+      "people": [
+        "t_hehongjing",
+        "t_hequanhao_weibo",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "志石和志盖记录什么\n\n1973年，大名万堤农场发现何弘敬墓志与志盖。青石志盖的篆额能确认墓主与累加官衔，周边还可见浮雕。墓志成文与丧葬、子孙名位关系密切。\n\n卒月与军报能否合成同一天\n\n编年六月把何弘敬去世和军中推立何全皞合载。现代研究据石刻等另将何弘敬之死系于三月。地方死亡、刻石纪念、朝廷获知和新帅受命各有可能的日期，现有条目保留来源。\n\n留后后来何时得到正式任命\n\n编年咸通七年七月记何全皞为留后，次年正月另记授节。墓志上对父辈政绩与家世的写法也可与官书对读。由谁撰写、为什么书写，会影响不同材料记录的重心。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_he",
+        "v299_he_date",
+        "v299_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_obj_mourning",
+      "title": "两位皇后的庙礼与景陵旁园",
+      "subtitle": "郭氏配享、郑氏谥葬及懿宗罢元会",
+      "people": [
+        "t_guo_yian",
+        "t_zheng_xiaoming",
+        "t_xuanzong_late",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "郭氏何时配享宪宗室\n\n编年咸通六年正月载懿安郭皇后始配享宪宗室；礼官王皞重新陈议。配享是宗庙祭礼，和皇后去世或入葬各有时间。郭氏生穆宗。\n\n郑氏之丧为何影响来年朝会\n\n郑氏生宣宗，是懿宗祖母。咸通六年十二月去世后，旧纪记朝廷次年以太皇太后丧停正月元会。她身后谥孝明皇后，与懿宗的生母元昭晁氏可以分辨。\n\n景陵旁园与配享有什么区别\n\n新唐书后妃传记葬景陵旁园，编年记七年五月葬于景陵侧、神主入别庙。景陵是宪宗陵。这些文字记葬礼和宗庙安排；具体墓室平面需对照考古材料。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v299_old",
+        "v299_zheng",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v299_obj_northcourt",
+      "title": "从张议潮奏报看北庭与西州",
+      "subtitle": "仆固俊与敦煌文献BD11287",
+      "people": [
+        "t_zhangyichao",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "四地出现在谁的奏里\n\n咸通七年二月，编年记归义军的张议潮上奏称北庭回鹘固俊克西州、北庭、轮台、清镇等城。这里首先能确定的是张议潮所报告的内容以及编年将报告放在何月。\n\n一件敦煌写本怎样帮助定年\n\n研究者用国图藏BD11287与官书、墓志等互证，将它所涉史事置于866至876年，并倾向于866至869年。这个范围来自研究者的推断，不能在写卷条目里改成某一个确定的年月。\n\n为什么不把西边所有消息并为一事\n\n同一时期，编年另记拓跋怀光与论恐热的冲突，涉及廓州、鄯州等地。固俊的发展与吐蕃地方军事变化同时进入奏报，但两事所涉人群、地点和文书各有区别。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v299_chron",
+        "v299_bd"
+      ]
     }
   ],
   "sequence": [
@@ -196365,7 +197988,8 @@
       "to": "t_yizong",
       "kind": "father",
       "sources": [
-        "v43t_jts19b"
+        "v43t_jts19b",
+        "v297_new"
       ],
       "note": "据本纪所记父子关系；不是把皇位先后等同于父子。",
       "from": "t_xizong"
@@ -198991,6 +200615,38 @@
         "v298_sons",
         "v297_new",
         "v298_prince_order"
+      ]
+    },
+    {
+      "from": "t_likan_wei",
+      "to": "t_yizong",
+      "kind": "father",
+      "note": "亲缘见纪传及相关文书。",
+      "sources": [
+        "v298_sons",
+        "v298_prince_order",
+        "v297_new"
+      ]
+    },
+    {
+      "from": "t_wangshaoyi_chengde",
+      "to": "t_shouan_gongzhu",
+      "kind": "mother",
+      "note": "亲缘见纪传及相关文书。",
+      "sources": [
+        "v299_old",
+        "v299_chengde",
+        "v299_marriage"
+      ]
+    },
+    {
+      "from": "t_hequanhao_weibo",
+      "to": "t_hehongjing",
+      "kind": "father",
+      "note": "亲缘见纪传及相关文书。",
+      "sources": [
+        "v299_chron",
+        "v299_he"
       ]
     }
   ],
@@ -220838,7 +222494,13 @@
         "v298_south",
         "v298_fanchuo",
         "v298_later_decree",
-        "v298_xiao"
+        "v298_xiao",
+        "v299_old",
+        "v299_chron",
+        "v299_yang",
+        "v299_compare",
+        "v299_zheng",
+        "v299_marriage"
       ],
       "sections": [
         {
@@ -220991,6 +222653,74 @@
           ]
         },
         {
+          "id": "t_yizong_v299_1",
+          "title": "战地告急何以影响沿途商民",
+          "text": "咸通五年五月诏保留了潭、桂各赐三万贯及馆驿本钱，也明说商船被扣、货物散失。田谷、转运和被差派的家庭都在战争所及范围。编年又记次年以洪州为据点积粮和征募。看不同地区用钱及用船的规定，可免把军费只理解为战场兵员。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yangshou_tang",
+            "t_kangchengxun",
+            "t_gaopian"
+          ],
+          "events": [
+            "v299_inn_money",
+            "v299_shipping_limit",
+            "v299_xu_recruit",
+            "v299_hong_grain_plan"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v299_yang"
+          ]
+        },
+        {
+          "id": "t_yizong_v299_2",
+          "title": "两次更换军令如何牵动交趾",
+          "text": "咸通七年朝廷一度依海门上报认为高骈未进，派王晏权更代，获另一批军书后又令高骈复镇。新纪和编年可分别查围城、交接、夺城及建静海军；旧纪另系于咸通六年。有关军讯如何抵达长安，比只记最后一次胜报更能解释这些任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_liweizhou_tang",
+            "t_weizhongzai_tang"
+          ],
+          "events": [
+            "v299_intercepted",
+            "v299_report_arrives",
+            "v299_retake",
+            "v299_jinghai"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_compare",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_yizong_v299_3",
+          "title": "太皇太后之丧如何牵动礼程与朝觐",
+          "text": "祖母郑氏在咸通六年岁末去世，次年正月停元会，五月葬景陵旁园。四月懿宗回复寿安公主的请觐表，说明还要待园寝、祔庙礼完成。成德留后任命的时间由几道诏敕另定，宫廷丧仪与地方上表在同一年相互交错。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zheng_xiaoming",
+            "t_shouan_gongzhu",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_dowager_death",
+            "v299_mourning_court",
+            "v299_shouan_petition",
+            "v299_dowager_burial"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v299_zheng",
+            "v299_marriage"
+          ]
+        },
+        {
           "id": "v43t_yizong_s2",
           "title": "南方战事牵动内地",
           "text": "懿宗朝南诏与唐在安南及西南方向多次交战，朝廷调集不同地区军队应援，长期戍守增加士兵与地方负担。康承训等将领在这些军事事务中任职，但某一战区的经验并不保证在其他战场同样有效。边防不是远离中原的孤立问题：兵员从内地征调，粮饷由州县筹措，戍期和替代安排又关系军心。若只讨论长安宫廷奢侈，就无法解释为什么远在桂州的戍卒不满会最终引发徐州及淮泗的大规模战争。 安南失守后，高骈主持收复；朝廷同时以减税和放宽茶药交易等办法尝试恢复军民生计。",
@@ -221071,9 +222801,30 @@
       "dek": "黄巢战争中离开长安，恢复京城后又被军阀冲突迫使出走，朝廷控制范围不断缩小。",
       "sources": [
         "v43t_jts19b",
-        "v43t_jts200b"
+        "v43t_jts200b",
+        "v299_chron",
+        "v297_new",
+        "v298_sons"
       ],
       "sections": [
+        {
+          "id": "t_xizong_v299_1",
+          "title": "普王李儼在咸通六年获得王号",
+          "text": "编年七月记李儼封普王、李侃封郢王。新唐书僖宗纪确认李儼是懿宗第五子，母惠安王皇后，少年时先有普王号，后来才立为皇太子、改名儇并即位。知道他早年的王号，才能接读懿宗诸子和后来的皇位承接。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_likan_wei"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v299_chron",
+            "v297_new",
+            "v298_sons"
+          ]
+        },
         {
           "id": "v43t_xizong_s1",
           "title": "少年皇帝与掌军近侍",
@@ -300653,7 +302404,15 @@
       "sources": [
         "v51t_jts182",
         "v43t_jts19a",
-        "v43t_jts19b"
+        "v43t_jts19b",
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v297_new",
+        "v298_south",
+        "v299_layer",
+        "v299_walls",
+        "v299_unesco"
       ],
       "sections": [
         {
@@ -300670,6 +302429,108 @@
           ],
           "events": [
             "v51t_annam_recovery"
+          ]
+        },
+        {
+          "id": "t_gaopian_v299_1",
+          "title": "从秦州到海门的任命各有来源",
+          "text": "旧本纪咸通五年四月载高骈自秦州经略使领禁军援邕；编年在张茵受命却未进之后写夏侯孜荐高骈领安南。新纪在较早四年二月已列经略招讨使。可先保留各书所记职名和月份，再从实际出海、到峰州与围交趾辨行军步骤。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiahouzi",
+            "t_liweizhou_tang"
+          ],
+          "events": [
+            "v299_gao_yong",
+            "v299_gao_recommended",
+            "v299_separate_march"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_compare",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_gaopian_v299_2",
+          "title": "邕州与峰州的援兵是不同拨次",
+          "text": "编年写高骈从海门先渡时未得到李维周约定的余部。次年韦仲宰却另率兵到峰州，才使前线人数增多。应先辨援军出发点和报道月份，才能理解他为何一面在南定获粮给军，一面仍要等增援。这也解释海门为何持续出现在军报里。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liweizhou_tang",
+            "t_weizhongzai_tang",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_separate_march",
+            "v299_nanding_grain",
+            "v299_wei_reinforcements"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_gaopian_v299_3",
+          "title": "何以先召还又命复镇",
+          "text": "高骈的前方奏报被留在海门，李维周又报告高骈屯峰州未进。朝廷一度遣王晏权接手，令高骈返京，随后读到另一路送达的捷报又撤回前命。编年写高骈交军务给韦仲宰，至海门接到复镇命令，这中间还隔着几次往返。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liweizhou_tang",
+            "t_weizhongzai_tang",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_intercepted",
+            "v299_report_arrives"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_gaopian_v299_4",
+          "title": "交趾夺城与设静海军各叫什么",
+          "text": "旧纪回叙咸通六年秋收复，新纪列咸通七年十月高骈克安南。编年又分六月进击、秋冬更换主帅以及十一月置静海军。高骈实际接办了战时都护、夺城、设镇诸事，读这段履历不宜为统一纪年而略去另一部史书的写法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_weizhongzai_tang",
+            "t_shilong_nanzhao"
+          ],
+          "events": [
+            "v299_retake",
+            "v299_jinghai"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v297_new",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_gaopian_v299_5",
+          "title": "大罗时期的地层还保留什么",
+          "text": "编年把筑安南城写在置静海军一段。黄耀街18号发掘见灰砖井、排水沟、木构件和建筑陶，属于前升龙的广义大罗时期。越南遗产保护机构也提醒旧城墙走向多据文献推定。现有遗迹帮助了解城市营建，范围并不能直接定为高骈一人某年的工程。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_shilong_nanzhao"
+          ],
+          "events": [
+            "v299_dala_city"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_layer",
+            "v299_walls",
+            "v299_unesco"
           ]
         },
         {
@@ -389207,6 +391068,24 @@
             "v289_he",
             "v289_chron"
           ]
+        },
+        {
+          "id": "t_hehongjing_v299_1",
+          "title": "为什么卒月与接任要分开",
+          "text": "编年咸通七年六月载何弘敬去世，并写军中立其子何全皞。现代学者引墓志等材料另把他的死亡系于三月。七月以何全皞为魏博留后，次年授节另有记载。分开读可保留去世日期的异说，也能核实权力移交经历了什么程序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_hequanhao_weibo"
+          ],
+          "events": [
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_he",
+            "v299_he_date"
+          ]
         }
       ],
       "sources": [
@@ -389214,7 +391093,10 @@
         "v289_chron",
         "v289_ann",
         "v289_hui_mission",
-        "v289_zai"
+        "v289_zai",
+        "v299_chron",
+        "v299_he",
+        "v299_he_date"
       ]
     },
     {
@@ -390979,13 +392861,55 @@
             "v292_hou",
             "v292_xuan"
           ]
+        },
+        {
+          "id": "t_zheng_xiaoming_v299_1",
+          "title": "十二月病逝与次年丧仪",
+          "text": "咸通六年十二月郑氏去世。旧纪写次年因太皇太后之丧暂缓元会；寿安公主四月请觐，皇帝也以园寝将至、等礼成再允来答。宫中丧礼由此在朝会和地方朝觐的记载里留下两种后续影响。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_dowager_death",
+            "v299_mourning_court",
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v299_zheng"
+          ]
+        },
+        {
+          "id": "t_zheng_xiaoming_v299_2",
+          "title": "景陵旁园如何与别庙对应",
+          "text": "新唐书后妃传记郑氏谥孝明，葬景陵旁园。编年把葬期系在咸通七年五月，另记神主入别庙。园寝的位置、大殿祭祀和神主祔入之处各有专用词义，尤其不能把郑氏的礼遇与上年懿安郭氏配享宪宗室合为一事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_guo_yian"
+          ],
+          "events": [
+            "v299_dowager_burial",
+            "v299_guo_temple"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_zheng"
+          ]
         }
       ],
       "sources": [
         "v292_hou",
         "v292_oldhou",
         "v292_xuan",
-        "v292_chron"
+        "v292_chron",
+        "v299_old",
+        "v299_chron",
+        "v299_zheng"
       ]
     },
     {
@@ -393749,12 +395673,32 @@
             "v295_tong",
             "v295_chron"
           ]
+        },
+        {
+          "id": "t_liutong_tang_v299_1",
+          "title": "成都释放南诏来使发生了什么",
+          "text": "《资治通鉴》述董成使团要求与西川节度使李福行对等礼节，争执后被拘。刘潼接任后将其释放，奏请遣还。朝廷另召董成等入京接见。作出扣留决定、保护使者和最后主持会面的是不同的人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shilong_nanzhao",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_liu_envoy",
+            "v299_stop_attacks"
+          ],
+          "sources": [
+            "v299_chron",
+            "v298_south"
+          ]
         }
       ],
       "sources": [
         "v295_chron",
         "v295_tong",
-        "v293_chron"
+        "v293_chron",
+        "v299_chron",
+        "v298_south"
       ]
     },
     {
@@ -397066,6 +399010,1008 @@
         "v297_new",
         "v298_fan_road",
         "v298_fan_market"
+      ]
+    },
+    {
+      "person": "t_yangshou_tang",
+      "title": "杨收怎样在江西筹兵粮",
+      "dek": "咸通年间任相，建议在洪州积粮、近地募兵以应接岭南。后来出镇宣歙，相关人事争议见于纪传。",
+      "sections": [
+        {
+          "id": "t_yangshou_tang_v299_1",
+          "title": "幕府任事怎样通向朝廷",
+          "text": "《新唐书》说杨收早年登进士第，曾由杜悰延为淮南推官，随其在度支、东西川等差遣间迁转。随后又任集贤校理、侍御史、长安令。他在相位之前已接触军府、礼官和财计，不能用一顶宰相头衔概括这些不同工作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v299_hong_grain_plan"
+          ],
+          "sources": [
+            "v299_yang"
+          ]
+        },
+        {
+          "id": "t_yangshou_tang_v299_2",
+          "title": "他怎样评估西南屯田",
+          "text": "列传写有人请在嶲州西南近边地带兴屯田，以减少远处转馈。杨收反对用现有防兵下田，顾虑抽走驻军及所种谷粮暴露在前线。当地的水源和田地虽有利用条件，谁来耕种、如何守田仍是另外的问题。杜悰没有采用该项屯田建议。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_shilong_nanzhao"
+          ],
+          "events": [
+            "v299_xi_works",
+            "v299_xi_forts_done"
+          ],
+          "sources": [
+            "v299_yang",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_yangshou_tang_v299_3",
+          "title": "岭南用兵为何回到江西筹措",
+          "text": "安南战事延长，杨收任相时转而请在江西储粮并募兵，把较远的戍守改由更近的地区应接。编年说五月置镇南军于洪州，以桂管观察使严譔主持。募兵建议、朝廷设军、官员赴任、粮食装运分别留下不同种类的史料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_gaopian"
+          ],
+          "events": [
+            "v299_hong_grain_plan",
+            "v299_hongzhou_army"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_yang"
+          ]
+        },
+        {
+          "id": "t_yangshou_tang_v299_4",
+          "title": "两万人和三万人能否相加",
+          "text": "《新唐书》南诏传在写这项建议时列两万，杨收传与编年作三万。两处都是议募兵额的记载，不能加为洪州五万实兵。驻戍者患病的比例也因文本而异。可核之处是往来遥远、军供不易，以及朝廷为征募、转运另设一个节点。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_gaopian"
+          ],
+          "events": [
+            "v299_hong_grain_plan",
+            "v299_hongzhou_army"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_yang",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_yangshou_tang_v299_5",
+          "title": "离相去宣歙是哪一段",
+          "text": "新纪、编年在咸通七年十月记其离相，编年列实任宣歙观察使。两部主要史书还叙述他与杨玄价从受援到失和，细节属于纪传和史家的说明。其后贬谪及身后官爵恢复另见传记，不能把后来的处置直接当成洪州建镇的评价。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v299_yang_leaves"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_yang",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_yangshou_tang_v299_6",
+          "title": "从财政任事怎样读他的奏议",
+          "text": "他先在军镇幕府、度支案任事，后来以宰相身份提出备粟和训练兵士。传里还记泛舟向南海送粮，可与前一阶段的福建海运提议互读。早年反对抽去戍卒耕田，和后来请陆续调集兵粮，并不针对同一个地点与军情。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_gaopian"
+          ],
+          "events": [
+            "v299_hong_grain_plan",
+            "v299_shipping_limit"
+          ],
+          "sources": [
+            "v299_yang",
+            "v299_old",
+            "v299_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_yang",
+        "v298_south",
+        "v299_chron",
+        "v297_new",
+        "v299_old"
+      ]
+    },
+    {
+      "person": "t_liweizhou_tang",
+      "title": "海门监军李维周如何影响交趾军令",
+      "dek": "高骈进兵时留在海门掌余军。编年又记双方就援军、军情奏报与交接指令发生冲突。",
+      "sections": [
+        {
+          "id": "t_liweizhou_tang_v299_1",
+          "title": "监军在海门掌握哪些资源",
+          "text": "交趾失陷后，海门同时是行交州的寄治处和部队集结地。高骈到这一带整兵时，李维周以监军参与其事务。《资治通鉴》写高骈先渡，约其后援，然后方有两方不相接应的叙述。现存记录重在军政行为，未详载李维周早年履历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_gaopian"
+          ],
+          "events": [
+            "v298_haimen_setup",
+            "v299_separate_march"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_liweizhou_tang_v299_2",
+          "title": "高骈先渡之后留下什么约定",
+          "text": "编年说高骈领一部先行，并与维周约定海门所余军士跟上，却未得到这批援兵。文意能分辨海门未发之军和随后韦仲宰实际带到峰州的兵。两条不能合并作李维周督率援军，也不宜把当时所有防军列作高骈可任意调配的兵力。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_weizhongzai_tang"
+          ],
+          "events": [
+            "v299_separate_march",
+            "v299_wei_reinforcements"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_liweizhou_tang_v299_3",
+          "title": "奏报者与在京断事者的距离",
+          "text": "编年写前方奏捷经海门被扣，皇帝因不见奏报另问李维周。他对前线驻留所作判断，影响朝廷召回高骈及另任王晏权。此段可看到送信的中间处能够影响皇帝所见材料。史书对监军动机的评语与奏报实际内容仍需区分。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_gaopian",
+            "t_weizhongzai_tang"
+          ],
+          "events": [
+            "v299_intercepted"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_liweizhou_tang_v299_4",
+          "title": "为什么朝廷又改了原命",
+          "text": "围交趾期间，韦仲宰与高骈所遣信使避开自海门而来的新军，把军情直接带到京城。皇帝重新命高骈赴安南。有令和真正接印指挥之间尚有时间：高骈先交韦仲宰、北返至海门折回，读这些事需容纳传令往返造成的空档。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_weizhongzai_tang",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_report_arrives",
+            "v299_retake"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_liweizhou_tang_v299_5",
+          "title": "为何军功评断仍要寻不同材料",
+          "text": "关于李维周，编年与南诏传留下不少批语，而相关当事人奏牍未完整传世。可见的是高骈进军、海门后援未到和主帅任命往返。围城、解除包围和地方守军去向涉及多方，宜用不同编年条目的先后核实，不把冲突全部归因于一个人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_weizhongzai_tang"
+          ],
+          "events": [
+            "v299_intercepted",
+            "v299_report_arrives",
+            "v299_retake"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_liweizhou_tang_v299_6",
+          "title": "为何海门还会出现在交州史里",
+          "text": "旧组织的迁设与军报流转都经过海门。六月置行交州、七月寄设都护府是咸通四年的旧事，后来此处又成为交援军的出发地。把行政寄治和行营掌兵分开，有助解释李维周虽留在后方，却会出现在夺城前的任命争执中。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_yizong"
+          ],
+          "events": [
+            "v298_haimen_setup",
+            "v298_haimen_restore",
+            "v299_intercepted"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v298_south"
+      ]
+    },
+    {
+      "person": "t_weizhongzai_tang",
+      "title": "韦仲宰在交趾军前接过哪些事务",
+      "dek": "咸通七年领军支援高骈。高骈一度奉召北还时，将围城军务交给了他。",
+      "sections": [
+        {
+          "id": "t_weizhongzai_tang_v299_1",
+          "title": "史书中何时记得他的确切差遣",
+          "text": "咸通七年六月，编年称韦仲宰为监陈敕使，负责把军队带到峰州。这个称谓能确定他当时的差遣，但关于他早年的任职、亲缘和启程经过，这几条材料并不详细。可先将他放回高骈先渡之后，旧有后援未到的军事背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_liweizhou_tang"
+          ],
+          "events": [
+            "v299_wei_reinforcements",
+            "v299_separate_march"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_weizhongzai_tang_v299_2",
+          "title": "援兵会合后往哪里走",
+          "text": "编年载高骈获兵后继续进击至交趾，南诏方面也派杨缉思等支援守城。峰州的会师与交趾的围城不在同一地。史书所记人数来自到军和战事叙述，现存文字没有兵籍可逐一复核，配合地名与行程比累加不同数字更可取。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_shilong_nanzhao"
+          ],
+          "events": [
+            "v299_wei_reinforcements"
+          ],
+          "sources": [
+            "v299_chron",
+            "v298_south"
+          ]
+        },
+        {
+          "id": "t_weizhongzai_tang_v299_3",
+          "title": "高骈奉召时他怎样接办",
+          "text": "高骈接到王晏权发出的交接文书后，把军事交给韦仲宰，先随少数随从北归。编年所叙是一次前线暂时交办，不能据此称韦仲宰已任静海军节度使。静海军还未设置，正式职任和围城中一时负责的事务需按史书逐条辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_liweizhou_tang",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_intercepted",
+            "v299_report_arrives"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_weizhongzai_tang_v299_4",
+          "title": "谁奉他的命令把消息送往京城",
+          "text": "编年写韦仲宰遣王惠赞，高骈遣曾衮。中途两人发现王晏权及李维周来船，避开同行军队后把捷报送到长安。在官方驿传以外另择陆海行程的具体经过，编年写得并不完整，但使者、主将及负责中转的人已可分别确认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_liweizhou_tang"
+          ],
+          "events": [
+            "v299_report_arrives"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_compare"
+          ]
+        },
+        {
+          "id": "t_weizhongzai_tang_v299_5",
+          "title": "从围城到设军，他的作用在哪里",
+          "text": "高骈复镇后才攻克交趾，十一月朝廷设静海军，以高骈任节度使。援军到峰州、暂管围城和派使通报这三件事，才是材料对韦仲宰写得较清楚的行动。将军事结果全部归给一个主将，会漏掉同一战事中的副手与使者。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_retake",
+            "v299_jinghai"
+          ],
+          "sources": [
+            "v299_chron",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_weizhongzai_tang_v299_6",
+          "title": "军报如何留下与战斗不同的年月",
+          "text": "新纪把克安南放在咸通七年十月，编年在更早月份写增援、推进和开始围城。韦仲宰的任事集中在两者之间，先收到交办与派人送报，后有改命。要理解不同来源的年月，可先核对写的是哪次行军或报奏，再讨论有无异记。",
+          "kind": "史实与解读",
+          "people": [
+            "t_gaopian",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_wei_reinforcements",
+            "v299_report_arrives",
+            "v299_retake"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_compare",
+            "v297_new"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_compare",
+        "v298_south",
+        "v297_new",
+        "v299_old"
+      ]
+    },
+    {
+      "person": "t_wangjingchong_chengde",
+      "title": "王景崇怎样从成德留后获得旄节",
+      "dek": "王绍鼎之子。咸通七年在叔父王绍懿去世后接办成德，地方推戴、留后和朝廷正式授节各有记载。",
+      "sections": [
+        {
+          "id": "t_wangjingchong_chengde_v299_1",
+          "title": "王景崇的父亲和叔父是谁",
+          "text": "成德军长期由王氏主持。《新唐书》将王景崇列为王绍鼎之子；绍鼎身后先由弟王绍懿掌镇。到王景崇成年，叔父病笃时交办军政。把当时掌权者与亲生父亲分别列明，才能读懂编年所叙叔父把职位交还给侄儿的说法。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshaoyi_chengde",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_chengde_heir"
+          ],
+          "sources": [
+            "v299_chengde",
+            "v299_chron",
+            "v299_old"
+          ]
+        },
+        {
+          "id": "t_wangjingchong_chengde_v299_2",
+          "title": "三军推举与家族交办有何关系",
+          "text": "编年保存王绍懿临终谈话，写此前兄长因子尚幼而托付军政。旧纪更强调三军推王景崇领留后事。这两类文字分别涉及交代家事与当地军府认同。席位如何在亲属间承接与朝廷将怎样授官，尚有后续程序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshaoyi_chengde",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_chengde_heir",
+            "v299_ren_acting"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_chengde"
+          ]
+        },
+        {
+          "id": "t_wangjingchong_chengde_v299_3",
+          "title": "寿安公主为什么请入朝觐见",
+          "text": "旧纪留有四月答寿安公主上表的诏书。诏中提及孙王景崇尚未获恩命，接受地方军众的认可正等中央决定。懿宗答称要先处理孝明太后园寝与祔庙礼。文书显示祖母的宗室身份给了家族向皇帝另行上表的机会。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shouan_gongzhu",
+            "t_yizong",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_wangjingchong_chengde_v299_4",
+          "title": "留后任命是否只有一个月份",
+          "text": "编年系于六月，旧纪在八月写王景崇起复，列忠武将军、检校左金吾卫将军等官衔及成德留后。两条命令可分别核对，不能简单省略一条。继续读十二月可看到从留后到节度使的正式授职。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_ren_acting",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old"
+          ]
+        },
+        {
+          "id": "t_wangjingchong_chengde_v299_5",
+          "title": "与魏博同年的交接为何有别",
+          "text": "魏博也是旧帅去世后先推其亲属，但何全皞是接父职，王景崇由叔父交办。他们成为留后和正式担任节度使的月份也不一样。用同一套问题比较两个军镇，可以从相似的世袭趋势中看到具体继任环节的差别。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hequanhao_weibo",
+            "t_wangshaoyi_chengde",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_ren_full",
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_chengde",
+            "v299_he"
+          ]
+        },
+        {
+          "id": "t_wangjingchong_chengde_v299_6",
+          "title": "王氏家族还留下哪些实物",
+          "text": "正定文物部门公布过木庄的王元逵墓志和其他成德王氏的发现。墓志能提供王家较早一代的官衔及葬地。王景崇这一阶段的承接仍要从懿宗纪、编年和成德传核对，祖先墓志上的官职不能直接挪到孙辈。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_chengde_heir",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_zhengding",
+            "v299_marriage",
+            "v299_old",
+            "v299_chengde"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chengde",
+        "v299_chron",
+        "v299_old",
+        "v299_marriage",
+        "v299_he",
+        "v299_zhengding"
+      ]
+    },
+    {
+      "person": "t_shouan_gongzhu",
+      "title": "寿安公主为何为孙辈接任上表",
+      "dek": "文宗时下嫁成德。咸通七年为孙王景崇的任命上表请入朝，懿宗答诏暂缓。",
+      "sections": [
+        {
+          "id": "t_shouan_gongzhu_v299_1",
+          "title": "她和唐朝皇室有什么亲缘",
+          "text": "《新唐书》成德传记文宗诏令成德节度使王元逵尚绛王悟之女寿安公主。绛王李悟另见宗室列传，辨认两人的父女关系宜对照公主称号、婚配和成德所在。她向懿宗上表时保有公主之名和王氏长辈身份两重关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_chengde",
+            "v299_old",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_shouan_gongzhu_v299_2",
+          "title": "嫁入成德的背景怎样核对",
+          "text": "成德列传先叙王元逵接管本镇、赴边任事，再叙唐廷授婚。墓志研究将朝廷文书和当地刻石放到一起阅读，能观察皇室与河北藩镇之间以诸多手段建立联系。婚姻本身不能替代每一次授官、调兵的独立记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshaoyi_chengde",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_chengde_heir"
+          ],
+          "sources": [
+            "v299_chengde",
+            "v299_marriage",
+            "v299_zhengding"
+          ]
+        },
+        {
+          "id": "t_shouan_gongzhu_v299_3",
+          "title": "她如何经历儿孙先后管镇",
+          "text": "王绍鼎与王绍懿在旧纪中都被称为寿安公主之子。王景崇为王绍鼎的儿子，自己成年后才从叔父接办军政。公主所关切的不是为自己请官，而是孙辈能否被朝廷正式承认为成德的领导人。这样的祖孙关系有明确的任命文书可检索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangshaoyi_chengde",
+            "t_wangjingchong_chengde",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_chengde_heir",
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chengde",
+            "v299_chron"
+          ]
+        },
+        {
+          "id": "t_shouan_gongzhu_v299_4",
+          "title": "上表得到怎样的答复",
+          "text": "咸通七年四月旧纪记录懿宗称王景崇受到三军支持，相关恩命还待处置。他又说孝明太后园寝礼将举行，待祔庙礼成后再允朝觐。公主上表、皇帝回复和实际出行各是不同动作，能确认的是前两项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangjingchong_chengde",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v299_shouan_petition",
+            "v299_dowager_burial"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_shouan_gongzhu_v299_5",
+          "title": "随后的授职为什么要另外写",
+          "text": "编年在六月列王景崇为留后，旧纪八月还有起复承领诸职的记录，十二月才有正式节度任命。寿安公主不掌一镇的军事事务，却能参与家族与中枢之间的交涉。地方选帅与她的上表互有关联，也保留各自时间和责任。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_ren_acting",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_chengde",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_shouan_gongzhu_v299_6",
+          "title": "考古发现为何不直接题作公主墓志",
+          "text": "正定文物部门公布木庄王元逵墓中找到王元逵墓志一合，并另记鲁国长公主墓志盖。志石与志盖上载称号不同，判断是否有关联要研究碑文和发掘位置。公主的成德家族身份与请觐经过仍应回到列传、诏书核验。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_wangshaoyi_chengde"
+          ],
+          "events": [
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_zhengding",
+            "v299_marriage",
+            "v299_old",
+            "v299_chengde"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chengde",
+        "v299_old",
+        "v299_marriage",
+        "v299_zhengding",
+        "v299_chron"
+      ]
+    },
+    {
+      "person": "t_wangshaoyi_chengde",
+      "title": "王绍懿为何将成德交给侄儿",
+      "dek": "在王绍鼎去世后领镇。咸通七年病重，编年记他将军政交还给兄长的儿子王景崇。",
+      "sections": [
+        {
+          "id": "t_wangshaoyi_chengde_v299_1",
+          "title": "何时从兄长手中接过成德",
+          "text": "成德旧帅王元逵之后，先由王绍鼎领镇。绍鼎去世后其子王景崇尚幼，王绍懿被授留后，后来担任节度使。成德列传和编年都叙述这段叔侄前后的承接。兄弟之间的交替须和后来王景崇继位分别看，不能把家族数代合成同一任期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_chengde_heir"
+          ],
+          "sources": [
+            "v299_chengde",
+            "v299_chron",
+            "v299_old"
+          ]
+        },
+        {
+          "id": "t_wangshaoyi_chengde_v299_2",
+          "title": "王绍懿与寿安公主的关系",
+          "text": "《旧唐书》咸通七年记王绍懿去世时，说明他是王绍鼎之弟，兄弟二人同为寿安公主之子。公主在文宗时嫁给王元逵，是成德家族与唐朝之间的姻亲。她后来出面奏请的对象是孙王景崇，亲子和祖孙在文书中能分别查到。",
+          "kind": "史实与解读",
+          "people": [
+            "t_shouan_gongzhu",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_chengde_heir",
+            "v299_shouan_petition"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chengde",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_wangshaoyi_chengde_v299_3",
+          "title": "编年怎样写他在镇十年",
+          "text": "编年称他任镇十年，政事宽简，为军民所便。这属于传世叙事对任内治理的总评，未细列逐州税册或具体法令。咸通七年史料写他病笃时召王景崇，称此前受托有继还之意。这为接班提供一种当事人话语的转述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_chengde_heir"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_chengde"
+          ]
+        },
+        {
+          "id": "t_wangshaoyi_chengde_v299_4",
+          "title": "辞世后地方如何保持军政运转",
+          "text": "旧纪在三月记其死，并写三军推王景崇领兵马留后事。编年也以王景崇接办为后续。留后可使地方行政先行，而节度使仍待中央授命。王绍懿前后两次成德承接都用了类似官名，其任职对象和时点有必要区分。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_chengde_heir",
+            "v299_ren_acting"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v299_chengde"
+          ]
+        },
+        {
+          "id": "t_wangshaoyi_chengde_v299_5",
+          "title": "十二月授命怎样结束过渡",
+          "text": "王绍懿的死亡与继任者正式任官相隔数月。旧纪有寿安上表及八月起复，编年另列六月留后和十二月任节度使。照不同文本排列这些步骤，能看到地方推立之外朝廷仍需处理一轮轮的政治、礼仪和官衔事务。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_shouan_petition",
+            "v299_ren_acting",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_old",
+            "v299_chron",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_wangshaoyi_chengde_v299_6",
+          "title": "为何需要与另一方镇比较",
+          "text": "同年魏博何弘敬去世后，何全皞由军中推戴。两镇都出现家族内接替，但叔侄交办、父子递承以及接获正式命令的速度各异。王绍懿这段经历既可当作成德内部的个案，也能说明唐廷面对各方镇时仍有不同授职安排。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_hequanhao_weibo"
+          ],
+          "events": [
+            "v299_he_handoff",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_chengde",
+            "v299_he"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chengde",
+        "v299_chron",
+        "v299_old",
+        "v299_marriage",
+        "v299_he"
+      ]
+    },
+    {
+      "person": "t_hequanhao_weibo",
+      "title": "何全皞怎样接办魏博军",
+      "dek": "咸通七年军中推领魏博，次年朝廷正式任节度使。父亲墓志和官书留下不同层面的方镇承接材料。",
+      "sections": [
+        {
+          "id": "t_hequanhao_weibo_v299_1",
+          "title": "交接前已担任什么职位",
+          "text": "编年记魏博节度使何弘敬去世时，何全皞已任左司马，地方军中推他主持。先前的军府差遣、临时留后和正式节度使都是可以分别查的职位。此时他是接父职；同年成德是叔侄交接，可以顺着不同的亲缘两相比较。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hehongjing",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_he_handoff",
+            "v299_chengde_heir"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_he",
+            "v299_chengde"
+          ]
+        },
+        {
+          "id": "t_hequanhao_weibo_v299_2",
+          "title": "墓志怎样帮助核对父辈身份",
+          "text": "河北大名万堤发现的墓志与志盖有何弘敬的身份和衔号，志石刻字与传世材料的抄录是不同证据。石刻也保留关于家世和功绩的铺陈。写志的目的包括祭葬与纪念，读文字时要对照实际任命、军报和墓志对家族的自述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hehongjing",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_he",
+            "v299_he_date"
+          ]
+        },
+        {
+          "id": "t_hequanhao_weibo_v299_3",
+          "title": "为何卒月与军中推戴可能错开",
+          "text": "贾晋华据墓志等把何弘敬去世系于三月，编年六月也有去世及推其子两件相连的记载。不同文献的纪年可能着眼于本人身死或军镇已经报告的阶段，尚不能断定每种记法间的具体关系。接任者的留后任命另在七月。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hehongjing",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_he_date"
+          ]
+        },
+        {
+          "id": "t_hequanhao_weibo_v299_4",
+          "title": "留后与正任分别在什么时候",
+          "text": "编年咸通七年七月列何全皞为魏博留后，八年正月才改为节度使。地方军众已经推立新帅，朝廷仍用两个时段先确认过渡、后正式授命。两道官职文字的区别能帮助判断双方何时开始对各自的治理责任作出承认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangjingchong_chengde"
+          ],
+          "events": [
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_chron",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_hequanhao_weibo_v299_5",
+          "title": "对读魏博与成德任命",
+          "text": "王景崇在成德由叔父王绍懿之后接办军政，也出现先留后、后节度使。成德有寿安公主请觐的诏书，魏博可用何弘敬墓志补看家族背景。比较同一时期的两镇，地方军中推戴、家族关系和中央授命的记录不能相互替代。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wangjingchong_chengde",
+            "t_shouan_gongzhu"
+          ],
+          "events": [
+            "v299_he_handoff",
+            "v299_ren_acting",
+            "v299_ren_full"
+          ],
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_he",
+            "v299_marriage"
+          ]
+        },
+        {
+          "id": "t_hequanhao_weibo_v299_6",
+          "title": "墓志和今天保存地点的关系",
+          "text": "大名出土地点是万堤农场，相关机构后来把墓志与何进滔德政碑的展示联系起来。展出地点不等于唐代的墓地，德政碑与墓志的用途也不同。读何全皞的继任时，实物能加深对何氏家族的认识，朝廷给他的任命仍须查官书。",
+          "kind": "史实与解读",
+          "people": [
+            "t_hehongjing",
+            "t_yizong"
+          ],
+          "events": [
+            "v299_he_handoff"
+          ],
+          "sources": [
+            "v299_he",
+            "v299_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chron",
+        "v299_he",
+        "v299_chengde",
+        "v299_he_date",
+        "v297_new",
+        "v299_old",
+        "v299_marriage"
+      ]
+    },
+    {
+      "person": "t_likan_wei",
+      "title": "李侃从郢王到威王",
+      "dek": "咸通六年受封郢王，后徙威王。宗室传又有偘字写法，不宜和后来即位的普王李儼混为一人。",
+      "sections": [
+        {
+          "id": "t_likan_wei_v299_1",
+          "title": "封郢王时，史书还记录了谁",
+          "text": "《资治通鉴》把李侃受封郢王和李儼受封普王同列于咸通六年七月。《新唐书》懿宗纪载李侃受封；僖宗纪接续说明后来的僖宗原名儼，曾封普王。这几条交叉读可辨两位皇子各自获得的名号，不能以一个月只写一王推断另一项不存在。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v299_chron",
+            "v297_new",
+            "v298_sons"
+          ]
+        },
+        {
+          "id": "t_likan_wei_v299_2",
+          "title": "名字为何可见侃与偘",
+          "text": "《旧唐书》宗室传作侃，《新唐书》宗室传的异体可见偘；两书所列咸通六年封郢可以互证。个人名、王号和后来的封爵须分层识读。今将李侃作为检索识别的姓名，同时把古籍可能出现的另一写法保留给读者对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v298_sons",
+            "v298_sons_old",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_likan_wei_v299_3",
+          "title": "排行和受封顺序出自哪些材料",
+          "text": "《唐会要》的诸王封爵条将后来封威王者列为懿宗第四子，三位更早同封的魏、凉、蜀王依次在前。新纪另记僖宗为第五子。机构性文书中偶有异写，可按郢、威二号互核。这个排行用于宗室关系，不能当作他在家族中政治权力的排序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liyi_wei",
+            "t_liting_liang",
+            "t_liji_shu",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes",
+            "v298_three_princes"
+          ],
+          "sources": [
+            "v298_prince_order",
+            "v298_sons",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_likan_wei_v299_4",
+          "title": "何时换用威王封号",
+          "text": "新纪于咸通十年三月列李侃徙封威王，宗室传写同一年的变更。旧书宗室传写作咸王，与新书所载王号有差，现以新纪及新传所写威王呈现。初封和徙封相隔数年，不能看到威王称呼就改写六年初封的名称。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v297_new",
+            "v298_sons",
+            "v298_sons_old"
+          ]
+        },
+        {
+          "id": "t_likan_wei_v299_5",
+          "title": "为什么他和僖宗是同父兄弟",
+          "text": "两人都是懿宗皇子。惠安王皇后是僖宗生母，这一点见本纪与后妃资料；李侃的生母在这里所据宗室传中失载。已知的父系足以确认兄弟关系。生母为何人、实际在何地生活，不能由僖宗一人的材料类推给李侃。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v297_new",
+            "v298_sons"
+          ]
+        },
+        {
+          "id": "t_likan_wei_v299_6",
+          "title": "册立与皇室承统怎样分开",
+          "text": "李侃得郢王时，懿宗尚在世，李儼的普王之封也属于亲王。后来懿宗病重，史书说神策军中尉立普王为太子，再继位为僖宗。父子、同辈之间的亲缘可以从谱中确认，实际承继还须另看军国任命与新帝本纪。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xizong"
+          ],
+          "events": [
+            "v299_two_princes"
+          ],
+          "sources": [
+            "v297_new",
+            "v299_chron",
+            "v298_sons"
+          ]
+        }
+      ],
+      "sources": [
+        "v299_chron",
+        "v297_new",
+        "v298_sons",
+        "v298_sons_old",
+        "v298_prince_order"
       ]
     }
   ],
@@ -436402,6 +439348,177 @@
         "v298_chron",
         "v297_new"
       ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_yangshou_tang",
+      "role": "提议在江西置军、备粮的宰相",
+      "inverse": "杨收议置镇南军时在位的皇帝",
+      "note": "洪州置军见咸通六年五月。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_yang"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_liweizhou_tang",
+      "role": "负责海门军务与奏报的监军",
+      "inverse": "接到海门军报后曾改派主帅的皇帝",
+      "note": "扣报及复镇事以编年为据。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_weizhongzai_tang",
+      "role": "从峰州增援高骈军的监陈敕使",
+      "inverse": "派员增援安南时在位的皇帝",
+      "note": "围城期间又一度接办军务。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_wangjingchong_chengde",
+      "role": "由留后升成德节度使的王景崇",
+      "inverse": "正式批准其领成德的皇帝",
+      "note": "编年十二月载正式任命。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_old"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_shouan_gongzhu",
+      "role": "为孙辈接任成德请觐的寿安公主",
+      "inverse": "答复寿安公主请觐的皇帝",
+      "note": "四月答诏与太后园寝礼相连。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_old",
+        "v299_marriage"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_wangshaoyi_chengde",
+      "role": "去世前交办成德军政的王绍懿",
+      "inverse": "王绍懿去世时在位的皇帝",
+      "note": "旧纪载赠司徒。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_old"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_hequanhao_weibo",
+      "role": "在位时受命为魏博留后的何全皞",
+      "inverse": "先授留后、后来正式授节的皇帝",
+      "note": "地方推举与节度任命相隔数月。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_he"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_hehongjing",
+      "role": "在位时期任魏博节度使的何弘敬",
+      "inverse": "何弘敬晚年任职时在位的皇帝",
+      "note": "卒月异记见墓志相关考订。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_he",
+        "v299_he_date"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_liutong_tang",
+      "role": "奉命从西川向南诏传达和意的刘潼",
+      "inverse": "派遣刘潼传达停攻条件的皇帝",
+      "note": "先有释放使者，随后另有保疆诏。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_zheng_xiaoming",
+      "role": "懿宗的祖母孝明郑皇后",
+      "inverse": "为郑氏举行太皇太后丧仪的孙辈皇帝",
+      "note": "宣宗是郑氏所生，懿宗是宣宗之子。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_zheng",
+        "v299_old",
+        "v299_chron"
+      ]
+    },
+    {
+      "from": "t_gaopian",
+      "to": "t_liweizhou_tang",
+      "role": "留守海门并经手军情的监军",
+      "inverse": "先行渡进并曾被召还的主将",
+      "note": "援军、奏报及主帅更换见编年。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_compare"
+      ]
+    },
+    {
+      "from": "t_gaopian",
+      "to": "t_weizhongzai_tang",
+      "role": "增援峰州并临时领围城军务的同僚",
+      "inverse": "获其渡海援兵、召归时托付军务的主将",
+      "note": "围城与克城是两个时点。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v298_south"
+      ]
+    },
+    {
+      "from": "t_wangjingchong_chengde",
+      "to": "t_wangshaoyi_chengde",
+      "role": "曾在成德代兄接任的叔父",
+      "inverse": "病重时交付军政的侄儿",
+      "note": "前任王绍鼎为景崇之父，也是绍懿兄长。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_chron",
+        "v299_chengde",
+        "v299_old"
+      ]
+    },
+    {
+      "from": "t_wangjingchong_chengde",
+      "to": "t_shouan_gongzhu",
+      "role": "曾为其上表请觐的祖母",
+      "inverse": "受命接任成德的孙儿",
+      "note": "答诏见咸通七年四月。",
+      "period": "咸通五至七年",
+      "sources": [
+        "v299_old",
+        "v299_marriage"
+      ]
     }
   ],
   "dynasties": [
@@ -437281,6 +440398,10 @@
             "v297_next",
             "v297_lecture",
             "v297_idp"
+          ],
+          "readings": [
+            "v297_obj_succession",
+            "v297_obj_relief"
           ]
         },
         {
@@ -437295,6 +440416,31 @@
             "v298_fan_road",
             "v298_fan_market",
             "v298_later_decree"
+          ],
+          "readings": [
+            "v298_obj_liang",
+            "v298_obj_routes"
+          ]
+        },
+        {
+          "id": "tang-xiantong-reconstruction",
+          "title": "从海门进军到大罗营建",
+          "text": "咸通五年，军粮和戍卒的征调已牵动岭南馆驿、淮南两浙商船及徐泗兵士。朝廷给沿途驿站设本钱、限制额外扣船，并在次年于洪州置镇南军。备粮的地方、造船和装船的地点、受粮的军镇并不相同，连在一起才能看出南北如何供给前线。\n\n高骈从海门出兵，先有后援中断，继而得到韦仲宰带兵会合。七年军书在海门滞留，朝廷一度更换主帅，收到另路捷报后才改命。新纪写十月克交趾，编年随后写十一月置静海军并修城。越南黄耀街的砖瓦、水井与排水设施属于前升龙的考古叠层，早于十一世纪李朝皇城。\n\n同年，成德和魏博更换节度使。寿安公主上表、地方军人推领、京师先授留后再正式任命，留下与边地军报不同的一组证据。",
+          "sources": [
+            "v299_chron",
+            "v299_old",
+            "v299_compare",
+            "v299_yang",
+            "v299_layer",
+            "v299_walls",
+            "v299_unesco",
+            "v299_chengde",
+            "v299_marriage"
+          ],
+          "readings": [
+            "v299_obj_reports",
+            "v299_obj_dala",
+            "v299_obj_chengde"
           ]
         }
       ],
@@ -437447,7 +440593,16 @@
         "v298_liang",
         "v298_fan_road",
         "v298_fan_market",
-        "v298_later_decree"
+        "v298_later_decree",
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v299_yang",
+        "v299_layer",
+        "v299_walls",
+        "v299_unesco",
+        "v299_chengde",
+        "v299_marriage"
       ]
     },
     {
@@ -446992,7 +450147,17 @@
         "t_liutui_tang",
         "t_zhengyu_tang",
         "t_shilong_nanzhao",
-        "t_zhangyichao"
+        "t_zhangyichao",
+        "t_yangshou_tang",
+        "t_liweizhou_tang",
+        "t_weizhongzai_tang",
+        "t_wangjingchong_chengde",
+        "t_shouan_gongzhu",
+        "t_wangshaoyi_chengde",
+        "t_hequanhao_weibo",
+        "t_hehongjing",
+        "t_liutong_tang",
+        "t_zheng_xiaoming"
       ],
       "events": [
         "v43t_pangxun",
@@ -447065,7 +450230,48 @@
         "v298_wei_guard",
         "v298_linghu_request",
         "v298_zheng_support",
-        "v298_kang_first"
+        "v298_kang_first",
+        "v299_cancel_reception",
+        "v299_zhangyin",
+        "v299_xi_works",
+        "v299_liu_demoted",
+        "v299_comet",
+        "v299_yong_defense",
+        "v299_gao_yong",
+        "v299_xiao_cabinet",
+        "v299_inn_money",
+        "v299_shipping_limit",
+        "v299_burials",
+        "v299_xu_recruit",
+        "v299_gao_recommended",
+        "v299_lu_cabinet",
+        "v299_guo_temple",
+        "v299_xi_forts_done",
+        "v299_hong_grain_plan",
+        "v299_hongzhou_army",
+        "v299_xi_falls",
+        "v299_two_princes",
+        "v299_separate_march",
+        "v299_nanding_grain",
+        "v299_dowager_death",
+        "v299_mourning_court",
+        "v299_gucun",
+        "v299_chengde_heir",
+        "v299_liu_envoy",
+        "v299_shouan_petition",
+        "v299_dowager_burial",
+        "v299_ren_acting",
+        "v299_wei_reinforcements",
+        "v299_intercepted",
+        "v299_he_handoff",
+        "v299_report_arrives",
+        "v299_yang_leaves",
+        "v299_retake",
+        "v299_jinghai",
+        "v299_dala_city",
+        "v299_stop_attacks",
+        "v299_dues",
+        "v299_ren_full"
       ],
       "sources": [
         "v43t_jts19a",
@@ -447082,7 +450288,13 @@
         "v298_chron",
         "v298_old",
         "v298_south",
-        "v298_sons"
+        "v298_sons",
+        "v299_chron",
+        "v299_old",
+        "v299_compare",
+        "v299_yang",
+        "v299_chengde",
+        "v299_zheng"
       ],
       "note": "白敏中仅关联859—861年初期任事；安南收复在本纪与高骈传之间有一年纪年差异，页面保留分歧。"
     },

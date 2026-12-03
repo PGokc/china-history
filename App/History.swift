@@ -152,6 +152,7 @@ struct Dynasty: Codable, Identifiable {
 }
 struct DynastySection: Codable, Identifiable {
     let id, title, text: String
+    let readings: [String]?
 }
 struct DynastyProfile: Codable, Identifiable {
     let id, subtitle, overview: String

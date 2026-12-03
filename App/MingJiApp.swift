@@ -24,7 +24,7 @@ enum DetailRoute: Hashable {
     case personSection(String, PersonSection), relatives(String, FamilyGroup)
     case personEvents(String, MajorEventCategory)
     case person(String), family(String), connections(String), event(String), object(String), tomb(String), article(String), portrait(String)
-    case dynastySequence(String), dynastyCollection(String)
+    case dynastySequence(String), dynastyCollection(String), dynastyInterpretation(String)
     case dynasty(String), prehistorySite(String), zhouGuide, eraTopic(String), collectionCategory(String, String), search, about
 }
 struct RootView: View {
@@ -182,6 +182,10 @@ struct RouteDestination: View {
         case .dynastySequence(let id): SuccessionPage(store: store, dynastyID: id)
         case .dynastyCollection(let id): CollectionPage(store: store, dynastyID: id)
         case .dynasty(let id): DynastyDetailPage(store: store, dynastyID: id)
+        case .dynastyInterpretation(let id):
+            if let dynasty = store.dynasty(id), let profile = store.dynastyProfile(id) {
+                DynastyInterpretationPage(store: store, dynasty: dynasty, profile: profile)
+            }
         case .prehistorySite(let id): PrehistorySitePage(store: store, siteID: id)
         case .zhouGuide: ZhouGuidePage(store: store)
         case .eraTopic(let id): EraTopicPage(store: store, topicID: id)
