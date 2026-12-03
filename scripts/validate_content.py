@@ -1981,6 +1981,8 @@ if d['version']>=99:
   expected.extend(['slxj-xianping-relief-and-money-998-1000','slxj-xianping-archives-and-northern-front-998-1000','slxj-xianping-chengdu-and-lingzhou-998-1000'])
  if d['version']>=320:
   expected.extend(['slxj-xianping-qingyuan-and-lingzhou-1001-1003','slxj-xianping-xiongzhou-and-wangdu-1001-1003','slxj-xianping-prefectural-government-and-books-1001-1003'])
+ if d['version']>=321:
+  expected.extend(['slxj-jingde-campaign-and-envoys-1004-1005','slxj-jingde-markets-and-returning-farmers-1005-1006','slxj-jingde-western-negotiations-and-records-1004-1006'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9216,3 +9218,37 @@ if d['version'] >= 320:
   sections=articles['v346_'+code]['sections']
   assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
  print('V320 PASS: 46 sourced events, sequenced frontier trade and campaigns, four biographies, eight readings and the licensed Yishan stele verified')
+
+
+if d['version'] >= 321:
+ added={eid:row for eid,row in events.items() if eid.startswith('v347_')}
+ assert len(added)==51 and {event['sortYear'] for event in added.values()}=={1004,1005,1006}
+ assert {event['category'] for event in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(event['objects'] and event['peopleRoles'] and event['sources'] for event in added.values())
+ for eid,date in {
+  'bridge':'景德元年十一月丙子（1004）',
+  'song_oath':'景德元年十二月七日丙戌（1005）',
+  'liao_oath':'统和二十二年十二月十二日辛卯（1005）',
+  'exchange':'景德元年十二月乙未至丁酉（1005）',
+  'oath_notice':'景德元年十二月辛丑（1005）',
+  'first_payment':'统和二十三年冬十月癸卯（1005）',
+  'granary':'景德三年正月辛未（1006）',
+  'star_report':'景德三年五月壬寅朔（1006）',
+  'deming_song':'景德三年冬十月庚午朔（1006）',
+ }.items():
+  assert added['v347_'+eid]['year']==date,eid
+ terms=objects['v347_obj_oaths']['body']
+ assert all(term in terms for term in ('银十万两','绢二十万匹','雄州交割','勿骚扰耕作','限制'))
+ assert {'v347_obj_oaths','v347_obj_negotiation'}<=set(events['v43s_chanyuan']['objects'])
+ assert 'v347_obj_negotiation' in events['v346_wangdu']['objects']
+ assert '王继忠已传递通和信息' in events['v56_军事_02']['body']
+ assert objects['v347_obj_sky']['image']=='heritage_song_sn1006_chandra'
+ assert {'v347_chandra','v347_image_use','v347_stars'}<=set(objects['v347_obj_sky']['sources'])
+ assert 'NASA/CXC/Middlebury College/F.Winkler' in objects['v347_obj_sky']['note']
+ assert {(link['from'],link['to']) for link in d['familyLinks'] if link['kind']=='father'}>={
+  ('s_xia_jingzong','v347_li_deming'),('v347_li_deming','v339_li_jiqian')
+ }
+ for code in ('cao_liyong','gao_qiong','wang_dan','li_deming'):
+  sections=articles['v347_'+code]['sections']
+  assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
+ print('V321 PASS: war and negotiation dates, both oaths, recovery, the Li lineage and the sourced SN 1006 image verified')

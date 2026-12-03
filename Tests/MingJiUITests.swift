@@ -6801,6 +6801,76 @@ final class MingJiUITests: XCTestCase {
         shot("v344-tomb", app)
     }
 
+    @MainActor func testV347OathsShowSeparateDatesAndBoundaryRules() {
+        let app = openSearchEvent("李继昌奉宋誓书赴辽", id: "v347_song_oath")
+        XCTAssertTrue(app.staticTexts["景德元年十二月七日丙戌（1005）"].exists)
+        openEventGuide("v347_obj_oaths", title: "澶渊之盟的两份誓书", in: app)
+        assertReadingText("十二月七日丙戌", also: "同月十二日辛卯", in: app)
+        assertReadingText("银十万两、绢二十万匹", also: "雄州交割", in: app)
+        shot("v347-oaths", app)
+        assertReadingText("旧城可修、旧壕可疏", also: "勿骚扰耕作", in: app)
+        shot("v347-boundary", app)
+    }
+
+    @MainActor func testV347SongAndLiaoEnvoyReadingConnectsFromWangdu() {
+        let app = openSearchEvent("王继忠在望都行营对辽接战后被俘", id: "v346_wangdu")
+        openEventGuide("v347_obj_negotiation", title: "从王继忠来信到李继昌持书出使", in: app)
+        assertReadingText("借石普通递议和信息", also: "天雄军", in: app)
+        assertReadingText("辽方提出关南旧地", also: "第二次赴辽营", in: app)
+        shot("v347-negotiation", app)
+    }
+
+    @MainActor func testV347CampaignPlacesCrossingAfterTalksBegan() {
+        let app = openSearchEvent("真宗到澶州渡河", id: "v347_bridge")
+        openEventGuide("v347_obj_campaign", title: "真宗如何从开封到澶州北城", in: app)
+        assertReadingText("经过浮桥到北城", also: "高琼、寇准", in: app)
+        assertReadingText("萧挞凛中弩前", also: "已选曹利用出使", in: app)
+        shot("v347-campaign", app)
+    }
+
+    @MainActor func testV347GranariesExplainPurchaseAndSaleAfterReturnToFarming() {
+        let app = openSearchEvent("宋设置景德常平仓", id: "v347_granary")
+        openEventGuide("v347_obj_granaries", title: "河北归农与景德常平仓", in: app)
+        assertReadingText("按户口留部分上供钱作本", also: "粮贵时减价出卖", in: app)
+        assertReadingText("三司不得随意动用", also: "排除了缘边", in: app)
+        shot("v347-granaries", app)
+    }
+
+    @MainActor func testV347StarReadingSeparatesRecordedSightAndModernImage() {
+        let app = openSearchEvent("宋司天官上奏周伯星", id: "v347_star_report")
+        openEventGuide("v347_obj_sky", title: "宋人记录的周伯星与 SN 1006", in: app)
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v347-star", app)
+        assertReadingText("四月戊寅", also: "五月朔记录司天上奏", in: app)
+        assertReadingText("2013年公布", also: "不同能量的信号", in: app)
+        assertReadingText("图像已缩放", also: "NASA/CXC/Middlebury College/F.Winkler", in: app)
+        shot("v347-star-credit", app)
+    }
+
+    @MainActor func testV347DemingReadingDistinguishesSongAndLiaoInvestiture() {
+        let app = openSearchEvent("宋授李德明定难军节度使", id: "v347_deming_song")
+        openEventGuide("v347_obj_west", title: "李继迁死后，宋辽如何与李德明来往", in: app)
+        assertReadingText("辽纪统和二十一年五月已记告丧", also: "次年另记遣使封李德明", in: app)
+        assertReadingText("1006年春夏往来公文", also: "十月授定难军节度使及西平王", in: app)
+        shot("v347-deming", app)
+        let deming = app.buttons["explore_v347_li_deming"]
+        revealAboveTabBar(deming, in: app)
+        deming.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 6))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李德明")
+        let relationships = app.buttons["category_relationships"]
+        revealAboveTabBar(relationships, in: app)
+        relationships.tap()
+        let father = app.buttons["parent_v339_li_jiqian"]
+        revealAboveTabBar(father, in: app)
+        XCTAssertTrue(father.label.contains("父亲"))
+        let children = app.buttons["allChildren"]
+        revealAboveTabBar(children, in: app)
+        shot("v347-li-lineage", app)
+        children.tap()
+        XCTAssertTrue(app.staticTexts["李元昊"].waitForExistence(timeout: 6))
+    }
+
     @MainActor func testV346LingzhouReadingSeparatesFortressesFallAndReporting() {
         let app = openSearchEvent("李继迁攻陷灵州，知州裴济身死", id: "v346_lingzhou")
         XCTAssertTrue(app.staticTexts["咸平五年三月丁酉（《宋史》）（1002）"].exists)
