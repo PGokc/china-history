@@ -915,7 +915,7 @@ if d['version'] >= 38:
   article=articles[pid]
   chars=sum(len(re.findall(r'[\u4e00-\u9fff]',x['text'])) for x in article['sections'])
   assert chars>=700,(pid,'V38 curated reading depth',chars)
-  baseline_sections = [x for x in article['sections'] if x['id'] not in {'s_liao_yelubei_v322_extension', f'{pid}_v338_extension'}]
+  baseline_sections = [x for x in article['sections'] if x['id'] not in {'s_liao_yelubei_v322_extension', f'{pid}_v338_extension', f'{pid}_v339_extension'}]
   assert len(baseline_sections)==5 and all(x['sources'] and x.get('events') and x.get('people') for x in article['sections'])
  for ruler,figures in {
   's_liao_daozong':{'s_liao_xiaoguanyin','s_liao_yeluyixin'},
@@ -1965,6 +1965,8 @@ if d['version']>=99:
   expected.extend(['slxj-song-turns-to-liao-979','slxj-annexation-households-and-catalogues-977-979'])
  if d['version']>=312:
   expected.extend(['slxj-northern-border-after-taiyuan-980-982','slxj-southern-campaign-and-circulation-980-982','slxj-households-court-and-script-980-982'])
+ if d['version']>=313:
+  expected.extend(['slxj-regency-and-border-preparation-983-985','slxj-xiazhou-and-gaochang-983-985','slxj-revenue-reading-and-households-983-985'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -2004,7 +2006,7 @@ if d['version']>=100:
   sections=article['sections']
   sections=[section for section in sections if not section['id'].startswith(f'{pid}_v318_')]
   sections = [section for section in sections
-              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension', f'{pid}_v337_extension', f'{pid}_v338_extension')]
+              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension', f'{pid}_v335_extension', f'{pid}_v337_extension', f'{pid}_v338_extension', f'{pid}_v339_extension')]
   assert len(sections)==5 and all(section['id']==f'{pid}-v126-{index}' for index,section in enumerate(sections,1)),(pid,'wrong section structure')
   assert all(section['title'] not in seen_titles for section in sections),(pid,'cross-person repeated title')
   seen_titles.update(section['title'] for section in sections)
@@ -8933,7 +8935,37 @@ if d['version'] >= 312:
   assert all(term in objects[oid]['body'] for term in terms),oid
  assert objects['v338_obj_xinli']['symbol']=='building.columns' and objects['v338_obj_rubbing']['symbol']=='doc.text'
  for pid in ('v338_zhao_tingmei','v338_li_fang','v338_li_jilong'):
-  sections=articles[pid]['sections']
+  sections=[row for row in articles[pid]['sections'] if row['id']!=f'{pid}_v339_extension']
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
  print('V312 PASS: 37 events, three dynasty chapters, three biographies and twelve readings; both fronts, accession dates and material evidence checked')
+
+if d['version'] >= 313:
+ added={eid: row for eid,row in events.items() if eid.startswith('v339_')}
+ assert len(added)==39 and {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in added.values())
+ for name,date in {
+  'tonghe':'统和元年六月甲午（983）',
+  'envoy_returns':'太平兴国九年四月（984）',
+  'chize':'太平兴国九年九月（984）',
+  'yongxi':'太平兴国九年十一月改元雍熙（984）',
+  'yinzhou':'雍熙二年二月（985）',
+  'yuanzuo':'雍熙二年九月（985）',
+ }.items():
+  assert added[f'v339_{name}']['year']==date,name
+ for oid,terms in {
+  'v339_obj_liao':('982年九月','六月尊承天皇太后','涅剌、乌隈'),
+  'v339_obj_silver':('雍熙元年九月','十月是文书奏达时间','太平兴国八年'),
+  'v339_obj_journey':('雍熙元年（984）','雍熙二年（985）','北庭'),
+  'v339_obj_prince':('不能据宫室名称','命送均州','南宫'),
+  'v339_obj_yulan':('庆元刊本','江户初期补写','金泽文库'),
+ }.items():
+  assert all(term in objects[oid]['body'] for term in terms),oid
+ ruins=objects['v339_obj_site']
+ assert ruins['image']=='heritage_song_gaochang_ruins'
+ assert 'David Stanley' in ruins['note'] and {'v339_gaophoto','v339_galicense'}<=set(ruins['sources'])
+ for pid in ('v339_li_jiqian','v339_wang_yande','v339_zhao_yuanzuo'):
+  sections=articles[pid]['sections']
+  assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=620,pid
+ print('V313 PASS: 39 events, three dynasty chapters, three biographies and nine readings; date variants and one licensed site photograph checked')

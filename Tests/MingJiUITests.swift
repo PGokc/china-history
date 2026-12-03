@@ -6736,6 +6736,86 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV339ChengtianTitleAndEarlierRegencyRemainDistinct() {
+        let app = openSearchEvent("辽尊萧绰为承天皇太后", id: "v339_tonghe")
+        XCTAssertTrue(app.staticTexts["统和元年六月甲午（983）"].waitForExistence(timeout: 5))
+        openEventGuide("v339_obj_liao", title: "萧绰获承天尊号后，怎样参与日常政务", in: app)
+        assertReadingText("982年九月萧绰已奉遗诏摄政", also: "六月尊承天皇太后，同日改元统和", in: app)
+        shot("v339-chengtian", app)
+    }
+
+    @MainActor func testV339DijinzeReadingShowsTheReportMonthAndAlternateYear() {
+        let app = openSearchEvent("尹宪、曹光实攻地斤泽", id: "v339_chize")
+        openEventGuide("v339_obj_silver", title: "夏州献地之后，银州为何仍有争夺", in: app)
+        assertReadingText("雍熙元年九月", also: "十月是文书奏达时间", in: app)
+        assertReadingText("《长编》把此事系于雍熙元年九月", also: "则系于太平兴国八年", in: app)
+        shot("v339-dijinze", app)
+    }
+
+    @MainActor func testV339GaochangRouteRetainsBothReturnYears() {
+        let app = openSearchEvent("王延德等自高昌返抵开封", id: "v339_envoy_returns")
+        openEventGuide("v339_obj_journey", title: "从开封经夏州到高昌和北庭", in: app)
+        assertReadingText("雍熙元年（984）", also: "雍熙二年（985）", in: app)
+        shot("v339-gaochang-route", app)
+    }
+
+    @MainActor func testV339PrinceArticleDistinguishesTheOrderFromHisResidence() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("赵元佐")
+        let result = app.buttons["search_person_v339_zhao_yuanzuo"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示赵元佐") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["重阳宴以后，为何先去均州又回来"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("诏送均州", also: "幽居南宫", in: app)
+        shot("v339-prince", app)
+    }
+
+    @MainActor func testV339SongSaltReadingShowsBothMeansOfCollection() {
+        let app = openSearchEvent("江南盐法并用官配与商贩", id: "v339_salt_dual")
+        openEventGuide("v339_obj_supply", title: "铸钱、盐价和仓粮怎样进入民户账本", in: app)
+        assertReadingText("官配随税收价", also: "商贩纳算", in: app)
+        shot("v339-salt", app)
+    }
+
+    @MainActor func testV339YulanDistinguishesCompilationFromTheSurvivingEdition() {
+        let app = openSearchEvent("宋令史馆每日进《太平总类》三卷", id: "v339_yulan_daily")
+        openEventGuide("v339_obj_yulan", title: "庆元本《太平御览》", in: app)
+        assertReadingText("南宋庆元刊本", also: "北宋开封史馆呈进的写本", in: app)
+        assertReadingText("江户初期补写", also: "第二十八册", in: app)
+        shot("v339-yulan", app)
+    }
+
+    @MainActor func testV339DynastyReadingOpensGaochangPhotoAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-xiazhou-and-gaochang-983-985"]
+        reach(chapter, in: app, attempts: 40)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v339_obj_site"]
+        revealAboveTabBar(reading, in: app)
+        shot("v339-gaochang-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["高昌故城"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v339-gaochang", app)
+        assertReadingText("David Stanley", also: "CC BY 2.0", in: app)
+        shot("v339-gaochang-credit", app)
+    }
+
     @MainActor func testV338YanmenAndWaqiaoAreSeparateFronts() {
         let app = openSearchEvent("潘美报雁门迎击", id: "v338_yanmen")
         openEventGuide("v338_obj_north", title: "太原以后，宋辽为何在两条边线交战", in: app)
