@@ -6736,6 +6736,85 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV320WolfRiverSeparatesTheTwoBattlesAndSources() {
+        let app = openSearchEvent("狼山江之战", id: "v320_wolf")
+        XCTAssertTrue(app.staticTexts["贞明五年四月8日（919）"].exists)
+        assertReadingText("彭力战后自杀", also: "彭被吴越所斩", in: app)
+        openEventGuide("v320_obj_river_war", title: "狼山江胜了，吴越为何又在无锡失利", in: app)
+        assertReadingText("六月吴在沙山还击", also: "于无锡遭徐温击退", in: app)
+        assertReadingText("送归无锡所俘人员", also: "钱镠也派使议和", in: app)
+        shot("v320-wolf-river", app)
+    }
+
+    @MainActor func testV320WuSuccessionDistinguishesRegencyKingshipAndEmperorship() {
+        let app = openSearchEvent("杨溥即吴国王位", id: "v54_reign_fd_wu_pu_a")
+        XCTAssertTrue(app.staticTexts["武义二年六月18日（920）"].exists)
+        openEventGuide("v320_obj_wu_state", title: "杨隆演怎样建吴国，杨溥又怎样入继", in: app)
+        assertReadingText("未见这起诉讼的最终裁决", also: "杨廷式认为应追查上级", in: app)
+        assertReadingText("丹杨郡公杨溥先监国", also: "927年杨溥才即皇帝位", in: app)
+        shot("v320-wu-succession", app)
+    }
+
+    @MainActor func testV320DeshengReadingDistinguishesTheTwoBridges() {
+        let app = openSearchEvent("王瓒经营杨村", id: "v320_yangcun")
+        openEventGuide("v320_obj_rivers", title: "德胜和杨村为何要在黄河两岸筑城", in: app)
+        assertReadingText("调洛阳竹木为浮梁", also: "用苇索维系大船", in: app)
+        assertReadingText("梁在潘张筑垒储粮", also: "回军遇伏", in: app)
+        shot("v320-desheng", app)
+    }
+
+    @MainActor func testV320TongzhouReadingShowsGrainPricesAndSeparateCommissions() {
+        let app = openSearchEvent("多军会集河中", id: "v320_price")
+        openEventGuide("v320_obj_tongzhou", title: "同州一地如何使梁、晋重新调兵", in: app)
+        assertReadingText("后梁不允", also: "从晋王取得给朱令德的任命", in: app)
+        assertReadingText("草料与粮价高涨", also: "没有连续的市价账", in: app)
+        shot("v320-tongzhou", app)
+    }
+
+    @MainActor func testV320KhitanScriptHasDifferentDatesForCreationAndIssue() {
+        let app = openSearchEvent("契丹大字完成并颁行", id: "v320_script_issue")
+        XCTAssertTrue(app.staticTexts["神册五年九月14日（920）"].exists)
+        openEventGuide("v320_obj_script", title: "契丹大字何时创制，又何时颁行", in: app)
+        assertReadingText("前一条是开始创制", also: "成书后推行", in: app)
+        assertReadingText("壬寅是该月第十四日", also: "闰六月记官职任命", in: app)
+        shot("v320-khitan-script", app)
+    }
+
+    @MainActor func testV320StarMapUsesMuseumCatalogueAndExcavationContext() {
+        let app = openSearchEvent("狼山江之战", id: "v320_wolf")
+        openEventGuide("v320_obj_star", title: "钱元瓘墓石刻星图", in: app)
+        assertReadingText("1965年石刻出土", also: "后晋天福六年（941）", in: app)
+        assertReadingText("现存石刻星数183颗", also: "原刻数是不同的统计口径", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let catalogue = app.buttons["source_v320_star"]
+        revealAboveTabBar(catalogue, in: app)
+        XCTAssertTrue(catalogue.label.contains("杭州孔庙碑林"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v320_star"].label.contains("文博机构"))
+        shot("v320-star-map", app)
+    }
+
+    @MainActor func testV320DynastyContentsLeadToShuTour() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-wu-shu-920"]
+        reach(chapter, in: app, attempts: 23)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v320_obj_shu_tour"]
+        revealAboveTabBar(reading, in: app)
+        shot("v320-dynasty-guide", app)
+        reading.tap()
+        assertReadingText("画船沿江排列", also: "州县须供办", in: app)
+        shot("v320-shu-tour", app)
+    }
+
     @MainActor func testV319YouzhouLinksTwoAccountsOfTheMutinyAndRelief() {
         let app = openSearchEvent("祁沟关新募军哗变", id: "v319_qigou")
         XCTAssertTrue(app.staticTexts["天祐十四年二月15—16日（917）"].exists)

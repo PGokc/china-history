@@ -28,16 +28,17 @@ enum EventChronology {
         let b = year(rhs.year, placement: rhs.sortYear) ?? Int.max
         guard a == b else { return a < b }
         if a != Int.max {
-            let leftDate = dateOrder(lhs.year, in: a, lunarYear: lhs.lunarYear) ?? Int.max
-            let rightDate = dateOrder(rhs.year, in: b, lunarYear: rhs.lunarYear) ?? Int.max
+            let leftDate = dateOrder(lhs, in: a) ?? Int.max
+            let rightDate = dateOrder(rhs, in: b) ?? Int.max
             if leftDate != rightDate { return leftDate < rightDate }
         }
         return lhs.id < rhs.id
     }
 
-    /// Use the start month of a dated range and honor days when explicitly recorded.
-    /// Intercalary months follow regular months, and imprecise entries follow dated ones.
-    private static func dateOrder(_ label: String, in year: Int, lunarYear: Int?) -> Int? {
+    /// Use the start month of a range and keep undated events after recorded dates
+    /// unless a source puts them before a known day in the same month.
+    private static func dateOrder(_ event: HistoryEvent, in year: Int) -> Int? {
+        let label = event.year
         let input = label as NSString
         guard let match = recordedMonth.firstMatch(in: label, range: NSRange(location: 0, length: input.length)) else {
             return nil
@@ -50,14 +51,15 @@ enum EventChronology {
         } else {
             guard label.contains("（\(year)）") || label.contains("（\(year)年系年）") else { return nil }
             // A late lunar month sometimes falls in January of the next civil year.
-            cycle = (lunarYear ?? year) - year
+            cycle = (event.lunarYear ?? year) - year
         }
         let month = input.substring(with: match.range(at: 3))
         guard let number = Int(month) ?? monthNumbers[month], (1...12).contains(number) else { return nil }
         let monthOrder = (cycle * 12 + number) * 2 + (match.range(at: 2).length > 0 ? 1 : 0)
         let dayRange = match.range(at: 4)
         let day = dayRange.location == NSNotFound ? nil : Int(input.substring(with: dayRange))
-        let dayOrder = day.flatMap { (1...31).contains($0) ? $0 : nil } ?? 32
-        return monthOrder * 32 + dayOrder
+        let exactOrder = day.flatMap { (1...31).contains($0) ? $0 * 2 : nil }
+        let precedingOrder = event.lunarDayBefore.flatMap { (1...31).contains($0) ? $0 * 2 - 1 : nil }
+        return monthOrder * 64 + (exactOrder ?? precedingOrder ?? 63)
     }
 }

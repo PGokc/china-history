@@ -29,7 +29,7 @@ enum SourceProvenance: String {
             "dpm.org.cn", "chnmuseum.cn", "npm.gov.tw", "metmuseum.org", "chinamuseum.org.cn",
             "chnmus.net", "gansumuseum.com", "njmuseum.com", "hnmuseum.com", "beilin-museum.com",
             "bmy.com.cn", "sxhm.com", "kzbwg.cn", "kyuhaku.jp", "npm.edu.tw", "hylae.com", "artmuseum.cuhk.edu.hk",
-            "nywmuseum.org.cn"
+            "nywmuseum.org.cn", "hzwbzx.cn"
         ]
         if museumHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || title.contains("博物馆") || title.contains("museum") { return .museum }
 
@@ -86,6 +86,8 @@ struct HistoryEvent: Codable, Identifiable {
     let sortYear: Int?
     /// Era-calendar year when it differs from the placement year.
     let lunarYear: Int?
+    /// A known later day in the same lunar month, used when the exact day is unrecorded.
+    let lunarDayBefore: Int?
     let category: String?
     let people, sources: [String]
     let peopleRoles: [String: String]?

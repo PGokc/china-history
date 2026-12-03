@@ -1803,6 +1803,8 @@ if d['version']>=96:
   expected.extend(['fd-weibo-915','fd-routes-and-shence'])
  if d['version']>=293:
   expected.extend(['fd-youzhou-huliu-918','fd-southern-918'])
+ if d['version']>=294:
+  expected.extend(['fd-desheng-tongzhou-920','fd-wu-shu-920'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -8095,7 +8097,10 @@ if d['version'] >= 292:
                if row['id'] in {'fd-weibo-915', 'fd-routes-and-shence'} for item in row['readings']]
  assert len(five_links) == len(items) and set(five_links) == items.keys()
  liao_chapter = next(row for row in profiles['song_liao_xia_jin']['sections'] if row['id'] == 'slxj-khitan-founding')
- assert set(liao_chapter['readings']) == {'v318_obj_shence', 'v318_obj_turtle'}
+ expected_liao_links = {'v318_obj_shence', 'v318_obj_turtle'}
+ if d['version'] >= 294:
+  expected_liao_links.add('v320_obj_script')
+ assert set(liao_chapter['readings']) == expected_liao_links
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(eid in event['objects'] for event in records.values()) for eid, item in items.items())
  print('V292 PASS: 44 linked events, four biographies, six topics, the Liao stele site and two winter rollovers')
@@ -8149,3 +8154,51 @@ if d['version'] >= 293:
  assert tombs['v319_han_deling']['person'] == 't_liuyin_qinghai' and '竖穴土坑砖室' in tombs['v319_han_deling']['body']
  assert 't_liuyin_qinghai' not in counts
  print('V293 PASS: 44 linked events, four biographies, six topics, two funerary texts, two dynasty chapters and nine winter rollovers')
+
+if d['version'] >= 294:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v320_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v320_')}
+ assert len(records) == 38 and len(items) == 7
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and 'v307_calendar' in row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for eid, label in {
+  'v320_wu_title': '武义元年四月1日（919）', 'v320_wolf': '贞明五年四月8日（919）',
+  'v320_wuxi': '贞明五年七月7日（919）', 'v320_puyang': '贞明五年十二月5日（919）',
+  'v320_gold_prefecture': '乾德元年十二月16日（920）', 'v55_c01': '神册五年正月2日（920）',
+  'v54_reign_fd_wu_longyan_b': '武义二年五月28日（920）', 'v54_reign_fd_wu_pu_a': '武义二年六月18日（920）',
+  'v320_ancestral': '乾德二年闰六月1日（920）', 'v320_liao_offices': '神册五年闰六月8日（920）',
+  'v320_script_issue': '神册五年九月14日（920）', 'v320_shu_supply': '乾德二年十二月6日（921）',
+ }.items():
+  assert events[eid]['year'] == label, eid
+ assert {eid: row['lunarYear'] for eid, row in records.items() if 'lunarYear' in row} == {
+  'v320_gold_prefecture': 919, 'v320_shu_supply': 920,
+ }
+ assert {eid: row['lunarDayBefore'] for eid, row in records.items() if 'lunarDayBefore' in row} == {
+  'v320_food_post': 5, 'v320_wu_regent': 28,
+ }
+ assert all(term in records['v320_wolf']['impact'] for term in ('力战后自杀', '被吴越所斩'))
+ assert all(term in records['v320_wu_title']['impact'] for term in ('《吴越备史》写作称帝', '《新五代史》'))
+ assert '没有连续的市价账' in items['v320_obj_tongzhou']['body']
+ assert '钱传瓘' in people['fd_wy_yuanguan']['summary']
+ assert not records.keys() & set(contexts['fd_cunxu']['events'])
+ assert {'v320_wu_title', 'v320_wu_regent', 'v54_reign_fd_wu_longyan_b'} <= set(contexts['fd_wu_longyan']['events'])
+ assert 'v54_reign_fd_wu_pu_a' in contexts['fd_wu_pu']['events']
+ assert {'v55_c01', 'v320_script_issue', 'v320_liao_offices'} <= set(contexts['s_liao_taizu']['events'])
+ for pid in ('fd_hegui', 'fd_lijianji', 'fd_pengyanzhang', 'fd_yangmeng'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
+ assert {row['to'] for row in d['familyLinks'] if row['from'] == 'fd_yangmeng' and row['kind'] == 'father'} == {'fd_wu_xingmi'}
+ assert 'fd_yangmeng' not in counts
+ profile = next(row for row in d['dynastyProfiles'] if row['id'] == 'five_dynasties')
+ linked = [item for row in profile['sections'] if row['id'] in {'fd-desheng-tongzhou-920', 'fd-wu-shu-920'}
+           for item in row['readings']]
+ assert len(linked) == len(items) and set(linked) == items.keys()
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(eid in row['objects'] for row in records.values()) for eid, item in items.items())
+ assert {eid for eid, item in items.items() if not item['isTopic']} == {'v320_obj_star'}
+ assert 'v320_star' in items['v320_obj_star']['sources']
+ assert all(term in items['v320_obj_star']['body'] for term in ('后室顶部', '现存石刻星数183颗', '不能证明制图底本在杭州观测'))
+ print('V294 PASS: 38 new linked events, three revised events, four biographies, six topics, one excavated object and two dynasty chapters')
