@@ -6704,6 +6704,103 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV305TangChapterOpensDunhuangPoem() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-zhonghe-recovery-and-guangqi"]
+        reach(chapter, in: app)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v305_obj_poem"]
+        revealAboveTabBar(reading, in: app)
+        shot("v305-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《秦妇吟》敦煌写本"].waitForExistence(timeout: 5))
+        assertReadingText("中和癸卯春三月", also: "秦地的女子", in: app)
+        assertReadingText("天复五年乙丑", also: "张龟", in: app)
+        assertReadingText("P.2700末残", also: "P.3381保存较完整", in: app)
+        shot("v305-dunhuang-poem", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV305ReturnEdictKeepsManuscriptDateAndArchive() {
+        let app = openSearchEvent("还京大赦，改中和五年", id: "v305_guangqi")
+        XCTAssertTrue(app.staticTexts["中和五年三月14日（885）"].exists)
+        openEventGuide("v305_obj_edict", title: "敦煌写本中的僖宗还京大赦诏", in: app)
+        assertReadingText("P.2696出自莫高窟藏经洞", also: "模糊朱印", in: app)
+        assertReadingText("己巳正是十四日", also: "中和五年", in: app)
+        shot("v305-return-edict", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let archive = app.buttons["source_v305_edict_archive"]
+        revealAboveTabBar(archive, in: app)
+        XCTAssertTrue(archive.label.contains("数字藏经洞"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v305_edict_archive"].label.contains("图像与档案"))
+        let catalog = app.buttons["source_v305_catalog"]
+        revealAboveTabBar(catalog, in: app)
+        XCTAssertTrue(catalog.label.contains("国际敦煌项目"))
+        shot("v305-dunhuang-archives", app)
+    }
+
+    @MainActor func testV305ChenSiegeLeadsToZhaoBiography() {
+        let app = openSearchEvent("黄巢与秦宗权合兵围陈州", id: "v305_chen_siege")
+        openEventGuide("v305_obj_city_siege", title: "陈州如何支撑近三百日的围困", in: app)
+        assertReadingText("近郊有资粮的居民入城", also: "编年所写六十里", in: app)
+        assertReadingText("884年四月诸军攻太康和西华", also: "陈州方解围", in: app)
+        shot("v305-chen-siege", app)
+        let person = app.buttons["explore_t_zhaochou"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "赵犨")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["赵犨守陈州时如何安置人和粮"].exists)
+        shot("v305-zhao-chou-longread", app)
+    }
+
+    @MainActor func testV305HuangChaoAccountsKeepDeathAndPresentationSeparate() {
+        let app = openSearchEvent("黄巢在狼虎谷败亡", id: "v305_wolf_valley")
+        openEventGuide("v305_obj_death", title: "黄巢死于狼虎谷，史书为何有异记", in: app)
+        assertReadingText("黄巢先自刎未死", also: "《考异》", in: app)
+        assertReadingText("六月丙午", also: "七月壬午", in: app)
+        shot("v305-huang-chao-accounts", app)
+    }
+
+    @MainActor func testV305SaltOfficeDoesNotImplyTransfer() {
+        let app = openSearchEvent("田令孜兼两池榷盐使", id: "v305_salt_office")
+        openEventGuide("v305_obj_salt", title: "河中两池盐利如何牵动神策军", in: app)
+        assertReadingText("安邑、解县两池曾隶盐铁", also: "本地租税", in: app)
+        assertReadingText("王重荣不走", also: "未成为实际交割", in: app)
+        shot("v305-salt-office", app)
+    }
+
+    @MainActor func testV305GuangqiLunarYearKeepsSearchAndReadingAligned() {
+        let app = openSearchEvent("僖宗再出长安，先赴凤翔", id: "v305_fengxiang_again")
+        XCTAssertTrue(app.staticTexts["光启元年十二月25日（886）"].exists)
+        shot("v305-fengxiang-dual-date", app)
+        openEventGuide("v305_obj_sha", title: "两次沙苑交兵，对手为何不同", in: app)
+        assertReadingText("光启元年河中两池争执后", also: "朱玫、李昌符", in: app)
+        assertReadingText("前者在886年1月底", also: "后者在2月初", in: app)
+        shot("v305-both-shayuan-battles", app)
+    }
+
+    @MainActor func testV305ResidentsReturnAfterRecapture() {
+        let app = openSearchEvent("王徽兼知京兆，招抚流散居民", id: "v305_zhaohui_return")
+        openEventGuide("v305_obj_capital", title: "长安收复后，居民何时能回来", in: app)
+        assertReadingText("次年王徽兼知京兆", also: "户口稍归", in: app)
+        assertReadingText("次年关东诸镇才上表请返", also: "885年春", in: app)
+        shot("v305-changan-returnees", app)
+    }
+
     @MainActor func testV304TangChapterOpensCarvedGuangmingDates() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

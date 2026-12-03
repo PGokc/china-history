@@ -39,7 +39,7 @@ enum SourceProvenance: String {
         let archiveHosts = [
             "nlc.cn", "ncl.edu.tw", "loc.gov", "fjlib.net", "commons.wikimedia.org", "saac.gov.cn",
             "nbdaj.gov.cn", "sdaj.hunan.gov.cn", "library.metro.tokyo.lg.jp", "gpi.culture.tw",
-            "otdo.aa-ken.jp", "bl.uk", "bnf.fr", "digicoll.lib.berkeley.edu"
+            "otdo.aa-ken.jp", "bl.uk", "bnf.fr", "digicoll.lib.berkeley.edu", "e-dunhuang.com"
         ]
         if archiveHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.contains("archive") || sourceHost.hasPrefix("lib.") || sourceHost.hasPrefix("memory.") { return .archive }
 

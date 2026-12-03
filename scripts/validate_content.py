@@ -1756,6 +1756,8 @@ if d['version']>=95:
   expected_sections.append('tang-qianfu-from-daibei-to-guangzhou')
  if d['version']>=278:
   expected_sections.append('tang-guangming-changan-and-chengdu')
+ if d['version'] >= 279:
+  expected_sections.append('tang-zhonghe-recovery-and-guangqi')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7411,3 +7413,53 @@ if d['version'] >= 278:
                                 ('dates', 'pass', 'court', 'cliff', 'fan', 'tax',
                                  'crossing', 'civilians', 'rewards', 'commands', 'switch')]
  print('V278 PASS: 49 events, eleven readings, six biographies, material provenance and two civil-year transitions')
+
+if d['version'] >= 279:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xi = contexts['t_xizong']
+ additions = {identifier for identifier in records if identifier.startswith('v305_')}
+ assert len(additions) == 52 and additions <= set(xi['events'])
+ assert {records[e]['sortYear'] for e in additions} == {883, 884, 885, 886}
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and records[e]['peopleRoles'] for e in additions)
+ for suffix, date in {
+  'return_capital': '中和五年三月12日（885）',
+  'guangqi': '中和五年三月14日（885）',
+  'sha_salt': '光启元年十二月23日（886）',
+  'fengxiang_again': '光启元年十二月25日（886）',
+ }.items():
+  assert records['v305_' + suffix]['year'] == date, suffix
+ assert {e for e in additions if records[e]['sortYear'] == 886} == {'v305_sha_salt', 'v305_fengxiang_again'}
+ assert all(records[e]['lunarYear'] == 885 for e in ('v305_sha_salt', 'v305_fengxiang_again'))
+ reading_terms = {
+  'capital': ('户口稍归', '885年春', '诸道兵争货及纵火'),
+  'poem': ('中和癸卯春三月', 'P.3381', 'P.2700末残', '天复五年乙丑', '张龟'),
+  'city_siege': ('六十里', '近三百日', '太康和西华'),
+  'death': ('六月丙午', '七月壬午', '《考异》', '先自刎未死'),
+  'edict': ('P.2696', '首尾俱缺', '中和五年三月十四日', '己巳正是十四日'),
+  'salt': ('安邑、解县', '王重荣不走', '换帅旨意未成为实际交割'),
+  'sha': ('中和三年初', '朱玫、李昌符', '886年1月底', '2月初'),
+  'shu': ('成都百官无俸', '云安、淯井', '杨师立'),
+  'printing': ('中和三年夏', '重城东南', '樊赏家历'),
+  'offices': ('杨彦洪', '史敬思', '遣人和解'),
+  'guards': ('牛勖', '884年十一月', '随驾五都'),
+ }
+ for suffix, terms in reading_terms.items():
+  identifier = 'v305_obj_' + suffix
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6, identifier
+  assert item['dynasties'] == ['tang'] and len(item['sources']) >= 3, identifier
+  assert all(term in item['body'] for term in terms), identifier
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ assert {'v305_poem', 'v305_poem_study', 'v305_catalog'} <= set(items['v305_obj_poem']['sources'])
+ assert {'v305_edict_archive', 'v305_catalog', 'v305_old'} <= set(items['v305_obj_edict']['sources'])
+ for pid in ('t_zhaochou', 't_shipu', 't_qinzongquan', 't_wanghui_xizong', 't_gaorenhou', 't_weizhuang'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v305_')]
+  assert pid in xi['people'] and len(chapters) == 6, pid
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 500, pid
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters), pid
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-zhonghe-recovery-and-guangqi')
+ assert chapter['readings'] == ['v305_obj_' + suffix for suffix in reading_terms]
+ print('V279 PASS: 52 dated events, eleven readings, six biographies, Dunhuang witnesses and the Guangqi civil-year transition')
