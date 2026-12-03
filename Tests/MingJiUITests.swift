@@ -6736,6 +6736,81 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV319YouzhouLinksTwoAccountsOfTheMutinyAndRelief() {
+        let app = openSearchEvent("祁沟关新募军哗变", id: "v319_qigou")
+        XCTAssertTrue(app.staticTexts["天祐十四年二月15—16日（917）"].exists)
+        assertReadingText("翌晨杀存矩", also: "为众所拥", in: app)
+        openEventGuide("v319_obj_youzhou", title: "幽州如何从征马之乱走到两路来援", in: app)
+        assertReadingText("卖十牛换一战马", also: "变卖家产", in: app)
+        assertReadingText("庚子过大房岭", also: "暑雨时太祖先班师", in: app)
+        shot("v319-youzhou", app)
+    }
+
+    @MainActor func testV319HuliuCarriesLunarDecemberIntoTheCivilYear() {
+        let app = openSearchEvent("胡柳陂之战", id: "v319_huliu")
+        XCTAssertTrue(app.staticTexts["天祐十五年十二月24日（919）"].exists)
+        shot("v319-huliu-date", app)
+        openEventGuide("v319_obj_yellow", title: "黄河冰、水与营垒为何不断改变梁晋攻守", in: app)
+        assertReadingText("晋军辎重队列被冲散", also: "傍晚转而击退梁军", in: app)
+        assertReadingText("魏博白丁、守城临时所需的市人", also: "双方伤亡都重", in: app)
+        shot("v319-yellow-river", app)
+    }
+
+    @MainActor func testV319WuTaxReadingKeepsTheThreeChangesDistinct() {
+        let app = openSearchEvent("吴减旧欠与丁口钱", id: "v319_new_tax")
+        openEventGuide("v319_obj_wutax", title: "广陵政变之后，徐知诰怎样改变吴的赋税", in: app)
+        assertReadingText("主张免丁口钱", also: "谷、帛缴纳", in: app)
+        assertReadingText("并奉吴王命免除部分旧欠", also: "变卖自己的产品", in: app)
+        shot("v319-wu-tax", app)
+    }
+
+    @MainActor func testV319QianzhouReadingConnectsRiverPilotsAndSeaTribute() {
+        let app = openSearchEvent("虔州失守后，吴越入梁贡使", id: "v319_route_sea")
+        openEventGuide("v319_obj_qianzhou", title: "虔州为什么先议解围，随后又被吴占领", in: app)
+        assertReadingText("熟悉赣石水道的水工", also: "军队很快行抵城外", in: app)
+        assertReadingText("改从海道往登、莱", also: "十一月虔州失守", in: app)
+        shot("v319-qianzhou", app)
+    }
+
+    @MainActor func testV319YonglingJadeTextCorroboratesBurialDate() {
+        let app = openSearchEvent("前蜀葬王建于永陵", id: "v319_bury_wang")
+        XCTAssertTrue(app.staticTexts["光天元年十一月3日（918）"].exists)
+        openEventGuide("v319_obj_yongling_jade", title: "成都永陵出土王建玉哀册", in: app)
+        assertReadingText("光天元年六月壬寅朔", also: "壬申为初三", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let education = app.buttons["source_v319_jade"]
+        revealAboveTabBar(education, in: app)
+        XCTAssertTrue(education.label.contains("香港教育局"))
+        shot("v319-yongling-jade", app)
+    }
+
+    @MainActor func testV319SouthernHanStoneDistinguishesTheTwoGuangtianEras() {
+        let app = openSearchEvent("刘岩在番禺称帝", id: "v319_great_yue")
+        XCTAssertTrue(app.staticTexts["乾亨元年八月16日（917）"].exists)
+        openEventGuide("v319_obj_kangling_stone", title: "南汉康陵高祖哀册文碑", in: app)
+        assertReadingText("卒于南汉大有十五年", also: "都是公元942年", in: app)
+        assertReadingText("前蜀王建玉哀册", also: "却是918年", in: app)
+        shot("v319-kangling-stele", app)
+    }
+
+    @MainActor func testV319DelingSearchShowsLiuYinAndTheArchaeologicalSite() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("刘隐德陵")
+        let tomb = app.buttons["search_tomb_v319_han_deling"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("南汉德陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 5))
+        assertReadingText("竖穴土坑砖室结构", also: "由其弟建国后追号", in: app)
+        shot("v319-deling", app)
+    }
+
     @MainActor func testV318WeiboMutinyLinksFamilyTransfersToTheNewGarrison() {
         let app = openSearchEvent("魏州军户怨迁", id: "v318_mutiny")
         XCTAssertTrue(app.staticTexts["乾化五年三月29日（915）"].exists)

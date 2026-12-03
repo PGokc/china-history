@@ -54,7 +54,9 @@ for p in people.values():
 assert people['houcong']['parent']=='youyuan' and people['youyuan']['kind']!='皇帝'
 assert people['yunwen']['parent']=='biao' and people['biao']['parent']=='yuanzhang'
 assert people['gaoxu']['parent']==people['gaochi']['parent']=='di'
-assert legacy_emperors<={t['person'] for t in d['tombs']}<=emperors
+# Liu Yin was posthumously honored as an emperor without having reigned as one.
+posthumous_tomb_owners = {'t_liuyin_qinghai'} if d['version'] >= 293 else set()
+assert legacy_emperors <= {t['person'] for t in d['tombs']} <= emperors | posthumous_tomb_owners
 assert len({t['person'] for t in d['tombs']})==len(d['tombs'])
 assert len([t for t in d['tombs'] if t['area']=='北京 · 明十三陵'])==13
 assert next(t for t in d['tombs'] if t['person']=='yunwen')['area']=='尚无定论'
@@ -1799,6 +1801,8 @@ if d['version']>=96:
   expected.extend(['fd-liang-court-hebei','fd-shu-southern-913'])
  if d['version']>=292:
   expected.extend(['fd-weibo-915','fd-routes-and-shence'])
+ if d['version']>=293:
+  expected.extend(['fd-youzhou-huliu-918','fd-southern-918'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -8095,3 +8099,53 @@ if d['version'] >= 292:
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(eid in event['objects'] for event in records.values()) for eid, item in items.items())
  print('V292 PASS: 44 linked events, four biographies, six topics, the Liao stele site and two winter rollovers')
+
+if d['version'] >= 293:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v319_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v319_')}
+ assert len(records) == 44 and len(items) == 8
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and 'v307_calendar' in row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for name, date in {
+  'qigou': '天祐十四年二月15—16日（917）', 'relief': '天祐十四年八月24日（917）',
+  'great_yue': '乾亨元年八月16日（917）', 'intercalary': '天汉元年闰十月2日（917）',
+  'guangtian': '天汉元年十二月8日（918）', 'yangliu': '天祐十四年十二月23日（918）',
+  'wang_death': '光天元年六月1日（918）', 'wang_accession': '光天元年六月2日（918）',
+  'bury_wang': '光天元年十一月3日（918）', 'qiande': '光天元年十二月22日（919）',
+  'huliumi': '天祐十五年十二月23日（919）', 'huliu': '天祐十五年十二月24日（919）',
+ }.items():
+  assert records['v319_' + name]['year'] == date, name
+ rollovers = {row['id'].removeprefix('v319_'): row['lunarYear'] for row in records.values() if 'lunarYear' in row}
+ assert rollovers == dict.fromkeys(('liu_end', 'guangtian', 'yangliu', 'cancel_rites'), 917) | dict.fromkeys(
+  ('xie_dead', 'qiande', 'huliumi', 'huliu', 'market_wall'), 918)
+ assert all('十二月' in row['year'] and row['sortYear'] == row['lunarYear'] + 1
+            for row in records.values() if 'lunarYear' in row)
+ assert not records.keys() & set(contexts['fd_cunxu']['events'])
+ for pid, names in {
+  'fd_fs_wangjian': ('wang_death', 'fiscal_last'),
+  'fd_fs_wangyan': ('wang_accession', 'bury_wang'),
+  'fd_sh_liu_yan': ('great_yue', 'han_name'),
+  'fd_wu_longyan': ('new_tax', 'qian_fall'),
+  's_liao_taizu': ('xinzhou', 'long_yan'),
+ }.items():
+  assert {'v319_' + name for name in names} <= set(contexts[pid]['events']), pid
+ for pid in ('fd_luwenjin', 'fd_xieyanzhang', 'fd_tanquanbo', 'fd_xuzhixun'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', section['text'])) for section in sections) >= 620
+ five = next(row for row in d['dynastyProfiles'] if row['id'] == 'five_dynasties')
+ linked = [item for row in five['sections'] if row['id'] in {'fd-youzhou-huliu-918', 'fd-southern-918'}
+           for item in row['readings']]
+ assert len(linked) == len(items) and set(linked) == items.keys()
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(eid in event['objects'] for event in records.values()) for eid, item in items.items())
+ assert {eid for eid, item in items.items() if not item['isTopic']} == {'v319_obj_yongling_jade', 'v319_obj_kangling_stone'}
+ assert all(phrase in items['v319_obj_yongling_jade']['body'] for phrase in ('十一月初三', '壬申为初三'))
+ assert all(phrase in items['v319_obj_kangling_stone']['body'] for phrase in ('南汉大有十五年', '942年', '918年'))
+ tombs = {row['id']: row for row in d['tombs']}
+ assert tombs['v319_han_kangling']['person'] == 'fd_sh_liu_yan'
+ assert tombs['v319_han_deling']['person'] == 't_liuyin_qinghai' and '竖穴土坑砖室' in tombs['v319_han_deling']['body']
+ assert 't_liuyin_qinghai' not in counts
+ print('V293 PASS: 44 linked events, four biographies, six topics, two funerary texts, two dynasty chapters and nine winter rollovers')
