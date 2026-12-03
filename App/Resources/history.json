@@ -1,5 +1,5 @@
 {
-  "version": 294,
+  "version": 295,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12280,7 +12280,13 @@
         "v315_luo",
         "v318_kong",
         "v318_liu_old",
-        "v316_dez"
+        "v316_dez",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12312,7 +12318,10 @@
         "v317_liang",
         "v315_luo",
         "v318_kong",
-        "v318_liu_old"
+        "v318_liu_old",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
       ],
       "dynasty": "five_dynasties"
     },
@@ -34447,7 +34456,10 @@
         "v308_old",
         "v308_new",
         "v308_north_bios",
-        "v307_li_bio"
+        "v307_li_bio",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
       ]
     },
     {
@@ -34644,7 +34656,10 @@
         "v308_next",
         "v309_chengye",
         "v309_chengye_old",
-        "v309_old"
+        "v309_old",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
       ]
     },
     {
@@ -36113,6 +36128,90 @@
         "v318_chron18",
         "v320_chron",
         "v308_wu"
+      ]
+    },
+    {
+      "id": "fd_zhangwenli",
+      "name": "张文礼",
+      "call": "原名张文礼，入王镕军府后曾名王德明",
+      "summary": "曾入成德为王镕养子，掌军务。921年王镕被亲军所杀后主军府，同年赵州失守后病逝。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
+      ]
+    },
+    {
+      "id": "fd_wangdu",
+      "name": "王都",
+      "call": "由养子掌新军，继而控制义武军府",
+      "summary": "王处直养子，文献载早名刘云郎。921年囚王处直，自领留后，此后同后唐以婚姻结援。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog"
+      ]
+    },
+    {
+      "id": "fd_licunjin",
+      "name": "李存进",
+      "call": "从德胜浮梁到东垣渡围城的晋将",
+      "summary": "振武节度使，曾在德胜用苇索连接巨舰架桥。922年接掌镇州围军，在东垣渡战死。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_jin_bio",
+        "v318_chron18"
+      ]
+    },
+    {
+      "id": "fd_guochongtao",
+      "name": "郭崇韬",
+      "call": "由晋王中门副使到后唐枢密使",
+      "summary": "晋王李存勖僚佐，经历望都、魏州建制与入汴，923年与张居翰同为枢密使。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v321_guo_bio"
       ]
     }
   ],
@@ -52874,6 +52973,78 @@
       "title": "奈良文化财研究所学报第102册",
       "url": "https://sitereports.nabunken.go.jp/files/attach/54/54283/132169_1_%E6%96%87%E5%8C%96%E8%B2%A1%E8%AB%96%E5%8F%A2.pdf#page=198",
       "note": "列出吴越墓星图考古报告与研究，便于追查比较材料。"
+    },
+    {
+      "id": "v321_tang",
+      "title": "《资治通鉴》卷二七二·后唐纪一",
+      "url": "https://zh.wikisource.org/zh/資治通鑑/卷272",
+      "note": "记同光建国、汴洛军政、杨刘至中都的行军与各地反应。"
+    },
+    {
+      "id": "v321_jin_old",
+      "title": "《旧五代史》卷二十九·唐庄宗纪三",
+      "url": "https://zh.wikisource.org/zh-hans/旧五代史/卷29",
+      "note": "列同光以前晋军、镇州及契丹诸事，可与编年相校。"
+    },
+    {
+      "id": "v321_tang_old",
+      "title": "《旧五代史》卷三十·唐庄宗纪四",
+      "url": "https://zh.wikisource.org/zh-hans/旧五代史/卷30",
+      "note": "载魏州即位、称大唐、同光建制及后梁覆亡。"
+    },
+    {
+      "id": "v321_liang_old",
+      "title": "《旧五代史》卷十·梁末帝纪下",
+      "url": "https://zh.wikisource.org/zh-hans/旧五代史/卷10",
+      "note": "从梁廷一侧查龙德至汴州易手的任命、劳役及守城。"
+    },
+    {
+      "id": "v321_wang_new",
+      "title": "《新五代史》卷三十九·王镕与王处直",
+      "url": "https://zh.wikisource.org/zh-hans/新五代史/卷39",
+      "note": "载两镇王氏、张文礼与王都，记王处直遭杀的一说。"
+    },
+    {
+      "id": "v321_jin_bio",
+      "title": "《旧五代史》卷五十三·李存进传",
+      "url": "https://zh.wikisource.org/zh-hans/旧五代史/卷53",
+      "note": "载本姓孙、德胜造浮梁及东垣渡营垒，赴镇州的月份可与编年对读。"
+    },
+    {
+      "id": "v321_guo_bio",
+      "title": "《旧五代史》卷五十七·郭崇韬传",
+      "url": "https://zh.wikisource.org/zh-hans/旧五代史/卷57",
+      "note": "载雁门出身、行台任职、后唐主兵政及赴蜀。"
+    },
+    {
+      "id": "v321_study",
+      "title": "萧婷（Angela Schottenhammer）《王处直墓志铭的再考察》",
+      "url": "https://lirias.kuleuven.be/server/api/core/bitstreams/c8fd1065-2d79-4d7b-a0d8-dcbb93c6bd25/content",
+      "note": "考察墓志文字、家族身世、镇帅易手与墓志的文学写法。"
+    },
+    {
+      "id": "v321_county",
+      "title": "曲阳县志·王处直墓发掘保护",
+      "url": "https://www.quyang.gov.cn/d/fangzhiquyang/6995.html",
+      "note": "记考古发掘出土墓志、生肖石刻和双室墓发掘后回填。"
+    },
+    {
+      "id": "v321_four_spirits",
+      "title": "复旦大学文史研究院·陆扬谈节度使墓葬",
+      "url": "https://iahs.fudan.edu.cn/info/1163/3281.htm",
+      "note": "讲座记王处直墓志置于前室中央，志盖周围有四神像，可与甬道和后室浮雕对照。"
+    },
+    {
+      "id": "v321_excavation_catalog",
+      "title": "《五代王处直墓》发掘报告书目",
+      "url": "https://catalog.library.metro.tokyo.lg.jp/iLisvirtual/?autoMode=1&count=50&holcd=4000069567&keycode=1&type=1",
+      "note": "河北省文物研究所、保定市文物管理处编，文物出版社1998年出版，附墓志录文。"
+    },
+    {
+      "id": "v321_cultural",
+      "title": "中国国家博物馆·从王处直墓看古代墓葬门神",
+      "url": "https://www.chnmuseum.cn/yj/xscg/xslw/202012/t20201216_248505.shtml",
+      "note": "考察彩绘天王石刻与墓葬空间、时代关系。"
     }
   ],
   "relations": [
@@ -74606,25 +74777,33 @@
     },
     {
       "id": "v54_p02",
-      "year": "923",
+      "year": "同光元年十月9日（923）",
       "sortYear": 923,
-      "title": "后唐灭后梁",
-      "body": "李存勖攻入开封，后梁灭亡。",
-      "impact": "政权名义变化之后，军镇、官僚和地方控制仍需重新组合。",
+      "title": "后唐军入大梁，后梁灭亡",
+      "body": "李嗣源军至大梁封丘门，王瓒开门降。李存勖同日入城，部分梁文武暂复原职。",
+      "impact": "后梁都城易手后，段凝等另率在外人马于壬午请降。唐廷随后仍须接收各地任命和物资。",
       "people": [
         "fd_cunxu",
+        "fd_siyuan",
         "fd_youzheng"
       ],
       "peopleRoles": {
-        "fd_cunxu": "相关行动者或在位者",
-        "fd_youzheng": "相关行动者或在位者"
+        "fd_cunxu": "同日入大梁",
+        "fd_siyuan": "领先到达并入城",
+        "fd_youzheng": "入城前一日已死"
       },
       "sources": [
-        "v54_zztj",
-        "v54_new"
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v321_obj_beyond_river",
+        "v321_obj_courts"
+      ]
     },
     {
       "id": "v54_p03",
@@ -75494,7 +75673,11 @@
         "v54_new"
       ],
       "kind": "历史事件",
-      "category": "社会"
+      "category": "社会",
+      "objects": [
+        "v321_obj_chengde",
+        "v321_obj_beyond_river"
+      ]
     },
     {
       "id": "v54_s03",
@@ -75809,47 +75992,59 @@
     },
     {
       "id": "v54_reign_fd_youzheng_b",
-      "year": "923",
+      "year": "龙德三年十月8日（923）",
       "sortYear": 923,
-      "title": "朱友贞统治终结",
-      "body": "朱友贞在923年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "朱友贞在大梁死于后唐入城之前",
+      "body": "唐军进逼，援军未至。朱友贞令皇甫麟杀己，皇甫麟随后自杀。翌日开封尹王瓒开门，唐军入城。",
+      "impact": "登坛建唐是同年四月。朱友贞之死、唐军入城及余军降附则都发生在十月。",
       "people": [
         "fd_youzheng",
-        "fd_yougui"
+        "fd_cunxu"
       ],
       "peopleRoles": {
-        "fd_youzheng": "本政权在位者或前任",
-        "fd_yougui": "本政权在位者或前任"
+        "fd_youzheng": "在大梁宫城死",
+        "fd_cunxu": "军队正推进大梁"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v321_obj_beyond_river"
+      ]
     },
     {
       "id": "v54_reign_fd_cunxu_a",
-      "year": "923",
+      "year": "同光元年四月25日（923）",
       "sortYear": 923,
-      "title": "李存勖进入统治序列",
-      "body": "灭后梁并迁都洛阳，后因军变遇害",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "李存勖在魏州牙城南即位，定国号大唐",
+      "body": "李存勖在魏州筑坛祭告，即皇帝位，大赦改元同光，任中书、门下、枢密、租庸等职。",
+      "impact": "后世称后唐。建国当时尚未攻入大梁，同一年十月后梁才灭亡。",
       "people": [
         "fd_cunxu",
-        "fd_youzheng"
+        "fd_guochongtao",
+        "fd_siyuan"
       ],
       "peopleRoles": {
-        "fd_cunxu": "本政权在位者或前任",
-        "fd_youzheng": "本政权在位者或前任"
+        "fd_cunxu": "在魏州即皇帝位",
+        "fd_guochongtao": "与张居翰同任枢密使",
+        "fd_siyuan": "随后率部取郓州"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v321_obj_founding"
+      ]
     },
     {
       "id": "v54_reign_fd_cunxu_b",
@@ -213618,7 +213813,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v320_obj_rivers"
+        "v320_obj_rivers",
+        "v321_obj_beyond_river"
       ],
       "year": "天祐十六年正月（919）",
       "sortYear": 919
@@ -213729,7 +213925,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v320_obj_river_war"
+        "v320_obj_river_war",
+        "v321_obj_courts"
       ],
       "year": "贞明五年三月（919）",
       "sortYear": 919
@@ -214004,7 +214201,9 @@
         "v307_calendar"
       ],
       "objects": [
-        "v320_obj_rivers"
+        "v320_obj_rivers",
+        "v321_obj_chengde",
+        "v321_obj_beyond_river"
       ],
       "year": "贞明五年八月（919）",
       "sortYear": 919
@@ -214599,7 +214798,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v320_obj_tongzhou"
+        "v320_obj_tongzhou",
+        "v321_obj_beyond_river"
       ],
       "year": "天祐十七年九月（920）",
       "sortYear": 920
@@ -214714,6 +214914,1346 @@
       "year": "乾德二年十二月6日（921）",
       "sortYear": 921,
       "lunarYear": 920
+    },
+    {
+      "id": "v321_persuasion",
+      "title": "吴、蜀致书劝晋王称帝，张承业反对",
+      "body": "杨溥、王衍等人劝李存勖称帝。张承业从晋阳赶到魏州进谏，主张先灭梁、再议立唐后。",
+      "impact": "争议在于用什么方式继承唐朝名义。所记说辞是史家传文，不能当成现场记录。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "t_zhangchengye",
+        "fd_wu_pu",
+        "fd_fs_wangyan"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "接到劝进书",
+        "t_zhangchengye": "来魏州谏止",
+        "fd_wu_pu": "遣使致书",
+        "fd_fs_wangyan": "遣使致书"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding"
+      ],
+      "year": "天祐十八年正月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_guard_pay",
+      "title": "镇州亲军迟未获给赐",
+      "body": "王镕清算亲军旧部后，遇诸军获给赐，亲军一部迟未得到。张文礼乘众惧出言鼓动。",
+      "impact": "给赐分配和清算预期同时影响亲兵的选择，编年未留下领赏明细。 兵变发生于同月，史载给赐在兵变之前。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "t_wangrong_chengde",
+        "fd_zhangwenli"
+      ],
+      "peopleRoles": {
+        "t_wangrong_chengde": "执掌成德军府",
+        "fd_zhangwenli": "以军心不安鼓动亲兵"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年二月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_chengde_mutiny",
+      "title": "镇州亲军杀王镕，张文礼复原姓名",
+      "body": "夜间亲军入赵王府杀王镕，焚毁府第。此前曾名王德明的张文礼在军变后主府，恢复原来的姓名。",
+      "impact": "王镕为赵王、成德节度使。张文礼先以养子受命办军，夺府之后才向晋请求任命。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "t_wangrong_chengde",
+        "fd_zhangwenli",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "t_wangrong_chengde": "在军变中遇害",
+        "fd_zhangwenli": "主军府并复姓张",
+        "fd_cunxu": "随后被报知变故"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年二月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_wu_era",
+      "title": "吴王杨溥改元顺义",
+      "body": "杨溥上年即吴王位，本年二月改元顺义。此时还以吴国王名义办事。",
+      "impact": "改元与920年继位、927年称帝分别记在不同年月。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "作为吴王改元",
+        "fd_xuwen": "任吴大丞相"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts",
+        "v320_obj_wu_state"
+      ],
+      "year": "顺义元年二月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_prisoners",
+      "title": "吴与吴越分别归还钱镒和李涛",
+      "body": "吴送归吴越王从弟钱镒，吴越送回吴将李涛。两人此前分别被对方俘获，归还后又各得任职。",
+      "impact": "这是919年无锡俘虏归还后的另一次交换，具体归还者和时间均有别。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_xuwen",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "在位吴王",
+        "fd_xuwen": "重新授李涛军职",
+        "fd_wy_qianliu": "归还李涛并授钱镒军职"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts",
+        "v320_obj_river_war"
+      ],
+      "year": "顺义元年三月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_first_jiedu",
+      "title": "晋王暂授张文礼成德留后",
+      "body": "张文礼遣使报告镇州变乱，请求节钺。晋方在黄河尚与后梁相持，四月承制授留后。",
+      "impact": "留后是暂主军府的名号。八月符习所获同名任命发生在两军已经交恶之后。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhangwenli",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_zhangwenli": "得到成德留后任命",
+        "fd_cunxu": "命卢质承制授职"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年四月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_liang_era",
+      "title": "后梁改元龙德",
+      "body": "五月朔朱友贞改元龙德。此时李存勖一方仍以天祐纪年。",
+      "impact": "后梁末年与晋、吴、前蜀等政权同时使用各自年号，读同一事件须随政权和材料核对。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_youzheng",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "颁布龙德新年号",
+        "fd_cunxu": "仍沿用天祐"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding"
+      ],
+      "year": "龙德元年五月1日（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_liuxun_death",
+      "title": "刘鄩离开军中，在洛阳去世",
+      "body": "刘鄩同州失利后请求解兵柄。编年称梁廷许他赴西都就医，后暗命留守张宗奭毒杀。",
+      "impact": "唐庄宗纪将刘鄩死归因于战败后忧病。两种因果叙述不同，可与刘鄩早先在同州的军史分开读。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "t_liuxun_yanzhou",
+        "fd_youzheng",
+        "fd_zhuyouqian"
+      ],
+      "peopleRoles": {
+        "t_liuxun_yanzhou": "离前线后在西都去世",
+        "fd_youzheng": "处置刘鄩",
+        "fd_zhuyouqian": "刘鄩此前所攻河中节帅"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding",
+        "v320_obj_tongzhou"
+      ],
+      "year": "龙德元年五月2日（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_envoys",
+      "title": "张文礼向契丹与后梁联络援兵",
+      "body": "张文礼已受晋命，另外借卢文进联络契丹，并向后梁请发军。梁廷认为兵力仍需用于河上，未批准。",
+      "impact": "《通鉴》并记晋方收到藏在蜡丸等物中的书信，这是张方多边求援的线索。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhangwenli",
+        "fd_luwenjin",
+        "fd_youzheng",
+        "fd_jingxiang"
+      ],
+      "peopleRoles": {
+        "fd_zhangwenli": "向两面请援",
+        "fd_luwenjin": "被用作联络途径",
+        "fd_youzheng": "收到请兵",
+        "fd_jingxiang": "建议后梁出援"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde",
+        "v321_obj_dingzhou"
+      ],
+      "year": "天祐十八年七月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_second_jiedu",
+      "title": "晋改授符习成德留后，命诸军北进",
+      "body": "原成德旧将符习在德胜，不愿回张文礼手中，晋王改以他为留后，又命阎宝和史建瑭协助。",
+      "impact": "符习所部起先在河北南部的行营，受职后才随军北上。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_zhangwenli"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "发令北进",
+        "fd_zhangwenli": "当时仍据镇州"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年八月7日（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_zhaozhou",
+      "title": "赵州先向晋军降，镇州仍由张氏固守",
+      "body": "晋军取得赵州，仍用来降的王铤为刺史。张文礼本来患疽，闻讯后病死，子张处瑾暂隐丧而继续守镇州。",
+      "impact": "赵州先降、张氏承守与围镇州接续发生。成德辖区的州县易手各有过程。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhangwenli",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_zhangwenli": "在赵州被取后去世",
+        "fd_cunxu": "使降将仍守赵州"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年八月11日（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_ring_first",
+      "title": "晋军越滹沱，围住镇州",
+      "body": "从赵州北上之后，围军渡过滹沱，决漕渠灌城。镇州守军坚持抵抗，晋将史建瑭中箭死于围城期间。",
+      "impact": "这次初围之后仍有多场出城求粮和攻守的变动，不能与922年九月取城合并。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_zhangwenli"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "组织围城",
+        "fd_zhangwenli": "其子张处瑾据城拒晋"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十八年九月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_qicheng",
+      "title": "晋在戚城设伏，击退戴思远",
+      "body": "后梁准备趁晋围镇州袭德胜。李存勖命李嗣源在戚城设伏、李存审守德胜，梁军进战后退至杨村。",
+      "impact": "晋的河北北部与黄河防线互相牵制。伤亡数是编年所载，不能作军中完整统计。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_siyuan",
+        "fd_licunshen",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "处理南北两线兵力",
+        "fd_siyuan": "在戚城带兵",
+        "fd_licunshen": "据守德胜",
+        "fd_youzheng": "在位时梁兵北出"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde",
+        "v320_obj_rivers"
+      ],
+      "year": "天祐十八年十月7日（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_ding_coup",
+      "title": "王都囚王处直，自领义武军留后",
+      "body": "王处直请其子王郁联络契丹以解镇州之围，许以继承；掌新军的养子王都囚禁王处直，夺得定州军府。",
+      "impact": "唐庄宗纪在十月辛酉记奏报。事发确日未由这条奏报单独证实。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wangdu",
+        "t_wangchuzhi"
+      ],
+      "peopleRoles": {
+        "fd_wangdu": "据定州自领留后",
+        "t_wangchuzhi": "被囚于西第"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v320_liao",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_dingzhou",
+        "v321_obj_epitaph"
+      ],
+      "year": "天祐十八年十月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_wu_suburb",
+      "title": "杨溥祀南郊，以吴太祖配祭",
+      "body": "徐温主张吴王应祀天，军府中有人顾虑花费。杨溥郊祭，以太祖配祀，翌日大赦。",
+      "impact": "两书都把吴王郊祀记在冬十一月。编年所载日干支与唐五代朔日表不能直接对齐，故只标月份。礼费争论有传文，未见支出总账。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_xuwen",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "主祭",
+        "fd_xuwen": "提出郊祀",
+        "fd_wu_xingmi": "获配祭"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts"
+      ],
+      "year": "顺义元年十一月（921）",
+      "sortYear": 921
+    },
+    {
+      "id": "v321_liao_south",
+      "title": "契丹南攻幽州，继而取涿州",
+      "body": "在王郁等请援后，契丹军先攻幽州，李绍宏固守。契丹再进围并取涿州，兵临定州时王都向晋告急。",
+      "impact": "据《通鉴》辛未攻幽州，这个月已入公元922年。《辽史》又从上年冬的入关记另一套军事起讫。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "s_liao_taizu",
+        "fd_wangdu",
+        "fd_cunxu",
+        "fd_luwenjin"
+      ],
+      "peopleRoles": {
+        "s_liao_taizu": "率军南下",
+        "fd_wangdu": "向晋请援",
+        "fd_cunxu": "从镇州分兵",
+        "fd_luwenjin": "参与先前的请师联络"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v320_liao",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_dingzhou"
+      ],
+      "year": "天祐十八年十二月20日（922）",
+      "sortYear": 922,
+      "lunarYear": 921
+    },
+    {
+      "id": "v321_west_house",
+      "title": "王都到西第探视被囚的王处直",
+      "body": "《通鉴》在正月朔记王都到西第省视，与王处直发生冲突，随后叙王处直忧愤而卒。《新五代史》另写遭杀。",
+      "impact": "同一墓志系王处直之卒于923年正月十八。这条正月朔日期用于探视，未拿来当他的确切卒日。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_wangdu",
+        "t_wangchuzhi"
+      ],
+      "peopleRoles": {
+        "fd_wangdu": "前往西第",
+        "t_wangchuzhi": "仍遭软禁"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_dingzhou",
+        "v321_obj_epitaph"
+      ],
+      "year": "天祐十九年正月1日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_wangdu_battle",
+      "title": "晋军抵新城，继与契丹战于望都",
+      "body": "晋王进至新城南，郭崇韬等主张应战。晋军在新城、沙河及望都一带接续交兵，李嗣昭从旁救援，契丹北撤。",
+      "impact": "甲午是抵新城的日次；后续望都交兵并非全在同日。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_wangdu",
+        "s_liao_taizu",
+        "fd_guochongtao",
+        "fd_lisizhao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "自镇州分军应援",
+        "fd_wangdu": "守定州请援",
+        "s_liao_taizu": "统契丹南军",
+        "fd_guochongtao": "在行军中献议",
+        "fd_lisizhao": "参加接战"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v320_liao",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_dingzhou"
+      ],
+      "year": "天祐十九年正月13日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_north_fort",
+      "title": "戴思远围德胜北城，晋王由幽州回援",
+      "body": "契丹仍在北面牵动晋军时，后梁戴思远围德胜北城。李存审等固守，晋王闻告从幽州出发，梁军撤去。",
+      "impact": "编年记晋王二月回援；唐庄宗纪叙此战接在正月战契丹之下。两地攻守相互牵制。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_licunshen",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "自幽州回师",
+        "fd_licunshen": "守德胜北城",
+        "fd_youzheng": "在位时梁军围城"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde",
+        "v320_obj_rivers"
+      ],
+      "year": "天祐十九年二月（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_hunger",
+      "title": "镇州城中食尽，出围求粮",
+      "body": "围军筑垒并决滹沱水环城，城内缺粮。有人出求食，接续出城的守军攻破长围，取晋军遗留的粮秣。",
+      "impact": "这是围城中一次粮道逆转，阎宝后来被换任。编年所列人数只能作为这段叙事的线索。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_lisizhao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "随后调整围城主帅",
+        "fd_lisizhao": "受命接替阎宝"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年三月26日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_sizhao_death",
+      "title": "李嗣昭在截粮接战中受伤去世",
+      "body": "为截住镇州迎粮队伍，围军在九门附近设伏。李嗣昭交兵时中箭，晚间死于营中，临终将泽潞军务托付任圜。",
+      "impact": "嗣昭遗命之后，其子又护丧返潞州。前线接管与潞州军府继任并非同一个动作。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_lisizhao",
+        "fd_cunxu",
+        "fd_licunjin"
+      ],
+      "peopleRoles": {
+        "fd_lisizhao": "中箭后战死",
+        "fd_cunxu": "另派将接督围军",
+        "fd_licunjin": "随后接掌镇州围军"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年四月24日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_luzhou",
+      "title": "李嗣昭诸子拥丧返潞州，李继韬掌军府",
+      "body": "晋王命护丧归葬晋阳，嗣昭诸子等拥丧返潞州。李继韬拘兄继俦，经晋王许可为安义留后。",
+      "impact": "旧军改名安义后仍以泽、潞为主要控制地，次年继韬归梁，军名又变。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_lisizhao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "改昭义为安义并准留后",
+        "fd_lisizhao": "其身后出现两处接管"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde",
+        "v321_obj_founding"
+      ],
+      "year": "天祐十九年四月（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_east_camp",
+      "title": "李存进在东垣渡夹滹沱设营垒",
+      "body": "据编年，李存进到镇州一带，在东垣渡的河两侧筑垒。本传把他接替嗣昭一事记到七月，另载营垒筑法。",
+      "impact": "在营地筑墙与领到招讨使任命可能有不同时间；保留编年所载的到达月日。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_licunjin",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_licunjin": "营夹滹沱",
+        "fd_cunxu": "置北面招讨"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_jin_bio",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年五月6日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_weizhou_stores",
+      "title": "卫州失守，晋在河侧的军储减少",
+      "body": "段凝等夜渡攻取卫州。编年说守方此前向城兵取月课、使其归家，梁军其后再夺淇门等地。",
+      "impact": "编年估称晋军损失接近军储三成，未列物类与逐仓数。军储减少同州县失守相联系。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_youzheng",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "在位时梁夺卫州",
+        "fd_cunxu": "晋方失守数处仓供要地"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde",
+        "v321_obj_beyond_river"
+      ],
+      "year": "龙德二年八月（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_east_death",
+      "title": "张处球袭东垣渡，李存进战死",
+      "body": "镇州兵直至东垣营门，晋骑随后夹击，李存进在渡桥一带战死。晋王再命李存审接手。",
+      "impact": "戊寅为九月朔。换帅之后直到夜间内应入城，才见围城结束。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_licunjin",
+        "fd_licunshen",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_licunjin": "在渡桥战死",
+        "fd_licunshen": "继任围军主帅",
+        "fd_cunxu": "改任招讨使"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_jin_bio",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年九月1日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_chengde_entry",
+      "title": "镇州夜纳晋军，次晨完全失守",
+      "body": "城中粮尽。丙午夜晋军得到城内接应，分批登城，天明毕入。张处瑾兄弟和家属被擒。",
+      "impact": "《通鉴》称李再丰内应，唐庄宗纪详记投缒者为李再丰之子李冲。九月二十九日记的是接应之夜。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_licunshen",
+        "fd_cunxu",
+        "t_wangrong_chengde"
+      ],
+      "peopleRoles": {
+        "fd_licunshen": "督军入城",
+        "fd_cunxu": "随后兼领成德",
+        "t_wangrong_chengde": "其遗骸后来获收葬"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年九月29日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_chengde_office",
+      "title": "晋王兼领成德，旧将符习另受任",
+      "body": "城下后拟以旧将符习领成德，符习以未葬故帅王镕辞。镇人请晋王兼领，符习后来授天平和东南面招讨。",
+      "impact": "前一年的成德留后和夺城以后节度使的任命在不同时点。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "t_wangrong_chengde"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "兼成德节度使",
+        "t_wangrong_chengde": "故帅，旧部收葬"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_chengde"
+      ],
+      "year": "天祐十九年九月（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_chengye_death",
+      "title": "河东监军张承业去世，曹夫人亲往行服",
+      "body": "张承业卒于晋王改元称帝以前。曹太夫人到其宅第行服，晋王命河东留守判官何瓒接掌军府事务。",
+      "impact": "编年用子侄之礼叙曹夫人举动，可见军府旧僚在晋王家中受到的礼遇。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "t_zhangchengye",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "t_zhangchengye": "在晋阳去世",
+        "fd_cunxu": "授命继任者"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding"
+      ],
+      "year": "天祐十九年十一月2日（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_tax",
+      "title": "魏州税多拖欠，赵季良入言民户负担",
+      "body": "晋王责问魏州税为什么拖欠，司录赵季良指出，继续急征恐使河北百姓离散，反妨碍河南用兵。",
+      "impact": "本月跨公元922和923年，谈话无确日。编年保存意见，未注明拖欠税额与当时各县情况。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "与地方司录议税"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding",
+        "v321_obj_beyond_river"
+      ],
+      "year": "天祐十九年十二月（922）",
+      "sortYear": 922
+    },
+    {
+      "id": "v321_epitaph_death",
+      "title": "曲阳墓志记王处直于正月十八日去世",
+      "body": "墓志系年天祐二十年正月十八。传世两史关于他在西第去世的时间和原因有不同写法。",
+      "impact": "按墓志日次列入923年。用纪年核对这一条，不等于接受墓志中关于让位的叙事。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "t_wangchuzhi",
+        "fd_wangdu"
+      ],
+      "peopleRoles": {
+        "t_wangchuzhi": "墓志所记死者",
+        "fd_wangdu": "掌义武军府的养子"
+      },
+      "sources": [
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_epitaph",
+        "v321_obj_dingzhou",
+        "v311_obj_warrior",
+        "v311_obj_music"
+      ],
+      "year": "天祐二十年正月18日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_court_officers",
+      "title": "晋王置行台丞相，选豆卢革与卢程",
+      "body": "原拟从四镇判官中选任，卢质辞相，推荐豆卢革和卢程。两人就行台左右丞相，卢质任礼部尚书。",
+      "impact": "先置官与四月魏州登坛并不同时。旧幕职背景与后唐朝官职掌可分别追查。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_guochongtao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "在行台先置官",
+        "fd_guochongtao": "时任晋王中门使"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding"
+      ],
+      "year": "天祐二十年二月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_wuyue_charter",
+      "title": "钱镠受后梁册命为吴越国王",
+      "body": "梁遣使册封，钱镠采用部分天子仪卫称呼与内行制敕，仍未改元，命钱传瓘总军府事。",
+      "impact": "先前已有吴越王号。此册授为吴越国王，和同年四月魏州另建大唐是各自独立的政治行动。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_wy_qianliu",
+        "fd_youzheng",
+        "fd_wy_yuanguan"
+      ],
+      "peopleRoles": {
+        "fd_wy_qianliu": "受吴越国王册命",
+        "fd_youzheng": "遣使授册",
+        "fd_wy_yuanguan": "受命总军府事"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts",
+        "v320_obj_star"
+      ],
+      "year": "龙德三年二月22日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_luzhou_switch",
+      "title": "李继韬以泽潞归梁，裴约据泽州拒从",
+      "body": "李继韬在潞州遣弟赴大梁纳款，后梁以继韬为匡义节度使。曾事其父的旧将裴约拒从，守在泽州。",
+      "impact": "潞州军府归附与泽州拒从后由梁攻取，是泽潞各城分别作出的选择。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_youzheng",
+        "fd_lisizhao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "召原军府监军与判官",
+        "fd_youzheng": "授李继韬匡义节度使",
+        "fd_lisizhao": "其旧部后来分作两边"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding",
+        "v321_obj_beyond_river"
+      ],
+      "year": "天祐二十年三月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_court_seats",
+      "title": "魏州、太原、镇州分别定为东京、西京、北都",
+      "body": "后唐以魏州为兴唐府建东京，太原为西京，镇州为真定府建北都，并分置留守官。",
+      "impact": "同光元年十一月撤北都、十二月车驾抵洛阳。此前的东京指魏州，不能直接读成开封。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_guochongtao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "在即位后定都城名号",
+        "fd_guochongtao": "枢密使"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding"
+      ],
+      "year": "同光元年四月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_yunzhou",
+      "title": "李嗣源攻取郓州牙城",
+      "body": "闰四月壬寅自德胜出发，经杨刘渡河，夜到郓州。李从珂等先登开门，癸卯旦李嗣源军取牙城、禁剽掠。",
+      "impact": "出发、夜至、拔牙城分记在相邻日，郓州成为后唐在河南的重要立足点。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_siyuan",
+        "fd_congke",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_siyuan": "领军取郓州",
+        "fd_congke": "先登开门纳军",
+        "fd_cunxu": "决定遣军"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年闰四月29日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_south_lost",
+      "title": "王彦章断德胜浮桥，攻破南城",
+      "body": "后梁换王彦章为北面招讨使。王彦章带兵至德胜，断浮桥后攻破南城，唐军救援没有及时到达。",
+      "impact": "919年贺瑰围南城没有取城；923年南城陷落，是此地后续的另一场战事。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_wangyanzhang",
+        "fd_youzheng",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_wangyanzhang": "率梁军夺南城",
+        "fd_youzheng": "改王彦章为主帅",
+        "fd_cunxu": "以朱守殷守德胜"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river",
+        "v320_obj_rivers"
+      ],
+      "year": "同光元年五月18日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_river_move",
+      "title": "德胜北城转运兵械及粮草，部分途中损失",
+      "body": "南城失守后，唐军弃德胜北城，拆屋作筏载兵械去杨刘，粮草薪炭另移澶州。梁军也沿一侧拆屋下驶。",
+      "impact": "器械与军粮去向不同。史书估称转运耗失不小，无法据此算出每舱或每仓数量。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_wangyanzhang"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "命退守北城人员转运",
+        "fd_wangyanzhang": "领梁军取得南城"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年五月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_yangliu",
+      "title": "杨刘解围，编年称城内已断粮三日",
+      "body": "王彦章与段凝率梁军撤离杨刘为己未日。杨刘守军此前多次告急，围解时城中已有数日未得粮。",
+      "impact": "围城断粮与后来唐朝的催征相衔接。此处三日来自编年估记。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_wangyanzhang",
+        "fd_guochongtao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "曾东向援军",
+        "fd_wangyanzhang": "解围退向杨村",
+        "fd_guochongtao": "此前议另筑营垒应接郓州"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年七月17日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_diversion",
+      "title": "后梁在滑州决河，试图限制唐军",
+      "body": "梁廷命从滑州决黄河，水东注曹、濮、郓等地。史文明确记决河用意在阻止后唐军队。",
+      "impact": "这是人为改变水道的军事决策。记载未列沿岸受淹农田、民户和死亡人数。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_youzheng",
+        "fd_cunxu"
+      ],
+      "peopleRoles": {
+        "fd_youzheng": "下令决河",
+        "fd_cunxu": "其部在河两侧"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年八月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_supply_crisis",
+      "title": "后唐仓粮告急，催征加剧居民流亡",
+      "body": "德胜失利后粮草耗去甚多，租庸副使孔谦催征以供军。编年说居民外逃，税基和仓廪随之萎缩。",
+      "impact": "史家叙述军费、征税与民户去留相互牵动，不能用总量措辞折算为精确财政年表。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_kongqian",
+        "fd_cunxu",
+        "fd_guochongtao"
+      ],
+      "peopleRoles": {
+        "fd_kongqian": "负责筹征军费",
+        "fd_cunxu": "在朝城召集诸将议进退",
+        "fd_guochongtao": "对郓州与入梁方略献议"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年九月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_zhongdu",
+      "title": "后唐军至中都，王彦章与梁监军被俘",
+      "body": "唐军从杨刘渡河，经郓州进至中都。王彦章受伤被擒，后拒绝改事后唐，翌日被杀。",
+      "impact": "中都失利、王彦章被杀与大梁失守各有日次。段凝的梁军主力仍在河上。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_siyuan",
+        "fd_wangyanzhang",
+        "fd_youzheng"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "领军经中都",
+        "fd_siyuan": "领前锋",
+        "fd_wangyanzhang": "被俘",
+        "fd_youzheng": "时为梁帝"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年十月4日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_duan_yield",
+      "title": "段凝等至封丘，梁余军解甲",
+      "body": "段凝从滑州渡河来援。前锋杜晏球先降，段凝于壬午率所部来到封丘，请降后唐。",
+      "impact": "首都已经易手，行营兵才来解甲。编年所称兵数仍应视为史书估记。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_congke"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "接纳后梁降军",
+        "fd_congke": "在封丘一带迎其前军"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_beyond_river"
+      ],
+      "year": "同光元年十月12日（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_wu_letter",
+      "title": "唐、吴改用国书往来",
+      "body": "后唐使者到吴先称奉诏，吴人不受。唐改为大唐皇帝致书吴国主，吴也用吴国主名义回书。",
+      "impact": "称谓与文书形式经过交涉。吴未因此立即改用唐的年号或朝廷官署。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_wu_pu",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "在位时致书吴",
+        "fd_wu_pu": "以吴国主名义答书",
+        "fd_xuwen": "时掌吴政"
+      },
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts"
+      ],
+      "year": "同光元年十月（923）",
+      "sortYear": 923
+    },
+    {
+      "id": "v321_luoyang",
+      "title": "后唐车驾抵洛阳",
+      "body": "张全义建议以后唐中枢迁至洛阳。李存勖十一月离大梁，十二月入洛阳。",
+      "impact": "就历表而言，同光元年十二月已经进入公元924年。入洛和四月在魏州即位应分开。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_guochongtao"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "迁入洛阳",
+        "fd_guochongtao": "此时参与后唐中枢"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_founding",
+        "v321_obj_courts"
+      ],
+      "year": "同光元年十二月1日（924）",
+      "sortYear": 924,
+      "lunarYear": 923
+    },
+    {
+      "id": "v321_laws",
+      "title": "御史台请定州抄录旧唐律令格式",
+      "body": "御史台奏称后梁曾改订唐《律令格式》，今定州敕库仍有唐旧本，请抄送朝廷，得到同意。",
+      "impact": "这条可核的是取书请求和准奏。写入同光元年十二月，公元已到924年。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_cunxu",
+        "fd_wangdu"
+      ],
+      "peopleRoles": {
+        "fd_cunxu": "准御史台所请",
+        "fd_wangdu": "当时在定州主义武军"
+      },
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v321_obj_courts",
+        "v321_obj_dingzhou"
+      ],
+      "year": "同光元年十二月11日（924）",
+      "sortYear": 924,
+      "lunarYear": 923
     }
   ],
   "objects": [
@@ -234049,6 +235589,176 @@
         "v320_star_catalog",
         "v309_wuyue"
       ]
+    },
+    {
+      "id": "v321_obj_chengde",
+      "title": "王镕遇害后，镇州为什么还能守一年多",
+      "subtitle": "亲军给赐、留后任命与围城粮道",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "城变以前，哪一支亲军已感不安\n\n王镕巡行回府后，镇州清算李弘规等人旧部。史书说有一部分亲军迟未得给赐，担心受牵连。张文礼借机鼓动，亲军夜入府杀王镕。张文礼既受军人拥戴，又派人向晋王求留后职，军府内部的变动很快牵涉外镇。\n\n为什么先行承认，数月后又出兵\n\n晋王正在河上对梁作战，四月暂授张文礼成德留后。张文礼另外向契丹和梁通使。成德旧将符习所领军队当时还在德胜，不愿返回镇州，八月获晋王任为留后并奉命北进。两道任命不表示两人同在镇州办公。\n\n赵州先失，镇州粮困如何加剧\n\n赵州先降晋军。张文礼死后，张处瑾坚守镇州。围方筑长围、决水，城中人员又曾出围夺粮，晋军多次换帅。922年九月，李存审借城中内应入镇州。编年先记丙午夜接应，继记天明兵毕入，围城的终点有具体日次。",
+      "note": "",
+      "people": [
+        "t_wangrong_chengde",
+        "fd_zhangwenli",
+        "fd_cunxu",
+        "fd_licunshen",
+        "fd_licunjin",
+        "fd_lisizhao"
+      ],
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
+      ]
+    },
+    {
+      "id": "v321_obj_dingzhou",
+      "title": "义武军府的父子之争为何牵动契丹",
+      "subtitle": "镇州求援、王郁北请、王都掌定州",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "为什么定州担心镇州被晋接管\n\n义武军帅王处直认为成德和义武相互屏蔽，劝晋王宽免张文礼。劝说不成，又请在新州任职的儿子王郁北联契丹。王郁要求成为继承人，原本掌军的养子王都得知后囚王处直、夺军府。\n\n契丹南下之后怎么改了方向\n\n契丹方面得到王郁、卢文进等人的消息，南下经幽、涿而逼近定州。王都此时反向晋王告急。晋军经新城、沙河、望都相继接战，契丹北撤。兵力、俘斩及个人对白不宜直接用作双方军册，最稳妥的是分清求援、换主和接战的先后。\n\n去世是哪一年，墓志何以另有记载\n\n《资治通鉴》接在922年正月朔王都探视之后写王处直不久去世，《新五代史》写他遭杀。曲阳墓志则记天祐二十年（923）正月十八去世，并用让位措辞书写先前的交接。墓志能提供墓主与确日的证据，仍要和军府夺权的叙事对读。",
+      "note": "",
+      "people": [
+        "t_wangchuzhi",
+        "fd_wangdu",
+        "s_liao_taizu",
+        "fd_luwenjin",
+        "fd_cunxu"
+      ],
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v320_liao",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog"
+      ]
+    },
+    {
+      "id": "v321_obj_founding",
+      "title": "李存勖称帝以前，魏州行台已经做了什么",
+      "subtitle": "称帝之议、官员班次与同光新都",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "张承业和其他僚佐所说的复唐有何差别\n\n吴、蜀方面致书劝晋王称帝，晋诸镇也有劝进书。张承业曾经在河东办财赋、补兵，反对梁尚存时让晋王直接称帝。编年所录对话能见到几种复唐方案，仍是后人保存的叙事。魏州所献宝玺的流传经过也由史书记述，身份无出土证据可据。\n\n四月登坛以前，为什么先选官\n\n923年二月，晋王先在行台任豆卢革、卢程为左右丞相。四月己巳，在魏州牙城南祭告、即帝位、建号大唐并改元同光。地方军事组织已借用不少唐代官名，建国后又授中书、门下、枢密和租庸等职。\n\n魏州、太原和镇州何以都有都城名号\n\n魏州升兴唐府称东京，太原称西京，镇州称真定府、北都。称都的布置对应后唐初有的军镇，十一月又撤北都，年底车驾抵洛阳。都城名号随控制范围和行政中枢变化，不能套用后来开封、洛阳在别朝的称呼。",
+      "note": "",
+      "people": [
+        "fd_cunxu",
+        "t_zhangchengye",
+        "fd_guochongtao",
+        "fd_kongqian",
+        "fd_siyuan"
+      ],
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
+      ]
+    },
+    {
+      "id": "v321_obj_beyond_river",
+      "title": "从郓州到大梁，后唐为何仍要守黄河渡口",
+      "subtitle": "夜取郓州、杨刘缺粮与中都进军",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "郓州取下时黄河两边仍有哪些要地\n\n闰四月，李嗣源领军从德胜趋郓州，夜经杨刘渡河，次晨取郓州牙城。后梁随后改命王彦章主北面行营，夺德胜南城。郓州深入河南，后唐仍须接济，在杨刘的防守因而关系到河两侧援应。\n\n救的是守军，也在争运粮的路\n\n德胜南北城先后失守或弃守，兵械和粮草转往不同地点。王彦章围杨刘，后唐军另谋筑河岸营垒通往郓州。七月杨刘围解，编年称城中已经断粮三日。史书也记租庸催征、居民出逃，军需和收税互相牵动。\n\n从中都入汴，梁军为什么还未尽降\n\n十月李存勖经杨刘、郓州推进，李嗣源当前锋，在中都擒王彦章。朱友贞先死，次日后唐军入大梁。段凝所领主力仍在河上，后来才到封丘请降。将国主之死、首都易手和行营降附分开，可以看清政权结束的日次。",
+      "note": "",
+      "people": [
+        "fd_cunxu",
+        "fd_siyuan",
+        "fd_congke",
+        "fd_wangyanzhang",
+        "fd_youzheng",
+        "fd_guochongtao"
+      ],
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
+      ]
+    },
+    {
+      "id": "v321_obj_courts",
+      "title": "同光初年各地怎样接收新的诏令",
+      "subtitle": "吴越册封、吴国回书和洛阳成制",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "南方各国的仪式为何要看是谁颁的命\n\n921年杨溥沿用吴国王号，改元顺义后祀南郊。923年钱镠接受的吴越国王册命来自后梁，其制敕在所辖地区行用，未单独以此新改年号。受册、改元、郊祀相互有关，但各国采取的组合不同。\n\n后唐使者为何将诏改为书\n\n后梁已亡的消息传到吴。唐使最初称奉诏，吴不肯按诏书礼接纳。后唐改用皇帝致书吴国主的写法，吴再回书。书信里有称谓上的高下，交涉过程也显示吴仍能选择以什么礼仪接待。\n\n旧官署与旧律令如何被接收\n\n后唐初入大梁，先让部分旧臣和地方将吏继续任职，后来又择人贬黜和重新授职。年底御史台奏称现行档案留有后梁改订的法令，求从定州敕库抄录唐代《律令格式》。此条所能证的是请抄录的行政步骤，无法证明各州当时即用同一版本。",
+      "note": "",
+      "people": [
+        "fd_wu_pu",
+        "fd_xuwen",
+        "fd_wy_qianliu",
+        "fd_jn_jichang",
+        "fd_cunxu",
+        "fd_guochongtao"
+      ],
+      "sources": [
+        "v320_chron",
+        "v321_tang",
+        "v308_wu",
+        "v320_wuyue",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
+      ]
+    },
+    {
+      "id": "v321_obj_epitaph",
+      "title": "王处直墓志与四神志盖",
+      "subtitle": "曲阳西燕川村出土的墓志与写于身后的生平",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "什么材料把墓葬和义武节度使联系起来\n\n1995年曲阳西燕川村抢救性发掘中清理出墓志。它录有王处直的义武军职和家世。墓志安放于前室中央，志盖四周刻四神。彩绘武士石刻原属甬道，散乐图浮雕则在后室。三个位置可以分别对应志石所写的身份、甬道的守护形象与后室的乐舞布置。\n\n天祐二十年对应什么时候\n\n墓志系王处直之卒于天祐二十年正月十八，即公元923年。此时李存勖尚未于四月即位改同光。编年把王处直去世紧系922年正月前后，《新五代史》则写王都拥兵后他遭杀，三种材料没有给出同一写法。\n\n为什么日期和对交接的评价要分开读\n\n墓志将军府换主写为让位，传世史籍却记王都囚父夺军府。志文提供了可核的称谓、岁次和墓主信息，也有为死者立传的措辞。墓葬实物不能单独说明他死亡的原因，正史列传中的杀害叙事也应注明出处。",
+      "note": "",
+      "people": [
+        "t_wangchuzhi",
+        "fd_wangdu"
+      ],
+      "sources": [
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
+      ]
     }
   ],
   "sequence": [
@@ -238236,6 +239946,24 @@
         "v319_land",
         "v319_protect"
       ]
+    },
+    {
+      "id": "v321_wang_tomb",
+      "person": "t_wangchuzhi",
+      "title": "王处直墓",
+      "area": "河北曲阳",
+      "location": "河北省保定市曲阳县灵山镇西燕川村一带",
+      "status": "1995年抢救性清理，出土墓志。2013年公布为全国重点文物保护单位。",
+      "note": "墓室已经回填保护。",
+      "body": "墓葬青石砌筑，有前后两室及东、西耳室。出土王处直墓志和十二生肖人物浮雕等，墓内另见壁画、甬道彩绘武士石刻和后室散乐图。墓志所记卒日与正史叙事有异，墓址可由县志与省考古机构公布的记录相互查核。",
+      "sources": [
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog"
+      ]
     }
   ],
   "familyLinks": [
@@ -242330,6 +244058,34 @@
         "v308_wu"
       ],
       "note": "与杨隆演、杨溥均为杨行密子，杨濛兄弟排行居杨溥之前。"
+    },
+    {
+      "from": "fd_zhangwenli",
+      "to": "t_wangrong_chengde",
+      "kind": "adoptiveFather",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
+      ],
+      "note": "张文礼入成德后被王镕收养并改名王德明。军变后复原姓名。"
+    },
+    {
+      "from": "fd_wangdu",
+      "to": "t_wangchuzhi",
+      "kind": "adoptiveFather",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog"
+      ],
+      "note": "王都原名刘云郎，王处直收为养子。后来担任义武节度副职。"
     }
   ],
   "articles": [
@@ -310100,6 +311856,31 @@
             "t_liuxun_yanzhou",
             "fd_wangyanzhang"
           ]
+        },
+        {
+          "id": "fd_youzheng_v321_extension",
+          "title": "末年河上攻守与大梁陷落",
+          "text": "朱友贞921年改元龙德。923年郓州被取，敬翔荐王彦章主北面行营，梁军夺德胜南城后又攻杨刘。滑州决河试图阻唐；唐军由郓州趋中都后，梁援未及时赴大梁。十月初八朱友贞先死，翌晨唐军进城。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old"
+          ],
+          "events": [
+            "v321_liang_era",
+            "v321_south_lost",
+            "v321_diversion",
+            "v54_reign_fd_youzheng_b"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_wangyanzhang",
+            "fd_jingxiang"
+          ]
         }
       ],
       "sources": [
@@ -310122,7 +311903,13 @@
         "v315_luo",
         "v318_kong",
         "v318_liu_old",
-        "v316_dez"
+        "v316_dez",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
       ]
     },
     {
@@ -310322,6 +312109,28 @@
             "fd_kongqian",
             "fd_siyuan"
           ]
+        },
+        {
+          "id": "fd_cunxu_v321_extension",
+          "title": "先登坛建唐，再进大梁",
+          "text": "923年先置行台丞相，四月在魏州称帝、改同光。闰四月李嗣源率军取得郓州，黄河沿岸仍长期相持。十月李存勖经中都入大梁，段凝等随后请降。直到旧历年底，车驾才抵洛阳，这个十二月已在公元924年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old"
+          ],
+          "events": [
+            "v54_reign_fd_cunxu_a",
+            "v321_yunzhou",
+            "v54_p02",
+            "v321_luoyang"
+          ],
+          "people": [
+            "fd_guochongtao",
+            "fd_siyuan",
+            "fd_youzheng"
+          ]
         }
       ],
       "sources": [
@@ -310345,7 +312154,10 @@
         "v317_liang",
         "v315_luo",
         "v318_kong",
-        "v318_liu_old"
+        "v318_liu_old",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
       ]
     },
     {
@@ -456483,6 +458295,27 @@
             "t_likuangwei",
             "t_likeyong"
           ]
+        },
+        {
+          "id": "t_wangrong_chengde_v321_extension",
+          "title": "为什么王镕在亲军变乱中失去军府",
+          "text": "王镕此前依赖养子王德明办理军务。920年清算李弘规一系后，921年给赐迟发，部分亲军恐被处理。张文礼藉机鼓动，王镕遇害，其旧属仍随晋军在外。到922年镇州被取，遗骸才被收葬。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_guard_pay",
+            "v321_chengde_mutiny",
+            "v321_chengde_entry"
+          ],
+          "people": [
+            "fd_zhangwenli",
+            "fd_cunxu",
+            "fd_licunshen"
+          ]
         }
       ],
       "sources": [
@@ -456490,7 +458323,10 @@
         "v308_chron",
         "v308_old",
         "v308_new",
-        "v307_li_bio"
+        "v307_li_bio",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
       ]
     },
     {
@@ -457741,13 +459577,36 @@
             "t_zhaozong",
             "t_likeyong"
           ]
+        },
+        {
+          "id": "t_zhangchengye_v321_extension",
+          "title": "劝晋王称帝一事，张承业为何反对",
+          "text": "吴、蜀和若干军镇劝晋王称帝。张承业提出先灭梁并访求唐后，晋王不从。922年他去世，曹夫人往行服，翌年才见李存勖正式登坛。反对称帝的议论和他长期在河东筹赋、补兵的工作，应放在同一条经历看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_persuasion",
+            "v321_chengye_death"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_wu_pu",
+            "fd_fs_wangyan"
+          ]
         }
       ],
       "sources": [
         "v309_chengye",
         "v309_chengye_old",
         "v308_next",
-        "v309_old"
+        "v309_old",
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
       ]
     },
     {
@@ -468156,6 +470015,619 @@
             "fd_xuwen",
             "fd_wu_pu",
             "fd_nt_bian"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhangwenli",
+      "title": "张文礼怎样从成德养子成为军府留后",
+      "dek": "曾入成德为王镕养子，掌军务。921年王镕被亲军所杀后主军府，同年赵州失守后病逝。",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhangwenli_v321_1",
+          "title": "为什么最初在幽州和沧州出现",
+          "text": "张文礼在刘仁恭麾下任牙将，又随刘守文镇沧州。《通鉴》记他借刘守文往幽州探父的机会，在沧州发难，未能久据而奔镇州。王镕收他为养子，改名王德明，让他办理军务。早年的任职和所从主帅几度变动，最后受用在成德，不能据王姓把他读作王镕的亲生子。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_chengde_mutiny",
+            "v321_first_jiedu"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_zhangwenli_v321_2",
+          "title": "成德行营的军职为何不同于府内亲兵",
+          "text": "王德明曾带成德行营军追随晋王。王镕让符习轮换他，又使其掌防城事务。前者在外参战，后者可以接触镇州府城和牙兵。保护府城的军权落到亲近将领手中，也使王氏事变时地方军人有自己的拥立选择。成德归附晋一侧以后，出兵相助仍不等于州内军权已交给晋。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_guard_pay",
+            "v321_chengde_mutiny"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_zhangwenli_v321_3",
+          "title": "欠赏与亲军恐惧怎样相互作用",
+          "text": "王镕处置李弘规等人后，亲军部分迟未得到给赐，担心被牵连。按编年叙事，张文礼借这种恐惧暗示亲兵将被尽杀。兵变后他由亲军拥为留后，恢复张姓名。这一过程可以与此前被王氏收养和受领防城兵权对读，尚存史文没有亲军给赐总额或决定者的直接档案。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_guard_pay",
+            "v321_chengde_mutiny"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_zhangwenli_v321_4",
+          "title": "向晋请职以后，为何又向两个方向求援",
+          "text": "晋当时与后梁长久争河，先承制任张文礼为留后。张又通过卢文进联络契丹，另向梁廷交涉援兵。后梁臣下对是否分兵救他有争论，敬翔主张趁河北变局进兵，梁廷最终未允。编年还记藏在蜡丸的书信被晋方获得。他还特意向梁方申明王镕之子所娶的普宁公主安好，以这桩婚姻为交涉凭借。几路使节反映他维持军府的困难。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_first_jiedu",
+            "v321_envoys"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_luwenjin",
+            "fd_jingxiang",
+            "fd_youzheng"
+          ]
+        },
+        {
+          "id": "fd_zhangwenli_v321_5",
+          "title": "为什么德胜与赵州比府内的留后名号重要",
+          "text": "旧将符习领成德兵在德胜行营，不愿被召回受张文礼控制。八月晋改以符习为留后，并派阎宝、史建瑭助军。赵州先降后仍由来降的刺史驻守。留后名号可借晋王承制转授，守哪座城和各地兵粮由谁控制却要继续查。张文礼当时有疾，赵州失守后去世。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_second_jiedu",
+            "v321_zhaozhou"
+          ],
+          "people": [
+            "fd_cunxu",
+            "t_wangrong_chengde"
+          ]
+        },
+        {
+          "id": "fd_zhangwenli_v321_6",
+          "title": "是谁把张氏守城延续到次年",
+          "text": "其子张处瑾没有立即公布父亲死讯，继续据镇州。晋军一度被城兵击退，围军也几次更换领兵人。到922年九月，城中粮尽，才有人夜间接应晋军。王镕遇害、张文礼死、其后家人被俘是三个不同节点。可从赵州降、东垣渡战事与镇州夜纳晋军接着读下去。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new"
+          ],
+          "events": [
+            "v321_zhaozhou",
+            "v321_hunger",
+            "v321_chengde_entry"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_licunshen",
+            "fd_licunjin",
+            "t_wangrong_chengde"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_wangdu",
+      "title": "王都掌定州军府前后，义武如何在邻镇之间周旋",
+      "dek": "王处直养子，文献载早名刘云郎。921年囚王处直，自领留后，此后同后唐以婚姻结援。",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v311_tomb",
+        "v321_four_spirits",
+        "v321_excavation_catalog"
+      ],
+      "sections": [
+        {
+          "id": "fd_wangdu_v321_1",
+          "title": "为什么在文献里又能读到刘云郎",
+          "text": "《新五代史》说王都原名刘云郎，由李应之送给当时未有子的王处直收养。后来王处直令他典新军，又授节度副职。出生与收养的细节来自传世列传，所传关于贵相的故事属于作者保留的说法。军职则能同定州更立时他实际调动的军队相印证。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_ding_coup",
+            "v321_west_house"
+          ],
+          "people": [
+            "t_wangchuzhi",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_wangdu_v321_2",
+          "title": "定州与镇州为何常被一同提起",
+          "text": "王处直认为成德若亡，义武的屏蔽也会减弱，反对晋王立即围镇州。他安排新州的亲子王郁求契丹出兵以牵制晋，又答应让王郁承继。王都原先已有继任的可能，府中又有人反对引契丹。州镇之间的依倚与王氏内部的继承争执，因同一次求援而并到一处。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_envoys",
+            "v321_ding_coup"
+          ],
+          "people": [
+            "t_wangchuzhi",
+            "t_wangrong_chengde",
+            "fd_zhangwenli",
+            "s_liao_taizu"
+          ]
+        },
+        {
+          "id": "fd_wangdu_v321_3",
+          "title": "夺取军府后，为何又向晋王求助",
+          "text": "王都以部兵劫持养父，自掌留后，向晋王报告。契丹后来攻幽州、涿州并迫近定州，王都反向晋告急。转向不是由他突然接受另一制度就能解释，直接原因包括军府控制权转移和定州面临的迫近压力。晋军从围镇州中分兵北上，另和契丹在望都一带交战。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_ding_coup",
+            "v321_liao_south",
+            "v321_wangdu_battle"
+          ],
+          "people": [
+            "t_wangchuzhi",
+            "s_liao_taizu",
+            "fd_cunxu",
+            "fd_guochongtao"
+          ]
+        },
+        {
+          "id": "fd_wangdu_v321_4",
+          "title": "父子最后一次相见为何要对读石刻",
+          "text": "《资治通鉴》写王都正月朔到西第探视、王处直冲突后不久去世，《新五代史》将死因写成遭杀。墓志记天祐二十年正月十八病卒，也将军府易手写作让位。日期与死因都可以按具体来源陈列，不能直接把922年正月朔探视日当作确定的卒日。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_west_house",
+            "v321_epitaph_death"
+          ],
+          "people": [
+            "t_wangchuzhi",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_wangdu_v321_5",
+          "title": "军府同后唐的关系怎样延续",
+          "text": "契丹退出以后，传记记晋王继续用王都治义武，又以子李继岌娶其女。可把这段婚姻放回921年定州易手后，双方需要新的边防令序来读。到后唐明宗时期，王都给过境军队的供饷多有不足，朝廷使者又就军务多次过问，关系再有变化。婚亲连接的是特定时点的军镇与统治者，无法保住永久同盟。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_wangdu_battle",
+            "v321_laws"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_siyuan",
+            "t_wangchuzhi"
+          ]
+        },
+        {
+          "id": "fd_wangdu_v321_6",
+          "title": "墓志何以能从定州读到洛阳",
+          "text": "曲阳墓志由地方节镇为死者写就，能读到义武官称及家族书写。后唐初另有从定州抄录唐《律令格式》的请求，说明地方库藏有时保存中央要取的文书。两者一为随葬纪念，一为官署法令。王都的故事由此不只见在军变和军府婚亲，也能从两类实物与文本读回一个军府。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "events": [
+            "v321_epitaph_death",
+            "v321_laws"
+          ],
+          "people": [
+            "t_wangchuzhi",
+            "fd_cunxu"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_licunjin",
+      "title": "李存进怎样在德胜渡与东垣渡间经营军营",
+      "dek": "振武节度使，曾在德胜用苇索连接巨舰架桥。922年接掌镇州围军，在东垣渡战死。",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_jin_bio",
+        "v318_chron18"
+      ],
+      "sections": [
+        {
+          "id": "fd_licunjin_v321_1",
+          "title": "孙重进为什么改名李存进",
+          "text": "李存进是振武人，本姓孙，名重进。《旧五代史》记他早从岚州刺史汤群，后事李克用，在军中受赐姓名。欧阳修的传记又把他放入义儿将领群体。他与原姓符的李存审在同一军队任职，后来均参与围镇州，姓名和行军职掌相近，出身与具体任务各有记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v320_reed",
+            "v321_east_camp"
+          ],
+          "people": [
+            "t_likeyong",
+            "fd_licunshen"
+          ]
+        },
+        {
+          "id": "fd_licunjin_v321_2",
+          "title": "魏博军中有何职务早于架桥",
+          "text": "李存进在柏乡之后累任州官、行营将领，晋得魏博后授天雄军都巡按使。史籍说当地亲军新附，管束不易，他以军法处置犯令者。到晋、梁在河上相持时，李存进承担军纪和河上防务。职位可由任命核对，传记褒贬并不是实际军纪落实程度的统计。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v316_baix",
+            "v318_seal",
+            "v320_reed"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_licunshen"
+          ]
+        },
+        {
+          "id": "fd_licunjin_v321_3",
+          "title": "为什么先有河寨，后来还要加一座桥",
+          "text": "919年梁军在上游杨村以洛阳竹木建浮桥。晋若只用船往来，临时发生敌袭时转兵困难。李存进决定用苇制的索维巨舰，岸上设土山和巨木维系。传记强调取材和工程约用一月，编年也记其因地取材。从工程建立有了通道，仍需要河两岸有人把守。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v320_reed",
+            "v320_yangcun",
+            "v321_north_fort"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_licunshen",
+            "fd_youzheng"
+          ]
+        },
+        {
+          "id": "fd_licunjin_v321_4",
+          "title": "转到镇州后为何又筑营墙",
+          "text": "李嗣昭阵亡后，李存进负责镇州围军。编年在五月乙酉记其抵东垣渡，列传在七月叙接任与进营。后者还说当地沙土使垣壁难成，营中另用板筑。日期差可供读者判断任命、到达和筑成未必同日，德胜造桥也不能当成东垣营垒的施工记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v321_sizhao_death",
+            "v321_east_camp"
+          ],
+          "people": [
+            "fd_lisizhao",
+            "fd_licunshen",
+            "fd_cunxu"
+          ]
+        },
+        {
+          "id": "fd_licunjin_v321_5",
+          "title": "东垣渡之战为何没有止住围城计划",
+          "text": "九月朔，张处球率镇州军来攻营寨，晋方骑兵此前也出向城下，两军一时不相见。李存进在桥旁战死，及晋骑回击，镇州来兵仍为所破。晋王再换李存审负责围城，直到月底晋军从城内获得接应，才进入镇州。两位将领是一先一后，不能在记述里合成同一个人。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v321_east_death",
+            "v321_chengde_entry"
+          ],
+          "people": [
+            "fd_licunshen",
+            "fd_cunxu",
+            "t_wangrong_chengde"
+          ]
+        },
+        {
+          "id": "fd_licunjin_v321_6",
+          "title": "浮梁和围城留下哪类证据",
+          "text": "李存进没有活到李存勖称帝，其德胜筑桥、东垣渡设垒都属于晋王时期。两种工程记载可以分别查到材料、驻地和军事目的；它们也意味着兵士和工役要供应食物、工具及取材。所存文献缺乏工程费用和劳役簿，仍能见军事设施怎样维持其所在军队。德胜的工程也有上游杨村可以对照，镇州一侧则要同接续改变的进军和粮道一起读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_jin_bio",
+            "v318_chron18"
+          ],
+          "events": [
+            "v320_reed",
+            "v321_east_camp",
+            "v321_east_death"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_licunshen"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_guochongtao",
+      "title": "郭崇韬怎样由晋王幕僚成为后唐枢密使",
+      "dek": "晋王李存勖僚佐，经历望都、魏州建制与入汴，923年与张居翰同为枢密使。",
+      "sources": [
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v321_guo_bio"
+      ],
+      "sections": [
+        {
+          "id": "fd_guochongtao_v321_1",
+          "title": "最初在哪里接触行台文书",
+          "text": "郭崇韬字安时，代州雁门人。919年李绍宏赴幽州，孟知祥荐其能处繁剧事务，晋王任用郭为中门副使，后来主机密。行台随军政需要在多地用人，持有中门职名的人也可外调出镇。这是魏州称帝以前的职事，不能把晚些时候的枢密使名号用于他的早年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v320_desheng",
+            "v321_persuasion"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_ls_zhixiang"
+          ]
+        },
+        {
+          "id": "fd_guochongtao_v321_2",
+          "title": "定州告急后如何判断契丹进兵",
+          "text": "922年晋军仍围镇州，契丹前军南来，诸将担心魏州遭梁袭，或议西入井陉。编年把郭崇韬的判断写成先挫前锋，并认为王郁求援与契丹出兵的目的有别。李嗣昭等同样主张应战。后来望都交兵有多将相救，事后史家归功有详略，不能只靠一段奏对解释合战。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v321_wangdu_battle",
+            "v321_north_fort"
+          ],
+          "people": [
+            "fd_cunxu",
+            "s_liao_taizu",
+            "fd_lisizhao"
+          ]
+        },
+        {
+          "id": "fd_guochongtao_v321_3",
+          "title": "同任枢密使的人为什么来自不同军府",
+          "text": "李存勖四月在魏州即位，与新设中书、门下、租庸一起授枢密之职。张居翰与郭崇韬同任枢密使，李绍宏转宣徽。编年从郭与原中门使李绍宏的关系解释授职分配，也记录此前名额未经定夺。人事变化反映行台幕府逐步改为皇帝朝廷。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v321_court_officers",
+            "v54_reign_fd_cunxu_a",
+            "v321_court_seats"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_siyuan",
+            "fd_kongqian"
+          ]
+        },
+        {
+          "id": "fd_guochongtao_v321_4",
+          "title": "郓州孤处河南，朝臣为什么争论去留",
+          "text": "李嗣源取郓州以后，德胜南城被破，后唐往河南接应更难。郭崇韬主张在博州东岸另筑营垒以接应，同时组织牵制。到仓粮更加紧迫时，李绍宏等又建议以郓州换卫州及黎阳，休兵积财；郭认为此时弃郓会损失已得的支点，主张从郓州进图大梁。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v321_yunzhou",
+            "v321_yangliu",
+            "v321_supply_crisis"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_siyuan",
+            "fd_wangyanzhang"
+          ]
+        },
+        {
+          "id": "fd_guochongtao_v321_5",
+          "title": "入汴后仍要处理地方官员的任务",
+          "text": "后梁都城易手，地方旧将吏还分布各处。郭崇韬一度权行中书事，获领成德节度使，随后认为河南节度使、刺史已表归附却未获新命会生疑，请尽快正式任命。同光朝初段的政务既有接管地方，也保留或重新选择原有官员。把任命连在军事接收后面，能见郓州出兵和处理汴洛郡县所需的是不同职能。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v54_p02",
+            "v321_duan_yield",
+            "v321_luoyang"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_youzheng",
+            "fd_siyuan"
+          ]
+        },
+        {
+          "id": "fd_guochongtao_v321_6",
+          "title": "为什么建国以后还有再向西南用兵的议题",
+          "text": "后唐建立后，吴和前蜀仍有自己的政府与使节。荆南高季兴入洛，他与朝廷就吴、蜀何者可先用兵讨论。郭崇韬认为新取中原时应允许亲来的高季兴回镇。随后的伐蜀任命另有其时；读同光元年，先看一次入朝礼、回镇许可如何体现新朝与地方的关系。高季兴离朝后回江陵修城积粟，地方的打算仍有变化。",
+          "kind": "史实与解读",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v321_guo_bio"
+          ],
+          "events": [
+            "v321_luoyang",
+            "v321_wu_letter"
+          ],
+          "people": [
+            "fd_cunxu",
+            "fd_jn_jichang",
+            "fd_fs_wangyan"
           ]
         }
       ]
@@ -510582,6 +513054,19 @@
         "v320_chron",
         "v308_wu"
       ]
+    },
+    {
+      "from": "fd_cunxu",
+      "to": "fd_guochongtao",
+      "role": "同光新朝枢密使，参与决策与地方任命",
+      "inverse": "任郭崇韬为枢密使的后唐皇帝",
+      "period": "923年",
+      "note": "出任后唐枢密使在魏州即位之后，较早参与晋军幕议另见望都条。",
+      "sources": [
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
+      ]
     }
   ],
   "dynasties": [
@@ -512867,6 +515352,52 @@
             "v320_obj_shu_tour",
             "v320_obj_star"
           ]
+        },
+        {
+          "id": "fd-chengde-dingzhou-922",
+          "title": "镇州围城和定州夺权",
+          "text": "王镕被亲军杀死以后，曾被他收养的张文礼恢复原姓，控制成德府城。王镕旧将符习在南边德胜驻军。晋先承认张文礼暂主军府，发现他向梁与契丹请援后，又任符习为留后。赵州先降，镇州继续抵抗；围军断水道、筑垒，各有撤回和再进的时点。围城人的食物由外往内运，也曾从晋军旧垒取来。\n\n义武的王处直恐成德失守后自己孤立，派儿子王郁请契丹相助。亲子与养子的继承争议加剧，王都囚父，更换定州主帅。契丹军后来进至幽、涿一线，王都转向晋告急。到922年九月末，晋军才由内应接入镇州。\n\n河北曲阳王处直墓出土的墓志将卒日记在923年正月，与编年接在922年正月的记载不同。墓志的让位措辞还要同王都据定州的传世叙事互读。墓志和甬道武士、后室散乐图各提供不同的证据。",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v320_liao",
+            "v321_study",
+            "v321_county",
+            "v321_cultural",
+            "v311_tomb",
+            "v321_four_spirits",
+            "v321_excavation_catalog"
+          ],
+          "readings": [
+            "v321_obj_chengde",
+            "v321_obj_dingzhou",
+            "v321_obj_epitaph",
+            "v311_obj_warrior",
+            "v311_obj_music"
+          ]
+        },
+        {
+          "id": "fd-tongguang-923",
+          "title": "魏州建唐、黄河转输与汴洛交接",
+          "text": "张承业担心晋王在梁尚存时遽即帝位。923年李存勖先置行台丞相，四月于魏州南筑坛称帝，改元同光；太原、魏州、镇州各有新都号。同年吴越从后梁受新册，吴国早以顺义纪年，几处朝廷都在调整礼制与官署。\n\n郓州闰四月易手以后，德胜南城仍被梁夺。守住渡口、水陆输粮和另筑寨垒是各军接续应对。杨刘解围时守方已经断粮，催征因而更急，编年又将民户流亡与税收减少连写。滑州决河亦使战事波及河道。\n\n李存勖经郓州进中都，梁帝朱友贞先死，次日唐军入大梁；仍在外的段凝军随后请降。唐、吴用国书相通，后唐又拟从定州抄录唐代旧律令。年末入洛，已经是公元924年。建号、接管军队和接收地方官署走的是各自的日程。",
+          "sources": [
+            "v320_chron",
+            "v321_jin_old",
+            "v321_wang_new",
+            "v321_tang",
+            "v321_tang_old",
+            "v321_liang_old",
+            "v320_chron",
+            "v321_tang",
+            "v308_wu",
+            "v320_wuyue"
+          ],
+          "readings": [
+            "v321_obj_founding",
+            "v321_obj_beyond_river",
+            "v321_obj_courts"
+          ]
         }
       ],
       "sources": [
@@ -512954,7 +515485,17 @@
         "v320_lijianji",
         "v320_liao",
         "v320_wuyue",
-        "v320_star"
+        "v320_star",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_study",
+        "v321_county",
+        "v321_cultural",
+        "v321_four_spirits",
+        "v321_excavation_catalog",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old"
       ]
     },
     {
@@ -528931,7 +531472,21 @@
         "v320_puyang",
         "v320_tongzhou_seal",
         "v320_relief_tongzhou",
-        "v320_withdrawal"
+        "v320_withdrawal",
+        "v321_liang_era",
+        "v321_liuxun_death",
+        "v321_envoys",
+        "v321_qicheng",
+        "v321_north_fort",
+        "v321_weizhou_stores",
+        "v321_wuyue_charter",
+        "v321_luzhou_switch",
+        "v321_yunzhou",
+        "v321_south_lost",
+        "v321_river_move",
+        "v321_yangliu",
+        "v321_diversion",
+        "v321_zhongdu"
       ],
       "sources": [
         "v54_new",
@@ -528963,7 +531518,13 @@
         "v320_wuyue",
         "v320_liang",
         "v320_hegui",
-        "v320_lijianji"
+        "v320_lijianji",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -528983,13 +531544,25 @@
         "fd_wang_pu",
         "fd_lisizhao",
         "fd_licunshen",
-        "fd_kongqian"
+        "fd_kongqian",
+        "fd_guochongtao"
       ],
       "events": [
         "v54_p02",
         "v54_m03",
         "v54_s02",
-        "v54_reign_fd_cunxu_a"
+        "v54_reign_fd_cunxu_a",
+        "v321_court_seats",
+        "v321_yunzhou",
+        "v321_south_lost",
+        "v321_river_move",
+        "v321_yangliu",
+        "v321_supply_crisis",
+        "v321_zhongdu",
+        "v321_duan_yield",
+        "v321_wu_letter",
+        "v321_luoyang",
+        "v321_laws"
       ],
       "sources": [
         "v54_new",
@@ -529009,7 +531582,14 @@
         "v317_liang",
         "v315_luo",
         "v318_kong",
-        "v318_liu_old"
+        "v318_liu_old",
+        "v321_tang",
+        "v321_tang_old",
+        "v321_liang_old",
+        "v307_calendar",
+        "v320_chron",
+        "v308_wu",
+        "v320_wuyue"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -529444,7 +532024,12 @@
         "v54_m03",
         "v54_c09",
         "v54_e04",
-        "v54_s02"
+        "v54_s02",
+        "v321_persuasion",
+        "v321_wu_era",
+        "v321_prisoners",
+        "v321_wu_suburb",
+        "v321_wu_letter"
       ],
       "sources": [
         "v54_new",
@@ -529452,7 +532037,14 @@
         "v54_kaogu",
         "v318_chron18",
         "v320_chron",
-        "v308_wu"
+        "v308_wu",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar",
+        "v321_tang",
+        "v320_wuyue",
+        "v321_tang_old",
+        "v321_liang_old"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -530167,7 +532759,8 @@
         "v320_gold_prefecture",
         "v320_ancestral",
         "v320_shu_tour",
-        "v320_shu_supply"
+        "v320_shu_supply",
+        "v321_persuasion"
       ],
       "sources": [
         "v54_new",
@@ -530178,7 +532771,10 @@
         "v316_tomb",
         "v319_jade",
         "v319_jade_text",
-        "v320_chron"
+        "v320_chron",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -530274,7 +532870,9 @@
         "v320_wuxi",
         "v320_peace",
         "v320_han_order",
-        "v320_wuyue_liao"
+        "v320_wuyue_liao",
+        "v321_prisoners",
+        "v321_wuyue_charter"
       ],
       "sources": [
         "v54_new",
@@ -530296,7 +532894,11 @@
         "v320_chron",
         "v320_wuyue",
         "v320_liao",
-        "v318_liao"
+        "v318_liao",
+        "v321_tang",
+        "v307_calendar",
+        "v321_tang_old",
+        "v321_liang_old"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -530688,7 +533290,9 @@
         "v320_wuyue_liao",
         "v320_liao_offices",
         "v320_script_issue",
-        "v320_tiande"
+        "v320_tiande",
+        "v321_liao_south",
+        "v321_wangdu_battle"
       ],
       "sources": [
         "v55_liaoshi",
@@ -530705,7 +533309,10 @@
         "v316_dez",
         "v316_cun",
         "v320_chron",
-        "v320_liao"
+        "v320_liao",
+        "v321_jin_old",
+        "v321_wang_new",
+        "v307_calendar"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

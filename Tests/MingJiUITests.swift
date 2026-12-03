@@ -6736,6 +6736,95 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV321ChengdeReadingShowsTwoAppointmentsAndTheSiege() {
+        let app = openSearchEvent("镇州夜纳晋军", id: "v321_chengde_entry")
+        XCTAssertTrue(app.staticTexts["天祐十九年九月29日（922）"].exists)
+        assertReadingText("李再丰内应", also: "李再丰之子李冲", in: app)
+        openEventGuide("v321_obj_chengde", title: "王镕遇害后，镇州为什么还能守一年多", in: app)
+        assertReadingText("四月暂授张文礼成德留后", also: "八月获晋王任为留后", in: app)
+        assertReadingText("城中人员又曾出围夺粮", also: "天明兵毕入", in: app)
+        shot("v321-siege", app)
+    }
+
+    @MainActor func testV321WangEpitaphKeepsTheDifferentYearsDistinct() {
+        let app = openSearchEvent("曲阳墓志记王处直", id: "v321_epitaph_death")
+        XCTAssertTrue(app.staticTexts["天祐二十年正月18日（923）"].exists)
+        openEventGuide("v321_obj_epitaph", title: "王处直墓志与四神志盖", in: app)
+        assertReadingText("志盖四周刻四神", also: "散乐图浮雕则在后室", in: app)
+        assertReadingText("即公元923年", also: "922年正月前后", in: app)
+        assertReadingText("志文提供了可核的称谓", also: "传世史籍却记王都囚父夺军府", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let county = app.buttons["source_v321_county"]
+        revealAboveTabBar(county, in: app)
+        XCTAssertTrue(county.label.contains("曲阳县志"))
+        shot("v321-epitaph", app)
+    }
+
+    @MainActor func testV321TangEstablishmentPrecedesTheCaptureOfDaliang() {
+        let app = openSearchEvent("李存勖在魏州牙城南即位", id: "v54_reign_fd_cunxu_a")
+        XCTAssertTrue(app.staticTexts["同光元年四月25日（923）"].exists)
+        openEventGuide("v321_obj_founding", title: "李存勖称帝以前，魏州行台已经做了什么", in: app)
+        assertReadingText("反对梁尚存时让晋王直接称帝", also: "张承业", in: app)
+        assertReadingText("四月己巳", also: "建号大唐并改元同光", in: app)
+        shot("v321-founding", app)
+    }
+
+    @MainActor func testV321DaliangReadingDistinguishesTheCityAndArmySurrenders() {
+        let app = openSearchEvent("后唐军入大梁", id: "v54_p02")
+        XCTAssertTrue(app.staticTexts["同光元年十月9日（923）"].exists)
+        assertReadingText("段凝等另率在外人马", also: "壬午请降", in: app)
+        openEventGuide("v321_obj_beyond_river", title: "从郓州到大梁，后唐为何仍要守黄河渡口", in: app)
+        assertReadingText("城中已经断粮三日", also: "居民出逃", in: app)
+        assertReadingText("朱友贞先死，次日后唐军入大梁", also: "后来才到封丘请降", in: app)
+        shot("v321-daliang", app)
+    }
+
+    @MainActor func testV321LuoyangArrivalKeepsTheOriginalLunarMonth() {
+        let app = openSearchEvent("后唐车驾抵洛阳", id: "v321_luoyang")
+        XCTAssertTrue(app.staticTexts["同光元年十二月1日（924）"].exists)
+        assertReadingText("已经进入公元924年", also: "四月在魏州即位", in: app)
+        openEventGuide("v321_obj_courts", title: "同光初年各地怎样接收新的诏令", in: app)
+        assertReadingText("唐使最初称奉诏", also: "皇帝致书吴国主", in: app)
+        shot("v321-luoyang", app)
+    }
+
+    @MainActor func testV321QuyangTombShowsTheExcavationAndPerson() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("王处直墓")
+        let tomb = app.buttons["search_tomb_v321_wang_tomb"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示曲阳王处直墓") }
+        reach(tomb, in: app)
+        tomb.tap()
+        assertReadingText("墓葬青石砌筑", also: "后室散乐图", in: app)
+        shot("v321-quyang", app)
+    }
+
+    @MainActor func testV321DynastyContentsOpenTheHebeiRegimeChanges() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-chengde-dingzhou-922"]
+        reach(chapter, in: app, attempts: 24)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v321_obj_dingzhou"]
+        revealAboveTabBar(reading, in: app)
+        shot("v321-dynasty-guide", app)
+        reading.tap()
+        assertReadingText("王郁要求成为继承人", also: "王都得知后囚王处直", in: app)
+        shot("v321-dingzhou", app)
+    }
+
     @MainActor func testV320WolfRiverSeparatesTheTwoBattlesAndSources() {
         let app = openSearchEvent("狼山江之战", id: "v320_wolf")
         XCTAssertTrue(app.staticTexts["贞明五年四月8日（919）"].exists)
