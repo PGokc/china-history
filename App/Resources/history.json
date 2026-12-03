@@ -1,5 +1,5 @@
 {
-  "version": 269,
+  "version": 270,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -30898,7 +30898,9 @@
         "v290_compare",
         "v291_mint",
         "v291_national",
-        "v291_ann"
+        "v291_ann",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -30937,7 +30939,9 @@
         "v290_xuan",
         "v290_spring",
         "v290_ann",
-        "v290_ministers"
+        "v290_ministers",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -31270,7 +31274,11 @@
         "v293_wei_ao",
         "v293_chron",
         "v293_later",
-        "v293_zhou"
+        "v293_zhou",
+        "v296_chron",
+        "v296_book",
+        "v296_p2511",
+        "v296_p2511_notes"
       ]
     },
     {
@@ -31433,7 +31441,8 @@
         "v295_rang",
         "v292_hou",
         "v293_wei_ao",
-        "v295_rang_new"
+        "v295_rang_new",
+        "v296_ann"
       ]
     },
     {
@@ -31452,7 +31461,9 @@
         "v295_bi",
         "v295_ann",
         "v295_chron",
-        "v293_chron"
+        "v293_chron",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -31474,7 +31485,9 @@
         "v295_chron",
         "v292_hou",
         "v293_chron",
-        "v293_wei_ao"
+        "v293_wei_ao",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -31513,6 +31526,104 @@
         "v295_chron",
         "v295_tong",
         "v293_chron"
+      ]
+    },
+    {
+      "id": "t_cuishenzhi",
+      "name": "崔慎由",
+      "call": "由翰林、户部入相，后出镇东川",
+      "summary": "字敬止。进士后再登制科，大中初掌制诰，历翰林、方镇。856年获授同平章事，随后兼修国史。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v296_shenzhi",
+        "v296_chron",
+        "v296_ann",
+        "v296_ye",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "t_xiahouzi",
+      "name": "夏侯孜",
+      "call": "历州县、御史台，后掌户部和盐铁",
+      "summary": "字好学。历婺、绛二州与御史台。857年任户部侍郎、判户部事，随后又领盐铁转运。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v296_zi",
+        "v296_ann",
+        "v296_chron",
+        "v296_arrears",
+        "v296_cash",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "id": "t_xiaoye_tang",
+      "name": "萧邺",
+      "call": "两年间两见于宣宗的宰相任命记录",
+      "summary": "字启之。曾任衡州刺史、翰林学士。856年一度拟入相而命改，857年正式获授，并判度支。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v296_ye",
+        "v296_chron",
+        "v296_ann",
+        "v296_shenzhi"
+      ]
+    },
+    {
+      "id": "t_zhenglang_tang",
+      "name": "郑朗",
+      "call": "由起居郎、方镇进入政事堂",
+      "summary": "字有融，郑覃之弟。文宗朝曾记起居，宣宗朝历义武、宣武与中枢，晚年任宰相。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v296_lang",
+        "v296_ann",
+        "v296_chron",
+        "v295_rang"
+      ]
+    },
+    {
+      "id": "t_line_tang",
+      "name": "李讷",
+      "call": "浙东观察使，军乱后被贬朗州",
+      "summary": "字敦止。进士出身，任中书舍人、华州刺史。浙东军中将他逐出后，朝廷另行处置监军并任命继任者。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v296_ne",
+        "v296_ann",
+        "v296_chron",
+        "v296_kiln"
       ]
     }
   ],
@@ -46192,6 +46303,114 @@
       "title": "安徽师范大学中国诗学研究中心·李商隐梓府时期",
       "url": "https://sx.ahnu.edu.cn/info/1011/2214.htm",
       "note": "刘跃进介绍刘学锴的编年研究，引用梓府经历起讫与幕府写作的分析。"
+    },
+    {
+      "id": "v296_ann",
+      "title": "《旧唐书》卷十八下·大中九至十一年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下#大中九年",
+      "note": "载宏词漏题案、明经伪帖案、贡举九科、宰辅任命、华清宫奏议。"
+    },
+    {
+      "id": "v296_chron",
+      "title": "《资治通鉴》卷二百四十九·大中九至十一年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷249",
+      "note": "载差科簿、韦澳撰书、淮南更帅、两寺戒坛、回鹘册使及成德继任。"
+    },
+    {
+      "id": "v296_shenzhi",
+      "title": "《旧唐书》卷一百七十七·崔慎由",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷177#崔慎由_(本傳)",
+      "note": "载制科、翰林与方镇经历，入相、监修国史及与萧邺同朝。"
+    },
+    {
+      "id": "v296_zi",
+      "title": "《旧唐书》卷一百七十七·夏侯孜",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷177#夏侯孜",
+      "note": "载宝历二年及第、婺绛任职、判户部及以后镇西川。"
+    },
+    {
+      "id": "v296_ye",
+      "title": "《新唐书》卷一百八十二·萧邺",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷182#蕭鄴",
+      "note": "载衡州、翰林、户部、入相及懿宗朝的镇任。"
+    },
+    {
+      "id": "v296_lang",
+      "title": "《旧唐书》卷一百七十三·郑朗",
+      "url": "https://zh.wikisource.org/zh-hant/舊唐書/卷173#子_朗",
+      "note": "附郑珣瑜，载文宗查起居注、出镇、入相与辞位。"
+    },
+    {
+      "id": "v296_ne",
+      "title": "《新唐书》卷一百六十二·李讷",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷162#建子_訥",
+      "note": "附见李建传，载浙东被逐、河南尹任内洛水及其晚年。"
+    },
+    {
+      "id": "v296_book",
+      "title": "《新唐书》卷五十八·艺文志",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷058",
+      "note": "地理类著录韦澳《诸道山河地名要略》九卷，一作《处分语》。"
+    },
+    {
+      "id": "v296_p2511",
+      "title": "国际敦煌项目·Pelliot chinois 2511",
+      "url": "https://idp.bl.uk/collection/6FB6476D4C23F549BB2CC461F16B7F6A/",
+      "note": "目录著录《诸道山河地名要略》卷二残本，卷尾有书名及抄写月日。"
+    },
+    {
+      "id": "v296_p2511_notes",
+      "title": "国际敦煌项目·伯希和中文写本详细目录",
+      "url": "https://idp.bl.uk/references/PelliotChinois_II/",
+      "note": "P.2511条列经卷题名、卷二阙首、河东道段与尾记。"
+    },
+    {
+      "id": "v296_p2511_geog",
+      "title": "《济南大学学报》·唐代边地祠庙与代北社会",
+      "url": "https://journal.ujn.edu.cn/rc-pub/front/front-article/download/118494009/lowqualitypdf/兵农兼事：唐代边地祠庙与代北社会.pdf#page=9",
+      "note": "据P.2511考释代州关塞记载，并引敦煌写本的断代与史源研究。"
+    },
+    {
+      "id": "v296_tangyulin",
+      "title": "加州大学伯克利分校图书馆藏《唐语林》卷二",
+      "url": "https://digicoll.lib.berkeley.edu/record/140651/files/000000000262071003_1A002.pdf#page=4",
+      "note": "记宣宗曾询地方风俗土产、求韦澳撰书，属宋人辑录。"
+    },
+    {
+      "id": "v296_kiln",
+      "title": "故宫博物院·上林湖后司岙窑址出土的秘色瓷器",
+      "url": "https://www.dpm.org.cn/Uploads/File/2020/05/18/u5ec2461a35661.pdf#page=12",
+      "note": "发掘者介绍大中、咸通前后层位差异及带纪年的窑具，附叠烧状态图。"
+    },
+    {
+      "id": "v296_kiln_study",
+      "title": "《故宫博物院院刊》·后司岙窑址秘色瓷的成分特征",
+      "url": "https://www.dpm.org.cn/journal/246807.html",
+      "note": "据考古样本比较胎釉特征、匣钵和封釉，说明窑具如何影响釉色。"
+    },
+    {
+      "id": "v296_bottle",
+      "title": "故宫博物院·越窑秘色瓷八棱净瓶",
+      "url": "https://www.dpm.org.cn/collection/ceramic/227521.html",
+      "note": "可查实物图及著录，另以法门寺地宫衣物账碑解释秘色瓷定名。"
+    },
+    {
+      "id": "v296_arrears",
+      "title": "夏侯孜《户部积欠奏》",
+      "url": "https://zh.wikisource.org/zh-hant/戶部積欠奏",
+      "note": "咸通年间奏文，涉及旧欠、定期纳延资库钱绢和岭南用兵支出。"
+    },
+    {
+      "id": "v296_cash",
+      "title": "《唐会要》卷五十九·延资库相关记载",
+      "url": "https://zh.wikisource.org/wiki/唐會要/卷059",
+      "note": "保存以后延资库核钱绢、定两限与处理积欠的奏议，可与奏文互参。"
+    },
+    {
+      "id": "v296_textiles",
+      "title": "《普门学报》第三十二期·敦煌寺院财务文书",
+      "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-MAG/mag134095.pdf#page=33",
+      "note": "列S.6350-2为大中十年寺主德胜、神嗣交割匹段文书。"
     }
   ],
   "relations": [
@@ -53225,7 +53444,9 @@
         "v293_cave156",
         "v295_land",
         "v295_census_catalog",
-        "v295_census_compare"
+        "v295_census_compare",
+        "v296_p2511",
+        "v296_textiles"
       ],
       "objects": [
         "v293_obj_passes",
@@ -53234,7 +53455,9 @@
         "v293_obj_cave156",
         "v293_obj_cave17",
         "v295_obj_lands",
-        "v295_obj_cave"
+        "v295_obj_cave",
+        "v296_obj_atlas",
+        "v296_obj_temples"
       ],
       "sortYear": 848,
       "peopleRoles": {
@@ -83964,7 +84187,10 @@
         "v294_chron",
         "v295_ann",
         "v295_chron",
-        "v295_huiyao"
+        "v295_huiyao",
+        "v296_ann",
+        "v296_chron",
+        "v296_p2511"
       ],
       "kind": "政策与文化",
       "category": "文化",
@@ -83980,7 +84206,10 @@
         "v294_obj_history",
         "v295_obj_temple",
         "v295_obj_law",
-        "v295_obj_books"
+        "v295_obj_books",
+        "v296_obj_exams",
+        "v296_obj_atlas",
+        "v296_obj_altars"
       ]
     },
     {
@@ -84006,7 +84235,9 @@
         "v294_pei",
         "v294_chron",
         "v295_ann",
-        "v295_chron"
+        "v295_chron",
+        "v296_ann",
+        "v296_chron"
       ],
       "kind": "财政与交通",
       "category": "经济",
@@ -84021,7 +84252,10 @@
         "v294_obj_animals",
         "v295_obj_revenue",
         "v295_obj_estates",
-        "v295_obj_grain"
+        "v295_obj_grain",
+        "v296_obj_labor",
+        "v296_obj_famine",
+        "v296_obj_finance"
       ]
     },
     {
@@ -171144,14 +171378,18 @@
         "v294_obj_boats",
         "v255_obj_grain_letter",
         "v295_obj_revenue",
-        "v295_obj_grain"
+        "v295_obj_grain",
+        "v296_obj_famine",
+        "v296_obj_finance"
       ],
       "sources": [
         "v294_ann",
         "v294_chron",
         "v294_pei",
         "v295_ann",
-        "v295_chron"
+        "v295_chron",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -171679,11 +171917,13 @@
         "t_liugongquan": "篆额"
       },
       "objects": [
-        "v294_obj_stele"
+        "v294_obj_stele",
+        "v296_obj_altars"
       ],
       "sources": [
         "v294_stele",
-        "v294_pei"
+        "v294_pei",
+        "v296_chron"
       ]
     },
     {
@@ -172208,11 +172448,13 @@
       },
       "objects": [
         "v295_obj_temple",
-        "v294_obj_temple"
+        "v294_obj_temple",
+        "v296_obj_altars"
       ],
       "sources": [
         "v295_chron",
-        "v294_ann"
+        "v294_ann",
+        "v296_chron"
       ]
     },
     {
@@ -172247,18 +172489,24 @@
       "body": "本纪四月载郑朗由御史大夫拜相。御史台官和中书侍郎的职掌有别。",
       "impact": "就在这一阶段，朝廷又命法司用常行杖，并有续会要进呈。人事、刑政、修史各可沿本文著录看。",
       "people": [
-        "t_xuanzong_late"
+        "t_xuanzong_late",
+        "t_zhenglang_tang"
       ],
       "peopleRoles": {
-        "t_xuanzong_late": "在位时事"
+        "t_xuanzong_late": "在位时事",
+        "t_zhenglang_tang": "旧纪所记获授同平章事者"
       },
       "objects": [
         "v295_obj_books",
-        "v295_obj_law"
+        "v295_obj_law",
+        "v296_obj_appointment"
       ],
       "sources": [
         "v295_ann",
-        "v295_chron"
+        "v295_chron",
+        "v296_ann",
+        "v296_chron",
+        "v296_lang"
       ]
     },
     {
@@ -172404,14 +172652,16 @@
       },
       "objects": [
         "v295_obj_cave",
-        "v295_obj_lands"
+        "v295_obj_lands",
+        "v296_obj_temples"
       ],
       "sources": [
         "v295_census_catalog",
         "v295_census_compare",
         "v295_census_paper",
         "v295_census",
-        "v293_cave17"
+        "v293_cave17",
+        "v296_textiles"
       ]
     },
     {
@@ -172602,12 +172852,14 @@
         "t_zhengguang_tang": "其庄吏欠租见韦澳传"
       },
       "objects": [
-        "v295_obj_estates"
+        "v295_obj_estates",
+        "v296_obj_atlas"
       ],
       "sources": [
         "v295_ann",
         "v293_wei_ao",
-        "v295_chron"
+        "v295_chron",
+        "v296_chron"
       ]
     },
     {
@@ -172782,6 +173034,1150 @@
         "v295_poet_new",
         "v295_poet_study",
         "v295_poems"
+      ]
+    },
+    {
+      "id": "v296_chengde_first",
+      "year": "大中九年正月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "成德奏王元逵去世，王绍鼎先任留后",
+      "body": "编年正月载王元逵去世的奏报。军中推原节度副使王绍鼎，朝廷随后以他为留后。",
+      "impact": "地方推举、朝廷准以留后接事和五月正式授官，在史书中分别可查。",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangyuankui"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_wangyuankui": "其身后由儿子王绍鼎接事"
+      },
+      "objects": [
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_chron",
+        "v290_yuan"
+      ]
+    },
+    {
+      "id": "v296_li_junshi",
+      "year": "大中九年二月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "醴泉人请留县令，李君奭改任怀州刺史",
+      "body": "编年载醴泉百姓在佛祠祷告，希望让任满的县令李君奭留下。宣宗向当地人问明后来任怀州刺史。",
+      "impact": "县令任满、居民请留、皇帝另授州职各是一个环节。故事也保留百姓向上表达地方意见的方式。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_labor",
+        "v296_obj_atlas"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_tangyulin"
+      ]
+    },
+    {
+      "id": "v296_forged_exam",
+      "year": "大中九年正月至三月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "礼部贡院查明经伪帖案",
+      "body": "旧纪三月追录正月有人持伪造的堂印、堂帖求明经及第。审讯记有拟收的钱款，称尚未交付即已事发。",
+      "impact": "此案有关伪造资格凭据与请托，主司因查获作伪者获免。它和同年宏词泄题案有不同的案情与处理。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_exams"
+      ],
+      "sources": [
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_leaked_topics",
+      "year": "大中九年三月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "宏词试泄题，十名已录者一并落下",
+      "body": "《旧唐书》记御史台劾宏词试漏泄题目，已经登科的十人一并落下，裴谂调国子祭酒，另外处置郎中、试官及监察御史。",
+      "impact": "这条留下监察到改录取结果的过程。旧纪同月的明经伪帖案，涉及另一批人和凭据。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_exams"
+      ],
+      "sources": [
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_binning_return",
+      "year": "大中九年三月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "诏毕諴还邠州，邠宁军移回原治",
+      "body": "编年说河湟初附、边情未安时移邠宁军于宁州。此时威、盐、武三州军食具足，朝廷命毕諴还治邠州。",
+      "impact": "军粮和驻治见于这道诏的理由。它接续852年出镇与来降奏报，可分开查各年的决定。",
+      "people": [
+        "t_xuanzong_late",
+        "t_bixian_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_bixian_tang": "奉命还驻邠州"
+      },
+      "objects": [
+        "v295_obj_border",
+        "v293_obj_passes"
+      ],
+      "sources": [
+        "v296_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "id": "v296_labor_register",
+      "year": "大中九年闰四月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "县造差科簿，按户等和役等轮差",
+      "body": "因州县差役不均，敕各县按人户贫富、差事轻重编簿，送刺史检署，锁存县令厅，实际差发依簿轮派。",
+      "impact": "定等、复核、分派都有相应经办人。能确认这是一道制度命令，各地执行效果尚须其他材料。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_labor"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_chengde_grant",
+      "year": "大中九年五月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王绍鼎由留后获授成德节度使",
+      "body": "此前正月军中推王绍鼎，朝廷令为留后。编年五月丙寅正式授成德节度使。",
+      "impact": "先由留后理事，继而正式授官。王绍鼎身后由王绍懿接事，又经历暂任与正式任命。",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangyuankui"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_wangyuankui": "前任节度使"
+      },
+      "objects": [
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_chron",
+        "v290_yuan"
+      ]
+    },
+    {
+      "id": "v296_local_atlas",
+      "year": "大中九年（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "韦澳为宣宗整理地方地理，书称《处分语》",
+      "body": "编年把宣宗密令翰林学士韦澳整理州郡境土、风物与利害的叙事放在大中九年。书目另题《诸道山河地名要略》。",
+      "impact": "敦煌写本P.2511存卷二和河东部分。编书据官书记载，残卷的抄写年代还要读卷尾和写本研究。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weiao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weiao": "奉命纂次州郡山川与风俗"
+      },
+      "objects": [
+        "v296_obj_atlas"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_book",
+        "v296_tangyulin",
+        "v296_p2511",
+        "v296_p2511_notes"
+      ]
+    },
+    {
+      "id": "v296_budget_copy",
+      "year": "大中九年（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "度支奏章改字后重入，宣宗命查经手人",
+      "body": "编年记度支奏文误字，枢密承旨孙隐中在传送过程中改字。文书再入，朝廷查问擅改奏章者。",
+      "impact": "该条未系月日。由此能看出奏章在内廷与中书间传送和复入的环节，不能据此推知所有奏章的流程完全相同。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_atlas",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_zhedong_mutiny",
+      "year": "大中九年七月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "浙东军逐观察使李讷",
+      "body": "《资治通鉴》把李讷被逐系于大中九年七月。《新唐书》列传也记此事，以李讷待士卒失礼解释事发。",
+      "impact": "《旧唐书》把从华州授浙东的任命列于次年正月。留存两书的时间分歧。",
+      "people": [
+        "t_xuanzong_late",
+        "t_line_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_line_tang": "被军中逐出"
+      },
+      "objects": [
+        "v296_obj_circuits",
+        "v54_obj_yueyao"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ne"
+      ]
+    },
+    {
+      "id": "v296_huainan_famine",
+      "year": "大中九年七月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "淮南饥荒出现流民，朝廷派崔铉接任",
+      "body": "编年在七月记淮南饥、民众流徙，并调崔铉至扬州。旧纪八月载任命长衔及宴饯。",
+      "impact": "灾情、地方问责、派遣接任可以连着读。现存条目没有各地的收成数字和受助户数。",
+      "people": [
+        "t_xuanzong_late",
+        "t_ducong_tang",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_ducong_tang": "原淮南节度使",
+        "t_cuixuan_tang": "自中枢出镇"
+      },
+      "objects": [
+        "v296_obj_famine",
+        "v295_obj_grain"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v290_du",
+        "v290_xuan"
+      ]
+    },
+    {
+      "id": "v296_du_reassigned",
+      "year": "大中九年七月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "杜悰离开淮南，改太子太傅分司",
+      "body": "编年先记崔铉接任，再记杜悰改太子太傅、分司。旧纪后来仍可见杜悰另被授职。",
+      "impact": "处分通过改官落实，后续还有新的差遣。分司与仍否在淮南处理政事可分别判断。",
+      "people": [
+        "t_xuanzong_late",
+        "t_ducong_tang",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_ducong_tang": "离淮南改分司",
+        "t_cuixuan_tang": "接掌淮南"
+      },
+      "objects": [
+        "v296_obj_famine"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v290_du"
+      ]
+    },
+    {
+      "id": "v296_zhedong_account",
+      "year": "大中九年九月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李讷贬朗州，军将失律新敕兼问监军",
+      "body": "编年九月写李讷改朗州刺史、监军王宗景受处分。诏今后军臣失律并问监军。",
+      "impact": "军将与监军各有职责。个案之后另立问责规则，并有沈询接任浙东的记载。",
+      "people": [
+        "t_xuanzong_late",
+        "t_line_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_line_tang": "贬授朗州刺史"
+      },
+      "objects": [
+        "v296_obj_circuits"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ne"
+      ]
+    },
+    {
+      "id": "v296_shen_replaces",
+      "year": "大中九年九月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "礼部侍郎沈询接掌浙东",
+      "body": "编年接在军乱问责后，载沈询由礼部侍郎出任浙东观察使，注明沈询为沈传师之子。",
+      "impact": "朝廷既处置旧任和监军，也重新命一道长官。接任与处分分查，能辨明浙东军乱怎样收束。",
+      "people": [
+        "t_xuanzong_late",
+        "t_line_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_line_tang": "此前任浙东观察使"
+      },
+      "objects": [
+        "v296_obj_circuits"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_liang_grant",
+      "year": "大中九年冬（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "医工治病获钱给，另一任场官的提议被止",
+      "body": "编年在柳仲郢任盐铁使后连叙刘集、梁新。刘集拟补场官，经柳仲郢奏止改赐绢；梁新治病请官，朝廷改命按月给钱。",
+      "impact": "两位医工、两种赏给各有记录。掌盐铁场务所需的职能，也可以从柳仲郢进言看出。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhongying"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liuzhongying": "就刘集的场官任议进言"
+      },
+      "objects": [
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_chron",
+        "v290_zhong"
+      ]
+    },
+    {
+      "id": "v296_kang_seal",
+      "year": "大中九年十二月（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "康季荣官钱案经封驳后贬夔州",
+      "body": "编年载康季荣擅用官钱，曾请以家财偿。宣宗先允，给事中封还敕书，谏官又进言，十二月改贬。",
+      "impact": "偿钱、官员处分与发敕复议各有环节。具体数额是编年所录，未见逐项账目。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_court",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_zheng_first_reign",
+      "year": "大中十年正月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年记郑朗拜工部尚书、同平章事",
+      "body": "《资治通鉴》将这一官衔列在大中十年正月。《旧唐书》大中七年已有郑朗拜相，列中书侍郎、同平章事。",
+      "impact": "保留853和856两条记法的时间与官衔。仅凭这两条不能认定他何月初入政事堂。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhenglang_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhenglang_tang": "获授同平章事"
+      },
+      "objects": [
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_lang"
+      ]
+    },
+    {
+      "id": "v296_li_ne_commission",
+      "year": "大中十年正月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧纪载李讷自华州改授浙东",
+      "body": "大中十年正月本纪记李讷由华州刺史改越州刺史、浙江东道都团练观察等使。",
+      "impact": "《资治通鉴》在855年已记军中逐李讷。两条都保留原纪年，另以《新唐书》传核对任官与被逐的先后。",
+      "people": [
+        "t_xuanzong_late",
+        "t_line_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_line_tang": "以越州刺史兼浙东观察"
+      },
+      "objects": [
+        "v296_obj_circuits",
+        "v54_obj_yueyao"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ne"
+      ]
+    },
+    {
+      "id": "v296_pei_heir",
+      "year": "大中十年二月前后（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴休请早建太子，继而以疾请辞",
+      "body": "编年在春正月条后载宣宗请裴休直陈时政，裴休请早建太子。二月裴休请辞，未获允。",
+      "impact": "请立储与请辞是两次事。史书写了储位议论，本年并未因这次陈请授太子。",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_peixiu_tang": "面陈早立太子"
+      },
+      "objects": [
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_chron",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v296_exam_review",
+      "year": "大中十年三月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "若干贡举科权停三年，期满拟覆问",
+      "body": "中书门下称明算、学究、童子等九科取人失当，请暂罢三年，期满令中书舍人覆问。童子须核年龄、通一经并能书写。",
+      "impact": "这一条明确列出调整的科目范围。前年两起考试案与本次整顿前后相接，但诏议未说二者有直接因果。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_exams"
+      ],
+      "sources": [
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_uyghur_renewal",
+      "year": "大中十年三月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷议等回鹘可汗归牙帐再行册命",
+      "body": "编年记唐廷追述旧日通婚与贡使，以闻有可汗暂寓安西，议待其回牙帐再册。",
+      "impact": "这是议定条件，十一月命王端章出使与次年受阻而返另有记录。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_diplomacy"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_weiao_capital",
+      "year": "大中十年五月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "编年记韦澳任京兆尹，查郑光庄租",
+      "body": "《资治通鉴》将韦澳以工部侍郎出任京兆尹记在大中十年五月，并载郑光庄吏补足所欠租。《旧唐书》另在854年记韦澳以中书舍人出掌京兆。",
+      "impact": "852年赐庄免役之议、854年旧纪任命及856年编年的欠租案应沿各自来源追读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weiao",
+        "t_zhengguang_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weiao": "京兆查欠租",
+        "t_zhengguang_tang": "其庄吏牵涉欠租"
+      },
+      "objects": [
+        "v295_obj_estates",
+        "v296_obj_atlas"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v293_wei_ao",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v296_pei_out",
+      "year": "大中十年六月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年记裴休出领宣武，仍带平章事",
+      "body": "编年大中十年六月载裴休以中书侍郎、同平章事出领宣武。旧纪在大中九年二月有宣武长衔，月年不同。",
+      "impact": "任命保留平章事衔，在地方主事则属另一职责。两书月年之异亦需保留。",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_peixiu_tang": "由中枢转领宣武"
+      },
+      "objects": [
+        "v296_obj_finance",
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v296_textile_transfer",
+      "year": "大中十年（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "敦煌寺主德胜、神嗣交割织物",
+      "body": "敦煌文书研究将S.6350-2系于大中十年，著录寺主德胜、神嗣交割匹段。账名保留当事人及布帛计量所用词。",
+      "impact": "可与咸通四年敦煌寺窟算会互看。一次交割和多寺成账的统计对象不同。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhangyichao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhangyichao": "当时归义军节度使"
+      },
+      "objects": [
+        "v296_obj_temples",
+        "v295_obj_cave"
+      ],
+      "sources": [
+        "v296_textiles"
+      ]
+    },
+    {
+      "id": "v296_zhenghao_recusal",
+      "year": "大中十年十月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郑颢由判户部改秘书监",
+      "body": "编年载郑颢父郑祗德写信劝其慎求相位。郑颢屡表辞事，十月改任秘书监。",
+      "impact": "郑颢的驸马身份、原有财赋差遣、是否升相各有依据。官职迁改可与其父上一年的辞事分查。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhenghao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhenghao": "由户部任改秘书监"
+      },
+      "objects": [
+        "v296_obj_appointment",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_bi_zhaoyi",
+      "year": "大中十年十月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "毕諴由邠宁调昭义，治所在潞州",
+      "body": "旧纪大中十年十月记毕諴由邠宁改昭义节度副大使、知节度使，又兼潞州大都督府长史。",
+      "impact": "852年任邠宁、855年移回邠州、856年转潞州是不同阶段。次年年底另有河东任命。",
+      "people": [
+        "t_xuanzong_late",
+        "t_bixian_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_bixian_tang": "由邠宁移昭义"
+      },
+      "objects": [
+        "v295_obj_border",
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "id": "v296_crown_envoy",
+      "year": "大中十年十一月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "唐廷命王端章出使，册怀建可汗",
+      "body": "编年载回鹘使入贡后，唐以卫尉少卿王端章为册礼使，授怀建可汗号。",
+      "impact": "朝廷授号有纪年，册使是否抵达须查次年记载。本次命使后并未按计划完成当面册礼。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_diplomacy"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_rang_ancestral",
+      "year": "大中十年十一月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "李景让请议太庙四主，百官议未定",
+      "body": "编年记吏部尚书李景让议宣宗与穆宗兄弟、与敬宗等兄侄的庙中次序，建议迁出四主。",
+      "impact": "朝廷令百官议其事，未定而止。这里保留建议内容及议而未行的结局。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lijingrang": "上疏请改太庙祀序"
+      },
+      "objects": [
+        "v296_obj_court"
+      ],
+      "sources": [
+        "v296_chron",
+        "v295_rang"
+      ]
+    },
+    {
+      "id": "v296_ordination_platforms",
+      "year": "大中十年十一月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "灵感、会善两寺设戒坛，填缺先选旧僧尼",
+      "body": "编年载灵感寺和会善寺设坛。旧僧尼中先择；赴坛给公赁，两京各择十位大德主事。适合者给牒回州。",
+      "impact": "852年记祠部给牒和本州公验，这次诏意把受戒地点、考核、持牒返州细化。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_altars",
+        "v295_obj_temple"
+      ],
+      "sources": [
+        "v296_chron",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v296_appointment_changed",
+      "year": "大中十年十一月（856）",
+      "sortYear": 856,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "萧邺相命拟而未发，崔慎由入相",
+      "body": "编年记原拟宣萧邺相命，内廷复问是否仍判度支。宣宗改授户部侍郎崔慎由工部尚书、同平章事，去判户部事。",
+      "impact": "正式获授的是崔慎由。萧邺次年正式拜相，两条记录可用来认识拟命、传旨与任命的区别。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuishenzhi",
+        "t_xiaoye_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuishenzhi": "获授相位",
+        "t_xiaoye_tang": "原拟拜相"
+      },
+      "objects": [
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_shenzhi",
+        "v296_ye"
+      ]
+    },
+    {
+      "id": "v296_xiahou_accounts",
+      "year": "大中十一年正月至二月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "夏侯孜由御史台任户部侍郎、判户部",
+      "body": "本纪与编年皆在正月载夏侯孜由御史中丞兼尚书右丞入掌户部。本传将判户部系于二月。",
+      "impact": "任月留异记。此前皇帝曾询韦澳是否接任，韦澳辞后出河阳。二人可沿各自任官读下去。",
+      "people": [
+        "t_xuanzong_late",
+        "t_xiahouzi",
+        "t_weiao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_xiahouzi": "判户部事",
+        "t_weiao": "曾被问补缺，后改河阳"
+      },
+      "objects": [
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_zi"
+      ]
+    },
+    {
+      "id": "v296_rang_censor",
+      "year": "大中十一年正月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李景让由吏部尚书转御史大夫",
+      "body": "旧纪正月列李景让迁御史大夫。此前他历吏部、又曾上言太庙议。",
+      "impact": "作为御史大夫，他又参与郑光死后停朝的讨论。新官职和上年用吏部官衔上奏可分别查读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lijingrang": "由选官转入御史台"
+      },
+      "objects": [
+        "v296_obj_court",
+        "v296_obj_exams"
+      ],
+      "sources": [
+        "v296_ann",
+        "v295_rang",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_no_huaqing",
+      "year": "大中十一年正月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "两省官上状，宣宗准停华清宫行幸",
+      "body": "朝廷拟赴骊山，两省官上状劝止。本纪载宣宗回诏说明致敬之初意，也说行幸恐劳人，采纳奏请。",
+      "impact": "史书记了拟行和允停两步。遗址所见可帮助理解地点与宫苑历史，本年这次行程停办。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_court",
+        "v245_obj_huaqing"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_wei_sichuan",
+      "year": "大中十一年二月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "魏謩带同平章事出任西川节度使",
+      "body": "编年二月记魏謩自中枢出镇西川，并以奏对直言及同僚关系解释其出任。",
+      "impact": "任官与史家给出的动因属两类材料。魏謩此前曾在国舅税役和官员任命上进言。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weimo_tang",
+        "t_linghutao_tang",
+        "t_baiminzhong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weimo_tang": "由政事堂出镇",
+        "t_linghutao_tang": "编年提及同列关系",
+        "t_baiminzhong": "此前离西川移荆南"
+      },
+      "objects": [
+        "v296_obj_court",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_song_moves",
+      "year": "大中十一年四至六月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "宋涯由安南、邕管宣慰转任容管",
+      "body": "编年先记四月出任安南、邕管宣慰使，五月改安南经略使。容州军逐王球后，六月命宋涯为容管经略使。",
+      "impact": "宣慰与经略各有官职和辖境。容管之任接在军乱之后，不能把三道命令合成一次调动。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_circuits"
+      ],
+      "sources": [
+        "v296_chron",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_tong_grain",
+      "year": "大中十一年六月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "刘潼因边兵粮给不及时改郑州刺史",
+      "body": "旧纪六月载朔方灵武等城节度使刘潼改郑州刺史、驰驿赴任，理由是边兵粮给未按时到。",
+      "impact": "此前刘潼曾主管河湟供军案。差遣不同，供给责任与职位变化在本纪和传中可互参。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liutong_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liutong_tang": "离朔方灵武，赴郑州"
+      },
+      "objects": [
+        "v296_obj_finance",
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v296_ann",
+        "v295_tong"
+      ]
+    },
+    {
+      "id": "v296_xiao_chancellor",
+      "year": "大中十一年六至七月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "萧邺正式入相，仍判度支",
+      "body": "旧纪将萧邺任同平章事列在六月，编年列七月。两书记载他在成为宰相时仍判度支。",
+      "impact": "856年相命拟后改授崔慎由。此次实际就任，年末又有罢判度支记录。",
+      "people": [
+        "t_xuanzong_late",
+        "t_xiaoye_tang",
+        "t_cuishenzhi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_xiaoye_tang": "拜相并仍领度支",
+        "t_cuishenzhi": "时为同列宰臣"
+      },
+      "objects": [
+        "v296_obj_appointment",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ye",
+        "v296_shenzhi"
+      ]
+    },
+    {
+      "id": "v296_pipa_case",
+      "year": "大中十一年秋（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "编年记琵琶乐工罗程入狱，乐工曾为之求情",
+      "body": "编年在大中十一年秋叙乐工罗程以善琵琶受宠，后来犯案，乐工在宫中以空席放琵琶，请宽宥。",
+      "impact": "故事把后苑演奏、乐工群体与京兆司法写入同一段。编年没有另标发案日期，演奏声和曲名也无从据此复原。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_court"
+      ],
+      "sources": [
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_chengde_second",
+      "year": "大中十一年八月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "成德王绍鼎去世，王绍懿暂领",
+      "body": "旧纪与编年皆载王绍鼎去世，军中立其弟王绍懿。旧纪同时列皇子昭王为节度大使、王绍懿为副使留后。",
+      "impact": "昭王遥领名位与王绍懿接办军政各有称谓。王绍懿随后正式授节，另见秋冬任命。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_lu_hanzhong",
+      "year": "大中十一年九月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "卢钧出任山南西道节度使",
+      "body": "本纪九月以太子太师卢钧兼兴元尹、充山南西道节度，带同平章事。编年亦记是月。",
+      "impact": "此次赴兴元与852年接掌河东分属不同镇任。读兼衔时，应分出朝廷加授与赴当地治事。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lujun_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lujun_tang": "由东宫师傅官出镇兴元"
+      },
+      "objects": [
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_huigu_return",
+      "year": "大中十一年十月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王端章册使阻于黑车子，未至折返",
+      "body": "两书均载册使王端章未达。旧纪列王端章贬贺州司马，副使李寻、判官李寂一并贬调。",
+      "impact": "可与前一年唐廷授怀建可汗号对读。派出使团与册礼实际完成，是两条分别可核的记录。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_diplomacy"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_zheng_retirement",
+      "year": "大中十一年十月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郑朗辞位，史书记东宫师傅官衔有异",
+      "body": "旧纪记郑朗反复请告后，十月兼太子少师，编年记其为太子太师。本传将辞位系于大中十年。",
+      "impact": "辞位与身后赠官分别核对。本纪十一月记郑朗卒，列赠司空。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhenglang_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhenglang_tang": "因疾离相位"
+      },
+      "objects": [
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_lang"
+      ]
+    },
+    {
+      "id": "v296_chengde_second_grant",
+      "year": "大中十一年十至十一月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王绍懿由成德留后获授节度",
+      "body": "八月王绍鼎卒，王绍懿接掌后，旧纪十月、编年十一月另列王绍懿为成德节度使。",
+      "impact": "这一记法保留两种月次。先留后再授节与855年王绍鼎承接相似，详细官衔仍须各查原书。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_steppes"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v296_zheng_mourning",
+      "year": "大中十一年十一月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "郑光丧礼停朝日数有两种记法",
+      "body": "旧纪十一月载郑光卒后停朝三日、赠司徒。李景让传则说议停三日时，李景让援先例奏，改停二日。",
+      "impact": "本纪列诏予礼遇，传记保存改议过程。两种日数均注明所据，避免简写成同一条无异记的定制。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang",
+        "t_zhengguang_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lijingrang": "为停朝日数援例进言",
+        "t_zhengguang_tang": "身后丧礼所议对象"
+      },
+      "objects": [
+        "v296_obj_court",
+        "v295_obj_estates"
+      ],
+      "sources": [
+        "v296_ann",
+        "v295_rang"
+      ]
+    },
+    {
+      "id": "v296_financial_rotation",
+      "year": "大中十一年十二月（857）",
+      "sortYear": 857,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "萧邺罢判度支，旧纪载刘瑑接任",
+      "body": "编年记萧邺十二月罢判度支。本纪同月载刘瑑自河东入为户部侍郎、判度支，又列毕諴从昭义改河东。",
+      "impact": "度支更替与军镇更替彼此相接。萧邺已在政事堂，解除判度支不等于此月离相位。",
+      "people": [
+        "t_xuanzong_late",
+        "t_xiaoye_tang",
+        "t_liuzhuan_tang",
+        "t_bixian_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_xiaoye_tang": "去判度支",
+        "t_liuzhuan_tang": "由河东入掌度支",
+        "t_bixian_tang": "转任河东节度使"
+      },
+      "objects": [
+        "v296_obj_finance",
+        "v296_obj_appointment"
+      ],
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ye"
       ]
     }
   ],
@@ -175240,20 +176636,26 @@
     {
       "id": "v54_obj_yueyao",
       "title": "越窑秘色瓷",
-      "subtitle": "吴越窑业与高等级用瓷",
+      "subtitle": "上林湖窑具、晚唐净瓶与法门寺衣物账",
       "symbol": "shippingbox",
       "image": null,
-      "body": "吴越窑业与高等级用瓷。器物、城址与传世作品分别依馆藏著录和考古材料解释。",
-      "note": "作者、年代、复原与原件状态按来源保留限定。",
+      "body": "窑址怎样给早期烧造定时\n\n浙江慈溪上林湖后司岙出土带大中、咸通、中和年款的窑具。发掘者据纪年器和堆积关系判断，秘色瓷至少在大中年间前后已开始生产，咸通前后所占比例增加。年款用来锚定地层，不能把同一窑址的器物都系于一个年份。\n\n匣钵为何跟成品一起看\n\n匣钵是入窑时装瓷器的容器。后司岙出土普通粗质匣钵，也有瓷质匣钵，部分口沿以釉封合。胎釉检测与窑具研究可解释为何某些成品青色更稳定，也能从窑业废料还原生产过程。\n\n法门寺的账碑怎样帮助定名\n\n法门寺地宫同时保存青瓷和写有瓷秘色的衣物账碑，为对认这一类器物提供依据。故宫所藏八棱净瓶可与地宫同类器、上林湖出土残片对照。窑址、入藏地点和现藏机构是三条信息。",
+      "note": "",
       "people": [
-        "fd_wy_qianliu"
+        "fd_wy_qianliu",
+        "t_xuanzong_late"
       ],
       "sources": [
+        "v296_kiln",
+        "v296_kiln_study",
+        "v296_bottle",
         "v54_chnm"
       ],
       "dynasties": [
-        "five_dynasties"
-      ]
+        "five_dynasties",
+        "tang"
+      ],
+      "hasReadingSections": true
     },
     {
       "id": "v54_obj_dingyao",
@@ -185704,6 +187106,286 @@
         "v295_chron",
         "v295_ann",
         "v293_chron"
+      ]
+    },
+    {
+      "id": "v296_obj_labor",
+      "title": "差役轮到谁，县令凭什么派",
+      "subtitle": "差科簿上的户等、役等与审核",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "把谁承担什么记进册\n\n大中九年闰四月，朝廷针对州县差役不均下诏。县里要按户的贫富与差事的轻重编制差科簿。这里的差役是地方征派的事务，跟此前秋夏两税和灾年仓粮并非同一张账。\n\n刺史验署，县令保管\n\n簿册先送州刺史检验签署，再锁存县令厅。遇到需要人户服役，朝廷令县令依据簿中次第轮派。此处能看到县里编排、州里复核、县里照簿执行三个环节。\n\n怎样判断百姓实际负担\n\n诏书明列户的贫富与役的轻重，尚看不出各县怎样估定具体财产，也没有留下大中九年全国服役天数。若要衡量一家承担的差事，还要查其户籍、簿册和地方执行。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v296_obj_exams",
+      "title": "贡院如何查漏题、伪帖与冒龄",
+      "subtitle": "大中九年两案与十年停科议",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "宏词漏题后，十人落第\n\n大中九年三月，旧纪记宏词试泄题，御史台弹劾。已经列名的十人一并落下，侍郎裴谂改官，其他考官也受处置。这一案关注试题流转与考官责任。\n\n明经另有一件伪帖案\n\n同月追录正月在礼部贡院查获的伪造堂印、堂帖案。史载约定以钱换取及第，钱尚未交付。发现伪帖的主司获免，处置与宏词案有别。\n\n次年停的是九科三年\n\n大中十年三月有权停部分科目三年的奏准，旧纪列明算、学究、童子等，合称九科。期满再试要覆问，童子另须核实年龄、能答一经并自己书写。进士常科没有列在这份停科名单里。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_ann",
+        "v295_rang"
+      ]
+    },
+    {
+      "id": "v296_obj_atlas",
+      "title": "敦煌残卷里怎样写一方山河",
+      "subtitle": "韦澳《处分语》与写本P.2511",
+      "people": [
+        "t_weiao",
+        "t_xuanzong_late"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "皇帝为什么请人编地方书\n\n《资治通鉴》把韦澳编《处分语》叙在大中九年。《唐语林》说宣宗向新任州镇长官问风俗物产，需要一部便于参照的书。邓州刺史入谢的故事可见书与任官之间的联系。\n\n卷二残页留下什么\n\n《新唐书》著录《诸道山河地名要略》九卷，一作《处分语》。伯希和敦煌写本P.2511的第二卷开头残缺，存河东道内容。学者用其中山名与关塞条目考释雁门一带的地理。\n\n书的编成与这个卷子的抄写\n\n写卷尾部存书名，另记八月初七及干支。现存页并没有写明抄写年号，抄写年月需结合其他线索研究。大中九年指史书所系的编书故事，不能借此给每一张留存纸页都定年。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_p2511",
+        "v296_p2511_notes",
+        "v296_chron",
+        "v296_book",
+        "v296_p2511_geog",
+        "v296_tangyulin"
+      ]
+    },
+    {
+      "id": "v296_obj_famine",
+      "title": "淮南饥荒之后，扬州为何更换主帅",
+      "subtitle": "流民、地方问责与漕运枢纽",
+      "people": [
+        "t_xuanzong_late",
+        "t_ducong_tang",
+        "t_cuixuan_tang",
+        "t_peixiu_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "史书先写到人离开家乡\n\n大中九年秋，编年写淮南饥、多有流亡，并批评杜悰任节度使时政事不治。史书记下灾情与问责的联系，现存这条没有数出流民户口，也没有列各州收成。\n\n崔铉从中枢到扬州\n\n编年七月记崔铉充淮南节度，继命杜悰为太子太傅、分司。旧纪在八月记崔铉的正式长衔及宣宗设宴送行。两书月次并列，赴镇与在朝廷授职也可分读。\n\n转运粮和本地赈济分别查\n\n扬州所在的淮南关系到江淮漕运，但地方灾情、漕米运输和朝廷赈济各自留有文书。裴休前几年整饬转运损耗，852年另有常平义仓赈法；两事可帮助理解当地官员面对的不同职责。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v290_du",
+        "v290_xuan",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v296_obj_circuits",
+      "title": "浙东军乱后，军将和监军分别担什么责",
+      "subtitle": "李讷被逐、沈询接任与连坐新敕",
+      "people": [
+        "t_xuanzong_late",
+        "t_line_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "哪一年受命，哪一卷记被逐\n\n《资治通鉴》将军逐李讷列在大中九年七月，《旧唐书》却将李讷自华州授浙东列为大中十年正月。两书记年不齐，不能按表面顺序把正月任命放在前一年七月逐帅之前。\n\n接替与问责不是同一层\n\n编年记九月李讷贬朗州，监军王宗景也被处分。朝廷命从此戎臣失律并问责监军，另以礼部侍郎沈询接任。承接的是观察使差遣，新敕处理的是监督责任。\n\n越州刺史与浙东观察使\n\n旧纪的任命文书并列越州刺史和浙江东道都团练观察使。前者对应治所所在的州，后者管一道事务。窑业可以从浙东境内的器物看，军乱主要仍由官书与传记提供线索。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v296_ne"
+      ]
+    },
+    {
+      "id": "v296_obj_appointment",
+      "title": "一份宰相任命为何在传旨时改变",
+      "subtitle": "翰林草诏、内廷复奏与两次任命",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuishenzhi",
+        "t_xiaoye_tang",
+        "t_zhenglang_tang",
+        "t_weiao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "856年拟任萧邺\n\n编年把事件系在大中十年十一月。宣宗起先传命为萧邺拟相命。枢密使问是否还让他判度支。编年记宣宗认为有人在替萧邺说话，改以手书传崔慎由新命。\n\n崔慎由实际获授什么\n\n崔慎由由户部侍郎、判户部出，拜工部尚书、同平章事，并不继续判户部。判户部是主持户部有关事务的差遣，能与中书议政的相位同时授予，也可随授命另有更替。\n\n857年的萧邺才正式拜相\n\n旧纪记大中十一年六月萧邺拜相，编年书七月。两书都记他在拜相时仍判度支。前一年传旨改命和本年就任，分别见于史书的叙事和任命条。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v296_shenzhi",
+        "v296_ye",
+        "v296_lang"
+      ]
+    },
+    {
+      "id": "v296_obj_finance",
+      "title": "户部、度支、盐铁为何各有主事者",
+      "subtitle": "差遣交接、转运场官与钱绢旧欠",
+      "people": [
+        "t_xiahouzi",
+        "t_xiaoye_tang",
+        "t_cuishenzhi",
+        "t_liuzhuan_tang",
+        "t_liuzhongying",
+        "t_peixiu_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "855年柳仲郢怎样回绝任命\n\n编年十一月载柳仲郢领盐铁转运，有诏给宫中相识的医工刘集一个场官。柳仲郢认为医工可以任医职，铜盐场需要另行考核，皇帝最终改赐绢。场官是一项具体差遣。\n\n857年两套财计职衔不能合并\n\n正月夏侯孜判户部；稍后萧邺以判度支入相，至年末另有人主度支。户部事务与度支调计各有命授，盐铁转运也有自己的使职与下属场务。列衔可以认出同一时段谁在办哪部分。\n\n以后钱绢为何会有旧欠\n\n咸通时夏侯孜曾奏延资库钱绢有旧欠，并议先按数交当年额，再由户部定期补欠。用兵所需、地方场务钱和定额送库关系可见于奏文。此奏后出，不能把文中总数并入大中十一年。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_zi",
+        "v296_ye",
+        "v296_arrears",
+        "v296_cash",
+        "v290_zhong"
+      ]
+    },
+    {
+      "id": "v296_obj_altars",
+      "title": "从州寺的一个僧缺走到戒坛",
+      "subtitle": "灵感寺与会善寺的选补、受戒和给牒",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang",
+        "t_zhangyichao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先有名额，再择其人\n\n大中十年十一月，敕于灵感、会善二寺置戒坛。填补僧尼缺额时，由长老僧先选择合格者。议定优先考虑旧僧尼，旧人无可选方从外人中补。\n\n赴坛有补助，回州有凭证\n\n敕令给应赴坛者公赁，两京各选大德十人主持。合格者受戒、给牒、遣还本州。不见戒坛公牒不得私容。经办者、资格与凭证可以在同一份诏意中辨认。\n\n把三次条例接起来读\n\n大中五年按州县准修寺，六年重申祠部发牒与远游取本州公验，十年细定戒坛受戒与给牒。寺宇、僧尼身份和出州凭证各有条文，当地寺院仍另有收支账。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v295_chron",
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v296_obj_diplomacy",
+      "title": "回鹘可汗有册命，使者为何未到",
+      "subtitle": "856年议册与857年阻道返还",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "三月先议何时册命\n\n大中十年敕追述唐与回鹘的婚姻及前事，听说有可汗寓在安西，原拟待回牙帐再加册命。材料说明朝廷在变化之后重新接洽，也显示消息来自特定渠道。\n\n十一月命王端章出使\n\n随后编年记回鹘使入贡，唐廷十一月授怀建可汗号，以卫尉少卿王端章充册使。册文发出和受者实际领册是两个时间点，在史书中各有记载。\n\n第二年出塞受阻而回\n\n大中十一年十月，旧纪与编年都记黑车子阻道，王端章未至而返。旧纪还列副使与判官被贬。能确定这一使团未抵达，可汗是否另由其他途径接到消息仍需材料。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v296_obj_temples",
+      "title": "敦煌寺院交割为何用匹与段记账",
+      "subtitle": "从S.6350-2读寺主交接",
+      "people": [
+        "t_zhangyichao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "856年的交割留下两个寺主名字\n\n《普门学报》据敦煌文书列S.6350-2为大中十年寺主德胜、神嗣交割匹段文书。匹、段是纺织品计件的用语。僧人姓名与物项并见，说明接交并非只有职名变动。\n\n同类寺账还有哪些记录\n\n相关研究并列报恩寺牧羊人算会字据、乾元寺有关斛粮账，及后出成帐文书。羊口、粮食、织物使用的计量不同，哪一寺、哪一年的账也应分别查明。\n\n一纸交割能确认到什么程度\n\n这条交割可与十六寺三禅窟的后出抄账并读。前者可见一次物项移交，后者显示汇查牵连多个寺窟。书面记录足以读出账目种类，个别寺院的财产总数仍须有相应册据。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_textiles"
+      ]
+    },
+    {
+      "id": "v296_obj_steppes",
+      "title": "成德节帅为何先见留后，再见授节",
+      "subtitle": "王元逵、王绍鼎与王绍懿的先后",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangyuankui"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "王元逵去世后有两次命令\n\n大中九年正月成德奏王元逵去世，军中立其子王绍鼎，朝廷先命留后。到五月再有节度使任命。留后表示接掌事务，何时给旌节还要查另一条任命。\n\n857年兄弟承接又经过留后\n\n王绍鼎去世，军中立其弟王绍懿，朝廷以之为留后。旧纪另写昭王汭兼成德节度大使，王绍懿掌实务。留后、遥领大使、正式节度使出现在同一时期的不同条目。\n\n正式授职的月次有异\n\n《旧唐书》于十月列王绍懿任节度使，《资治通鉴》列在十一月。先暂领后正式任职，两书顺序一致。现有文字足以区分职位和任命阶段，无法还原军中各部的意见。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_chron",
+        "v296_ann",
+        "v290_yuan"
+      ]
+    },
+    {
+      "id": "v296_obj_court",
+      "title": "宣宗朝的谏言怎样影响已经拟下的命令",
+      "subtitle": "奉诏、封还与朝廷复议",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang",
+        "t_weiao",
+        "t_zhenglang_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "给事中为何退回一份敕书\n\n编年载康季荣擅用官钱，皇帝原准以家财偿，给事中封还敕书，谏官也上言。后来康季荣受贬。封还是审议环节能否发出这道命令的一种办法。\n\n两省官如何奏止行幸\n\n大中十一年拟到骊山华清宫，两省官上状陈论。旧纪载宣宗回诏说出本意，又言担心劳人，最后允其所请。行幸所需与礼敬理由可以在同一份诏中对读。\n\n太庙之议为何没有定案\n\n李景让以宣宗与前朝皇帝的兄侄关系为由，请调整太庙。编年称百官奉命议论而未定。议、奏和新制的实施各有阶段，这条留下提议与讨论的边界。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v295_rang",
+        "v296_lang"
       ]
     }
   ],
@@ -383845,6 +385527,25 @@
             "v291_national",
             "v291_ann"
           ]
+        },
+        {
+          "id": "t_liuzhongying_v296_1",
+          "title": "盐铁场官如何成为朝廷议题",
+          "text": "大中九年编年载柳仲郢领盐铁，随后从刘集案说明场官的职任。刘集懂医术，拟赴场务，柳仲郢以拟任与所长不同向皇帝奏止。宣宗改赐绢。传记中李商隐所佐的东川幕府，和柳氏回朝管盐铁是前后两段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lishangyin"
+          ],
+          "events": [
+            "v296_liang_grant",
+            "v295_zizhou_writing"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v290_zhong"
+          ]
         }
       ],
       "sources": [
@@ -383854,7 +385555,9 @@
         "v290_compare",
         "v291_mint",
         "v291_national",
-        "v291_ann"
+        "v291_ann",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -384116,13 +385819,34 @@
             "v290_xuan",
             "v290_ministers"
           ]
+        },
+        {
+          "id": "t_cuixuan_tang_v296_1",
+          "title": "淮南饥荒后，从朝廷来到扬州",
+          "text": "大中九年淮南饥，有人离乡。编年记崔铉七月领淮南，旧纪八月列其新命全衔并载朝廷宴饯。此前他监修会要，此次转主一方军政。地方官的调换表示朝廷作出回应，受济人数与恢复情况仍要查当地材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_ducong_tang"
+          ],
+          "events": [
+            "v296_huainan_famine",
+            "v296_du_reassigned"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v290_xuan"
+          ]
         }
       ],
       "sources": [
         "v290_xuan",
         "v290_ann",
         "v290_spring",
-        "v290_ministers"
+        "v290_ministers",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -386307,13 +388031,36 @@
             "v293_wei_ao",
             "v293_later"
           ]
+        },
+        {
+          "id": "t_weiao_v296_1",
+          "title": "一部州郡手册如何留下敦煌残卷",
+          "text": "宣宗为了解州郡境土与风俗，命韦澳纂次，史书称《处分语》。艺文志另载《诸道山河地名要略》九卷。P.2511残本存第二卷和河东道内容，留下了地理条目与书尾。这些文字是后世所见的写卷，无法由编书年份直接定其抄写时间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_liuzhongying"
+          ],
+          "events": [
+            "v296_local_atlas"
+          ],
+          "sources": [
+            "v296_chron",
+            "v296_book",
+            "v296_p2511",
+            "v296_p2511_notes"
+          ]
         }
       ],
       "sources": [
         "v293_wei_ao",
         "v293_chron",
         "v293_later",
-        "v293_zhou"
+        "v293_zhou",
+        "v296_chron",
+        "v296_book",
+        "v296_p2511",
+        "v296_p2511_notes"
       ]
     },
     {
@@ -387307,6 +389054,23 @@
             "v295_rang_new",
             "v295_chron"
           ]
+        },
+        {
+          "id": "t_zhengguang_tang_v296_1",
+          "title": "两个停朝日数怎样留在史书里",
+          "text": "《旧唐书》宣宗本纪记录郑光卒、停朝三日、赠司徒。李景让传保存议礼时援太后母丧停朝二日之例，并记宣宗允改。合读可以看到列传补足了奏议经过，同时保留两处不同的日数，不用列传写法抹去本纪文字。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v296_zheng_mourning"
+          ],
+          "sources": [
+            "v296_ann",
+            "v295_rang"
+          ]
         }
       ],
       "sources": [
@@ -387315,7 +389079,8 @@
         "v295_rang",
         "v292_hou",
         "v293_wei_ao",
-        "v295_rang_new"
+        "v295_rang_new",
+        "v296_ann"
       ]
     },
     {
@@ -387428,13 +389193,35 @@
             "v295_bi",
             "v295_chron"
           ]
+        },
+        {
+          "id": "t_bixian_tang_v296_1",
+          "title": "先还邠州，再历昭义与河东",
+          "text": "大中九年，邠宁军以边地状况与军粮好转奉命还邠州。次年毕諴转任昭义，十一年十二月又出任河东。移回原治所和调往另一节镇是两种变化，可以由宁州、邠州、潞州和太原几处地点串出顺序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_liuzhuan_tang"
+          ],
+          "events": [
+            "v296_binning_return",
+            "v296_bi_zhaoyi",
+            "v296_financial_rotation"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v295_bi"
+          ]
         }
       ],
       "sources": [
         "v295_bi",
         "v295_ann",
         "v295_chron",
-        "v293_chron"
+        "v293_chron",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -387552,6 +389339,26 @@
             "v295_rang",
             "v293_wei_ao"
           ]
+        },
+        {
+          "id": "t_lijingrang_v296_1",
+          "title": "议太庙四主到御史台议国舅丧",
+          "text": "大中十年他以吏部尚书议太庙祀序，朝廷令百官议而未定。次年改御史大夫，又以旧例谈郑光停朝的天数。《旧唐书》本纪和他的传记各有停朝日数，可从记录角度区分朝命、奏议和后来如何记入国史。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zhengguang_tang"
+          ],
+          "events": [
+            "v296_rang_ancestral",
+            "v296_rang_censor",
+            "v296_zheng_mourning"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v295_rang"
+          ]
         }
       ],
       "sources": [
@@ -387561,7 +389368,9 @@
         "v295_chron",
         "v292_hou",
         "v293_chron",
-        "v293_wei_ao"
+        "v293_wei_ao",
+        "v296_ann",
+        "v296_chron"
       ]
     },
     {
@@ -387806,6 +389615,616 @@
         "v295_chron",
         "v295_tong",
         "v293_chron"
+      ]
+    },
+    {
+      "person": "t_cuishenzhi",
+      "title": "崔慎由怎样从拟诏走到政事堂",
+      "dek": "字敬止。进士后再登制科，大中初掌制诰，历翰林、方镇。856年获授同平章事，随后兼修国史。",
+      "sections": [
+        {
+          "id": "t_cuishenzhi_v296_1",
+          "title": "在崔家，科第和父辈履历如何并读",
+          "text": "崔慎由字敬止，清河武城人。父崔从曾历御史台、地方军镇和户部。慎由在太和初登进士，又登贤良方正制科，先入方镇幕府。传给出了父子各自升迁的次序，家世可以解释他在同代官员中的位置，科第与辟署仍是实际的入仕环节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v296_appointment_changed"
+          ],
+          "sources": [
+            "v296_shenzhi"
+          ]
+        },
+        {
+          "id": "t_cuishenzhi_v296_2",
+          "title": "知制诰是拟作什么文书",
+          "text": "大中初崔慎由自方镇入朝，任右拾遗，后知制诰，正式任中书舍人并入翰林。拾遗可以论朝事，翰林和中书有关官员又承担起草命令。传载同在翰林的萧邺后来也曾获拟相命，此阶段两人的经历均可由各自传记查证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v296_appointment_changed"
+          ],
+          "sources": [
+            "v296_shenzhi",
+            "v296_ye",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_cuishenzhi_v296_3",
+          "title": "一次传旨怎样改变授相人选",
+          "text": "编年大中十年十一月先记朝廷拟用萧邺，两位枢密使复问度支差遣如何处置，后改颁崔慎由相命。皇帝对复奏的判断属编年叙事。最后任命可见崔慎由为工部尚书、同平章事，原判户部另行解除。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v296_appointment_changed",
+            "v296_xiahou_accounts"
+          ],
+          "sources": [
+            "v296_chron",
+            "v296_shenzhi"
+          ]
+        },
+        {
+          "id": "t_cuishenzhi_v296_4",
+          "title": "宰相又怎样参加修史",
+          "text": "崔慎由入相以后兼集贤殿大学士、监修国史，旧纪大中十一年十月还列他兼修国史，有具体官名可核。崔铉和魏謩先后进呈会要与实录，崔慎由此时的兼衔说明仍有宰臣主持修史，不能据此推定他编过两年前已进呈的书。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v296_appointment_changed",
+            "v295_wenzong_records",
+            "v295_huiyao_presented"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_shenzhi",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_cuishenzhi_v296_5",
+          "title": "从政事堂出掌东川",
+          "text": "他与萧邺曾同在翰林，后来在政事堂再度同列。列传以相互评价解释二人的政争。大中十二年二月崔慎由转为梓州刺史、东川节度使，制诰可核新职；其由京城中枢赴地方，不能用一条评价概括此前全部政事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v296_xiao_chancellor"
+          ],
+          "sources": [
+            "v296_shenzhi",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_cuishenzhi_v296_6",
+          "title": "晚年的地方任命与东都分司",
+          "text": "本传记咸通初他历华州、河中，回朝入吏部，后因疾请退，授太子太保、分司东都。他出入方镇与中央多年，工部、礼部尚书和节度使分别有文书与职责。大中十年相位是宣宗朝的一段，晚年迁授应看懿宗时的记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v296_appointment_changed",
+            "v296_xiao_chancellor"
+          ],
+          "sources": [
+            "v296_shenzhi"
+          ]
+        }
+      ],
+      "sources": [
+        "v296_shenzhi",
+        "v296_chron",
+        "v296_ann",
+        "v296_ye",
+        "v295_chron"
+      ]
+    },
+    {
+      "person": "t_xiahouzi",
+      "title": "夏侯孜怎样从州刺史走到掌管财赋",
+      "dek": "字好学。历婺、绛二州与御史台。857年任户部侍郎、判户部事，随后又领盐铁转运。",
+      "sections": [
+        {
+          "id": "t_xiahouzi_v296_1",
+          "title": "宝历进士如何走到州刺史",
+          "text": "夏侯孜字好学，谯人。旧传称宝历二年登进士第，先到方镇府任职，继而任婺州和绛州刺史。州刺史掌当地政务；接下来他进入京官序列，传记列有谏议、给事中等职。几种官职反映他经手事务范围逐渐变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weiao"
+          ],
+          "events": [
+            "v296_xiahou_accounts"
+          ],
+          "sources": [
+            "v296_zi"
+          ]
+        },
+        {
+          "id": "t_xiahouzi_v296_2",
+          "title": "御史台、刑部和户部有什么分工",
+          "text": "旧传记大中十年迁刑部侍郎，十一年兼御史中丞、尚书右丞，又移户部。由法司、监察走到财赋，在官历上有明确的次序。旧纪与编年载正月判户部，本传系二月。三条均指向接掌户部，月次保留各自来源。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v296_xiahou_accounts"
+          ],
+          "sources": [
+            "v296_zi",
+            "v296_chron",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_xiahouzi_v296_3",
+          "title": "原来还考虑过韦澳",
+          "text": "编年写判户部有缺时，宣宗先问京兆尹韦澳，韦澳辞，以后出领河阳。接任者夏侯孜有御史中丞与尚书右丞履历。被问话、获任命和获得地方差遣分落在两人身上，可由此读出官员更换怎样经过若干程序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weiao"
+          ],
+          "events": [
+            "v296_weiao_capital",
+            "v296_xiahou_accounts"
+          ],
+          "sources": [
+            "v296_chron",
+            "v296_ann",
+            "v296_zi",
+            "v293_wei_ao"
+          ]
+        },
+        {
+          "id": "t_xiahouzi_v296_4",
+          "title": "掌户部和领盐铁转运先后不同",
+          "text": "夏侯孜后来由兵部侍郎领盐铁转运。掌户部与转运使是两个差遣，既要查看同一人什么时候换任，也要看萧邺任相后仍判度支、刘瑑又接度支等记录。同年三套职司有人专领，交接不必同时发生。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang",
+            "t_liuzhuan_tang"
+          ],
+          "events": [
+            "v296_xiahou_accounts",
+            "v296_xiao_chancellor",
+            "v296_financial_rotation"
+          ],
+          "sources": [
+            "v296_zi",
+            "v296_ann",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_xiahouzi_v296_5",
+          "title": "《户部积欠奏》里是哪些旧账",
+          "text": "以后任延资库使时，他上奏所收钱绢有旧欠。奏文分列当年应纳、先前积欠和按两限送纳，提及岭南用兵动用户部钱物。各书传录数字有出入，从奏文可先确认他想把年度额度与补交旧欠分开办理。奏文还明说次年照旧在三月和九月两次送纳。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v296_xiahou_accounts",
+            "v296_financial_rotation"
+          ],
+          "sources": [
+            "v296_arrears",
+            "v296_cash"
+          ]
+        },
+        {
+          "id": "t_xiahouzi_v296_6",
+          "title": "后来入相和出镇西川",
+          "text": "宣宗末、懿宗初是他进入政事堂并继续领使的阶段，本纪及列传对入相起点记法有异。咸通时他离朝镇西川，蜀地有饥与边事，后改河中。任内处境和后来的责诏各有材料，本传还载朝廷追责，改授太子少保、分司东都。财赋职的履历与西川任内的政绩各有记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v296_xiahou_accounts"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_zi"
+          ]
+        }
+      ],
+      "sources": [
+        "v296_zi",
+        "v296_ann",
+        "v296_chron",
+        "v296_arrears",
+        "v296_cash",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "person": "t_xiaoye_tang",
+      "title": "萧邺的宰相任命为何见于两个年份",
+      "dek": "字启之。曾任衡州刺史、翰林学士。856年一度拟入相而命改，857年正式获授，并判度支。",
+      "sections": [
+        {
+          "id": "t_xiaoye_tang_v296_1",
+          "title": "衡州之前的进士与翰林经历",
+          "text": "萧邺字启之。新传记中进士，历监察御史、翰林学士，出为衡州刺史。衡州属地方任职，翰林则关乎皇帝身边的制诰。列传列其早期官序，具体调动年要再对编年与纪传。同朝的崔慎由也出入禁署与方镇。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v296_appointment_changed"
+          ],
+          "sources": [
+            "v296_ye",
+            "v296_shenzhi"
+          ]
+        },
+        {
+          "id": "t_xiaoye_tang_v296_2",
+          "title": "召还以后参与什么财赋事务",
+          "text": "传记载大中朝他自地方召回，任中书舍人，历户部侍郎及判本司。编年在相命讨论中称他为兵部侍郎、判度支。列传压缩了多次迁官，读当日所议的罢使问题应看编年如何记当时的职衔与差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v296_appointment_changed",
+            "v296_xiao_chancellor"
+          ],
+          "sources": [
+            "v296_ye",
+            "v296_chron",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_xiaoye_tang_v296_3",
+          "title": "大中十年相命停在哪一步",
+          "text": "宣宗当时拟命他为相，枢密使复问是否兼留度支。编年据此叙皇帝怀疑有人相助，改将相职授予崔慎由。原来拟定的名单与最终诏命须区别，此时萧邺仍未由这一次奏复获得同平章事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v296_appointment_changed"
+          ],
+          "sources": [
+            "v296_chron",
+            "v296_shenzhi",
+            "v296_ye"
+          ]
+        },
+        {
+          "id": "t_xiaoye_tang_v296_4",
+          "title": "次年入相仍判度支",
+          "text": "大中十一年旧纪六月、编年七月都载萧邺由兵部侍郎、判度支进同平章事。承接财赋使职的结果和上一年传旨讨论恰可对照。到十二月罢判度支时，他仍列宰相；政事堂任职、兼财赋差遣分别会有始末。旧纪还记他十月兼集贤殿大学士，十一月兼工部尚书，两项兼衔各有月次。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi",
+            "t_liuzhuan_tang"
+          ],
+          "events": [
+            "v296_xiao_chancellor",
+            "v296_financial_rotation"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_xiaoye_tang_v296_5",
+          "title": "西川与河东都是以后的事",
+          "text": "新传称懿宗初离开中枢，带平章事衔出镇荆南，后来迁西川。南诏方面事后又调山南西道，随后回朝历户、吏部尚书，终又镇河东。方镇任命应按各次官衔读，不能把西川遇到的边情借来解释大中年间的拟相事件。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v296_xiao_chancellor"
+          ],
+          "sources": [
+            "v296_ye",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_xiaoye_tang_v296_6",
+          "title": "为什么以编年补列传",
+          "text": "萧邺本传篇幅短，记官历而不展开每道命令的传递。编年详记一次改命和次年授相，本纪可核官衔与月次。把拟命、拜相、去判度支三个阶段联读，可以看到同一人物在不同类型的史书中如何出现。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v296_appointment_changed",
+            "v296_xiao_chancellor",
+            "v296_financial_rotation"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v296_ye",
+            "v296_shenzhi"
+          ]
+        }
+      ],
+      "sources": [
+        "v296_ye",
+        "v296_chron",
+        "v296_ann",
+        "v296_shenzhi"
+      ]
+    },
+    {
+      "person": "t_zhenglang_tang",
+      "title": "郑朗的起居注、方镇与相位",
+      "dek": "字有融，郑覃之弟。文宗朝曾记起居，宣宗朝历义武、宣武与中枢，晚年任宰相。",
+      "sections": [
+        {
+          "id": "t_zhenglang_tang_v296_1",
+          "title": "从郑家与进士起步",
+          "text": "郑朗字有融，郑珣瑜子、郑覃弟。《旧唐书》记长庆元年登进士第，历右拾遗。郑覃后来以经学和开成石经见称，郑朗自己的履历还包括起居、监察和方镇。兄弟可沿家世相关，但各自所修书和所掌政事都有独立出处。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zhengtan_tang"
+          ],
+          "events": [
+            "v43t_kaicheng_stone",
+            "v295_zheng_lang"
+          ],
+          "sources": [
+            "v296_lang"
+          ]
+        },
+        {
+          "id": "t_zhenglang_tang_v296_2",
+          "title": "文宗想看起居注时如何作答",
+          "text": "在开成中任起居郎，郑朗记录文宗与宰臣议论节俭。文宗要求看刚才所记，郑朗最初援旧例说明史官直书的用意，后应要求呈进。全段见本传，保留他先引制度、皇帝再说明理由以及最后呈录的三步。文宗说自己担心日常闲话传世，望借看史官所记录的言辞自警。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wenzong",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_wenzong_records"
+          ],
+          "sources": [
+            "v296_lang"
+          ]
+        },
+        {
+          "id": "t_zhenglang_tang_v296_3",
+          "title": "由给事中到地方军镇",
+          "text": "会昌初郑朗任给事中，历华州、御史中丞和户部。大中朝又任定州，继迁汴州，分别主义武、宣武军镇。定州与汴州的行政、军务各有范围，回朝所领的度支、御史台等职也可从传文查到。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_zheng_lang",
+            "v296_zheng_first_reign"
+          ],
+          "sources": [
+            "v296_lang",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_zhenglang_tang_v296_4",
+          "title": "拜相在本纪和编年怎么写",
+          "text": "大中七年本纪记由御史大夫拜中书侍郎、同平章事。编年又在大中十年正月列工部尚书、同平章事。本传有工部、御史大夫和礼部等职的连叙。读者可以对照具体月份与官衔，材料对首次入相的系年并不完全相合。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v295_zheng_lang",
+            "v296_zheng_first_reign"
+          ],
+          "sources": [
+            "v296_lang",
+            "v296_ann",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_zhenglang_tang_v296_5",
+          "title": "离开相位时挂哪个东宫衔",
+          "text": "旧纪大中十一年写多次请告后在十月领太子少师；《资治通鉴》列太子太师。本传则将因疾辞位写于大中十年。不同文本共同保存离相和东宫师傅官，具体年份、品级须留异文，不从一条转录覆盖另一条。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v296_zheng_retirement"
+          ],
+          "sources": [
+            "v296_lang",
+            "v296_chron",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_zhenglang_tang_v296_6",
+          "title": "郑朗与郑光两种身后记录",
+          "text": "宣宗本纪十一月在同段列郑朗与郑光身故，前者赠司空，后者因是皇帝舅父另有停朝和赠司徒。郑朗的政事堂履历，与郑光以外戚身份获得的礼遇可以并读。两人同姓，家世出处和朝廷礼遇须分别按人检索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zhengguang_tang"
+          ],
+          "events": [
+            "v296_zheng_retirement",
+            "v296_zheng_mourning"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_lang",
+            "v295_rang"
+          ]
+        }
+      ],
+      "sources": [
+        "v296_lang",
+        "v296_ann",
+        "v296_chron",
+        "v295_rang"
+      ]
+    },
+    {
+      "person": "t_line_tang",
+      "title": "李讷怎样从州官到浙东，又为何被逐",
+      "dek": "字敦止。进士出身，任中书舍人、华州刺史。浙东军中将他逐出后，朝廷另行处置监军并任命继任者。",
+      "sections": [
+        {
+          "id": "t_line_tang_v296_1",
+          "title": "从李建之家到中书舍人",
+          "text": "李讷字敦止。《新唐书》把他附于父李建传，记其进士及第，累迁中书舍人。中书舍人负责朝廷文书，上林湖一带窑业与浙东政务则是他后来赴任的地方背景。从京官到观察使，两种官职分别可从传与本纪核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v296_li_ne_commission"
+          ],
+          "sources": [
+            "v296_ne",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_line_tang_v296_2",
+          "title": "任命列出越州与浙东两层",
+          "text": "旧纪载从华州出任越州刺史，兼浙江东道都团练观察等使。一张任命里有州与道，说明治所和辖境分别有官衔。越州城与道内的上林湖窑区各有两种地理尺度，不能用一个州名代指整个道的所有产业。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v296_li_ne_commission"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_ne",
+            "v296_kiln"
+          ]
+        },
+        {
+          "id": "t_line_tang_v296_3",
+          "title": "被逐与受命为何年份相左",
+          "text": "《资治通鉴》大中九年七月先记军逐李讷，《旧唐书》却在十年正月才列授浙东。《新唐书》列传记先任后逐，未给具体年月。能确认他任浙东后被逐。编年所记事发时间与旧纪所列任命时间有异，须对照阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v296_zhedong_mutiny",
+            "v296_li_ne_commission"
+          ],
+          "sources": [
+            "v296_ann",
+            "v296_chron",
+            "v296_ne"
+          ]
+        },
+        {
+          "id": "t_line_tang_v296_4",
+          "title": "军将与监军分别受处置",
+          "text": "编年称此后李讷贬为朗州刺史，监军王宗景同受处分。还记自今戎臣失律并坐监军，并以沈询接任。叙事中的性情判断来自史书，制度的改变可另从新敕确认。军乱过程和具体人员动向还需地方文书佐证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v296_zhedong_account",
+            "v296_shen_replaces"
+          ],
+          "sources": [
+            "v296_chron",
+            "v296_ne"
+          ]
+        },
+        {
+          "id": "t_line_tang_v296_5",
+          "title": "后来何以又领河南府",
+          "text": "列传说他被召为河南尹。久雨洛水暴涨，李讷到魏王堤察水，后来水毁民居，传记据此记当时对其才干的指摘。可核之处是这些灾情与官员行止见于传述；实际居民损失数量、河堤工料等没有在这条交代。传中另说杨收欲买他的旧宅被拒，所记又是他持守家产的一面。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_ducong_tang"
+          ],
+          "events": [
+            "v296_zhedong_account"
+          ],
+          "sources": [
+            "v296_ne"
+          ]
+        },
+        {
+          "id": "t_line_tang_v296_6",
+          "title": "晚年三任华州与治丧命令",
+          "text": "本传称李讷先后多次出任华州刺史，历兵部尚书，至太子太傅去世，遗命不请葬礼仪仗，辞赠谥。皇帝许其请。将其身后礼命、晚年官职和较早的浙东军乱连看，能明白一次贬调也不等于仕途结束。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v296_li_ne_commission",
+            "v296_zhedong_account"
+          ],
+          "sources": [
+            "v296_ne",
+            "v296_ann"
+          ]
+        }
+      ],
+      "sources": [
+        "v296_ne",
+        "v296_ann",
+        "v296_chron",
+        "v296_kiln"
       ]
     }
   ],
@@ -426690,6 +429109,108 @@
         "v295_poet",
         "v295_poet_new"
       ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_cuishenzhi",
+      "role": "856年由翰林户部经历入相的宰臣",
+      "inverse": "中途改拟相命的宣宗",
+      "period": "大中九至十一年及相关仕历",
+      "note": "原定人选为萧邺。",
+      "sources": [
+        "v296_chron",
+        "v296_shenzhi"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_xiahouzi",
+      "role": "由御史台改任户部财计的夏侯孜",
+      "inverse": "授夏侯孜户部差遣的宣宗",
+      "period": "大中九至十一年及相关仕历",
+      "note": "本纪、编年与本传月次不同。",
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_zi"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_xiaoye_tang",
+      "role": "曾拟拜相，后来兼度支入相",
+      "inverse": "先拟任又改命，次年授相的宣宗",
+      "period": "大中九至十一年及相关仕历",
+      "note": "857年正式就任，另见罢判度支。",
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ye"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_zhenglang_tang",
+      "role": "曾任起居郎、方镇和宰相的郑朗",
+      "inverse": "郑朗由方镇回朝时在位的宣宗",
+      "period": "大中九至十一年及相关仕历",
+      "note": "入相及辞位在本纪、编年和本传中有异记。",
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_lang"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_line_tang",
+      "role": "曾领浙东而被军中逐出的李讷",
+      "inverse": "朝廷处理浙东逐帅时在位的皇帝",
+      "period": "大中九至十一年及相关仕历",
+      "note": "浙东更帅后同时问责监军。",
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_ne"
+      ]
+    },
+    {
+      "from": "t_cuishenzhi",
+      "to": "t_xiaoye_tang",
+      "role": "曾同在翰林、后来同列政事堂的萧邺",
+      "inverse": "曾在萧邺拟相命改时获授相位的崔慎由",
+      "period": "大中九至十一年及相关仕历",
+      "note": "两人任职与史书所记的同列评价可分别读。",
+      "sources": [
+        "v296_chron",
+        "v296_shenzhi",
+        "v296_ye"
+      ]
+    },
+    {
+      "from": "t_xiahouzi",
+      "to": "t_weiao",
+      "role": "曾获问是否接掌户部的京兆尹",
+      "inverse": "接掌户部事务的夏侯孜",
+      "period": "大中九至十一年及相关仕历",
+      "note": "韦澳辞后出领河阳，夏侯孜入掌户部。",
+      "sources": [
+        "v296_ann",
+        "v296_chron",
+        "v296_zi",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "from": "t_zhengtan_tang",
+      "to": "t_zhenglang_tang",
+      "role": "曾任起居郎的弟弟郑朗",
+      "inverse": "曾参与奏进开成石经的兄长郑覃",
+      "period": "大中九至十一年及相关仕历",
+      "note": "《旧唐书》卷一百七十三记兄弟任官。",
+      "sources": [
+        "v296_lang"
+      ]
     }
   ],
   "dynasties": [
@@ -436897,7 +439418,12 @@
         "t_bixian_tang",
         "t_lijingrang",
         "t_lishangyin",
-        "t_liutong_tang"
+        "t_liutong_tang",
+        "t_cuishenzhi",
+        "t_xiahouzi",
+        "t_xiaoye_tang",
+        "t_zhenglang_tang",
+        "t_line_tang"
       ],
       "events": [
         "v43t_dazhong_reversal",
@@ -437083,7 +439609,52 @@
         "v295_imperial_sons_variants",
         "v295_old_case_restoration",
         "v295_cabinet_inner",
-        "v295_zizhou_writing"
+        "v295_zizhou_writing",
+        "v296_chengde_first",
+        "v296_li_junshi",
+        "v296_forged_exam",
+        "v296_leaked_topics",
+        "v296_binning_return",
+        "v296_labor_register",
+        "v296_chengde_grant",
+        "v296_local_atlas",
+        "v296_budget_copy",
+        "v296_zhedong_mutiny",
+        "v296_huainan_famine",
+        "v296_du_reassigned",
+        "v296_zhedong_account",
+        "v296_shen_replaces",
+        "v296_liang_grant",
+        "v296_kang_seal",
+        "v296_zheng_first_reign",
+        "v296_li_ne_commission",
+        "v296_pei_heir",
+        "v296_exam_review",
+        "v296_uyghur_renewal",
+        "v296_weiao_capital",
+        "v296_pei_out",
+        "v296_textile_transfer",
+        "v296_zhenghao_recusal",
+        "v296_bi_zhaoyi",
+        "v296_crown_envoy",
+        "v296_rang_ancestral",
+        "v296_ordination_platforms",
+        "v296_appointment_changed",
+        "v296_xiahou_accounts",
+        "v296_rang_censor",
+        "v296_no_huaqing",
+        "v296_wei_sichuan",
+        "v296_song_moves",
+        "v296_tong_grain",
+        "v296_xiao_chancellor",
+        "v296_pipa_case",
+        "v296_chengde_second",
+        "v296_lu_hanzhong",
+        "v296_huigu_return",
+        "v296_zheng_retirement",
+        "v296_chengde_second_grant",
+        "v296_zheng_mourning",
+        "v296_financial_rotation"
       ],
       "sources": [
         "v43t_jts18b",
@@ -437111,7 +439682,11 @@
         "v295_chron",
         "v295_census_catalog",
         "v295_land",
-        "v295_poet_study"
+        "v295_poet_study",
+        "v296_ann",
+        "v296_chron",
+        "v296_p2511",
+        "v296_kiln"
       ],
       "note": ""
     },

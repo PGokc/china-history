@@ -6926,3 +6926,49 @@ if d['version'] >= 269:
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
  assert any(row['from'] == 't_liuzhongying' and row['to'] == 't_lishangyin' for row in d['associations'])
  print('V269 PASS: 44 events, five biographies, 12 readings, Dunhuang shelfmarks, warehouse relief and competing dates')
+
+if d['version'] >= 270:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xuan = contexts['t_xuanzong_late']
+ additions = {key for key in records if key.startswith('v296_')}
+ assert len(additions) == 45 and additions <= set(xuan['events'])
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('labor_register', '大中九年闰四月（855）'), ('leaked_topics', '大中九年三月（855）'),
+  ('zhedong_mutiny', '大中九年七月（855）'), ('li_ne_commission', '大中十年正月（856）'),
+  ('exam_review', '大中十年三月（856）'), ('appointment_changed', '大中十年十一月（856）'),
+  ('crown_envoy', '大中十年十一月（856）'), ('xiahou_accounts', '大中十一年正月至二月（857）'),
+  ('xiao_chancellor', '大中十一年六至七月（857）'), ('huigu_return', '大中十一年十月（857）'),
+ ]:
+  assert records['v296_' + key]['year'] == label
+ for key, terms in {
+  'labor': ('差科簿', '刺史检验签署', '县令厅'),
+  'exams': ('十人', '堂印、堂帖', '九科', '覆问'),
+  'atlas': ('P.2511', '河东道', '八月初七'),
+  'appointment': ('萧邺', '崔慎由', '857年'),
+  'famine': ('流亡', '杜悰', '崔铉'),
+  'diplomacy': ('王端章', '黑车子', '未抵达'),
+ }.items():
+  assert all(term in items['v296_obj_' + key]['body'] for term in terms), key
+ assert items['v296_obj_atlas']['sources'][0] == 'v296_p2511'
+ assert {'v296_obj_atlas', 'v296_obj_temples'} <= set(records['v43t_hehuang']['objects'])
+ yue = items['v54_obj_yueyao']
+ assert set(yue['dynasties']) == {'tang', 'five_dynasties'} and yue['hasReadingSections'] is True
+ assert 'v296_bottle' in yue['sources'] and '法门寺' in yue['body']
+ assert yue['id'] in records['v296_li_ne_commission']['objects']
+ for key in ('labor', 'exams', 'atlas', 'famine', 'circuits', 'appointment', 'finance', 'altars',
+             'diplomacy', 'temples', 'steppes', 'court'):
+  item = items['v296_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections'] is True
+  sections = item['body'].split('\n\n')
+  assert len(sections) == 6 and min(map(len, sections[1::2])) > 45, key
+  assert any(item['id'] in records[event_id]['objects'] for event_id in additions)
+ for pid in ('t_cuishenzhi', 't_xiahouzi', 't_xiaoye_tang', 't_zhenglang_tang', 't_line_tang'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v296_')]
+  assert len(chapters) == 6 and pid in xuan['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 500, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ assert any(row['from'] == 't_cuishenzhi' and row['to'] == 't_xiaoye_tang' for row in d['associations'])
+ print('V270 PASS: 45 events, 12 guides, Yue kiln archaeology, five six-chapter biographies and sourced chronology variants')
