@@ -1774,6 +1774,8 @@ if d['version']>=95:
   expected_sections.extend(('tang-guanghua-court-and-south', 'tang-guanghua-hedong-and-hebei'))
  if d['version'] >= 286:
   expected_sections.extend(('tang-tianfu-hezhong-and-fengxiang', 'tang-tianfu-southern-networks'))
+ if d['version'] >= 287:
+  expected_sections.extend(('tang-fengxiang-to-yanzhou', 'tang-luoyang-and-yangtze-903-904'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7806,3 +7808,44 @@ if d['version'] >= 286:
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(key in event['objects'] for event in records.values()) for key, item in items.items())
  print('V286 PASS: 52 sourced events, eight biographies, two artefacts, family links, intercalary month and five winter year rollovers')
+
+if d['version'] >= 287:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v313_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v313_')}
+ aidi_event_ids = {'v313_enthroned', 'v313_enquiry', 'v313_qinghai'}
+ assert len(records) == 56 and len(items) == 9
+ assert records.keys() - aidi_event_ids <= set(contexts['t_zhaozong']['events'])
+ assert aidi_event_ids <= set(contexts['t_aidi']['events'])
+ assert not aidi_event_ids & set(contexts['t_zhaozong']['events'])
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['objects'] and row['sources'] and set(row['people']) == set(row['peopleRoles'])
+            for row in records.values())
+ for name, date in [
+  ('palace_purge', '正月28—29日'), ('shilou', '六月7—8日'), ('civilian_removal', '正月22日'),
+  ('floating_timber', '正月26日'), ('valley_guard', '闰四月9日'), ('enter_luo', '闰四月10日'),
+  ('court_nine', '闰四月14日'), ('murder', '八月11日'), ('successor', '八月12日'),
+  ('enthroned', '八月15日'),
+ ]:
+  assert date in records['v313_' + name]['year'], name
+ for name, years in [('zhangjun_death', (903, 904)), ('qinghai', (904, 905))]:
+  row = records['v313_' + name]
+  assert (row['lunarYear'], row['sortYear']) == years, name
+ chapter_ids = {'tang-fengxiang-to-yanzhou', 'tang-luoyang-and-yangtze-903-904'}
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ linked = [item for row in tang['sections'] if row['id'] in chapter_ids for item in row['readings']]
+ assert len(linked) == 10 and set(linked) == items.keys() | {'v216_obj_gate'}
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(key in event['objects'] for event in records.values()) for key, item in items.items())
+ assert {key for key, item in items.items() if not item['isTopic']} == {'v313_obj_granary'}
+ granary = items['v313_obj_granary']
+ assert 'v313_granary' in granary['sources'] and '没有指认这批谷物' in granary['body']
+ assert 'v216_obj_gate' in records['v313_enter_luo']['objects']
+ biographies = [pid for pid, article in articles.items() if article['sections'] and
+                article['sections'][0]['id'].startswith(pid + '_v313_')]
+ assert len(biographies) == 8 and set(biographies) <= set(contexts['t_zhaozong']['people'])
+ assert all(len(articles[pid]['sections']) == 6 and all(section['sources'] and section['events']
+            and len(section['people']) >= 2 for section in articles[pid]['sections']) for pid in biographies)
+ for kind, parent in [('father', 't_zhaozong'), ('mother', 't_he_zhaozong')]:
+  assert any(link['from'] == 't_pingyuan_zhaozong' and link['to'] == parent and link['kind'] == kind
+             and 'v313_princess' in link['sources'] for link in d['familyLinks'])
+ print('V287 PASS: 56 sourced events, eight biographies, eight guides, one archaeological object, lunar chronology and separate reign handoff')

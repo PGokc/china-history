@@ -6736,6 +6736,116 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV313ForcedMigrationLinksResidentsAndTimberRoutes() {
+        let app = openSearchEvent("长安士民被驱东迁", id: "v313_civilian_removal")
+        XCTAssertTrue(app.staticTexts["天复四年正月22日（904）"].exists)
+        openEventGuide("v313_obj_migration", title: "904年从长安迁洛阳，百姓与宫室怎么走", in: app)
+        assertReadingText("老幼相连", also: "搬迁名册", in: app)
+        assertReadingText("从渭河浮运", also: "河南河北诸镇调丁匠", in: app)
+        shot("v313-migration-timber", app)
+        assertReadingText("昭宗以何后新产", also: "谷水入洛", in: app)
+        shot("v313-migration-route", app)
+    }
+
+    @MainActor func testV313LuoyangEntryConnectsPalaceGateAndChronicle() {
+        let app = openSearchEvent("昭宗入洛受贺", id: "v313_enter_luo")
+        XCTAssertTrue(app.staticTexts["天复四年闰四月10日（904）"].exists)
+        shot("v313-luoyang-entry", app)
+        openEventGuide("v216_obj_gate", title: "隋唐洛阳城应天门遗址", in: app)
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("光政门赦天下", also: "应天门居中", in: app)
+        shot("v313-luoyang-gate", app)
+    }
+
+    @MainActor func testV313GranaryDoesNotAttributeExcavatedGrainToRelocation() {
+        let app = openSearchEvent("长安建筑被拆", id: "v313_floating_timber")
+        openEventGuide("v313_obj_granary", title: "含嘉仓第160窖存谷物与底层结构", in: app)
+        assertReadingText("记录仓窖事务的铭砖", also: "不同类型的材料", in: app)
+        assertReadingText("第160窖的著录", also: "904年用于昭宗一行", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        shot("v313-granary-reading", app)
+        sources.tap()
+        let museum = app.buttons["source_v313_granary"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.label.contains("中国国家博物馆"))
+        shot("v313-granary-source", app)
+    }
+
+    @MainActor func testV313PingyuanPrincessShowsBothParents() {
+        let app = openSearchEvent("昭宗女平原公主在凤翔成婚", id: "v313_princess_wedding")
+        openEventGuide("v313_obj_return", title: "凤翔解围后，谁随昭宗回到长安", in: app)
+        assertReadingText("昭宗回长安时", also: "公主仍在凤翔", in: app)
+        let princess = app.buttons["explore_t_pingyuan_zhaozong"]
+        revealAboveTabBar(princess, in: app)
+        princess.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "平原公主")
+        let relations = app.buttons["category_relationships"]
+        revealAboveTabBar(relations, in: app)
+        relations.tap()
+        let father = app.buttons["parent_t_zhaozong"]
+        let mother = app.buttons["parent_t_he_zhaozong"]
+        revealAboveTabBar(father, in: app)
+        XCTAssertTrue(father.label.contains("父亲"))
+        revealAboveTabBar(mother, in: app)
+        XCTAssertTrue(mother.label.contains("母亲"))
+        shot("v313-pingyuan-family", app)
+    }
+
+    @MainActor func testV313YanzhouLinksFoodAndFamilyToLiuXun() {
+        let app = openSearchEvent("兖州围中，葛从周母登城", id: "v313_yan_families")
+        openEventGuide("v313_obj_yanzhou", title: "兖州守城时，家属、粮食和降书怎样处置", in: app)
+        assertReadingText("请其母登城", also: "分衣食", in: app)
+        assertReadingText("冬十月记刘鄩", also: "不同的月份写法", in: app)
+        shot("v313-yanzhou-reading", app)
+        let profile = app.buttons["explore_t_liuxun_yanzhou"]
+        revealAboveTabBar(profile, in: app)
+        profile.tap()
+        let entry = app.buttons["articleEntry"]
+        revealAboveTabBar(entry, in: app)
+        entry.tap()
+        let contents = app.buttons["articleContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        app.buttons["保住谁，送走谁"].tap()
+        assertReadingText("部分妇人被送出", also: "照顾与强制", in: app)
+        shot("v313-liuxun-long-read", app)
+    }
+
+    @MainActor func testV313EnthronementRetainsTheSeparateAugustDates() {
+        let app = openSearchEvent("李柷即位，是为唐哀帝", id: "v313_enthroned")
+        XCTAssertTrue(app.staticTexts["天祐元年八月15日（904）"].exists)
+        shot("v313-aidi-enthronement", app)
+        openEventGuide("v313_obj_luoyang", title: "洛阳入宫之后，唐廷怎样继续运转", in: app)
+        assertReadingText("光政门赦天下", also: "九使", in: app)
+        assertReadingText("先立为皇太子", also: "改名李柷", in: app)
+        shot("v313-luoyang-handoff", app)
+    }
+
+    @MainActor func testV313TangChapterLeadsToJianglingReading() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-luoyang-and-yangtze-903-904"]
+        reach(chapter, in: app, attempts: 22)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v313_obj_jiangling"]
+        revealAboveTabBar(reading, in: app)
+        shot("v313-tang-chapter", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["荆南舰船离开江陵后，家属和物资去了哪里"].waitForExistence(timeout: 8))
+        assertReadingText("掠走居民和财物", also: "船队的溃败", in: app)
+        shot("v313-jiangling-reading", app)
+    }
+
     @MainActor func testV312SaltGuideKeepsRecordedQuotaAndProductionSeparate() {
         let app = openSearchEvent("朱全忠奏请把河中岁贡盐从三千车增到五千", id: "v312_salt_quota")
         openEventGuide("v312_obj_salt", title: "河中易手之后，两池的贡盐怎样改变", in: app)
