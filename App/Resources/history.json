@@ -1,5 +1,5 @@
 {
-  "version": 307,
+  "version": 308,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5316,7 +5316,12 @@
         "v333_song263",
         "v333_song270",
         "v333_law_research",
-        "v332_c294"
+        "v332_c294",
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_song255"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 2,
@@ -5664,7 +5669,12 @@
       "note": "参加平蜀、灭南唐及北方战争；既有节制军纪的史书记载，也承担雍熙北伐失利的指挥责任。",
       "parent": null,
       "sources": [
-        "v43s_ss258"
+        "v43s_ss258",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -12805,7 +12815,8 @@
         "v54_zztj",
         "v333_long2",
         "v332_xin62",
-        "v332_song1"
+        "v332_song1",
+        "v334_long5"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13292,7 +13303,12 @@
         "v330_c292",
         "v331_old115",
         "v328_c286",
-        "v331_hui27"
+        "v331_hui27",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ],
       "dynasty": "five_dynasties"
     },
@@ -37498,6 +37514,85 @@
         "v333_ancient",
         "v333_ritual_print"
       ]
+    },
+    {
+      "id": "v334_wang_quanbin",
+      "name": "王全斌",
+      "call": "北宋凤州路伐蜀主帅",
+      "summary": "历仕后唐、后晋与后周，宋初领凤州路入蜀。成都受降后因杀降与掠夺受问责。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v334_long7"
+      ]
+    },
+    {
+      "id": "v334_meng_xuanzhe",
+      "name": "孟玄喆",
+      "call": "后蜀太子，降宋后历镇泰宁等军",
+      "summary": "孟昶长子，曾统成都援军。后蜀亡后获授宋官，驻镇河北并参加宋太宗北边用兵。",
+      "kind": "人物",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "parent": "fd_ls_mengchang",
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
+    },
+    {
+      "id": "v334_lu_yuqing",
+      "name": "吕余庆",
+      "call": "宋初参知政事与成都知府",
+      "summary": "从后周幕职入宋，历知潭州、江陵和成都。能从其仕途观察宋初怎样以民政官接管新附州县。",
+      "kind": "人物",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_long5"
+      ]
+    },
+    {
+      "id": "v334_li_hao",
+      "name": "李昊",
+      "call": "历仕前后蜀的宰相与史臣",
+      "summary": "曾为前蜀王衍和后蜀孟昶起草降表，在后蜀参与国史、度支与礼仪。",
+      "kind": "人物",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
     }
   ],
   "sources": [
@@ -55146,6 +55241,60 @@
       "title": "中央研究院历史语言研究所·《宋史刑法志考正》",
       "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/4364SjcvvpV.pdf",
       "note": "比勘《宋史》刑法志与长编、会要，讨论刑统修撰、奏进和刊印制度。"
+    },
+    {
+      "id": "v334_long5",
+      "title": "《续资治通鉴长编》卷五·乾德二年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷005",
+      "note": "记后蜀联络北汉、两路出兵和冬季战报，亦记南唐用铁钱。"
+    },
+    {
+      "id": "v334_long6",
+      "title": "《续资治通鉴长编》卷六·乾德三年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷006",
+      "note": "记剑门、成都受降、蜀兵转运与再起、夹城杀降和仓斗校定。"
+    },
+    {
+      "id": "v334_long7",
+      "title": "《续资治通鉴长编》卷七·乾德四年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷007",
+      "note": "载川峡军情、民户租债、官俸和州官与通判连署。"
+    },
+    {
+      "id": "v334_song2",
+      "title": "《宋史》卷二·太祖本纪二",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷002",
+      "note": "载克蜀、安置诸臣、川峡政令及后来对征蜀诸将的问责。"
+    },
+    {
+      "id": "v334_song255",
+      "title": "《宋史》卷二五五·王全斌等传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷255",
+      "note": "载北路用兵、驻军掠夺与杀降、召问和降授。"
+    },
+    {
+      "id": "v334_song479",
+      "title": "《宋史》卷四七九·西蜀孟氏",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷479",
+      "note": "有孟昶降表及亲族、蜀臣传记，可对读报降、交接和入京。"
+    },
+    {
+      "id": "v334_song263",
+      "title": "《宋史》卷二六三·吕余庆传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷263",
+      "note": "载吕余庆自后晋入仕、辅佐赵匡胤、知潭州及成都府。"
+    },
+    {
+      "id": "v334_nmc",
+      "title": "中国国家博物馆·后蜀石经残片",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252296.shtml",
+      "note": "公布后蜀广政年间刻经及宋代补刻，并说明石上刻有经文和注文。"
+    },
+    {
+      "id": "v334_dpm",
+      "title": "故宫博物院·汇流澄鉴展后蜀石经",
+      "url": "https://www.dpm.org.cn/topic/zhongguo_statisticalpresentation.html",
+      "note": "载展出的一件四川博物院藏残石，两面为《周颂》《鲁颂》，以不同字径分别刻写经与注。"
     }
   ],
   "relations": [
@@ -77792,23 +77941,30 @@
     },
     {
       "id": "v54_e09",
-      "year": "965",
+      "year": "乾德三年五月（965）",
       "sortYear": 965,
-      "title": "宋接收后蜀财政",
-      "body": "北宋灭后蜀后接收成都府库、州县税籍和地方物资，并把部分财富与工匠输送开封。对新政权而言这是统一财政的开始；对蜀地社会而言，军队入境、官员替换和集中搬运都可能打断既有生产与市场。",
-      "impact": "“府库充实”只说明国家可见的储藏，不等于民间生活同样富足。接收过程同时包含制度整合、资源转移和地方秩序重新建立。",
+      "title": "宋令蜀仓收发均用十升斗",
+      "body": "《长编》转述旧蜀官仓收进粮食用十升斗、发粮则用八升七合斗，宋诏合为十升斗。李焘因宋取蜀尚在965年，校移食货志所载，系于该年。",
+      "impact": "同是发粮一斗，大小斗决定实得。文书中的名义粮额和实际量具应一起读。此时朝廷另有派常参官查核收纳的记载，防州县借量器与耗粮名目多取。统一量器的诏令说明给纳规则，实际交付的样本还须地方仓簿核对。",
       "people": [
-        "fd_ls_mengchang"
+        "s_taizu"
       ],
       "peopleRoles": {
-        "fd_ls_mengchang": "相关行动者或在位者"
+        "s_taizu": "诏统一仓斗"
       },
       "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
         "v54_zztj",
         "v54_kaogu"
       ],
       "kind": "历史事件",
-      "category": "经济"
+      "category": "经济",
+      "objects": [
+        "v334_obj_tax"
+      ]
     },
     {
       "id": "v54_e10",
@@ -80479,25 +80635,35 @@
     },
     {
       "id": "v54_reign_fd_ls_mengchang_b",
-      "year": "965",
+      "year": "乾德三年正月19日（965）",
       "sortYear": 965,
-      "title": "孟昶统治终结",
-      "body": "孟昶在965年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "孟昶至升仙桥军门行降礼",
+      "body": "王全斌到成都升仙桥，孟昶率子弟行降礼，继遣弟孟仁贽赴开封。孟昶后来在降表中明确区分发使、递表与军门行礼。",
+      "impact": "后蜀失去成都军政控制。旧主及家属如何迁徙和授官，仍要等朝廷回诏办理。",
       "people": [
         "fd_ls_mengchang",
-        "fd_ls_zhixiang"
+        "v334_wang_quanbin",
+        "v334_meng_xuanzhe"
       ],
       "peopleRoles": {
-        "fd_ls_mengchang": "本政权在位者或前任",
-        "fd_ls_zhixiang": "本政权在位者或前任"
+        "fd_ls_mengchang": "出城交接",
+        "v334_wang_quanbin": "在军门受降",
+        "v334_meng_xuanzhe": "随父出城"
       },
       "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479",
+        "v307_calendar",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v334_obj_surrender"
+      ]
     },
     {
       "id": "v54_reign_fd_wy_qianliu_a",
@@ -229873,7 +230039,9 @@
       ],
       "objects": [
         "v330_obj_editions",
-        "v54_obj_jiujing"
+        "v54_obj_jiujing",
+        "v334_obj_stonework",
+        "v334_obj_fragment"
       ],
       "year": "广政十六年五月（953）",
       "sortYear": 953
@@ -232254,7 +232422,8 @@
       ],
       "objects": [
         "v332_obj_money",
-        "v332_obj_coin"
+        "v332_obj_coin",
+        "v334_obj_money"
       ]
     },
     {
@@ -233030,7 +233199,8 @@
         "v332_song1"
       ],
       "objects": [
-        "v333_obj_jingnan"
+        "v333_obj_jingnan",
+        "v334_obj_routes"
       ]
     },
     {
@@ -233219,6 +233389,869 @@
       "objects": [
         "v333_obj_ritual",
         "v333_obj_jingnan"
+      ]
+    },
+    {
+      "id": "v334_assistant_office",
+      "title": "宋以薛居正、吕余庆为参知政事",
+      "year": "乾德二年四月（964）",
+      "sortYear": 964,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "赵普任宰相后，宋以薛居正、吕余庆并本官参知政事。初置时他们另在宣徽使厅上事，未轮掌政事堂印。",
+      "impact": "职名沿用唐代成语，具体权限由宋廷设置。以后参知政事的议事资格和知印办法还会变化。",
+      "people": [
+        "s_taizu",
+        "s_zhaopu",
+        "v334_lu_yuqing"
+      ],
+      "peopleRoles": {
+        "s_taizu": "设参知政事",
+        "s_zhaopu": "当时任相",
+        "v334_lu_yuqing": "以本官参知政事"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_song263",
+        "v332_song1"
+      ],
+      "objects": [
+        "v334_obj_officials"
+      ]
+    },
+    {
+      "id": "v334_envoys",
+      "title": "后蜀试通北汉，帛书转至宋廷",
+      "year": "乾德二年十一月（964）",
+      "sortYear": 964,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "孟昶遣孙遇、赵彦韬、杨蠲等携帛书联系刘钧，拟由褒汉筹兵呼应。《长编》记赵彦韬转献帛书，朝廷问其同行者蜀地山川及驻军所在。",
+      "impact": "宋已有西征意向。关于书信怎样到宋廷，编年史也记有边吏捕获使者的说法。",
+      "people": [
+        "fd_ls_mengchang",
+        "fd_nh_liujun",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "遣人通北汉",
+        "fd_nh_liujun": "为帛书所致",
+        "s_taizu": "得帛书后决策西征"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ]
+    },
+    {
+      "id": "v334_two_armies",
+      "title": "宋置凤州、归州两路入蜀",
+      "year": "乾德二年十一月2日（964）",
+      "sortYear": 964,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋命王全斌统凤州路，刘光义领归州路，崔彦进、王仁赡、曹彬各有分工。沈义伦、曹翰等分管行营转运。",
+      "impact": "北路经秦岭南缘，东路循峡江西上。兵数在《长编》与《宋史》所记口径有别。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin",
+        "s_caobin",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "s_taizu": "分遣两路将领与转运官",
+        "v334_wang_quanbin": "统凤州行营",
+        "s_caobin": "为归州路都监",
+        "fd_ls_mengchang": "派将据险防守"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ]
+    },
+    {
+      "id": "v334_campaign_orders",
+      "title": "宋下诏保护屋舍、坟垄与桑柘",
+      "year": "乾德二年十一月（964）",
+      "sortYear": 964,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋遣兵赴两川时禁止行营焚民居、掳吏民、发坟或毁桑柘，也给助运粮秣及归顺者定赏。",
+      "impact": "出征诏写明军纪。后来有投诉称诸将侵掠民财和杀降，宋廷按前诏追问。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁行营保护禁令",
+        "v334_wang_quanbin": "受命依诏约束部下"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_routes",
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_xingzhou",
+      "title": "王全斌破兴州诸寨",
+      "year": "乾德二年十二月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "凤州路过乾渠渡，攻万仞、燕子等寨，入兴州。韩保正等由山南退守西县，随后为史延德所击破。",
+      "impact": "兴州之后宋军还要经过嘉川、栈道和桔柏津，攻入一个州并未打通至成都的全部道路。",
+      "people": [
+        "v334_wang_quanbin",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "督凤州军克兴州",
+        "fd_ls_mengchang": "守军退向西县"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ],
+      "lunarYear": 964
+    },
+    {
+      "id": "v334_kuizhou",
+      "title": "归州路克夔州，高彦俦身亡",
+      "year": "乾德二年十二月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "刘光义等入峡，先取沿江诸寨。夔州有横江浮桥、两岸台寨，宋军令步骑取岸上阵地，舟师再推进。高彦俦在城失后自焚。",
+      "impact": "夔州易手后，峡江舟师可以继续向万、忠诸州进军，北面的剑门之战还未结束。",
+      "people": [
+        "s_taizu",
+        "fd_ls_mengchang",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "遣归州路兵",
+        "fd_ls_mengchang": "高彦俦扼守夔门",
+        "s_caobin": "随归州路管军"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ],
+      "lunarYear": 964
+    },
+    {
+      "id": "v334_lizhou",
+      "title": "凤州路修断栈，经桔柏津进利州",
+      "year": "乾德二年十二月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "后蜀军断栈，康延泽等主张分兵修阁，和由罗川路进发的大军会合。连取大小漫天寨后，蜀军越桔柏津焚浮桥，退保剑门。",
+      "impact": "《长编》把进利州系到十二月末，本纪到下一年正月载取利州，所记进军或报到先后应分读。",
+      "people": [
+        "v334_wang_quanbin",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "分行并会军",
+        "fd_ls_mengchang": "守军撤向剑门"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ],
+      "lunarYear": 964
+    },
+    {
+      "id": "v334_jianmen",
+      "title": "剑门失守，王昭远等被擒",
+      "year": "乾德三年正月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "凤州路主力自利州进剑门，史延德一部经来苏至青疆。宋军克关，后又在汉源坡败蜀军，擒赵崇韬，王昭远亦被追获。",
+      "impact": "关口失守和追擒主将是相接的战事。太子孟玄喆领成都援军至绵州闻讯，随即退回成都。",
+      "people": [
+        "v334_wang_quanbin",
+        "fd_ls_mengchang",
+        "v334_meng_xuanzhe"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "率军攻关及关南",
+        "fd_ls_mengchang": "调太子出援",
+        "v334_meng_xuanzhe": "在绵州闻剑门已破后撤"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_routes"
+      ]
+    },
+    {
+      "id": "v334_send_petition",
+      "title": "孟昶遣使自成都递降表",
+      "year": "乾德三年正月7日（965）",
+      "sortYear": 965,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李昊劝封府库、请降。孟昶据其后所上表自述，正月初七先遣伊审徵送书，后来又遣人奉原表前往。",
+      "impact": "成都发使与魏城收表相隔数日，今见的日期来自孟昶上宋廷的自述及编年记载。",
+      "people": [
+        "fd_ls_mengchang",
+        "v334_li_hao",
+        "v334_meng_xuanzhe"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "遣使请降",
+        "v334_li_hao": "劝封府库并起草降表",
+        "v334_meng_xuanzhe": "随败兵回成都的后蜀太子"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_surrender"
+      ]
+    },
+    {
+      "id": "v334_at_weicheng",
+      "title": "王全斌在魏城接到孟昶降表",
+      "year": "乾德三年正月13日（965）",
+      "sortYear": 965,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋军至魏城，伊审徵递到后蜀降表。王全斌遣田钦祚向开封奏报，并令康延泽先赴成都安抚军民。",
+      "impact": "《宋史》本纪以本日记孟昶降。孟昶后来所述出城行礼在正月十九日。",
+      "people": [
+        "fd_ls_mengchang",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "以使者送到降表",
+        "v334_wang_quanbin": "在魏城收表并报朝廷"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_surrender"
+      ]
+    },
+    {
+      "id": "v334_suizhou",
+      "title": "峡路军至遂州，守将陈愈交城",
+      "year": "乾德三年正月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "夔州失守后，万、施、开、忠等州归宋。刘光义等进遂州，知州事陈愈降，府库钱帛用于发给军士。",
+      "impact": "峡路一军亦向成都集结。到成都时日与两路劳军细节，各书所载不同。",
+      "people": [
+        "s_caobin",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "s_caobin": "随归州路至遂州",
+        "fd_ls_mengchang": "沿江诸州陆续交接"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_routes",
+        "v334_obj_tax"
+      ]
+    },
+    {
+      "id": "v334_salt_relief",
+      "title": "宋减成都及蜀诸州官盐价",
+      "year": "乾德三年正月（965）",
+      "sortYear": 965,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "受降后，宋诏免部分逋租、减当年夏税与沿征。成都盐旧每斤一百六十钱减六十钱，蜀诸州各减当时价格三分之一。",
+      "impact": "降价针对朝廷所定官盐，仍需看食盐供给、运输和各州执行情况。",
+      "people": [
+        "s_taizu",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁减税及定盐价诏",
+        "fd_ls_mengchang": "从降表请保全吏民及家属"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_tax"
+      ]
+    },
+    {
+      "id": "v334_official_city",
+      "title": "吕余庆权知成都，军府分别理政",
+      "year": "乾德三年二月（965）",
+      "sortYear": 965,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋命参知政事吕余庆知成都府，王全斌仍统军。吕余庆到任后，曾处置在药市持刃夺物的军校。",
+      "impact": "城池已被接收，军令与地方市政仍需重新划分，驻军与商住户之间已有实际纠纷。",
+      "people": [
+        "s_taizu",
+        "v334_lu_yuqing",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "派成都知府",
+        "v334_lu_yuqing": "管理州府并处置军校",
+        "v334_wang_quanbin": "仍典军旅"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_officials"
+      ]
+    },
+    {
+      "id": "v334_march_pay",
+      "title": "赴京蜀兵装费被减，沿途侵扰",
+      "year": "乾德三年三月（965）",
+      "sortYear": 965,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋令转送后蜀军士入京，原应给装钱。《长编》记王全斌等擅自减发，又纵亲随侵扰，把押送交给州中牙校。",
+      "impact": "数部蜀军在绵州比原先更容易集结反抗。能够领到的迁移费用与迁居目的地，皆影响军士接受转运的选择。",
+      "people": [
+        "v334_wang_quanbin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "所部减发装钱并组织押送",
+        "s_taizu": "此前下转送与给装钱诏"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_mian_rising",
+      "title": "绵州蜀兵推全师雄为主",
+      "year": "乾德三年三月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "赴京军士在绵州发动兵变，推文州刺史全师雄领军。宋派朱光绪招抚，其部杀害全师雄家人。",
+      "impact": "全师雄后来进据彭州，几处州镇响应。此次冲突始于转送降军及地方兵乱，和孟昶在成都受降是两段事。",
+      "people": [
+        "v334_wang_quanbin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "遣部将前往招抚",
+        "s_taizu": "其朝军令用于部送"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_pengzhou",
+      "title": "全师雄入据彭州，多地争夺道路",
+      "year": "乾德三年春（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "全师雄攻绵州未下，向彭州推进。王继涛伤退，部分成都属县响应。全师雄分遣诸将据地，断剑阁、沿江设寨。",
+      "impact": "朝廷到成都的驿路一时不通，响应者中亦有后续自行聚众的地方军，平定各州用时不同。",
+      "people": [
+        "v334_wang_quanbin",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "驻成都分遣诸将",
+        "s_caobin": "后领兵在新繁交战"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_massacre",
+      "title": "宋将于成都夹城杀蜀降兵",
+      "year": "乾德三年二月至四月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军将留在成都附近的后蜀降兵移至夹城杀害，史书有二万七千人之数。《宋史》本纪系二月，《长编》据《平蜀实录》等系四月朔。",
+      "impact": "确切人数和纪日应注明出处。宋廷后来问责时，把擅杀降兵和侵掠府库、民户一道列为罪状。",
+      "people": [
+        "v334_wang_quanbin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "下令移置并杀降",
+        "s_taizu": "后召问诸将"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_xing_families",
+      "title": "孟氏家属与部分蜀官入开封",
+      "year": "乾德三年五月至六月（965）",
+      "sortYear": 965,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "孟昶及家属由峡江往东，朝廷先遣使到江陵迎劳。五月抵京，六月封孟昶为秦国公，孟玄喆授泰宁节度；旧臣也有人在宋朝改任。",
+      "impact": "成都纳降、蜀人离境、京中授爵分属不同月份。《长编》对实际启程日保留异说。",
+      "people": [
+        "fd_ls_mengchang",
+        "v334_meng_xuanzhe",
+        "v334_li_hao",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "举族赴京，封秦国公",
+        "v334_meng_xuanzhe": "赴京后改镇泰宁",
+        "v334_li_hao": "随孟昶入朝，拜工部尚书",
+        "s_taizu": "赐第并分授官爵"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ],
+      "objects": [
+        "v334_obj_surrender"
+      ]
+    },
+    {
+      "id": "v334_meng_death",
+      "title": "孟昶在开封去世",
+      "year": "乾德三年六月11日（965）",
+      "sortYear": 965,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "孟昶封秦国公后不久去世。宋廷辍朝，追封楚王、赐谥恭孝，葬事由官府给付。其母李氏也在数日后去世。",
+      "impact": "去世在成都受降数月以后。史书记载了入京与去世时间，未确定死因。",
+      "people": [
+        "fd_ls_mengchang",
+        "v334_meng_xuanzhe",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "在宋都去世",
+        "v334_meng_xuanzhe": "父卒后留任宋官",
+        "s_taizu": "辍朝并追赠"
+      },
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v334_obj_surrender"
+      ]
+    },
+    {
+      "id": "v334_ship_families",
+      "title": "赴宋蜀军家属由官给舟乘与沿途粮",
+      "year": "乾德三年七月（965）",
+      "sortYear": 965,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏将部分旧蜀将士的妻子发赴京城，官府提供舟乘，沿线县接续给食，有父母者另给钱。",
+      "impact": "家属要随军人新的驻地搬迁。沿途供给标准也是江峡与两京移民政策留下的证据。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "定军属转运与途中供给"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_surrender",
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_fish_levy",
+      "title": "宋免忠州鱼膏旧征",
+      "year": "乾德三年九月（965）",
+      "sortYear": 965,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "忠州百姓以鱼取油，后蜀时官府曾按此收税。宋朝下诏除去这项征收。",
+      "impact": "接收账籍后，州县仍有按不同物产征收的旧科目，需逐项核定是否继续。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "除忠州鱼膏旧课"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_tax"
+      ]
+    },
+    {
+      "id": "v334_puzhou",
+      "title": "康延泽入普州，重筑焚毁州城",
+      "year": "乾德三年十一月（965）",
+      "sortYear": 965,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "在嘉州等处兵乱后，宋命康延泽往普州接任。他攻破阻兵，入州时城已焚毁，因而设栅、聚粮并重筑。",
+      "impact": "需要重筑州城的地方，官军恢复驻守和居民复业都晚于成都受降。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "授康延泽普州职",
+        "v334_wang_quanbin": "曾拨军护送赴任"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_ridge_garrison",
+      "title": "宋遣丁德裕率兵巡抚西川",
+      "year": "乾德四年正月（966）",
+      "sortYear": 966,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋命丁德裕为西川都巡检使，领兵前往，此时全师雄余部仍在活动。成都以外的州镇需另行招抚、重新驻兵。",
+      "impact": "再遣屯兵已有别于夺取成都的两路军。巡检与州官同时负责各地治安和军需。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "派都巡检西行",
+        "v334_wang_quanbin": "仍驻西川领军"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_wartime_debts",
+      "title": "宋令除放西川民欠蜀臣私债",
+      "year": "乾德四年八月（966）",
+      "sortYear": 966,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "新朝下令除放西川百姓欠原后蜀臣僚的私债。此前川峡诸州还奉命检查苛杂征收，达州无名科率被罢。",
+      "impact": "私债、官赋和无名科派分别由不同条令处理。此诏的债权人范围有明确限制。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下令除放特定私债"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_tax"
+      ]
+    },
+    {
+      "id": "v334_local_abuse",
+      "title": "宋禁川峡州军以职务扰民经商",
+      "year": "乾德四年五月至十月（966）",
+      "sortYear": 966,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋五月令川峡官员不得以部曲掌事或在辖内与民争利，十月另禁里吏借征科、巡警索财，镇将不得借巡查盐曲滋扰民户。",
+      "impact": "反复下令涉及不同层级。州军、基层里吏和百姓的经济关系不会因为接管一次府库而自动改变。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "约束地方州军及里吏"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_officials"
+      ]
+    },
+    {
+      "id": "v334_guankou",
+      "title": "王全斌攻灌口，全师雄退金堂",
+      "year": "乾德四年六月（966）",
+      "sortYear": 966,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王全斌在灌口寨击败全师雄，后者率余部转往金堂。各书记全师雄病故后余军另推首领，具体日期不同。",
+      "impact": "闰八月又有雅州战事，岁末编年还有东川多地招抚与扫尾记载。",
+      "people": [
+        "v334_wang_quanbin",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v334_wang_quanbin": "攻灌口寨",
+        "s_taizu": "继续调巡检负责西川"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v334_obj_uprising"
+      ]
+    },
+    {
+      "id": "v334_archives",
+      "title": "宋收后蜀图书入史馆",
+      "year": "乾德四年五月（966）",
+      "sortYear": 966,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋遣孙逢吉到成都收后蜀图书与宫廷用物。使者返京后，图书交史馆，部分宫廷物件按史书记载被毁。",
+      "impact": "朝廷接管图书与后蜀石经留在地方并由宋续刻，是两种保存和流转路径。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命收图书并付史馆"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_nmc"
+      ],
+      "objects": [
+        "v334_obj_stonework"
+      ]
+    },
+    {
+      "id": "v334_salaries",
+      "title": "宋令西川州县官实给料钱",
+      "year": "乾德四年五月（966）",
+      "sortYear": 966,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记西川幕职、州县官料钱先由其他物品折充，宋令自此给实俸。",
+      "impact": "官员维持日常职务需要受俸。实给规定与同年对地方官商业行为和基层索费的限制可以合读。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "诏调整西川官俸"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_officials"
+      ]
+    },
+    {
+      "id": "v334_joint_sign",
+      "title": "通判和长吏共同签发州中文书",
+      "year": "乾德四年十一月（966）",
+      "sortYear": 966,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋诏州通判与长吏联署后文移方可行，又令荆湖、西蜀新任郡官，日常政务与通判、判官、录事等共裁。",
+      "impact": "州官和通判需要共管文书，两道诏书所涉职官范围不同。州中原有僚佐也参与解释条诏。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下发州中文书联署和共裁诏"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_officials"
+      ]
+    },
+    {
+      "id": "v334_route_relief",
+      "title": "秦凤襄荆等州因供军获减夏租",
+      "year": "乾德三年二月（965）",
+      "sortYear": 965,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋诏称运粮及调役使行军沿线州县承受负担，秦、凤、陇、成、阶、襄、荆南等减当年夏租之半，另有一些军州减免十分之二。城坊户可免半年屋税。",
+      "impact": "减免覆盖宋军出发和通过的地区，与给蜀中诸州的安抚诏分别发布。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "免供军地区部分租税"
+      },
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ],
+      "objects": [
+        "v334_obj_tax"
+      ]
+    },
+    {
+      "id": "v334_nantang_iron",
+      "title": "南唐启用铁钱，铜铁比价变化",
+      "year": "乾德二年六月（964）",
+      "sortYear": 964,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "南唐采用韩熙载此前所议的当二铁钱。《长编》记铜钱逐渐藏匿，部分商人在出境前以十枚铁钱换一枚铜钱，后朝廷依此规定比价。",
+      "impact": "初铸面值和随后铜铁兑换相比，更能看到铸行政策怎样受到商人交易与持币选择影响。",
+      "people": [
+        "fd_nt_yu",
+        "fd_han_xizai"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "在位时推行铁钱",
+        "fd_han_xizai": "倡铸铁钱并任职"
+      },
+      "sources": [
+        "v334_long5",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v334_obj_money"
       ]
     }
   ],
@@ -254895,6 +255928,205 @@
         "v333_song270",
         "v333_law_research",
         "v332_c294"
+      ]
+    },
+    {
+      "id": "v334_obj_routes",
+      "title": "宋军为什么分凤州、归州两路入蜀",
+      "subtitle": "秦岭栈道、三峡仓寨与两支行营",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "荆南易手怎样改变入蜀路线\n\n江陵归宋后，宋军可以从归州向三峡上行。凤州又已在柴荣西征后归于北方朝廷。964年，宋得知孟昶试图同北汉约兵，诏王全斌统凤州方向，刘光义等自归州进军，曹彬监归州一路，另有官员负责调运粮饷。\n\n北路如何重新打通栈道\n\n北路经兴州、三泉进至嘉川，后蜀断栈、毁桥，宋将修阁道并与大军分行会合。王昭远军退剑门后，宋军一部由来苏一带绕进，主力进攻剑门，在剑门以南又交战。战报所载俘斩数目各有口径。\n\n南路的水军在哪里换了打法\n\n夔州守军以横江浮桥和两岸防御阻舰。刘光义所部先遣陆军越险攻取岸上阵地，舟师再向上推进，夔州失守后往万、忠等州。北路先至成都，峡路军也从遂州一带西进。两路到城的详细日期记载有别。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "fd_ls_mengchang",
+        "v334_wang_quanbin",
+        "s_caobin"
+      ],
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ]
+    },
+    {
+      "id": "v334_obj_surrender",
+      "title": "孟昶递降表、出城和赴京相隔多久",
+      "subtitle": "魏城递表、升仙桥受降与开封安置",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "降表出了成都，何时到军前\n\n剑门既破，太子孟玄喆退回成都。李昊劝孟昶封府库、遣使请降。孟昶后来上表自述，正月初七遣伊审徵，数日后又遣人带同一份降表；《长编》另记王全斌在魏城见到伊审徵。\n\n升仙桥为何还要另有仪节\n\n在魏城收降表后，宋还派康延泽先去成都慰谕和封库。正月十九日，孟昶率亲属等在升仙桥军门行降礼，并遣弟孟仁贽向开封递表。地方交城、府库存封和向宋廷请命并非同一日。\n\n到开封之后如何安置\n\n孟氏家属和部分旧官自峡江东下，经江陵赴宋都。到开封后有待罪、赐宅、授官及封爵。孟昶封秦国公，不久去世；孟玄喆另授泰宁军节度。史籍记去世时间与身后礼数，未载可以确证的具体死因。",
+      "note": "",
+      "people": [
+        "fd_ls_mengchang",
+        "v334_meng_xuanzhe",
+        "s_taizu",
+        "v334_wang_quanbin",
+        "v334_li_hao"
+      ],
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
+    },
+    {
+      "id": "v334_obj_uprising",
+      "title": "成都已降，全师雄为什么还能聚兵",
+      "subtitle": "降卒转运、彭州集兵与各州再战",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "途中军士为何不愿继续东赴\n\n宋令后蜀降兵赴开封并给装钱。《长编》记王全斌等擅减给费，纵部曲侵扰，军士行至绵州后起事，推后蜀文州刺史全师雄为帅。宋派去招抚的一支军队杀害全氏家人，使议抚更难继续。\n\n为什么州城间的联系被切断\n\n绵州未下，全师雄转占彭州，周围若干州县响应，还有人截断剑阁和沿江道路。各处响应者并非由同一部队直接节制，后来嘉州又有宋军校起事，余部在普、雅等州活动。主要交通已被威胁，成都军府需要再调兵。\n\n成都夹城里发生了什么\n\n宋将因担心留驻的后蜀士卒响应，移众到夹城并杀降。史籍记有二万七千人的数字，《宋史》本纪将事系二月，《长编》系四月初一。另有保护军士家属、责问诸将的政令，记的是后续处置。",
+      "note": "",
+      "people": [
+        "v334_wang_quanbin",
+        "s_caobin",
+        "v334_lu_yuqing",
+        "s_taizu"
+      ],
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song255"
+      ]
+    },
+    {
+      "id": "v334_obj_tax",
+      "title": "成都仓斗为什么重新定为十升",
+      "subtitle": "盐价、仓粮计量与川峡减负",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "降诏先减哪些支出\n\n宋在接受降表后免部分旧欠，减当年夏税和沿征，诏发粮赈民。成都官盐每斤从旧价一百六十钱降六十钱，诸州另减三分之一。诏令有各自的适用范围，不能据首批条目推定原有征收都已废掉。\n\n为什么一入一出能少一些粮\n\n《长编》记成都一带继承的官仓收粮斗容十升，出粮斗容八升七合。宋规定给纳均用十升斗。名义给到同样斗数时，大小器量会改变实际所得，税额、口粮和耗损应分别观察。\n\n次年为什么还要再发除科令\n\n966年宋令川峡官员清查原有苛征，达州无名科率可罢，梓州若干专供军府的户役也被裁除。另有私债减免、禁止州军人员强占交易的诏令。重复申令显示部分旧做法并未随城池交割立即消失。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "fd_ls_mengchang",
+        "v334_lu_yuqing"
+      ],
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ]
+    },
+    {
+      "id": "v334_obj_officials",
+      "title": "新任成都府与州通判怎样分担政务",
+      "subtitle": "药市军纪、联合签署和赋役问责",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "同是一府，谁管居民和军队\n\n王全斌留掌军旅，吕余庆受命知成都。列传记成都药市开集，有军校夺商贾货物，吕余庆捕而处置。市场故事虽出自褒述清政的传记，仍留下经营货物的民人与驻军冲突的线索。\n\n如何防止一人独发州中文移\n\n荆湖等新取州郡已设通判。乾德四年诏令要求在地方公文上与长吏联署，限制通判恃权也限制守臣独断。又令荆湖、西蜀新任官咨询判官、录事。中央收到命令与日常州县落实仍需多层人员。\n\n谁可以上手收税和经商\n\n朝廷另禁州将用亲随部曲掌事和在辖区与民争利。守令要防里吏借巡警、征科索财，巡查盐曲也不得借故扰户。州县文书、实得俸钱与军镇余权从不同方向影响基层。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "v334_lu_yuqing",
+        "v334_wang_quanbin"
+      ],
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ]
+    },
+    {
+      "id": "v334_obj_stonework",
+      "title": "后蜀为什么既刻经版又刻石经",
+      "subtitle": "蜀地经学、印刷与供人校读的石碑",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "印书和立碑用的是什么材料\n\n953年后蜀准毋昭裔刻印九经，和他出资营办学馆的记录相连。国博著录后蜀石经始于广政朝，是把经籍及注文刊于石上。刻版可以反复印纸本，碑石则以固定的石面保留校读文本。\n\n宋人续入哪些篇目\n\n国博列后蜀阶段的十部，包括《孝经》《论语》《尔雅》《周易》《毛诗》《尚书》《仪礼》《礼记》《周礼》《左传》。宋又补《公羊》《谷梁》《孟子》。朝代更替前后所刻篇目要分时辨明。\n\n为什么一块残石有两种字大小\n\n故宫展出一件四川博物院藏残石，两面分刻《周颂》《鲁颂》，经文大字、注文小字。此类残片能显示经和注同版的布局。不同收藏机构的残石应各按自己的题名辨认。",
+      "note": "",
+      "people": [
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v334_nmc",
+        "v334_dpm",
+        "v330_hui8",
+        "v330_c292"
+      ]
+    },
+    {
+      "id": "v334_obj_fragment",
+      "title": "后蜀石经残片",
+      "subtitle": "五代后蜀　中国国家博物馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "国博的残片为何系在后蜀\n\n国博藏品说明将后蜀刻经系于孟昶广政年间，并记录毋昭裔提议刊刻。现藏石经有石面刻字和注文，可用以观察蜀地写刻经籍的实践。残片的形态不足以提出原碑具体位置或首刻日期。\n\n从单件出发怎样看整套\n\n馆方把后蜀始刻和宋人所补分列。后增篇目可与存世残石分读，不能把宋代后来凑成的整套十三经全算在孟昶朝。经与注同刻也是这类材料可以直接观察的特征。\n\n同一批石经在不同收藏机构\n\n四川博物院另藏《诗经》双面残石，曾在故宫展出。一面《周颂》，一面《鲁颂》。这里收录的条目是中国国家博物馆公布的后蜀石经残片，两处馆藏材料各自有证据。",
+      "note": "",
+      "people": [
+        "fd_ls_mengchang"
+      ],
+      "sources": [
+        "v334_nmc",
+        "v334_dpm",
+        "v330_hui8",
+        "v330_c292"
+      ]
+    },
+    {
+      "id": "v334_obj_money",
+      "title": "一枚铜钱为什么会换十枚铁钱",
+      "subtitle": "南唐财政与商人出入江境",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "铸钱的决定\n\n南唐在此前废永通大钱后，韩熙载提议铸铁钱，严续曾反对。964年铁钱投入使用时，官府计划按当二使用。\n\n出境之前的兑换\n\n有的商人用十枚铁钱换一枚铜钱携出。旧钱愈少，官府禁止不了，后来依照这个折算办法。金属材质、运输成本和对外接受程度都会影响实际交易。\n\n把记载与实物分读\n\n南唐令铁钱一当十的说法见于编年与南唐世家。此事可和959年铸行又废止的永通泉货对照。两项安排的币材、名义面值和市场折算应分别核对。",
+      "note": "",
+      "people": [
+        "fd_nt_yu",
+        "fd_han_xizai"
+      ],
+      "sources": [
+        "v334_long5",
+        "v332_xin62",
+        "v332_coin"
       ]
     }
   ],
@@ -293053,7 +294285,12 @@
         "v333_song263",
         "v333_song270",
         "v333_law_research",
-        "v332_c294"
+        "v332_c294",
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_song255"
       ],
       "sections": [
         {
@@ -293205,6 +294442,36 @@
             "v333_song270",
             "v333_law_research",
             "v332_c294"
+          ]
+        },
+        {
+          "id": "s_taizu_v334_extension",
+          "title": "蜀地接管时，怎样追问军纪与官仓",
+          "text": "入蜀诏先禁焚掠民居和坟垄。实际入成都后，部分将领侵扰民众、擅杀降兵，蜀中还需再发兵处理全师雄余部。宋廷先后任成都府官、巡检，调整盐价、仓斗、债负与官俸，后来召问伐蜀诸将。平定旧都之后，军纪和地方财政才有机会逐项重审。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "v334_lu_yuqing",
+            "s_caobin"
+          ],
+          "events": [
+            "v334_campaign_orders",
+            "v334_official_city",
+            "v334_massacre",
+            "v54_e09",
+            "v334_ridge_garrison",
+            "v334_salaries",
+            "v334_joint_sign"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song255"
           ]
         }
       ]
@@ -295349,7 +296616,12 @@
       "sources": [
         "v43s_ss258",
         "v43s_ss004",
-        "v43s_ss005"
+        "v43s_ss005",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ],
       "sections": [
         {
@@ -295400,6 +296672,31 @@
           "events": [
             "v43s_beihan",
             "v43s_yongxi"
+          ]
+        },
+        {
+          "id": "s_caobin_v334_extension",
+          "title": "归州路入峡，攻城后怎样面对军纪",
+          "text": "归州路由刘光义等率军，曹彬为都监。进夔州前先动陆军扫岸寨，沿江各州归降后经遂州奔赴成都。史书称曹彬在征役中约束所将，并在入成都后建议撤军。北路将领聚众饮宴和降军转运不继则引起冲突。读两路兵事时，各自的战地、部伍和后续行为需要区分。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizu",
+            "fd_ls_mengchang",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_kuizhou",
+            "v334_suizhou",
+            "v334_march_pay",
+            "v334_massacre"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v43s_ss258"
           ]
         }
       ]
@@ -334979,6 +336276,23 @@
             "v332_xin62",
             "v332_song1"
           ]
+        },
+        {
+          "id": "fd_nt_yu_v334_extension",
+          "title": "铸铁钱之后，商人为什么仍需要铜钱",
+          "text": "江南战后支出重，先前当十的永通大钱已废。964年采用韩熙载建议的铁钱，此时商人出境会按十换一兑换铜钱，铜钱也被藏匿。朝廷后来采用当十比价，官俸支付中仍有铜钱，市场物价记载并未因新钱入市而立即稳定。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_han_xizai"
+          ],
+          "events": [
+            "v334_nantang_iron",
+            "v332_coin_issue"
+          ],
+          "sources": [
+            "v334_long5",
+            "v332_xin62"
+          ]
         }
       ],
       "sources": [
@@ -334990,7 +336304,8 @@
         "v54_wudaihuiyao",
         "v333_long2",
         "v332_xin62",
-        "v332_song1"
+        "v332_song1",
+        "v334_long5"
       ]
     },
     {
@@ -338399,6 +339714,34 @@
             "v328_c286",
             "v331_hui27"
           ]
+        },
+        {
+          "id": "fd_ls_mengchang_v334_extension",
+          "title": "两路兵至以后，为什么要反复派使递表",
+          "text": "孟昶先通北汉拟约兵。宋出凤州、归州两路，如先前秦凤失守及宋取荆南后地势所示，北面可抵栈道，东面可循峡江。剑门失守后，玄喆回成都，孟昶令封府库、先后派使送表，继而在升仙桥出见。几年中经历蜀官劝战、向外求盟、出师迎敌再到交接。其后赴宋受封和去世，各有记日。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizu",
+            "v334_meng_xuanzhe",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_envoys",
+            "v334_two_armies",
+            "v334_jianmen",
+            "v334_send_petition",
+            "v334_at_weicheng",
+            "v54_reign_fd_ls_mengchang_b",
+            "v334_xing_families",
+            "v334_meng_death"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479"
+          ]
         }
       ],
       "sources": [
@@ -338411,7 +339754,12 @@
         "v330_c292",
         "v331_old115",
         "v328_c286",
-        "v331_hui27"
+        "v331_hui27",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ]
     },
     {
@@ -498888,6 +500236,562 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v334_wang_quanbin",
+      "title": "王全斌：北宋凤州路伐蜀主帅",
+      "dek": "历仕后唐、后晋与后周，宋初领凤州路入蜀。成都受降后因杀降与掠夺受问责。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v334_long7"
+      ],
+      "sections": [
+        {
+          "id": "v334_wang_quanbin_v334_1",
+          "title": "从宫城侍卫到禁军列校",
+          "text": "王全斌是太原人，少年从父入后唐军府，后入庄宗帐下。洛阳兵变时曾在宫中拒战，明宗即位后仍在禁军任职。后晋时从侯益进兵汜水，又历护圣、龙捷等军。几朝换代后官名有变，军事经验仍可由旧军传下来。《宋史》把他排列在兴教门兵变时留在宫城的少数人中。后来入明宗的禁军，与继续拥戴原君并非一事。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v54_reign_fd_cunxu_b"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        },
+        {
+          "id": "v334_wang_quanbin_v334_2",
+          "title": "柴荣用兵秦凤如何影响后来",
+          "text": "后周攻秦凤时他从向训出征，又随周军进淮南、关南。秦岭堡寨是许多新任镇将熟悉的地理，凤州易手后也成为宋攻后蜀的起点。宋朝成立后，他与慕容延钊由东路会讨李筠，后受安国军节度。宋还令他修西山堡寨、参与进击北汉。攻蜀之前，他曾长期在不同地形中整备粮道和驻防。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "s_taizu"
+          ],
+          "events": [
+            "v331_feng_falls",
+            "v332_ze_falls"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        },
+        {
+          "id": "v334_wang_quanbin_v334_3",
+          "title": "凤州路如何经过断栈和剑门",
+          "text": "964年他被任为凤州路前军都部署，先取兴州等寨。面对断栈，他准崔彦进、康延泽分兵修阁道，同时大军由罗川会于深渡。自利州向剑门前进时，又采纳派偏军经来苏的建议。列传把各将建议写在主帅名下，可逐人核对分工。军队沿线夺寨还接收一批存粮。对他们能否继续赶路，栈阁、过水和沿途仓储至少是三项条件。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "fd_ls_mengchang"
+          ],
+          "events": [
+            "v334_xingzhou",
+            "v334_lizhou",
+            "v334_jianmen"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        },
+        {
+          "id": "v334_wang_quanbin_v334_4",
+          "title": "在魏城收表后为什么还要进成都",
+          "text": "孟昶使者先到魏城，王全斌把降表报开封、派兵先往安抚，又于升仙桥见孟昶。峡路后来也向成都推进。驻军颁赏之后，北、东两路之间出现争功，征伐时的协作与处置降民时的僵局接连出现。《长编》也写朝廷原要求诸将共同商议大事，到成都后有人用这套分担方式相互牵制。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "fd_ls_mengchang",
+            "s_caobin"
+          ],
+          "events": [
+            "v334_at_weicheng",
+            "v54_reign_fd_ls_mengchang_b"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        },
+        {
+          "id": "v334_wang_quanbin_v334_5",
+          "title": "杀降与掠财怎样引来问责",
+          "text": "军士转运经费未足，不少蜀兵于绵州起事。王全斌等又将成都留驻降兵移至夹城杀害，受害人数及所系月份在诸书中需分别标注。宋廷后来收受当地人诉状，召他和崔彦进、王仁赡问状，指控府库、民财和擅杀等多项罪。成都驻军的暴行与后来蜀军起事，不能只看成后蜀君主退位所带来的政治真空。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_march_pay",
+            "v334_mian_rising",
+            "v334_massacre"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        },
+        {
+          "id": "v334_wang_quanbin_v334_6",
+          "title": "灌口以后才离蜀，军功与处分并存",
+          "text": "全师雄退灌口后，王全斌仍领军继续攻守，直至966年宋以丁德裕与其他将校分头收尾。余部走金堂之后，雅州、普州及邻近山地仍有别的战斗与招抚，主帅留兵时间因而延长。967年诸将被召问，他从军节度降授留后，仍去州镇任职。开宝末宋又授其武宁军节度。功劳和处分在同一份传记中均有记录。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_wang_quanbin",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_ridge_garrison",
+            "v334_guankou"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479",
+            "v334_long7"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v334_meng_xuanzhe",
+      "title": "孟玄喆：后蜀太子，降宋后历镇泰宁等军",
+      "dek": "孟昶长子，曾统成都援军。后蜀亡后获授宋官，驻镇河北并参加宋太宗北边用兵。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ],
+      "sections": [
+        {
+          "id": "v334_meng_xuanzhe_v334_1",
+          "title": "成都的太子已有多种军职",
+          "text": "孟玄喆是孟昶长子。《宋史》称其少时能书隶字，十余岁已封王，并参与诸军名义上的统领。其后领武德军节度、立为太子，任官随着储君身份提高。关于他平日怎样在军中指挥，传记留下的具体记录较少。列传还记他亲书姚崇的自戒文字，曾有刻石。书艺与其名下兵权可各从作品及官书追寻。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "fd_ls_mengchang"
+          ],
+          "events": [
+            "v324_meng_chang"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_meng_xuanzhe_v334_2",
+          "title": "他领援兵时，剑门已发生什么",
+          "text": "965年初，王昭远一路接连失利，孟昶出库增募守兵，命孟玄喆为元帅，李廷珪等副之。援军到绵州即闻剑门失守，随即改退成都。史传记行军仪仗、伶人随行，也记仓廪及民居在撤兵中付之一炬。《长编》把焚屋、焚粮与失关后的撤军直接相连。太子军未能按原令解围，蜀廷接下来转向如何受降。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "fd_ls_mengchang",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_jianmen"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_meng_xuanzhe_v334_3",
+          "title": "为什么要把两次送表和军门见礼分开",
+          "text": "孟昶令伊审徵自成都发降表，宋军先于魏城接表，王全斌再到升仙桥。正月十九日，孟玄喆随亲族到军门。降表后来另送入开封，因此他在成都失去太子权力，与入宋重新领受的官职间尚有数月。宋先遣使迎劳，又向孟氏及原有官员发钱帛、给居第。各项安排意味着由旧宫廷成员转为宋朝的不同职级。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "fd_ls_mengchang",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_send_petition",
+            "v334_at_weicheng",
+            "v54_reign_fd_ls_mengchang_b"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_meng_xuanzhe_v334_4",
+          "title": "先随父入京，后来独领州镇",
+          "text": "孟氏家族由江峡向开封迁行。孟玄喆与父同朝见，受泰宁节度，父死后继续任宋职。传记接叙移镇贝州、定州等地。成都的储位来自皇室继承，入宋后几次领镇的范围、任期和军权由新朝另定。其弟孟玄珏也由后蜀王族改服宋卫职。两兄弟后在不同地域任官，可对比他们实际获得的朝廷差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "fd_ls_mengchang",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_xing_families",
+            "v334_meng_death"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_meng_xuanzhe_v334_5",
+          "title": "进入北宋边防之后做了什么",
+          "text": "太宗时，他参加平太原和幽州用兵，在镇州等地掌驻泊兵。列传记其后参与防辽，徐河立功后受封。原为四川政权继承人的人，后来实际供职的战区已在河北，军政地理变化伴随整个家族的迁徙。《宋史》记此后他还知滑州、滁州等地，安置不只发生于受降第一年，家族也分别留在新朝仕途。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_xing_families"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_meng_xuanzhe_v334_6",
+          "title": "一项军府附加收入怎样被废",
+          "text": "《宋史》记孟玄喆在贝州任上用输税余羡备本府开支，百姓为之烦苦。后来孔揆出使河北，表论后奉诏停除。军镇能用何种财源支应，影响百姓实际输纳。当时输税余羡从民户实际交出的粮财中产生。官书称之为军府使用收入的一项办法，后来朝廷因此改令。此例可与宋初接管蜀仓和州县税目相互参照。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_meng_xuanzhe",
+            "s_taizu"
+          ],
+          "events": [
+            "v54_e09"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v334_lu_yuqing",
+      "title": "吕余庆：宋初参知政事与成都知府",
+      "dek": "从后周幕职入宋，历知潭州、江陵和成都。能从其仕途观察宋初怎样以民政官接管新附州县。",
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_long5"
+      ],
+      "sections": [
+        {
+          "id": "v334_lu_yuqing_v334_1",
+          "title": "先做幕职，后来掌京府",
+          "text": "吕余庆本名胤，因避讳而以字行。后晋以门荫入仕，历京府掾和军镇推官。经后汉、后周后，先后随赵匡胤在同州等节镇任事。宋建立后他知开封府，泽潞、扬州兵事时曾任都城副留守。他从地方文书所需的书吏经验起步，再接触京师边防调遣。开封府及留守职不同于前线禁军所领的作战军令。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_zhou_court",
+            "v332_yang_falls"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        },
+        {
+          "id": "v334_lu_yuqing_v334_2",
+          "title": "潭州、襄州与江陵的任职为何相连",
+          "text": "宋攻下荆湖后，吕余庆知潭州，又到襄州与江陵。这几处都在荆湖南北交通或军粮运输线上。由旧幕僚出知州府之后，他办理官吏、文书与地方政务，也把前线行政情况传回朝廷。江陵府处理过贵族、旧军和邻路运输。其后他回朝陈说征荆湖旧将的情况，朝廷亦会参考地方官的见闻。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_gao_transfers",
+            "v333_langzhou"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        },
+        {
+          "id": "v334_lu_yuqing_v334_3",
+          "title": "初任参知政事能做哪些事",
+          "text": "964年宋设参知政事，吕余庆和薛居正先以本官兼差遣，尚未轮印，也不按后来制度参与所有政事堂事务。《长编》保存几种对设置因由的解释。同一职位在初设及正式参与议政后权责不同。早期具体条件包括不上政事堂、未与宰相同印。把同一官名在多个年份的职掌并列，能避开把后来的相权提前。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "s_taizu",
+            "s_zhaopu"
+          ],
+          "events": [
+            "v334_assistant_office"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        },
+        {
+          "id": "v334_lu_yuqing_v334_4",
+          "title": "为什么武将已进城还要另任成都府官",
+          "text": "成都受降后，他奉命权知成都府，王全斌仍负责军旅。任命、官告到达和本人到任在史籍中有分别。其职责是维持城市行政，包括处理涉及居民和商贾的案件，军队指挥权仍由行营系统掌握。宋派吕余庆知成都的同时，也令冯瓒赴梓州，川西和川东原有官署分别需要承接旧案、征收和告报。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "v334_wang_quanbin",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_official_city",
+            "v54_reign_fd_ls_mengchang_b"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        },
+        {
+          "id": "v334_lu_yuqing_v334_5",
+          "title": "药市上遇到持刃夺货的军校",
+          "text": "列传说药市刚开集，街吏报告有军校酒后强取货物。吕余庆立捕处置，用地方官权对恃功驻军立军法。此类传记常以整纪效果作评语。与降兵处置、州县禁科诏并读，可见在城内外承担风险的人不同。成都药市的商业活动并未因宋军入城就停下，商人能否持货入市，取决于官府可否约束拥兵人员。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_official_city",
+            "v334_massacre"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        },
+        {
+          "id": "v334_lu_yuqing_v334_6",
+          "title": "从地方返回三司运输职务",
+          "text": "吕余庆回到朝廷后领剑南、荆南等道都提举、三司水陆发运等职。原本分别攻取的地区，此后由转运、按察等机构联系，财赋需要地方官、驻军和中央各有分工。入宋初期参与官署重组，和其早年军镇文职经历连得起来。返朝后他后来还和宰相更掌政事印。地方勘验和中央签押在其任官记录中都留下了形式可见的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_lu_yuqing",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_joint_sign",
+            "v334_salaries"
+          ],
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long5"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v334_li_hao",
+      "title": "李昊：历仕前后蜀的宰相与史臣",
+      "dek": "曾为前蜀王衍和后蜀孟昶起草降表，在后蜀参与国史、度支与礼仪。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ],
+      "sections": [
+        {
+          "id": "v334_li_hao_v334_1",
+          "title": "关中避乱，怎样到了蜀地",
+          "text": "李昊生于关中，唐末家族避乱到奉天，父及弟妹在兵乱中死去，母亲幸存，他本人流寓新平。后来岐将刘知俊以李昊为从事，刘知俊归蜀也带他进了前蜀的州官系统。《宋史》还记他其后遣人入关迎母，终于在青泥岭相见。山路既是军队出入的通道，也关系离散亲人能否团聚。这一段迁徙与前蜀延揽邻镇军将和文职相联系。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao"
+          ],
+          "events": [
+            "v322_court_shu"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_li_hao_v334_2",
+          "title": "王衍末年，为何已有一次降表",
+          "text": "前蜀王衍时，李昊由导江县令至中书舍人和翰林学士。后唐军入蜀，他为王衍起草降表，随后随入洛阳。受降之后，他没有长期留在中原，而是由朝廷命在三司等系统寻职，又回到逐步掌西川军政的孟知祥手下。离蜀就官与返回成都，显示旧朝文臣可以随朝廷调令改属不同地方。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao",
+            "fd_ls_zhixiang"
+          ],
+          "events": [
+            "v322_court_shu"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_li_hao_v334_3",
+          "title": "从梓州传话到成都制诰",
+          "text": "932年孟知祥与董璋交恶，李昊曾奉命前往劝董璋恢复与后唐通好，未能得遂。孟知祥称帝后，李昊掌制诰、任礼官，后来集旧章奏和书檄为《经纬略》百卷。政权之间的书信、君主任官的制诰和后来集录的文字各有用场。这些文书常要处理传达任命、对外交涉与军政调度，现存传志常用其篇卷数来记录李昊的参与。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao",
+            "fd_ls_zhixiang",
+            "fd_ls_mengchang"
+          ],
+          "events": [
+            "v324_li_hao",
+            "v324_mingde"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_li_hao_v334_4",
+          "title": "为何宰相既管军费又主持国史",
+          "text": "孟昶时李昊兼户部、度支，后也掌过盐铁。他请设史官，举任修撰和直馆，组织《孟昶实录》和《前蜀书》等。朝臣的实录记君主政事，前蜀书记同一地区上一朝。传记说孟昶欲取实录阅读，他以君主不阅本朝实录拒之，这一事表现出史官所讲的制度边界。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao",
+            "fd_ls_mengchang"
+          ],
+          "events": [
+            "v330_shu_books",
+            "v331_shu_iron"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_li_hao_v334_5",
+          "title": "再起草降表时，成都还能做什么",
+          "text": "剑门失守、孟玄喆撤回以后，孟昶询问守成都的可能。李昊主张封库递表，先由使者带到宋军，再由君主本人出见。据两部史书记载，他两次担任起草人。后人记有居民借两件事题写讥讽，能提示时人如何看待，却无需将一个政权的覆亡归咎于执笔者。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao",
+            "fd_ls_mengchang",
+            "v334_meng_xuanzhe",
+            "v334_wang_quanbin"
+          ],
+          "events": [
+            "v334_jianmen",
+            "v334_send_petition",
+            "v54_reign_fd_ls_mengchang_b"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        },
+        {
+          "id": "v334_li_hao_v334_6",
+          "title": "入宋后改任，家人仍在路上",
+          "text": "随孟昶到开封后，李昊拜工部尚书，得赐居第。传记记其家属的舟行晚于他在宋廷受官，妻子在夷陵去世。李昊不久亦病卒。官员何时领到新朝任命和家人何时迁抵京城各有一段行程。成都纳表只是旧蜀官民改隶故事的起点。当时江峡上行军队和下行旧蜀官民经过不少相同城镇，所需船只、沿途供食和安置各自有令。",
+          "kind": "史实与解读",
+          "people": [
+            "v334_li_hao",
+            "fd_ls_mengchang",
+            "s_taizu"
+          ],
+          "events": [
+            "v334_xing_families"
+          ],
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song479"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -542448,6 +544352,108 @@
         "v332_xin62",
         "v332_song1"
       ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v334_wang_quanbin",
+      "role": "自凤州入后蜀的行营统帅",
+      "inverse": "给两路都部署诏，后来召问王全斌",
+      "period": "乾德平蜀前后",
+      "note": "历仕后唐、后晋与后周，宋初领凤州路入蜀。成都受降后因杀降与掠夺受问责。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v334_long7"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v334_lu_yuqing",
+      "role": "接管成都府民政的参知政事",
+      "inverse": "以其为成都府官并维持地方",
+      "period": "乾德平蜀前后",
+      "note": "从后周幕职入宋，历知潭州、江陵和成都。能从其仕途观察宋初怎样以民政官接管新附州县。",
+      "sources": [
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263"
+      ]
+    },
+    {
+      "from": "fd_ls_mengchang",
+      "to": "v334_wang_quanbin",
+      "role": "在魏城接表、在升仙桥受降的宋将",
+      "inverse": "向其行成都军前降礼的后蜀君主",
+      "period": "乾德平蜀前后",
+      "note": "历仕后唐、后晋与后周，宋初领凤州路入蜀。成都受降后因杀降与掠夺受问责。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ]
+    },
+    {
+      "from": "fd_ls_mengchang",
+      "to": "v334_li_hao",
+      "role": "后蜀宰相、国史主持者，出降时起草降表",
+      "inverse": "命其修史理财、并由其起草降表的君主",
+      "period": "乾德平蜀前后",
+      "note": "曾为前蜀王衍和后蜀孟昶起草降表，在后蜀参与国史、度支与礼仪。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
+    },
+    {
+      "from": "fd_ls_mengchang",
+      "to": "v334_meng_xuanzhe",
+      "role": "命守剑门的长子，后蜀太子",
+      "inverse": "后蜀君主，其父，随同受降及迁宋",
+      "period": "乾德平蜀前后",
+      "note": "孟昶长子，曾统成都援军。后蜀亡后获授宋官，驻镇河北并参加宋太宗北边用兵。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
+    },
+    {
+      "from": "fd_ls_mengchang",
+      "to": "s_taizu",
+      "role": "命两路伐蜀、后授孟昶秦国公的宋帝",
+      "inverse": "交封府库、入京受宋爵的后蜀君主",
+      "period": "乾德平蜀前后",
+      "note": "以禁军兵变建立宋朝，整合南方诸国与中央权力。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song479"
+      ]
+    },
+    {
+      "from": "s_caobin",
+      "to": "v334_wang_quanbin",
+      "role": "统一部署中的凤州路主帅",
+      "inverse": "与其同时出军、为归州路都监",
+      "period": "乾德平蜀前后",
+      "note": "历仕后唐、后晋与后周，宋初领凤州路入蜀。成都受降后因杀降与掠夺受问责。",
+      "sources": [
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
+      ]
     }
   ],
   "dynasties": [
@@ -545298,6 +547304,38 @@
             "v333_obj_hunan",
             "v333_obj_farm"
           ]
+        },
+        {
+          "id": "fd-shu-two-routes-964-965",
+          "title": "两路入蜀与成都受降",
+          "text": "后周取得秦、凤等州后，孟昶已在剑门与峡江积粮筑守。宋取荆南后，又能从归州向夔门行军。后蜀试通刘钧，帛书转到宋廷，宋命王全斌领凤州一路，刘光义、曹彬等由归州方向进峡江，分别派转运官筹办粮秣。\n\n北路取兴州后遇蜀军断栈，分兵修栈与另行罗川的部队会合。利州之后，一支从来苏绕入剑门南侧，主力由关北进攻。东路先由陆军攻夔州沿岸阵地，舟师再过横江防线，上行至万、忠等州，继至遂州。两支军队的进度与各书报捷日期不能强合为同一天。\n\n王昭远等被擒后，孟昶遣使送降表，王全斌在魏城受表，再赴成都。孟氏正月十九日到升仙桥行降礼，派人上表请宋赦宥。地方受降与举族离开西川、赴开封入朝各隔若干月。书表、军报和官员的列传可以对读整个交接。",
+          "sources": [
+            "v334_long5",
+            "v334_long6",
+            "v334_song2",
+            "v334_song255",
+            "v334_song479"
+          ],
+          "readings": [
+            "v334_obj_routes",
+            "v334_obj_surrender"
+          ]
+        },
+        {
+          "id": "fd-later-shu-books-and-stone",
+          "title": "从成都学馆到蜀石经",
+          "text": "孟昶朝有朝廷藏书和地方学馆。毋昭裔出资办学馆，953年又请刊经书。朝廷准以版印经和后蜀广政朝刊刻石经分别有记录。前者可用同版多印以供阅读，后者以石面固定经文，留下学官和士子可校阅的标准文本。二者与地方学校、写刻工匠和官府资助相连。\n\n国博将后蜀经石系于广政年间，称起初涉及《周礼》《左传》《毛诗》等十部。宋代又补《公羊》《谷梁》《孟子》。故宫展出四川博物院所藏的一件残石，正背分刻《周颂》《鲁颂》，同一面可见经文与注文两种字径。国博公布的另件残片则有本馆的著录。\n\n后蜀亡国以后，宋使从成都收图书交史馆。图书迁入新朝馆阁和石经在成都继续刊刻，保存途径各异。从纸本向石刻追踪，可以看到王朝更替中的经籍没有同时离开原处，也没有停在原本篇目。",
+          "sources": [
+            "v334_nmc",
+            "v334_dpm",
+            "v330_hui8",
+            "v330_c292",
+            "v334_long7"
+          ],
+          "readings": [
+            "v334_obj_stonework",
+            "v334_obj_fragment"
+          ]
         }
       ],
       "sources": [
@@ -545508,7 +547546,15 @@
         "v333_long2",
         "v332_song1",
         "v333_long3",
-        "v333_long4"
+        "v333_long4",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v334_nmc",
+        "v334_dpm",
+        "v334_long7"
       ]
     },
     {
@@ -545714,6 +547760,27 @@
             "v333_obj_book",
             "v333_obj_salt"
           ]
+        },
+        {
+          "id": "slxj-shu-governance-965-966",
+          "title": "成都受降后，宋如何接管川峡",
+          "text": "宋军入成都时，吕余庆奉命知府，王全斌仍典军。向京城转运降军的装钱被削、沿途受侵扰，绵州兵变推全师雄为主，随后多处州县响应。成都夹城杀降的月份两书不一。余部拒守甚至使一些地方需另设巡检、重新修城。朝廷到后来才召问王全斌等人，追查侵掠、府库和擅杀问题。\n\n战事后的首批诏令涉及成都盐价和积欠税租。旧官仓收支使用不同斗量，宋定为同用十升斗。供军的秦、凤、襄、荆等地也有部分夏租及屋税减免。次年川峡多次收到禁止苛征、免民欠旧臣私债、如额实发官俸的诏书。征粮方式、盐的收买以及谁执行科役，较容易影响居民日常支出。\n\n新任州官须与通判、判官等人合作处理公文。朝廷发了一道要求长吏和通判连署的诏，又令荆湖、西蜀新任郡官向本地僚属问明旧例。成都府负责城市政务，行营和巡检分别驻防，最后才有条件把中央要求传到县、乡。后蜀结束和地方制度逐渐落实之间有较长的过程。",
+          "sources": [
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song263",
+            "v334_long6",
+            "v334_long7",
+            "v334_song2",
+            "v334_song255"
+          ],
+          "readings": [
+            "v334_obj_uprising",
+            "v334_obj_tax",
+            "v334_obj_officials",
+            "v334_obj_money"
+          ]
         }
       ],
       "sources": [
@@ -545783,7 +547850,12 @@
         "v333_long2",
         "v332_song431",
         "v333_ancient",
-        "v333_ritual_print"
+        "v333_ritual_print",
+        "v334_long6",
+        "v334_long7",
+        "v334_song2",
+        "v334_song263",
+        "v334_song255"
       ]
     },
     {
@@ -556942,7 +559014,9 @@
         "fd_jn_jichong",
         "v333_zhou_baoquan",
         "v333_nie_chongyi",
-        "v333_dou_yi"
+        "v333_dou_yi",
+        "v334_wang_quanbin",
+        "v334_lu_yuqing"
       ],
       "events": [
         "v43s_chenqiao",
@@ -556983,7 +559057,31 @@
         "v333_zhou_arrives",
         "v333_law_code",
         "v333_gao_transfers",
-        "v333_era_change"
+        "v333_era_change",
+        "v334_assistant_office",
+        "v334_envoys",
+        "v334_two_armies",
+        "v334_campaign_orders",
+        "v334_kuizhou",
+        "v334_salt_relief",
+        "v334_official_city",
+        "v334_march_pay",
+        "v334_mian_rising",
+        "v334_massacre",
+        "v334_xing_families",
+        "v334_meng_death",
+        "v54_e09",
+        "v334_ship_families",
+        "v334_fish_levy",
+        "v334_puzhou",
+        "v334_ridge_garrison",
+        "v334_wartime_debts",
+        "v334_local_abuse",
+        "v334_guankou",
+        "v334_archives",
+        "v334_salaries",
+        "v334_joint_sign",
+        "v334_route_relief"
       ],
       "sources": [
         "v43s_ss001",
@@ -557009,7 +559107,15 @@
         "v333_song263",
         "v333_song270",
         "v333_law_research",
-        "v332_c294"
+        "v332_c294",
+        "v334_long5",
+        "v334_song263",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479",
+        "v334_long7",
+        "v334_nmc"
       ],
       "note": ""
     },
@@ -563135,7 +565241,8 @@
         "v54_m09",
         "v54_e09",
         "v54_s09",
-        "v333_fields"
+        "v333_fields",
+        "v334_nantang_iron"
       ],
       "sources": [
         "v54_new",
@@ -563144,7 +565251,8 @@
         "v333_long2",
         "v332_xin62",
         "v332_song1",
-        "v331_c293"
+        "v331_c293",
+        "v334_long5"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -564048,11 +566156,14 @@
         "fd_nt_jing",
         "fd_wy_hongchu",
         "fd_sh_liu_chang",
-        "fd_zhaojiliang"
+        "fd_zhaojiliang",
+        "v334_wang_quanbin",
+        "v334_meng_xuanzhe",
+        "s_taizu",
+        "v334_li_hao"
       ],
       "events": [
         "v54_m06",
-        "v54_e09",
         "v54_s05",
         "v54_reign_fd_ls_mengchang_a",
         "v54_reign_fd_ls_mengchang_b",
@@ -564072,7 +566183,15 @@
         "v331_shu_iron",
         "v331_feng_falls",
         "v331_four_prefectures",
-        "v333_shu_defense"
+        "v333_shu_defense",
+        "v334_envoys",
+        "v334_two_armies",
+        "v334_xingzhou",
+        "v334_kuizhou",
+        "v334_lizhou",
+        "v334_jianmen",
+        "v334_send_petition",
+        "v334_at_weicheng"
       ],
       "sources": [
         "v54_new",
@@ -564106,7 +566225,12 @@
         "v331_hui27",
         "v333_long3",
         "v333_long4",
-        "v332_song1"
+        "v332_song1",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -564592,7 +566716,8 @@
         "v54_s08",
         "v332_liaozhou",
         "v332_ze_lu",
-        "v332_ze_falls"
+        "v332_ze_falls",
+        "v334_envoys"
       ],
       "sources": [
         "v54_new",
@@ -564609,7 +566734,12 @@
         "v332_liao",
         "v332_song484",
         "v332_long1",
-        "v332_song1"
+        "v332_song1",
+        "v334_long5",
+        "v334_long6",
+        "v334_song2",
+        "v334_song255",
+        "v334_song479"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },

@@ -6736,6 +6736,83 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV334XingzhouUsesCivilYearAfterTheLunarBoundary() {
+        let app = openSearchEvent("王全斌破兴州诸寨", id: "v334_xingzhou")
+        XCTAssertTrue(app.staticTexts["乾德二年十二月（965）"].exists)
+        openEventGuide("v334_obj_routes", title: "宋军为什么分凤州、归州两路入蜀", in: app)
+        assertReadingText("北路经兴州、三泉进至嘉川", also: "后蜀断栈、毁桥", in: app)
+        shot("v334-routes", app)
+    }
+
+    @MainActor func testV334MengChangKeepsThePetitionAndSurrenderDatesSeparate() {
+        let app = openSearchEvent("孟昶遣使自成都递降表", id: "v334_send_petition")
+        XCTAssertTrue(app.staticTexts["乾德三年正月7日（965）"].exists)
+        openEventGuide("v334_obj_surrender", title: "孟昶递降表、出城和赴京相隔多久", in: app)
+        assertReadingText("正月十九日，孟昶率亲属", also: "升仙桥军门行降礼", in: app)
+        shot("v334-surrender", app)
+    }
+
+    @MainActor func testV334ChengduMassacreRetainsBothDates() {
+        let app = openSearchEvent("宋将于成都夹城杀蜀降兵", id: "v334_massacre")
+        openEventGuide("v334_obj_uprising", title: "成都已降，全师雄为什么还能聚兵", in: app)
+        assertReadingText("《宋史》本纪将事系二月", also: "《长编》系四月初一", in: app)
+        shot("v334-uprising", app)
+    }
+
+    @MainActor func testV334GrainMeasuresKeepSeparateReceivingAndIssuingAmounts() {
+        let app = openSearchEvent("宋令蜀仓收发均用十升斗", id: "v54_e09")
+        openEventGuide("v334_obj_tax", title: "成都仓斗为什么重新定为十升", in: app)
+        assertReadingText("官仓收粮斗容十升", also: "出粮斗容八升七合", in: app)
+        shot("v334-measures", app)
+    }
+
+    @MainActor func testV334JointSignatureLeadsToCountyAdministration() {
+        let app = openSearchEvent("通判和长吏共同签发州中文书", id: "v334_joint_sign")
+        openEventGuide("v334_obj_officials", title: "新任成都府与州通判怎样分担政务", in: app)
+        assertReadingText("在地方公文上与长吏联署", also: "限制通判恃权", in: app)
+        shot("v334-officials", app)
+    }
+
+    @MainActor func testV334LiHaoBiographyConnectsTheTwoSurrenderPetitions() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李昊")
+        let result = app.buttons["search_person_v334_li_hao"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示李昊") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["再起草降表时，成都还能做什么"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("李昊主张封库递表", also: "再由君主本人出见", in: app)
+        shot("v334-li-hao", app)
+    }
+
+    @MainActor func testV334FiveDynastiesChapterReachesTheStoneFragmentAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-later-shu-books-and-stone"]
+        reach(chapter, in: app, attempts: 29)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v334_obj_fragment"]
+        revealAboveTabBar(reading, in: app)
+        shot("v334-stone-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["后蜀石经残片"].waitForExistence(timeout: 8))
+        assertReadingText("后蜀刻经系于孟昶广政年间", also: "毋昭裔提议刊刻", in: app)
+        shot("v334-stone", app)
+    }
+
     @MainActor func testV333SouthernTangTracksBothCapitals() {
         let app = openSearchEvent("李璟迁南都", id: "v333_court_south")
         openEventGuide("v333_obj_capital", title: "李璟去了洪州，李煜为什么留在金陵", in: app)

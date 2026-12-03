@@ -1579,7 +1579,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1843,6 +1843,8 @@ if d['version']>=96:
   expected.extend(['fd-huai-to-yangtze-957-958','fd-guannan-and-succession-959'])
  if d['version']>=307:
   expected.extend(['fd-nantang-two-capitals-961','fd-jingnan-to-song-962-963'])
+ if d['version']>=308:
+  expected.extend(['fd-shu-two-routes-964-965','fd-later-shu-books-and-stone'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1943,6 +1945,8 @@ if d['version']>=99:
   expected.append('slxj-song-founding-960')
  if d['version']>=307:
   expected.append('slxj-early-song-jinghu-and-codes-961-963')
+ if d['version']>=308:
+  expected.append('slxj-shu-governance-965-966')
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -8761,3 +8765,27 @@ if d['version'] >= 307:
   assert len(sections) == 6 and all(sec['id'].startswith(f'{pid}_v333_') for sec in sections)
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(sec['text'] for sec in sections))) >= (900 if pid == 'fd_jn_jichong' else 620)
  print('V307 PASS: 27 linked events, three new biographies, a rewritten regional ruler biography, a catalogued Song edition and three dynasty chapters')
+
+if d['version'] >= 308:
+ records={eid:row for eid,row in events.items() if eid.startswith('v334_')}
+ assert len(records)==31 and all(row.get('objects') and len(row['sources'])>=2 for row in records.values())
+ assert {row['category'] for row in records.values()}=={'政治','军事','文化','经济','社会'}
+ for eid, date in [
+  ('v334_two_armies','乾德二年十一月2日（964）'),
+  ('v334_send_petition','乾德三年正月7日（965）'),
+  ('v334_at_weicheng','乾德三年正月13日（965）'),
+  ('v54_reign_fd_ls_mengchang_b','乾德三年正月19日（965）'),
+  ('v334_meng_death','乾德三年六月11日（965）'),
+ ]:
+  assert events[eid]['year']==date,eid
+ for eid in ['v334_xingzhou','v334_kuizhou','v334_lizhou']:
+  assert (records[eid]['sortYear'],records[eid]['lunarYear'])==(965,964)
+ assert all(token in records['v334_massacre']['body'] for token in ('二月','四月朔','二万七千'))
+ assert '八升七合' in events['v54_e09']['body']
+ assert 'v334_nmc' in objects['v334_obj_fragment']['sources'] and objects['v334_obj_fragment']['isTopic'] is False
+ assert people['v334_meng_xuanzhe']['parent']=='fd_ls_mengchang'
+ for pid in ('v334_wang_quanbin','v334_meng_xuanzhe','v334_lu_yuqing','v334_li_hao'):
+  sections=articles[pid]['sections']
+  assert len(sections)==6 and all(sec['id'].startswith(f'{pid}_v334_') and sec.get('events') for sec in sections)
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(sec['text'] for sec in sections)))>=620,pid
+ print('V308 PASS: 31 linked events, four biographies, three dynasty chapters and a catalogued Later Shu stone fragment')
