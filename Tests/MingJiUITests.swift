@@ -6614,6 +6614,76 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV286PosthumousRestorationLinksToCaseAndAftermath() {
+        let app = openSearchEvent("宋申锡身后获恢复官爵", id: "v286_song_restore")
+        XCTAssertTrue(app.staticTexts["开成元年九月（836）"].exists)
+        shot("v286-restoration-event", app)
+        let reading = app.buttons["eventObject_v286_obj_after"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["甘露之后，哪些人获收葬或追复"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "令狐楚请求收葬")).firstMatch, in: app)
+        shot("v286-restoration-reading", app)
+    }
+
+    @MainActor func testV286StoneCompletionShowsDistinctCountsAndMuseum() {
+        let app = openSearchEvent("开成石经》刻成", id: "v43t_kaicheng_stone")
+        XCTAssertTrue(app.staticTexts["开成二年十月（837）"].exists)
+        let artifact = app.buttons["eventObject_v43t_kaicheng_object"]
+        reach(artifact, in: app)
+        artifact.tap()
+        XCTAssertTrue(app.staticTexts["开成石经"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "共114石")).firstMatch, in: app)
+        shot("v286-stone-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v286_museum"]
+        app.swipeUp()
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v286-stone-sources", app)
+    }
+
+    @MainActor func testV286SurplusReturnsLinkToLocalRelief() {
+        let app = openSearchEvent("朝廷退还湖南羡余", id: "v286_huinan_return")
+        XCTAssertTrue(app.staticTexts["开成元年闰五月（836）"].exists)
+        let reading = app.buttons["eventObject_v286_obj_grain"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["开成初年，租税、仓粮和蝗旱"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "所进钱收入河阴院")).firstMatch, in: app)
+        shot("v286-grain-reading", app)
+    }
+
+    @MainActor func testV286MilitaryFinanceOpensMemorialReading() {
+        let app = openSearchEvent("王彦威进《供军图》", id: "v286_supply_map")
+        XCTAssertTrue(app.staticTexts["开成二年正月（837）"].exists)
+        let reading = app.buttons["eventObject_v286_obj_fees"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《供军图》里的军费账怎样读"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "中央度支供给的军众约四十万")).firstMatch, in: app)
+        shot("v286-military-finance", app)
+    }
+
+    @MainActor func testV286GuangzhouAppointmentLinksToLuJunBiography() {
+        let app = openSearchEvent("卢钧由华州转任广州", id: "v286_lu_lingnan")
+        XCTAssertTrue(app.staticTexts["开成元年十二月（836—837）"].exists)
+        let person = app.buttons["explore_t_lujun_tang"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "卢钧")
+        shot("v286-lu-jun-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["进士之后如何进言和任州官"], in: app)
+        shot("v286-lu-jun-reading", app)
+    }
+
     @MainActor func testV285DepositionLinksToEvidenceAndContext() {
         let app = openSearchEvent("王涯在拘讯中写供状", id: "v285_ya_statement")
         XCTAssertTrue(app.staticTexts["太和九年十一月（835）"].exists)

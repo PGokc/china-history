@@ -6563,3 +6563,33 @@ if d['version'] >= 259:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V259 PASS: coerced deposition, distinct capital disturbances, tea policy stages, relief and five biographies verified')
+
+if d['version'] >= 260:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wenzong')
+ additions = [row for row in records.values() if row['id'].startswith('v286_')]
+ assert len(additions) == 44 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} | {'v43t_kaicheng_stone'} <= set(ctx['events'])
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v286_burial']['year'] == '开成元年三月（836）'
+ assert records['v286_song_restore']['year'] == '开成元年九月（836）'
+ assert records['v286_huinan_return']['year'] == '开成元年闰五月（836）'
+ assert records['v286_huinan_store']['year'] == '开成元年七月（836）'
+ assert '五万六千余卷' in records['v286_books_audit']['body']
+ assert '四万五千余卷' in records['v286_books_copy']['body']
+ assert records['v43t_kaicheng_stone']['year'] == '开成二年十月（837）'
+ assert all(fragment in items['v43t_kaicheng_object']['body'] for fragment in ('一百六十卷','114石','十二种经书','清康熙三年'))
+ assert all(fragment in items['v286_obj_fees']['body'] for fragment in ('三分之一','八十八万','八十余万'))
+ assert 'v286_obj_after' in records['v43t_ganlu']['objects']
+ assert 'v286_obj_books' in records['v284_stone_start']['objects']
+ for pid in ('t_linghuchu','t_liguyan','t_chenyixing','t_weimo_tang','t_lujun_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v286_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 600, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('after','books','fees','grain','port','record'):
+  item = items['v286_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V260 PASS: burial and restoration chronology, intercalary relief, state collections, stone counts, finance and five biographies verified')
