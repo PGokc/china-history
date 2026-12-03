@@ -6736,6 +6736,74 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV335SichuanHearingLeadsToRestitution() {
+        let app = openSearchEvent("宋廷召问王全斌等并议罪", id: "v335_shu_hearing")
+        openEventGuide("v335_obj_sichuan", title: "伐蜀将领回京后，官府怎样追问", in: app)
+        assertReadingText("退还相关财物的诏书另发", also: "其他军将规定有别", in: app)
+        shot("v335-sichuan", app)
+    }
+
+    @MainActor func testV335NorthernHanSuccessionLabelsTheDisputedAllegation() {
+        let app = openSearchEvent("侯霸荣杀刘继恩，刘继元继位", id: "v54_reign_fd_nh_jien_b")
+        XCTAssertTrue(app.staticTexts["乾德六年九月（968）"].exists)
+        openEventGuide("v335_obj_succession", title: "北汉六十日内为何再立新君", in: app)
+        assertReadingText("郭先使侯行弑的疑说", also: "未能确证", in: app)
+        shot("v335-succession", app)
+    }
+
+    @MainActor func testV335TaiyuanMigrationSeparatesWarFromAnnexation() {
+        let app = openSearchEvent("宋军强迁太原万余户", id: "v335_migrate")
+        XCTAssertTrue(app.staticTexts["开宝二年闰五月（969）"].exists)
+        openEventGuide("v335_obj_siege", title: "汾水入城后，太原为什么仍能守住", in: app)
+        assertReadingText("徙太原民万余家", also: "北汉仍据太原", in: app)
+        shot("v335-taiyuan", app)
+    }
+
+    @MainActor func testV335HezhouSearchSeparatesCombatAndDispatch() {
+        let app = openSearchEvent("贺州捷奏抵开封", id: "v335_he_notice")
+        XCTAssertTrue(app.staticTexts["开宝三年十月12日（970）"].exists)
+        openEventGuide("v335_obj_march", title: "从贺州到马径，宋军怎样进入岭南", in: app)
+        assertReadingText("《长编》在九月叙攻城", also: "十月十二日才到开封", in: app)
+        shot("v335-hezhou", app)
+    }
+
+    @MainActor func testV335BaitianSurrenderAndGuangzhouReportHaveSeparateDates() {
+        let app = openSearchEvent("刘鋹在白田出降", id: "v54_m09")
+        XCTAssertTrue(app.staticTexts["开宝四年二月5日（971）"].exists)
+        openEventGuide("v335_obj_surrender", title: "刘鋹城外出降后，广州怎样交接", in: app)
+        assertReadingText("五日辛未，刘鋹素服出见", also: "二月二十三日，捷报抵开封", in: app)
+        shot("v335-baitian", app)
+    }
+
+    @MainActor func testV335PortOfficeShowsDualAppointments() {
+        let app = openSearchEvent("宋在广州初设市舶司", id: "v335_customs")
+        openEventGuide("v335_obj_port", title: "广州为什么在入宋当年设市舶司", in: app)
+        assertReadingText("知州潘美、尹崇珂兼市舶使", also: "通判谢玭兼判官", in: app)
+        shot("v335-customs", app)
+    }
+
+    @MainActor func testV335SouthernHanChapterReachesPalaceAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-southern-han-port-and-palace-970-971"]
+        reach(chapter, in: app, attempts: 32)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v335_obj_palace"]
+        revealAboveTabBar(reading, in: app)
+        shot("v335-palace-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["南汉国二号宫殿基址"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        assertReadingText("西汉南越的石构池、曲流石渠", also: "南汉的二号宫殿基址", in: app)
+        shot("v335-palace", app)
+    }
+
     @MainActor func testV334XingzhouUsesCivilYearAfterTheLunarBoundary() {
         let app = openSearchEvent("王全斌破兴州诸寨", id: "v334_xingzhou")
         XCTAssertTrue(app.staticTexts["乾德二年十二月（965）"].exists)

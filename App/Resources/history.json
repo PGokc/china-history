@@ -1,5 +1,5 @@
 {
-  "version": 308,
+  "version": 309,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5321,7 +5321,15 @@
         "v334_long7",
         "v334_song2",
         "v334_song263",
-        "v334_song255"
+        "v334_song255",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long12",
+        "v335_song186",
+        "v335_port",
+        "v335_long11"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 2,
@@ -13525,7 +13533,14 @@
       "parent": "fd_sh_liu_yan",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65",
+        "v335_long9",
+        "v335_long11",
+        "v335_song258"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13591,7 +13606,11 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13608,7 +13627,15 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77"
       ],
       "dynasty": "five_dynasties"
     },
@@ -14036,7 +14063,15 @@
       "parent": null,
       "sources": [
         "v55_liaoshi",
-        "v55_songshi"
+        "v55_songshi",
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_long9",
+        "v335_song2",
+        "v335_song482"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -37593,6 +37628,62 @@
         "v334_song2",
         "v334_song479"
       ]
+    },
+    {
+      "id": "v335_pan_mei",
+      "name": "潘美",
+      "call": "从潭州边防到广州接管",
+      "summary": "由后周军官入宋，久在湖南与岭南一带。南征时主贺州道行营，971年入广州后同知州务并兼市舶使。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v335_song258",
+        "v335_long11",
+        "v335_long12",
+        "v335_song270",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v335_wang_ming",
+      "name": "王明",
+      "call": "送粮、接收户籍与改广南租斗",
+      "summary": "北宋转运官，曾任州县官和幕职。岭南役中负责筹粮、保全簿籍，后为广南转运使并奏改租斗。",
+      "kind": "人物",
+      "dynasty": "song_liao_xia_jin",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v335_song270",
+        "v335_long11",
+        "v335_long12"
+      ]
+    },
+    {
+      "id": "v335_guo_wuwei",
+      "name": "郭无为",
+      "call": "北汉宰相与两次易主",
+      "summary": "青州人，曾为道士，刘钧时同掌机密。968年参与北汉易主，次年宋军围太原期间被刘继元处死。",
+      "kind": "人物",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v335_song482",
+        "v335_long9",
+        "v335_long10"
+      ]
     }
   ],
   "sources": [
@@ -55295,6 +55386,120 @@
       "title": "故宫博物院·汇流澄鉴展后蜀石经",
       "url": "https://www.dpm.org.cn/topic/zhongguo_statisticalpresentation.html",
       "note": "载展出的一件四川博物院藏残石，两面为《周颂》《鲁颂》，以不同字径分别刻写经与注。"
+    },
+    {
+      "id": "v335_long8",
+      "title": "《续资治通鉴长编》卷八·乾德五年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷008",
+      "note": "载西川夏租、征蜀将领召问和退还掠取财物诏。"
+    },
+    {
+      "id": "v335_long9",
+      "title": "《续资治通鉴长编》卷九·乾德六年至开宝元年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷009",
+      "note": "载北汉继承、宋军进汾河地带、十一月改元。"
+    },
+    {
+      "id": "v335_long10",
+      "title": "《续资治通鉴长编》卷十·开宝二年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷010",
+      "note": "载围太原、疏水灌城、辽援与迁民，卷末附辽穆宗遇弑。"
+    },
+    {
+      "id": "v335_long11",
+      "title": "《续资治通鉴长编》卷十一·开宝三年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷011",
+      "note": "载辽遣还北汉使和宋军自贺州南下，考辨战事与奏报日期。"
+    },
+    {
+      "id": "v335_long12",
+      "title": "《续资治通鉴长编》卷十二·开宝四年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷012",
+      "note": "载马径战事、白田降礼、州县民政、租斗与初设市舶司。"
+    },
+    {
+      "id": "v335_song2",
+      "title": "《宋史》卷二·太祖本纪二",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷002",
+      "note": "可与《长编》对读太原撤兵和广州捷奏。"
+    },
+    {
+      "id": "v335_song186",
+      "title": "《宋史》卷一八六·食货志下八",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷186",
+      "note": "市舶条将广州、市舶司后来扩设及市舶事务分叙。"
+    },
+    {
+      "id": "v335_song258",
+      "title": "《宋史》卷二五八·潘美传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷258",
+      "note": "载潘美事后周、驻潭州、征岭南和奉命接管广州。"
+    },
+    {
+      "id": "v335_song270",
+      "title": "《宋史》卷二七〇·王明传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷270",
+      "note": "载王明任县令、转运使、南征转运和奏除广南杂敛。"
+    },
+    {
+      "id": "v335_song481",
+      "title": "《宋史》卷四八一·南汉刘氏",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷481",
+      "note": "载刘鋹继位、潘崇彻、南汉末年战事及刘氏入宋。"
+    },
+    {
+      "id": "v335_song482",
+      "title": "《宋史》卷四八二·北汉刘氏",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷482",
+      "note": "载刘钧养子、北汉继承、围太原与郭无为生平。"
+    },
+    {
+      "id": "v335_xin65",
+      "title": "《新五代史》卷六五·南汉世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷65",
+      "note": "可对读南汉宫廷、战事及降宋前后的叙述。"
+    },
+    {
+      "id": "v335_liao7",
+      "title": "《辽史》卷七·穆宗下",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷7",
+      "note": "记应历末年穆宗被杀、景宗继位前的局势。"
+    },
+    {
+      "id": "v335_liao8",
+      "title": "《辽史》卷八·景宗上",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷8",
+      "note": "载耶律贤即位、改元与北汉遣使入辽。"
+    },
+    {
+      "id": "v335_liao77",
+      "title": "《辽史》卷七七·耶律屋质传",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷77",
+      "note": "载保宁初宋围太原时耶律屋质率师救援。"
+    },
+    {
+      "id": "v335_coin",
+      "title": "中国国家博物馆·乾亨重宝铅钱",
+      "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_23425.shtml",
+      "note": "藏品背有邑字，公布材质、尺寸、重量及铜铅钱折算。"
+    },
+    {
+      "id": "v335_palace",
+      "title": "广州市文化广电旅游局·南越国宫署遗址保护展示",
+      "url": "https://wglj.gz.gov.cn/gkmlpt/content/9/9517/post_9517152.html",
+      "note": "分别列出南越国石构水系及南汉国二号宫殿基址。"
+    },
+    {
+      "id": "v335_strata",
+      "title": "广州市文化广电旅游局·南越国宫署遗址",
+      "url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_7729566.html",
+      "note": "介绍多时期叠压遗存及南汉宫殿、佛塔基座、池苑、排水遗迹。"
+    },
+    {
+      "id": "v335_port",
+      "title": "广州博物馆·浅谈宋初市舶司制度的设立",
+      "url": "https://nw.guangzhoumuseum.cn/website_cn/web/Resource/findingsDetail.aspx?id=64",
+      "note": "据碑铭与文献研究广州港和市舶；网页年号依卷十二及《宋史》校正为开宝四年。"
     }
   ],
   "relations": [
@@ -77518,25 +77723,36 @@
     },
     {
       "id": "v54_m09",
-      "year": "971",
+      "year": "开宝四年二月5日（971）",
       "sortYear": 971,
-      "title": "宋灭南汉",
-      "body": "宋军攻入广州，刘鋹投降。",
-      "impact": "战役结果同时改变边界、粮运、军队归属和普通人的生计。",
+      "title": "刘鋹在白田出降",
+      "body": "《长编》记辛未，刘鋹素服在白田见宋军，潘美承制释放，军队随后进入广州并拘南汉宗室、官属。",
+      "impact": "《宋史》本纪己丑条为捷报在宋廷的记日。白田降礼与开封的献俘礼隔了数月。",
       "people": [
         "fd_sh_liu_chang",
-        "fd_guan_tong"
+        "v335_pan_mei",
+        "s_taizu"
       ],
       "peopleRoles": {
-        "fd_sh_liu_chang": "相关行动者或在位者",
-        "fd_guan_tong": "同一时代人物"
+        "fd_sh_liu_chang": "白田素服出降",
+        "v335_pan_mei": "在白田受降",
+        "s_taizu": "接得稍后开封奏报"
       },
       "sources": [
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song258",
         "v54_zztj",
         "v54_new"
       ],
       "kind": "历史事件",
-      "category": "军事"
+      "category": "军事",
+      "objects": [
+        "v335_obj_surrender",
+        "v335_obj_palace"
+      ]
     },
     {
       "id": "v54_m10",
@@ -81122,25 +81338,35 @@
     },
     {
       "id": "v54_reign_fd_sh_liu_chang_b",
-      "year": "971",
+      "year": "开宝四年二月23日（971）",
       "sortYear": 971,
-      "title": "刘鋹统治终结",
-      "body": "刘鋹在971年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "广州捷报抵开封",
+      "body": "《长编》在白田降礼后写潘美发露布，己丑至京；《宋史》本纪于同日书宋军克广州。二书记法可据露布的传递对读。",
+      "impact": "开封记日指宋廷接报。前线二月初已受降，五月才举行京城献俘礼。",
       "people": [
         "fd_sh_liu_chang",
-        "fd_sh_liu_sheng"
+        "v335_pan_mei",
+        "s_taizu"
       ],
       "peopleRoles": {
-        "fd_sh_liu_chang": "本政权在位者或前任",
-        "fd_sh_liu_sheng": "本政权在位者或前任"
+        "fd_sh_liu_chang": "刘氏受降事在报文中",
+        "v335_pan_mei": "发露布告捷",
+        "s_taizu": "宋廷收到捷报"
       },
       "sources": [
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song258",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v335_obj_surrender"
+      ]
     },
     {
       "id": "v54_reign_fd_nh_liumin_a",
@@ -81243,91 +81469,128 @@
     },
     {
       "id": "v54_reign_fd_nh_liujun_b",
-      "year": "968",
+      "year": "乾德六年七月（968）",
       "sortYear": 968,
-      "title": "刘钧统治终结",
-      "body": "刘钧在968年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "刘钧去世，监国刘继恩承北汉位",
+      "body": "刘钧病中托事于郭无为，以养子刘继恩监国。刘钧死后，刘继恩遣使向契丹告丧求认，获允后即位。",
+      "impact": "北汉内部先定新君，辽所代表的外援与册认关系又是另一层交接。",
       "people": [
         "fd_nh_liujun",
-        "fd_nh_liumin"
+        "fd_nh_jien",
+        "v335_guo_wuwei"
       ],
       "peopleRoles": {
-        "fd_nh_liujun": "本政权在位者或前任",
-        "fd_nh_liumin": "本政权在位者或前任"
+        "fd_nh_liujun": "病中命人主持后事",
+        "fd_nh_jien": "由监国而承位",
+        "v335_guo_wuwei": "受托处理后事"
       },
       "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v335_obj_succession"
+      ]
     },
     {
       "id": "v54_reign_fd_nh_jien_a",
-      "year": "968",
+      "year": "乾德六年七月（968）",
       "sortYear": 968,
-      "title": "刘继恩进入统治序列",
-      "body": "继位六十余日后被刺杀",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "刘继恩监国时调出亲军使蔚进",
+      "body": "刘钧病中令刘继恩监国。郭无为与侍卫亲军使蔚进不协，蔚进出守代州。刘继恩的弟弟刘继忠也被拟调忻州，旋因怨语获罪而死。",
+      "impact": "新君即位前后，亲军和养子这一层关系最早变动。两次任官有别，难从亲缘单独推断支持谁。",
       "people": [
         "fd_nh_jien",
-        "fd_nh_liujun"
+        "fd_nh_liujun",
+        "v335_guo_wuwei"
       ],
       "peopleRoles": {
-        "fd_nh_jien": "本政权在位者或前任",
-        "fd_nh_liujun": "本政权在位者或前任"
+        "fd_nh_jien": "病中受命监国",
+        "fd_nh_liujun": "病中安排监国",
+        "v335_guo_wuwei": "排挤亲军使蔚进"
       },
       "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v335_obj_succession"
+      ]
     },
     {
       "id": "v54_reign_fd_nh_jien_b",
-      "year": "968",
+      "year": "乾德六年九月（968）",
       "sortYear": 968,
-      "title": "刘继恩统治终结",
-      "body": "刘继恩在968年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "侯霸荣杀刘继恩，刘继元继位",
+      "body": "侯霸荣率人入勤政阁杀刘继恩。郭无为遣兵登屋，尽杀侯霸荣等人，迎立刘继元。《长编》载郭授意的疑说，尚无定证。",
+      "impact": "刘继恩在位约六十日，刘继元为其同母异父弟，两人皆为刘钧养子。",
       "people": [
         "fd_nh_jien",
-        "fd_nh_liujun"
+        "fd_nh_jiyuan",
+        "v335_guo_wuwei"
       ],
       "peopleRoles": {
-        "fd_nh_jien": "本政权在位者或前任",
-        "fd_nh_liujun": "本政权在位者或前任"
+        "fd_nh_jien": "在勤政阁被杀",
+        "fd_nh_jiyuan": "由太原尹继位",
+        "v335_guo_wuwei": "遣兵杀侯霸荣后迎立新君"
       },
       "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v335_obj_succession"
+      ]
     },
     {
       "id": "v54_reign_fd_nh_jiyuan_a",
-      "year": "968",
+      "year": "乾德六年九月（968）",
       "sortYear": 968,
-      "title": "刘继元进入统治序列",
-      "body": "宋太宗围太原后投降，北汉结束",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "北汉求辽援，宋军夺汾河桥",
+      "body": "刘继元令刘继业等扼团柏谷，命马峰监军，并遣使向辽求援。李继勋、何继筠等击北汉前军，夺汾河桥后兵临太原，进逼延夏门。",
+      "impact": "这是继位当年的一次攻势。翌年赵匡胤亲征，才组织更大规模的围城。",
       "people": [
         "fd_nh_jiyuan",
-        "fd_nh_jien"
+        "s_taizu",
+        "s_caobin"
       ],
       "peopleRoles": {
-        "fd_nh_jiyuan": "本政权在位者或前任",
-        "fd_nh_jien": "本政权在位者或前任"
+        "fd_nh_jiyuan": "向辽求援并部署团柏谷",
+        "s_taizu": "遣宋军入河东",
+        "s_caobin": "任河东行营都监"
       },
       "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "军事",
+      "objects": [
+        "v335_obj_succession",
+        "v335_obj_siege"
+      ]
     },
     {
       "id": "v54_reign_fd_nh_jiyuan_b",
@@ -232423,7 +232686,8 @@
       "objects": [
         "v332_obj_money",
         "v332_obj_coin",
-        "v334_obj_money"
+        "v334_obj_money",
+        "v335_obj_coin"
       ]
     },
     {
@@ -233882,7 +234146,8 @@
         "v334_song255"
       ],
       "objects": [
-        "v334_obj_uprising"
+        "v334_obj_uprising",
+        "v335_obj_sichuan"
       ]
     },
     {
@@ -234252,6 +234517,1028 @@
       ],
       "objects": [
         "v334_obj_money"
+      ]
+    },
+    {
+      "id": "v335_shu_relief",
+      "title": "西川诸州当年夏租减半",
+      "year": "乾德五年正月（967）",
+      "sortYear": 967,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "乾德五年正月，宋诏减西川诸州百姓当年夏租的一半。此令在成都受降、蜀军余部抵抗和军中征敛之后下达。",
+      "impact": "诏书所见是该年度的夏租减免，秋税和实际入仓量须另据簿书判断。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下诏减西川夏租"
+      },
+      "sources": [
+        "v335_long8",
+        "v335_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v335_obj_sichuan"
+      ]
+    },
+    {
+      "id": "v335_shu_hearing",
+      "title": "宋廷召问王全斌等并议罪",
+      "year": "乾德五年正月（967）",
+      "sortYear": 967,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "原后蜀官民赴京告讼。中书门下令王全斌、王仁赡、崔彦进和诉者对质，查问财物和擅杀降军。百官据法议处，太祖特赦，分别降授。",
+      "impact": "史书所录有不入原簿之物，不能把财物总数当成所有官民的合计损失。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "特赦后降授诸将",
+        "v334_wang_quanbin": "遭召问后降授留后"
+      },
+      "sources": [
+        "v335_long8",
+        "v335_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v335_obj_sichuan"
+      ]
+    },
+    {
+      "id": "v335_shu_restore",
+      "title": "宋诏向原主归还蜀地被掠人财",
+      "year": "乾德五年正月（967）",
+      "sortYear": 967,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋令王全斌等三将麾下原已收受蜀地士民子女、鞍马和金帛者立即归还原主。诏书并宣布对其他军将有所受者一切不问。",
+      "impact": "赦免罪责、改任官职和向原主返还人财分别立项，返还诏也有对象范围。",
+      "people": [
+        "s_taizu",
+        "v334_wang_quanbin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命部分随征军将返还",
+        "v334_wang_quanbin": "麾下受诏办理"
+      },
+      "sources": [
+        "v335_long8",
+        "v335_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v335_obj_sichuan"
+      ]
+    },
+    {
+      "id": "v335_shu_awards",
+      "title": "曹彬、刘光义等因平蜀军纪受赏",
+      "year": "乾德五年正月（967）",
+      "sortYear": 967,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "诏返还蜀人被掠人财的次日，曹彬升宣徽南院使，刘光义改领镇安军节度，同行张廷翰、李进卿亦进秩。",
+      "impact": "军纪、战功和行营统属可与王全斌案对读。曹彬原是归州一路的都监。",
+      "people": [
+        "s_taizu",
+        "s_caobin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "论平蜀功与军纪",
+        "s_caobin": "受新官职"
+      },
+      "sources": [
+        "v335_long8",
+        "v335_song2",
+        "v334_song255"
+      ],
+      "objects": [
+        "v335_obj_sichuan"
+      ]
+    },
+    {
+      "id": "v335_pan_removed",
+      "title": "南汉收回潘崇彻军权",
+      "year": "乾德六年三月（968）",
+      "sortYear": 968,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "南汉怀疑西北面招讨使潘崇彻，派郭崇岳到桂州察看。随后潘崇彻单骑入朝，未遭诛杀，兵权被收回。",
+      "impact": "窥探军情、谗言与处分是《长编》所记；其后潘崇彻复出为将，入宋前后另有记录。",
+      "people": [
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_chang": "收回潘崇彻的兵权"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_song481"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_era",
+      "title": "赵匡胤南郊合祭并改元开宝",
+      "year": "开宝元年十一月（968）",
+      "sortYear": 968,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "赵匡胤于南郊合祭天地，随后大赦，改年号为开宝。《长编》卷九虽全卷标开宝元年，改元诏实际到这一年的十一月才颁。",
+      "impact": "同一公元年份可能前后使用两个年号。读七月和九月北汉消息时，可据史事发生时的宋方年号乾德六年。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "南郊祭天地并改元"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_song2"
+      ],
+      "objects": [
+        "v335_obj_succession"
+      ]
+    },
+    {
+      "id": "v335_taizu_march",
+      "title": "赵匡胤出开封亲征太原",
+      "year": "开宝二年二月（969）",
+      "sortYear": 969,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋在正月先行调度河东路兵将，二月赵匡胤自京城起行。军队分处太原城下和周边州县，试图逼城并在北面抑制辽援。",
+      "impact": "刘继元继续守太原。后续围城、水攻、援兵和撤退都有独立记载。",
+      "people": [
+        "s_taizu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "亲征太原",
+        "fd_nh_jiyuan": "在位组织北汉防守"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_liao_accession",
+      "title": "辽穆宗遇弑，耶律贤继位",
+      "year": "开宝二年二月（969）",
+      "sortYear": 969,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽穆宗遇弑后，世宗子耶律贤继位，改元保宁。其时北汉正面临宋军围攻，辽仍向太原方向遣兵。",
+      "impact": "辽廷易位与救援北汉发生在同一年，北汉盟援并未因辽主更换而结束。",
+      "people": [
+        "s_liao_muzong",
+        "s_liao_jingzong",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_liao_muzong": "遇弑身亡",
+        "s_liao_jingzong": "继位并改元保宁",
+        "fd_nh_jiyuan": "继续以辽为援"
+      },
+      "sources": [
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_jin_water",
+      "title": "宋军在太原决晋祠水",
+      "year": "开宝二年三月（969）",
+      "sortYear": 969,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "围太原后，宋军决晋祠水灌城，又在城东筑堤，后续引汾水逼城。史书分次记动水和堤防，城内守军仍在。",
+      "impact": "河渠能配合围城封锁；水位、地势和城防使攻城持续到闰五月。",
+      "people": [
+        "s_taizu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "在围城中督促水攻",
+        "fd_nh_jiyuan": "守太原城"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_yangqu",
+      "title": "何继筠在阳曲北迎辽援",
+      "year": "开宝二年四月（969）",
+      "sortYear": 969,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽向北汉遣兵，宋将何继筠在阳曲北接战获胜。宋军把所得甲仗陈列城下，欲扰守军士气。",
+      "impact": "打退一支援军未能完全阻断辽路。围军后来仍接到辽再遣兵的消息。",
+      "people": [
+        "s_taizu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命将拦截援军",
+        "fd_nh_jiyuan": "在城内等待辽援"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_liao8"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_breach",
+      "title": "汾水冲入太原后守方堵口",
+      "year": "开宝二年闰五月（969）",
+      "sortYear": 969,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "汾水自延夏门瓮城灌入并穿过外城，守方于水口用草和障碍抢堵。《长编》说宋弩一度射阻施工，水口仍被塞住。",
+      "impact": "局部城防进水和攻破城池相隔甚远，宋军还试以水军和轻舟逼近城门。",
+      "people": [
+        "s_taizu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "登堤观察城防",
+        "fd_nh_jiyuan": "守城部属堵塞水口"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_guo_death",
+      "title": "太原围急，刘继元杀郭无为",
+      "year": "开宝二年闰五月（969）",
+      "sortYear": 969,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "郭无为先请率兵夜出，此举因夜间风雨及部队未能会合而止。郭后来劝降，卫德贵指其欲奔宋，刘继元遂杀郭无为。",
+      "impact": "编年史与郭传皆录其投宋说，夜出本身没有成功，仍应区别可确认行动和编史者对动机的解释。",
+      "people": [
+        "fd_nh_jiyuan",
+        "v335_guo_wuwei"
+      ],
+      "peopleRoles": {
+        "fd_nh_jiyuan": "决定杀郭无为",
+        "v335_guo_wuwei": "曾请夜出并劝降"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege",
+        "v335_obj_succession"
+      ]
+    },
+    {
+      "id": "v335_withdraw",
+      "title": "宋军撤太原之围",
+      "year": "开宝二年闰五月（969）",
+      "sortYear": 969,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军久攻未克，营中因暑雨多疾，辽又遣兵。李光赞等上言勿久顿大军，宋廷决定北边留兵、亲征军回撤。",
+      "impact": "太原仍由刘继元控制。围城撤军与征北汉的长期部署是不同的阶段。",
+      "people": [
+        "s_taizu",
+        "s_zhaopu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "决定撤围",
+        "s_zhaopu": "支持奏请回师",
+        "fd_nh_jiyuan": "北汉仍据太原"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_liao8"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_migrate",
+      "title": "宋军强迁太原万余户",
+      "year": "开宝二年闰五月（969）",
+      "sortYear": 969,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋令徙太原民万余家至山东方向和河南，给粮并派禁军护送，又从中择人补军。《宋史》本纪和《长编》记录的到达范围有别。",
+      "impact": "当时的山东不是今日省份名称。太原仍属北汉时，外围家庭已可能因战争失去原居地。",
+      "people": [
+        "s_taizu",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下令徙民与给粟",
+        "fd_nh_jiyuan": "北汉城外人口受影响"
+      },
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege"
+      ]
+    },
+    {
+      "id": "v335_liao_envoys",
+      "title": "辽遣还被留的北汉使臣",
+      "year": "开宝三年正月（970）",
+      "sortYear": 970,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽景宗采用高勋建议，将此前被留的北汉使者十六人厚礼遣回，命李弼与刘继文分别居要职。回国后，两人在北汉的职掌不久再变。",
+      "impact": "盟援也包含使节和任官交涉。辽所授职务与北汉最终任用未必相同。",
+      "people": [
+        "s_liao_jingzong",
+        "fd_nh_jiyuan"
+      ],
+      "peopleRoles": {
+        "s_liao_jingzong": "遣还使臣并任命北汉官员",
+        "fd_nh_jiyuan": "接收使节并调整归国者职任"
+      },
+      "sources": [
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_song482"
+      ],
+      "objects": [
+        "v335_obj_siege",
+        "v335_obj_succession"
+      ]
+    },
+    {
+      "id": "v335_dispatch",
+      "title": "宋置贺州道行营南征",
+      "year": "开宝三年九月1日（970）",
+      "sortYear": 970,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "以潘美为贺州道行营都部署，尹崇珂副之，发诸州兵会攻。王明以荆湖转运官从军筹运，在山路分段用丁夫担运糗粮。",
+      "impact": "以州军沿路汇合，由行营统兵及转运官供应。后来王明也参与收簿、守仓与军议。",
+      "people": [
+        "s_taizu",
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命诸将征岭南",
+        "v335_pan_mei": "为行营都部署",
+        "v335_wang_ming": "为随军转运使",
+        "fd_sh_liu_chang": "在位派兵守贺州"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_hezhou",
+      "title": "宋军围取贺州",
+      "year": "开宝三年九月（970）",
+      "sortYear": 970,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军由富州方向至贺州，破外围援军并围城。《长编》将破城系于九月，十月十二日始收到捷奏；王明传另写运夫填壕接近城门的经过。",
+      "impact": "战报到朝廷的时间晚于前线交战，贺州何日实际失守仍需对读各书记载。",
+      "people": [
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "统军围取贺州",
+        "v335_wang_ming": "参与攻城并筹运辎重",
+        "fd_sh_liu_chang": "命龚澄枢赴贺州"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_he_notice",
+      "title": "贺州捷奏抵开封",
+      "year": "开宝三年十月12日（970）",
+      "sortYear": 970,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《长编》考国史本纪与实录将克贺州记于十月，指出庚辰日是奏报至京的时刻。次日有曲赦贺州管内的政令。",
+      "impact": "读捷报可以同时看到战场和行政时间：贺州先失守，开封在接报后发布当地赦令。",
+      "people": [
+        "s_taizu",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "s_taizu": "得捷笺后赦贺州管内",
+        "v335_pan_mei": "以贺州战功告捷"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_zhao_gui",
+      "title": "宋破开建寨后取昭州、桂州",
+      "year": "开宝三年十月（970）",
+      "sortYear": 970,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "按《长编》取用的排列，宋军先破开建寨、擒靳晖，随后昭州、桂州刺史弃城，宋军进占二州。二州十一月初四才报捷。",
+      "impact": "列传和本纪对开建先后记载不同。将捷奏与行军分列，可读出李焘采用的次序。",
+      "people": [
+        "v335_pan_mei",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "进取昭、桂",
+        "fd_sh_liu_chang": "二州刺史弃城回奔"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_lian",
+      "title": "宋军在连州方向击败南汉军",
+      "year": "开宝三年十一月（970）",
+      "sortYear": 970,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军至连州，击败南汉来援，连州告捷传到开封在十二月。《长编》将相关南下战事分在前后两个月叙述。",
+      "impact": "连州、韶州处于向广州推进的不同地域。可沿行营军报依次对读。",
+      "people": [
+        "v335_pan_mei",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "南下至连州",
+        "fd_sh_liu_chang": "在位时失去连州"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_shao",
+      "title": "宋军在韶州击溃南汉象阵",
+      "year": "开宝三年十二月（971）",
+      "sortYear": 971,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "开宝三年旧历十二月，南汉李承渥布军于韶州莲华峰下，役象行于阵前。宋军以强弩射之，惊象反践己军，宋继取韶州。",
+      "impact": "十二月初旬的用兵发生在公元971年。捷奏在旧历十二月二十四日到京，守方兵数各传有出入。",
+      "people": [
+        "v335_pan_mei",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "统军取韶州",
+        "fd_sh_liu_chang": "李承渥为其都统"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ],
+      "lunarYear": 970
+    },
+    {
+      "id": "v335_court_households",
+      "title": "原南汉宫库课役户归属州县",
+      "year": "开宝四年八月（971）",
+      "sortYear": 971,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏广南原属南汉各宫库务的课役户，归回所隶州县，并给两年复免。",
+      "impact": "住处、服役与纳税的隶属关系并不总相同。诏令改变的是原宫库役户归属，同时规定暂免期限。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "令课役户归州县"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song2"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_iron",
+      "title": "宋设雅州百丈铸铁钱监",
+      "year": "开宝三年（970）",
+      "sortYear": 970,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "开宝三年，宋从曹光实所请，在雅州百丈县设监铸铁钱，禁铜钱入川。",
+      "impact": "可以与南汉乾亨重宝的铅钱并读。二者发生于不同地区和年代，务须分辨币材、禁令方向和考古来源。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "准设钱监与禁铜钱入川"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_coin",
+        "v334_long5"
+      ],
+      "objects": [
+        "v335_obj_coin"
+      ]
+    },
+    {
+      "id": "v335_ying_xiong",
+      "title": "宋军取英、雄二州并纳潘崇彻",
+      "year": "开宝四年正月（971）",
+      "sortYear": 971,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》将克二州附开宝四年正月初，记正月十六日奏到，并保留实际破城可能在前一年旧历十二月的异说。传记对潘崇彻何时归降也有出入。",
+      "impact": "英、雄两州与韶州先后失守后，双方的主要对峙移到广州外围。",
+      "people": [
+        "v335_pan_mei",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "进取二州",
+        "fd_sh_liu_chang": "都统潘崇彻归宋"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march"
+      ]
+    },
+    {
+      "id": "v335_longtou",
+      "title": "刘鋹遣使在泷头请和",
+      "year": "开宝四年正月（971）",
+      "sortYear": 971,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "潘美部至泷头，刘鋹遣使议和求缓师。宋军未停，取道险路抵马径，并屯双女山以临郭崇岳所立营寨。",
+      "impact": "此番议和、后来奉降表和最终本人出见分属先后，遣使并未停止双方备战。",
+      "people": [
+        "v335_pan_mei",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "进至泷头和马径",
+        "fd_sh_liu_chang": "遣使求和缓师"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_march",
+        "v335_obj_surrender"
+      ]
+    },
+    {
+      "id": "v335_majing",
+      "title": "潘美破马径营寨",
+      "year": "开宝四年二月4日（971）",
+      "sortYear": 971,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "植廷晓出战败亡。晚间宋军令丁夫执炬间道至竹木营寨，风助火起，南汉军阵混乱，郭崇岳也死于此役。",
+      "impact": "次日宋军至白田。马径战事和白田受降分别见《长编》庚午、辛未的条目。",
+      "people": [
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "v335_pan_mei": "与王明议火攻",
+        "v335_wang_ming": "参加军事筹画",
+        "fd_sh_liu_chang": "南汉末次主要防线失守"
+      },
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_march",
+        "v335_obj_surrender"
+      ]
+    },
+    {
+      "id": "v335_palace_fire",
+      "title": "南汉宫殿、府库遭焚",
+      "year": "开宝四年二月（971）",
+      "sortYear": 971,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "《长编》记南汉内臣龚澄枢等主张纵火焚府库宫殿，列传和世家对发生在宋军至白田之前或之后有异。",
+      "impact": "广州多时期宫署遗址已发现南汉建筑，现有文献不足以把二号宫殿基址直接认作记载中的某一处纵火地点。",
+      "people": [
+        "fd_sh_liu_chang",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_chang": "在位末期宫府失火",
+        "v335_pan_mei": "领军进至白田"
+      },
+      "sources": [
+        "v335_palace",
+        "v335_strata",
+        "v335_long12",
+        "v335_song481"
+      ],
+      "objects": [
+        "v335_obj_surrender",
+        "v335_obj_palace"
+      ]
+    },
+    {
+      "id": "v335_lingnan_amnesty",
+      "title": "宋赦广南州县并开仓赈饥",
+      "year": "开宝四年二月25日（971）",
+      "sortYear": 971,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "广州捷报抵京后，宋颁诏赦广南，容旧署官继续任职，免除开宝三年以前逋租，招回亡匿山林者，并令官仓赈饥。原被驱役的吏民、僧道可领取文牒自行安置。",
+      "impact": "这一道诏规定地方交接初期的施行办法。日后另有州官任命与尺度调整，地方官的实际执行仍要从各州接报辨认。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "向广南州县颁赦令"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song2"
+      ],
+      "objects": [
+        "v335_obj_civic",
+        "v335_obj_surrender"
+      ]
+    },
+    {
+      "id": "v335_market_ruling",
+      "title": "岭南禁买良民黥面为奴婢",
+      "year": "开宝四年三月（971）",
+      "sortYear": 971,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏禁岭南民购买良民、黥面使为奴婢再出雇取值。此令与接收后裁削前朝杂科的措施相近，但直接针对人身贩卖和役使。",
+      "impact": "史料说明了规定的对象和禁止行为，各州的落实与人员身份转变尚待更多材料。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁禁买良民为奴婢诏"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song2"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_port_envoy",
+      "title": "三佛齐遣使至宋",
+      "year": "开宝四年四月（971）",
+      "sortYear": 971,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "编年史记三佛齐遣使贡方物，时间在宋接管广州后、广州设市舶司前。此条的中心是使节到达宋廷。",
+      "impact": "使节记录与商船账册用途不同，此条未载该船的完整航路或货单。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "宋廷接受使贡"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song186",
+        "v335_port"
+      ],
+      "objects": [
+        "v335_obj_port"
+      ]
+    },
+    {
+      "id": "v335_salt",
+      "title": "岭南商税、盐法依荆湖例",
+      "year": "开宝四年四月（971）",
+      "sortYear": 971,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋诏岭南商税、盐法照荆湖的办法，仍不禁酒曲。盐税、交易税和酿造的规定在同一条下各有处置。",
+      "impact": "入宋后的财税秩序经逐项调整，新法所定和前一时期的地方市场实际仍须分读。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁岭南商盐诏"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song186"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_officials",
+      "title": "宋选荆湖等地官员任岭南通判",
+      "year": "开宝四年四月（971）",
+      "sortYear": 971,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋命吏部自荆湖等地挑选有相应历任与资序者，调为岭南州通判，可携亲族赴任，满三考依资叙任。",
+      "impact": "新官要和知州及州县原有人办理税籍、官仓与文书。制度的人员变动与广州受降分属不同时刻。",
+      "people": [
+        "s_taizu",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下诏调任岭南通判",
+        "v335_pan_mei": "同知广州，与通判共事"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_captives",
+      "title": "刘鋹在开封献俘礼后获赦",
+      "year": "开宝四年五月1日（971）",
+      "sortYear": 971,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "有司先献于太庙、太社，再在明德门由卢多逊宣诏诘问。龚澄枢、李托、薛崇誉被处死，刘鋹和保兴等获赦。",
+      "impact": "开封的处置针对亡国君臣及旧朝责任，白田的受降对象与军队进城过程另有记录。",
+      "people": [
+        "fd_sh_liu_chang",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_sh_liu_chang": "在明德门受问后获赦",
+        "s_taizu": "赦刘鋹并处置内臣"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65"
+      ],
+      "objects": [
+        "v335_obj_surrender"
+      ]
+    },
+    {
+      "id": "v335_wang_transport",
+      "title": "王明领韶州并掌广南转运",
+      "year": "开宝四年五月（971）",
+      "sortYear": 971,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "王明以右补阙授秘书少监、韶州刺史、广南诸州转运使。史书把他随军时收取簿籍、守住仓库的工作与此任命并叙。",
+      "impact": "地方税籍和仓储接管延续了行营转运工作，之后王明还奏请改广南租斗。",
+      "people": [
+        "s_taizu",
+        "v335_wang_ming"
+      ],
+      "peopleRoles": {
+        "s_taizu": "任命广南转运官",
+        "v335_wang_ming": "领韶州刺史和转运使"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_sea_god",
+      "title": "宋改南海神祀号与服章",
+      "year": "开宝四年六月（971）",
+      "sortYear": 971,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "宋遣李继芳祭南海。诏削南汉所加南海神昭明帝号及聪正宫名称，神衣改用一品服。",
+      "impact": "接管广州同时也改变官祭名号。第二天任市舶司官员，是两项独立的政令。",
+      "people": [
+        "s_taizu",
+        "fd_sh_liu_chang"
+      ],
+      "peopleRoles": {
+        "s_taizu": "遣官祭南海并改祀号",
+        "fd_sh_liu_chang": "在位曾加南海神帝号"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song186",
+        "v335_port",
+        "v335_song481"
+      ],
+      "objects": [
+        "v335_obj_port"
+      ]
+    },
+    {
+      "id": "v335_customs",
+      "title": "宋在广州初设市舶司",
+      "year": "开宝四年六月（971）",
+      "sortYear": 971,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "开宝四年六月壬申，广州知州潘美、尹崇珂兼市舶使，通判谢玭兼判官。任命见《长编》；《宋史》食货志也以开宝四年为广州初设之年。",
+      "impact": "宋在广州接管已有海港后设置新官署。最初兼任者来自州署，后来的市舶体制仍有扩展。",
+      "people": [
+        "s_taizu",
+        "v335_pan_mei"
+      ],
+      "peopleRoles": {
+        "s_taizu": "初置广州新官署",
+        "v335_pan_mei": "同知广州并兼为市舶使"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song186",
+        "v335_port"
+      ],
+      "objects": [
+        "v335_obj_port",
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_grain",
+      "title": "广南受租改用省斗",
+      "year": "开宝四年七月（971）",
+      "sortYear": 971,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "据王明奏报，《长编》记南汉原来名收一石、实收一石八斗。宋诏以省斗收受租粮，仍另列每石二升的鼠雀耗。",
+      "impact": "在同一单位中，一石的标准容积和准许再加的耗额都改变农户交粮的数量。",
+      "people": [
+        "s_taizu",
+        "v335_wang_ming"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下诏校定广南租斗",
+        "v335_wang_ming": "奏陈原有大量重征"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270"
+      ],
+      "objects": [
+        "v335_obj_civic"
+      ]
+    },
+    {
+      "id": "v335_ba_pei",
+      "title": "邕州奏除南汉旧白配",
+      "year": "开宝四年十月（971）",
+      "sortYear": 971,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "邕州知州范旻上报刘鋹时无常额摊派的民物十数项。宋诏全部取消。",
+      "impact": "府州簿书能反映按例征收与旧日额外科派，后者也须由所在州逐一具奏。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "令撤销邕州十数项摊派"
+      },
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song2"
+      ],
+      "objects": [
+        "v335_obj_civic"
       ]
     }
   ],
@@ -256128,6 +257415,231 @@
         "v332_xin62",
         "v332_coin"
       ]
+    },
+    {
+      "id": "v335_obj_sichuan",
+      "title": "伐蜀将领回京后，官府怎样追问",
+      "subtitle": "证人、府库和奖惩",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "旧蜀官民到开封申诉\n\n蜀地军政未定时，王全斌仍典军旅。有人赴京控诉诸将劫取子女财物、擅开仓库或隐没珍宝。宋廷也向从蜀回来的人查问，后来召主将回京，由中书门下与原告对质。史书核算的财物有不入账者，金额只代表有案可查的部分。\n\n依法拟罪，再由皇帝决定\n\n御史台召集百官议罪，群臣奏称主将依法当死，赵匡胤特赦。王全斌、崔彦进分授两处留后，王仁赡降为右卫大将军。退还相关财物的诏书另发，对三将麾下的收受者和其他军将规定有别。\n\n怎么比较两路军队\n\n先前从归州入峡的曹彬、刘光义等随后升迁。出征限制、对成都降军的处置和几个月后的奖惩可连起来读，能分清出征功劳、接收军纪和对官民损失的补救。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "s_caobin",
+        "v334_wang_quanbin"
+      ],
+      "sources": [
+        "v335_long8",
+        "v335_song2",
+        "v334_song255"
+      ]
+    },
+    {
+      "id": "v335_obj_succession",
+      "title": "北汉六十日内为何再立新君",
+      "subtitle": "监国、使节和勤政阁遇弑",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "两个养子与两种家族关系\n\n刘钧在世时养外甥刘继恩、刘继元为子。按《宋史》，两人生父分别为薛钊和何氏，母亲皆为刘崇之女。刘继恩曾监国，七月刘钧死后承位并遣使向辽求册。养父关系、同母兄弟关系会同时影响继承。\n\n勤政阁的证据能走多远\n\n同年九月，供奉官侯霸荣入阁杀刘继恩。郭无为遣兵登屋入阁，杀侯霸荣并迎立刘继元。史书还留下郭先使侯行弑的疑说，未能确证。能追踪的是谁掌兵、事后谁被杀、谁依靠新君留在枢府。\n\n继位后须立即分兵守河谷\n\n刘继元命人向辽报信求援，分兵把守团柏谷。宋军由南面进抵汾河附近。北汉从继承危机直接转入两线压力，辽的态度关系到下一年的守城。",
+      "note": "",
+      "people": [
+        "fd_nh_liujun",
+        "fd_nh_jien",
+        "fd_nh_jiyuan",
+        "v335_guo_wuwei"
+      ],
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ]
+    },
+    {
+      "id": "v335_obj_siege",
+      "title": "汾水入城后，太原为什么仍能守住",
+      "subtitle": "宋军围城与辽军援晋阳",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "太原是一座城，也依赖汾河河谷\n\n赵匡胤亲征前先分兵至太原，多路军由外逼近，城内凭墙防守。宋军筑堤使汾水及附近水道逼城。辽受北汉请求出兵，何继筠在阳曲北击退其中一路，其后辽军仍有救援行动。\n\n闰五月的水与围军的消耗\n\n闰五月，水破太原南城部分壁垒，城中急堵缺口。兵力仍要分布在北面通路和诸营，军中疾疫及长期运输加重压力，朝廷决定撤围。水灌进城的时刻和城池是否最终失守应分别考察。\n\n撤军带走了哪些人\n\n《长编》记宋军徙太原民万余家至山东方向与河南，拨粟并派禁军护送，又择部分人补军。这批迁移不等同城陷后的户籍册，也不能把当时的山东径指今天的山东省。北汉仍据太原。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "s_zhaopu",
+        "fd_nh_jiyuan",
+        "v335_guo_wuwei"
+      ],
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77"
+      ]
+    },
+    {
+      "id": "v335_obj_march",
+      "title": "从贺州到马径，宋军怎样进入岭南",
+      "subtitle": "贺州粮道、北门诸州与广州外围",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "军报比攻城晚到\n\n九月宋军围贺州，随后据城。《长编》在九月叙攻城，又说明贺州捷奏十月十二日才到开封，所以本纪多在十月记功。贺州兵力和求援记载须与王明传分读，传记着重转运官和运夫的举动。\n\n粮食、运夫与韶州防御\n\n王明为随军转运使，宋军随山路南下，部分地段须丁夫接力运送。取昭、桂、连等州后，又抵广州北门韶州。南汉列象于阵前，宋军集中弩射，象群反冲军阵。韶州捷报在旧历十二月下旬到京，和前线破城隔有行程。\n\n马径寨之后才抵白田\n\n马径之前，南汉遣使请和、递表，交战仍未停止。潘美与王明等商议袭击竹木营寨，组织丁夫夜持炬，随即出兵。白田降礼、入广州及捷报入开封各有时间。",
+      "note": "",
+      "people": [
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "fd_sh_liu_chang",
+        "s_taizu"
+      ],
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ]
+    },
+    {
+      "id": "v335_obj_surrender",
+      "title": "刘鋹城外出降后，广州怎样交接",
+      "subtitle": "白田降礼、宫府焚毁与开封报捷",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "二月的三个记录\n\n开宝四年二月丁卯是初一。四日庚午在马径交战，五日辛未，刘鋹素服出见，潘美在白田承制释之，随后入广州。己丑即二月二十三日，捷报抵开封。《宋史》本纪记广州克复的日子可以和《长编》的送报过程对读。\n\n焚烧的先后有不同传本\n\n两种叙述都写宫府遭火。有的传记称宋军已到白田才纵火，世家一系称焚烧次日宋军始到白田。《长编》采用后一种。地面宫殿基址还有独立的考古分期，不能只凭一场大火的记述定位某座殿。\n\n原君主到京，民户仍在岭南\n\n南汉宗室官属被拘，刘鋹到开封后获赦，随后受爵。旧都另由潘美、尹崇珂同知广州，宋诏处理粮仓、杂科和州县职官。国主个人处置与居民面对的地方政令分别进行。",
+      "note": "",
+      "people": [
+        "fd_sh_liu_chang",
+        "v335_pan_mei",
+        "v335_wang_ming",
+        "s_taizu"
+      ],
+      "sources": [
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65",
+        "v335_long12",
+        "v335_song270"
+      ]
+    },
+    {
+      "id": "v335_obj_civic",
+      "title": "宋接手岭南后，民户还要交什么",
+      "subtitle": "通判、盐法与租粮度量",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "新州官携家赴任\n\n宋选荆湖及周边州县已有一定任历的官员赴岭南为通判，许携家族赴任。官员须走完任期，才按规则叙任。进入新辖区的人还要接收旧有簿书，厘清仓税与各县人户。\n\n盐酒和人身处置各有一诏\n\n四月规定商税和盐法依荆湖先例，并允许酒曲照旧不禁。三月另颁诏禁止购买良民并黥面为奴婢以收取雇值。史书留下这些禁令，单凭颁令不能确定各州实施后人数、税率或店铺成本的变化。\n\n一石按多大的斗收\n\n王明上奏后，广南受租改用省斗，另每石加二升作鼠雀耗。《长编》说旧时名输一石实际用到一石八斗。新规则同时改变计量尺度、列明附加耗额，阅读时要将正额和耗额分开。",
+      "note": "",
+      "people": [
+        "v335_wang_ming",
+        "s_taizu",
+        "v335_pan_mei"
+      ],
+      "sources": [
+        "v335_long12",
+        "v335_song270"
+      ]
+    },
+    {
+      "id": "v335_obj_port",
+      "title": "广州为什么在入宋当年设市舶司",
+      "subtitle": "旧海路、新官署与海关记录",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "港口先于市舶司存在\n\n唐代广州已有远海航路和管理舶商的官员。南汉以兴王府为都时，城市贸易仍有区域和海外联系。宋朝在971年接管的广州有早先形成的船舶、货物和商人网络。\n\n六月的新任命\n\n开宝四年六月初设市舶司，知州潘美、尹崇珂兼市舶使，通判谢玭兼判官。知州和通判兼差的做法，直观呈现新设机关和广州既有州务怎样衔接。\n\n分清初设、扩设和日常账目\n\n后来两浙、福建也见市舶机构，宋代制度还会调整。任官记载可以证明广州先设和主管者，却无法直接告诉我们开港当月有多少商船、货物或税款。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "v335_pan_mei"
+      ],
+      "sources": [
+        "v335_long12",
+        "v335_song186",
+        "v335_port"
+      ]
+    },
+    {
+      "id": "v335_obj_coin",
+      "title": "乾亨重宝铅钱",
+      "subtitle": "南汉　中国国家博物馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle.circle",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "面文与背记\n\n国博著录这件铅钱直径2.4厘米、重4.1克。面文为隶书“乾亨重宝”，背记“邑”。乾亨是刘龑建立政权早期的年号，钱文给考古与钱币研究留下了断代线索。\n\n铜与铅怎样折算\n\n馆方介绍这类铅钱十当铜钱一枚。比价需要和材质、地点与时期一并阅读；单件藏品可以证实铸过何种钱，难以衡量相同制度在各地流通时的实际价格。\n\n地方货币与港口贸易\n\n岭南海路的存在，和本地官府铸造铅钱，是两类不同证据。这枚钱未有公布的船舶行程，不能追溯某次出海。它仍可和港口文书对读，理解同一地区的市场可能使用多种支付方式。",
+      "note": "",
+      "people": [
+        "fd_sh_liu_yan"
+      ],
+      "sources": [
+        "v335_coin",
+        "v335_song481"
+      ]
+    },
+    {
+      "id": "v335_obj_palace",
+      "title": "南汉国二号宫殿基址",
+      "subtitle": "广州　南越王博物院王宫展区",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "同一地点为什么有两座王都的名字\n\n南越国宫署遗址保存自秦汉以后多时期叠压。西汉南越的石构池、曲流石渠，与五代南汉的二号宫殿基址分别建造。展厅走到同一区域时，可以先看遗存的时代再判断关联。\n\n地面房屋不存，地下留下什么\n\n广州文旅部门介绍，考古发现五代南汉宫殿及佛塔基座、池苑和地下排水暗渠等遗存。墙基和排水工程可用于探索宫苑的平面组织，过火或倒塌层也要由地层判读。\n\n与971年的记载怎样对照\n\n史书有攻取广州前后南汉宫府被毁的记述，并为纵火先后保留异文。现公布的二号宫殿基址可以证明一个朝代的建筑活动。若要认定它就是文献写的某处火场，需要遗址和文献能指到同一处细节。",
+      "note": "",
+      "people": [
+        "fd_sh_liu_chang"
+      ],
+      "sources": [
+        "v335_palace",
+        "v335_strata",
+        "v335_long12"
+      ]
     }
   ],
   "sequence": [
@@ -264675,6 +266187,30 @@
         "v326_excavation"
       ],
       "note": "钱元瓘配偶。钱弘佐生母许氏，恭穆夫人马氏为其嫡母。"
+    },
+    {
+      "from": "fd_nh_jien",
+      "to": "fd_nh_liujun",
+      "kind": "adoptiveFather",
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "note": "据《宋史》北汉刘氏世家，其生父为薛钊，刘钧养之为子。"
+    },
+    {
+      "from": "fd_nh_jiyuan",
+      "to": "fd_nh_liujun",
+      "kind": "adoptiveFather",
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ],
+      "note": "据《宋史》北汉刘氏世家，其生父为何氏，刘钧养之为子。"
     }
   ],
   "articles": [
@@ -294290,7 +295826,15 @@
         "v334_long7",
         "v334_song2",
         "v334_song263",
-        "v334_song255"
+        "v334_song255",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long12",
+        "v335_song186",
+        "v335_port",
+        "v335_long11"
       ],
       "sections": [
         {
@@ -294472,6 +296016,36 @@
             "v334_long7",
             "v334_song2",
             "v334_song255"
+          ]
+        },
+        {
+          "id": "s_taizu_v335_extension",
+          "title": "为什么这一年撤出太原，下一年却向岭南用兵",
+          "text": "宋太祖曾亲到太原以汾水灌城。辽援仍来，暑雨、疫病与运输困难积累后，宋撤围并在北边留军，还强迁太原外围居民。下一年潘美受命由贺州入岭南，运粮用山路丁夫，受降后接着设市舶和调整税制。《长编》把雪夜议取太原故事附记在968年，且据话中所指考它早于荆湖用兵。把故事当作一条年年不变的进军顺序，会漏掉宋在968与969年两次攻北汉。",
+          "kind": "史实与解读",
+          "people": [
+            "s_zhaopu",
+            "fd_nh_jiyuan",
+            "v335_pan_mei",
+            "v335_wang_ming"
+          ],
+          "events": [
+            "v54_reign_fd_nh_jiyuan_a",
+            "v335_withdraw",
+            "v335_migrate",
+            "v335_dispatch",
+            "v54_m09",
+            "v335_customs"
+          ],
+          "sources": [
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482",
+            "v335_long12",
+            "v335_song186",
+            "v335_port",
+            "v335_long11"
           ]
         }
       ]
@@ -341088,121 +342662,169 @@
     },
     {
       "person": "fd_sh_liu_chang",
-      "title": "刘鋹：南汉后主",
-      "dek": "宋军南下后投降，南汉结束。",
+      "title": "刘鋹：从南汉继位到白田出降",
+      "dek": "958年由卫王承位，为南汉最后一位君主。宋军南下时先后请和、遣使奉表，于971年在白田出降，数月后到开封获赦。",
       "sections": [
         {
-          "id": "fd_sh_liu_chang-v54-1",
-          "title": "身份、时间与政权",
-          "text": "刘鋹在958—971进入南汉的统治序列，史籍常以“南汉后主”标识其身份。现有资料最醒目的线索是“宋军南下后投降，南汉结束”。这段在位时间只表示刘鋹在本政权内部的先后位置，不等于同一时期各地都承认南汉的君主名号。阅读刘鋹时，应同时核对实际控制范围、对外称号和向其他政权使用的礼仪，避免把称帝、称王或节度使名义混成一种权力。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_sh_liu_chang_v335_1",
+          "title": "卫王怎样接过南汉的州郡与宫廷",
+          "text": "刘鋹初名继兴，为刘晟长子，曾受封卫王。刘晟死后，他在958年即位而改元大宝。南汉朝廷经营的中心是以广州为治所的兴王府，北接湘南，西有桂、邕等州。刘鋹继承的既是王宫与前朝礼制，也是要守住多条山路、水路及边州驻军的财税体系。刘晟时马楚失去的部分州县落入南汉之手。对刘鋹而言，争持这些北面的州县会牵动广州政权的边防。宋已入荆湖，于是南北双方在楚旧境直接相接。",
           "kind": "史实与解读",
-          "events": [
-            "v54_m09"
-          ],
           "people": [
             "fd_sh_liu_chang",
-            "fd_guan_tong"
+            "s_taizu"
+          ],
+          "events": [
+            "v54_reign_fd_sh_liu_chang_a",
+            "v335_pan_removed"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
           ]
         },
         {
-          "id": "fd_sh_liu_chang-v54-2",
-          "title": "决定发生在什么结构中",
-          "text": "与刘鋹直接相关的节点是971年的“宋灭南汉”。宋军攻入广州，刘鋹投降。在这项变化中，刘鋹的可确认身份是相关行动者或在位者；刘鋹的个人决定要经过南汉的军队、宫廷或官僚网络才会产生后果。刘鋹所对应的结果是：战役结果同时改变边界、粮运、军队归属和普通人的生计。 因此，解释刘鋹既不能把结果全归于性格，也不能用制度二字抹去个人在具体时刻的选择。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_sh_liu_chang_v335_2",
+          "title": "边将和宫中官员为何同时参与兵事",
+          "text": "968年，桂州的潘崇彻受到猜疑，刘鋹派郭崇岳查察，后收其军权。宋进军后，龚澄枢到贺州宣慰，郭崇岳守马径。内臣受命传令、统军或视察，仍要同城池刺史和边地统将配合。《宋史》另写才人卢琼仙参决宫务，也用女巫入宫故事描绘内廷。故事有强烈的亡国叙事色彩；能从任使清查的部分，是郭、龚等人实际曾被派往哪处军镇和营地。《宋史》和《新五代史》好写刘鋹任用宦者，可以将对个人的评价放回这几项确有具体职掌的事件。",
           "kind": "史实与解读",
-          "events": [
-            "v54_m09"
-          ],
           "people": [
             "fd_sh_liu_chang",
-            "fd_guan_tong"
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_pan_removed",
+            "v335_hezhou",
+            "v335_majing"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
           ]
         },
         {
-          "id": "fd_sh_liu_chang-v54-3",
-          "title": "哪些材料能够作证",
-          "text": "与刘鋹同时代的证据包括广州城址、南汉陵墓、陶瓷和海上交通遗物。这些材料能够检验城市、财政、交通、信仰和消费环境，但多数并非刘鋹本人使用或下令制作的遗物。把文献中的刘鋹行动与考古层位、器物年代相互校核时，只能说明彼此支持到什么程度；没有出土地点或可靠递藏的器物，不能仅凭风格附会到刘鋹。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_sh_liu_chang_v335_3",
+          "title": "韶州是怎样失守的",
+          "text": "贺州失守后，昭、桂、连等州相继告急，刘鋹一度以为宋军取到原属湖南诸州便会停止。宋军继续入韶州，南汉命李承渥防守，在阵前使用战象，宋军强弩使象队反冲。城失之后，辛延渥曾从宋军处遣使劝刘鋹迎降。李托反对接受其议。宋军抵泷头前，大军已能沿韶、英一线推进；辛延渥等人所处的位置和刘鋹在广州掌握的军情已有差距。英、雄二州的报捷和实际失守时间有别。",
           "kind": "史实与解读",
-          "events": [
-            "v54_m09"
-          ],
           "people": [
             "fd_sh_liu_chang",
-            "fd_guan_tong"
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_lian",
+            "v335_shao",
+            "v335_ying_xiong"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
           ]
         },
         {
-          "id": "fd_sh_liu_chang-v54-4",
-          "title": "把人物放回区域社会",
-          "text": "刘鋹不能只由“宋军南下后投降，南汉结束”这一句概括。其统治时段标作958—971，这是定位政权先后的坐标，不表示当时全中国只有一条共同帝序。对刘鋹的评价应先核对即位方式、实际控制范围和权力终结，再讨论道德褒贬；宋军南下后投降，南汉结束只是其中最醒目的节点。\n\n南汉以广州为中心控制岭南，海上交通、内陆州县和南方物产为政权提供资源。宫廷能够接触远方物品，不表示财富平均分布；宦官政治、宗室清洗和地方征敛同样是统治结构的一部分。971年宋军南下使南汉灭亡，边界变化随后落实为军队裁并、州县接收与财政重组。传统史书偏重宫廷逸事，阅读时应把猎奇叙述与可以核实的制度、战争和区域社会事实分开。\n\n把刘鋹放回区域社会，还要区分三层后果：宫廷和军队怎样作出选择，州县与地方家族怎样执行或抵抗，税役、迁徙和战争又怎样落到普通人身上。正史擅长记录废立、征伐和君臣言论，却很少连续呈现家庭生计；器物、墓葬、碑刻与地方材料可以补充观察，也不能由一件精美遗物反推整个社会繁荣。\n\n因此，刘鋹的长期意义不在给南汉贴上“兴”或“亡”的单一标签，而在辨认个人选择受到哪些军政结构约束，又给既有区域网络带来什么改变。能够确认的事实、基于多种材料的解释与后世形成的评价应分层陈述；材料没有回答的部分，应保留空白而不是用传说补齐。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v122_cssn_military"
-          ],
+          "id": "fd_sh_liu_chang_v335_4",
+          "title": "请和、奉表、出降是三步",
+          "text": "在泷头，南汉使者请和与缓兵，宋军未停止。其后刘鋹向军前递表，潘美派人把使者送开封，南汉仍使保兴等率兵防守。史籍另记刘鋹曾备船拟携财物、宫人入海，宦官乐范一行先乘船离去；当时君主准备离城以及使者奉表，可以在同一次危局并行。马径失败后宫府遭火。二月五日刘鋹素服到白田，由潘美在军前受降。宫府起火先后有异文，至白田和开封接捷报则可据编年分读。",
           "kind": "史实与解读",
-          "events": [
-            "v54_m09"
-          ],
           "people": [
             "fd_sh_liu_chang",
-            "fd_guan_tong"
+            "v335_pan_mei",
+            "v335_wang_ming",
+            "s_taizu"
+          ],
+          "events": [
+            "v335_longtou",
+            "v335_majing",
+            "v335_palace_fire",
+            "v54_m09",
+            "v54_reign_fd_sh_liu_chang_b"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
           ]
         },
         {
-          "id": "fd_sh_liu_chang-v54-5",
-          "title": "史书如何塑造人物",
-          "text": "刘鋹所属的南汉主要依靠《新五代史》十国世家、《资治通鉴》及相关制度、考古材料互校。中原王朝编成的史书常从统一后的正统秩序回看地方政权，对刘鋹的称号、礼仪和兴亡评价可能带有立场。关于刘鋹，本文保留可核对的年代与行动，把史家评论视为解释对象，不将亡国结局倒推成所有早期选择都必然失败。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_sh_liu_chang_v335_5",
+          "title": "为什么白田释放后仍要赴京",
+          "text": "白田的释放是潘美承制行事，刘鋹和官属后来由宋军押送北上，宋廷又在玉津园问焚烧府库等事。五月献俘，刘鋹把重大决策归于龚澄枢等旧臣；这是被问责者当场的陈述。宋廷诛三名宦官，刘鋹及保兴等获得赦免。刘鋹随后封恩赦侯，朝廷给俸和米麦，南汉宫廷生活至此转入宋的官爵秩序。开宝八年南唐灭亡后，刘鋹又获进爵，宋太宗初年升卫国公，980年去世。传记还写他进献以珠结为龙形的鞍辔，当时有人从中引出对亡国的议论，这个故事适宜与朝廷实际下达的封授分别阅读。",
           "kind": "史实与解读",
-          "events": [
-            "v54_m09"
-          ],
           "people": [
             "fd_sh_liu_chang",
-            "fd_guan_tong"
+            "v335_pan_mei",
+            "s_taizu"
+          ],
+          "events": [
+            "v54_m09",
+            "v335_captives"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
+          ]
+        },
+        {
+          "id": "fd_sh_liu_chang_v335_6",
+          "title": "原有礼仪、财政和港口怎样继续",
+          "text": "刘鋹曾加尊南海神为昭明帝，宋接管后降其祀号和服章，又在广州设置市舶司。南汉在旧有港口积累的出海通道在此以前便存在。州县另一项工作是收租额、禁止额外科派及买卖良民。王朝名号结束之后，哪些地方规则继续、哪些另发诏改，能从这批文书逐项查到。原宫库课役户有一部分服役对象随政权而变，州县又可奏除无常额的摊派。各地缴租、尝试开店或受役的人，需要逐项面对任免文书传来的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_sh_liu_chang",
+            "s_taizu",
+            "v335_wang_ming",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_sea_god",
+            "v335_customs",
+            "v335_salt",
+            "v335_grain",
+            "v335_ba_pei"
+          ],
+          "sources": [
+            "v335_long12",
+            "v335_song2",
+            "v335_song481",
+            "v335_xin65",
+            "v335_long9",
+            "v335_long11",
+            "v335_song258"
           ]
         }
       ],
       "sources": [
-        "v54_old",
-        "v54_new",
-        "v54_zztj",
-        "v54_chnm",
-        "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v335_long12",
+        "v335_song2",
+        "v335_song481",
+        "v335_xin65",
+        "v335_long9",
+        "v335_long11",
+        "v335_song258"
       ]
     },
     {
@@ -341635,6 +343257,28 @@
             "fd_nh_jien",
             "fd_nh_liujun"
           ]
+        },
+        {
+          "id": "fd_nh_jien_v335_extension",
+          "title": "监国怎样在二位君主之间交接",
+          "text": "刘继恩和刘继元同母异父，皆被刘钧收为养子。刘继恩在刘钧病中监国，又向辽告丧称嗣。《长编》写他登位后疑郭无为而未能逐，依服丧礼居勤政阁。侯霸荣杀刘继恩，郭即遣兵入阁并迎立继元。郭是否预先指使侯霸荣是史书记下的猜测，继恩死后宋军入境和新君向辽求援可以另据军记录实。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_nh_liujun",
+            "fd_nh_jiyuan",
+            "v335_guo_wuwei"
+          ],
+          "events": [
+            "v54_reign_fd_nh_liujun_b",
+            "v54_reign_fd_nh_jien_b",
+            "v54_reign_fd_nh_jiyuan_a"
+          ],
+          "sources": [
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482"
+          ]
         }
       ],
       "sources": [
@@ -341643,7 +343287,11 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
       ]
     },
     {
@@ -341749,6 +343397,36 @@
           "people": [
             "fd_nh_jiyuan"
           ]
+        },
+        {
+          "id": "fd_nh_jiyuan_v335_extension",
+          "title": "守住晋阳后，如何重新安排对辽使节",
+          "text": "刘继元继位便向辽求援，次年接连受到围城和引水攻势。此前部分赴辽使节因穆宗盛怒不能归国。辽景宗采纳高勋的建议，遣还十六人，另对李弼与刘继文授职并嘱北汉任用。两人返国后又遭疑忌、相继外任。军队相援、使节出入及朝廷用人是三套往来，具体利益并不总是一致。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_nh_jien",
+            "v335_guo_wuwei",
+            "s_liao_jingzong"
+          ],
+          "events": [
+            "v54_reign_fd_nh_jien_b",
+            "v54_reign_fd_nh_jiyuan_a",
+            "v335_liao_accession",
+            "v335_yangqu",
+            "v335_withdraw",
+            "v335_liao_envoys"
+          ],
+          "sources": [
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482",
+            "v335_long10",
+            "v335_long11",
+            "v335_liao7",
+            "v335_liao8",
+            "v335_liao77"
+          ]
         }
       ],
       "sources": [
@@ -341757,7 +343435,15 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77"
       ]
     },
     {
@@ -344870,6 +346556,33 @@
             "v125_cssn_liao_capitals",
             "v63_liao_yiwulushan"
           ]
+        },
+        {
+          "id": "s_liao_jingzong_v335_extension",
+          "title": "守太原的盟援怎样度过辽廷换君",
+          "text": "耶律贤在969年承位，改元保宁。北汉正在承受宋军围太原，辽继续遣师救援。次年高勋请释放先君扣留的北汉使臣，耶律贤遣还十六人并令刘继元任用辽所授职臣。战争、册命、使节在不同渠道运转。阳曲北宋军所遇的一路辽兵和以后继续向晋阳来援的辽兵也应分读。",
+          "kind": "史实与解读",
+          "people": [
+            "s_liao_muzong",
+            "fd_nh_jiyuan"
+          ],
+          "events": [
+            "v335_liao_accession",
+            "v335_yangqu",
+            "v335_withdraw",
+            "v335_liao_envoys"
+          ],
+          "sources": [
+            "v335_long10",
+            "v335_long11",
+            "v335_liao7",
+            "v335_liao8",
+            "v335_liao77",
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482"
+          ]
         }
       ],
       "sources": [
@@ -344877,7 +346590,15 @@
         "v126_liaoshi_8",
         "v55_songshi",
         "v125_cssn_liao_capitals",
-        "v63_liao_yiwulushan"
+        "v63_liao_yiwulushan",
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_long9",
+        "v335_song2",
+        "v335_song482"
       ]
     },
     {
@@ -500792,6 +502513,414 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v335_pan_mei",
+      "title": "潘美：从潭州边防到广州接管",
+      "dek": "由后周军官入宋，久在湖南与岭南一带。南征时主贺州道行营，971年入广州后同知州务并兼市舶使。",
+      "sources": [
+        "v335_song258",
+        "v335_long11",
+        "v335_long12",
+        "v335_song270",
+        "v332_song1"
+      ],
+      "sections": [
+        {
+          "id": "v335_pan_mei_v335_1",
+          "title": "从后周军官到宋初行营都监",
+          "text": "潘美字仲询，大名人。周世宗为开封尹时潘美已事之，显德元年参加高平之战，后来管陕州、永兴等地军务。赵匡胤受禅后，他出谕陕帅袁彦使之入朝，又从征李重进，扬州平后留为巡检。宋朝最初沿用一批周室将校，这些人从出征踏入监军和镇抚等岗位。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_yang_resists"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v335_pan_mei_v335_2",
+          "title": "驻潭州：边境怎样变成南征的起点",
+          "text": "潘美受潭州防御使任命，传中记他拒过南汉对桂阳、江华的兵事，也从丁德裕取郴州。南征时命潘美出贺州道，尹崇珂为副，王明以转运官随军。合兵地点和已有驻防地决定出发路线，山道不能全程仰赖车船。由湖南进入岭南之前，他已经在与南汉接壤的一带驻防。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "fd_sh_liu_chang",
+            "v335_wang_ming"
+          ],
+          "events": [
+            "v335_dispatch"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v335_pan_mei_v335_3",
+          "title": "围贺州时，军粮的人也参与攻城",
+          "text": "本传突出潘美破援兵，王明本传则记王明带运夫填壕逼城，两种叙述写的是同役的不同任务。攻城、截援、保障辎重需要分别布置。贺州克城与十月开封接报还相隔一段时间，对照列传、编年和本纪，能读明行营职位与战功为何分别记录。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "v335_wang_ming",
+            "fd_sh_liu_chang"
+          ],
+          "events": [
+            "v335_hezhou",
+            "v335_he_notice"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v335_pan_mei_v335_4",
+          "title": "韶州之后，再取马径营寨",
+          "text": "从韶州越岭至广州北面，南汉一度递表谈和，仍继续在马径立寨。潘美与王明等议分丁夫间道持炬，宋军乘风起火后夹击。此役的胜负涉及近水通路、营寨材料、选择发起的时刻和预先安排接战。次日到白田，潘美受刘鋹降礼。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "v335_wang_ming",
+            "fd_sh_liu_chang"
+          ],
+          "events": [
+            "v335_shao",
+            "v335_majing",
+            "v54_m09"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v335_pan_mei_v335_5",
+          "title": "受降进城之后，要管哪些州务",
+          "text": "潘美与尹崇珂同知广州。五月获节度使衔时，《长编》仍说同知如故；六月两人兼市舶使，广州通判谢玭兼判官。《宋史》潘美传将进城和兼使并叙，编年文书则让人看到职位分批安排。军将进入新占的州城后，治城和接管港口也成为日常任务。本传又称其后来兼岭南转运使，并处理沿海周思琼聚众事件。港口、州署和驻军的隶属，还要随当地情势再次调整。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "s_taizu",
+            "fd_sh_liu_chang"
+          ],
+          "events": [
+            "v54_m09",
+            "v335_officials",
+            "v335_customs"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v335_pan_mei_v335_6",
+          "title": "怎样用后来的战争读回南征经历",
+          "text": "潘美此后参与取南唐、太原等多次行动，雍熙三年北伐时杨业死于陈家谷，潘美也遭降责。广南的受降与市舶任命另有同时记日，不应从戏曲形象倒推。传记各阶段应按军令、战况和任官逐段读，在古籍对潘美的不同叙法里，行营、州务、转运各有职责。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_pan_mei",
+            "s_taizu",
+            "v335_wang_ming"
+          ],
+          "events": [
+            "v335_majing",
+            "v335_customs"
+          ],
+          "sources": [
+            "v335_song258",
+            "v335_long11",
+            "v335_long12",
+            "v335_song270",
+            "v332_song1"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v335_wang_ming",
+      "title": "王明：送粮、接收户籍与改广南租斗",
+      "dek": "北宋转运官，曾任州县官和幕职。岭南役中负责筹粮、保全簿籍，后为广南转运使并奏改租斗。",
+      "sources": [
+        "v335_song270",
+        "v335_long11",
+        "v335_long12"
+      ],
+      "sections": [
+        {
+          "id": "v335_wang_ming_v335_1",
+          "title": "在军幕中见到粮夫逃散",
+          "text": "王明字如晦，大名成安人，后晋科举未第入幕，先后从药元福、冯晖任事。后周出兵救晋州时，一夜间有许多送粮民夫逃散，药元福拟杀领队官吏。王明以军储尚足、文吏难独制众劝免。这件事见于本传，可见供军运送既靠地方吏，又压在被调发的丁夫身上。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "s_taizu",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_dispatch"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        },
+        {
+          "id": "v335_wang_ming_v335_2",
+          "title": "从县令到荆湖转运",
+          "text": "药元福对其渐疏后，王明自求州县职，曾任清平、郾城令。入宋又任武宁军掌书记，经马士元荐召为左拾遗。后蜀平后任荣州，代归转右补阙，南征前择为荆湖转运使。幕职经验、州县簿书和粮食筹运会在同一个人的仕历中衔接。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "s_taizu"
+          ],
+          "events": [
+            "v335_shu_relief",
+            "v335_dispatch"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        },
+        {
+          "id": "v335_wang_ming_v335_3",
+          "title": "翻越岭道，如何让运粮不中断",
+          "text": "王明随潘美进军，史书称道路艰险、不通舟车的地段依丁夫分段负担。王明传还记他带护送辎重卒和丁夫参与贺州填壕；同役有宋军击援的另一记法。转运官首先要安排存粮和接力，也可能直接被推进围城和临阵军议。连州、韶州和马径一线的进军都需要重新筹送。征书只记从一城到下一城，传记还保留在两地之间有人日夜担运的事实。口粮供应没有因地方城池相继归降而停止。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "v335_pan_mei",
+            "fd_sh_liu_chang"
+          ],
+          "events": [
+            "v335_dispatch",
+            "v335_hezhou"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        },
+        {
+          "id": "v335_wang_ming_v335_4",
+          "title": "每下一郡，先保什么",
+          "text": "《长编》和本传都提到每下郡邑，先收户籍、保护仓库。税户名簿决定后来由谁输纳，仓害或毁簿会让官军补给及地方税收一同受损。马径作战时他又助议夜用火炬。广州陷后晋为秘书少监，领韶州刺史及广南转运，行营事务逐渐转成地方民政。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "s_taizu",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_majing",
+            "v335_wang_transport"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        },
+        {
+          "id": "v335_wang_ming_v335_5",
+          "title": "把租粮和耗米分开核对",
+          "text": "王明奏说南汉曾用容量较大的斗收租，名下一石实至一石八斗。宋下令广南使用省斗，仍准每石另输二升鼠雀耗。变动同时触及量器和附加粮，不能只按账上的石数算百姓减了多少。本传把他到各地查访杂敛的任职与这一处理相连。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "s_taizu"
+          ],
+          "events": [
+            "v335_grain",
+            "v335_salt",
+            "v335_ba_pei"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        },
+        {
+          "id": "v335_wang_ming_v335_6",
+          "title": "转运经验怎样沿江延伸",
+          "text": "王明后在南唐战事中负责池州至岳州江路巡检战棹部署，参与拦截由上流赴援金陵的水军；之后安抚诸郡，宋太宗朝又掌三司和盐铁等事。相同的官员在岭南要用丁夫越岭，在江南需要布置战船、仓储和江路，运输问题随地理条件变化。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_wang_ming",
+            "s_taizu",
+            "v335_pan_mei"
+          ],
+          "events": [
+            "v335_wang_transport",
+            "v335_customs"
+          ],
+          "sources": [
+            "v335_song270",
+            "v335_long11",
+            "v335_long12"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v335_guo_wuwei",
+      "title": "郭无为：北汉宰相与两次易主",
+      "dek": "青州人，曾为道士，刘钧时同掌机密。968年参与北汉易主，次年宋军围太原期间被刘继元处死。",
+      "sources": [
+        "v335_song482",
+        "v335_long9",
+        "v335_long10"
+      ],
+      "sections": [
+        {
+          "id": "v335_guo_wuwei_v335_1",
+          "title": "青州道士何以受召入晋阳",
+          "text": "《宋史》称郭无为青州千乘人，初为道士，曾隐武当，后到太原抱腹山。后汉乾祐年间郭威征河中时，他曾到军门求见而未入幕。刘钧援李筠失败后需要筹谋对宋防务，段常为其荐郭。传中这些前事解释一位未从河东军功起家的士人如何进入太原朝廷。荐举者段常与北汉朝廷里原有的汉臣、军将和来自地方的文士共事，郭问策得用之后也很快卷入他们的冲突。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "fd_nh_liujun"
+          ],
+          "events": [
+            "v332_ze_lu",
+            "v54_reign_fd_nh_liujun_b"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        },
+        {
+          "id": "v335_guo_wuwei_v335_2",
+          "title": "宰相和枢密使可以由一人兼领",
+          "text": "郭无为由谏议大夫入北汉，升吏部侍郎、参议中书事，与赵文度不协。段常被杀后，刘钧授郭左仆射、同平章事并兼枢密使，府中多事交由他办理。这组任官显示宰相如何同时握民政、机密和军事意见，围城时其举动会波及守军部署。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "fd_nh_liujun",
+            "fd_nh_jiyuan"
+          ],
+          "events": [
+            "v54_reign_fd_nh_liujun_b",
+            "v335_guo_death"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        },
+        {
+          "id": "v335_guo_wuwei_v335_3",
+          "title": "刘钧病中，为谁交托后事",
+          "text": "刘钧问过刘继恩能否承家事，列传与编年记郭的回应有别。《长编》说郭未答，《宋史》说郭赞同刘钧忧虑。刘钧病中以刘继恩监国，仍召郭无为托付后事。受托者与继承者之间并非一支固定集团，继恩掌政之后对郭无为日益戒备。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "fd_nh_liujun",
+            "fd_nh_jien"
+          ],
+          "events": [
+            "v54_reign_fd_nh_liujun_b",
+            "v54_reign_fd_nh_jien_b"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        },
+        {
+          "id": "v335_guo_wuwei_v335_4",
+          "title": "侯霸荣之死留下了什么疑点",
+          "text": "968年九月，侯霸荣杀刘继恩，郭派兵登屋杀侯及其同党，迎立刘继元。从史书叙述可知郭控制了事后迎立，史书同时留有郭授意行弑以灭口的传闻。疑说不能为所记行动补齐因果，也无法凭事后受益就判定谁先发起。北汉当时仍须立即向辽告知易主并请兵。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "fd_nh_jien",
+            "fd_nh_jiyuan"
+          ],
+          "events": [
+            "v54_reign_fd_nh_jien_b",
+            "v54_reign_fd_nh_jiyuan_a"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        },
+        {
+          "id": "v335_guo_wuwei_v335_5",
+          "title": "水攻之前，夜出太原为什么中止",
+          "text": "郭请领兵夜出，刘继元派刘继业、郭守斌等随行。《长编》写途中风雨，随行部队退散或迷途，队伍返回城里。编年史和列传都以欲奔宋解释他的举动，但其部并未脱离太原。可以确认的是夜出未成，宫廷和军营对其举动都有怀疑。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "s_taizu",
+            "fd_nh_jiyuan"
+          ],
+          "events": [
+            "v335_taizu_march",
+            "v335_breach",
+            "v335_guo_death"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        },
+        {
+          "id": "v335_guo_wuwei_v335_6",
+          "title": "劝降以后，北汉仍守了多久",
+          "text": "汾水入城而后被堵，郭再劝刘继元出降，卫德贵指其反状，郭被杀。太原没有随宰相之死立即失守，宋遭遇后续辽援、暑雨和粮运压力而撤。郭的履历至此结束，北汉政权却延续至979年。把人的结局与政权的结局分开，能看出这次围城后双方军政还在重新布置。",
+          "kind": "史实与解读",
+          "people": [
+            "v335_guo_wuwei",
+            "s_taizu",
+            "fd_nh_jiyuan"
+          ],
+          "events": [
+            "v335_guo_death",
+            "v335_withdraw",
+            "v335_migrate"
+          ],
+          "sources": [
+            "v335_song482",
+            "v335_long9",
+            "v335_long10"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -544454,6 +546583,135 @@
         "v334_song255",
         "v334_song479"
       ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v335_pan_mei",
+      "role": "征岭南的行营都部署，入广州后兼市舶使",
+      "inverse": "任其领兵出贺州并接管广州的宋帝",
+      "period": "五代宋初",
+      "note": "征岭南的行营都部署，入广州后兼市舶使",
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_long12",
+        "v335_song186",
+        "v335_port"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v335_wang_ming",
+      "role": "随军转运、后任广南转运使",
+      "inverse": "任其为广南转运官并准改租斗的宋帝",
+      "period": "五代宋初",
+      "note": "随军转运、后任广南转运使",
+      "sources": [
+        "v335_long12",
+        "v335_song270"
+      ]
+    },
+    {
+      "from": "fd_sh_liu_chang",
+      "to": "v335_pan_mei",
+      "role": "破岭南防线、在白田受降的宋将",
+      "inverse": "在白田行降礼的南汉君主",
+      "period": "五代宋初",
+      "note": "破岭南防线、在白田受降的宋将",
+      "sources": [
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65"
+      ]
+    },
+    {
+      "from": "fd_sh_liu_chang",
+      "to": "v335_wang_ming",
+      "role": "征岭南时负责转运、参与马径军议",
+      "inverse": "其在位末期王明入岭南筹运，后来奏改前朝租斗",
+      "period": "五代宋初",
+      "note": "征岭南时负责转运、参与马径军议",
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_long11"
+      ]
+    },
+    {
+      "from": "v335_pan_mei",
+      "to": "v335_wang_ming",
+      "role": "同赴岭南的转运使、在马径共同筹画",
+      "inverse": "随其行营南下的宋军主将",
+      "period": "五代宋初",
+      "note": "同赴岭南的转运使、在马径共同筹画",
+      "sources": [
+        "v335_long12",
+        "v335_song270",
+        "v335_song258"
+      ]
+    },
+    {
+      "from": "fd_nh_liujun",
+      "to": "v335_guo_wuwei",
+      "role": "晚年任命的北汉宰相兼枢密使",
+      "inverse": "延召郭无为并托付后事的北汉君主",
+      "period": "五代宋初",
+      "note": "晚年任命的北汉宰相兼枢密使",
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ]
+    },
+    {
+      "from": "fd_nh_jien",
+      "to": "v335_guo_wuwei",
+      "role": "刘继恩遇弑后遣兵入阁的北汉宰相",
+      "inverse": "遇弑后郭无为杀行弑者并拥立其弟的北汉君主",
+      "period": "五代宋初",
+      "note": "刘继恩遇弑后遣兵入阁的北汉宰相",
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ]
+    },
+    {
+      "from": "fd_nh_jiyuan",
+      "to": "v335_guo_wuwei",
+      "role": "参与迎立刘继元、围城时获罪的宰相",
+      "inverse": "继位后继续任郭无为为相而后杀之的君主",
+      "period": "五代宋初",
+      "note": "参与迎立刘继元、围城时获罪的宰相",
+      "sources": [
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
+      ]
+    },
+    {
+      "from": "s_liao_jingzong",
+      "to": "fd_nh_jiyuan",
+      "role": "太原被围时遣使和遣兵的辽帝所援北汉君主",
+      "inverse": "即位后救援太原并遣还北汉使节的辽帝",
+      "period": "五代宋初",
+      "note": "太原被围时遣使和遣兵的辽帝所援北汉君主",
+      "sources": [
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_song482"
+      ]
     }
   ],
   "dynasties": [
@@ -547336,6 +549594,50 @@
             "v334_obj_stonework",
             "v334_obj_fragment"
           ]
+        },
+        {
+          "id": "fd-taiyuan-succession-968-969",
+          "title": "北汉的两次继位与太原之围",
+          "text": "刘钧病重时令养子刘继恩监国，也向郭无为交托后事。刘继恩即位前向辽告丧称嗣，九月在勤政阁被侯霸荣所杀。郭无为遣兵杀侯，迎立刘继元。刘继元是继恩同母异父之弟，亦为刘钧养子。是否有人指使侯霸荣仍是疑案，北汉随后命将守团柏谷、向辽求兵则见于编年记载。\n\n宋先攻汾河一带，次年赵匡胤亲征，分路围太原和遮断辽援。守方曾被汾水冲穿外壁，用草与障碍塞堵。刘继元杀主张降宋的郭无为，城中仍能调兵，宋军最终撤围。太原城墙里面是宫廷和军队，外围还有耕地、村落、道路及仓场。战争使宋军强迁当地万余户，户口迁移早于太原易主。\n\n967至971年的变化有先后也有交叉。北汉政权风雨中延续，辽整体易君亦继续保有军事干预能力，宋朝转而将新行营布在荆湖与岭南之间。一条太原时间线无法概括江南或岭南同时所经历的政治变化。",
+          "sources": [
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482",
+            "v335_long10",
+            "v335_long11",
+            "v335_liao7",
+            "v335_liao8",
+            "v335_liao77"
+          ],
+          "readings": [
+            "v335_obj_succession",
+            "v335_obj_siege"
+          ]
+        },
+        {
+          "id": "fd-southern-han-port-and-palace-970-971",
+          "title": "从贺州军报到广州宫署",
+          "text": "宋以潘美领贺州道行营，王明转运，秋间取贺州。十月开封得捷奏，前线已继续沿山道南下。韶州在开宝三年旧历十二月破阵，换算已入公元971年，随后英、雄二州失守。刘鋹遣人向潘美请和，战线仍推进到马径营寨。竹木营寨经夜火被破，宋军次日抵白田，刘鋹出见。\n\n宫府曾遭焚，确切的前后次序在史书中有异。广州的南越国宫署遗址保留了五代南汉宫殿基址，建筑的时代由地层及考古遗物判定。在同一地点，西汉南越的石构水渠仍能看到，二者的营造年代相隔甚久。读这一段广州历史时，军报与发掘材料各自回答不同问题。\n\n国博著录的乾亨重宝铅钱属于南汉更早阶段，能看到铅质、面文与背记。它连起宫城之外的地方财政和市场。港口早已在用，宋随后设新官署。由钱币与宫殿进入这段历史，可看到军事接收之外的城市层次。",
+          "sources": [
+            "v335_long11",
+            "v335_long12",
+            "v335_song258",
+            "v335_song481",
+            "v335_xin65",
+            "v335_palace",
+            "v335_strata",
+            "v335_long12",
+            "v335_coin",
+            "v335_port"
+          ],
+          "readings": [
+            "v335_obj_march",
+            "v335_obj_surrender",
+            "v335_obj_palace",
+            "v335_obj_coin",
+            "v335_obj_port"
+          ]
         }
       ],
       "sources": [
@@ -547554,7 +549856,23 @@
         "v334_song479",
         "v334_nmc",
         "v334_dpm",
-        "v334_long7"
+        "v334_long7",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_palace",
+        "v335_strata",
+        "v335_coin",
+        "v335_port"
       ]
     },
     {
@@ -547781,6 +550099,46 @@
             "v334_obj_officials",
             "v334_obj_money"
           ]
+        },
+        {
+          "id": "slxj-taiyuan-liao-war-968-970",
+          "title": "太原围城、辽援与宋军撤退",
+          "text": "赵匡胤即位后既派兵进荆湖和后蜀，也曾两次进攻河东。968年北汉两度更换君主，宋将李继勋、何继筠等从汾河进兵。翌年赵匡胤出开封亲征，分兵截击北汉与辽之间的通路，围军又筑堤动水。辽穆宗在同年被弑，耶律贤登位后仍遣将救援。《辽史》景宗本纪及耶律屋质传提供辽侧的即位和遣兵记载，可为宋军的奏报提供另一观察位置。\n\n守方遇到两层压力。一是城围已久，需堵进水处，还要应付宋军舟楫、弩手与各营。二是北汉宫廷就郭无为请夜出和劝降出现纷争。郭被杀后，北汉一边守城一边依靠后续辽援。宋营患病，暑雨使道路和粮运更难维持，赵普也支持回师。撤军前宋令太原民万余家到其他地区，拨给粮食并发兵送行。\n\n宋朝北撤时留兵镇、潞，削减北汉的人力和粮饷来源；辽则遣还先前被扣的北汉使臣并要求任用其中两人。经过一年的城战后，各方仍要处理驻防与人户、朝廷里的职位和出入两国的使节。970年宋廷又从湖南筹办征岭南的粮运，两战区的局势并行，也让先南后北的说法需要逐次军令来理解。",
+          "sources": [
+            "v335_long9",
+            "v335_long10",
+            "v335_song2",
+            "v335_song482",
+            "v335_long10",
+            "v335_long11",
+            "v335_liao7",
+            "v335_liao8",
+            "v335_liao77",
+            "v335_long11"
+          ],
+          "readings": [
+            "v335_obj_succession",
+            "v335_obj_siege",
+            "v335_obj_march"
+          ]
+        },
+        {
+          "id": "slxj-guangzhou-ports-and-taxes-971",
+          "title": "广州入宋之后的港口和州县",
+          "text": "刘鋹出降后，旧都如何恢复地方文书运转、管理商税和接受租粮，仍需许多道分头下达的任命。朝廷先赦广南州县，免旧欠租并令开仓赈饥。潘美、尹崇珂同知广州，王明负责转运，又有官自荆湖等地来担任岭南州通判。州县官要核对属户、仓粮与受税的种类，有的规定按荆湖先例施行，如商税和盐法；酒曲仍依旧不禁。\n\n与州县税额相连的是量器。王明说南汉原为大量，名称一石实际达一石八斗。宋令用省斗，另列每石二升的鼠雀耗。旧有的宫库课役户则放归所属州县，并有两年复免。州县的役户管辖与纳粮标准在这一年先后调整。是否已经全面落实，还需核对各地官员奏报。邕州所奏十数项旧白配可以看出，朝廷收到逐州的杂派清单后仍须逐项处理。\n\n市舶官的首次任命也依托广州州署，潘美、尹崇珂兼使，通判谢玭兼判官。广州此前已经有通航传统，宋代新置官署以接管后既有州官办理海舶事务。前一天颁的是南海神祀号和服章，次日才是市舶。后世多口岸制度和各种贸易账目自有不同形成时间，不能由971年的一纸任命推得全部。港口与州县的前后诏令可以并读。",
+          "sources": [
+            "v335_long12",
+            "v335_song270",
+            "v335_long12",
+            "v335_song186",
+            "v335_port",
+            "v335_song481"
+          ],
+          "readings": [
+            "v335_obj_civic",
+            "v335_obj_port",
+            "v335_obj_coin"
+          ]
         }
       ],
       "sources": [
@@ -547855,7 +550213,20 @@
         "v334_long7",
         "v334_song2",
         "v334_song263",
-        "v334_song255"
+        "v334_song255",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_long12",
+        "v335_song270",
+        "v335_song186",
+        "v335_port",
+        "v335_song481"
       ]
     },
     {
@@ -559016,7 +561387,9 @@
         "v333_nie_chongyi",
         "v333_dou_yi",
         "v334_wang_quanbin",
-        "v334_lu_yuqing"
+        "v334_lu_yuqing",
+        "v335_pan_mei",
+        "v335_wang_ming"
       ],
       "events": [
         "v43s_chenqiao",
@@ -559081,7 +561454,36 @@
         "v334_archives",
         "v334_salaries",
         "v334_joint_sign",
-        "v334_route_relief"
+        "v334_route_relief",
+        "v335_shu_relief",
+        "v335_shu_hearing",
+        "v335_shu_restore",
+        "v335_shu_awards",
+        "v54_reign_fd_nh_jiyuan_a",
+        "v335_era",
+        "v335_taizu_march",
+        "v335_jin_water",
+        "v335_yangqu",
+        "v335_breach",
+        "v335_withdraw",
+        "v335_migrate",
+        "v335_dispatch",
+        "v335_he_notice",
+        "v335_court_households",
+        "v335_iron",
+        "v54_m09",
+        "v54_reign_fd_sh_liu_chang_b",
+        "v335_lingnan_amnesty",
+        "v335_market_ruling",
+        "v335_port_envoy",
+        "v335_salt",
+        "v335_officials",
+        "v335_captives",
+        "v335_wang_transport",
+        "v335_sea_god",
+        "v335_customs",
+        "v335_grain",
+        "v335_ba_pei"
       ],
       "sources": [
         "v43s_ss001",
@@ -559115,7 +561517,24 @@
         "v334_song255",
         "v334_song479",
         "v334_long7",
-        "v334_nmc"
+        "v334_nmc",
+        "v335_long8",
+        "v335_song2",
+        "v335_long9",
+        "v335_long10",
+        "v335_song482",
+        "v54_new",
+        "v54_zztj",
+        "v335_liao8",
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_song481",
+        "v335_xin65",
+        "v335_song270",
+        "v335_coin",
+        "v335_song186",
+        "v335_port"
       ],
       "note": ""
     },
@@ -566627,7 +569046,9 @@
         "fd_guan_tong",
         "fd_nt_jing",
         "fd_wy_hongchu",
-        "fd_ls_mengchang"
+        "fd_ls_mengchang",
+        "v335_pan_mei",
+        "v335_wang_ming"
       ],
       "events": [
         "v54_m09",
@@ -566635,12 +569056,36 @@
         "v54_reign_fd_sh_liu_chang_a",
         "v54_reign_fd_sh_liu_chang_b",
         "v54_c06",
-        "v54_e09"
+        "v54_e09",
+        "v335_pan_removed",
+        "v335_dispatch",
+        "v335_hezhou",
+        "v335_zhao_gui",
+        "v335_lian",
+        "v335_shao",
+        "v335_ying_xiong",
+        "v335_longtou",
+        "v335_majing",
+        "v335_palace_fire",
+        "v335_captives",
+        "v335_sea_god"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v335_long9",
+        "v335_song481",
+        "v335_long11",
+        "v335_long12",
+        "v335_song258",
+        "v335_xin65",
+        "v335_song270",
+        "v335_palace",
+        "v335_strata",
+        "v335_song2",
+        "v335_song186",
+        "v335_port"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -566703,7 +569148,8 @@
       "people": [
         "fd_nh_liumin",
         "fd_nh_jien",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "v335_guo_wuwei"
       ],
       "events": [
         "v54_reign_fd_nh_liujun_a",
@@ -566739,7 +569185,11 @@
         "v334_long6",
         "v334_song2",
         "v334_song255",
-        "v334_song479"
+        "v334_song479",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -566755,16 +569205,22 @@
       "people": [
         "fd_nh_liujun",
         "fd_nh_jiyuan",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "v335_guo_wuwei"
       ],
       "events": [
         "v54_reign_fd_nh_jien_a",
         "v54_reign_fd_nh_jien_b",
-        "v54_reign_fd_nh_jiyuan_a"
+        "v54_reign_fd_nh_jiyuan_a",
+        "v54_reign_fd_nh_liujun_b"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -566780,7 +569236,9 @@
       "people": [
         "fd_nh_jien",
         "fd_zhuwen",
-        "fd_yougui"
+        "fd_yougui",
+        "v335_guo_wuwei",
+        "s_liao_jingzong"
       ],
       "events": [
         "v54_m10",
@@ -566788,12 +569246,30 @@
         "v54_reign_fd_nh_jiyuan_a",
         "v54_reign_fd_nh_jiyuan_b",
         "v54_c08",
-        "v54_e10"
+        "v54_e10",
+        "v54_reign_fd_nh_jien_b",
+        "v335_taizu_march",
+        "v335_liao_accession",
+        "v335_jin_water",
+        "v335_yangqu",
+        "v335_breach",
+        "v335_guo_death",
+        "v335_withdraw",
+        "v335_migrate",
+        "v335_liao_envoys"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v335_long9",
+        "v335_long10",
+        "v335_song2",
+        "v335_song482",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -567040,7 +569516,8 @@
         "v331_tang_liao",
         "v332_qianning",
         "v54_m08",
-        "v332_xiong_ba"
+        "v332_xiong_ba",
+        "v335_liao_accession"
       ],
       "sources": [
         "v55_liaoshi",
@@ -567069,7 +569546,13 @@
         "v332_c294",
         "v332_old119",
         "v332_liao",
-        "v332_song484"
+        "v332_song484",
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_song482"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
@@ -567086,7 +569569,8 @@
         "s_taizong",
         "s_liao_muzong",
         "s_liao_shengzong",
-        "s_liao_taizu"
+        "s_liao_taizu",
+        "fd_nh_jiyuan"
       ],
       "events": [
         "v55_m01",
@@ -567095,14 +569579,22 @@
         "v55_reign_s_liao_shengzong_a",
         "v43s_palace_exam",
         "v55_s02",
-        "v99s_liao_jingzong_economy"
+        "v99s_liao_jingzong_economy",
+        "v335_liao_accession",
+        "v335_liao_envoys"
       ],
       "sources": [
         "v55_liaoshi",
         "v55_songshi",
         "v43s_ss003",
         "v43s_ss155",
-        "v55_kaogu"
+        "v55_kaogu",
+        "v335_long10",
+        "v335_long11",
+        "v335_liao7",
+        "v335_liao8",
+        "v335_liao77",
+        "v335_song482"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
