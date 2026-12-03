@@ -1,5 +1,5 @@
 {
-  "version": 268,
+  "version": 269,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -30232,7 +30232,9 @@
         "v294_ann",
         "v294_pei",
         "v294_chron",
-        "v294_stele"
+        "v294_stele",
+        "v295_ann",
+        "v295_chron"
       ]
     },
     {
@@ -30430,7 +30432,9 @@
         "v287_chron",
         "v294_ann",
         "v294_chron",
-        "v294_cui"
+        "v294_cui",
+        "v295_ann",
+        "v295_huiyao"
       ]
     },
     {
@@ -31200,7 +31204,11 @@
         "v293_later",
         "v293_cave156",
         "v293_cave17",
-        "v293_cave94"
+        "v293_cave94",
+        "v295_land",
+        "v295_land_back",
+        "v295_census_catalog",
+        "v295_census_compare"
       ]
     },
     {
@@ -31219,7 +31227,10 @@
         "v293_cave17",
         "v293_cave156",
         "v293_tibet",
-        "v293_ann"
+        "v293_ann",
+        "v295_census_catalog",
+        "v295_census_compare",
+        "v295_census_paper"
       ]
     },
     {
@@ -31402,6 +31413,106 @@
         "v294_chron",
         "v294_compare",
         "v293_ann"
+      ]
+    },
+    {
+      "id": "t_zhengguang_tang",
+      "name": "郑光",
+      "call": "孝明郑太后之弟，宣宗舅父",
+      "summary": "由金吾将军出领平卢、河中。所得鄠县及云阳庄田曾议免税，魏謩等提出异议，朝廷最后命依例供税。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v295_rang",
+        "v292_hou",
+        "v293_wei_ao",
+        "v295_rang_new"
+      ]
+    },
+    {
+      "id": "t_bixian_tang",
+      "name": "毕諴",
+      "call": "曾任翰林学士、邠宁节度使",
+      "summary": "郓州须昌人，曾在杜悰幕府供职。宣宗朝由刑部侍郎出镇邠宁，负责在北边处置军务与招抚。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v295_bi",
+        "v295_ann",
+        "v295_chron",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "t_lijingrang",
+      "name": "李景让",
+      "call": "曾掌贡举、吏部与御史台",
+      "summary": "出自太原李氏，历地方军镇与中书、礼部。宣宗朝宣问论恐热、入为吏部尚书，后来又就皇帝舅父的丧礼进谏。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v295_rang",
+        "v295_rang_new",
+        "v295_ann",
+        "v295_chron",
+        "v292_hou",
+        "v293_chron",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "id": "t_lishangyin",
+      "name": "李商隐",
+      "call": "晚唐诗人，曾为东川幕府执笔",
+      "summary": "字义山。早年得令狐楚赏识，后历县尉、校书与地方幕职。大中年间在梓州柳仲郢幕，留下诗歌及多种表启文字。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poems",
+        "v295_poem_variants",
+        "v295_poet_study"
+      ]
+    },
+    {
+      "id": "t_liutong_tang",
+      "name": "刘潼",
+      "call": "京兆少尹，曾奉命到果州招谕",
+      "summary": "宣宗朝奉使到果州向聚众者传宣赦意。此后军队继续进讨，招降的承诺未能成为结局。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v295_chron",
+        "v295_tong",
+        "v293_chron"
       ]
     }
   ],
@@ -45967,6 +46078,120 @@
       "title": "故宫博物院·圭峰定慧禅师碑",
       "url": "https://www.dpm.org.cn/collection/impres/234182.html",
       "note": "著录明拓本及图版。原碑大中九年立，裴休撰并书，柳公权篆额，邵建初刻字。"
+    },
+    {
+      "id": "v295_ann",
+      "title": "《旧唐书》卷十八下·大中六至八年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下#大中六年",
+      "note": "载国舅田租、常平义仓、平赃月估、张戣进书、崔铉和魏謩修史。"
+    },
+    {
+      "id": "v295_chron",
+      "title": "《资治通鉴》卷二百四十九·大中六至八年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷249",
+      "note": "载郑光庄田、河东整顿、僧尼给牒、度支年报、元会及甘露旧案。"
+    },
+    {
+      "id": "v295_land",
+      "title": "《敦煌学》第二十六期·东榆算会和众年使算会",
+      "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/52daa438-9b94-46cf-98e8-2565c70a3bc4.pdf#page=27",
+      "note": "据S.6235录文，见大中六年四月李安定验看生荒，附前缺与地块四至。"
+    },
+    {
+      "id": "v295_census",
+      "title": "《敦煌学》第二十六期·敦煌寺窟算会释读",
+      "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/52daa438-9b94-46cf-98e8-2565c70a3bc4.pdf#page=28",
+      "note": "录寺窟抄帐文书与往年算会；文中藏号依国际敦煌项目目录核正。"
+    },
+    {
+      "id": "v295_census_compare",
+      "title": "《敦煌学》·归义军佛教寺院田产研究",
+      "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/6d96ae63-19e2-429f-a411-e584d6d8114a.pdf#page=25",
+      "note": "录咸通四年寺窟算会文书，据癸酉推回853年，所录馆藏号为S.1947。"
+    },
+    {
+      "id": "v295_census_paper",
+      "title": "《政大中文学报》第三十六期·敦煌出家类赞歌",
+      "url": "https://bdcl.nccu.edu.tw/uploads/chapter_file/file/6499cbd836737600804fed51/%E6%95%A6%E7%85%8C_%E5%87%BA%E5%AE%B6_%E9%A1%9E%E8%AE%9A%E6%AD%8C%E6%8A%84%E5%AF%AB%E6%A8%A3%E8%B2%8C%E8%88%87%E6%87%89%E7%94%A8_.pdf#page=6",
+      "note": "据S.1947正反面考察两篇赞歌和寺窟账簿的用纸。"
+    },
+    {
+      "id": "v295_census_catalog",
+      "title": "国际敦煌项目藏品目录·Or.8210/S.1947",
+      "url": "https://idp.bl.uk/collection/715A2C1A66F54EA18BF76FBEA45997E9/",
+      "note": "英国图书馆斯坦因敦煌写卷目录，寺窟算会文书在背面。"
+    },
+    {
+      "id": "v295_land_back",
+      "title": "《唐史论丛》·归义军初期的户口与田地文书",
+      "url": "https://tslc.cbpt.cnki.net/portal/journal/portal/client/paper/3215c359c938be0403679852ef756c91",
+      "note": "列S.6235背面唐君盈申报户口田地状，系于大中六年。"
+    },
+    {
+      "id": "v295_tong",
+      "title": "《新唐书》卷一百四十九·刘潼",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷149#暹孫_潼",
+      "note": "附刘晏传，载刘潼供军、果州奉使和后来出任各镇。"
+    },
+    {
+      "id": "v295_ann_new",
+      "title": "《新唐书》卷八·宣宗本纪",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷008",
+      "note": "记雍王名渼，六月卒；怀、昭、康三王受封列大中八年。"
+    },
+    {
+      "id": "v295_bi",
+      "title": "《旧唐书》卷一百七十七·毕諴",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷177#畢諴",
+      "note": "载随杜悰入幕、入翰林、镇邠宁、整修降户登记及懿宗朝入相。"
+    },
+    {
+      "id": "v295_rang",
+      "title": "《旧唐书》卷一百八十七下·李景让",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷187下",
+      "note": "李景让附见李憕传，载科举、吏部任职及奏减郑光卒后的停朝日数。"
+    },
+    {
+      "id": "v295_rang_new",
+      "title": "《新唐书》卷一百七十七·李景让",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷177#李景讓",
+      "note": "载李景让母家事、诸州官历、贡举及任御史大夫时的奏议。"
+    },
+    {
+      "id": "v295_huiyao",
+      "title": "《唐会要》四库提要",
+      "url": "https://zh.wikisource.org/wiki/唐會要",
+      "note": "叙苏冕《会要》、崔铉监修《续会要》和宋初王溥编书的关系。"
+    },
+    {
+      "id": "v295_poet",
+      "title": "《旧唐书》卷一百九十下·李商隐",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷190下#李商隱",
+      "note": "载令狐楚、王茂元、郑亚、柳仲郢几段仕历及文章著录。"
+    },
+    {
+      "id": "v295_poet_new",
+      "title": "《新唐书》卷二百零三·李商隐",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷203#李商隱",
+      "note": "可对校李商隐在令狐楚等幕府与晚年幕职，注意传记评价。"
+    },
+    {
+      "id": "v295_poems",
+      "title": "李商隐《夜雨寄北》",
+      "url": "https://zh.wikisource.org/wiki/夜雨寄北",
+      "note": "传世诗文可对读题名、寄远者、巴山与西窗等意象。"
+    },
+    {
+      "id": "v295_poem_variants",
+      "title": "《中正汉学研究》·《夜雨寄北》的题名异文",
+      "url": "https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/35_02.pdf#page=15",
+      "note": "颜崑阳讨论姜道生刊本《夜雨寄内》异题及收诗人解释。"
+    },
+    {
+      "id": "v295_poet_study",
+      "title": "安徽师范大学中国诗学研究中心·李商隐梓府时期",
+      "url": "https://sx.ahnu.edu.cn/info/1011/2214.htm",
+      "note": "刘跃进介绍刘学锴的编年研究，引用梓府经历起讫与幕府写作的分析。"
     }
   ],
   "relations": [
@@ -52997,14 +53222,19 @@
         "v293_chron",
         "v293_later",
         "v293_tibet",
-        "v293_cave156"
+        "v293_cave156",
+        "v295_land",
+        "v295_census_catalog",
+        "v295_census_compare"
       ],
       "objects": [
         "v293_obj_passes",
         "v293_obj_settlement",
         "v293_obj_shazhou",
         "v293_obj_cave156",
-        "v293_obj_cave17"
+        "v293_obj_cave17",
+        "v295_obj_lands",
+        "v295_obj_cave"
       ],
       "sortYear": 848,
       "peopleRoles": {
@@ -83731,7 +83961,10 @@
         "v293_qi",
         "v294_ann",
         "v294_sun",
-        "v294_chron"
+        "v294_chron",
+        "v295_ann",
+        "v295_chron",
+        "v295_huiyao"
       ],
       "kind": "政策与文化",
       "category": "文化",
@@ -83744,7 +83977,10 @@
         "v293_obj_verdict",
         "v294_obj_temple",
         "v294_obj_law",
-        "v294_obj_history"
+        "v294_obj_history",
+        "v295_obj_temple",
+        "v295_obj_law",
+        "v295_obj_books"
       ]
     },
     {
@@ -83768,7 +84004,9 @@
         "v293_chron",
         "v294_ann",
         "v294_pei",
-        "v294_chron"
+        "v294_chron",
+        "v295_ann",
+        "v295_chron"
       ],
       "kind": "财政与交通",
       "category": "经济",
@@ -83780,7 +84018,10 @@
         "v293_obj_accounts",
         "v294_obj_boats",
         "v294_obj_accounts",
-        "v294_obj_animals"
+        "v294_obj_animals",
+        "v295_obj_revenue",
+        "v295_obj_estates",
+        "v295_obj_grain"
       ]
     },
     {
@@ -170322,12 +170563,16 @@
       "objects": [
         "v293_obj_shazhou",
         "v293_obj_cave156",
-        "v293_obj_cave17"
+        "v293_obj_cave17",
+        "v295_obj_lands",
+        "v295_obj_cave"
       ],
       "sources": [
         "v293_ann",
         "v293_later",
-        "v293_cave156"
+        "v293_cave156",
+        "v295_land",
+        "v295_census_catalog"
       ]
     },
     {
@@ -170897,12 +171142,16 @@
       },
       "objects": [
         "v294_obj_boats",
-        "v255_obj_grain_letter"
+        "v255_obj_grain_letter",
+        "v295_obj_revenue",
+        "v295_obj_grain"
       ],
       "sources": [
         "v294_ann",
         "v294_chron",
-        "v294_pei"
+        "v294_pei",
+        "v295_ann",
+        "v295_chron"
       ]
     },
     {
@@ -170975,11 +171224,13 @@
       },
       "objects": [
         "v294_obj_law",
-        "v43t_tanglaw"
+        "v43t_tanglaw",
+        "v295_obj_law"
       ],
       "sources": [
         "v294_ann",
-        "v294_liu"
+        "v294_liu",
+        "v295_ann"
       ]
     },
     {
@@ -171229,12 +171480,14 @@
         "t_sunqiao_tang": "先前奏请节制修寺"
       },
       "objects": [
-        "v294_obj_temple"
+        "v294_obj_temple",
+        "v295_obj_temple"
       ],
       "sources": [
         "v294_chron",
         "v292_xuan",
-        "v294_sun"
+        "v294_sun",
+        "v295_chron"
       ]
     },
     {
@@ -171431,6 +171684,1104 @@
       "sources": [
         "v294_stele",
         "v294_pei"
+      ]
+    },
+    {
+      "id": "v295_qin_tianxiong",
+      "year": "大中六年正月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "薛逵由陇州防御使转领秦州、天雄军",
+      "body": "旧纪正月命薛逵为秦州刺史、天雄军使，兼秦、成两州经略。此时距接收秦州已两年多。",
+      "impact": "849年进驻、850年隶凤翔和852年设置军职可以依次读。秦、成两州经略是这次任命的地域。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_border",
+        "v293_obj_passes"
+      ],
+      "sources": [
+        "v295_ann",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "v295_chicken_hill",
+      "year": "大中六年二月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王贄弘在鸡山进讨，编年记告平",
+      "body": "《资治通鉴》承接大中五年蓬、果间聚众及出兵记载，二月列王贄弘平鸡山。",
+      "impact": "同卷另记果州招谕没有拦住后来的官军行动。地方招抚与军事报捷可分别查。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liutong_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liutong_tang": "另奉使到果州"
+      },
+      "objects": [
+        "v295_obj_appeals"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_tong"
+      ]
+    },
+    {
+      "id": "v295_guozhou_envoy",
+      "year": "大中六年春（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "刘潼到果州招谕，编年记有人投弓请降",
+      "body": "崔铉认为当地聚众者迫于饥寒，主张遣使。朝廷派京兆少尹刘潼。编年载刘潼传达赦意后有人来降，王贄弘所部随后继续进讨。",
+      "impact": "使者宣赦与地方军队的命令没有顺利衔接。编年把招谕附在二月军报之后，未另列月日。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liutong_tang",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liutong_tang": "奉使传谕",
+        "t_cuixuan_tang": "主张先遣使"
+      },
+      "objects": [
+        "v295_obj_appeals"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_tong"
+      ]
+    },
+    {
+      "id": "v295_estate_tax",
+      "year": "大中六年二至三月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "郑光赐田请免税，宣宗改令依例纳税",
+      "body": "《旧唐书》二月载魏謩反对给国舅免租，宣宗命依人户例供税。编年三月详记鄠县、云阳赐庄本有免税役安排，宰相奏论后更改。",
+      "impact": "赐庄与免税各是一次处置。仍可沿郑光与魏謩看官员、外戚和一般民户同受何种制度。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhengguang_tang",
+        "t_weimo_tang",
+        "t_zheng_xiaoming"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhengguang_tang": "所得庄田原拟免租",
+        "t_weimo_tang": "以国戚不宜独免进言",
+        "t_zheng_xiaoming": "郑光之姊，宣宗生母"
+      },
+      "objects": [
+        "v295_obj_estates"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_fixed_pass",
+      "year": "大中六年三月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "薛逵奏定成关修筑完成",
+      "body": "宣宗本纪三月载薛逵上报定成关筑毕。本纪同年又有关秦州、秦成两州的经略任命。",
+      "impact": "定成关修筑是接地之后的具体营建。此条保留完成奏报，施工细目及关城现代位置还须其他记录。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_border",
+        "v293_obj_passes"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_granary_relief",
+      "year": "大中六年四月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "常平义仓按年核粮，实有水旱先给贫户",
+      "body": "宣宗本纪四月丁酉诏，常平义仓的斛斗年年检勘，实际受水旱之处，令录事参军先核人户，再给贫下户，富户不在给粮范围。",
+      "impact": "从灾情、人户到仓粮的发放各有一环。此敕留下的是办法，实际受助数不能由这道诏推算。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_grain"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_shazhou_land",
+      "year": "大中六年四月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "敦煌文书记沙州都营田检验荒地",
+      "body": "S.6235大中六年四月李安定牒存十五亩地的四至，以官道、水泽等为地界。牒上写勘验空闲无主，请上官处理。",
+      "impact": "同号另有户口田地状。实地核查、文书上呈和最终授地各是一个环节，现存正面没有最后批复。",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhangyichao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_zhangyichao": "当时任沙州归义军节度使"
+      },
+      "objects": [
+        "v295_obj_lands"
+      ],
+      "sources": [
+        "v295_land",
+        "v295_land_back",
+        "v293_cave17"
+      ]
+    },
+    {
+      "id": "v295_pei_enters",
+      "year": "大中六年四至八月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "裴休领盐铁转运后入相",
+      "body": "宣宗本纪四月记以礼部尚书、盐铁转运使裴休同平章事，编年八月记入相，裴休本传亦系八月。",
+      "impact": "入相发生在漕法调整背景中。月次留异文，原盐铁使职与相位可以相接查读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_peixiu_tang": "由盐铁转运加平章事"
+      },
+      "objects": [
+        "v295_obj_grain",
+        "v294_obj_boats"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v295_bai_west",
+      "year": "大中六年四月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "白敏中由邠宁改领西川",
+      "body": "编年记原邠宁节度使白敏中四月改授西川。此前他还曾主持党项行营与两路供军。",
+      "impact": "中枢差遣、邠宁留任、西川任命有先后。邠宁发生新一轮边情后，六月另命毕諴领邠宁。",
+      "people": [
+        "t_xuanzong_late",
+        "t_baiminzhong",
+        "t_bixian_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_baiminzhong": "由邠宁转任西川",
+        "t_bixian_tang": "六月继领邠宁"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_chron",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "v295_hengzhou_report",
+      "year": "大中六年四月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "湖南奏报衡州聚众事已平",
+      "body": "编年在四月记湖南团练副使冯少端讨衡州邓裴告平，旧纪上一年末曾写湖南大饥。",
+      "impact": "先后记录不能直接证明两事的因果。官书对受灾、聚众及地方安顿各有不同叙述，现存细目有限。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_grain",
+        "v295_obj_appeals"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_military_training",
+      "year": "大中六年五月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "军府设教练使，按时向兵部报告",
+      "body": "宣宗本纪五月敕军府从熟悉兵法、弓马者中选教练使，应教习之时办理，届时上报兵部。",
+      "impact": "现存材料能查官府规定专任和申报，训练的实况不可从诏文一概推定。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_court_case_form",
+      "year": "大中六年五月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刑案牵连一定品秩朝官，御史台须先奏",
+      "body": "御史台奏，涉及尚书省四品以上、诸司三品以上朝官的刑案须先奏；要取有关官员陈状，也要申中书裁定。",
+      "impact": "品秩决定是否多一层奏请，取状、法司推按和最终判决各有程序。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weimo_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weimo_tang": "曾历御史、户部等中枢职"
+      },
+      "objects": [
+        "v295_obj_law",
+        "v294_obj_petitions"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_bi_binning",
+      "year": "大中六年六月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "毕諴先迁刑部侍郎，继出镇邠宁",
+      "body": "编年记宣宗向翰林学士毕諴问边事，先授刑部侍郎，次日除邠宁节度使。毕諴此前曾在杜悰幕中从事。",
+      "impact": "翰林近职、法司官名和边镇任命分为三个层次。就任后还有招抚之奏。",
+      "people": [
+        "t_xuanzong_late",
+        "t_bixian_tang",
+        "t_baiminzhong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_bixian_tang": "由禁署受命出镇",
+        "t_baiminzhong": "此前任邠宁节度"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "id": "v295_yong_wang",
+      "year": "大中六年六月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "雍王去世，追谥靖怀太子",
+      "body": "《资治通鉴》六月记雍王去世并追谥靖怀。《新唐书》本纪于初封与去世处均作渼。",
+      "impact": "追谥太子是本人死后所得名位。此条记录与当时宣宗在世皇子的储位议论需分别看。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_ann_new"
+      ]
+    },
+    {
+      "id": "v295_li_replacement",
+      "year": "大中六年闰月至七月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "卢钧代李业镇河东，魏謩奏论前任",
+      "body": "编年说李业纵当地人侵边、妄杀降者，魏謩请贬。朝廷令卢钧代任，李业改义成。旧纪把卢钧出守列七月。",
+      "impact": "魏謩建言、前任改调、地方新政各有记录。编年将任命列在闰月，本纪列在七月，保留异记。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lujun_tang",
+        "t_weimo_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lujun_tang": "接河东节度",
+        "t_weimo_tang": "请黜李业"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v294_cui"
+      ]
+    },
+    {
+      "id": "v295_wei_zhou_frontier",
+      "year": "大中六年秋（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "河东以韦宙为副职，约束本地人侵掠",
+      "body": "编年载卢钧荐韦宙为副使，韦宙到边地召首领晓谕，并申禁本地百姓过境掠取。",
+      "impact": "官书记的是接任后地方处置的一段。对外晓谕和对辖内约束同时出现。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lujun_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lujun_tang": "荐韦宙为副"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_li_jue_death",
+      "year": "大中六年七月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "前淮南节度使李珏去世，赠司空",
+      "body": "宣宗本纪记大中六年七月李珏去世。会昌时他曾遭贬，宣宗初五相迁北，此时旧纪称前淮南节度使。",
+      "impact": "身后赠司空不可倒推为生前所任职位。相关事可自会昌谪迁、放还和最后任官依次阅读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijue_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lijue_tang": "身后获赠司空"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_ann",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "v295_market_value",
+      "year": "大中六年七月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "平赃以所犯地当月上旬时估核价",
+      "body": "敕令由经手者按犯赃地点当月上旬的物价估贓。与先前律有上旬估一层相接，明定取犯处及月内时价。",
+      "impact": "地点、时间和适用的办案手续一并列出。这关系按价值断罪，不能用其他地区的钱帛比价直接代替。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liuzhuan_tang": "曾辑敕条为法书"
+      },
+      "objects": [
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_ann"
+      ]
+    },
+    {
+      "id": "v295_historian_service",
+      "year": "大中六年九月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "敕起居郎转官例以二十个月作限",
+      "body": "《旧唐书》大中六年九月敕起居郎转官，以二十个月为时限。",
+      "impact": "月限是选任规则，可以同宫中近职迁转及起居注、实录工作一并看。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weimo_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weimo_tang": "更早在文宗朝兼过起居注"
+      },
+      "objects": [
+        "v295_obj_books"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_cui"
+      ]
+    },
+    {
+      "id": "v295_bi_reports",
+      "year": "大中六年十月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "毕諴奏邠宁招谕党项来降",
+      "body": "《资治通鉴》大中六年十月记邠宁节度使毕諴奏招谕有成。本传还有任内营田、筹措军谷之叙。",
+      "impact": "来降见于毕諴奏报，以后移军回邠州还要看大中九年另一道敕令。",
+      "people": [
+        "t_xuanzong_late",
+        "t_bixian_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_bixian_tang": "从邠宁上奏招抚"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "id": "v295_clergy_documents",
+      "year": "大中六年十二月（852）",
+      "sortYear": 852,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "再议寺额，官度僧尼仍由祠部给牒",
+      "body": "中书门下请依旧敕许置寺，灵迹可修，繁会县许一院，禁私度。官度有缺经选补，申祠部给牒；远游寻师须本州公验。",
+      "impact": "851年秋议乡村佛舍后，次年再细分补僧名额、修造与出行条件。",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_peixiu_tang": "时为同平章事"
+      },
+      "objects": [
+        "v295_obj_temple",
+        "v294_obj_temple"
+      ],
+      "sources": [
+        "v295_chron",
+        "v294_ann"
+      ]
+    },
+    {
+      "id": "v295_suburban_rite",
+      "year": "大中七年正月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "宣宗祀圆丘，礼毕赦天下",
+      "body": "编年记大中七年正月戊申郊祀圆丘并赦。圆丘属祭天处，赦令另涉及国内各地如何执行。",
+      "impact": "次年正月遇日食罢元会，朝会和郊祀并非同一仪礼。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_zheng_lang",
+      "year": "大中七年四月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "御史大夫郑朗进中书侍郎、同平章事",
+      "body": "本纪四月载郑朗由御史大夫拜相。御史台官和中书侍郎的职掌有别。",
+      "impact": "就在这一阶段，朝廷又命法司用常行杖，并有续会要进呈。人事、刑政、修史各可沿本文著录看。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_books",
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_measured_punishments",
+      "year": "大中七年四月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "编年记常行杖折法杖、笞的规定",
+      "body": "编年四月载宣宗向法司下敕，规定执行时不同杖、笞以一定数相折，以便经办人有准。",
+      "impact": "本条规范历史执行口径。具体案件仍要依同年律令、估价及申案流程分别核实。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v295_chron",
+        "v294_ann"
+      ]
+    },
+    {
+      "id": "v295_zhang_kui_book",
+      "year": "大中七年五月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "张戣上《刑法统类》，编一百二十一门",
+      "body": "旧纪五月载左卫率府仓曹张戣取律令格式中条件相类者一千二百五十条，编成一百二十一门。",
+      "impact": "刘瑑在851年编历年制敕，法书名称相近。张戣的门数、条数、取材与进呈时间可分开核实。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liuzhuan_tang": "两年前有另一编制敕的法书"
+      },
+      "objects": [
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_liu",
+        "v294_ann"
+      ]
+    },
+    {
+      "id": "v295_huiyao_presented",
+      "year": "大中七年十月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "崔铉进《续会要》四十卷",
+      "body": "旧纪载崔铉进《续会要》，杨绍复、崔瑑、薛逢与郑言等修撰官各有赐。它接续苏冕所类制度。",
+      "impact": "来年上《文宗实录》也有四十卷，修撰者和体例另有记载。宋初王溥后来续采编成今所见《唐会要》。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuixuan_tang": "监修并进书"
+      },
+      "objects": [
+        "v295_obj_books"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_huiyao"
+      ]
+    },
+    {
+      "id": "v295_assembly_debate",
+      "year": "大中七年十二月（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "赵璘请罢来年元会，宣宗提治安与少雪",
+      "body": "左补阙赵璘请停来年正旦元会，宰相重其为大礼。宣宗以华州所报下邽劫事及关中少雪问复。",
+      "impact": "此为年末朝廷议论。编年次年元日又将罢元会与日食并载。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_budget_report",
+      "year": "大中七年年末（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "度支奏岁纳钱九百二十五万余缗",
+      "body": "编年年末记度支奏，自河湟平后岁纳钱九百二十五万余缗，分列租税约五百五十万、榷酤八十二万余、盐利二百七十八万余。",
+      "impact": "三项与总数并不完全相合。它是传世奏报所列的钱项，不能当作含实物军粮的完整总账。",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_peixiu_tang": "任宰相，先前掌转运"
+      },
+      "objects": [
+        "v295_obj_revenue",
+        "v295_obj_grain"
+      ],
+      "sources": [
+        "v295_chron",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v295_monastery_census",
+      "year": "大中七年（853）",
+      "sortYear": 853,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "敦煌后出抄帐文书追述癸酉年寺窟算会",
+      "body": "咸通四年题记的寺窟成帐文书追叙往次算会。研究据癸酉年推及853年，文书又列一十六寺与三所禅窟。",
+      "impact": "852年沙州营田牒是同时所写，853年寺窟算会据863年文书追溯。两者证据日期不同。",
+      "people": [
+        "t_xuanzong_late",
+        "t_hongbian_dunhuang",
+        "t_zhangyichao"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_hongbian_dunhuang": "账文追记吴僧统任内",
+        "t_zhangyichao": "当时为归义军节度使"
+      },
+      "objects": [
+        "v295_obj_cave",
+        "v295_obj_lands"
+      ],
+      "sources": [
+        "v295_census_catalog",
+        "v295_census_compare",
+        "v295_census_paper",
+        "v295_census",
+        "v293_cave17"
+      ]
+    },
+    {
+      "id": "v295_eclipse",
+      "year": "大中八年正月1日（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "元日见日食，朝廷罢元会",
+      "body": "编年大中八年正月丙戌朔载日食，罢元会。旧纪同月另记陕州黄河清。岁时朝廷纪事可有不同取舍。",
+      "impact": "前一年十二月已议办不办元会，元日天象、停止朝会和早先谏议各有文本。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_kin_pardon",
+      "year": "大中八年正月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷诏不再追究宪宗旧事中疏远族属",
+      "body": "编年称新帝曾追问宪宗身后旧案，现令其余疏远的族从一切不问。",
+      "impact": "诏书可确认停止部分追究；它也保留当时的归责说法，不能据此还原宪宗去世的全部实情。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_advisers",
+      "year": "大中八年二月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "朝廷议拾遗补阙的缺员与职责",
+      "body": "编年记中书门下请补谏官缺员，宣宗举张道符、牛丛、赵璘，强调任者应当尽言。",
+      "impact": "这是名额与任职效果的讨论。编年在同处又叙牛丛的章服，属于另一个时间未定的任官故事。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_books"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_returned_rhinoceros",
+      "year": "大中八年二月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "朝廷诏还南方来进的犀牛",
+      "body": "旧纪二月记南方进犀牛，宣宗命送还。此条没有详细记具体使团名称和遣还路线。",
+      "impact": "贡物到朝后仍可能退还；相关礼节可与宗族、僧寺和其他外来来使的记载分别看。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_dry_review",
+      "year": "大中八年三月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "春旱时遣使疏审系囚",
+      "body": "旧纪大中八年三月记因旱敕使疏决系囚。此前大中元年也曾因旱复理京城狱囚，并讨论宽宥范围。",
+      "impact": "疏决有检查狱案和按案处理的意思，诏文没有给本年释囚总数。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v292_obj_relief",
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_ann"
+      ]
+    },
+    {
+      "id": "v295_wenzong_records",
+      "year": "大中八年三月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "魏謩等进《文宗实录》四十卷",
+      "body": "魏謩监修国史，大中八年三月进《文宗实录》。本纪列卢耽、蒋偕、王渢等获银器锦彩，本传另列若干修史官，写法有异。",
+      "impact": "史馆修一朝实录和前一年崔铉进《续会要》分别成书。魏謩此前在文宗朝任起居官，旧时职掌另有记载。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weimo_tang",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weimo_tang": "监修并进实录",
+        "t_cuixuan_tang": "此前主持《续会要》"
+      },
+      "objects": [
+        "v295_obj_books"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_cui",
+        "v295_huiyao"
+      ]
+    },
+    {
+      "id": "v295_rang_personnel",
+      "year": "大中八年三月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李景让自山南东道回朝任吏部尚书",
+      "body": "旧纪三月载李景让此前任襄州刺史、山南东道节度使，现入为吏部尚书。传又载他此前掌贡举的经历。",
+      "impact": "方镇任职和吏部选任有不同职责，后来李景让任御史大夫时又留下就外戚礼遇的奏议。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lijingrang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lijingrang": "由襄州入掌吏部"
+      },
+      "objects": [
+        "v295_obj_books",
+        "v295_obj_estates"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_rang",
+        "v295_rang_new"
+      ]
+    },
+    {
+      "id": "v295_weiao_capital",
+      "year": "大中八年五月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "韦澳由翰林学士改京兆尹",
+      "body": "《旧唐书》五月记中书舍人、翰林学士韦澳入掌京兆。其传还载为田租查问郑光庄吏。",
+      "impact": "《资治通鉴》又在856年记韦澳以另一官衔出任京兆尹，并叙郑光庄吏欠租。宜保留两处任命记载，欠租案不能移到854年。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weiao",
+        "t_zhengguang_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weiao": "由翰林治京兆",
+        "t_zhengguang_tang": "其庄吏欠租见韦澳传"
+      },
+      "objects": [
+        "v295_obj_estates"
+      ],
+      "sources": [
+        "v295_ann",
+        "v293_wei_ao",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_wei_finance",
+      "year": "大中八年七月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "魏謩以门下侍郎、同平章事兼户部尚书",
+      "body": "本纪七月载魏謩兼户部尚书。他前已在宣宗初判户部，也曾兼御史台相关职务。",
+      "impact": "户部兼衔、此前提出国戚按例输税和监修国史是不同事项。任官条说明当时负责的范围。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weimo_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weimo_tang": "兼户部尚书"
+      },
+      "objects": [
+        "v295_obj_revenue",
+        "v295_obj_estates"
+      ],
+      "sources": [
+        "v295_ann",
+        "v294_cui"
+      ]
+    },
+    {
+      "id": "v295_xia_new",
+      "year": "大中八年八月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "郑助任夏绥银宥节度，兼管营田安抚",
+      "body": "旧纪八月载司农卿郑助改夏州刺史、夏绥银宥节度等使，同时领营田与安抚。",
+      "impact": "这一任命说明同一方镇兼防务、营田、接洽边部。其与850—852年的旧差遣分见不同纪年。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_border"
+      ],
+      "sources": [
+        "v295_ann"
+      ]
+    },
+    {
+      "id": "v295_post_station",
+      "year": "大中八年九月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "高少逸报硤石驿官受责，敕使归来被问",
+      "body": "编年称敕使过硤石，因不满驿食责打驿吏，高少逸将饼封进，宣宗事后问责使者。",
+      "impact": "史官用个案显示驿站接待、趁程供食和过往使者的权限。故事未留可逐环核对的驿簿。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_appeals"
+      ],
+      "sources": [
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_imperial_sons_variants",
+      "year": "大中八年九月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "编年记三位皇子受封怀、昭、康王",
+      "body": "《资治通鉴》在大中八年九月载李洽、李汭、李汶受封；《旧唐书》大中五年正月已经列同一批封命。",
+      "impact": "同一组封名在官书中相隔数年，应保留异记，不能据月分推演皇子其时所有行迹。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_old_case_restoration",
+      "year": "大中八年十月（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宣宗追复甘露事变中王涯、贾餗等人",
+      "body": "编年记宣宗议甘露事变李训、郑注当死，王涯、贾餗等无罪，下诏伸雪。",
+      "impact": "854年诏处理的是835年的旧案。早先文宗时收殓遗骸、放还部分家族和这次裁断分属阶段。",
+      "people": [
+        "t_xuanzong_late",
+        "t_linghuchu"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_linghuchu": "早年曾就收殓遗骸进言"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "v295_cabinet_inner",
+      "year": "大中八年冬（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宣宗向韦澳、令狐绹问内侍职权",
+      "body": "编年把两次问话写在秋冬事后，另有韦澳本传提到面问敕使及内廷。叙述含密谈与史官判断，具体发生月日不明。",
+      "impact": "内廷关系的记述可同起居、法司先奏和甘露旧案复议分读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_weiao",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_weiao": "传称受召论内侍",
+        "t_linghutao_tang": "编年载曾密议"
+      },
+      "objects": [
+        "v295_obj_amnesty"
+      ],
+      "sources": [
+        "v295_chron",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "id": "v295_zizhou_writing",
+      "year": "大中八年前后（854）",
+      "sortYear": 854,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "东川梓州见李商隐幕府写作",
+      "body": "依李商隐编年研究，大中五年深秋至九年冬，他长时间佐柳仲郢幕。本纪和两唐书本传有关柳氏、李氏任职可互核。",
+      "impact": "掌书记写表启等官文，诗作又可写往来、羁旅。以854年前后表示正在幕职，不能推定《夜雨寄北》必作本年。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lishangyin",
+        "t_liuzhongying"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lishangyin": "在东川任幕职",
+        "t_liuzhongying": "为东川节度使时辟李商隐"
+      },
+      "objects": [
+        "v295_obj_poem"
+      ],
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poet_study",
+        "v295_poems"
       ]
     }
   ],
@@ -184069,6 +185420,290 @@
         "v294_chron",
         "v294_zhang",
         "v294_compare"
+      ]
+    },
+    {
+      "id": "v295_obj_grain",
+      "title": "灾年官仓怎样把粮给到贫户",
+      "subtitle": "核看仓粮、核灾户与常平义仓",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang",
+        "t_weimo_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先核仓里的斛斗\n\n大中六年四月敕规定常平、义仓每年检勘斛斗。普通年份的库藏核数是前一步，遇有水、旱实灾才依敕办理支给。文书可以证实核验手续，个别州的实际粮数须从仓册找。\n\n录事参军为什么要核户\n\n诏要求录事参军先核受灾人户多少，再给贫下户，富户不在这项支给之限。州府官员的责任落实到检查户等与灾情，不仅是把米从廪中搬出来。\n\n仓粮、漕米与赈济各有去向\n\n裴休在此年入相，仍有盐铁转运经历。江淮米进渭仓的总量、灾地常平和义仓发放、度支年末的钱项，各是不同账簿的数字。由地方官名和办理文书可以辨明这三层。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_ann",
+        "v295_chron"
+      ]
+    },
+    {
+      "id": "v295_obj_estates",
+      "title": "郑光的赐庄为什么仍须纳税",
+      "subtitle": "鄠县、云阳庄与宰相的复奏",
+      "people": [
+        "t_xuanzong_late",
+        "t_zhengguang_tang",
+        "t_zheng_xiaoming",
+        "t_weimo_tang",
+        "t_weiao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "赐田与免役是两件政务\n\n编年提到宣宗赐舅父郑光鄠县与云阳的庄田，随后有并免税役的敕。旧纪在二月记郑光以赐田请免税，编年把争议写到三月。赐田的财产待遇要同免税命令分别读。\n\n魏謩等为什么反对\n\n本纪说魏謩认为给国舅田地有恩例，另免田租会影响百姓服从统一税法。中书门下奏重申税役画一，宣宗听从，命依人户例供税。赐地仍在，税额应照记户查。\n\n再看韦澳查庄吏欠租\n\n韦澳后来任京兆尹，也有郑光掌庄吏欠官租而被追责的记述。《新唐书》说最后补输得免。请免税役与查欠租各见于不同材料，未能据此确证是同一处地、同一笔欠款。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v293_wei_ao",
+        "v295_rang"
+      ]
+    },
+    {
+      "id": "v295_obj_books",
+      "title": "从《续会要》到《文宗实录》",
+      "subtitle": "分类记制度与按时记一朝政事",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang",
+        "t_weimo_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "大中七年上哪一部会要\n\n大中七年十月，崔铉进《续会要》四十卷。杨绍复、崔瑑、薛逢、郑言等修撰有赏。四库提要把它和苏冕此前按制度分类的《会要》相接。\n\n大中八年上哪一部实录\n\n大中八年三月，魏謩监修《文宗实录》四十卷进呈，参与的史官获赐。会要与实录恰好都记四十卷，编排目的、记述时段与修撰班列不同。\n\n今天所见《唐会要》又是谁编的\n\n传世《唐会要》是一百卷本，由宋初王溥汇编、续入唐末材料。四库提要还指出现存本多传抄讹脱。大中七年卷数可查本纪，今人使用传本仍须留意它的汇编经过。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_ann",
+        "v295_huiyao",
+        "v294_cui"
+      ]
+    },
+    {
+      "id": "v295_obj_law",
+      "title": "大中两部《刑法统类》怎样分辨",
+      "subtitle": "刘瑑辑制敕、张戣类律令格式",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhuan_tang",
+        "t_weimo_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "刘瑑何时上书\n\n大中五年四月，刑部侍郎刘瑑编历年可行的制敕，分六百四十六门。本纪和本传所列条数另有异文，沿其各自文本可以核读。\n\n张戣为何又上一本近名的书\n\n大中七年五月，左卫率府仓曹张戣取律、令、格、式条件相近者一千二百五十条，分一百二十一门，上《刑法统类》。这是另一位作者和另一组材料，书名虽近，卷内统计须分开。\n\n同一件赃案如何估价\n\n大中六年敕以犯罪处当月上旬市估平赃，目的是给物价确定时间与地点。历史上的一案可同时涉及律文、旧制敕与临时估价，所以不同法书与地方案簿各有用处。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_ann",
+        "v294_ann",
+        "v294_liu"
+      ]
+    },
+    {
+      "id": "v295_obj_lands",
+      "title": "一纸沙州营田牒里怎样写荒地",
+      "subtitle": "敦煌文书S.6235所存四至与验田",
+      "people": [
+        "t_zhangyichao",
+        "t_hongbian_dunhuang",
+        "t_xuanzong_late"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "这纸牒保存什么\n\n文书S.6235存大中六年四月沙州都营田李安定牒，前部残缺。余文列地十五亩，用官道、水泽、石碛等说明边界。传下的是核查文书，可先从它的形制、地名和结尾的职名读起。\n\n生荒空闲由谁确认\n\n李安定牒说亲赴查验，核其是闲荒、当时无主，提交长官决定。一定要土地四至与核验相合，才形成可办理的文书。现存文字停在请求处，领田者能否获地没有在这纸牒里记录。\n\n户籍和田地还可以读哪面\n\n同号背面另有大中六年唐君盈申报户口田地状。田亩核验从官署一侧留下记录，户口田地状则保存申报一侧文字，两者分面、分事项，便于看地方官署怎样统计人口和土地。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_land",
+        "v295_land_back",
+        "v293_cave17"
+      ]
+    },
+    {
+      "id": "v295_obj_cave",
+      "title": "敦煌十六寺三禅窟怎样对账",
+      "subtitle": "由863年文书追读853年的算会",
+      "people": [
+        "t_zhangyichao",
+        "t_hongbian_dunhuang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "算会汇总哪些账\n\n咸通四年写本文书写敦煌管内十六寺、三所禅窟，并记此前算会及后期抄录成账。算会是按期汇查账项，和莫高窟影堂的绘塑、榜题属于不同材料。\n\n853年怎样推得\n\n这件文书题年是863年，所追叙的癸酉年为853年。研究者据回溯语句讨论吴僧统时算会，因此两种年月应并列。大中七年的记事以这份后出的账文为依据。\n\n纸的正反面各写了什么\n\n英国图书馆藏本编号为Or.8210/S.1947。研究者指出，正面有晚唐赞歌，背面存算会、花毯锦褥等记录。同一纸张的两面保留了寺院仪式和财物管理两类文字。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_census_catalog",
+        "v295_census_compare",
+        "v295_census_paper",
+        "v295_census",
+        "v293_cave17"
+      ]
+    },
+    {
+      "id": "v295_obj_temple",
+      "title": "出家与远游各要哪种文书",
+      "subtitle": "祠部给牒、本州公验与繁会县寺院",
+      "people": [
+        "t_xuanzong_late",
+        "t_hongbian_dunhuang",
+        "t_peixiu_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "州县寺额再分细目\n\n大中五年十月规定已有州府寺宇可完工、远县得一寺、乡村不增设；次年十二月再议灵迹可修及繁会县许置一院。两年诏文前后相接，条件和地点各有说明。\n\n补僧缺和发牒分别由谁做\n\n852年奏准禁止私度。官度僧尼有缺，依议择其人补，再申祠部发牒。资格、名额和凭证各需办理。维持僧籍的目的也可从前朝并省后恢复祠部给牒的记录看出。\n\n出本州求师又如何办理\n\n同诏要求欲远游寻师者先取本州公验。官度的牒是身份文书，出行公验是本州作证的出境手续。敦煌早期算会是寺院自身账务，可以分别查看。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_chron",
+        "v294_ann",
+        "v293_cave17"
+      ]
+    },
+    {
+      "id": "v295_obj_poem",
+      "title": "李商隐的幕府公文与巴山夜雨",
+      "subtitle": "梓府任职、诗题与寄远的两种时空",
+      "people": [
+        "t_lishangyin",
+        "t_liuzhongying",
+        "t_linghutao_tang",
+        "t_linghuchu"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "梓州为什么成为写作地点\n\n柳仲郢领东川后，李商隐在其幕府任掌书记，写表启等公务文字。研究把这段梓州经历系在851年深秋至855年冬。同一人可能在幕府办公，也写寄远诗，两个场景可沿诗文对读。\n\n从题名先辨收信人\n\n《夜雨寄北》有别题《夜雨寄内》，诗中只见询问归期的人与将来重聚的想象。收信者有妻子、友人等理解。仅凭诗中四句，不能断定对方姓名或准确写作的月日。\n\n先读眼前，再读想象\n\n前半写眼前巴山秋雨与未定归期，后半写设想重聚时回说今夜。时间从此刻移到未来，又回到眼前雨夜。可读原诗和传记，体察作品怎样把异地与等待写成一篇。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poems",
+        "v295_poem_variants",
+        "v295_poet_study"
+      ]
+    },
+    {
+      "id": "v295_obj_revenue",
+      "title": "度支奏报的钱数怎样读",
+      "subtitle": "九百二十五万余缗与几项分类",
+      "people": [
+        "t_xuanzong_late",
+        "t_peixiu_tang",
+        "t_weimo_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "奏报起点放在哪里\n\n大中七年编年收录度支奏，称河湟恢复后每年纳钱九百二十五万余缗。这是奏报以钱计列的数字。以前一年义仓斛斗、裴休漕米对读，必须先辨单位及文书对象。\n\n租税、酒与盐各有多少\n\n编年列租税约五百五十万缗，榷酤八十二万余，盐利二百七十八万余。三项约合九百一十万，和总数存在差额。原文用“内”列项，不能把差额摊进某一已知类别。\n\n财计与实际民户分担\n\n宣宗同时期又讨论国戚庄田、州县赈粮和漕粮到仓。总数可用来比较奏报中的几项来源；单个农户究竟缴多少，仍须看其户籍、田亩、免调凭证和当地旧例。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_chron",
+        "v295_ann",
+        "v294_pei"
+      ]
+    },
+    {
+      "id": "v295_obj_border",
+      "title": "河东与邠宁如何调整边务",
+      "subtitle": "边将问责、禁侵掠与地方招抚",
+      "people": [
+        "t_xuanzong_late",
+        "t_lujun_tang",
+        "t_baiminzhong",
+        "t_bixian_tang",
+        "t_weimo_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "李业离河东有怎样的前因\n\n编年称李业任河东节度使时纵侵掠、杀降，魏謩请黜。朝廷命卢钧代之，李业调义成。本纪和编年对卢钧受命月次有异。\n\n地方怎么改变做法\n\n卢钧荐韦宙任副职。编年记韦宙向边人晓谕，又禁本地人越边侵掠。朝廷官员的迁调与地方执行各有主事者。\n\n邠宁事也经历过几次任命\n\n白敏中转西川后，毕諴由翰林、刑部差遣到邠宁，后来报党项来降。大中九年又因边事稍定与边仓趋足，邠宁军还治邠州。每条任命、招抚奏报以及以后的移治要按原史月次辨认。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "id": "v295_obj_appeals",
+      "title": "果州招谕为什么没能阻止进兵",
+      "subtitle": "朝廷使者、地方军队和赦意",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang",
+        "t_liutong_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "为什么先派出刘潼\n\n编年记崔铉称当地居民迫于饥寒，希望先遣使传谕。朝廷派京兆少尹刘潼赴果州。传文对聚众者有不同称呼，关于原因的判断是奏对一方所言。\n\n招谕和进讨各有文书\n\n刘潼奏请不要立刻出兵。到山中后称奉诏赦罪，编年接记有人投弓请降；但另有地方官军出动，后续仍发生进讨。传文留下不同办理方式没有对接的过程。\n\n史书怎样收束这件事\n\n同年编年又以王贄弘平鸡山收束军事叙述。鸡山、果州与巴南名目分别出现，招谕是一段记载。人员何时返回乡里、具体死伤及安置，现存条目没有完整说明。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_chron",
+        "v293_chron"
+      ]
+    },
+    {
+      "id": "v295_obj_amnesty",
+      "title": "甘露旧案在大中朝如何追复",
+      "subtitle": "文宗朝的早先补救与854年复议",
+      "people": [
+        "t_xuanzong_late",
+        "t_linghutao_tang",
+        "t_linghuchu",
+        "t_weiao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "甘露事变后已有不同处置\n\n835年甘露之变，王涯、贾餗等宰臣遇害，牵连多家。次年令狐楚请收殓暴骨，又有部分家属获释的诏。家属释放、遗骸收殓与官府后来判定旧案分属事项。\n\n854年另降追复命令\n\n编年十月载宣宗认为其中王涯、贾餗等无罪，诏为伸雪，李训、郑注仍列应负罪者。新命发在事变近二十年后，可从裁断对象区分这次追复和前朝先行处置。\n\n官书另记内廷权力争论\n\n同段编年又叙宣宗与韦澳、令狐绹谈内侍权势。密谈来自编年与列传的转述，追复是史书另载的一项公开命令。两类史料结合可以看出皇帝对旧案及当朝问题有不同处理。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v295_chron",
+        "v295_ann",
+        "v293_chron"
       ]
     }
   ],
@@ -377736,6 +379371,26 @@
             "v294_pei",
             "v294_stele"
           ]
+        },
+        {
+          "id": "t_peixiu_tang_v295_1",
+          "title": "漕米到仓以后怎样读赈济诏",
+          "text": "裴休入相当年、次年可见三类记录。先是转运漕米和船户成本，再是四月命人验常平义仓与受灾户，另有度支上年纳钱项。官仓发粮的资格须看地方实灾及贫富户等，不能从江淮运到京畿的粮数直接推出。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_pei_enters",
+            "v295_granary_relief",
+            "v295_budget_report"
+          ],
+          "sources": [
+            "v295_ann",
+            "v295_chron",
+            "v294_pei"
+          ]
         }
       ],
       "sources": [
@@ -377749,7 +379404,9 @@
         "v294_ann",
         "v294_pei",
         "v294_chron",
-        "v294_stele"
+        "v294_stele",
+        "v295_ann",
+        "v295_chron"
       ]
     },
     {
@@ -379046,6 +380703,25 @@
             "v294_chron",
             "v294_cui"
           ]
+        },
+        {
+          "id": "t_weimo_tang_v295_1",
+          "title": "从记一日政事到修一朝实录",
+          "text": "魏謩曾在文宗朝任起居官。宣宗大中八年，他监修的《文宗实录》四十卷进呈，本纪列部分修史者受赐，传记的列名与官衔还可对读。任起居官记录当下，后来监修实录整理一朝政事，两段经历相接，中间又历税政和相位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v295_wenzong_records",
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v295_ann",
+            "v294_cui",
+            "v295_huiyao"
+          ]
         }
       ],
       "sources": [
@@ -379056,7 +380732,9 @@
         "v287_chron",
         "v294_ann",
         "v294_chron",
-        "v294_cui"
+        "v294_cui",
+        "v295_ann",
+        "v295_huiyao"
       ]
     },
     {
@@ -384214,6 +385892,26 @@
             "v293_cave156",
             "v293_cave94"
           ]
+        },
+        {
+          "id": "t_zhangyichao_v295_1",
+          "title": "在沙州见军州以外的账册",
+          "text": "归义军早期留下营田牒、户口田地状与寺窟账。852年的李安定牒具体写十五亩荒地四至和现场核验。863年寺窟抄帐还回溯853年算会。朝廷本纪记录受命授官，这些地方文书则显示归义军辖境内有人在核田和记账。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v295_shazhou_land",
+            "v295_monastery_census"
+          ],
+          "sources": [
+            "v295_land",
+            "v295_land_back",
+            "v295_census_catalog",
+            "v295_census_compare"
+          ]
         }
       ],
       "sources": [
@@ -384222,7 +385920,11 @@
         "v293_later",
         "v293_cave156",
         "v293_cave17",
-        "v293_cave94"
+        "v293_cave94",
+        "v295_land",
+        "v295_land_back",
+        "v295_census_catalog",
+        "v295_census_compare"
       ]
     },
     {
@@ -384332,13 +386034,36 @@
           "sources": [
             "v293_cave17"
           ]
+        },
+        {
+          "id": "t_hongbian_dunhuang_v295_1",
+          "title": "账上为什么还可看到吴僧统",
+          "text": "算会底账记有吴僧统任内的核查。现存账文题年为咸通四年，所叙癸酉年由研究者推为大中七年。可与洞窟的画像、榜题合看其在敦煌佛教组织中的位置，各材料所能证实的日期依各自题记与录文确定。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_xuanzong_late"
+          ],
+          "events": [
+            "v295_monastery_census",
+            "v295_clergy_documents"
+          ],
+          "sources": [
+            "v295_census_catalog",
+            "v295_census_compare",
+            "v295_census_paper",
+            "v293_cave17"
+          ]
         }
       ],
       "sources": [
         "v293_cave17",
         "v293_cave156",
         "v293_tibet",
-        "v293_ann"
+        "v293_ann",
+        "v295_census_catalog",
+        "v295_census_compare",
+        "v295_census_paper"
       ]
     },
     {
@@ -385468,6 +387193,619 @@
         "v294_chron",
         "v294_compare",
         "v293_ann"
+      ]
+    },
+    {
+      "person": "t_zhengguang_tang",
+      "title": "郑光的赐庄、纳税与外戚礼遇",
+      "dek": "由金吾将军出领平卢、河中。所得鄠县及云阳庄田曾议免税，魏謩等提出异议，朝廷最后命依例供税。",
+      "sections": [
+        {
+          "id": "t_zhengguang_tang_v295_1",
+          "title": "郑氏姐弟如何进入宣宗朝的记载",
+          "text": "郑光是孝明郑太后之弟。宣宗即位后尊生母为太后，亲属郑光在本纪已有官爵和赴镇的记载。理解这层亲属关系，才知道大中六年奏对为何特别讲到国舅的田租。文献关于太后早年的记载稀少，凭已知的姐弟关系已可说明本案。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v292_hou",
+            "v295_ann",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_zhengguang_tang_v295_2",
+          "title": "从金吾出任地方节度",
+          "text": "大中初，郑光由金吾将军出领平卢，另有任河中节度使的记录。京城武卫与地方节度是不同官职，平卢和河中也各有辖境。奏议中称国舅指其亲属身份；任官须再查各镇任命，不能由亲缘推知他实际管过哪些地方。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v292_hou",
+            "v295_chron",
+            "v295_ann"
+          ]
+        },
+        {
+          "id": "t_zhengguang_tang_v295_3",
+          "title": "鄠县与云阳的两处庄田",
+          "text": "《资治通鉴》大中六年三月列出鄠县、云阳两庄，写到赐庄后并免税役。宣宗本纪二月则把重心放在郑光请免田租。两处记载可以确定议题是庄田的税役待遇，较难仅凭一行诏文判断每一处庄田面积、收益与年年实缴数。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v295_ann",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_zhengguang_tang_v295_4",
+          "title": "魏謩的反对改变了哪一项",
+          "text": "魏謩等指出，以外戚身份赐田已有优礼，再开免税成例容易影响同一税法的执行。皇帝听从，命依人户例供税。末次命令调整的是课税待遇，史料没有说收回两庄。赐田、免税敕和后来依例供税有各自的施行对象。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_estate_tax",
+            "v295_wei_finance"
+          ],
+          "sources": [
+            "v295_ann",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_zhengguang_tang_v295_5",
+          "title": "韦澳主持的是另一件租案",
+          "text": "韦澳由翰林学士入任京兆尹。韦澳传还载郑光庄吏欠租，韦澳追究，补输后获免。有关赐田的奏对和京兆查欠租各有文本，无法仅用田主同名确认它们是同一笔田赋。记录分别呈现改定税例和州府追办欠租。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weiao"
+          ],
+          "events": [
+            "v295_weiao_capital",
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v295_ann",
+            "v293_wei_ao"
+          ]
+        },
+        {
+          "id": "t_zhengguang_tang_v295_6",
+          "title": "去世后停朝几天仍要议礼",
+          "text": "郑光卒，朝廷拟停朝三日。李景让援例，指出太后之母去世曾停朝二日，宣宗听从减为二日。两事都是循礼讨论亲疏与恩例，所议一个是土地税役，一个是朝会礼节。李景让当时任御史大夫，和大中八年任吏部尚书分属不同阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v295_rang_personnel",
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v295_rang",
+            "v295_rang_new",
+            "v295_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v295_rang",
+        "v292_hou",
+        "v293_wei_ao",
+        "v295_rang_new"
+      ]
+    },
+    {
+      "person": "t_bixian_tang",
+      "title": "毕諴如何从翰林官走到邠宁边镇",
+      "dek": "郓州须昌人，曾在杜悰幕府供职。宣宗朝由刑部侍郎出镇邠宁，负责在北边处置军务与招抚。",
+      "sections": [
+        {
+          "id": "t_bixian_tang_v295_1",
+          "title": "在杜悰幕府办过哪些事",
+          "text": "毕諴字存之，郓州须昌人，年少家贫。先中进士，又经书判拔萃，杜悰辟为许昌从事。后来他曾随杜悰处理度支和扬州幕府事务，继入御史台。进士是入仕的一条途径，幕府荐任和中央差遣又各有程序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_ducong_tang"
+          ],
+          "events": [
+            "v295_bi_binning"
+          ],
+          "sources": [
+            "v295_bi"
+          ]
+        },
+        {
+          "id": "t_bixian_tang_v295_2",
+          "title": "由磁州回到中书和翰林",
+          "text": "《旧唐书》传说会昌中李德裕令毕諴出任磁州刺史。宣宗时他累迁户部、驾部、仓部等，入翰林，又任中书舍人。文书经验是史传所列的实际履历，下一次任命为何选他，还要看宣宗向他询问边事的具体情节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lideyu"
+          ],
+          "events": [
+            "v295_bi_binning"
+          ],
+          "sources": [
+            "v295_bi",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_bixian_tang_v295_3",
+          "title": "先改刑部官名，再派邠宁",
+          "text": "白敏中由邠宁调西川后，朝廷另择邠宁主帅。按照《资治通鉴》大中六年六月所列的次序，宣宗与毕諴论边事，先授刑部侍郎，次日除邠宁节度使。列传把出镇笼统放在大中晚期，月日据编年保留。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v295_bai_west",
+            "v295_bi_binning"
+          ],
+          "sources": [
+            "v295_bi",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_bixian_tang_v295_4",
+          "title": "十月报告招抚，列传还记营田",
+          "text": "编年记当年十月毕諴奏党项有来降者。本传把招谕、降人登记及军中储粮一并写入任内治绩，记有所得谷物数。数字属于传世政绩叙述，不能由此反推邠宁每户的产量，也不能当作该道多年一致的财赋数字。本传还称毕諴亲自接见来者，令他们回去转告同部人群。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v295_bi_binning",
+            "v295_bi_reports"
+          ],
+          "sources": [
+            "v295_bi",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_bixian_tang_v295_5",
+          "title": "边镇交接之后怎样看承诺",
+          "text": "大中五年招抚敕已涉及闲田、税役和被侵扰时向何处申诉。次年毕諴出镇，又留有十月来降奏报。敕命规定能做什么，主帅奏报说发生了什么，地方案牍才可能说明各户怎样办理。三类材料问的是不同问题。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v294_border_land",
+            "v295_bi_reports"
+          ],
+          "sources": [
+            "v295_bi",
+            "v295_chron",
+            "v293_chron"
+          ]
+        },
+        {
+          "id": "t_bixian_tang_v295_6",
+          "title": "后来为什么又出现在宰相表",
+          "text": "本传记毕諴后来任昭义、河东等镇，懿宗朝入相，继出镇河中。邠宁任命时他已在文书近职，后来的军镇履历与宰相职位依时相接。阅读边镇议论时，仍要以当年官衔为准，不能把晚年相位移到宣宗朝。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v295_bi_binning",
+            "v295_bi_reports"
+          ],
+          "sources": [
+            "v295_bi",
+            "v295_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v295_bi",
+        "v295_ann",
+        "v295_chron",
+        "v293_chron"
+      ]
+    },
+    {
+      "person": "t_lijingrang",
+      "title": "李景让怎样在宣宗朝处理朝仪与外戚礼",
+      "dek": "出自太原李氏，历地方军镇与中书、礼部。宣宗朝宣问论恐热、入为吏部尚书，后来又就皇帝舅父的丧礼进谏。",
+      "sections": [
+        {
+          "id": "t_lijingrang_v295_1",
+          "title": "李憕后人及母家教养",
+          "text": "两唐书把李景让写在李憕后人的传记中。早年父亲去世，母亲郑氏抚养数子，史传保存她督教子弟的故事。此处的郑氏是李景让之母，与宣宗生母孝明郑太后分别见于不同传记，勿因姓氏或同处一朝而混在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v295_rang_personnel"
+          ],
+          "sources": [
+            "v295_rang",
+            "v295_rang_new",
+            "v292_hou"
+          ]
+        },
+        {
+          "id": "t_lijingrang_v295_2",
+          "title": "从贡举到地方任职",
+          "text": "李景让进士出身，历地方官，后在朝廷任中书舍人、礼部侍郎等。列传记录他掌贡举并取士，举李蔚、杨知退等为例。进士及第是他本人的早年经历；礼部知贡举则是后来选拔考生的职掌，二者可以依官历先后读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_peixiu_tang"
+          ],
+          "events": [
+            "v295_rang_personnel"
+          ],
+          "sources": [
+            "v295_rang",
+            "v295_rang_new"
+          ]
+        },
+        {
+          "id": "t_lijingrang_v295_3",
+          "title": "曾奉命宣问论恐热",
+          "text": "大中年间，论恐热来朝，编年记朝廷命李景让往宣问；来朝所请与朝廷实际允给另有上下文。一位朝官奉使问话，留下接待与奉诏的记录。由此可见中央任职和具体差遣可以并行，史传有时只详载其中一项。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zhangyichao"
+          ],
+          "events": [
+            "v294_khan_request",
+            "v295_rang_personnel"
+          ],
+          "sources": [
+            "v295_chron",
+            "v293_chron",
+            "v295_rang_new"
+          ]
+        },
+        {
+          "id": "t_lijingrang_v295_4",
+          "title": "从襄州回京入掌吏部",
+          "text": "大中八年三月，旧纪写从襄州刺史、山南东道节度使入为吏部尚书。此前李景让已有地方与贡举履历。吏部选任和礼部贡举各有分工，节度使所管又以地方军政为主，官名称谓可帮助辨清他兼任、调任发生在哪一步。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weimo_tang"
+          ],
+          "events": [
+            "v295_rang_personnel"
+          ],
+          "sources": [
+            "v295_ann",
+            "v295_rang",
+            "v295_rang_new"
+          ]
+        },
+        {
+          "id": "t_lijingrang_v295_5",
+          "title": "为郑光丧礼援引什么先例",
+          "text": "大中后期郑光去世，李景让以御史大夫身份对拟停朝三日提出异议，引用太后母亲去世曾停朝二日的先例。传中记宣宗采纳。停朝说明朝廷给予的礼遇，礼遇天数在这次奏议中仍按亲缘与先例逐一斟酌。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_zhengguang_tang"
+          ],
+          "events": [
+            "v295_rang_personnel",
+            "v295_estate_tax"
+          ],
+          "sources": [
+            "v295_rang",
+            "v295_rang_new"
+          ]
+        },
+        {
+          "id": "t_lijingrang_v295_6",
+          "title": "同一郑家可见三道程序",
+          "text": "郑光赐庄税役见魏謩等奏，庄吏欠租见京兆尹韦澳处置，郑光身后停朝日数又由御史大夫李景让谏议。把三个案件并排读，可以分辨宰相和皇帝如何议制、地方官怎样依法催纳、礼仪异议怎样递到御前。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhengguang_tang",
+            "t_weiao"
+          ],
+          "events": [
+            "v295_estate_tax",
+            "v295_weiao_capital",
+            "v295_rang_personnel"
+          ],
+          "sources": [
+            "v295_ann",
+            "v295_chron",
+            "v295_rang",
+            "v293_wei_ao"
+          ]
+        }
+      ],
+      "sources": [
+        "v295_rang",
+        "v295_rang_new",
+        "v295_ann",
+        "v295_chron",
+        "v292_hou",
+        "v293_chron",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "person": "t_lishangyin",
+      "title": "李商隐如何在梓州幕府写诗和公文",
+      "dek": "字义山。早年得令狐楚赏识，后历县尉、校书与地方幕职。大中年间在梓州柳仲郢幕，留下诗歌及多种表启文字。",
+      "sections": [
+        {
+          "id": "t_lishangyin_v295_1",
+          "title": "令狐楚如何教他写表章",
+          "text": "李商隐字义山。早年令狐楚爱其文，任之幕府，教以章奏写法。表章需要适合受文者、礼仪和官场场合，诗文别集之外这些公文也是他实际工作的记录。令狐楚之子令狐绹与诗人后来另有往来，不能把父子的经历合在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_linghuchu",
+            "t_linghutao_tang"
+          ],
+          "events": [
+            "v295_zizhou_writing",
+            "v294_ling_chancellor"
+          ],
+          "sources": [
+            "v295_poet",
+            "v295_poet_new"
+          ]
+        },
+        {
+          "id": "t_lishangyin_v295_2",
+          "title": "及第以后进入王茂元幕",
+          "text": "李商隐开成二年中进士，后来曾在王茂元幕中并与王氏结婚。两唐书叙述此事时夹有当时人对其交游的褒贬。及第、婚姻与入幕均有传记依据；史家转述的门户评价仍须作为一种记载理解。作品与仕历可以另从编年核对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_linghuchu",
+            "t_linghutao_tang"
+          ],
+          "events": [
+            "v295_zizhou_writing"
+          ],
+          "sources": [
+            "v295_poet",
+            "v295_poet_new",
+            "v295_poet_study"
+          ]
+        },
+        {
+          "id": "t_lishangyin_v295_3",
+          "title": "从县尉、校书到桂管幕",
+          "text": "传记有弘农尉、秘省校书及与郑亚去桂管的经历。朝廷命官、州县任职和受地方长官延聘各有不同。大中初他在南方随郑亚，后来去东川柳仲郢幕，行程横跨数地。某些诗题标明地域，其写作年与作诗动机仍需从文本求证。",
+          "kind": "史实与解读",
+          "people": [
+            "t_linghutao_tang",
+            "t_liuzhongying"
+          ],
+          "events": [
+            "v295_zizhou_writing"
+          ],
+          "sources": [
+            "v295_poet",
+            "v295_poet_new",
+            "v295_poet_study"
+          ]
+        },
+        {
+          "id": "t_lishangyin_v295_4",
+          "title": "梓州掌书记日常写什么",
+          "text": "柳仲郢镇东川，延李商隐掌书记。职掌常与表章、奏记等幕府文字有关。编年研究将其梓府阶段大致系于851年深秋到855年冬。他的诗歌也保存羁旅和交游，但这一段任官时间的起讫只能作为阅读诗歌的背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_liuzhongying"
+          ],
+          "events": [
+            "v295_zizhou_writing"
+          ],
+          "sources": [
+            "v295_poet",
+            "v295_poet_new",
+            "v295_poet_study"
+          ]
+        },
+        {
+          "id": "t_lishangyin_v295_5",
+          "title": "《夜雨寄北》为何留下两种题名",
+          "text": "明代姜道生刊本题作《夜雨寄内》，多种传本则题作《夜雨寄北》。诗中写巴山夜雨，再设想回去同剪西窗烛，把眼前所见和未来回忆连在一起。是否寄妻、写在梓州何处及写作年份存在不同解释。题名的异文和幕府任职史能够帮助理解，仍不足以裁定诗的收件人。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuzhongying",
+            "t_linghutao_tang"
+          ],
+          "events": [
+            "v295_zizhou_writing"
+          ],
+          "sources": [
+            "v295_poems",
+            "v295_poem_variants",
+            "v295_poet_study"
+          ]
+        },
+        {
+          "id": "t_lishangyin_v295_6",
+          "title": "回读晚唐小传和诗文",
+          "text": "两唐书以官历、幕府师友和传世文集组织小传，传下相当多的诗，也有用骈文写的实务文章。读诗可先区分诗题、意象和可独立核对的人事。读一篇表启也可先问为谁写、写在何处，再回到同一阶段的驿路和州府记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuzhongying",
+            "t_linghuchu"
+          ],
+          "events": [
+            "v295_zizhou_writing",
+            "v295_post_station"
+          ],
+          "sources": [
+            "v295_poet",
+            "v295_poet_new",
+            "v295_poems",
+            "v295_poem_variants",
+            "v295_poet_study"
+          ]
+        }
+      ],
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poems",
+        "v295_poem_variants",
+        "v295_poet_study"
+      ]
+    },
+    {
+      "person": "t_liutong_tang",
+      "title": "刘潼在果州的招谕为何没有终止用兵",
+      "dek": "宣宗朝奉使到果州向聚众者传宣赦意。此后军队继续进讨，招降的承诺未能成为结局。",
+      "sections": [
+        {
+          "id": "t_liutong_tang_v295_1",
+          "title": "刘暹孙辈怎样入仕",
+          "text": "刘潼字子固，《新唐书》将他附于刘晏传，记他是刘晏兄刘暹的孙辈。他中进士，杜悰判度支时荐任巡官，后来迁祠部郎中。同族刘晏早一代掌转运，刘潼也做过供军差事，两人的任命和所属朝代阶段各可查考。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_liuyan"
+          ],
+          "events": [
+            "v295_guozhou_envoy"
+          ],
+          "sources": [
+            "v295_tong"
+          ]
+        },
+        {
+          "id": "t_liutong_tang_v295_2",
+          "title": "河湟供军为何另设案",
+          "text": "传记叙大中初西边军食不足，任刘潼为供军使；河湟有州关接收、调兵屯守，他又判度支河湟供军案。供给依赖调发与沿途转送，两职均与军需有关。另有薛逵领秦州、白敏中掌两路供军等记录，各有时间与职责范围。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v295_qin_tianxiong",
+            "v294_bai_goes"
+          ],
+          "sources": [
+            "v295_tong",
+            "v293_chron",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_liutong_tang_v295_3",
+          "title": "果州为什么由京兆少尹去",
+          "text": "刘潼曾历京兆少尹。大中六年编年在蓬、果间事件后追叙，崔铉认为聚众者迫于饥寒，主张派使晓谕。朝廷遣刘潼前往传达赦意，此次是临时奉使，京兆官职并不因此成为统辖果州的长期任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v295_guozhou_envoy",
+            "v295_chicken_hill"
+          ],
+          "sources": [
+            "v295_tong",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_liutong_tang_v295_4",
+          "title": "在果州承诺随后遇到什么事",
+          "text": "《新唐书》刘潼传记当地人约降时，山南节度使封敖已遣兵进讨，刘潼罢归。《资治通鉴》在同一故事中写到将领王贄弘，两书详略不同。至少可以确定招抚与进兵两条命令先后交错。使者无法以宣谕直接指挥另一道兵马。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v295_guozhou_envoy",
+            "v295_chicken_hill"
+          ],
+          "sources": [
+            "v295_tong",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_liutong_tang_v295_5",
+          "title": "由谏官任到地方军镇",
+          "text": "刘潼后来多次谈边地事务，被升为右谏议大夫，出任朔方、灵武节度使。传中又有贬郑州刺史、改湖南观察使、还朝任左散骑常侍。列传的连叙跨越多年，果州奉命时仍称京兆少尹，后来的官职要随其历次任命判断。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_bixian_tang"
+          ],
+          "events": [
+            "v295_guozhou_envoy",
+            "v295_advisers"
+          ],
+          "sources": [
+            "v295_tong",
+            "v295_chron"
+          ]
+        },
+        {
+          "id": "t_liutong_tang_v295_6",
+          "title": "后来在西川看见旧地的新问题",
+          "text": "刘潼以后历昭义、河东、再移西川。刘潼传以处理南诏方面事务叙其任内政绩，可与较早白敏中从邠宁移西川的记录分读。同一军镇在不同时代面对的人事与任务会变动，朝廷编年所见的派任只是其中一环。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v295_bai_west",
+            "v295_guozhou_envoy"
+          ],
+          "sources": [
+            "v295_tong",
+            "v295_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v295_chron",
+        "v295_tong",
+        "v293_chron"
       ]
     }
   ],
@@ -424217,6 +426555,141 @@
         "v294_chron",
         "v294_zhang"
       ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_zhengguang_tang",
+      "role": "国舅，鄠县与云阳赐庄依例纳税",
+      "inverse": "因赐庄田租听取宰相意见的外甥",
+      "period": "大中六至八年及相关仕历",
+      "note": "赐田与请免税役在本纪、编年分别著录。",
+      "sources": [
+        "v295_ann",
+        "v295_chron"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_bixian_tang",
+      "role": "从翰林出任邠宁节度的边臣",
+      "inverse": "问边事后授邠宁节度的皇帝",
+      "period": "大中六至八年及相关仕历",
+      "note": "先迁刑部侍郎，次日出镇。",
+      "sources": [
+        "v295_chron",
+        "v295_bi"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_lijingrang",
+      "role": "掌过吏部并曾援丧礼先例的臣僚",
+      "inverse": "听李景让论停朝日数的皇帝",
+      "period": "大中六至八年及相关仕历",
+      "note": "大中八年自襄州召为吏部尚书。",
+      "sources": [
+        "v295_ann",
+        "v295_rang"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_lishangyin",
+      "role": "在东川幕府任职的诗人",
+      "inverse": "诗人在柳仲郢幕中时在位的皇帝",
+      "period": "大中六至八年及相关仕历",
+      "note": "其梓州经历依诗人编年与两唐书列传互参。",
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poet_study"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_liutong_tang",
+      "role": "奉使向果州聚众者传谕的京兆少尹",
+      "inverse": "因崔铉进言遣刘潼往果州的皇帝",
+      "period": "大中六至八年及相关仕历",
+      "note": "宣谕记载与官军进讨在同卷前后互见。",
+      "sources": [
+        "v295_chron",
+        "v295_tong"
+      ]
+    },
+    {
+      "from": "t_zheng_xiaoming",
+      "to": "t_zhengguang_tang",
+      "role": "孝明郑太后之弟，宣宗生舅",
+      "inverse": "郑光之姊、宣宗生母",
+      "period": "大中六至八年及相关仕历",
+      "note": "编年称郑光为宣宗舅氏。",
+      "sources": [
+        "v295_ann",
+        "v295_chron",
+        "v292_hou"
+      ]
+    },
+    {
+      "from": "t_zhengguang_tang",
+      "to": "t_weiao",
+      "role": "查问郑光庄吏欠田租的京兆尹",
+      "inverse": "其庄吏曾被查欠租的国舅",
+      "period": "大中六至八年及相关仕历",
+      "note": "任京兆与追欠案的时间不能强行并为同日。",
+      "sources": [
+        "v295_ann",
+        "v293_wei_ao"
+      ]
+    },
+    {
+      "from": "t_zhengguang_tang",
+      "to": "t_lijingrang",
+      "role": "援朝仪成例议其身后停朝的御史大夫",
+      "inverse": "去世后停朝日数曾受李景让奏议的国舅",
+      "period": "大中六至八年及相关仕历",
+      "note": "本传记停朝日数由三日改作二日。",
+      "sources": [
+        "v295_rang",
+        "v295_rang_new"
+      ]
+    },
+    {
+      "from": "t_liuzhongying",
+      "to": "t_lishangyin",
+      "role": "负责幕府表启的掌书记",
+      "inverse": "延其掌书记的东川节度使",
+      "period": "大中六至八年及相关仕历",
+      "note": "梓州任职历时数年，详见李商隐编年。",
+      "sources": [
+        "v295_poet",
+        "v295_poet_new",
+        "v295_poet_study"
+      ]
+    },
+    {
+      "from": "t_linghuchu",
+      "to": "t_lishangyin",
+      "role": "早年入幕、随之习表章的门生",
+      "inverse": "赏识并教授章奏的幕主",
+      "period": "大中六至八年及相关仕历",
+      "note": "两唐书文艺传均叙李商隐受知于令狐楚。",
+      "sources": [
+        "v295_poet",
+        "v295_poet_new"
+      ]
+    },
+    {
+      "from": "t_linghutao_tang",
+      "to": "t_lishangyin",
+      "role": "曾受父亲令狐楚延入幕府的诗人",
+      "inverse": "早年经其父令狐楚授以表章的同辈",
+      "period": "大中六至八年及相关仕历",
+      "note": "后来往来的记载含列传评价，须同实际职履对读。",
+      "sources": [
+        "v295_poet",
+        "v295_poet_new"
+      ]
     }
   ],
   "dynasties": [
@@ -434419,7 +436892,12 @@
         "t_cuiguicong_tang",
         "t_zhangyunshen",
         "t_peixiu_tang",
-        "t_weimo_tang"
+        "t_weimo_tang",
+        "t_zhengguang_tang",
+        "t_bixian_tang",
+        "t_lijingrang",
+        "t_lishangyin",
+        "t_liutong_tang"
       ],
       "events": [
         "v43t_dazhong_reversal",
@@ -434561,7 +437039,51 @@
         "v294_ceremonial_title",
         "v294_hunan_famine",
         "v294_news_reading",
-        "v294_zongmi_stele"
+        "v294_zongmi_stele",
+        "v295_qin_tianxiong",
+        "v295_chicken_hill",
+        "v295_guozhou_envoy",
+        "v295_estate_tax",
+        "v295_fixed_pass",
+        "v295_granary_relief",
+        "v295_shazhou_land",
+        "v295_pei_enters",
+        "v295_bai_west",
+        "v295_hengzhou_report",
+        "v295_military_training",
+        "v295_court_case_form",
+        "v295_bi_binning",
+        "v295_yong_wang",
+        "v295_li_replacement",
+        "v295_wei_zhou_frontier",
+        "v295_li_jue_death",
+        "v295_market_value",
+        "v295_historian_service",
+        "v295_bi_reports",
+        "v295_clergy_documents",
+        "v295_suburban_rite",
+        "v295_zheng_lang",
+        "v295_measured_punishments",
+        "v295_zhang_kui_book",
+        "v295_huiyao_presented",
+        "v295_assembly_debate",
+        "v295_budget_report",
+        "v295_monastery_census",
+        "v295_eclipse",
+        "v295_kin_pardon",
+        "v295_advisers",
+        "v295_returned_rhinoceros",
+        "v295_dry_review",
+        "v295_wenzong_records",
+        "v295_rang_personnel",
+        "v295_weiao_capital",
+        "v295_wei_finance",
+        "v295_xia_new",
+        "v295_post_station",
+        "v295_imperial_sons_variants",
+        "v295_old_case_restoration",
+        "v295_cabinet_inner",
+        "v295_zizhou_writing"
       ],
       "sources": [
         "v43t_jts18b",
@@ -434584,7 +437106,12 @@
         "v294_chron",
         "v294_liu",
         "v294_pei",
-        "v294_sun"
+        "v294_sun",
+        "v295_ann",
+        "v295_chron",
+        "v295_census_catalog",
+        "v295_land",
+        "v295_poet_study"
       ],
       "note": ""
     },

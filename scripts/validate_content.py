@@ -6885,3 +6885,44 @@ if d['version'] >= 268:
  assert any(row['from'] == 't_linghutao_tang' and row['to'] == 't_linghuchu' and row['kind'] == 'father'
             for row in d['familyLinks'])
  print('V268 PASS: 44 events, legal and grain record variants, temple sequence, museum evidence and five biographies')
+
+if d['version'] >= 269:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xuan = contexts['t_xuanzong_late']
+ additions = {key for key in records if key.startswith('v295_')}
+ assert len(additions) == 44 and additions <= set(xuan['events'])
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert {records[key]['sortYear'] for key in additions} == {852, 853, 854}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('estate_tax', '大中六年二至三月（852）'), ('granary_relief', '大中六年四月（852）'),
+  ('shazhou_land', '大中六年四月（852）'), ('pei_enters', '大中六年四至八月（852）'),
+  ('monastery_census', '大中七年（853）'), ('huiyao_presented', '大中七年十月（853）'),
+  ('wenzong_records', '大中八年三月（854）'),
+ ]:
+  assert records['v295_' + key]['year'] == label
+ for key, terms in {
+  'grain': ('常平', '义仓', '录事参军', '贫下户'),
+  'estates': ('鄠县', '云阳', '依人户例供税'),
+  'lands': ('S.6235', '十五亩', '唐君盈'),
+  'cave': ('853年', '863年', 'S.1947'),
+  'law': ('六百四十六门', '一百二十一门', '一千二百五十条'),
+  'books': ('崔铉', '魏謩', '王溥'),
+ }.items():
+  assert all(term in items['v295_obj_' + key]['body'] for term in terms), key
+ assert items['v295_obj_cave']['sources'][0] == 'v295_census_catalog'
+ assert {'v295_obj_lands', 'v295_obj_cave'} <= set(records['v293_guiyi']['objects'])
+ for key in ('grain', 'estates', 'books', 'law', 'lands', 'cave', 'temple', 'poem', 'revenue', 'border', 'appeals', 'amnesty'):
+  item = items['v295_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections'] is True
+  sections = item['body'].split('\n\n')
+  assert len(sections) == 6 and min(map(len, sections[1::2])) > 45, key
+  assert any(item['id'] in records[event_id]['objects'] for event_id in additions)
+ for pid in ('t_zhengguang_tang', 't_bixian_tang', 't_lijingrang', 't_lishangyin', 't_liutong_tang'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v295_')]
+  assert len(chapters) == 6 and pid in xuan['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 500, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ assert any(row['from'] == 't_liuzhongying' and row['to'] == 't_lishangyin' for row in d['associations'])
+ print('V269 PASS: 44 events, five biographies, 12 readings, Dunhuang shelfmarks, warehouse relief and competing dates')

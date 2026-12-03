@@ -6614,6 +6614,90 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV295WarehouseReliefShowsWhoQualifies() {
+        let app = openSearchEvent("常平义仓按年核粮", id: "v295_granary_relief")
+        XCTAssertTrue(app.staticTexts["大中六年四月（852）"].exists)
+        shot("v295-warehouse-event", app)
+        openV295Guide("grain", title: "灾年官仓怎样把粮给到贫户", in: app)
+        assertV295Text("录事参军先核受灾人户多少", also: "富户不在", in: app)
+        shot("v295-warehouse-eligibility", app)
+    }
+
+    @MainActor func testV295EstateTaxKeepsTheTwoAccounts() {
+        let app = openSearchEvent("郑光赐田请免税", id: "v295_estate_tax")
+        XCTAssertTrue(app.staticTexts["大中六年二至三月（852）"].exists)
+        openV295Guide("estates", title: "郑光的赐庄为什么仍须纳税", in: app)
+        assertV295Text("鄠县与云阳的庄田", also: "编年把争议写到三月", in: app)
+        shot("v295-estate-records", app)
+    }
+
+    @MainActor func testV295DunhuangLandShowsParcelAndOtherSide() {
+        let app = openSearchEvent("敦煌文书记沙州都营田检验荒地", id: "v295_shazhou_land")
+        openV295Guide("lands", title: "一纸沙州营田牒里怎样写荒地", in: app)
+        assertV295Text("沙州都营田李安定牒", also: "十五亩", in: app)
+        shot("v295-dunhuang-parcel", app)
+        assertV295Text("唐君盈申报户口田地状", also: "同号背面", in: app)
+        shot("v295-dunhuang-land-register", app)
+    }
+
+    @MainActor func testV295DunhuangCensusDistinguishesRecordAndSurvey() {
+        let app = openSearchEvent("敦煌后出抄帐文书追述癸酉年寺窟算会", id: "v295_monastery_census")
+        XCTAssertTrue(app.staticTexts["大中七年（853）"].exists)
+        openV295Guide("cave", title: "敦煌十六寺三禅窟怎样对账", in: app)
+        assertV295Text("这件文书题年是863年", also: "癸酉年为853年", in: app)
+        shot("v295-dunhuang-survey-dates", app)
+        assertV295Text("Or.8210/S.1947", also: "背面存算会", in: app)
+        shot("v295-dunhuang-survey-shelfmark", app)
+    }
+
+    @MainActor func testV295LegalCollectionsKeepTheTwoCompilersSeparate() {
+        let app = openSearchEvent("张戣上《刑法统类》", id: "v295_zhang_kui_book")
+        XCTAssertTrue(app.staticTexts["大中七年五月（853）"].exists)
+        openV295Guide("law", title: "大中两部《刑法统类》怎样分辨", in: app)
+        assertV295Text("条件相近者一千二百五十条", also: "一百二十一门", in: app)
+        shot("v295-zhang-legal-collection", app)
+    }
+
+    @MainActor func testV295PoetBiographyOpensFromZizhou() {
+        let app = openSearchEvent("东川梓州见李商隐幕府写作", id: "v295_zizhou_writing")
+        let person = app.buttons["explore_t_lishangyin"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李商隐")
+        openArticle(in: app)
+        let section = app.staticTexts["令狐楚如何教他写表章"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v295-li-shangyin-reader", app)
+        openChapterSources("t_lishangyin_v295_1", in: app)
+        let source = app.buttons["source_v295_poet"]
+        reach(source, in: app)
+        XCTAssertTrue(source.exists)
+        shot("v295-li-shangyin-sources", app)
+    }
+
+    @MainActor func testV295CourtHistoriesKeepAuthorsAndGenresSeparate() {
+        let app = openSearchEvent("魏謩等进《文宗实录》四十卷", id: "v295_wenzong_records")
+        XCTAssertTrue(app.staticTexts["大中八年三月（854）"].exists)
+        openV295Guide("books", title: "从《续会要》到《文宗实录》", in: app)
+        assertV295Text("魏謩监修《文宗实录》", also: "会要与实录恰好都记四十卷", in: app)
+        shot("v295-court-histories", app)
+    }
+
+    @MainActor private func openV295Guide(_ id: String, title: String, in app: XCUIApplication) {
+        let guide = app.buttons["eventObject_v295_obj_\(id)"]
+        reach(guide, in: app)
+        guide.tap()
+        XCTAssertTrue(app.staticTexts[title].waitForExistence(timeout: 8))
+    }
+
+    @MainActor private func assertV295Text(_ text: String, also expected: String, in app: XCUIApplication) {
+        let paragraph = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+        reach(paragraph, in: app)
+        XCTAssertTrue(paragraph.label.contains(expected))
+    }
+
     @MainActor func testV294LawBookKeepsBothCounts() {
         let app = openSearchEvent("刘瑑进《大中刑法统类》", id: "v294_legal_book_induction")
         XCTAssertTrue(app.staticTexts["大中五年四月（851）"].exists)
