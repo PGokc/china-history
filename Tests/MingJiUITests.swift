@@ -6704,6 +6704,127 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV301TangChapterOpensFamenAndKeepsPlace() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-xiantong-relic-transition"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        let link = app.buttons["dynastyReading_v60_obj_famen"]
+        revealAboveTabBar(link, in: app)
+        shot("v301-tang-readings", app)
+        link.tap()
+        XCTAssertTrue(app.staticTexts["法门寺唐代地宫"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].exists)
+        assertReadingText("旧纪记懿宗将寺中", also: "1987年", in: app)
+        assertReadingText("同在地宫的物品", also: "僖宗供奉", in: app)
+        shot("v301-famen-archaeology", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(link.isHittable)
+    }
+
+    @MainActor func testV301ChengduReadsResidentsDefendersAndRelief() {
+        let app = openSearchEvent("西川百姓入成都避兵", id: "v301_chengdu_refuge")
+        openEventGuide("v301_obj_rong", title: "成都守城时怎样安置入城民众", in: app)
+        assertReadingText("以筐盎遮雨", also: "摩诃池水", in: app)
+        assertReadingText("参谋，和前泸州刺史杨庆复", also: "城外统援军的是颜庆复", in: app)
+        assertReadingText("把毗桥胜报与西川解围", also: "新都战事", in: app)
+        shot("v301-chengdu-residents", app)
+    }
+
+    @MainActor func testV301SizhouPreservesBothDocuments() {
+        let app = openSearchEvent("泗州改为团练", id: "v301_sizhou_split")
+        XCTAssertTrue(app.staticTexts["咸通十一年六月（870）"].exists)
+        openEventGuide("v301_obj_xusi", title: "战后为何把泗州划给淮南", in: app)
+        assertReadingText("降作支郡则粮饷不足", also: "泗州改设团练", in: app)
+        assertReadingText("同年十一月再以徐州", also: "徐、宿、濠、泗四州", in: app)
+        shot("v301-xusi-orders", app)
+    }
+
+    @MainActor func testV301DingbianReorganizationAndActingOfficeAreSeparate() {
+        let app = openSearchEvent("裁撤定边军，七州归西川", id: "v301_dingbian_return")
+        openEventGuide("v301_obj_dingbian_end", title: "定边军裁撤后七州归何处", in: app)
+        assertReadingText("废定边军", also: "以七州归西川", in: app)
+        assertReadingText("五月先任留后", also: "十月才正式接领", in: app)
+        shot("v301-dingbian-reorganization", app)
+    }
+
+    @MainActor func testV301PrincessCaseConnectsEvidenceAndMother() {
+        let app = openSearchEvent("同昌公主病亡", id: "v301_tong_died")
+        openEventGuide("v301_obj_tong_death", title: "同昌公主案如何扩大到医官亲属", in: app)
+        assertReadingText("公主传记咸通十年薨", also: "咸通十一年八月", in: app)
+        assertReadingText("韩宗绍", also: "韩绍宗", in: app)
+        shot("v301-princess-case", app)
+        let princess = app.buttons["explore_t_tongchang_gongzhu"]
+        revealAboveTabBar(princess, in: app)
+        princess.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        let mother = app.buttons["parent_t_guo_shufei_tang"]
+        revealAboveTabBar(mother, in: app)
+        XCTAssertTrue(mother.label.contains("郭淑妃"))
+        shot("v301-princess-family", app)
+        mother.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["郭淑妃与同昌公主的母女记载"].exists)
+        shot("v301-guo-longread", app)
+    }
+
+    @MainActor func testV301AccessionDistinguishesOrdersAndDates() {
+        let app = openSearchEvent("懿宗去世，僖宗于柩前即位", id: "v301_enthronement")
+        openEventGuide("v301_obj_succession", title: "懿宗至僖宗的立储和即位怎样记", in: app)
+        assertReadingText("懿宗第五子初名儼", also: "刘行深、韩文约", in: app)
+        assertReadingText("同一辛巳日", also: "二十日才柩前即位", in: app)
+        assertReadingText("九月编年载上谥惠安", also: "先于懿宗去世", in: app)
+        shot("v301-succession-dates", app)
+    }
+
+    @MainActor func testV301RoyalTeaBelongsToSuccessorOffering() {
+        let app = openSearchEvent("僖宗下诏送还法门寺佛骨", id: "v301_relic_return")
+        openEventGuide("v301_obj_tea", title: "法门寺地宫皇家供佛茶具", in: app)
+        XCTAssertTrue(app.staticTexts["器物"].exists)
+        assertReadingText("七件套皇家供佛茶具", also: "所有饮茶用具", in: app)
+        assertReadingText("宫廷造办机构文思院", also: "僖宗供奉", in: app)
+        assertReadingText("懿宗在873年", also: "874年", in: app)
+        shot("v301-famen-tea", app)
+    }
+
+    @MainActor func testV301JianlingShowsBurialAndLocalSource() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("唐懿宗简陵")
+        let tomb = app.buttons["search_tomb_v301_jianling_tomb"]
+        guard tomb.waitForExistence(timeout: 6) else { return XCTFail("唐懿宗简陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 5))
+        assertReadingText("懿宗于873年七月", also: "紫金山", in: app)
+        shot("v301-jianling", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let gazetteer = app.buttons["source_v301_jianling"]
+        revealAboveTabBar(gazetteer, in: app)
+        XCTAssertTrue(gazetteer.label.contains("富平县志"))
+        shot("v301-jianling-source", app)
+    }
+
     @MainActor func testV300TangChapterOpensDatedPrint() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

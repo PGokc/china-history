@@ -81,8 +81,11 @@ struct GlobalSearchPage: View {
                     || artifact.people.contains { contains(store.person($0).name) }))
         }
         let tombs = (store.content.tombs ?? []).filter { tomb in
-            matches([tomb.title, tomb.area, tomb.location, tomb.status])
-                || (broadSearch && (matches([tomb.body, tomb.note]) || contains(store.person(tomb.person).name)))
+            let owner = store.person(tomb.person)
+            let dynastyName = store.dynasty(store.dynastyID(for: owner.id))?.name ?? ""
+            return matches([tomb.title, tomb.area, tomb.location, tomb.status,
+                            dynastyName + owner.call + tomb.title, owner.call + tomb.title, owner.name + tomb.title])
+                || (broadSearch && (matches([tomb.body, tomb.note]) || contains(owner.name)))
         }
         let dynasties = (store.content.dynasties ?? []).filter { matches([$0.name, $0.years, $0.note]) }
         let sites = (store.content.prehistorySites ?? []).filter { site in
