@@ -3204,8 +3204,14 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(networks.isHittable)
         XCTAssertLessThan(networks.frame.minY, app.tabBars.firstMatch.frame.minY)
         shot("v298-tang-overview-networks", app)
-        reach(app.buttons["资料与出处"], in: app, attempts: 10)
-        XCTAssertTrue(app.buttons["资料与出处"].isHittable)
+        contents.tap()
+        let sourcesJump = app.buttons["dynastyContentsSources"]
+        XCTAssertTrue(sourcesJump.waitForExistence(timeout: 5))
+        sourcesJump.tap()
+        let sources = app.buttons["资料与出处"]
+        XCTAssertTrue(sources.waitForExistence(timeout: 5))
+        XCTAssertTrue(sources.isHittable)
+        XCTAssertLessThan(sources.frame.maxY, app.tabBars.firstMatch.frame.minY)
         shot("v121-tang-interpretation-ending", app)
     }
 
@@ -6793,6 +6799,84 @@ final class MingJiUITests: XCTestCase {
         assertReadingText("四月吕端上陵名永熙", also: "十月己酉下葬", in: app)
         assertReadingText("巩义西村镇滹沱村", also: "神道石像生", in: app)
         shot("v344-tomb", app)
+    }
+
+    @MainActor func testV345DynastyContentsSearchAndOpenCoinReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 8))
+        contents.tap()
+        let search = app.textFields["dynastyContentsSearch"]
+        XCTAssertTrue(search.waitForExistence(timeout: 8))
+        shot("v345-directory", app)
+        search.tap()
+        search.typeText("qzxq")
+        XCTAssertTrue(app.staticTexts["没有匹配的章节"].exists)
+        app.buttons["清除搜索"].tap()
+        search.typeText("999")
+        let border = app.buttons["dynastyChapter_slxj-xianping-archives-and-northern-front-998-1000"]
+        XCTAssertTrue(border.waitForExistence(timeout: 5))
+        app.buttons["清除搜索"].tap()
+        search.typeText("咸平元宝")
+        let chapter = app.buttons["dynastyChapter_slxj-xianping-relief-and-money-998-1000"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        XCTAssertTrue(chapter.isHittable)
+        XCTAssertFalse(border.exists)
+        shot("v345-filter", app)
+        chapter.tap()
+        XCTAssertTrue(search.waitForNonExistence(timeout: 8))
+        let reading = app.buttons["dynastyReading_v345_obj_coin"]
+        revealAboveTabBar(reading, in: app)
+        shot("v345-chapter", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["咸平元宝"].waitForExistence(timeout: 8))
+        assertReadingText("購錢000601N000000000", also: "背面无文", in: app)
+        shot("v345-coin", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v345_coin_catalog"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.isHittable)
+        shot("v345-museum", app)
+    }
+
+    @MainActor func testV345FrontierReadingDistinguishesSongAndLiaoAccounts() {
+        let app = openSearchEvent("宋纪记康保裔在河间方向战没", id: "v345_peicun")
+        openEventGuide("v345_obj_border", title: "真宗北行与瀛州交战：宋辽史书如何互读", in: app)
+        assertReadingText("康昭裔、宋顺", also: "康保裔力战而死", in: app)
+        assertReadingText("李沆受命留守东京", also: "河北受焚掠户", in: app)
+        shot("v345-frontier", app)
+    }
+
+    @MainActor func testV345MutinyReadingKeepsBothDatesAndResidents() {
+        let app = openSearchEvent("雷有终等攻下成都", id: "v345_chengdu")
+        openEventGuide("v345_obj_shu", title: "益州军变：从驻军积怨到成都再次攻守", in: app)
+        assertReadingText("九月甲午", also: "十月甲辰朔", in: app)
+        assertReadingText("破城后有杀戮", also: "李继昌安置妇女幼儿", in: app)
+        shot("v345-chengdu", app)
+    }
+
+    @MainActor func testV345ReliefReadingDistinguishesGatheringAndSaltRules() {
+        let app = openSearchEvent("宋准江浙饥民入城池渔采", id: "v345_fish")
+        openEventGuide("v345_obj_relief", title: "饥民进城渔采，杭州为何暂宽盐禁", in: app)
+        assertReadingText("咸平二年闰三月", also: "城池等水域渔采", in: app)
+        assertReadingText("私卖盐自给", also: "到秋成再恢复常法", in: app)
+        shot("v345-relief", app)
+    }
+
+    @MainActor func testV345ArchiveReadingSeparatesNewWorkAndRevision() {
+        let app = openSearchEvent("钱若水等进《太宗实录》八十卷", id: "v345_taizong_record")
+        openEventGuide("v345_obj_archive", title: "太宗实录刚修成，太祖实录为何要重修", in: app)
+        assertReadingText("次年八月书成八十卷", also: "杨亿参加起草", in: app)
+        assertReadingText("吕端、钱若水主持", also: "二年六月进呈修订本", in: app)
+        shot("v345-archives", app)
     }
 
     @MainActor func testV344DynastyGuideOpensTheRubbingAndMuseumCredits() {

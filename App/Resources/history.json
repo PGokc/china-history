@@ -1,5 +1,5 @@
 {
-  "version": 318,
+  "version": 319,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -38513,6 +38513,71 @@
         "v343_wang",
         "v342_song266"
       ]
+    },
+    {
+      "id": "v345_li_hang",
+      "name": "李沆",
+      "call": "由东宫宾客到东京留守",
+      "summary": "曾任太子宾客和宰相，999年留守东京，参与灵州守弃之议。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006",
+        "v345_li"
+      ]
+    },
+    {
+      "id": "v345_kang_baoyi",
+      "name": "康保裔",
+      "call": "高阳关守将与瀛州裴村战事",
+      "summary": "历任定州、代州等地武职。宋方记其在1000年初陷没，辽纪另有康昭裔被俘之记。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "id": "v345_lei_youzhong",
+      "name": "雷有终",
+      "call": "从清理榷务到两度赴川",
+      "summary": "曾经办盐铁与军粮转运，1000年主持讨平益州王均，列传也记破城后的滥杀。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006",
+        "v343_long35",
+        "v345_long45"
+      ]
     }
   ],
   "sources": [
@@ -57079,6 +57144,84 @@
       "title": "郑州市文物局·守望宋陵",
       "url": "https://wwj.zhengzhou.gov.cn/xqdt/9420469.jhtml",
       "note": "记永熙陵位于巩义西村镇滹沱村，以及陵前石刻的保存。"
+    },
+    {
+      "id": "v345_long43",
+      "title": "《续资治通鉴长编》卷四十三",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷043",
+      "note": "咸平元年：免田租、广西麻苎、重修两朝实录和宰辅改任。"
+    },
+    {
+      "id": "v345_long44",
+      "title": "《续资治通鉴长编》卷四十四",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷044",
+      "note": "咸平二年上：江浙饥民渔采、张咏杭州盐议和福建置仓前的州县政务。"
+    },
+    {
+      "id": "v345_long45",
+      "title": "《续资治通鉴长编》卷四十五",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷045",
+      "note": "咸平二年下：经筵任官、曹彬配享、河北备边与车驾北行。"
+    },
+    {
+      "id": "v345_long46",
+      "title": "《续资治通鉴长编》卷四十六",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷046",
+      "note": "咸平三年正月至三月：瀛州战报、边户蠲免和益州起兵。"
+    },
+    {
+      "id": "v345_long47",
+      "title": "《续资治通鉴长编》卷四十七",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷047",
+      "note": "咸平三年四月至十二月：成都攻守、郓州决河、灵州粮道与京畿均税。"
+    },
+    {
+      "id": "v345_liao14",
+      "title": "《辽史》卷十四·圣宗五",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷14",
+      "note": "统和十六至十九年：救水灾、北院任官、南伐、康昭裔被俘及受职。"
+    },
+    {
+      "id": "v345_li",
+      "title": "《宋史》卷二八二·李沆、王旦、向敏中",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷282",
+      "note": "李沆入东宫任宾客、咸平为相、真宗北行时留守及灵州守弃之议。"
+    },
+    {
+      "id": "v345_kang",
+      "title": "《宋史》卷四四六·康保裔",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷446",
+      "note": "列武职差遣，记河北出战、战死和家属蒙恤。与辽纪和《长编》互校。"
+    },
+    {
+      "id": "v345_luzhen",
+      "title": "《宋史》卷四四一·路振",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷441",
+      "note": "收录《祭战马文》序言，称辽军擒康保裔，可与同书本纪、康保裔传对读。"
+    },
+    {
+      "id": "v345_liu",
+      "title": "柳立言·宋辽澶渊之盟新探",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/973/Article/449",
+      "note": "中央研究院历史语言研究所集刊。第701页据宋辽多种资料重构瀛州战事，认为康保裔被俘。"
+    },
+    {
+      "id": "v345_lei",
+      "title": "《宋史》卷二七八·雷有终",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷278",
+      "note": "雷有终在蜀、澶州督粮、回师讨王均及亲族履历。"
+    },
+    {
+      "id": "v345_money",
+      "title": "《玉海》卷一八〇至一八一·食货",
+      "url": "https://ctext.org/wiki.pl?chapter=722891&if=gb",
+      "note": "分年记钱监与职官。咸平三年冯亮兼都大提点铸钱。"
+    },
+    {
+      "id": "v345_coin_catalog",
+      "title": "国立故宫博物院·咸平元宝",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/9939?dep=U",
+      "note": "馆藏号購錢000601N000000000，著录为北宋方孔钱，正面楷书，背面无文。"
     }
   ],
   "relations": [
@@ -246210,12 +246353,14 @@
       "people": [
         "s_taizong",
         "s_zhenzong",
-        "v344_bi_shian"
+        "v344_bi_shian",
+        "v345_li_hang"
       ],
       "peopleRoles": {
         "s_taizong": "为新立太子配属官员",
         "s_zhenzong": "受立后设东宫辅臣",
-        "v344_bi_shian": "开封府判官兼太子右庶子"
+        "v344_bi_shian": "开封府判官兼太子右庶子",
+        "v345_li_hang": "受命兼太子宾客，东宫以师傅礼待之"
       },
       "sources": [
         "v344_long37",
@@ -246224,10 +246369,12 @@
         "v339_song5",
         "v43s_ss006",
         "v344_duan",
-        "v343_wang"
+        "v343_wang",
+        "v345_li"
       ],
       "objects": [
-        "v344_obj_crown"
+        "v344_obj_crown",
+        "v345_obj_archive"
       ]
     },
     {
@@ -246345,7 +246492,8 @@
         "v343_wang"
       ],
       "objects": [
-        "v344_obj_shu"
+        "v344_obj_shu",
+        "v345_obj_shu"
       ]
     },
     {
@@ -246465,7 +246613,8 @@
         "v344_zhe"
       ],
       "objects": [
-        "v344_obj_ling"
+        "v344_obj_ling",
+        "v345_obj_supply"
       ]
     },
     {
@@ -247004,7 +247153,8 @@
         "v43s_ss006"
       ],
       "objects": [
-        "v344_obj_shu"
+        "v344_obj_shu",
+        "v345_obj_shu"
       ]
     },
     {
@@ -247069,7 +247219,8 @@
       ],
       "objects": [
         "v344_obj_rubbing",
-        "v344_obj_accounts"
+        "v344_obj_accounts",
+        "v345_obj_archive"
       ]
     },
     {
@@ -247102,7 +247253,8 @@
       ],
       "objects": [
         "v344_obj_ling",
-        "v344_obj_fuzhou"
+        "v344_obj_fuzhou",
+        "v345_obj_supply"
       ]
     },
     {
@@ -247133,6 +247285,1261 @@
       "objects": [
         "v344_obj_accounts",
         "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v345_era",
+      "title": "宋真宗改元咸平",
+      "year": "咸平元年正月辛酉（998）",
+      "sortYear": 998,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "真宗于上一年三月即位，次年正月下诏改元咸平。",
+      "impact": "即位和正式使用新年号分属两年。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "下诏改元"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_coin",
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_petition",
+      "title": "宋廷因见彗星诏求直言",
+      "year": "咸平元年二月甲午（998）",
+      "sortYear": 998,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "吕端等以古代星占解释彗星。真宗表示不应只忧一方，诏求直言，避殿减膳。",
+      "impact": "诏令反映当时以天象为契机议论政事的习惯。",
+      "people": [
+        "s_zhenzong",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "下求言诏",
+        "v344_lu_duan": "入对论天象"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_justice",
+      "title": "宋复核在押者，老幼病者得按罪等赎免",
+      "year": "咸平元年二月乙未（998）",
+      "sortYear": 998,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏察录囚犯，对年老、幼小、患病者规定：流罪以下可赎，杖罪以下释放。",
+      "impact": "诏令有年龄、疾病和罪等条件。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "下诏审录并分别准赎、准免"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_return_home",
+      "title": "宋准绥、银流民返乡，每家给米一斛",
+      "year": "咸平元年三月辛巳（998）",
+      "sortYear": 998,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋朝以赵保吉归顺，遣使赴陕西令绥、银流民归乡。",
+      "impact": "赵保吉是李继迁在宋方记录中的赐名。两年后，灵州粮道又遭袭击。",
+      "people": [
+        "s_zhenzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "遣使宣布返乡与给米条款",
+        "v339_li_jiqian": "归顺一事引出绥银安置"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long47",
+        "v345_li",
+        "v339_song485",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_supply"
+      ]
+    },
+    {
+      "id": "v345_arrears",
+      "title": "宋遣使按查吏民积欠",
+      "year": "咸平元年四月己酉（998）",
+      "sortYear": 998,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "真宗遣使审核各地吏民拖欠官物情形，朝廷命予除免。",
+      "impact": "清理的是旧有积欠。六月另记当年受旱田租的减免。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "遣使核旧欠"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief",
+        "v345_obj_land"
+      ]
+    },
+    {
+      "id": "v345_liao_flood",
+      "title": "辽赈崇德宫所属州县水灾",
+      "year": "统和十六年四月癸卯（998）",
+      "sortYear": 998,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "辽纪记救济崇德宫所属州县受水之民，同月又罢民输官俸，改由内帑支给。",
+      "impact": "一条是灾地赈济，一条改官俸财源。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "在位时颁赈并改俸源"
+      },
+      "sources": [
+        "v345_liao14"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_liao_notice",
+      "title": "辽在木叶山祭告次年南伐",
+      "year": "统和十六年五月丁卯（998）",
+      "sortYear": 998,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《辽史》记圣宗行至木叶山并举行祭告，提及来岁南伐。",
+      "impact": "军队实际南下另见统和十七年九月。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "在木叶山祭告"
+      },
+      "sources": [
+        "v345_liao14"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_drought",
+      "title": "宋因旱免开封与二十五州军田租",
+      "year": "咸平元年六月丙辰（998）",
+      "sortYear": 998,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "史载开封府及二十五州军旱情，朝廷蠲免田租。",
+      "impact": "州和军是两类行政单位，两者的灾民都在这次免租范围内。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命蠲受旱地区田租"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_hemp",
+      "title": "陈尧叟请以麻苎折广西植桑枣额",
+      "year": "咸平元年秋七月条附记（998）",
+      "sortYear": 998,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "陈尧叟称部分州县以麻苎更合风土，曾以钱、盐等折变收市，请将麻苎田亩折算入官吏奖课。",
+      "impact": "朝廷采纳了这项请求。收市数字出自陈尧叟的奏报。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "收到广西转运使奏报"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_small_coin",
+      "title": "宋下令禁新小钱",
+      "year": "咸平元年八月癸卯（998）",
+      "sortYear": 998,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《宋史》以禁新小钱记此事。可参看同年号货币以及钱监设置、铜料筹备等记录。",
+      "impact": "本纪的禁令未提供馆藏咸平元宝的铸年和铸地。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "颁禁令"
+      },
+      "sources": [
+        "v43s_ss006",
+        "v345_coin_catalog",
+        "v345_money"
+      ],
+      "objects": [
+        "v345_obj_coin"
+      ]
+    },
+    {
+      "id": "v345_taizong_record",
+      "title": "钱若水等进《太宗实录》八十卷",
+      "year": "咸平元年八月乙巳（998）",
+      "sortYear": 998,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "997年受命的修史班底进呈太宗实录。杨亿参与撰写。",
+      "impact": "接着所命重修的是太祖实录。",
+      "people": [
+        "s_zhenzong",
+        "v342_qian_ruoshui",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "受进实录",
+        "v342_qian_ruoshui": "领修并进书",
+        "s_taizong": "为全书纪事对象"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_taizu_revision",
+      "title": "吕端、钱若水受命重修《太祖实录》",
+      "year": "咸平元年九月己巳（998）",
+      "sortYear": 998,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗曾命张洎续修，张洎死后书未成。真宗再命宰相吕端和钱若水同领其事。",
+      "impact": "重修本次年六月进呈。",
+      "people": [
+        "s_zhenzong",
+        "v342_qian_ruoshui",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命再次重修",
+        "v342_qian_ruoshui": "与吕端同领其事",
+        "v344_lu_duan": "以宰相参与监修"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_ministers",
+      "title": "张齐贤、李沆同入相，吕端转太子太保",
+      "year": "咸平元年十月戊子（998）",
+      "sortYear": 998,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "原任参知政事的李沆与张齐贤同获同平章事，吕端出相位。",
+      "impact": "真宗更换中书长官，同月另有枢密、参政人事调整。",
+      "people": [
+        "s_zhenzong",
+        "v345_li_hang",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "调任宰辅",
+        "v345_li_hang": "由参政任相",
+        "v344_lu_duan": "转太子太保"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006",
+        "v345_li"
+      ],
+      "objects": [
+        "v345_obj_archive",
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_tombs",
+      "title": "宋诏修葺历代帝王陵庙",
+      "year": "咸平元年十一月甲子（998）",
+      "sortYear": 998,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "真宗下令修护历代帝王陵及相关庙宇。",
+      "impact": "此诏涉及历代陵庙，与上一年太宗安葬永熙陵有别。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "诏葺历代陵庙"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_xiuge",
+      "title": "耶律休哥去世，耶律隆庆留守辽南京",
+      "year": "统和十六年十二月丙戌朔（998）",
+      "sortYear": 998,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽圣宗为休哥辍朝，封皇弟隆庆为梁国王、南京留守。",
+      "impact": "辽南京在今北京一带，是南线军政据点。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "辍朝并命隆庆留守"
+      },
+      "sources": [
+        "v345_liao14"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_jiangzhe_grain",
+      "title": "宋开江浙仓廪赈饥",
+      "year": "咸平二年三月丙辰（999）",
+      "sortYear": 999,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "朝廷以仓粮赈济江、浙饥民，闰月再有准渔采之令。",
+      "impact": "粮储救济和开放水泽是两项不同的办法。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命江浙发廪"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_fish",
+      "title": "宋准江浙饥民入城池渔采",
+      "year": "咸平二年闰三月丙午（999）",
+      "sortYear": 999,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "官府不得阻禁江浙饥民入城池捕捞采集。",
+      "impact": "同月另有宣、歙百姓采竹实的奏报，出自江南转运使。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "下诏准饥民渔采"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_hangzhou_salt",
+      "title": "张咏暂宽杭州灾民私鬻盐处置",
+      "year": "咸平二年知杭州后（999）",
+      "sortYear": 999,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "杭州歉收，部分饥民卖盐自给而触禁。张咏从宽发落，令秋成后仍依成法。",
+      "impact": "《宋史》张咏传记下了这次灾年的处置和州府官员的分歧。",
+      "people": [
+        "v343_zhang_yong"
+      ],
+      "peopleRoles": {
+        "v343_zhang_yong": "知杭州时决定缓行禁罚"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_taizu_record",
+      "title": "宋宰臣进重修《太祖实录》",
+      "year": "咸平二年六月丁巳（999）",
+      "sortYear": 999,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "咸平元年交办的太祖实录修订本由宰臣进呈。",
+      "impact": "这次成书前已有早期传本。太宗实录已在上一年进表。",
+      "people": [
+        "s_zhenzong",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "受进重修国史",
+        "v342_qian_ruoshui": "参与领修"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_fu",
+      "title": "宋命傅潜领镇、定、高阳关行营",
+      "year": "咸平二年七月甲申（999）",
+      "sortYear": 999,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "傅潜为三路行营都部署，张昭允为都钤辖。",
+      "impact": "任命在辽军南下以前。次年两人遭削爵流放。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "部署河北三路"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_lecturer",
+      "title": "崔偓佺在国子监讲《大禹谟》",
+      "year": "咸平二年七月甲辰（999）",
+      "sortYear": 999,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "真宗幸国子监，召学官崔偓佺讲《尚书》篇章《大禹谟》，还幸崇文院。",
+      "impact": "甲辰讲书在丙午设置翰林讲读职之前。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "赴国子监听讲"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_scholars",
+      "title": "宋置翰林侍读、侍讲学士",
+      "year": "咸平二年七月丙午（999）",
+      "sortYear": 999,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "杨徽之等任翰林侍读学士，国子祭酒邢昺任翰林侍讲学士。",
+      "impact": "两种官名各有授任人员。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "定新职名并任命官员"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_temple",
+      "title": "曹彬配享太祖，薛居正、潘美、石熙载配享太宗",
+      "year": "咸平二年八月乙亥（999）",
+      "sortYear": 999,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "朝廷将已故文武重臣分别纳入两朝皇帝的庙庭祭祀。",
+      "impact": "曹彬去世见本年六月戊午，配享在八月。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "定庙庭配享"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_liao_campaign",
+      "title": "辽圣宗从南京南下，继战遂城",
+      "year": "统和十七年九月乙亥（999）",
+      "sortYear": 999,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽七月以伐宋诏诸道，九月南下。《辽史》称十月初攻遂城未克，继记攻狼山、瀛州、乐寿和再攻遂城。",
+      "impact": "各城攻守和发生顺序以辽纪叙事为线索。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "自辽南京南伐"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_liao_captive",
+      "title": "辽纪记瀛州交战擒康昭裔、宋顺",
+      "year": "统和十七年冬十月（999）",
+      "sortYear": 999,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《辽史》将所获宋将记为康昭裔。统和十九年六月又记授康昭裔昭顺军节度使。",
+      "impact": "宋方本纪翌年正月书康保裔陷没，路振《祭战马文》却称康保裔被俘。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "辽纪在其南伐条下记俘虏"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_fujian",
+      "title": "宋置福建路惠民仓",
+      "year": "咸平二年十月戊午（999）",
+      "sortYear": 999,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "真宗朝在福建路设置惠民仓，形成一项地方仓储安排。",
+      "impact": "从置仓条可确定地点和时间，支粮对象仍需另据州县记录。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在福建路置仓"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_stay",
+      "title": "李沆受命留守东京开封",
+      "year": "咸平二年十一月（999）",
+      "sortYear": 999,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "真宗筹备河北之行，命宰相李沆留守京师。",
+      "impact": "《长编》与《宋史》所系干支有别。此处记在同一月份。",
+      "people": [
+        "s_zhenzong",
+        "v345_li_hang"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命宰相留守",
+        "v345_li_hang": "受命管理京师"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006",
+        "v345_li"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_march",
+      "title": "宋真宗由开封经澶州至大名",
+      "year": "咸平二年十二月甲寅至甲子（999）",
+      "sortYear": 999,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "车驾甲寅离京，戊午到澶州，甲子到大名，前军奉命迎敌。",
+      "impact": "此次北行在999年。真宗在1004年的宋辽战和期间再至澶州。",
+      "people": [
+        "s_zhenzong",
+        "v345_li_hang"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "亲至河北行在",
+        "v345_li_hang": "在东京留守"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006",
+        "v345_li"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_shu_mutiny",
+      "title": "益州戍卒杀符昭寿，推王均领军",
+      "year": "咸平三年正月己卯朔，甲午奏至（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "神卫戍卒正旦起兵，杀兵马钤辖，逐知州牛冕等，推都虞候王均为首。",
+      "impact": "《长编》分记正旦事发与行在收到奏报。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "北行回程时得报"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_peicun",
+      "title": "宋纪记康保裔在河间方向战没",
+      "year": "咸平三年正月癸未（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》系战事于瀛州西南裴村，记康保裔赴援而遭围。《宋史》本纪称其死于河间方向的宋辽交战。",
+      "impact": "路振《祭战马文》也称康保裔遭俘。辽纪上年冬所记被俘者写作康昭裔。",
+      "people": [
+        "s_zhenzong",
+        "v345_kang_baoyi"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在大名军行期间闻战事",
+        "v345_kang_baoyi": "领兵赴援，宋纪称战死"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_fu_exile",
+      "title": "傅潜流房州，张昭允流通州",
+      "year": "咸平三年正月乙酉（1000）",
+      "sortYear": 1000,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋削两人官爵，分别安置房州、通州。傅潜在上年受命领河北三路行营。",
+      "impact": "本条可与此前任命及裴村交战对照。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "处分两名行营将领"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border"
+      ]
+    },
+    {
+      "id": "v345_border_relief",
+      "title": "宋免河北被焚掠户租，录死事将吏子孙",
+      "year": "咸平三年正月庚寅（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "真宗下令复受焚掠民户田租，并录用或抚恤战死将吏的后代。",
+      "impact": "同时另有停止沿边二十三州军榷酒的措施。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "颁边地赦免及存恤诏"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_border",
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_lei_order",
+      "title": "宋命雷有终领兵讨益州王均",
+      "year": "咸平三年正月甲午（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "雷有终由户部使任泸州观察使，知益州兼招安捉贼事，李惠、石普等随同进兵。",
+      "impact": "下命时王均仍据益州。",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "授雷有终招讨之任",
+        "v345_lei_youzhong": "受命带兵入蜀"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_shu_setback",
+      "title": "雷有终入成都失利，李惠战死",
+      "year": "咸平三年二月丁卯（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王均打开城门佯退，宋军入城后遇反击，李惠战死，官军退汉州。",
+      "impact": "《长编》记入城后有军卒散开掠财。此后攻守又持续数月。",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在位时收到川峡军报",
+        "v345_lei_youzhong": "率军入城失利并退守"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_shengxian",
+      "title": "王均出成都攻升仙桥，雷有终迎击",
+      "year": "咸平三年四月丙辰（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王均从升仙桥分路出击，雷有终集中兵力迎击，王均退入成都。",
+      "impact": "《长编》卷四十七将升仙桥之战附丙辰事项，另校战功传记。",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在位时成都持续交战",
+        "v345_lei_youzhong": "率兵迎击"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_mint",
+      "title": "冯亮兼都大提点铸钱",
+      "year": "咸平三年五月庚申（1000）",
+      "sortYear": 1000,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《玉海》记江南运副冯亮兼都大提点铸钱，并录饶、池、江、建州铸额。",
+      "impact": "掌铸钱事务的官职、所管钱监和馆藏钱的实际铸地需要分别核定。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在位期间调整铸钱管理"
+      },
+      "sources": [
+        "v345_long47",
+        "v345_money",
+        "v345_coin_catalog"
+      ],
+      "objects": [
+        "v345_obj_coin"
+      ]
+    },
+    {
+      "id": "v345_flood_yun",
+      "title": "黄河决郓州王陵埽，宋给灾民口粮",
+      "year": "咸平三年五月甲辰（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《长编》记决河威胁州城，朝廷命丁夫堵塞并赈灾，后来准迁汶阳乡高地。",
+      "impact": "《宋史》本纪在五月条一并记决河、徙城。《长编》分别记述。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "派员堵决和赈济"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_land"
+      ]
+    },
+    {
+      "id": "v345_patrol",
+      "title": "向敏中奉命按巡河北、河东",
+      "year": "咸平三年六月丁卯（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "真宗以向敏中为河北、河东宣抚使，按巡郡国，存慰士民。",
+      "impact": "这是北方战事之后的巡行安排。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命向敏中宣抚"
+      },
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006",
+        "v345_long47",
+        "v345_li"
+      ],
+      "objects": [
+        "v345_obj_border",
+        "v345_obj_relief"
+      ]
+    },
+    {
+      "id": "v345_south_patrol",
+      "title": "夏侯峤、邢昺出巡江浙",
+      "year": "咸平三年七月己亥（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "两名翰林讲读官受任江浙巡抚使。次月京东水灾亦有另遣安抚使的记载。",
+      "impact": "讲读官在朝侍讲，也可能被临时任为地方巡抚使。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "遣两名翰林讲读官巡江浙"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_relief",
+        "v345_obj_archive"
+      ]
+    },
+    {
+      "id": "v345_chengdu",
+      "title": "雷有终等攻下成都，王均逃出益州",
+      "year": "咸平三年九月甲午（《长编》）（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》记宋军穴城入内、焚毁守具，又令各寨进攻。王均带余众出逃。",
+      "impact": "《宋史》本纪在十月甲辰朔书复益州。两书纪月有异。",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在位期间宋军复得益州",
+        "v345_lei_youzhong": "率军破城"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_sea_grain",
+      "title": "灵州粮队在瀚海被李继迁军截击",
+      "year": "咸平三年九月（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "知灵州李守恩和陕西转运使陈纬护送草料与粮食，两人均战死。",
+      "impact": "粮队在途中遇袭。灵州陷落另在1002年。",
+      "people": [
+        "s_zhenzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "闻知护粮官将遇袭",
+        "v339_li_jiqian": "军队在粮道设伏"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long47",
+        "v345_li",
+        "v339_song485",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_supply"
+      ]
+    },
+    {
+      "id": "v345_wang_end",
+      "title": "王均逃至富顺监一带后败亡",
+      "year": "咸平三年十月（1000）",
+      "sortYear": 1000,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》称王均逃到富顺监，自缢后被割首，雷有终上奏。《宋史》本纪写雷有终追斩。",
+      "impact": "追击者、死亡情节和获俘数字在记载中有差异。",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "收到平乱奏报",
+        "v345_lei_youzhong": "所属部将追击并奏报"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_sichuan_recovery",
+      "title": "宋命王钦若、梁颢分头安抚川峡",
+      "year": "咸平三年十月丙寅（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "官军破城后，《长编》记杀戮，也记李继昌安置妇女幼儿。朝廷随后分别遣王钦若、梁颢安抚地方。",
+      "impact": "驻兵纪律、幸存者处境和朝廷安抚诏各有记载。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "选派川峡安抚官"
+      },
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v345_obj_shu"
+      ]
+    },
+    {
+      "id": "v345_dike",
+      "title": "张进等报郓州决河已堵",
+      "year": "咸平三年十一月丙子（《长编》）（1000）",
+      "sortYear": 1000,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋方记张进等奏郓州王陵埽决河已塞。先前已准郓州迁往汶阳乡。",
+      "impact": "堵住决口与选择新州城高地是两个不同的工程步骤。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "收到堵决完成奏报"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_land"
+      ]
+    },
+    {
+      "id": "v345_land_tax",
+      "title": "陈靖受命均定京畿田税",
+      "year": "咸平三年十一月戊寅（1000）",
+      "sortYear": 1000,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "按原税额核田，不得增收。逃户另立账籍，桑功暂不重检。",
+      "impact": "均税针对田界与旧额变动，同年十二月停罢。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命陈靖核田定税"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_land"
+      ]
+    },
+    {
+      "id": "v345_stop_tax",
+      "title": "宋罗京畿均田税",
+      "year": "咸平三年十二月庚申（1000）",
+      "sortYear": 1000,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "朝廷停止陈靖所领京畿均定田税，离十一月委任时间不长。",
+      "impact": "是否均到各县、居民实际税负如何变化，须另查地方账记。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "下令停罢均税"
+      },
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v345_obj_land"
       ]
     }
   ],
@@ -271238,6 +272645,180 @@
         "v43s_ss006",
         "v344_yongxi",
         "v62_gongyi_plan"
+      ]
+    },
+    {
+      "id": "v345_obj_relief",
+      "title": "饥民进城渔采，杭州为何暂宽盐禁",
+      "subtitle": "灾年救济与州县市场",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "把欠账、田租和粮食分开读\n\n998年朝廷遣使查应缴官物的积欠，又在开封和二十五州军因旱减田租。查欠账涉及旧有负担，蠲田租对应本年收成。999年江浙赈济又须动用粮食。三类办法面对不同处境，效果取决于需要救济的人是否在相应簿册内。\n\n江浙为什么有一条专讲渔采的诏令\n\n封禁水面，会影响缺粮居民就近找食物。咸平二年闰三月，宋廷允许饥民进入城池等水域渔采，官司不得禁阻。史书另记宣、歙竹实可取，反映灾时居民寻找食物的办法。地方口粮紧张时，能否接近水面、能否把采获的食物带回家，都与州县管辖有关。\n\n张咏在杭州怎样区分灾年和常例\n\n《宋史》张咏传写杭州歉收，百姓以私卖盐自给，获罪者众。张咏暂从宽发落，到秋成再恢复常法。宋廷的盐法和地方官对个案的处置在这里先后出现。福建十月另置惠民仓，置仓记录能说明粮储安排，居民实际领到多少，仍须看账籍和其他地方材料。",
+      "note": "",
+      "people": [
+        "s_zhenzong",
+        "v343_zhang_yong"
+      ],
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang"
+      ]
+    },
+    {
+      "id": "v345_obj_archive",
+      "title": "太宗实录刚修成，太祖实录为何要重修",
+      "subtitle": "从修史之诏到皇帝听讲",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "钱若水先交的是哪一部实录\n\n997年真宗命钱若水修父亲太宗的实录，次年八月书成八十卷。杨亿参加起草，《长编》另记他负责的卷数和求外任以养母的事。书成进御后，另外一项修史差遣又落到钱若水身上。\n\n太祖实录此前已有旧本\n\n太宗朝已命张洎重修太祖实录，张洎去世，书未成。咸平元年再命吕端、钱若水主持，咸平二年六月进呈修订本。前一部是太宗死后新修，后一部有旧本及前一轮修订。后来的编年书补记这些传本的沿革，能帮助读者辨认引文所指。\n\n官员以什么身份给皇帝讲书\n\n咸平二年七月，朝廷置翰林侍读、侍讲学士，杨徽之等任侍读，邢昺任侍讲。同月设官之前已有崔偓佺讲《尚书·大禹谟》的记录。编写前朝史书、设置讲读职名和讲解一篇经典，各有参与者和日期。",
+      "note": "",
+      "people": [
+        "s_zhenzong",
+        "s_taizong",
+        "v342_qian_ruoshui",
+        "v344_lu_duan"
+      ],
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v43s_ss006",
+        "v342_song266"
+      ]
+    },
+    {
+      "id": "v345_obj_border",
+      "title": "真宗北行与瀛州交战：宋辽史书如何互读",
+      "subtitle": "遂城、裴村、开封与大名",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "宋辽各自如何准备\n\n998年辽在木叶山祭告来岁南伐，次年夏秋下诏部署，圣宗自南京南行。宋也预置河北行营，由傅潜主镇、定、高阳关三路。辽纪所称南京在今北京一带，真宗北行却从东京开封出发，两座都城属不同政权。\n\n为什么在两部记载里找不到同一个名字\n\n《辽史》在统和十七年冬记瀛州交战擒康昭裔、宋顺，后又记康昭裔在辽受职。《宋史》康保裔传则写咸平三年正月宋将康保裔力战而死，《长编》据宋方材料记战于瀛州裴村，也保留范廷召相关记载的不同说法。《宋史》收录的路振《祭战马文》序言也说康保裔被俘，和同书本纪有异。柳立言综合两朝材料，认为康保裔在此役被俘。本篇保留各书记载中的姓名、纪月和结局。\n\n北行、留守与恢复边户生计\n\n999年十一月李沆受命留守东京，十二月真宗出开封，经澶州到大名。次年傅潜因出师不力获罪，朝廷蠲免河北受焚掠户租赋并抚恤阵亡者家属。驻军调动、都城留守和边户复业，可以沿着同一段战争的不同文书查明。",
+      "note": "",
+      "people": [
+        "s_zhenzong",
+        "s_liao_shengzong",
+        "v345_kang_baoyi",
+        "v345_li_hang"
+      ],
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "id": "v345_obj_shu",
+      "title": "益州军变：从驻军积怨到成都再次攻守",
+      "subtitle": "王均、雷有终与战后居民",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "正旦出事，行在稍后接到奏报\n\n1000年正月朔，益州神卫戍卒起事，杀兵马钤辖符昭寿，迫使知州牛冕出走，推都虞候王均领众。宋方材料将军卒积怨与符昭寿治军、使兵工营利相联系。真宗北巡回程到德清军才收到奏报。它发生在王小波、李顺起事后数年，起兵者和诱因有别。\n\n成都城门一度打开，为何官军仍退了出去\n\n雷有终等二月乘王均佯退入城，部分官军散开掠财，城中伏兵起，李惠战死，宋军退到汉州。四月王均出城分路进攻升仙桥，雷有终迎击。官军后来掘隧入城，焚毁守具，同时号令各寨攻城。\n\n怎样核对破城、追捕和居民遭遇\n\n《长编》把破益州系于九月甲午，《宋史》本纪在十月甲辰朔书复益州。王均逃到富顺监一带，被追而死，编年和本纪写法有异。成都破城后有杀戮，也有李继昌安置妇女幼儿的记载。朝廷又遣使安抚川峡，关注战后遭迁徙、失亲或失业的居民，能读到战报详略之外的后果。",
+      "note": "",
+      "people": [
+        "s_zhenzong",
+        "v345_lei_youzhong"
+      ],
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "id": "v345_obj_land",
+      "title": "决河、迁城与核税：郓州和开封的两项政务",
+      "subtitle": "河堤、汶阳乡与农户",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "郓州城为何要另选地基\n\n1000年黄河决于郓州王陵埽。水流经巨野入淮、泗，州城受威胁。张进、阎承翰等被派率丁夫堵塞决口，朝廷又遣使给受灾百姓口粮。雨多积水之后，陈若拙等相度东南汶阳乡高地，朝廷准徙州城。\n\n京畿怎样尝试让旧税账符合新田界\n\n同年十一月，陈靖受命办京畿均田。诏书说旧额定下已久，版籍变动，税从田移，应据原额定税且不得增收。逃户另造簿，桑树不再重检而另劝栽植。此处均田涉及核定税额与登记，读者可以与分授土地的制度分开理解。\n\n施工完毕与均税停止各有奏报\n\n十一月张进等奏郓州决河已塞，早先的迁城决定另见史书。京畿均税又于十二月停止。一个月内可以先有委任、再有定法、又发生停罢，应将政策写下的目标与百姓实际承担的税役分别核实。",
+      "note": "",
+      "people": [
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v43s_ss006",
+        "v343_zhang",
+        "v345_long47"
+      ]
+    },
+    {
+      "id": "v345_obj_supply",
+      "title": "从绥银流民回乡到瀚海粮队遇袭",
+      "subtitle": "授官后的边地居民与转饷",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "归顺的诏书写到哪些人的生计\n\n998年真宗以赵保吉归顺，命使者赴陕西，准绥州、银州流民返乡，每家给米一斛。赵保吉即李继迁的宋赐姓名。同年其弟李继瑗到宋谢恩。流民回乡的条款与李继迁所受宋职分开记载。\n\n军队的粮如何变成守城的难题\n\n1000年九月，知灵州李守恩与转运使陈纬护粮过瀚海，被李继迁军袭击，两人战死。较早的浦洛河截粮与这次战事都影响灵州储粮，经过和时间各异。地方守城军、陕西转运和塞外路线联成一体。\n\n李沆何以主张先安置人再撤守\n\n李沆传记其请秘密召州将、分部军民撤归，减轻关右转输。他把州城能否长守与内地负担放在一起。宋廷未立刻接受，灵州陷落另在1002年，不能把运粮遇袭直写成当年失城。",
+      "note": "",
+      "people": [
+        "s_zhenzong",
+        "v339_li_jiqian",
+        "v345_li_hang"
+      ],
+      "sources": [
+        "v345_long43",
+        "v345_long47",
+        "v345_li",
+        "v339_song485",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "id": "v345_obj_coin",
+      "title": "咸平元宝",
+      "subtitle": "北宋方孔钱　国立故宫博物院藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle.grid.cross",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "钱面上的年号怎样读\n\n馆藏号購錢000601N000000000的圆钱中央有方孔，正面楷书咸平元宝，背面无文。咸平是真宗自998年使用的年号。年号可作辨认线索，馆方档案将这枚钱断为北宋，未指定某年某监。\n\n禁新小钱和钱监铸钱怎样对照\n\n《宋史》在咸平元年八月书禁新小钱。《玉海》记咸平三年冯亮兼都大提点铸钱，并谈饶、池、江、建几州的铸额。前者是禁令，后者是组织国家铸钱事务的记载。实物标年号即可帮助对读这些记录，铸地和重量仍应由可核查的个体资料说明。",
+      "note": "",
+      "people": [
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v345_coin_catalog",
+        "v345_money",
+        "v43s_ss006",
+        "v345_long47"
       ]
     }
   ],
@@ -522111,6 +523692,419 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v345_li_hang",
+      "title": "李沆：由东宫宾客到东京留守",
+      "dek": "曾任太子宾客和宰相，999年留守东京，参与灵州守弃之议。",
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006",
+        "v345_li"
+      ],
+      "sections": [
+        {
+          "id": "v345_li_hang_section_1",
+          "title": "地方通判为什么被召试写诏书",
+          "text": "李沆字太初，洺州肥乡人。太平兴国五年中进士，先在潭州任通判。宰相召试，让他起草约束边将的诏书，宋太宗阅稿后命他直史馆。他后来由中书召试而任知制诰，又进翰林。撰写政治文书和地方办事是两种经历，这时他已先后做过。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_li_hang",
+            "s_taizong"
+          ],
+          "events": [
+            "v345_ministers"
+          ],
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long46",
+            "v345_long47",
+            "v43s_ss006",
+            "v345_li"
+          ]
+        },
+        {
+          "id": "v345_li_hang_section_2",
+          "title": "在太子和皇帝身边是怎样两种职务",
+          "text": "995年赵恒被立为太子后，李沆与李至同任东宫宾客，诏令东宫按师傅礼待二人。毕士安另兼右庶子。997年真宗即位，升李沆为户部侍郎、参知政事。998年吕端离中书，张齐贤与李沆同任宰相，李沆也曾监修国史。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_li_hang",
+            "s_zhenzong",
+            "v344_lu_duan",
+            "v344_bi_shian"
+          ],
+          "events": [
+            "v344_crown_staff",
+            "v345_ministers"
+          ],
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long46",
+            "v345_long47",
+            "v43s_ss006",
+            "v345_li"
+          ]
+        },
+        {
+          "id": "v345_li_hang_section_3",
+          "title": "皇帝去河北时谁在东京",
+          "text": "999年真宗谋北行，李沆留守东京。十二月车驾经澶州去大名，起居、馈饷和前军部署见诸朝廷诏令。李沆本人留在开封。真宗次年归来，本传记李沆郊迎并受到慰劳。辨认辽的南京与宋的东京，能厘清同年两边出发和留守的地点。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_li_hang",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_stay",
+            "v345_march"
+          ],
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long46",
+            "v345_long47",
+            "v43s_ss006",
+            "v345_li"
+          ]
+        },
+        {
+          "id": "v345_li_hang_section_4",
+          "title": "灵州危急，李沆先要朝廷为谁作安排",
+          "text": "《宋史》说许多官员主张灵州须守，李沆却担心长期往来输粮，建议秘密召见守将，分批撤回军民。这个建议当时未被采纳。与太宗朝张洎的弃城论合看，李沆本传特意写到怎样安置城中军民、怎样减少关右承担的运输。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_li_hang",
+            "s_zhenzong",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v345_sea_grain",
+            "v344_memo"
+          ],
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long46",
+            "v345_long47",
+            "v43s_ss006",
+            "v345_li"
+          ]
+        },
+        {
+          "id": "v345_li_hang_section_5",
+          "title": "水旱琐事为何进入皇帝日常听政",
+          "text": "本传说李沆常让皇帝知道州县水旱和治安，王旦认为有些事情无须一一上闻。传为李沆所说的答语把勤政和了解地方负担当成同一件事。此类对答出自列传，呈现后人如何理解他的理政立场。1004年七月李沆去世，谥文靖，后来配享真宗庙庭。列传将王旦感叹和平后的营造与祭祀列在李沆身后，作为评价李沆的依据。传中又有一段称李沆曾议契丹和亲。李沆死于同年七月，在澶渊盟约之前，那段对答不宜直接系到盟约订立以后。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_li_hang",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_land_tax",
+            "v345_stay"
+          ],
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long46",
+            "v345_long47",
+            "v43s_ss006",
+            "v345_li"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v345_kang_baoyi",
+      "title": "康保裔：高阳关守将与瀛州裴村战事",
+      "dek": "历任定州、代州等地武职。宋方记其在1000年初陷没，辽纪另有康昭裔被俘之记。",
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ],
+      "sections": [
+        {
+          "id": "v345_kang_baoyi_section_1",
+          "title": "他在后周已经任过武职",
+          "text": "康保裔是洛阳人，本传记祖父康志忠在后唐讨王都时战死，父亲康再遇随宋太祖征李筠时战死。康保裔先在后周任东班押班，父死后被命代其职，随石守信攻泽州。列传把三代经历写在一起，父祖曾事的时代和康保裔的差遣可以逐代分开。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_kang_baoyi",
+            "s_taizong"
+          ],
+          "events": [
+            "v345_peicun"
+          ],
+          "sources": [
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006"
+          ]
+        },
+        {
+          "id": "v345_kang_baoyi_section_2",
+          "title": "定州、代州、天雄军与高阳关",
+          "text": "康保裔先后在定州、天雄军任驻泊部署，又知代、深等州，曾为高阳关副都部署。真宗初领彰国军节度，出任并代都部署，后再到高阳关。高阳关路负责京师以北一片军区，列传上的节度军号和他实际出守、出战之处并不总相同。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_kang_baoyi",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_fu",
+            "v345_peicun"
+          ],
+          "sources": [
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006"
+          ]
+        },
+        {
+          "id": "v345_kang_baoyi_section_3",
+          "title": "宋方如何记录裴村失利",
+          "text": "《长编》记范廷召先向康保裔请求援兵，康领兵进至瀛州西南裴村。本传说第二天敌骑多重包围，矢尽援绝。李焘又比较范廷召专传和实录，在另一处战报删去难以互证的斩级数字。伤亡、战果和没有到场的援军都需逐件核对。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_kang_baoyi",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_peicun",
+            "v345_fu_exile"
+          ],
+          "sources": [
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006"
+          ]
+        },
+        {
+          "id": "v345_kang_baoyi_section_4",
+          "title": "另一部纪书的名字和结局",
+          "text": "《辽史》把康昭裔被擒与辽圣宗统和十七年冬的瀛州役相连，后又记他在辽受昭顺军节度使。宋方的康保裔遇敌则系于咸平三年正月。北宋路振在《祭战马文》序言中直接写康保裔遭擒。柳立言据宋辽材料将瀛州所俘之将视作康保裔。宋廷追赠确有记载，但追赠仪节只能说明朝廷按死事处置。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_kang_baoyi",
+            "s_zhenzong",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v345_liao_captive",
+            "v345_peicun"
+          ],
+          "sources": [
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006"
+          ]
+        },
+        {
+          "id": "v345_kang_baoyi_section_5",
+          "title": "阵亡叙事之外的家属与欠款",
+          "text": "宋廷按死事追赠康保裔为侍中，给诸子及孙授官，并遣使问候其母。《宋史》又说他曾贷公钱犒军，死后属吏卖器物偿款，真宗听闻后加赐。家属获恤、将领生前的犒军财计和战场记录，各有可以分别查对的线索。本传末还记张凝、李重贵奉职在高阳关行营，另与辽军接战。两人全军回屯，李重贵却因主将陷没而不愿计功。这个故事所述回营者和陷没者是不同的部队。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_kang_baoyi",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_peicun",
+            "v345_border_relief"
+          ],
+          "sources": [
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v345_lei_youzhong",
+      "title": "雷有终：从清理榷务到两度赴川",
+      "dek": "曾经办盐铁与军粮转运，1000年主持讨平益州王均，列传也记破城后的滥杀。",
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006",
+        "v343_long35",
+        "v345_long45"
+      ],
+      "sections": [
+        {
+          "id": "v345_lei_youzhong_section_1",
+          "title": "从莱芜尉开始接触矿冶和盐务",
+          "text": "雷有终字道成，以恩荫进入仕途。任莱芜尉时揭发监官贪赃，后代知监事。父雷德骧曾管陕西转运，雷有终在解州任职时，另入奏当地盐池利害。随后又做过淮南转运副使、盐铁判官等，累积钱谷和供输经验。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_taizong"
+          ],
+          "events": [
+            "v345_lei_order"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        },
+        {
+          "id": "v345_lei_youzhong_section_2",
+          "title": "南北战事都用得上转运官",
+          "text": "雍熙北伐时雷有终为飞狐一路随军转运使。淳化间李顺部众起事，他与裴庄任峡路随军转运使，同知兵马事。军队在峡江一带行军时，他既组织粮饷，也参与攻守。后来知益州、兼同招安使，官职与临战差遣交叠。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_taizong",
+            "v343_zhang_yong"
+          ],
+          "events": [
+            "v344_withdraw",
+            "v343_chengdu_out"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        },
+        {
+          "id": "v345_lei_youzhong_section_3",
+          "title": "刚在澶州督粮，又被派赴成都",
+          "text": "真宗北行前，雷有终先奉命去澶州督纳粮草。回师时益州奏报神卫军起事，朝廷转令他知益州、领兵入川。李惠、石普、李守伦等受招安巡检使之任，其他州路另有协同将领。益州兵变由京师调兵，也靠附近州军和转运配合。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_march",
+            "v345_shu_mutiny",
+            "v345_lei_order"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        },
+        {
+          "id": "v345_lei_youzhong_section_4",
+          "title": "二月入城为什么会溃败",
+          "text": "《宋史》写王均佯退开门，官军进城却有人离队夺财，王均设伏反击。李惠战死，雷有终等逾城退。宋军随后重占外围据点、在城壕附近筑土山并造攻具。四月战于升仙桥，攻守延续到秋季。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_shu_setback",
+            "v345_shengxian"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        },
+        {
+          "id": "v345_lei_youzhong_section_5",
+          "title": "成都复城以后，军纪如何见于史书",
+          "text": "列传记雷有终、石普分别主持攻入成都，王均出逃后，雷有终与秦翰登楼，经甄指后烧杀部分曾受王均署职的男子，时人认为冤酷。王均在富顺监遇追而死。朝廷论功赏将与城中遭杀者的处境，都应纳入这次战事。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_chengdu",
+            "v345_wang_end",
+            "v345_sichuan_recovery"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        },
+        {
+          "id": "v345_lei_youzhong_section_6",
+          "title": "后来再回北方军中",
+          "text": "雷有终后来历任永兴军、秦州、并代等处。景德初真宗至澶渊，命他经土门赴镇州。辽宋议和后令还屯。他其后任宣徽北院使，1005年去世。其本传还记在蜀借公使钱、乞以宅偿的事，可与朝廷对官员动用军费的讨论参看。本传另记他犒劳士卒，既支公用也曾支出私财。",
+          "kind": "史实与解读",
+          "people": [
+            "v345_lei_youzhong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v345_march",
+            "v345_lei_order"
+          ],
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v343_long35",
+            "v345_long45"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -567062,6 +569056,94 @@
         "v344_zhe",
         "v343_long35"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v345_li_hang",
+      "role": "参与撰拟制诰、后任东宫宾客的朝臣",
+      "inverse": "曾命李沆擢入史馆、翰林的皇帝",
+      "period": "太宗朝",
+      "note": "参与撰拟制诰、后任东宫宾客的朝臣",
+      "sources": [
+        "v345_li",
+        "v344_long38"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v345_li_hang",
+      "role": "咸平初任相、北行时留守东京的旧臣",
+      "inverse": "从东宫起与李沆共事的皇帝",
+      "period": "咸平初",
+      "note": "咸平初任相、北行时留守东京的旧臣",
+      "sources": [
+        "v345_li",
+        "v345_long43",
+        "v345_long45"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v345_kang_baoyi",
+      "role": "复任高阳关都部署、宋纪记战死于河北的守将",
+      "inverse": "授以河北边任、战后追赠的皇帝",
+      "period": "咸平初",
+      "note": "复任高阳关都部署、宋纪记战死于河北的守将",
+      "sources": [
+        "v345_long45",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v345_lei_youzhong",
+      "role": "澶州督饷后转赴成都任招讨的将领",
+      "inverse": "两度在咸平初调任雷有终的皇帝",
+      "period": "咸平初",
+      "note": "澶州督饷后转赴成都任招讨的将领",
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v345_lei_youzhong",
+      "role": "淳化间任峡路转运并参与攻守的官员",
+      "inverse": "曾委雷有终赴峡路督军粮的皇帝",
+      "period": "淳化至至道",
+      "note": "淳化间任峡路转运并参与攻守的官员",
+      "sources": [
+        "v345_long46",
+        "v345_long47",
+        "v345_lei",
+        "v43s_ss006",
+        "v343_long35"
+      ]
+    },
+    {
+      "from": "v345_li_hang",
+      "to": "v344_lu_duan",
+      "role": "离开相位、改太子太保的前任",
+      "inverse": "在自己退相时出任同平章事的朝臣",
+      "period": "咸平元年",
+      "note": "离开相位、改太子太保的前任",
+      "sources": [
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v43s_ss006",
+        "v345_li"
+      ]
     }
   ],
   "dynasties": [
@@ -571110,6 +573192,70 @@
             "v344_obj_tomb",
             "v344_obj_rubbing"
           ]
+        },
+        {
+          "id": "slxj-xianping-relief-and-money-998-1000",
+          "title": "江浙灾荒、钱监与郓州水患",
+          "text": "真宗即位次年改元咸平。998年开封府和二十五州军因旱获免田租，另有查除吏民积欠的诏令。次年江浙饥，先开仓，闰月又令官府勿禁饥民入城池渔采。张咏任杭州时处理私卖官禁盐的居民，灾年暂从宽，到秋成再用旧法。福建路同年秋后置惠民仓，这些记录合看可以看见从日常管制到灾时放宽的几个步骤。\n\n广西转运使陈尧叟说部内麻苎织者多，市场买家少，提议将种麻苎计入原先课种桑枣的数额，并以钱、盐折变收市供军需。东南民户卖盐救荒与广西官署用钱盐收布虽然发生在接近的年代，前者是地方司法处置，后者是组织地方生产与收购。一枚北宋咸平元宝也可引到同年号下的禁新小钱与钱监管理。\n\n1000年黄河决郓州王陵埽，命役夫堵河、给遭灾民户口粮，又准相度地势迁州城。京畿另有陈靖核定田税，限制新增税额，到十二月停罢。查地界、办工程和给口粮都要经过州县，其记载分别留在灾情、工役和税赋政令之中。对照三类资料，有助于从居民的耕种、住房与纳税处境理解当时的州县。",
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v345_long47",
+            "v43s_ss006",
+            "v343_zhang",
+            "v345_coin_catalog",
+            "v345_money"
+          ],
+          "readings": [
+            "v345_obj_relief",
+            "v345_obj_coin",
+            "v345_obj_land"
+          ]
+        },
+        {
+          "id": "slxj-xianping-archives-and-northern-front-998-1000",
+          "title": "修两朝实录、侍讲与瀛州战报",
+          "text": "998年钱若水等进《太宗实录》八十卷，杨亿参与撰写。吕端和钱若水随即接到重修《太祖实录》的差遣，次年六月进书。七月真宗访国子监，崔偓佺讲《尚书》，朝廷随后置侍读、侍讲学士。实录编撰回顾前代政事，讲读让经史进入日常朝廷议事。\n\n辽圣宗在木叶山祭告次年出兵，999年自南京南下，辽纪先后书遂城、狼山、瀛州等处。宋真宗在同年岁末离开东京开封，过澶州，到大名。李沆留守东京。1000年正月宋方记康保裔赴援，于瀛州裴村陷没，又因出战不力处分傅潜。大名与开封两套处置之间，还有免受焚掠户租和巡慰边民。\n\n《辽史》则在999年冬的瀛州战事后记康昭裔、宋顺被擒，并记后来康昭裔在辽受职。康保裔与康昭裔姓名相近，宋辽史书在纪年和结局上还有不同。路振的《祭战马文》序言与柳立言的研究都采用被俘的说法，可与宋方本纪互读。即使在宋方材料里，李焘也对同役几份战报的称谓、首功和数字作过辨析。顺着两书，可以进一步核对辽军由哪条路线南下、宋将从哪一处营地赴援。",
+          "sources": [
+            "v345_long43",
+            "v345_long44",
+            "v345_long45",
+            "v43s_ss006",
+            "v342_song266",
+            "v345_long45",
+            "v345_long46",
+            "v345_liao14",
+            "v345_kang",
+            "v345_luzhen",
+            "v345_liu",
+            "v43s_ss006",
+            "v345_li"
+          ],
+          "readings": [
+            "v345_obj_archive",
+            "v345_obj_border"
+          ]
+        },
+        {
+          "id": "slxj-xianping-chengdu-and-lingzhou-998-1000",
+          "title": "成都军变与灵州粮道",
+          "text": "1000年正月益州神卫戍卒杀符昭寿、推王均为首。宋方奏报中有驻军待遇、州府官员管领失当和侵虐之事。彼时真宗刚从大名回程，雷有终由河北督粮任务转向四川。数年前王小波与李顺一役已经使川峡征调吃紧，成都再次出现攻守，这回率先起事的是州中戍军。\n\n雷有终等二月由城门入而受伏，宋军劫财、李惠阵亡，撤至汉州。四月升仙桥迎击王均后，攻守持续数月。《长编》在九月书破益州，《宋史》本纪把复益州列在十月。王均逃到富顺监败亡，朝廷随后另遣安抚使，破城后的滥杀及安置幸存者也进入列传和编年。\n\n西北在同一时间也需持续转饷。998年绥银流民受许返乡，1000年李守恩和陈纬过瀚海送军储，遭李继迁截击而死。李沆关于撤出灵州军民的奏议，和此前张洎担心关辅疲于转运可以对读。粮道遇伏与失城相隔两年。当粮队、守军和居民走的是同一片边地，朝廷是否继续守城还取决于道路、能否供粮及安置办法。",
+          "sources": [
+            "v345_long46",
+            "v345_long47",
+            "v345_lei",
+            "v43s_ss006",
+            "v345_long43",
+            "v345_long47",
+            "v345_li",
+            "v339_song485",
+            "v43s_ss006"
+          ],
+          "readings": [
+            "v345_obj_shu",
+            "v345_obj_supply"
+          ]
         }
       ],
       "sources": [
@@ -571299,7 +573445,20 @@
         "v344_modelbook",
         "v344_leaf",
         "v344_license",
-        "v344_yongxi"
+        "v344_yongxi",
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long47",
+        "v345_coin_catalog",
+        "v345_money",
+        "v345_long46",
+        "v345_liao14",
+        "v345_kang",
+        "v345_luzhen",
+        "v345_liu",
+        "v345_li",
+        "v345_lei"
       ]
     },
     {
@@ -582698,7 +584857,9 @@
         "v344_lu_duan",
         "v344_zhang_ji",
         "v344_zhe_yuqing",
-        "v344_bi_shian"
+        "v344_bi_shian",
+        "v345_li_hang",
+        "v345_lei_youzhong"
       ],
       "events": [
         "v43s_yongxi",
@@ -583067,7 +585228,9 @@
         "v344_long41",
         "v43s_ss006",
         "v344_duan",
-        "v344_zhe"
+        "v344_zhe",
+        "v345_li",
+        "v345_lei"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -583096,7 +585259,10 @@
         "v342_chen_shu",
         "v344_lu_duan",
         "v344_bi_shian",
-        "v343_wang_jien"
+        "v343_wang_jien",
+        "v345_li_hang",
+        "v345_kang_baoyi",
+        "v345_lei_youzhong"
       ],
       "events": [
         "v43s_chanyuan",
@@ -583113,7 +585279,47 @@
         "v344_wu_shu",
         "v344_tomb_burial",
         "v344_archive",
-        "v344_western_titles"
+        "v344_western_titles",
+        "v345_era",
+        "v345_petition",
+        "v345_justice",
+        "v345_return_home",
+        "v345_arrears",
+        "v345_drought",
+        "v345_hemp",
+        "v345_small_coin",
+        "v345_taizong_record",
+        "v345_taizu_revision",
+        "v345_ministers",
+        "v345_tombs",
+        "v345_jiangzhe_grain",
+        "v345_fish",
+        "v345_taizu_record",
+        "v345_fu",
+        "v345_lecturer",
+        "v345_scholars",
+        "v345_temple",
+        "v345_fujian",
+        "v345_stay",
+        "v345_march",
+        "v345_shu_mutiny",
+        "v345_peicun",
+        "v345_fu_exile",
+        "v345_border_relief",
+        "v345_lei_order",
+        "v345_shu_setback",
+        "v345_shengxian",
+        "v345_mint",
+        "v345_flood_yun",
+        "v345_patrol",
+        "v345_south_patrol",
+        "v345_chengdu",
+        "v345_sea_grain",
+        "v345_wang_end",
+        "v345_sichuan_recovery",
+        "v345_dike",
+        "v345_land_tax",
+        "v345_stop_tax"
       ],
       "sources": [
         "v43s_ss006",
@@ -583130,7 +585336,15 @@
         "v344_long41",
         "v339_song5",
         "v344_duan",
-        "v343_wang"
+        "v343_wang",
+        "v345_long43",
+        "v345_long44",
+        "v345_long45",
+        "v345_long46",
+        "v345_long47",
+        "v345_li",
+        "v345_kang",
+        "v345_lei"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -591310,7 +593524,12 @@
         "v343_ten_evils",
         "v344_liao_granary",
         "v344_salt_liao",
-        "v344_liao_ten_years"
+        "v344_liao_ten_years",
+        "v345_liao_flood",
+        "v345_liao_notice",
+        "v345_xiuge",
+        "v345_liao_campaign",
+        "v345_liao_captive"
       ],
       "sources": [
         "v55_liaoshi",
@@ -591340,7 +593559,8 @@
         "v343_goryeo82",
         "v343_hengde",
         "v343_talin",
-        "v343_long36"
+        "v343_long36",
+        "v345_liao14"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

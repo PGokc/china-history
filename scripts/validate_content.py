@@ -1977,6 +1977,8 @@ if d['version']>=99:
   expected.extend(['slxj-chunhua-shu-uprising-993-994','slxj-chunhua-relief-documents-993-994','slxj-chunhua-border-settlements-993-994'])
  if d['version']>=318:
   expected.extend(['slxj-zhidao-lingzhou-and-fuzhou-995-997','slxj-zhidao-recovery-and-supply-995-997','slxj-zhidao-accession-and-rubbings-995-997'])
+ if d['version']>=319:
+  expected.extend(['slxj-xianping-relief-and-money-998-1000','slxj-xianping-archives-and-northern-front-998-1000','slxj-xianping-chengdu-and-lingzhou-998-1000'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9154,3 +9156,31 @@ if d['version'] >= 318:
   sections=articles['v344_'+code]['sections']
   assert len(sections)==length and all(row['events'] and row['sources'] for row in sections),code
  print('V318 PASS: 43 linked events, three dynasty chapters, four biographies and eight readings; accession dates, policy versions, rubbing license and Yongxi tomb verified')
+
+
+if d['version'] >= 319:
+ added={eid:row for eid,row in events.items() if eid.startswith('v345_')}
+ assert len(added)==46 and {event['sortYear'] for event in added.values()}=={998,999,1000}
+ assert {event['category'] for event in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(event['objects'] and event['peopleRoles'] and event['sources'] for event in added.values())
+ for eid, date in {
+  'taizong_record':'咸平元年八月乙巳（998）',
+  'taizu_revision':'咸平元年九月己巳（998）',
+  'taizu_record':'咸平二年六月丁巳（999）',
+  'fish':'咸平二年闰三月丙午（999）',
+  'liao_captive':'统和十七年冬十月（999）',
+  'peicun':'咸平三年正月癸未（1000）',
+  'chengdu':'咸平三年九月甲午（《长编》）（1000）',
+  'stop_tax':'咸平三年十二月庚申（1000）',
+ }.items():
+  assert added['v345_'+eid]['year']==date,eid
+ assert '康昭裔' in added['v345_liao_captive']['body'] and '康保裔' in added['v345_peicun']['body']
+ assert '十月甲辰朔' in added['v345_chengdu']['impact']
+ assert '1002年' in added['v345_sea_grain']['impact']
+ assert {'v345_obj_coin','v345_obj_supply','v345_obj_shu'}<=set(objects)
+ assert not objects['v345_obj_coin']['isTopic'] and 'v345_coin_catalog' in objects['v345_obj_coin']['sources']
+ assert 'v345_li_hang' in events['v344_crown_staff']['peopleRoles']
+ for code, count in {'li_hang':5,'kang_baoyi':5,'lei_youzhong':6}.items():
+  sections=articles['v345_'+code]['sections']
+  assert len(sections)==count and all(row['events'] and row['sources'] for row in sections)
+ print('V319 PASS: Xianping events, dynasty chapters, biographies, conflicting war records and coin provenance verified')

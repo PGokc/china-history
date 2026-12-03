@@ -67,10 +67,20 @@ private struct DynastyInterpretationEntry: View {
     }
 }
 
+private enum DynastyContentsDestination: Hashable {
+    case chapter(String)
+    case sources
+}
+
 struct DynastyInterpretationPage: View {
     let store: HistoryStore
     let dynasty: Dynasty
     let profile: DynastyProfile
+
+    @State private var showsContents = false
+    @State private var contentsDestination: DynastyContentsDestination?
+
+    private var usesSearchableContents: Bool { profile.sections.count > 12 }
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -108,34 +118,56 @@ struct DynastyInterpretationPage: View {
                                 }
                             }
                             .padding(.vertical, 20)
-                            .id(section.id)
+                            .id(DynastyContentsDestination.chapter(section.id))
                             if section.id != profile.sections.last?.id {
                                 Divider().overlay(Theme.line.opacity(0.55))
                             }
                         }
                     }
                     SourcesView(store: store, ids: profile.sources)
+                        .id(DynastyContentsDestination.sources)
                 }
                 .padding(.horizontal, 24).padding(.top, 22).padding(.bottom, Theme.pageBottom)
             }
             .toolbar {
                 if profile.sections.count > 1 {
                     ToolbarItem(placement: .topBarTrailing) {
-                        Menu {
-                            ForEach(profile.sections) { section in
-                                Button(section.title) {
-                                    proxy.scrollTo(section.id, anchor: .top)
-                                }
-                                .accessibilityIdentifier("dynastyChapter_\(section.id)")
+                        if usesSearchableContents {
+                            Button {
+                                showsContents = true
+                            } label: {
+                                contentsIcon
                             }
-                        } label: {
-                            Image(systemName: "list.bullet")
-                                .font(.system(size: 17, weight: .medium))
-                                .accessibilityLabel("目录")
+                            .accessibilityIdentifier("dynastyContents")
+                        } else {
+                            Menu {
+                                ForEach(profile.sections) { section in
+                                    Button(section.title) {
+                                        proxy.scrollTo(DynastyContentsDestination.chapter(section.id), anchor: .top)
+                                    }
+                                    .accessibilityIdentifier("dynastyChapter_\(section.id)")
+                                }
+                            } label: {
+                                contentsIcon
+                            }
+                            .menuOrder(.fixed)
+                            .accessibilityIdentifier("dynastyContents")
                         }
-                        .menuOrder(.fixed)
-                        .accessibilityIdentifier("dynastyContents")
                     }
+                }
+            }
+            .sheet(isPresented: $showsContents, onDismiss: {
+                guard let destination = contentsDestination else { return }
+                contentsDestination = nil
+                proxy.scrollTo(destination, anchor: .top)
+            }) {
+                DynastyContentsSheet(
+                    sections: profile.sections,
+                    readingTitles: Dictionary(uniqueKeysWithValues: store.content.objects.map { ($0.id, $0.title) }),
+                    hasSources: !profile.sources.isEmpty
+                ) { destination in
+                    contentsDestination = destination
+                    showsContents = false
                 }
             }
         }
@@ -145,6 +177,129 @@ struct DynastyInterpretationPage: View {
         .toolbarBackground(Theme.paper, for: .navigationBar)
         .toolbarBackground(.visible, for: .navigationBar)
         .accessibilityIdentifier("dynastyInterpretationPage_\(dynasty.id)")
+    }
+
+    private var contentsIcon: some View {
+        Image(systemName: "list.bullet")
+            .font(.system(size: 17, weight: .medium))
+            .accessibilityLabel("目录")
+    }
+}
+
+private struct DynastyContentsSheet: View {
+    let sections: [DynastySection]
+    let readingTitles: [String: String]
+    let hasSources: Bool
+    let onSelect: (DynastyContentsDestination) -> Void
+
+    @Environment(\.dismiss) private var dismiss
+    @FocusState private var searchIsFocused: Bool
+    @State private var query = ""
+
+    private var keyword: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
+
+    private var matches: [DynastySection] {
+        guard !keyword.isEmpty else { return sections }
+        return sections.filter { section in
+            section.title.localizedStandardContains(keyword)
+                || matchingReading(in: section) != nil
+                || (keyword.allSatisfy(\.isNumber) && section.text.localizedStandardContains(keyword))
+        }
+    }
+
+    private func matchingReading(in section: DynastySection) -> String? {
+        guard !keyword.isEmpty, !section.title.localizedStandardContains(keyword) else { return nil }
+        return (section.readings ?? [])
+            .compactMap { readingTitles[$0] }
+            .first { $0.localizedStandardContains(keyword) }
+    }
+
+    var body: some View {
+        let results = matches
+        return NavigationStack {
+            VStack(spacing: 0) {
+                HStack(spacing: 10) {
+                    Image(systemName: "magnifyingglass")
+                        .foregroundStyle(Theme.muted)
+                        .accessibilityHidden(true)
+                    TextField("搜索章节、延伸阅读或年份", text: $query)
+                        .foregroundStyle(Theme.text)
+                        .focused($searchIsFocused)
+                        .autocorrectionDisabled()
+                        .submitLabel(.search)
+                        .onSubmit { searchIsFocused = false }
+                        .accessibilityIdentifier("dynastyContentsSearch")
+                    if !query.isEmpty {
+                        Button {
+                            query = ""
+                        } label: {
+                            Image(systemName: "xmark.circle.fill")
+                                .foregroundStyle(Theme.muted)
+                                .frame(minWidth: 44, minHeight: 44)
+                        }
+                        .accessibilityLabel("清除搜索")
+                    }
+                }
+                .padding(.horizontal, 14)
+                .frame(minHeight: 46)
+                .background(Theme.line.opacity(0.24), in: RoundedRectangle(cornerRadius: 10))
+                .padding(.horizontal, 24)
+                .padding(.vertical, 12)
+
+                if results.isEmpty {
+                    Text("没有匹配的章节")
+                        .foregroundStyle(Theme.muted)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                } else {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 0) {
+                            ForEach(results) { section in
+                                Button {
+                                    onSelect(.chapter(section.id))
+                                } label: {
+                                    VStack(alignment: .leading, spacing: 5) {
+                                        Text(section.title)
+                                            .font(.body.weight(.medium))
+                                            .foregroundStyle(Theme.ink)
+                                        if let title = matchingReading(in: section) {
+                                            Text(title)
+                                                .font(.subheadline)
+                                                .foregroundStyle(Theme.muted)
+                                        }
+                                    }
+                                    .multilineTextAlignment(.leading)
+                                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                                    .padding(.vertical, 7)
+                                    .contentShape(Rectangle())
+                                }
+                                .buttonStyle(QuietRowStyle())
+                                .accessibilityIdentifier("dynastyChapter_\(section.id)")
+                            }
+                        }
+                        .padding(.horizontal, 24)
+                        .padding(.bottom, 20)
+                    }
+                    .scrollDismissesKeyboard(.interactively)
+                }
+            }
+            .background(Theme.paper)
+            .navigationTitle("目录")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarBackground(Theme.paper, for: .navigationBar)
+            .toolbar {
+                if hasSources {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button("资料与出处") { onSelect(.sources) }
+                            .foregroundStyle(Theme.cinnabar)
+                            .accessibilityIdentifier("dynastyContentsSources")
+                    }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button("完成") { dismiss() }
+                        .foregroundStyle(Theme.cinnabar)
+                }
+            }
+        }
     }
 }
 
