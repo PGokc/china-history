@@ -6704,6 +6704,115 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV307SunKuiCommissionLinksToTheBiography() {
+        let app = openSearchEvent("孙揆赴昭义途中被李存孝截获", id: "v307_sun_kui")
+        let person = app.buttons["explore_t_sunkui"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "孙揆")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["孙揆从长安监刑到未能赴任昭义"].exists)
+        let contents = app.buttons["articleContents"]
+        contents.tap()
+        let chapter = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "什么时候适合称他昭义节度")).firstMatch
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("未能在潞州行使军政权", also: "仍奉朝命", in: app)
+        shot("v307-sun-kui-unfulfilled-assignment", app)
+    }
+
+    @MainActor func testV307TangChapterSeparatesDunhuangTextAndCave() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-longji-dashun-and-chengdu"]
+        reach(chapter, in: app, attempts: 12)
+        chapter.tap()
+        let manuscript = app.buttons["dynastyReading_v307_obj_epitaph"]
+        revealAboveTabBar(manuscript, in: app)
+        shot("v307-tang-dunhuang-reading-links", app)
+        manuscript.tap()
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("正面可见《大智度论》", also: "纸背另有赞、墓志", in: app)
+        assertReadingText("二月二十二日（890）", also: "写卷的抄成时间", in: app)
+        shot("v307-zhang-manuscript", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        let cave = app.buttons["dynastyReading_v307_obj_cave94"]
+        revealAboveTabBar(cave, in: app)
+        cave.tap()
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("宋代重绘", also: "清代重修", in: app)
+        shot("v307-mogao-94", app)
+    }
+
+    @MainActor func testV307HedongOrderLeadsToZhangJunBiography() {
+        let app = openSearchEvent("昭宗命张濬统军讨河东", id: "v307_policy")
+        openEventGuide("v307_obj_hedong", title: "讨河东的诏令为何没能集齐诸镇", in: app)
+        assertReadingText("张濬和孔纬支持用兵", also: "刘崇望及杨复恭", in: app)
+        assertReadingText("魏博与成德没有", also: "次年唐廷复李克用官爵", in: app)
+        shot("v307-hedong-coalition", app)
+        let person = app.buttons["explore_t_zhangjun_zhaozong"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "张濬")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["张濬为何力主出师河东"].exists)
+        shot("v307-zhang-jun-longread", app)
+    }
+
+    @MainActor func testV307ChengduGrainAndTransferHaveSeparateReadings() {
+        let app = openSearchEvent("围城缺粮，成都私贩以小筒量米", id: "v307_rice")
+        openEventGuide("v307_obj_chengdu", title: "成都围城时，百姓怎样买到米", in: app)
+        assertReadingText("设征督院", also: "从富民中籍取财物", in: app)
+        assertReadingText("贩米入成都", also: "韦昭度与陈敬瑄分别表示不禁", in: app)
+        shot("v307-chengdu-grain", app)
+        let transfer = openSearchEvent("王建入成都，自称西川留后", id: "v307_enter_chengdu")
+        XCTAssertTrue(transfer.staticTexts["大顺二年八月26日（编年）（891）"].exists)
+        openEventGuide("v307_obj_hand", title: "从交印到入城，王建何时领西川", in: transfer)
+        assertReadingText("辛丑交印", also: "十月正式授王建西川节度使", in: transfer)
+        shot("v307-chengdu-handoff", transfer)
+    }
+
+    @MainActor func testV307XuWenPorridgeAndLaterYangzhouReliefStayDistinct() {
+        let app = openSearchEvent("徐温据宣州米囷煮粥救饥", id: "v307_porridge")
+        openEventGuide("v307_obj_porridge", title: "宣州粮尽之后，徐温为何守着米囷", in: app)
+        assertReadingText("889年这场围城", also: "887年杨行密围广陵", in: app)
+        assertReadingText("徐温守米囷", also: "没有给出一户分到多少", in: app)
+        assertReadingText("张训、李德诚", also: "给泗州军", in: app)
+        shot("v307-xu-wen-relief", app)
+    }
+
+    @MainActor func testV307GuardConflictsPreserveTheCrossYearAndTwoLocations() {
+        let app = openSearchEvent("李顺节在宫门附近遇害，永宁坊遭掠", id: "v307_shun_end")
+        XCTAssertTrue(app.staticTexts["大顺二年十二月12日（编年）（892）"].exists)
+        openEventGuide("v307_obj_guards", title: "禁军内争怎样波及长安坊市", in: app)
+        assertReadingText("刘崇望说服", also: "两市的掠夺被阻", in: app)
+        assertReadingText("永宁坊纵掠", also: "李顺节死讯之后", in: app)
+        shot("v307-changan-markets", app)
+    }
+
+    @MainActor func testV307DunhuangEpitaphPointsToCataloguedPaper() {
+        let app = openSearchEvent("敦煌墓志记张淮深卒日", id: "v307_huai_death")
+        XCTAssertTrue(app.staticTexts["大顺元年二月22日（墓志）（890）"].exists)
+        openEventGuide("v307_obj_epitaph", title: "敦煌纸背上的《张淮深墓志铭》", in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let scan = app.buttons["source_v307_epitaph"]
+        revealAboveTabBar(scan, in: app)
+        XCTAssertTrue(scan.label.contains("P.2913 纸背墨书影像"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v307_epitaph"].label.contains("图像与档案"))
+        shot("v307-epitaph-provenance", app)
+    }
+
     @MainActor func testV306TangChapterShowsBothDatesForJianzhen() {
         let app = launch(enterFamily: false)
         let tang = app.buttons["dynasty_tang"]

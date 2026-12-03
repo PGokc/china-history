@@ -1760,6 +1760,8 @@ if d['version']>=95:
   expected_sections.append('tang-zhonghe-recovery-and-guangqi')
  if d['version'] >= 280:
   expected_sections.append('tang-xingyuan-jianzhen-and-wende')
+ if d['version'] >= 281:
+  expected_sections.append('tang-longji-dashun-and-chengdu')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7511,3 +7513,52 @@ if d['version'] >= 280:
  chapter = next(row for row in tang['sections'] if row['id'] == 'tang-xingyuan-jianzhen-and-wende')
  assert tuple(chapter['readings']) == identifiers
  print('V280 PASS: 47 events, twelve readings, eight biographies, topical labels, variant dates and a sourced tomb')
+
+if d['version'] >= 281:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ additions = {identifier for identifier in records if identifier.startswith('v307_')}
+ context = contexts['t_zhaozong']
+ assert len(additions) == 48 and additions <= set(context['events'])
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and
+            set(records[e]['peopleRoles']) == set(records[e]['people']) for e in additions)
+ for suffix, year, lunar_year in [('cross', 890, 889), ('shun_end', 892, 891), ('east_seal', 892, 891)]:
+  row = records['v307_' + suffix]
+  assert (row['sortYear'], row['lunarYear']) == (year, lunar_year), suffix
+ assert '闰九月' in records['v307_qiong']['year']
+ for name, date in [('west_seal', '八月24日'), ('gate', '八月25日'), ('enter_chengdu', '八月26日'), ('confirmed', '十月6日')]:
+  assert date in records['v307_' + name]['year'], name
+ topics = ('cai', 'porridge', 'ritual', 'hedong', 'chengdu', 'hand', 'navy', 'guards', 'qingzhou')
+ identifiers = ['v307_obj_' + suffix for suffix in (*topics, 'epitaph', 'cave94')]
+ for identifier in identifiers:
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6
+  assert len(item['sources']) >= 3 and item['dynasties'] == ['tang']
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ assert all(items['v307_obj_' + suffix]['isTopic'] for suffix in topics)
+ assert not items['v307_obj_epitaph']['isTopic'] and items['v307_obj_epitaph']['symbol'] == 'doc.text'
+ assert 'v307_epitaph' in items['v307_obj_epitaph']['sources']
+ scan = next(row for row in d['sources'] if row['id'] == 'v307_epitaph')
+ assert scan['url'].endswith('btv1b8302266w_(23_of_23).jpg')
+ assert not items['v307_obj_cave94']['isTopic'] and items['v307_obj_cave94']['symbol'] == 'building.columns'
+ for suffix, terms in {
+  'cai': ('郭璠', '申丛', '独立材料', '孙揆'),
+  'porridge': ('徐温守米囷', '两年后', '张训、李德诚'),
+  'hedong': ('刘崇望', '未能到任', '拆民屋取材'),
+  'chengdu': ('征督院', '小筒量米', '撤军诏'),
+  'hand': ('韦昭度', '辛丑交印', '癸卯王建入城', '十月正式授'),
+  'guards': ('含光门', '永宁坊', '掠夺被阻'),
+  'epitaph': ('P.2913', '纸背', '《大智度论》', '二月二十二日', '抄成时间'),
+  'cave94': ('甬道北壁', '宋代重绘', '清代重修', '第96窟'),
+ }.items():
+  assert all(term in items['v307_obj_' + suffix]['body'] for term in terms), suffix
+ for pid in ('t_zhangjun_zhaozong', 't_kongwei', 't_weizhaodu', 't_licunxiao', 't_wangshifan',
+             't_sunkui', 't_lishunjie', 't_liuchongwang'):
+  chapters = articles[pid]['sections']
+  assert pid in context['people'] and len(chapters) == 6
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters)
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-longji-dashun-and-chengdu')
+ assert chapter['readings'] == identifiers
+ print('V281 PASS: 48 events, eleven readings, eight biographies, manuscript and cave provenance, chronology and civil-year carry')
