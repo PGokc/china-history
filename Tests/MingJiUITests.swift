@@ -6704,6 +6704,98 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV304TangChapterOpensCarvedGuangmingDates() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-guangming-changan-and-chengdu"]
+        reach(chapter, in: app)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v304_obj_cliff"]
+        revealAboveTabBar(reading, in: app)
+        shot("v304-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["广元千佛崖的广明、中和题记"].waitForExistence(timeout: 5))
+        assertReadingText("田匡祚、赵师容、张齐嵩", also: "吕延宥", in: app)
+        assertReadingText("七月唐廷改元", also: "公历已是882年1月", in: app)
+        shot("v304-qianfoya-inscriptions", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV304CapitalFallPreservesLunarAndCivilYears() {
+        let app = openSearchEvent("黄巢前锋柴存进入长安", id: "v304_vanguard")
+        XCTAssertTrue(app.staticTexts["广明元年十二月5日（881）"].exists)
+        openEventGuide("v304_obj_dates", title: "长安失守为什么会看到880和881", in: app)
+        assertReadingText("广明元年正月在880年", also: "公历881年1月", in: app)
+        assertReadingText("前锋柴存进入长安", also: "壬辰在含元殿称帝", in: app)
+        shot("v304-capital-dual-dates", app)
+    }
+
+    @MainActor func testV304TongPassRationsLeadToZhangBiography() {
+        let app = openSearchEvent("潼关关楼遭焚", id: "v304_guancheng")
+        openEventGuide("v304_obj_pass", title: "潼关守军的粮饷和援兵到了吗", in: app)
+        assertReadingText("华州州府已空", also: "部众带粮三日", in: app)
+        assertReadingText("辛巳记黄巢据潼关", also: "壬午才写守军溃散", in: app)
+        shot("v304-tong-pass-supplies", app)
+        let person = app.buttons["explore_t_zhangchengfan"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "张承范")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["张承范出京守关时怎样请粮请援"].exists)
+        shot("v304-zhang-chengfan-longread", app)
+    }
+
+    @MainActor func testV304FanCalendarKeepsProvenanceAndPrintUncertainty() {
+        let app = openSearchEvent("成都樊赏家历记中和二年", id: "v304_fan_calendar")
+        openEventGuide("v304_obj_fan", title: "中和二年成都樊赏家历", in: app)
+        assertReadingText("Or.8210/P.10", also: "高26厘米、宽8厘米", in: app)
+        assertReadingText("泥版的解释", also: "印版本体没有随纸留存", in: app)
+        shot("v304-fan-calendar", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let collection = app.buttons["source_v304_fan"]
+        revealAboveTabBar(collection, in: app)
+        XCTAssertTrue(collection.label.contains("英国图书馆"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v304_fan"].label.contains("图像与档案"))
+        shot("v304-fan-collection-source", app)
+    }
+
+    @MainActor func testV304CivilianLossesDistinguishBothOccupations() {
+        let app = openSearchEvent("黄巢重入长安，坊市居民遭报复", id: "v304_reprise")
+        openEventGuide("v304_obj_civilians", title: "长安坊市在反攻中经历了什么", in: app)
+        assertReadingText("有人出迎、递箭", also: "冒用军号劫掠", in: app)
+        assertReadingText("居民遭报复性屠杀", also: "完整的户籍统计", in: app)
+        assertReadingText("入山筑栅", also: "长安米价暴涨", in: app)
+        shot("v304-changan-civilians", app)
+    }
+
+    @MainActor func testV304ZhuSwitchSeparatesDefectionAndRenaming() {
+        let app = openSearchEvent("朱温举同州降王重荣", id: "v304_wen_defects")
+        openEventGuide("v304_obj_switch", title: "朱温从同州投向河中之后", in: app)
+        assertReadingText("九月丙戌", also: "旧纪置八月", in: app)
+        assertReadingText("十月另记授朱温", also: "赐名全忠", in: app)
+        shot("v304-tongzhou-defection", app)
+    }
+
+    @MainActor func testV304ReliefDecreeDiffersFromAbandonedLoan() {
+        let app = openSearchEvent("广明改元诏减遭兵地区旧赋四成", id: "v304_tax_order")
+        openEventGuide("v304_obj_tax", title: "广明诏减税与向商人借财", in: app)
+        assertReadingText("诸色税赋按十分减四", also: "地方簿书", in: app)
+        assertReadingText("敕拟借其半", also: "命令遂止", in: app)
+        shot("v304-guangming-tax-order", app)
+    }
+
     @MainActor func testV303CalendarSeparatesUseYearAndPrintingPlace() {
         let app = openSearchEvent("敦煌印本历日留存乾符四年", id: "v303_calendar")
         XCTAssertTrue(app.staticTexts["乾符四年（历日所记）（877）"].exists)

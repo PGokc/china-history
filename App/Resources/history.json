@@ -1,5 +1,5 @@
 {
-  "version": 277,
+  "version": 278,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4028,7 +4028,12 @@
         "v303_chron",
         "v303_trade",
         "v303_arabic",
-        "v303_merchant"
+        "v303_merchant",
+        "v304_capital",
+        "v304_old",
+        "v304_dating",
+        "v304_cliff",
+        "v304_calendar"
       ],
       "dynasty": "tang",
       "birthOrder": 5
@@ -4387,7 +4392,10 @@
       "sources": [
         "v43t_jwds1",
         "v43t_jts20a",
-        "v43t_jts20b"
+        "v43t_jts20b",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ],
       "dynasty": "tang"
     },
@@ -4408,7 +4416,9 @@
         "v302_old",
         "v302_chron",
         "v302_tian_old",
-        "v302_tian_new"
+        "v302_tian_new",
+        "v304_capital",
+        "v304_old"
       ],
       "dynasty": "tang"
     },
@@ -4527,7 +4537,12 @@
         "v302_huang_old",
         "v302_wang_paper",
         "v303_chron",
-        "v303_old"
+        "v303_old",
+        "v304_huai",
+        "v304_capital",
+        "v304_old",
+        "v304_dating",
+        "v304_migration"
       ],
       "dynasty": "tang"
     },
@@ -4584,7 +4599,11 @@
         "v43t_jwds26",
         "v303_chron",
         "v303_old",
-        "v300_li_family"
+        "v300_li_family",
+        "v304_huai",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ],
       "dynasty": "tang"
     },
@@ -17300,7 +17319,10 @@
         "v302_garden",
         "v303_chron",
         "v303_old",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
       ],
       "dynasty": "tang"
     },
@@ -32682,7 +32704,10 @@
         "v301_liu",
         "v302_chron",
         "v302_new",
-        "v302_compare"
+        "v302_compare",
+        "v304_capital",
+        "v304_old",
+        "v304_cliff"
       ]
     },
     {
@@ -33074,7 +33099,10 @@
         "v303_chron",
         "v303_old",
         "v303_fu_bio",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ]
     },
     {
@@ -33165,7 +33193,10 @@
       "sources": [
         "v303_chron",
         "v303_old",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ]
     },
     {
@@ -33189,6 +33220,125 @@
         "v303_merchant",
         "v303_glass",
         "v303_trade"
+      ]
+    },
+    {
+      "id": "t_zhangchengfan",
+      "name": "张承范",
+      "call": "广明末奉命率神策弩手往守潼关",
+      "summary": "在出发前和到关后两度请援。潼关陷落后脱走，编年记遇到迟至的奉天援兵。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ]
+    },
+    {
+      "id": "t_chenjingxuan",
+      "name": "陈敬瑄",
+      "call": "广明年间任西川节度使，迎僖宗赴成都",
+      "summary": "由神策军转掌西川，提供行在与援兵。西川军赏冲突和邛雅兵事发生于其治下。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_huai",
+        "v302_tian_old",
+        "v304_retake",
+        "v304_cliff",
+        "v304_cliff_register"
+      ]
+    },
+    {
+      "id": "t_wangchongrong",
+      "name": "王重荣",
+      "call": "河中节帅，往来唐齐两方后参与关中反攻",
+      "summary": "从领河中留后至与王处存结兵，后来受朱温归降、协同王铎与杨复光召李克用。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v302_wang_paper",
+        "v304_retake"
+      ]
+    },
+    {
+      "id": "t_wangchucun",
+      "name": "王处存",
+      "call": "义武节度使，派兵赴兴元护驾并参加反攻",
+      "summary": "闻长安陷而入援，参与唐军首次入城与撤出。又受命传谕李克用。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration",
+        "v304_retake",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "id": "t_zhengcongdang",
+      "name": "郑从谠",
+      "call": "广明年间出镇河东并整顿晋阳防务",
+      "summary": "康传圭被杀后受命镇河东。与李克用交涉供给，又参与882年借道入援的安排。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_huai",
+        "v304_retake",
+        "v303_chron"
+      ]
+    },
+    {
+      "id": "t_zhouji_zhongwu",
+      "name": "周岌",
+      "call": "由许州军变领忠武，后参与讨黄巢的行营",
+      "summary": "广明元年逐薛能而领留后。长安陷后曾受齐命，同杨复光结盟后归唐。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_huai",
+        "v303_fu_bio",
+        "v302_wang_paper"
       ]
     }
   ],
@@ -48654,6 +48804,66 @@
       "title": "《旧唐书》卷一百八十四·杨复光",
       "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷184#杨复光",
       "note": "记其入内侍省、监军、谕降及后参与河中用兵。传记所写归降顺序和所指首领须同编年对读。"
+    },
+    {
+      "id": "v304_huai",
+      "title": "《资治通鉴》卷二百五十三·广明元年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷253",
+      "note": "记度支借财、三川任官、高骈遣还援军、曹全晸退泗上与黄巢渡淮。"
+    },
+    {
+      "id": "v304_capital",
+      "title": "《资治通鉴》卷二百五十四·广明末至中和二年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷254",
+      "note": "记潼关、长安、兴元、成都、凤翔战事及重组行营。"
+    },
+    {
+      "id": "v304_retake",
+      "title": "《资治通鉴》卷二百五十五·中和二年五月以后",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷255",
+      "note": "记西川征讨、朱温降唐、李克用受召入援等。"
+    },
+    {
+      "id": "v304_old",
+      "title": "《旧唐书》卷十九下·僖宗本纪广明、中和条",
+      "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷19下#广明元年",
+      "note": "可对读广明诏、长安失守和成都行在，以及诸军授官和出战月份的异记。"
+    },
+    {
+      "id": "v304_dating",
+      "title": "Franciscus Verellen·The Fall of the Tang 年代记",
+      "url": "https://assets.cambridge.org/97810096/49919/frontmatter/9781009649919_frontmatter.pdf#page=19",
+      "note": "将广明岁末跨公历的长安陷落放在880/881之交，供对照唐历与现代年份。"
+    },
+    {
+      "id": "v304_calendar",
+      "title": "中央研究院·两千年中西历转换",
+      "url": "https://sinocal.sinica.edu.tw/",
+      "note": "可核晚唐双重历法。西历按格里历回推，用于区别唐历岁末与公历年份。"
+    },
+    {
+      "id": "v304_migration",
+      "title": "Nicolas Tackett·The Destruction of the Medieval Chinese Aristocracy",
+      "url": "https://doi.org/10.2307/j.ctt1dnnb64.1",
+      "note": "利用墓志等材料分析长安失守前后政治精英的流散与长期暴力，不能据此估计平民总损失。"
+    },
+    {
+      "id": "v304_cliff",
+      "title": "车帮忠、舒灵扬、龙清红《广元千佛崖摩崖造像题记展示的中华传统文化》",
+      "url": "https://www.thepaper.cn/newsDetail_forward_33335018",
+      "note": "广元地方文史工作者公布513-1号龛、513号窟和512号窟题记位置与释文。"
+    },
+    {
+      "id": "v304_cliff_register",
+      "title": "四川省文物管理局等《广元石窟内容总录·千佛崖卷》",
+      "url": "https://ygx.sxu.edu.cn/portals/detail?id=31247&index=data_yg_all",
+      "note": "目录提供联合整理机构和出版信息。各龛题记与造像须分别核对。"
+    },
+    {
+      "id": "v304_fan",
+      "title": "英国图书馆国际敦煌项目·中和二年樊赏家历",
+      "url": "https://idp.bl.uk/collection/6A237A6AAD034D59A7D162148DDF53AD/",
+      "note": "编号Or.8210/P.10，莫高窟出土，现存26×8厘米，记成都家历署名及印版材质异议。"
     }
   ],
   "relations": [
@@ -55793,10 +56003,10 @@
     },
     {
       "id": "v43t_huangchao_changan",
-      "year": "880—881年",
+      "year": "广明元年十二月至广明二年正月（881）",
       "title": "黄巢进入长安，僖宗入蜀",
-      "body": "黄巢军攻入关中和长安，僖宗逃往四川；黄巢建立大齐政权。",
-      "impact": "唐廷失去京城，地方军队在后续战争中进一步坐大。",
+      "body": "广明元年十二月甲申，僖宗出长安、黄巢前锋柴存入城，按公历已是881年1月。壬辰黄巢在含元殿即位，国号大齐。僖宗先经骆谷赴兴元，编年次年正月记转至成都。",
+      "impact": "入城、改元和转移行在有不同日期。若见880年的说法，可先看是否沿用广明元年对应年。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
@@ -55806,7 +56016,10 @@
         "t_zhuwen"
       ],
       "sources": [
-        "v43t_jts19b"
+        "v43t_jts19b",
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
       ],
       "objects": [
         "v302_obj_changyuan",
@@ -55814,8 +56027,13 @@
         "v303_obj_fuzhou",
         "v303_obj_port",
         "v303_obj_merchants",
-        "v303_obj_north"
-      ]
+        "v303_obj_north",
+        "v304_obj_dates",
+        "v304_obj_pass",
+        "v304_obj_court"
+      ],
+      "sortYear": 881,
+      "lunarYear": 880
     },
     {
       "id": "v43t_huangchao_end",
@@ -85864,7 +86082,10 @@
         "t_huangchao": "占领长安的战争领袖",
         "t_likeyong": "唐军一方将领",
         "t_zhuwen": "由黄巢阵营转投唐廷的将领"
-      }
+      },
+      "objects": [
+        "v304_obj_civilians"
+      ]
     },
     {
       "id": "v51s_pingxia",
@@ -184092,7 +184313,8 @@
       ],
       "objects": [
         "v303_obj_calendar",
-        "v60_obj_diamond"
+        "v60_obj_diamond",
+        "v304_obj_fan"
       ]
     },
     {
@@ -185321,7 +185543,8 @@
       ],
       "objects": [
         "v303_obj_merchants",
-        "v303_obj_glass"
+        "v303_obj_glass",
+        "v304_obj_tax"
       ]
     },
     {
@@ -185409,7 +185632,8 @@
       ],
       "objects": [
         "v303_obj_port",
-        "v303_obj_north"
+        "v303_obj_north",
+        "v304_obj_commands"
       ]
     },
     {
@@ -185441,7 +185665,8 @@
         "v302_wang_paper"
       ],
       "objects": [
-        "v303_obj_north"
+        "v303_obj_north",
+        "v304_obj_crossing"
       ]
     },
     {
@@ -185473,6 +185698,1346 @@
       "objects": [
         "v303_obj_north",
         "v303_obj_southwest"
+      ]
+    },
+    {
+      "id": "v304_tax_order",
+      "kind": "历史事件",
+      "year": "广明元年正月（880）",
+      "sortYear": 880,
+      "category": "经济",
+      "title": "广明改元诏减遭兵地区旧赋四成",
+      "body": "旧纪载广州、荆南、湖南及河中、太原部分遭兵处失业逃户严重，准将广明以前诸色税赋十分减四。",
+      "impact": "诏令划定对象和减额。实际核销、施及各户的程度须另以地方材料确证。",
+      "people": [
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "颁改元及减征诏"
+      },
+      "sources": [
+        "v304_old",
+        "v304_huai"
+      ],
+      "objects": [
+        "v304_obj_tax"
+      ]
+    },
+    {
+      "id": "v304_taiyuan_march",
+      "kind": "历史事件",
+      "year": "广明元年二月（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "沙陀逼晋阳，唐廷发东都兵援河东",
+      "body": "编年记沙陀入雁门，犯忻、代，二月兵至晋阳附近并陷太谷。唐廷命诸葛爽领东都防御兵救河东。",
+      "impact": "这是长安失守以前的一次跨镇调兵，兵力仍被牵在北方。",
+      "people": [
+        "t_xizong",
+        "t_likeyong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_likeyong": "当时起兵的沙陀军首领"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v303_obj_daibei"
+      ]
+    },
+    {
+      "id": "v304_kang_dead",
+      "kind": "历史事件",
+      "year": "广明元年二月（880）",
+      "sortYear": 880,
+      "category": "社会",
+      "title": "河东追兵至百井哗变，康传圭遇害",
+      "body": "康传圭令张彦球追沙陀，军至百井哗变，回晋阳杀康传圭。监军周从寓出面安抚，朝廷遣使慰谕。",
+      "impact": "此次军变在追兵返城时发生。此前的河东索赏与后来的整军应分别读。",
+      "people": [
+        "t_xizong",
+        "t_zhengcongdang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengcongdang": "事后接掌河东"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v303_obj_daibei",
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_merchant_loan",
+      "kind": "历史事件",
+      "year": "广明元年二月段（编年）（880）",
+      "sortYear": 880,
+      "category": "经济",
+      "title": "度支拟借富户与胡商财物，高骈奏止",
+      "body": "度支为补不足请借富户及胡商资财，敕借其半。高骈以各地饥寒、征借可能扩大不稳为由陈奏，编年说遂止。",
+      "impact": "京师财政曾考虑向商人筹资；命令停止，不能转写为实际没入财富。",
+      "people": [
+        "t_xizong",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_xizong": "朝廷下敕时在位者",
+        "t_gaopian": "上奏反对征借"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_tax"
+      ]
+    },
+    {
+      "id": "v304_chen_west",
+      "kind": "历史事件",
+      "year": "广明元年三月（880）",
+      "sortYear": 880,
+      "category": "政治",
+      "title": "神策将陈敬瑄受命领西川节度",
+      "body": "编年记陈敬瑄替代崔安潜，六月才到成都。传述还把田令孜的举荐与未来西行准备相联。",
+      "impact": "授西川节镇和实际进府有时差。球赛选帅是编年叙事，具体官职可另查任命。",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_chenjingxuan": "新任西川节帅",
+        "t_tianlingzi": "举荐者及兄弟"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old",
+        "v302_tian_old"
+      ],
+      "objects": [
+        "v304_obj_court"
+      ]
+    },
+    {
+      "id": "v304_zheng_hedong",
+      "kind": "历史事件",
+      "year": "广明元年三月（880）",
+      "sortYear": 880,
+      "category": "政治",
+      "title": "郑从谠受命镇守河东，自辟幕僚",
+      "body": "康传圭死后，朝廷令郑从谠出镇，得选副使与判官。编年载张彦球被收用，首乱者受处分。",
+      "impact": "河东节镇与中央的联络、府中处置和地方兵权由此重组。",
+      "people": [
+        "t_xizong",
+        "t_zhengcongdang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengcongdang": "出镇宰相"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v303_obj_daibei"
+      ]
+    },
+    {
+      "id": "v304_gao_command",
+      "kind": "历史事件",
+      "year": "广明元年三月段（编年）（880）",
+      "sortYear": 880,
+      "category": "政治",
+      "title": "唐廷以高骈领诸道行营兵马都统",
+      "body": "编年记张璘数次击黄巢，卢携奏请高骈领诸道。高骈发檄征军并募兵。",
+      "impact": "这次京师托付东南军务，和882年罢其都统仍领盐铁的情况可对读。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_luxie_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "领淮南兼都统",
+        "t_luxie_tang": "向朝廷荐其统率"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing",
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_withdraw",
+      "kind": "历史事件",
+      "year": "广明元年五月段（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "朝廷允高骈奏遣还到淮南的援兵",
+      "body": "黄巢在信州遇疫，一度通书请降。高骈奏事将平，请昭义、感化、义武等援兵归去，朝廷允许。",
+      "impact": "编年随后记黄巢知援军北渡而绝约。朝廷罢援与最终胜负相反。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "请求遣还诸道援军",
+        "t_huangchao": "先请降后转战"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_zhanglin",
+      "kind": "历史事件",
+      "year": "广明元年五月段（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "张璘进击黄巢败亡",
+      "body": "援军已北渡后，黄巢停止经高骈议降。高骈令张璘进攻，官军败，张璘死。",
+      "impact": "此前镇海、淮南战报中的连胜局面发生逆转。",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_gaopian": "令张璘进兵",
+        "t_huangchao": "交涉破裂后作战"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_li_exile",
+      "kind": "历史事件",
+      "year": "广明元年七月段（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "李国昌、李克用兵败北入达靼",
+      "body": "编年记李可举一方在药儿岭等地击破李克用，李琢等进攻蔚州。李国昌父子及部分宗族离开代北。",
+      "impact": "先有878年以来的军镇争夺，后有881及882两次召兵。被召前的北走时间应保留。",
+      "people": [
+        "t_xizong",
+        "t_likeyong",
+        "t_liguochang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_likeyong": "兵败北走",
+        "t_liguochang": "与其子离开代北"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old",
+        "v303_chron"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v303_obj_daibei"
+      ]
+    },
+    {
+      "id": "v304_si_retreat",
+      "kind": "历史事件",
+      "year": "广明元年九月（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "曹全晸兵退泗上，未获高骈接援",
+      "body": "编年记曹以较少兵力交战，后退屯泗上待援。高骈未赴援，黄巢随后击败曹军。",
+      "impact": "泗上接战、许州兵变和黄巢渡淮各有先后。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_gaopian"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "进击泗上官军",
+        "t_gaopian": "未接援的淮南帅"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_xuzhou_stipends",
+      "kind": "历史事件",
+      "year": "广明元年九月段（编年）（880）",
+      "sortYear": 880,
+      "category": "社会",
+      "title": "赴殷水的徐州兵在许州因供给喧噪",
+      "body": "过许昌的徐州部队宿球场，称供备疏缺，守帅薛能出面慰劳。当地居民恐惧，出发未远的忠武将周岌回军。",
+      "impact": "过境征军将粮食和住宿需求带给途中州镇，压力随后扩大为军府冲突。",
+      "people": [
+        "t_xizong",
+        "t_zhouji_zhongwu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhouji_zhongwu": "取消前往殷水、返许州"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_xuzhou_mutiny",
+      "kind": "历史事件",
+      "year": "广明元年九月段（编年）（880）",
+      "sortYear": 880,
+      "category": "政治",
+      "title": "周岌回许州袭杀徐兵，自称忠武留后",
+      "body": "编年记周岌返城，袭杀徐卒，逐薛能。乱兵追杀薛能及家人，周岌自称留后。",
+      "impact": "军府推领发生在许州，朝廷承认忠武节度另见其后。",
+      "people": [
+        "t_xizong",
+        "t_zhouji_zhongwu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhouji_zhongwu": "回军夺府并领留后"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_huai_cross",
+      "kind": "历史事件",
+      "year": "广明元年九月段（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "殷水诸军离散，黄巢率军渡淮",
+      "body": "齐克让恐受周岌袭击退回兖州，诸道屯殷水者散。编年续写黄巢遂悉众渡淮，沿途征取丁壮。",
+      "impact": "不能把渡淮只归为一处擒敌失利。部分居民又在北进时遭征取。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_zhouji_zhongwu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "率众由淮南渡北",
+        "t_zhouji_zhongwu": "其夺府影响诸道会师"
+      },
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_crossing"
+      ]
+    },
+    {
+      "id": "v304_hezhong_interim",
+      "kind": "历史事件",
+      "year": "广明元年十一月（编年）（880）",
+      "sortYear": 880,
+      "category": "政治",
+      "title": "王重荣逐李都后获河中留后差遣",
+      "body": "编年先载河中军乱与坊市受掠，后载以王重荣权知河中留后。旧纪又在次年正月回叙逐帅。",
+      "impact": "军府自立、朝廷权知和第二年正式授节须分开。",
+      "people": [
+        "t_xizong",
+        "t_wangchongrong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangchongrong": "权知河中留后"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_qi_reports",
+      "kind": "历史事件",
+      "year": "广明元年十一月（880）",
+      "sortYear": 880,
+      "category": "经济",
+      "title": "齐克让报潼关外军缺粮缺衣",
+      "body": "齐克让退保潼关外，奏称州县残破、守卒冻馁、器械损坏，请速发粮援。",
+      "impact": "守关困难早在长安失守前已由将领上报。",
+      "people": [
+        "t_xizong",
+        "t_zhangchengfan"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhangchengfan": "其后领神策弩手驰援"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_pass"
+      ]
+    },
+    {
+      "id": "v304_luoyang",
+      "kind": "历史事件",
+      "year": "广明元年十一月丁卯（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "黄巢入东都洛阳，留守刘允章迎谒",
+      "body": "编年写东都留守刘允章率官员迎见；数日后陕州另有东都已陷的奏报。",
+      "impact": "东都失守、奏报抵达及军队继续西进，有各自的时间。",
+      "people": [
+        "t_xizong",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "先进入东都"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_dates"
+      ]
+    },
+    {
+      "id": "v304_archers",
+      "kind": "历史事件",
+      "year": "广明元年十一月乙亥（编年）（880）",
+      "sortYear": 880,
+      "category": "军事",
+      "title": "张承范率神策弩手由京师发赴潼关",
+      "body": "僖宗临送张承范等，张承范请速发精兵和馈饷；编年叙赴军队列中有以财雇人代役者。",
+      "impact": "选兵数是出京时的记录，临战人员与实际运粮需另查。",
+      "people": [
+        "t_xizong",
+        "t_zhangchengfan",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhangchengfan": "奉命守关并请援",
+        "t_tianlingzi": "推荐守关人选"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_pass"
+      ]
+    },
+    {
+      "id": "v304_guancheng",
+      "kind": "历史事件",
+      "year": "广明元年十二月2—3日（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "潼关关楼遭焚，守军溃散",
+      "body": "编年记辛巳战及关楼夜焚、壬午守军溃散；旧纪辛巳直书黄巢据潼关。张承范撤退时才遇奉天援兵。",
+      "impact": "以广明元年腊月纪日，按公历月份已是881年1月。两书对失守节点着墨有异。",
+      "people": [
+        "t_xizong",
+        "t_zhangchengfan",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhangchengfan": "守关撤出",
+        "t_huangchao": "攻关一方"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_pass",
+        "v304_obj_dates"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_exit_capital",
+      "kind": "历史事件",
+      "year": "广明元年十二月5日（881）",
+      "sortYear": 881,
+      "category": "政治",
+      "title": "僖宗从金光门离开长安",
+      "body": "编年载田令孜率神策军奉僖宗及少数宗室、妃嫔西行，许多百官事先不知。旧纪同日也记离京，但具体随行表述略异。",
+      "impact": "离京后一度未定驻跸成都，先经骆谷赴兴元。",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "离京的皇帝",
+        "t_tianlingzi": "奉驾西行"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_dates",
+        "v304_obj_court"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_vanguard",
+      "kind": "历史事件",
+      "year": "广明元年十二月5日（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "黄巢前锋柴存进入长安",
+      "body": "编年记金吾将张直方等出迎。尚让宣谕安居，数日后史书又记街市焚掠和杀人。",
+      "impact": "进城当日的宣告与后续坊市经历采用阶段化叙述。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_shangrang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "所部进入长安",
+        "t_shangrang": "入城时向居民宣谕"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_dates",
+        "v304_obj_civilians"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_qi_reign",
+      "kind": "历史事件",
+      "year": "广明元年十二月13日（881）",
+      "sortYear": 881,
+      "category": "文化",
+      "title": "黄巢在含元殿即位，国号大齐、改元金统",
+      "body": "编年载黄巢登殿称帝、丹凤门下赦书，并重署官员，尚让为太尉兼中书令。",
+      "impact": "史书记甲申入城、壬辰建制，两事分别在唐历十二月初五、十三，公历同属881年1月。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_shangrang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "建大齐并改元",
+        "t_shangrang": "获授太尉兼中书令"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_dates"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_xingyuan",
+      "kind": "历史事件",
+      "year": "广明元年十二月18日（881）",
+      "sortYear": 881,
+      "category": "政治",
+      "title": "僖宗至兴元，诏诸道发兵收复京师",
+      "body": "编年叙车驾经骆谷、婿水至兴元，是时已有向三川预报准备的命令。",
+      "impact": "这是向蜀转移的第一段。兴元行在随后另作赴成都的决定。",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan"
+      ],
+      "peopleRoles": {
+        "t_xizong": "到兴元后颁诏",
+        "t_chenjingxuan": "预先收到准备命令"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "objects": [
+        "v304_obj_court"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_xingyuan_food",
+      "kind": "历史事件",
+      "year": "广明元年十二月段（编年）（881）",
+      "sortYear": 881,
+      "category": "经济",
+      "title": "汉阴令李康以骡运糗粮供行在",
+      "body": "编年言路中无供顿，汉阴令以骡输送干粮，又称由张濬建议。张濬事后受召入朝。",
+      "impact": "此处可见行驾移动的现实补给需求，以及地方运输如何救济随行人员。",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "途中受供粮",
+        "t_tianlingzi": "奉驾同行"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_court"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_office_lists",
+      "kind": "历史事件",
+      "year": "广明元年十二月20日（编年）（881）",
+      "sortYear": 881,
+      "category": "社会",
+      "title": "大齐令官员投名，长安官员遭搜捕",
+      "body": "编年记投名者可复官，又记未能随驾、藏匿坊间的唐臣遭杀，张直方一度收留逃人，后也遇害。",
+      "impact": "官员登记、藏匿和城中遇害留下不同记述，族群整体损失仍须另考墓志及幸存者。",
+      "people": [
+        "t_xizong",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "离京的唐朝皇帝",
+        "t_huangchao": "发恢复官名之令"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration"
+      ],
+      "objects": [
+        "v304_obj_dates",
+        "v304_obj_civilians"
+      ],
+      "lunarYear": 880
+    },
+    {
+      "id": "v304_chengdu",
+      "kind": "历史事件",
+      "year": "广明二年正月丁丑（编年）（881）",
+      "sortYear": 881,
+      "category": "政治",
+      "title": "僖宗抵成都，以西川府廨为行在",
+      "body": "编年记正月离兴元，经鹿头关、绵州至成都。旧纪在七月段连记至西蜀及改元。",
+      "impact": "新居行政中心和使用新年号的时间分开。",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_xizong": "至成都的皇帝",
+        "t_chenjingxuan": "奉迎并提供府廨",
+        "t_tianlingzi": "支持再赴成都"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_cliff"
+      ],
+      "objects": [
+        "v304_obj_court",
+        "v304_obj_cliff"
+      ]
+    },
+    {
+      "id": "v304_hezhong_resist",
+      "kind": "历史事件",
+      "year": "广明岁末至二年初（编年）（881）",
+      "sortYear": 881,
+      "category": "经济",
+      "title": "河中拒齐方征发，与易定兵约合",
+      "body": "王重荣初向黄巢降，齐方催调人财累至，编年载其转而拒绝，接战后获粮械船，遂与王处存结盟。",
+      "impact": "此转变牵涉属地的征兵与输财压力。缴获数字视为战事记录。",
+      "people": [
+        "t_xizong",
+        "t_wangchongrong",
+        "t_wangchucun",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangchongrong": "由通齐转拒其征调",
+        "t_wangchucun": "与河中军结盟",
+        "t_zhuwen": "从同州方向出战者"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_fengxiang",
+      "kind": "历史事件",
+      "year": "广明二年春（编年）（881）",
+      "sortYear": 881,
+      "category": "政治",
+      "title": "郑畋整凤翔城防，组织邻镇勤王",
+      "body": "编年载郑畋以便宜权修城壕、训士卒、招散军，三月领都统并得以墨敕授功。",
+      "impact": "凤翔在奏报难通时以就地结盟、临时授官动员仍可用的军力。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengtian_tang": "修城与约诸镇的凤翔节度"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_court"
+      ]
+    },
+    {
+      "id": "v304_dengzhou",
+      "kind": "历史事件",
+      "year": "广明二年三月（编年）（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "朱温率齐军攻取邓州",
+      "body": "编年载朱温以东南面行营都虞候引兵陷邓州，执刺史赵戎，并以此控扼荆襄。",
+      "impact": "一年后朱温改由同州投河中，身份和战区从此段起均有变化。",
+      "people": [
+        "t_xizong",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhuwen": "齐军领兵者"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_longwei",
+      "kind": "历史事件",
+      "year": "广明二年三月（编年）（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "郑畋部于龙尾陂击退进攻凤翔的齐军",
+      "body": "编年记尚让、王播领兵来攻，郑畋与唐弘夫等守御。旧纪参战姓名叙作林言和尚让。",
+      "impact": "几部史书均记凤翔保守成功，军报斩获和参战将名须分出处。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang",
+        "t_shangrang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengtian_tang": "领军御敌",
+        "t_shangrang": "齐方领兵者"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_cliff"
+      ]
+    },
+    {
+      "id": "v304_first_return",
+      "kind": "历史事件",
+      "year": "广明二年四月壬午（编年）（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "唐军一度进入长安，未能守住",
+      "body": "编年记程宗楚、唐弘夫与王处存军进城，部伍失整，黄巢军折返反攻。旧纪将类似经过置于中和二年二月。",
+      "impact": "保留编年和旧纪月份差异，避免误以为本次入城已结束京城争夺。",
+      "people": [
+        "t_xizong",
+        "t_wangchucun",
+        "t_huangchao"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangchucun": "先率锐卒入城后收余军",
+        "t_huangchao": "退至霸上再进城"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration"
+      ],
+      "objects": [
+        "v304_obj_civilians",
+        "v304_obj_cliff"
+      ]
+    },
+    {
+      "id": "v304_reprise",
+      "kind": "历史事件",
+      "year": "广明二年四月丁亥（编年）（881）",
+      "sortYear": 881,
+      "category": "社会",
+      "title": "黄巢重入长安，坊市居民遭报复",
+      "body": "编年称居民曾出迎官军或递箭，黄巢军重入后纵兵屠杀，史书称洗城。旧纪叙同类报复但月次不同。",
+      "impact": "参与出迎者、被迫承受劫掠者和逃出城市者经历不一，存世资料不能点验伤亡总数。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_wangchucun"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "重新进入长安的军方首领",
+        "t_wangchucun": "第一轮反攻的援将"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration"
+      ],
+      "objects": [
+        "v304_obj_civilians"
+      ]
+    },
+    {
+      "id": "v304_li_first_return",
+      "kind": "历史事件",
+      "year": "广明二年春夏（881）",
+      "sortYear": 881,
+      "category": "军事",
+      "title": "李克用应召而来，又与河东军冲突",
+      "body": "编年先写陈景思一方请召李克用，后写其抵汾东，郑从谠闭城并支给钱粮；李克用纵兵剽掠后北返并据忻、代。",
+      "impact": "881年召兵与次年绕开太原赴河中是两次入援协调。",
+      "people": [
+        "t_xizong",
+        "t_likeyong",
+        "t_zhengcongdang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_likeyong": "应第一次征召后退据代州",
+        "t_zhengcongdang": "闭城防备并给军粮"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v303_obj_daibei"
+      ]
+    },
+    {
+      "id": "v304_zhou_return",
+      "kind": "历史事件",
+      "year": "广明二年五月段（编年）（881）",
+      "sortYear": 881,
+      "category": "政治",
+      "title": "周岌听杨复光劝说，转而协助唐军",
+      "body": "周岌曾受齐命。编年和杨复光旧传记两人宴会约盟、随后杀齐方使者。杨复光又联合蔡州军重编八都。",
+      "impact": "军镇的表态和实际发兵可以随战争转变，宴会对白属于史书记述。",
+      "people": [
+        "t_xizong",
+        "t_zhouji_zhongwu",
+        "t_yangfuguang",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhouji_zhongwu": "忠武节镇重新选择归属",
+        "t_yangfuguang": "监忠武并组织八都",
+        "t_zhuwen": "其后在邓州被击退的齐将"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v303_fu_bio"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_cliff_june",
+      "kind": "历史事件",
+      "year": "广明二年六月1日（881）",
+      "sortYear": 881,
+      "category": "文化",
+      "title": "千佛崖留下两则慰军归途题记",
+      "body": "地方文史释读513-1号龛下田匡祚等慰谕凤翔与神策诸镇，及513号窟吕延宥等京西慰军题记，两处均书广明二年六月一日。",
+      "impact": "可核成员和使团行经蜀道，文字留在龛壁不等于今见诸像的开凿日期。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "成都行在时在位者",
+        "t_zhengtian_tang": "凤翔方面的唐军统帅"
+      },
+      "sources": [
+        "v304_cliff",
+        "v304_cliff_register",
+        "v304_capital"
+      ],
+      "objects": [
+        "v304_obj_cliff"
+      ]
+    },
+    {
+      "id": "v304_zhonghe",
+      "kind": "历史事件",
+      "year": "中和元年七月丁巳（881）",
+      "sortYear": 881,
+      "category": "文化",
+      "title": "成都行在改广明二年为中和元年",
+      "body": "编年记七月丁巳改元赦天下，旧纪记在成都府廨御政。广元上半年的题刻仍写广明二年。",
+      "impact": "可用石刻辨认改元前后称谓，理解现代编年为何回称全年为中和元年。",
+      "people": [
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "颁改元诏"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_cliff"
+      ],
+      "objects": [
+        "v304_obj_court",
+        "v304_obj_cliff"
+      ]
+    },
+    {
+      "id": "v304_guoqi",
+      "kind": "历史事件",
+      "year": "中和元年七月（编年）（881）",
+      "sortYear": 881,
+      "category": "社会",
+      "title": "蜀军郭琪争取土客同赏，随后成都军变",
+      "body": "编年记贡物多给从驾诸军，郭琪请求与蜀军均赏。其后坊市受焚，田令孜奉僖宗暂保东城。",
+      "impact": "史籍中的投毒、解毒和假报死讯带有个人叙事色彩，可核查的军赏争议与兵乱应单列。",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi",
+        "t_chenjingxuan"
+      ],
+      "peopleRoles": {
+        "t_xizong": "避入东城",
+        "t_tianlingzi": "主持行在军赏",
+        "t_chenjingxuan": "遣西川府兵处置"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_rewards"
+      ]
+    },
+    {
+      "id": "v304_fengxiang_pay",
+      "kind": "历史事件",
+      "year": "中和元年十月（881）",
+      "sortYear": 881,
+      "category": "经济",
+      "title": "凤翔军粮赏不足，李昌言回军接留务",
+      "body": "编年记仓库渐空、馈运不继，李昌言引兵还府；郑畋交留务西赴。十一月朝廷另授李昌言节度差遣。",
+      "impact": "从守城协作转为军府人事变动，军赏供应是记载中的关键背景。",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhengtian_tang": "交留务后离开凤翔"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_cliff_dec",
+      "kind": "历史事件",
+      "year": "中和元年十二月24日（题记）（882）",
+      "sortYear": 882,
+      "category": "文化",
+      "title": "郑畯等赴行在，经千佛崖题记同游",
+      "body": "地方文史调查释读512号窟主尊旁刻有谏议大夫郑畯等人准诏过赴行在，十二月二十四日同游。",
+      "impact": "这组题名与六月的慰军使团不同。这是中和元年岁末，按公历已入882年1月。",
+      "people": [
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在成都设行在"
+      },
+      "sources": [
+        "v304_cliff",
+        "v304_cliff_register",
+        "v304_old",
+        "v304_calendar"
+      ],
+      "objects": [
+        "v304_obj_cliff"
+      ],
+      "lunarYear": 881
+    },
+    {
+      "id": "v304_duo_commands",
+      "kind": "历史事件",
+      "year": "中和二年正月（编年）（882）",
+      "sortYear": 882,
+      "category": "政治",
+      "title": "王铎再领诸道行营，高骈罢都统仍掌转运",
+      "body": "编年记王铎兼中书令领都都统、崔安潜为副，并择左右司马和各面都统。旧纪将再任提前叙在中和元年七月段。",
+      "impact": "选取编年月份同时列出旧纪异记。军权与转运使职分属不同职责。",
+      "people": [
+        "t_xizong",
+        "t_wangduo_tang",
+        "t_gaopian",
+        "t_wangchongrong",
+        "t_zhouji_zhongwu"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangduo_tang": "再领行营",
+        "t_gaopian": "罢都统、留盐铁转运",
+        "t_wangchongrong": "行营司马",
+        "t_zhouji_zhongwu": "行营司马"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v302_wang_paper"
+      ],
+      "objects": [
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_supply_roles",
+      "kind": "历史事件",
+      "year": "中和二年正月辛未（编年）（882）",
+      "sortYear": 882,
+      "category": "经济",
+      "title": "时溥催遣纲运租赋，王重盈负责东面供军",
+      "body": "重组行营时，编年列时溥催遣纲运租赋防遏使、王重盈东面都供军使。王重盈是河中节帅王重荣的兄长。",
+      "impact": "粮赋从州镇到营地由不同官员承担。此后关中饥荒表明任命无法直接证明送达与供应充足。",
+      "people": [
+        "t_xizong",
+        "t_wangduo_tang",
+        "t_wangchongrong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_wangduo_tang": "统诸道行营",
+        "t_wangchongrong": "领河中军，与供军使为兄弟"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands",
+        "v304_obj_civilians"
+      ]
+    },
+    {
+      "id": "v304_fan_calendar",
+      "kind": "历史事件",
+      "year": "中和二年（历日所记）（882）",
+      "sortYear": 882,
+      "category": "文化",
+      "title": "成都樊赏家历记中和二年",
+      "body": "敦煌出土的藏品Or.8210/P.10残片存成都樊赏家的题记及中和二年年款。英国图书馆的目录保留木版与泥版说法。",
+      "impact": "署名、用历年份、保存地和印版用材各有各自的证据层次。",
+      "people": [
+        "t_xizong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "当时唐廷在成都"
+      },
+      "sources": [
+        "v304_fan",
+        "v303_calendar_print",
+        "v303_calendar_catalog"
+      ],
+      "objects": [
+        "v304_obj_fan",
+        "v303_obj_calendar"
+      ]
+    },
+    {
+      "id": "v304_tongzhou",
+      "kind": "历史事件",
+      "year": "中和二年二月（编年）（882）",
+      "sortYear": 882,
+      "category": "军事",
+      "title": "米诚出奔河中，朱温遂据同州",
+      "body": "正月黄巢命朱温自取同州，二月原刺史米诚出奔，朱温控制同州，随后与河中军交锋。",
+      "impact": "齐方授官在先，实际占领在后；此地后来又随朱温转归唐军。",
+      "people": [
+        "t_xizong",
+        "t_zhuwen",
+        "t_wangchongrong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhuwen": "齐方所任并据州",
+        "t_wangchongrong": "在河中应对其进攻"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_chengdu_search",
+      "kind": "历史事件",
+      "year": "中和二年三月段（编年）（882）",
+      "sortYear": 882,
+      "category": "社会",
+      "title": "西川巡查与诱降引发邛雅地方武装",
+      "body": "编年由寻事人查访叙至资阳镇谢弘让冤死，又连载邛州牙官阡能不信招降起兵，强驱当地居民。",
+      "impact": "官方巡查、误捕与乡县卷入武装涉及多种行为，现存文字主要来自后世编年整理。",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_chenjingxuan": "领西川军府并下令进讨"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_rewards"
+      ]
+    },
+    {
+      "id": "v304_closure",
+      "kind": "历史事件",
+      "year": "中和二年春（编年）（882）",
+      "sortYear": 882,
+      "category": "经济",
+      "title": "关中围困加深，耕作中断和长安米贵并见",
+      "body": "编年叙诸营分屯并逼近都城，居民遁入深山筑栅。旧纪与编年均记京师食尽、居民被掳卖等极端情况。",
+      "impact": "军粮组织与民众生计并读。不同米价、俘口数无法在当年簿册中逐一核实。",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_wangduo_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_huangchao": "仍控制长安",
+        "t_wangduo_tang": "其所部屯京畿"
+      },
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration"
+      ],
+      "objects": [
+        "v304_obj_civilians",
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_qianxi",
+      "kind": "历史事件",
+      "year": "中和二年六月（编年）（882）",
+      "sortYear": 882,
+      "category": "社会",
+      "title": "乾溪战败后，西川军抓村民报作俘虏",
+      "body": "编年载杨行迁等在乾溪失败，后有军队把正在种田和绩麻的村民抓走，送府作战报俘虏。",
+      "impact": "战报功劳和地方平民遭遇是同一战事的两个层面。不宜把被抓者统写为叛军。",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_chenjingxuan": "收受俘报的西川节帅"
+      },
+      "sources": [
+        "v304_retake",
+        "v304_capital"
+      ],
+      "objects": [
+        "v304_obj_rewards"
+      ]
+    },
+    {
+      "id": "v304_wen_defects",
+      "kind": "历史事件",
+      "year": "中和二年九月丙戌（编年）（882）",
+      "sortYear": 882,
+      "category": "政治",
+      "title": "朱温举同州降王重荣，谢瞳奉表赴行在",
+      "body": "编年记朱温杀监军严实后投河中，王铎承制授职；旧纪把归降事叙在八月段并列另一套授职名。",
+      "impact": "编年九月、旧纪八月段的差异应保留，不能用后来的朱全忠名提前覆盖。",
+      "people": [
+        "t_xizong",
+        "t_zhuwen",
+        "t_wangchongrong",
+        "t_wangduo_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhuwen": "举州归唐",
+        "t_wangchongrong": "接受归降",
+        "t_wangduo_tang": "承制授新职"
+      },
+      "sources": [
+        "v304_retake",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_switch",
+        "v304_obj_commands"
+      ]
+    },
+    {
+      "id": "v304_wen_name",
+      "kind": "历史事件",
+      "year": "中和二年十月（编年）（882）",
+      "sortYear": 882,
+      "category": "政治",
+      "title": "唐廷授朱温行营副职，赐名全忠",
+      "body": "编年记授右金吾大将军、河中行营招讨副使，赐名全忠。",
+      "impact": "赐名发生于同州归降之后，供读人物称谓和官职演变。",
+      "people": [
+        "t_xizong",
+        "t_zhuwen",
+        "t_wangchongrong"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_zhuwen": "受赐名者",
+        "t_wangchongrong": "河中军方主将"
+      },
+      "sources": [
+        "v304_retake",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_switch"
+      ]
+    },
+    {
+      "id": "v304_ke_second",
+      "kind": "历史事件",
+      "year": "中和二年十一月（882）",
+      "sortYear": 882,
+      "category": "军事",
+      "title": "李克用奉墨敕率诸部赴河中",
+      "body": "编年称杨复光等请召李克用，王铎以墨敕告郑从谠。李克用率军由岚、石赴河中，编年特记未领全军入太原。",
+      "impact": "重新召军与883年进屯沙苑、领东北面行营是不同事件。",
+      "people": [
+        "t_xizong",
+        "t_likeyong",
+        "t_zhengcongdang",
+        "t_wangchongrong",
+        "t_yangfuguang",
+        "t_wangduo_tang"
+      ],
+      "peopleRoles": {
+        "t_xizong": "在位皇帝",
+        "t_likeyong": "此次应召赴河中",
+        "t_zhengcongdang": "河东节帅、受告协调者",
+        "t_wangchongrong": "商议召兵的一方",
+        "t_yangfuguang": "提议再召",
+        "t_wangduo_tang": "发墨敕"
+      },
+      "sources": [
+        "v304_retake",
+        "v304_old"
+      ],
+      "objects": [
+        "v304_obj_commands"
       ]
     }
   ],
@@ -200418,6 +201983,259 @@
         "v303_chron",
         "v303_old",
         "v302_wang_paper"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_tax",
+      "title": "广明诏减税与向商人借财",
+      "subtitle": "地方逃户、四成减免与京师财政",
+      "symbol": "book.closed",
+      "body": "减四成惠及哪些地方\n\n广明元年改元诏提到广州、荆南、湖南和河中、太原的遭兵地区，前期诸色税赋按十分减四。诏书描述农桑失时和户口逃离。此为地域明确的减征命令，到账与否须有地方簿书才能逐户核实。\n\n朝廷为何同时向富户和胡商筹财\n\n编年又记京师度支提出借富户和胡商资财，旨在补用度之不足，敕拟借其半。高骈奏认为饥寒已使各地蜂起，不应扩及富户和胡商，命令遂止。这里的借筹与地方旧税减免对象不同。\n\n粮税命令如何连接几个战区\n\n广州的商民和荆南的逃户可接读此前破城、焚掠和北返。河东先前曾靠借商钱助军。各处财政选择受兵费、地方收入和移民影响，三份不同的诏、奏和军府记录不能合为一项持续施行的全国税制。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_gaopian",
+        "t_luxie_tang"
+      ],
+      "sources": [
+        "v304_old",
+        "v304_huai",
+        "v303_chron"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_crossing",
+      "title": "沿淮的拦截为何没有守住",
+      "subtitle": "信州撤援、泗上与许州军变",
+      "symbol": "book.closed",
+      "body": "援兵为何先回各镇\n\n880年黄巢在信州遭遇疫病，曾请高骈保奏纳降。编年载高骈表称可平，请遣还诸道援兵。部队北渡后，黄巢中断接洽，高骈令张璘进击，张璘败亡。请降、遣援与双方后来交战须分别排列。\n\n曹全晸为何退到泗上\n\n编年记曹全晸兵少，接战后退泗上等诸军，没有等到高骈援助。与其后许州事并读，沿淮防守既受增援迟到影响，也依赖河南诸军能否到指定地点会合。\n\n殷水的聚兵因何瓦解\n\n徐州兵过许州因供给不足喧噪，忠武将周岌返城，袭杀徐兵、逐薛能。齐克让担心受袭撤军，屯殷水的诸道兵离散。编年接记黄巢渡淮并取丁壮，所称少掠也不等于沿途无人被卷入。",
+      "note": "",
+      "people": [
+        "t_huangchao",
+        "t_gaopian",
+        "t_luxie_tang",
+        "t_zhouji_zhongwu"
+      ],
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_pass",
+      "title": "潼关守军的粮饷和援兵到了吗",
+      "subtitle": "张承范两次请援与守关日期异记",
+      "symbol": "book.closed",
+      "body": "在关外报急的人是谁\n\n齐克让由河南退保潼关，奏称军士缺食和保暖衣物、器械磨损。朝廷选两神策军弩手，命张承范领兵出京。编年还写有人以财物雇贫人代行。选出名额、实际操兵能力和关外原有守军是三件事。\n\n沿途哪些地方找得到粮\n\n张承范出京先请精兵接援。华州州府已空，仓中尚见米，部众带粮三日而行。抵关后两军皆告绝粮；张承范再上表，说从京出来到关上未见新兵和馈饷。所见粮情主要来自官书和他自己的告急文书。\n\n什么时候算潼关失守\n\n旧纪在辛巳记黄巢据潼关。编年同日先叙攻关、夜间焚楼，次日壬午才写守军溃散；奉天援军随后才被退军遇见。两书记述关楼受攻与守军解体的日序不同，宜按记录并列。",
+      "note": "",
+      "people": [
+        "t_zhangchengfan",
+        "t_tianlingzi",
+        "t_xizong",
+        "t_huangchao"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_dates",
+      "title": "长安失守为什么会看到880和881",
+      "subtitle": "唐历腊月、公历跨年与大齐建制",
+      "symbol": "book.closed",
+      "body": "同一件事怎样落在两个年坐标\n\n编年把潼关与长安失守列在广明元年十二月。广明元年正月在880年，到了这一年的腊月已经跨入公历881年1月。用年号对应年的旧式标注常见880年，按公历月份作现代定位则写881年1月。\n\n离宫、入城和称帝有先后\n\n广明元年十二月5日，僖宗离京，黄巢前锋柴存进入长安。编年又写黄巢后来入宫，壬辰在含元殿称帝，国号大齐、年号金统。攻入首都与建立政权相隔数日。\n\n长安的命令如何和行在对读\n\n大齐赦令涉及唐官留停和重署，尚让等另任官职。同时唐朝随驾人员继续经兴元向成都转移，随后颁授勤王军差遣。在官书里见到任命，仍要查被任者是否入署，地方是否实际听命。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_huangchao",
+        "t_tianlingzi",
+        "t_shangrang"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_court",
+      "title": "从金光门到成都府廨",
+      "subtitle": "兴元粮食、行在官员与改元月份",
+      "symbol": "book.closed",
+      "body": "出长安之后先到哪里\n\n编年记田令孜奉僖宗出金光门，取骆谷，至婿水后提前通知三川守臣，先到兴元。途中汉阴令李康用骡运糗粮，称出自张濬建议。黄巢入长安与僖宗到成都不是同一时点。\n\n为什么还要从兴元前往成都\n\n编年把随行人员增多、兴元储备不足与陈敬瑄派兵奉迎相联。新年后先发兴元，经鹿头关、绵州等地，丁丑抵成都住府廨。旧纪春首写车驾在兴元，到七月条又写抵西蜀，安置次序的纪载有异。\n\n行在何时开始称中和\n\n编年以中和元年作整年篇题，七月丁巳才记改元、大赦。旧纪明确写改广明二年为中和元年。六月的广元题记仍用广明二年，因而年首回称中和和当时题刻所书年号可以并读。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_tianlingzi",
+        "t_chenjingxuan",
+        "t_zhengtian_tang"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_civilians",
+      "title": "长安坊市在反攻中经历了什么",
+      "subtitle": "迎军、争功劫掠、复陷与断粮",
+      "symbol": "book.closed",
+      "body": "官军入城时百姓做了什么\n\n编年在881年四月叙程宗楚、唐弘夫等从各处进城，王处存也率锐卒夜入。有人出迎、递箭或攻击退军，另有少年冒用军号劫掠。旧纪则把王处存入城和失败列于882年二月条。\n\n收复为何没持续下去\n\n编年记入城部队未等各道会齐，有士卒入宅掠夺。黄巢得知守备失序，重新入城，程宗楚、唐弘夫战死。事后城中居民遭报复性屠杀。材料所载死亡比率与人数不可视为完整的户籍统计。\n\n围困如何切断城乡的粮食\n\n到882年，编年记许多避乱者入山筑栅，耕种停顿，长安米价暴涨，并记掳卖避乱居民的极端情形；旧纪也描述城中断粮。两书叙事揭示生活失序，但不同货价和数字不能当作普遍价格。",
+      "note": "",
+      "people": [
+        "t_huangchao",
+        "t_shangrang",
+        "t_wangchucun",
+        "t_zhengtian_tang"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_rewards",
+      "title": "行在和本地士卒为何争军赏",
+      "subtitle": "成都守卫待遇与邛雅村民遭遇",
+      "symbol": "book.closed",
+      "body": "都是宿卫，为何领到的赏不同\n\n编年记成都初迎驾时蜀军得赏，后来贡物多分给从驾诸军。西川黄头军使郭琪在宴会上提出土客军赏年久不均。不同部队职名与待遇可从奏议和事件先后分辨。\n\n有关郭琪的故事哪些能落实\n\n编年接写郭琪起兵、城中坊市被焚、田令孜奉帝保东城、郭琪突围离开。书中另有投毒、解毒以及假报死讯的叙述，缺少同时材料逐项相证。争赏、骚动和军府处置仍值得单独考察。\n\n邛雅的兵事后来如何波及村落\n\n882年阡能等在邛雅间聚众，西川府遣兵。编年记乾溪败后有军人把村民报作俘获，甚至包括农作或绩麻的老弱妇女。与成都军赏冲突连读，可以看到驻军和征讨压力怎样进入家庭。",
+      "note": "",
+      "people": [
+        "t_chenjingxuan",
+        "t_tianlingzi",
+        "t_xizong"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_commands",
+      "title": "谁在统兵，谁催运租赋",
+      "subtitle": "凤翔会兵、王铎再出与行营粮道",
+      "symbol": "book.closed",
+      "body": "凤翔如何先组织邻镇会军\n\n郑畋得准便宜处置后修城、收编散军并约邻镇。881年春获行营统兵差遣，龙尾陂打退向凤翔进攻的军队。唐军之后曾入长安旋退，关中仍有多个独立营地。\n\n都统和催遣纲运是两种任务\n\n882年正月编年记王铎领诸道行营、崔安潜为副，周岌、王重荣为左右司马；时溥负责催遣纲运租赋防遏，王重盈东面供军，高骈罢都统仍掌盐铁转运。战场指挥和组织粮赋运输需要分别核人。\n\n为什么又要商议召李克用\n\n朱温降唐后，关中各营并未立即取胜。杨复光向王重荣建议以朝旨告郑从谠再召李克用，王铎发墨敕。编年把李克用率兵赴河中列在882年十一月；次年入沙苑、领东北行营是接续阶段。",
+      "note": "",
+      "people": [
+        "t_zhengtian_tang",
+        "t_wangduo_tang",
+        "t_gaopian",
+        "t_wangchongrong",
+        "t_yangfuguang"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old",
+        "v302_wang_paper"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_switch",
+      "title": "朱温从同州投向河中之后",
+      "subtitle": "同州据守、归降承制与赐名",
+      "symbol": "book.closed",
+      "body": "同州何时从任命变为实际据有\n\n882年初黄巢以朱温为同州刺史，令其自取。次月米诚奔河中，朱温遂据同州，随后与王重荣交战。由对手授官、占领州治到控制沿河粮路，所见记录不是同一步。\n\n降河中的月份为什么不一致\n\n编年把朱温降王重荣放在九月丙戌，旧纪置八月庚子段。史书都记原监军严实被杀、胡真与谢瞳参与转归。王铎随后承制授职，并由谢瞳往行在奉表。新旧差遣和月次应注明来源。\n\n全忠是何时出现的称呼\n\n编年在十月另记授朱温右金吾大将军、河中行营招讨副使并赐名全忠。此前仍常写朱温。归唐、王铎以便宜之权授职和朝廷赐名，是记录同一人物的三件事。",
+      "note": "",
+      "people": [
+        "t_zhuwen",
+        "t_huangchao",
+        "t_wangchongrong",
+        "t_wangduo_tang"
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_cliff",
+      "title": "广元千佛崖的广明、中和题记",
+      "subtitle": "金牛古道、慰军使团与赴行在",
+      "symbol": "building.columns",
+      "body": "为什么在造像旁有军务题记\n\n千佛崖临嘉陵江与金牛古道，岩壁的文字包括造像、供养和行旅留下的题记。地方文史调查把513-1号龛下所留文字认作田匡祚等慰谕将士归途之记，可知使团经此，并不能由此断定造像开凿于同年。\n\n同一天的两则文字分别说什么\n\n513-1号龛下题记署广明二年六月一日，列田匡祚、赵师容、张齐嵩，记凤翔等道及神策军诸镇慰谕后回赴行在。513号窟内另有吕延宥等题记，也署这一天，所记为从常侍慰谕京西军归来。\n\n同一年为何还有中和元年的题刻\n\n512号窟另见郑畯等于中和元年十二月赴行在经此题名。六月两则记广明二年，七月唐廷改元，所以同在881年却使用不同年号。十二月廿四折合公历已是882年1月。六月所说慰谕收复长安将士是使者的任务记述，也不能据此认定唐廷已经长期控制长安。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_zhengtian_tang",
+        "t_chenjingxuan"
+      ],
+      "sources": [
+        "v304_cliff",
+        "v304_cliff_register",
+        "v304_capital",
+        "v304_old",
+        "v304_calendar"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v304_obj_fan",
+      "title": "中和二年成都樊赏家历",
+      "subtitle": "从成都署名到敦煌藏经洞",
+      "symbol": "book.closed",
+      "body": "一片残纸如何留下作历地点\n\n莫高窟藏经洞所出的纸本残片如今藏英国图书馆，编号Or.8210/P.10，馆藏登记高26厘米、宽8厘米。题记可辨剑南西川成都府樊赏家及中和二年（882），比乾符四年历日留下更具体的出书者线索。\n\n印版确定是木头吗\n\n馆方将其纳入早期印刷品，并注明学界还提出泥版的解释。残片能看到版面与墨迹，但印版本体没有随纸留存。判断具体用材时需要保留馆方的疑问。\n\n一份家历能说明怎样的流通\n\n成都署名和敦煌发现地显示历日曾跨地区流通，途中经过几站、何时抵达仍不详。唐廷在成都行在改元后不久，地方印历已经使用新年号。宫廷诏令、民间日用和敦煌保存可沿不同材料查读。",
+      "note": "",
+      "people": [
+        "t_xizong",
+        "t_chenjingxuan"
+      ],
+      "sources": [
+        "v304_fan",
+        "v303_calendar_print",
+        "v303_calendar_catalog",
+        "v303_calendar_idp"
       ],
       "dynasties": [
         "tang"
@@ -230699,7 +232517,12 @@
         "v303_chron",
         "v303_trade",
         "v303_arabic",
-        "v303_merchant"
+        "v303_merchant",
+        "v304_capital",
+        "v304_old",
+        "v304_dating",
+        "v304_cliff",
+        "v304_calendar"
       ],
       "sections": [
         {
@@ -230973,6 +232796,51 @@
             "t_huangchao",
             "t_litiao_lingnan",
             "t_wangduo_tang"
+          ]
+        },
+        {
+          "id": "t_xizong_v304_qi_reports",
+          "title": "从募弩手到长安失守",
+          "text": "齐克让先报关外饥寒。张承范领弩手赴守，告急后援兵仍迟来。编年十二月甲申记僖宗出金光门，前锋柴存同日入城。唐历仍为广明元年，而公历已是881年初。僖宗随后经骆谷、兴元入蜀，不能把当天离京直接写成抵成都。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_dating"
+          ],
+          "events": [
+            "v304_qi_reports",
+            "v304_guancheng",
+            "v304_exit_capital",
+            "v304_xingyuan"
+          ],
+          "people": [
+            "t_zhangchengfan",
+            "t_huangchao",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_xizong_v304_chengdu",
+          "title": "成都怎样成为行在",
+          "text": "编年以兴元储不足与陈敬瑄引兵迎接为赴成都的背景。抵成都时以府廨为临时治所，数月后七月才改中和。广元崖壁六月慰军题记仍称广明二年，年底又见中和元年，和史书按年回称中和有不同用途。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_cliff",
+            "v304_calendar"
+          ],
+          "events": [
+            "v304_chengdu",
+            "v304_cliff_june",
+            "v304_zhonghe",
+            "v304_cliff_dec"
+          ],
+          "people": [
+            "t_chenjingxuan",
+            "t_tianlingzi",
+            "t_zhengtian_tang"
           ]
         }
       ]
@@ -233085,12 +234953,37 @@
           "events": [
             "v43t_tang_end"
           ]
+        },
+        {
+          "id": "t_zhuwen_v304_dengzhou",
+          "title": "由邓州到同州，接着改名全忠",
+          "text": "朱温起初领齐方军职攻陷邓州，次年据同州，多次与河中相争。编年九月叙向王重荣归降，旧纪列在八月段，王铎随后承制任官。正式赐名全忠则在编年十月。两次职官以及新名号的生效应随年、月分读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_retake",
+            "v304_old"
+          ],
+          "events": [
+            "v304_dengzhou",
+            "v304_tongzhou",
+            "v304_wen_defects",
+            "v304_wen_name"
+          ],
+          "people": [
+            "t_huangchao",
+            "t_wangchongrong",
+            "t_wangduo_tang"
+          ]
         }
       ],
       "sources": [
         "v43t_jwds1",
         "v43t_jts20a",
-        "v43t_jts20b"
+        "v43t_jts20b",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ]
     },
     {
@@ -233188,6 +235081,26 @@
             "t_xizong",
             "t_wangying_zhexi"
           ]
+        },
+        {
+          "id": "t_tianlingzi_v304_exit_capital",
+          "title": "出金光门与成都军赏",
+          "text": "广明末田令孜奉僖宗由金光门出，及兴元，又赞成陈敬瑄迎驾成都。行在后来把四方贡物常发给从驾诸军，而蜀军同宿卫却少得，编年叙郭琪发言以及此后城中骚动。宫禁、地方军与随驾军在同城兼处，不同来源的赏给牵涉实际供给。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v302_tian_old"
+          ],
+          "events": [
+            "v304_exit_capital",
+            "v304_chengdu",
+            "v304_guoqi"
+          ],
+          "people": [
+            "t_xizong",
+            "t_chenjingxuan"
+          ]
         }
       ],
       "sources": [
@@ -233196,7 +235109,9 @@
         "v302_old",
         "v302_chron",
         "v302_tian_old",
-        "v302_tian_new"
+        "v302_tian_new",
+        "v304_capital",
+        "v304_old"
       ]
     },
     {
@@ -233889,6 +235804,50 @@
             "t_wangduo_tang",
             "t_liujurong"
           ]
+        },
+        {
+          "id": "t_huangchao_v304_withdraw",
+          "title": "渡淮、入长安与建齐分在三段",
+          "text": "信州交涉中止后张璘败亡，后来曹全晸退屯泗上，许州乱又使殷水官军离散。黄巢渡淮，经东都与潼关继续西进。长安一役前锋先入，随后黄巢入宫、登殿、下赦改金统，城内官民所遇变动各有记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_old",
+            "v304_dating"
+          ],
+          "events": [
+            "v304_withdraw",
+            "v304_huai_cross",
+            "v304_vanguard",
+            "v304_qi_reign"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_shangrang",
+            "t_zhouji_zhongwu"
+          ]
+        },
+        {
+          "id": "t_huangchao_v304_first_return",
+          "title": "长安反复争夺如何影响坊民",
+          "text": "唐军一度进入长安，编年写有人接应，又写入城官军中有劫掠，黄巢折回之后纵兵报复。次年官书继续记兵围之下耕作停顿、米价暴涨和人口流散。入城宣谕和其后城里能够维持的生产生活须沿时间观察。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_migration"
+          ],
+          "events": [
+            "v304_first_return",
+            "v304_reprise",
+            "v304_closure"
+          ],
+          "people": [
+            "t_wangchucun",
+            "t_shangrang",
+            "t_wangduo_tang"
+          ]
         }
       ],
       "sources": [
@@ -233899,7 +235858,12 @@
         "v302_huang_old",
         "v302_wang_paper",
         "v303_chron",
-        "v303_old"
+        "v303_old",
+        "v304_huai",
+        "v304_capital",
+        "v304_old",
+        "v304_dating",
+        "v304_migration"
       ]
     },
     {
@@ -234073,7 +236037,11 @@
         "v43t_jwds26",
         "v303_chron",
         "v303_old",
-        "v300_li_family"
+        "v300_li_family",
+        "v304_huai",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ],
       "sections": [
         {
@@ -234152,6 +236120,29 @@
             "t_duanwenchu",
             "t_li_jinzhong",
             "t_liguochang"
+          ]
+        },
+        {
+          "id": "t_likeyong_v304_li_exile",
+          "title": "两次应召之间为什么仍有冲突",
+          "text": "880年李克用同父亲兵败离开代北。881年第一次获召，曾向河东求军粮和赏给，接着纵兵剽掠并转回代州。882年再有王铎墨敕，绕太原赴河中。次年的关中战事应从这一次协调另起，不能把初召写成已参加最终收复。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_retake",
+            "v304_old"
+          ],
+          "events": [
+            "v304_li_exile",
+            "v304_li_first_return",
+            "v304_ke_second"
+          ],
+          "people": [
+            "t_liguochang",
+            "t_zhengcongdang",
+            "t_wangduo_tang",
+            "t_yangfuguang"
           ]
         }
       ]
@@ -310675,7 +312666,10 @@
         "v302_garden",
         "v303_chron",
         "v303_old",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
       ],
       "sections": [
         {
@@ -310949,6 +312943,29 @@
             "t_wangduo_tang",
             "t_huangchao",
             "t_liujurong"
+          ]
+        },
+        {
+          "id": "t_gaopian_v304_withdraw",
+          "title": "请遣援军与后来被罢都统",
+          "text": "广明元年编年记高骈在黄巢请降后上奏遣还诸道兵。张璘败死，曹全晸亦未得淮南接援，黄巢北渡。僖宗在成都屡趣高骈发军，驻屯与实际出兵用诏奏分别查考。中和二年王铎再督军，高骈改为只领盐铁转运。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_old",
+            "v302_wang_paper"
+          ],
+          "events": [
+            "v304_withdraw",
+            "v304_zhanglin",
+            "v304_si_retreat",
+            "v304_duo_commands"
+          ],
+          "people": [
+            "t_luxie_tang",
+            "t_wangduo_tang",
+            "t_huangchao"
           ]
         }
       ]
@@ -410549,6 +412566,28 @@
             "t_songwei_tang",
             "t_zengyuanyu"
           ]
+        },
+        {
+          "id": "t_zhengtian_tang_v304_fengxiang",
+          "title": "凤翔守军兴起也受粮赏所限",
+          "text": "广明末，僖宗准郑畋在京西便宜行事，郑畋完城、招散卒并约诸镇，次年以凤翔为抵抗龙尾陂来军的据点。中和元年末凤翔府库虚竭，李昌言回兵，郑畋交留务西行。前后军权变化连接着募集、补给和实际驻军。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_cliff"
+          ],
+          "events": [
+            "v304_fengxiang",
+            "v304_longwei",
+            "v304_cliff_june",
+            "v304_fengxiang_pay"
+          ],
+          "people": [
+            "t_xizong",
+            "t_chenjingxuan",
+            "t_wangchucun"
+          ]
         }
       ],
       "sources": [
@@ -410559,7 +412598,10 @@
         "v301_child",
         "v302_chron",
         "v302_new",
-        "v302_compare"
+        "v302_compare",
+        "v304_capital",
+        "v304_old",
+        "v304_cliff"
       ]
     },
     {
@@ -413150,13 +415192,38 @@
             "t_wangduo_tang",
             "t_zengyuanyu"
           ]
+        },
+        {
+          "id": "t_yangfuguang_v304_zhou_return",
+          "title": "由说忠武归唐到再请沙陀赴河中",
+          "text": "长安失守时周岌一度接受齐命，杨复光与之议定归唐，又往蔡州联络秦宗权，重编忠武八都。882年秋冬，他与王重荣商议请调李克用，王铎以墨敕召军。说服地方节帅、统辖八都与借力沙陀，是分别见于编年和旧传的差遣。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_retake",
+            "v304_old",
+            "v303_fu_bio"
+          ],
+          "events": [
+            "v304_zhou_return",
+            "v304_duo_commands",
+            "v304_ke_second"
+          ],
+          "people": [
+            "t_zhouji_zhongwu",
+            "t_wangchongrong",
+            "t_likeyong"
+          ]
         }
       ],
       "sources": [
         "v303_fu_bio",
         "v303_chron",
         "v303_old",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ]
     },
     {
@@ -413795,12 +415862,37 @@
             "t_liujurong",
             "t_huangchao"
           ]
+        },
+        {
+          "id": "t_wangduo_tang_v304_duo_commands",
+          "title": "重新督军时谁负责粮秣",
+          "text": "中和二年初编年记王铎再为都统，高骈只掌盐铁转运。时溥催发纲运，王重盈供给东面行营，周岌、王重荣分别为左右司马。诸道是否有粮可供还要从军营、县乡与运输记录查读，即使已经有供军官也不表示城中饥荒终止。",
+          "kind": "史实与解读",
+          "sources": [
+            "v304_capital",
+            "v304_retake",
+            "v304_old",
+            "v302_wang_paper"
+          ],
+          "events": [
+            "v304_duo_commands",
+            "v304_supply_roles",
+            "v304_closure"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_zhouji_zhongwu",
+            "t_wangchongrong"
+          ]
         }
       ],
       "sources": [
         "v303_chron",
         "v303_old",
-        "v302_wang_paper"
+        "v302_wang_paper",
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
       ]
     },
     {
@@ -413933,6 +416025,772 @@
         "v303_merchant",
         "v303_glass",
         "v303_trade"
+      ]
+    },
+    {
+      "person": "t_zhangchengfan",
+      "title": "张承范出京守关时怎样请粮请援",
+      "dek": "在出发前和到关后两度请援。潼关陷落后脱走，编年记遇到迟至的奉天援兵。",
+      "sections": [
+        {
+          "id": "t_zhangchengfan_v304_1",
+          "title": "为何从神策调他到潼关",
+          "text": "广明元年末，齐克让由中原退至关外，奏报州县残破，守军无资粮，器械也已损耗。田令孜请发两神策军守关，并荐张承范、王师会、赵珂。朝廷分别令三人领先锋与守关制置、粮料和寨栅差遣。几人的职责有别，不能只由一个都指挥使头衔解释关上所有事务。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_qi_reports",
+            "v304_archers"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_tianlingzi",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_zhangchengfan_v304_2",
+          "title": "纸面征出的弩手如何组成",
+          "text": "编年称出发时选弩手约二千八百，又说原在军籍的部分富家子弟以财物另雇替身。官书的批评与出发名额不是逐人清册；不过能与张承范所见关外饥兵相照，说明两支队伍皆未经充分保障。张承范离行时已言应早发精兵接援。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_archers",
+            "v304_qi_reports"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_tianlingzi",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_zhangchengfan_v304_3",
+          "title": "为何华州粮食只能短时救急",
+          "text": "张承范军抵华州，编年记原刺史徙官、军民入山，库中空，而仓中尚存米，他的兵携短期口粮赴关。州城还有存粮与继续供应边关是两层；途中人走、行政机构疏散，意味着本来可依靠的征调链条开始断裂。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_archers",
+            "v304_guancheng"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhangchengfan_v304_4",
+          "title": "他的第二份告急说了什么",
+          "text": "抵达潼关后，他说自离京六日未得新增甲兵，也未闻馈饷。齐克让军外营已因饥馁焚弃，援军未接防。他再请迅速征兵，反对皇帝轻离。记述反映守军对援兵时点的陈述，和廷议中预期的黄巢人数不可同看成现场点验。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_qi_reports",
+            "v304_guancheng"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhangchengfan_v304_5",
+          "title": "关破之后才遇到哪路兵",
+          "text": "编年在唐历十二月初二写关楼遭焚，次日写夹攻后守军溃败。王师会死，张承范变服率余军脱走，至野狐泉遇奉天援兵。旧纪则初二先记敌已据潼关。援军到达这一地点与成功进入关城助守不是一个结果，可据此检验战前承诺。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_guancheng",
+            "v304_exit_capital"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_dating"
+          ],
+          "people": [
+            "t_xizong",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhangchengfan_v304_6",
+          "title": "关守末段该系哪一年",
+          "text": "张承范十一月领军离开长安，这一段在公历880年。一个月后的辛巳、壬午攻关与撤走已是公历881年1月，唐书仍载广明元年腊月。用两套时间读他的行军，便不致把前后两月误成相隔整整一年。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_archers",
+            "v304_guancheng",
+            "v304_vanguard"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_dating"
+          ],
+          "people": [
+            "t_xizong",
+            "t_huangchao"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_dating"
+      ]
+    },
+    {
+      "person": "t_chenjingxuan",
+      "title": "陈敬瑄如何迎驾成都并支应行在",
+      "dek": "由神策军转掌西川，提供行在与援兵。西川军赏冲突和邛雅兵事发生于其治下。",
+      "sections": [
+        {
+          "id": "t_chenjingxuan_v304_1",
+          "title": "从神策军到西川府有何间隔",
+          "text": "编年叙陈敬瑄原凭田令孜关系入神策，广明元年三月由左金吾大将军转西川节度，至六月抵成都。田氏与陈氏兄弟关系见旧传和编年。击球争镇的轶事可以与官书对照，任官、到任和提前备行在则须依各自文书。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_chen_west",
+            "v304_chengdu"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_old",
+            "v302_tian_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_chenjingxuan_v304_2",
+          "title": "从兴元请赴成都要解决什么",
+          "text": "僖宗至兴元后从兵渐多，州府储备不足。编年记陈敬瑄率先发步骑奉迎并请车驾转到成都，田令孜也赞成。皇帝经鹿头关和绵州入府廨后，文书起草、百官会集与各道贡物改在蜀中办理，对西川的府库与守卫提出新的需求。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_xingyuan",
+            "v304_xingyuan_food",
+            "v304_chengdu"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_chenjingxuan_v304_3",
+          "title": "在成都时能否派军出川",
+          "text": "编年在881年三月记陈敬瑄奏遣黄头军使李鋋进讨，稍后再出神机营一部加强关中兵力。蜀地府兵同时守护行在和参加外部作战，调动并非只有护送皇帝一项。凤翔会师仍受其他方镇是否出兵影响，不能用单一节镇的出兵代表全部。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_fengxiang",
+            "v304_longwei"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_zhengtian_tang",
+            "t_xizong"
+          ]
+        },
+        {
+          "id": "t_chenjingxuan_v304_4",
+          "title": "谁决定从驾军与蜀军的赏",
+          "text": "编年写僖宗初至曾赏蜀军，后四方贡物多发给从驾诸军。郭琪以同为宿卫而悬殊为由向田令孜提出异议，随后城中焚掠，陈敬瑄派府军进讨。这个冲突说明蜀中府军和从驾军如何共处，比传述中的投毒细节更容易放回制度背景。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_guoqi",
+            "v304_chengdu"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_chenjingxuan_v304_5",
+          "title": "西川巡查为何激成地方武装",
+          "text": "882年编年叙陈敬瑄置寻事人访州县，部属处置谢弘让引起冤惧，正欲自首的阡能听闻后再起兵。阡能强驱村民相随，官军也以误捕平民冒作俘获的方式交差。官府能否区分县民、军人和已归降者，决定受害是否继续扩大。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_chengdu_search",
+            "v304_qianxi"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_chenjingxuan_v304_6",
+          "title": "行在史还可以从蜀道上读",
+          "text": "陈敬瑄护送和支粮主要见诸史书，广元千佛崖留下的则是奉命慰军者及赴行在官员的题名。它可确认另一批人走过川北道路，日期又见改元前后。两条线索合读能观察行在如何对外联络，并非只在一座府廨内运转。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_chengdu",
+            "v304_cliff_june",
+            "v304_zhonghe",
+            "v304_cliff_dec"
+          ],
+          "sources": [
+            "v304_cliff",
+            "v304_cliff_register",
+            "v304_capital"
+          ],
+          "people": [
+            "t_xizong",
+            "t_zhengtian_tang"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_huai",
+        "v304_old",
+        "v302_tian_old",
+        "v304_capital",
+        "v304_retake",
+        "v304_cliff",
+        "v304_cliff_register"
+      ]
+    },
+    {
+      "person": "t_wangchongrong",
+      "title": "王重荣如何将河中接入关中行营",
+      "dek": "从领河中留后至与王处存结兵，后来受朱温归降、协同王铎与杨复光召李克用。",
+      "sections": [
+        {
+          "id": "t_wangchongrong_v304_1",
+          "title": "军府推立时何官何年",
+          "text": "广明元年十一月，编年先记都虞候王重荣发难、坊市受抄掠，次记朝廷使之权知留后。旧纪次年正月又载逐李都自称留后一段。军事接管、权领地方与正式授节并非一条公文的同义词，须先区分各书时间和当事人得到的称号。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_hezhong_interim"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_wangchucun"
+          ]
+        },
+        {
+          "id": "t_wangchongrong_v304_2",
+          "title": "为什么先与齐军交接而后抗拒",
+          "text": "黄巢入关时王重荣一度请降。编年明确写齐方征调人财不断、吏民难以应付，他后转为拒绝。朱温与黄鄴合兵进攻，王重荣败其军并获粮械船只，再联络义武王处存。征发与水运直接牵涉军府所能动员的物资。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_guancheng",
+            "v304_hezhong_resist"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_huangchao",
+            "t_wangchucun"
+          ]
+        },
+        {
+          "id": "t_wangchongrong_v304_3",
+          "title": "兄弟在关中分别做什么",
+          "text": "王铎再任都统之后，编年列王重荣与忠武周岌分任左右司马；兄长王重盈为东面都供军使。两人分别可从诸道行营任命和供军差遣辨认，不能以同姓同镇或后续河中盐利问题混作同一个人的职务。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_duo_commands",
+            "v304_supply_roles"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangduo_tang",
+            "t_zhouji_zhongwu"
+          ]
+        },
+        {
+          "id": "t_wangchongrong_v304_4",
+          "title": "同州来降怎样得到朝廷确认",
+          "text": "朱温此前领齐军据同州，和河中交战。882年编年在九月写杀监军、举州降王重荣，旧纪作八月段。王重荣接受其降，王铎承制授职，谢瞳另持表到行在。地方军事接纳并不等于皇帝已经赐名或下达最终职名。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_tongzhou",
+            "v304_wen_defects",
+            "v304_wen_name"
+          ],
+          "sources": [
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_wangduo_tang"
+          ]
+        },
+        {
+          "id": "t_wangchongrong_v304_5",
+          "title": "召回李克用是谁提出和执行",
+          "text": "编年记河中方面忧黄巢兵力尚强，杨复光建议王铎召李克用，王徽也赞成。王铎发墨敕并通知河东节帅，李克用在882年十一月由岚石方向赴河中。王重荣既主持当地军务，也须通过行营和唐廷与先前敌对的北方军队重新协调。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_duo_commands",
+            "v304_ke_second"
+          ],
+          "sources": [
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_wangduo_tang",
+            "t_yangfuguang",
+            "t_likeyong",
+            "t_zhengcongdang"
+          ]
+        },
+        {
+          "id": "t_wangchongrong_v304_6",
+          "title": "两次联兵如何体现河中的地位",
+          "text": "初次是河中遇齐军后与王处存连营渭北，后来是河中接纳同州并成为北军转赴关中的中继。两次合作发生在不同年月，依托横跨黄河的交通和各节镇粮兵。长安最终收复的战报不应抹去此前出兵、运粮和纳降的过程。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_hezhong_resist",
+            "v304_wen_defects",
+            "v304_ke_second"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_wangchucun",
+            "t_zhuwen",
+            "t_likeyong"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v302_wang_paper",
+        "v304_retake"
+      ]
+    },
+    {
+      "person": "t_wangchucun",
+      "title": "王处存入援与长安第一次反攻",
+      "dek": "闻长安陷而入援，参与唐军首次入城与撤出。又受命传谕李克用。",
+      "sections": [
+        {
+          "id": "t_wangchucun_v304_1",
+          "title": "长安失守后怎样赶去兴元",
+          "text": "编年说王处存为义武节度使，闻长安失守即率军赴援，并遣一支部队从间道至兴元卫护车驾。他率本镇入援和另派护驾兵不属同一路军令；认识义武本镇的兵源，也不能由一条称颂其忠心的叙事推出所有方镇同日起兵。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_vanguard",
+            "v304_xingyuan"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_chenjingxuan"
+          ]
+        },
+        {
+          "id": "t_wangchucun_v304_2",
+          "title": "河中为何会成为联合驻军的一方",
+          "text": "王重荣拒绝齐军征发后击破朱温等部并邀王处存结盟，军队驻于渭北。在其后的关中行动中，渭桥、沙苑和其他营地分别由不同部队防守。河中与义武联手并无共同放弃自身节镇的意思，营地更换亦随战事而变。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_hezhong_resist",
+            "v304_duo_commands"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_wangchongrong",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_wangchucun_v304_3",
+          "title": "入城时哪些人走在前面",
+          "text": "编年叙程宗楚自延秋门先入，唐弘夫继至，王处存率另一支部队夜入。旧纪则把事件列在882年二月并突出王处存。不同材料在月次、兵数和主将叙法上都不同；先入的几支军队后来也没能维持统一的城防。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_first_return",
+            "v304_reprise"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_huangchao",
+            "t_zhengtian_tang"
+          ]
+        },
+        {
+          "id": "t_wangchucun_v304_4",
+          "title": "为何一次入城又退回营中",
+          "text": "入城士卒中有人散入宅舍取财，后续兵尚未齐集，黄巢利用空隙由霸上折返。编年记王处存收余众还营。坊市中曾出迎、供箭及利用旗号掠人者各有处境，城外军能进城和居民能安居绝非同一结果。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_first_return",
+            "v304_reprise"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v304_migration"
+          ],
+          "people": [
+            "t_huangchao",
+            "t_shangrang"
+          ]
+        },
+        {
+          "id": "t_wangchucun_v304_5",
+          "title": "对李克用的传话是哪一年",
+          "text": "中和二年，李克用虽累表求降，仍与河东在忻代一带冲突。编年写朝廷因王处存与其家有婚姻关系，令他转谕暂归朔州等待命令。后来王铎另用墨敕召其赴河中，前一种调停不能直接当成后一次行营任命。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_li_first_return",
+            "v304_ke_second"
+          ],
+          "sources": [
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhengcongdang",
+            "t_wangduo_tang"
+          ]
+        },
+        {
+          "id": "t_wangchucun_v304_6",
+          "title": "军府分面为何还需要多道同办",
+          "text": "王铎再任都统后，编年把王处存与李孝昌、拓跋思恭列为几面的行营都统。这与先前直接带兵守渭桥的点状部署不同。各路还要召募、调粮与接口令，王处存跨省入援的经历正好串起士兵离镇、护驾、会营及进城几段任务。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_duo_commands",
+            "v304_supply_roles",
+            "v304_first_return"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangduo_tang",
+            "t_wangchongrong",
+            "t_xizong"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_migration",
+        "v304_retake",
+        "v302_wang_paper"
+      ]
+    },
+    {
+      "person": "t_zhengcongdang",
+      "title": "郑从谠怎样在晋阳应对内乱与外军",
+      "dek": "康传圭被杀后受命镇河东。与李克用交涉供给，又参与882年借道入援的安排。",
+      "sections": [
+        {
+          "id": "t_zhengcongdang_v304_1",
+          "title": "一个节度缺为什么交给宰相",
+          "text": "广明元年二月康传圭追沙陀失利，军变回晋阳并杀主帅。编年在次月列郑从谠以宰相出任河东节度。朝廷准其自择幕僚，也使河东在军乱后仍能同中央运作官员任免。所谓小朝廷是当时对幕府用人的说法，不能当作另建政权。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_kang_dead",
+            "v304_zheng_hedong"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_zhengcongdang_v304_2",
+          "title": "张彦球为什么又获任用",
+          "text": "张彦球曾领追军到百井。编年称郑从谠不把首乱归于张氏，处分主谋后仍使他掌兵。任用与追责两事分开，有助理解晋阳如何尝试结束反复逐帅。史家称颂其知人着眼于结果，处置所遇到的压力仍要结合前任遇害再读。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_kang_dead",
+            "v304_zheng_hedong"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_zhengcongdang_v304_3",
+          "title": "李克用第一次来援为何闭城",
+          "text": "由达靼获召回后，李克用持调兵之意求河东顿递。郑从谠闭城防备又发钱米，编年随后记沙陀部掠居民，河东求振武军支援。给付粮钱、许可入城与接纳外军不是同一动作；城中军民安全也是节帅当时必须处理的事务。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_li_exile",
+            "v304_li_first_return"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_liguochang"
+          ]
+        },
+        {
+          "id": "t_zhengcongdang_v304_4",
+          "title": "岚州一案何以牵涉发官告身",
+          "text": "编年记朝廷疑岚州刺史汤群暗通沙陀，改任怀州。郑从谠遣人送告身，汤群杀来使而据城，张彦球奉命讨之。官员差遣由诏授到地方受命有实际风险，与河中执行墨敕召军的另一件事不能合读成同一公文。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_zheng_hedong",
+            "v304_ke_second"
+          ],
+          "sources": [
+            "v304_retake",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_zhengcongdang_v304_5",
+          "title": "第二次召兵时如何避开先前矛盾",
+          "text": "882年王铎听议，以墨敕召李克用并谕郑从谠，北军走岚、石赴河中，编年记全军未入太原，李克用另至晋阳城下与郑氏告别。881年正面相持与882年绕行后的协调是两阶段，河东态度可以从路线和供给分别核实。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_li_first_return",
+            "v304_ke_second"
+          ],
+          "sources": [
+            "v304_retake",
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_wangduo_tang",
+            "t_wangchongrong"
+          ]
+        },
+        {
+          "id": "t_zhengcongdang_v304_6",
+          "title": "统治河东何以连到军费",
+          "text": "晋阳经历过追军哗变、居民受扰、筹钱给兵，外援到境还要请求粮料。郑从谠在府中所面对的是此前军府积累的供给和指挥难题。比对878年借商人钱助军与881年发河东钱米，可见出钱单位和受给者并不相同。",
+          "kind": "史实与解读",
+          "events": [
+            "v303_jin_loans",
+            "v304_zheng_hedong",
+            "v304_li_first_return"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v303_chron"
+          ],
+          "people": [
+            "t_xizong",
+            "t_likeyong",
+            "t_liguochang"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_huai",
+        "v304_old",
+        "v304_capital",
+        "v304_retake",
+        "v303_chron"
+      ]
+    },
+    {
+      "person": "t_zhouji_zhongwu",
+      "title": "周岌怎样由许州兵变进入诸道行营",
+      "dek": "广明元年逐薛能而领留后。长安陷后曾受齐命，同杨复光结盟后归唐。",
+      "sections": [
+        {
+          "id": "t_zhouji_zhongwu_v304_1",
+          "title": "过境徐兵为什么在许昌暂留",
+          "text": "广明元年，徐州兵本奉诏赴殷水，经过许州时被薛能安置在球场。编年载士卒因供备不足喧噪，薛能一度出面慰谕。居民的恐惧和士兵对给养的不满分别有记录。领本镇队伍出发未远的周岌闻讯返回，接着发生另一次行动。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_xuzhou_stipends",
+            "v304_si_retreat"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_old"
+          ],
+          "people": [
+            "t_gaopian",
+            "t_luxie_tang"
+          ]
+        },
+        {
+          "id": "t_zhouji_zhongwu_v304_2",
+          "title": "从留后到受命节度如何区分",
+          "text": "周岌入许州袭杀徐军，逐原任薛能。编年先写其自称留后，后在黄巢攻入河南数州之际记唐廷正式任周岌忠武节度。与此同时齐克让回军，诸道殷水之聚无法维持。进入既有军府和获朝廷承认是不同节点。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_xuzhou_mutiny",
+            "v304_huai_cross"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_xizong",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhouji_zhongwu_v304_3",
+          "title": "为什么又见忠武接受齐命",
+          "text": "长安不守后，编年与杨复光旧传都叙周岌一度对齐低头。此前他领忠武的唐朝差遣、此刻对新政权的表态、随后的反攻立场依次改变。史书安排的宴会对话有人物互相说服之意，是否真正出兵仍要从后来的军队编组核查。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_vanguard",
+            "v304_zhou_return"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v303_fu_bio"
+          ],
+          "people": [
+            "t_yangfuguang",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhouji_zhongwu_v304_4",
+          "title": "八都是由谁编入行营的",
+          "text": "杨复光以忠武军联络据蔡州的秦宗权，后将所得兵马分编八都，遣部将各领一都，进击邓州，并曾与朱温交锋。周岌是当时决定忠武去向的节帅，杨复光掌管的是组织、招谕与带兵，不应用一个官名概括两人的分工。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_dengzhou",
+            "v304_zhou_return"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v303_fu_bio"
+          ],
+          "people": [
+            "t_yangfuguang",
+            "t_zhuwen",
+            "t_huangchao"
+          ]
+        },
+        {
+          "id": "t_zhouji_zhongwu_v304_5",
+          "title": "赴京反攻又有何新差遣",
+          "text": "中和二年唐廷重新组织诸道行营，编年列周岌与王重荣为都统的左右司马，王铎为都统。此后忠武军还见于武功驻营。许州的武力控制可以带来参与联军的资格，但何镇出多少兵、听谁指挥仍需按各营军报判断。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_duo_commands",
+            "v304_supply_roles",
+            "v304_closure"
+          ],
+          "sources": [
+            "v304_capital",
+            "v304_old",
+            "v302_wang_paper"
+          ],
+          "people": [
+            "t_wangduo_tang",
+            "t_wangchongrong"
+          ]
+        },
+        {
+          "id": "t_zhouji_zhongwu_v304_6",
+          "title": "粮饷问题为何贯穿几次选择",
+          "text": "周岌回军起事与过境供给、当地军民对外军不满相连。加入行营之后，又见时溥催租赋纲运、各镇分区供军。两回安排中管理粮食的决策者并不相同；将它们并读，可见一支地方军如何从夺府后的生存问题转入多镇联合攻防。",
+          "kind": "史实与解读",
+          "events": [
+            "v304_xuzhou_stipends",
+            "v304_xuzhou_mutiny",
+            "v304_supply_roles"
+          ],
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_old"
+          ],
+          "people": [
+            "t_wangduo_tang",
+            "t_wangchongrong",
+            "t_yangfuguang"
+          ]
+        }
+      ],
+      "sources": [
+        "v304_huai",
+        "v304_old",
+        "v304_capital",
+        "v303_fu_bio",
+        "v302_wang_paper"
       ]
     }
   ],
@@ -454172,6 +457030,133 @@
         "v303_chron",
         "v303_old"
       ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_zhangchengfan",
+      "role": "奉命赴潼关守御的神策将",
+      "inverse": "亲阅守关将士、命张承范出兵的皇帝",
+      "note": "张承范离京与到关后皆报粮援短缺。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_chenjingxuan",
+      "role": "在成都府廨迎驾的西川节度使",
+      "inverse": "从兴元来成都的僖宗",
+      "note": "广明元年任西川，次年驻行在。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v304_cliff"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_wangchongrong",
+      "role": "率河中军与诸道反攻的节帅",
+      "inverse": "河中军受行营差遣时的在位皇帝",
+      "note": "军中留后与正式授节分在不同年月。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_wangchucun",
+      "role": "遣义武兵赴兴元护驾的节度使",
+      "inverse": "长安失守后驻兴元的皇帝",
+      "note": "王处存后来参与首次入城，又退营。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_zhengcongdang",
+      "role": "晋阳军变后受命镇河东的宰相",
+      "inverse": "允许郑从谠自择幕僚的皇帝",
+      "note": "先整军，后两次与李克用军协调。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_retake"
+      ]
+    },
+    {
+      "from": "t_xizong",
+      "to": "t_zhouji_zhongwu",
+      "role": "在许州接任并领忠武出兵的节镇将领",
+      "inverse": "先授忠武节度、后授行营差遣的皇帝",
+      "note": "忠武一度受齐命，后经杨复光劝说复归。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_chenjingxuan",
+      "to": "t_tianlingzi",
+      "role": "陈敬瑄的兄弟、举荐其出镇的神策中尉",
+      "inverse": "田令孜的兄弟、领西川并迎驾的节帅",
+      "note": "旧传和编年分别记亲缘、举荐与迎驾。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_huai",
+        "v304_capital",
+        "v302_tian_old"
+      ]
+    },
+    {
+      "from": "t_wangchongrong",
+      "to": "t_zhuwen",
+      "role": "原据同州、后来转降河中的将领",
+      "inverse": "先交战、后接受朱温归降的河中节帅",
+      "note": "军中归降、行营承制与赐名有先后。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_zhengcongdang",
+      "to": "t_likeyong",
+      "role": "先与河东冲突、后绕太原赴河中的军将",
+      "inverse": "在河东主持设防和援兵协调的节帅",
+      "note": "881年与882年分别处理来兵。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_retake",
+        "v304_old"
+      ]
+    },
+    {
+      "from": "t_zhouji_zhongwu",
+      "to": "t_yangfuguang",
+      "role": "曾劝周岌归唐并重编八都的监军",
+      "inverse": "转告唐廷、与杨复光合作的忠武节帅",
+      "note": "初降齐与后来合作是两个阶段。",
+      "period": "广明至中和二年",
+      "sources": [
+        "v304_capital",
+        "v304_old",
+        "v303_fu_bio"
+      ]
     }
   ],
   "dynasties": [
@@ -455192,6 +458177,34 @@
             "v303_obj_north",
             "v303_obj_calendar"
           ]
+        },
+        {
+          "id": "tang-guangming-changan-and-chengdu",
+          "title": "从长安失守到成都行在",
+          "text": "广明元年的诏令先记遭兵地区减税，也有度支拟向富户、胡商借资而止的经过。高骈遣还淮南援军，殷水各镇又因许州军变离散，黄巢继而渡淮。等到齐克让报告潼关军粮不足，守关张承范已经很难得到预定的援兵。\n\n唐历广明元年腊月已经跨到公历881年1月。僖宗出长安，黄巢前锋同日入城；之后才有大齐称帝、唐廷暂驻兴元与成都。唐军第一次入城未能稳守，坊民遇到掠夺、报复和粮食断绝。凤翔、河中和忠武各镇结兵，有督将也有催运官。\n\n广元千佛崖的广明二年六月、改元后中和元年十二月题记，分别留下出川慰军和赴行在的路程线索。敦煌收藏的中和二年成都樊赏家历，则显示成都所署的日用印本曾流通到河西。通过石刻与纸上的年号，可以把同一时代军政、交通和日常用书接在一起。",
+          "sources": [
+            "v304_huai",
+            "v304_capital",
+            "v304_retake",
+            "v304_old",
+            "v304_dating",
+            "v304_migration",
+            "v304_cliff",
+            "v304_fan"
+          ],
+          "readings": [
+            "v304_obj_dates",
+            "v304_obj_pass",
+            "v304_obj_court",
+            "v304_obj_cliff",
+            "v304_obj_fan",
+            "v304_obj_tax",
+            "v304_obj_crossing",
+            "v304_obj_civilians",
+            "v304_obj_rewards",
+            "v304_obj_commands",
+            "v304_obj_switch"
+          ]
         }
       ],
       "sources": [
@@ -455383,7 +458396,15 @@
         "v303_arabic",
         "v303_merchant",
         "v303_calendar_catalog",
-        "v303_calendar_idp"
+        "v303_calendar_idp",
+        "v304_huai",
+        "v304_capital",
+        "v304_retake",
+        "v304_old",
+        "v304_dating",
+        "v304_migration",
+        "v304_cliff",
+        "v304_fan"
       ]
     },
     {
@@ -465233,7 +468254,13 @@
         "t_liujurong",
         "t_duanwenchu",
         "t_wangduo_tang",
-        "t_litiao_lingnan"
+        "t_litiao_lingnan",
+        "t_zhangchengfan",
+        "t_chenjingxuan",
+        "t_wangchongrong",
+        "t_wangchucun",
+        "t_zhengcongdang",
+        "t_zhouji_zhongwu"
       ],
       "events": [
         "v43t_huangchao_changan",
@@ -465353,7 +468380,56 @@
         "v303_jiangling_han",
         "v303_huainan",
         "v303_jingmen",
-        "v303_duo_removed"
+        "v303_duo_removed",
+        "v304_tax_order",
+        "v304_taiyuan_march",
+        "v304_kang_dead",
+        "v304_merchant_loan",
+        "v304_chen_west",
+        "v304_zheng_hedong",
+        "v304_gao_command",
+        "v304_withdraw",
+        "v304_zhanglin",
+        "v304_li_exile",
+        "v304_si_retreat",
+        "v304_xuzhou_stipends",
+        "v304_xuzhou_mutiny",
+        "v304_huai_cross",
+        "v304_hezhong_interim",
+        "v304_qi_reports",
+        "v304_luoyang",
+        "v304_archers",
+        "v304_guancheng",
+        "v304_exit_capital",
+        "v304_vanguard",
+        "v304_qi_reign",
+        "v304_xingyuan",
+        "v304_xingyuan_food",
+        "v304_office_lists",
+        "v304_chengdu",
+        "v304_hezhong_resist",
+        "v304_fengxiang",
+        "v304_dengzhou",
+        "v304_longwei",
+        "v304_first_return",
+        "v304_reprise",
+        "v304_li_first_return",
+        "v304_zhou_return",
+        "v304_cliff_june",
+        "v304_zhonghe",
+        "v304_guoqi",
+        "v304_fengxiang_pay",
+        "v304_cliff_dec",
+        "v304_duo_commands",
+        "v304_supply_roles",
+        "v304_fan_calendar",
+        "v304_tongzhou",
+        "v304_chengdu_search",
+        "v304_closure",
+        "v304_qianxi",
+        "v304_wen_defects",
+        "v304_wen_name",
+        "v304_ke_second"
       ],
       "sources": [
         "v43t_jts19b",
@@ -465379,7 +468455,13 @@
         "v303_old",
         "v303_glass",
         "v303_trade",
-        "v303_merchant"
+        "v303_merchant",
+        "v304_huai",
+        "v304_capital",
+        "v304_retake",
+        "v304_old",
+        "v304_cliff",
+        "v304_fan"
       ],
       "note": ""
     },

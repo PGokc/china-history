@@ -1754,6 +1754,8 @@ if d['version']>=95:
   expected_sections.append('tang-qianfu-relief-and-mobilization')
  if d['version']>=277:
   expected_sections.append('tang-qianfu-from-daibei-to-guangzhou')
+ if d['version']>=278:
+  expected_sections.append('tang-guangming-changan-and-chengdu')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7354,3 +7356,58 @@ if d['version'] >= 277:
                                 ('water', 'songzhou', 'hearing', 'huangmei', 'daibei', 'fuzhou',
                                  'southwest', 'port', 'glass', 'merchants', 'north', 'calendar')]
  print('V277 PASS: 50 dated events, twelve readings, eight biographies, archaeological provenance and contested accounts')
+
+if d['version'] >= 278:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xi = contexts['t_xizong']
+ additions = {identifier for identifier in records if identifier.startswith('v304_')}
+ assert len(additions) == 49 and additions <= set(xi['events'])
+ assert {records[e]['sortYear'] for e in additions} == {880, 881, 882}
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and records[e]['peopleRoles'] for e in additions)
+ for suffix, date in {
+  'tax_order': '广明元年正月（880）', 'archers': '广明元年十一月乙亥（编年）（880）',
+  'guancheng': '广明元年十二月2—3日（881）', 'exit_capital': '广明元年十二月5日（881）',
+  'vanguard': '广明元年十二月5日（881）', 'qi_reign': '广明元年十二月13日（881）',
+  'chengdu': '广明二年正月丁丑（编年）（881）', 'cliff_june': '广明二年六月1日（881）',
+  'zhonghe': '中和元年七月丁巳（881）', 'cliff_dec': '中和元年十二月24日（题记）（882）',
+  'wen_defects': '中和二年九月丙戌（编年）（882）', 'ke_second': '中和二年十一月（882）',
+ }.items():
+  assert records['v304_' + suffix]['year'] == date, suffix
+ for suffix in ('guancheng', 'exit_capital', 'vanguard', 'qi_reign', 'xingyuan', 'xingyuan_food', 'office_lists'):
+  entry = records['v304_' + suffix]
+  assert (entry['sortYear'], entry['lunarYear']) == (881, 880), suffix
+ assert (records['v304_cliff_dec']['sortYear'], records['v304_cliff_dec']['lunarYear']) == (882, 881)
+ for suffix, terms in {
+  'tax': ('十分减四', '地方簿书', '胡商', '敕拟借其半', '命令遂止'),
+  'crossing': ('信州', '张璘败亡', '泗上', '殷水', '取丁壮'),
+  'pass': ('华州', '三日', '辛巳', '壬午', '奉天'),
+  'dates': ('广明元年十二月', '公历881年1月', '十二月5日', '壬辰', '金统'),
+  'court': ('骆谷', '婿水', '糗粮', '兴元', '府廨', '七月丁巳'),
+  'civilians': ('881年四月', '882年二月', '报复性屠杀', '筑栅', '米价暴涨'),
+  'rewards': ('郭琪', '从驾诸军', '投毒', '乾溪', '绩麻'),
+  'commands': ('龙尾陂', '时溥', '王重盈', '盐铁转运', '882年十一月'),
+  'switch': ('米诚', '九月丙戌', '旧纪置八月', '承制', '赐名全忠'),
+  'cliff': ('513-1号龛', '田匡祚', '吕延宥', '广明二年六月一日', '512号窟', '郑畯', '公历已是882年1月'),
+  'fan': ('Or.8210/P.10', '高26厘米、宽8厘米', '中和二年', '泥版', '莫高窟'),
+ }.items():
+  identifier = 'v304_obj_' + suffix
+  item = items[identifier]
+  assert item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6, identifier
+  assert item['dynasties'] == ['tang'] and len(item['sources']) >= 3, identifier
+  assert item['symbol'] == ('building.columns' if suffix == 'cliff' else 'book.closed'), identifier
+  assert all(term in item['body'] for term in terms), identifier
+  assert any(identifier in records[e]['objects'] for e in additions), identifier
+ assert {'v304_cliff', 'v304_cliff_register'} <= set(items['v304_obj_cliff']['sources'])
+ assert 'v304_fan' in items['v304_obj_fan']['sources']
+ for pid in ('t_zhangchengfan', 't_chenjingxuan', 't_wangchongrong', 't_wangchucun', 't_zhengcongdang', 't_zhouji_zhongwu'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v304_')]
+  assert pid in xi['people'] and len(chapters) == 6, pid
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters), pid
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter = next(row for row in tang['sections'] if row['id'] == 'tang-guangming-changan-and-chengdu')
+ assert chapter['readings'] == ['v304_obj_' + suffix for suffix in
+                                ('dates', 'pass', 'court', 'cliff', 'fan', 'tax',
+                                 'crossing', 'civilians', 'rewards', 'commands', 'switch')]
+ print('V278 PASS: 49 events, eleven readings, six biographies, material provenance and two civil-year transitions')
