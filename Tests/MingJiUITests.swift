@@ -6736,6 +6736,114 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV312SaltGuideKeepsRecordedQuotaAndProductionSeparate() {
+        let app = openSearchEvent("朱全忠奏请把河中岁贡盐从三千车增到五千", id: "v312_salt_quota")
+        openEventGuide("v312_obj_salt", title: "河中易手之后，两池的贡盐怎样改变", in: app)
+        assertReadingText("安邑、解县有五池", also: "京师供应池盐", in: app)
+        assertReadingText("请增二千为五千", also: "实际产量", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        shot("v312-salt-quota", app)
+        sources.tap()
+        let old = app.buttons["source_v312_old"]
+        revealAboveTabBar(old, in: app)
+        XCTAssertTrue(old.label.contains("《旧唐书》"))
+        shot("v312-salt-source", app)
+    }
+
+    @MainActor func testV312FengxiangGuideLinksWinterFlightToTheSiege() {
+        let app = openSearchEvent("冬至出长安，昭宗当晚宿鄠县", id: "v312_leave")
+        XCTAssertTrue(app.staticTexts["天复元年十一月4日（编年）（901）"].exists)
+        openEventGuide("v312_obj_move", title: "冬至离开长安，昭宗怎样被带到凤翔", in: app)
+        assertReadingText("躲进开化坊崔宅", also: "纸衣、布襦", in: app)
+        assertReadingText("当晚宿鄠县", also: "岐山至凤翔", in: app)
+        shot("v312-fengxiang-flight", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        openEventGuide("v312_obj_siege", title: "凤翔围城为什么由粮道打到居民的饭桌", in: app)
+        assertReadingText("卖御衣及皇子衣物", also: "割城外草", in: app)
+        shot("v312-fengxiang-food", app)
+    }
+
+    @MainActor func testV312MemoirGuideShowsTransmissionAndRefusal() {
+        let app = openSearchEvent("韩偓拒草韦贻范起复制", id: "v312_refuse")
+        openEventGuide("v312_obj_memoir", title: "《金銮密记》所录的凤翔宫廷见闻", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("《说郛》本", also: "凤翔见闻", in: app)
+        assertReadingText("后出丛书及辑录", also: "手写原稿", in: app)
+        let portrait = app.buttons["explore_t_hanwo"]
+        revealAboveTabBar(portrait, in: app)
+        shot("v312-hanwo-memoir", app)
+        portrait.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "韩偓")
+        let entry = app.buttons["articleEntry"]
+        revealAboveTabBar(entry, in: app)
+        entry.tap()
+        let contents = app.buttons["articleContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        app.buttons["为何在凤翔拒绝起草任命"].tap()
+        assertReadingText("拒草白麻制书", also: "姚洎", in: app)
+        shot("v312-hanwo-long-read", app)
+    }
+
+    @MainActor func testV312YijinArchaeologyDistinguishesTheDitchFromRecordedLabour() {
+        let app = openSearchEvent("衣锦城军士治沟洫", id: "v312_labour")
+        openEventGuide("v312_obj_yijin", title: "临安衣锦城城墙与排水遗址", in: app)
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("南城门一门三道", also: "五代至北宋", in: app)
+        assertReadingText("徐绾率军士治沟洫", also: "逐一对应", in: app)
+        shot("v312-yijin-archaeology", app)
+    }
+
+    @MainActor func testV312HangzhouGuideLinksQianYuanliaoToHisFather() {
+        let app = openSearchEvent("顾全武携钱氏子赴广陵", id: "v312_guangling")
+        openEventGuide("v312_obj_hangzhou", title: "衣锦城的沟渠军役怎样演成杭州兵变", in: app)
+        assertReadingText("钱元璙", also: "钱传瓘随至宣州", in: app)
+        let portrait = app.buttons["explore_fd_wy_yuanliao"]
+        revealAboveTabBar(portrait, in: app)
+        portrait.tap()
+        let relations = app.buttons["category_relationships"]
+        revealAboveTabBar(relations, in: app)
+        relations.tap()
+        let father = app.buttons["parent_fd_wy_qianliu"]
+        XCTAssertTrue(father.waitForExistence(timeout: 5))
+        XCTAssertTrue(father.label.contains("父亲"))
+        shot("v312-qian-yuanliao-family", app)
+    }
+
+    @MainActor func testV312QinghaiSuccessionKeepsRegnalAndCivilYears() {
+        let app = openSearchEvent("徐彦若遗表荐刘隐知清海留后", id: "v312_yin_power")
+        XCTAssertTrue(app.staticTexts["天复元年十二月（编年）（902）"].exists)
+        openEventGuide("v312_obj_qinghai", title: "清海的军府换帅，谁来接住广州", in: app)
+        assertReadingText("徐彦若去世列在天复元年十二月", also: "902年初", in: app)
+        assertReadingText("江水上涨、粮运难继", also: "虔州军又来援", in: app)
+        shot("v312-qinghai-succession", app)
+    }
+
+    @MainActor func testV312TangChapterLeadsToGrainBoats() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-tianfu-southern-networks"]
+        reach(chapter, in: app, attempts: 20)
+        chapter.tap()
+        let boats = app.buttons["dynastyReading_v312_obj_boats"]
+        revealAboveTabBar(boats, in: app)
+        shot("v312-tang-chapter", app)
+        boats.tap()
+        XCTAssertTrue(app.staticTexts["江淮的舟师与粮船为什么需要不同船只"].waitForExistence(timeout: 8))
+        assertReadingText("芦苇淤塞", also: "小船先把粮送到", in: app)
+        shot("v312-grain-boats", app)
+    }
+
     @MainActor func testV311PalaceGuideDistinguishesRegencyFromEnthronement() {
         let app = openSearchEvent("禁军入宫，百官被迫请太子监国", id: "v311_palace_gate")
         XCTAssertTrue(app.staticTexts["光化三年十一月6日（编年）（900）"].exists)
@@ -6752,7 +6860,7 @@ final class MingJiUITests: XCTestCase {
 
     @MainActor func testV311RestorationKeepsNewYearAndMonthlyUncertainty() {
         let app = openSearchEvent("昭宗走出少阳院", id: "v311_restored")
-        XCTAssertTrue(app.staticTexts["天复元年正月（史载异日）（901）"].exists)
+        XCTAssertTrue(app.staticTexts["天复元年正月1—2日（史载异日）（901）"].exists)
         openEventGuide("v311_obj_restore", title: "谁在安福门起兵，谁又迎昭宗出院", in: app)
         assertReadingText("癸未夜攻中尉", also: "新纪作乙酉", in: app)
         let portrait = app.buttons["explore_t_sun_dezhao"]

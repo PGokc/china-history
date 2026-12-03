@@ -1772,6 +1772,8 @@ if d['version']>=95:
   expected_sections.extend(('tang-huazhou-succession-and-return', 'tang-qianning-qingkou-and-regional-commands'))
  if d['version'] >= 285:
   expected_sections.extend(('tang-guanghua-court-and-south', 'tang-guanghua-hedong-and-hebei'))
+ if d['version'] >= 286:
+  expected_sections.extend(('tang-tianfu-hezhong-and-fengxiang', 'tang-tianfu-southern-networks'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1832,7 +1834,9 @@ if d['version']>=98:
   '这段经历由军队、官僚、宗族','本篇以《旧五代史》《新五代史》《资治通鉴》互校'
  ]
  seen={}
- for pid in fd_people:
+ legacy_people = {pid for pid in fd_people if any(row['id'].startswith(pid+'-v54-') for row in articles[pid]['sections'])}
+ assert len(legacy_people) == 73
+ for pid in legacy_people:
   article=articles[pid]
   sections=[section for section in article['sections'] if section['id'].startswith(pid+'-v54-')]
   assert [section['title'] for section in sections]==expected_titles,(pid,'legacy section order or title')
@@ -7758,3 +7762,47 @@ if d['version'] >= 285:
  assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
             any(key in event['objects'] for event in records.values()) for key, item in items.items())
  print('V285 PASS: 52 linked events, nine biographies, three Five Dynasties artefacts, court date variants and civil-year rollover')
+
+if d['version'] >= 286:
+ records = {row['id']: row for row in d['events'] if row['id'].startswith('v312_')}
+ items = {row['id']: row for row in d['objects'] if row['id'].startswith('v312_')}
+ context = contexts['t_zhaozong']
+ assert len(records) == 52 and records.keys() <= set(context['events'])
+ assert {row['category'] for row in records.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(row['sources'] and row['objects'] and set(row['peopleRoles']) == set(row['people'])
+            for row in records.values())
+ for name, day in (('yan_ying', '正月23日'), ('white_flag', '二月9日'), ('leave', '十一月4日'),
+                   ('arrive', '十一月14日'), ('first_feng', '十一月20日'), ('second_taiyuan', '三月15日'),
+                   ('feng_ring', '六月13日'), ('ditch', '九月9日'), ('grass', '十一月21日')):
+  assert day in records['v312_' + name]['year'], name
+ for name, year in [('zhouzhi', 902), ('yin_power', 902), ('linan_offer', 902),
+                    ('tian_retreat', 903), ('negotiation', 903)]:
+  row = records['v312_' + name]
+  assert (row['lunarYear'], row['sortYear']) == (year - 1, year)
+ assert '闰六月' in records['v312_run_exchange']['year']
+ assert next(row['year'] for row in d['events'] if row['id'] == 'v311_restored') == '天复元年正月1—2日（史载异日）（901）'
+ assert all(text in items['v312_obj_salt']['body'] for text in ('三千车', '五千', '两池'))
+ assert 'fd_wy_yuanliao' in records['v312_guangling']['people']
+ assert 'fd_wy_yuanguan' in records['v312_tian_retreat']['people']
+ assert 'fd_wy_yuanguan' not in records['v312_guangling']['people']
+ assert 'fd_wy_yuanliao' not in records['v312_tian_retreat']['people']
+ for child in ('fd_wy_yuanliao', 'fd_wy_yuanguan'):
+  assert any(link['from'] == child and link['to'] == 'fd_wy_qianliu' and link['kind'] == 'father'
+             for link in d['familyLinks'])
+ biographies = {pid: article for pid, article in articles.items() if article['sections'] and
+                f'{pid}_v312_' in article['sections'][0]['id']}
+ assert len(biographies) == 8 and biographies.keys() <= set(context['people'])
+ for pid, article in biographies.items():
+  sections = [section for section in article['sections'] if section['id'].startswith(f'{pid}_v312_')]
+  assert len(sections) == 6 and all(section['sources'] and section['events'] and len(section['people']) >= 2
+                                   for section in sections)
+ assert {key for key, item in items.items() if not item['isTopic']} == {'v312_obj_yijin', 'v312_obj_memoir'}
+ assert set(items['v312_obj_yijin']['dynasties']) == {'tang', 'five_dynasties'}
+ assert items['v312_obj_memoir']['symbol'] == 'doc.text' and 'v312_memoir' in items['v312_obj_memoir']['sources']
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapters = {'tang-tianfu-hezhong-and-fengxiang', 'tang-tianfu-southern-networks'}
+ linked = [item for row in tang['sections'] if row['id'] in chapters for item in row['readings']]
+ assert len(linked) == 12 and set(linked) == set(items)
+ assert all(item['hasReadingSections'] and len(item['body'].split('\n\n')) == 6 and
+            any(key in event['objects'] for event in records.values()) for key, item in items.items())
+ print('V286 PASS: 52 sourced events, eight biographies, two artefacts, family links, intercalary month and five winter year rollovers')
