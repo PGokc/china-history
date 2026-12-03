@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct DetailScreen: View {
     let route: DetailRoute
@@ -20,7 +21,10 @@ struct DetailScreen: View {
         VStack(alignment: .leading, spacing: 9) { Text(eyebrow).font(.caption).foregroundStyle(Theme.cinnabar); Text(text).font(.system(.largeTitle, design: .serif).weight(.medium)).foregroundStyle(Theme.ink).fixedSize(horizontal: false, vertical: true) }
     }
     func block(_ heading: String, _ text: String) -> some View {
-        VStack(alignment: .leading, spacing: 12) { sectionTitle(heading); Text(text).font(.body).lineSpacing(6).fixedSize(horizontal: false, vertical: true) }
+        VStack(alignment: .leading, spacing: 12) {
+            sectionTitle(heading)
+            DetailParagraph(text: text)
+        }
     }
     func meta(_ key: String, _ value: String) -> some View { VStack(alignment: .leading, spacing: 5) { Text(key).font(.caption).foregroundStyle(Theme.muted); Text(value).font(.body).fixedSize(horizontal: false, vertical: true) } }
     func eventContent(_ e: HistoryEvent) -> some View {
@@ -73,7 +77,7 @@ struct DetailScreen: View {
                 }
             }
         } else {
-            Text(object.body).lineSpacing(6)
+            DetailParagraph(text: object.body)
         }
     }
 
@@ -127,6 +131,38 @@ struct DetailScreen: View {
     }
 
 }
+
+private struct DetailParagraph: UIViewRepresentable {
+    let text: String
+    @ScaledMetric(relativeTo: .body) private var fontSize = 17.0
+
+    func makeUIView(context: Context) -> UILabel {
+        let label = UILabel()
+        label.numberOfLines = 0
+        label.lineBreakMode = .byWordWrapping
+        label.lineBreakStrategy = []
+        return label
+    }
+
+    func updateUIView(_ label: UILabel, context: Context) {
+        let paragraph = NSMutableParagraphStyle()
+        paragraph.lineSpacing = 6
+        paragraph.lineBreakMode = .byWordWrapping
+        paragraph.lineBreakStrategy = []
+        label.attributedText = NSAttributedString(string: text, attributes: [
+            .font: UIFont.systemFont(ofSize: fontSize),
+            .foregroundColor: UIColor(Theme.text),
+            .paragraphStyle: paragraph,
+        ])
+    }
+
+    func sizeThatFits(_ proposal: ProposedViewSize, uiView: UILabel, context: Context) -> CGSize? {
+        guard let width = proposal.width, width.isFinite else { return nil }
+        let size = uiView.sizeThatFits(CGSize(width: width, height: .greatestFiniteMagnitude))
+        return CGSize(width: width, height: ceil(size.height))
+    }
+}
+
 struct SourcesView: View {
     let store: HistoryStore
     let ids: [String]

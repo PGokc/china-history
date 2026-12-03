@@ -6736,6 +6736,96 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV311PalaceGuideDistinguishesRegencyFromEnthronement() {
+        let app = openSearchEvent("禁军入宫，百官被迫请太子监国", id: "v311_palace_gate")
+        XCTAssertTrue(app.staticTexts["光化三年十一月6日（编年）（900）"].exists)
+        openEventGuide("v311_obj_coup", title: "从太子监国到少阳院幽禁，宫门里发生了什么", in: app)
+        assertReadingText("凿墙送食", also: "冬日衣被缺乏", in: app)
+        let decree = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "辛卯矫诏")).firstMatch
+        revealAboveTabBar(decree, in: app)
+        XCTAssertTrue(decree.label.contains("甲午再载即位"))
+        XCTAssertTrue(decree.label.hasSuffix("采取的日序。"))
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        shot("v311-palace-sources-entry", app)
+    }
+
+    @MainActor func testV311RestorationKeepsNewYearAndMonthlyUncertainty() {
+        let app = openSearchEvent("昭宗走出少阳院", id: "v311_restored")
+        XCTAssertTrue(app.staticTexts["天复元年正月（史载异日）（901）"].exists)
+        openEventGuide("v311_obj_restore", title: "谁在安福门起兵，谁又迎昭宗出院", in: app)
+        assertReadingText("癸未夜攻中尉", also: "新纪作乙酉", in: app)
+        let portrait = app.buttons["explore_t_sun_dezhao"]
+        revealAboveTabBar(portrait, in: app)
+        shot("v311-restoration-people", app)
+        portrait.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "孙德昭")
+    }
+
+    @MainActor func testV311NeihuangGuideConnectsLiuShouwenToHisFather() {
+        let app = openSearchEvent("内黄伏兵出击，刘守文败退", id: "v311_neihuang")
+        openEventGuide("v311_obj_wei", title: "贝州屠杀以后，魏州怎样守住", in: app)
+        assertReadingText("李思安", also: "张存敬", in: app)
+        let portrait = app.buttons["explore_t_liu_shouwen"]
+        revealAboveTabBar(portrait, in: app)
+        portrait.tap()
+        let relations = app.buttons["category_relationships"]
+        revealAboveTabBar(relations, in: app)
+        relations.tap()
+        let father = app.buttons["parent_t_liurengong"]
+        XCTAssertTrue(father.waitForExistence(timeout: 5))
+        XCTAssertTrue(father.label.contains("父亲"))
+        shot("v311-shouwen-family", app)
+    }
+
+    @MainActor func testV311DingzhouLinksWangChuzhiToMuseumEvidence() {
+        let app = openSearchEvent("沙河失利，王郜出奔", id: "v311_ding")
+        openEventGuide("v311_obj_warrior", title: "王处直墓彩绘浮雕武士石刻", in: app)
+        XCTAssertTrue(app.staticTexts["器物"].waitForExistence(timeout: 5))
+        assertReadingText("墓葬年代进入五代", also: "唐末已任义武军帅", in: app)
+        shot("v311-wang-chuzhi-warrior", app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v311_warrior"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.label.contains("中国国家博物馆"))
+        shot("v311-wang-chuzhi-museum", app)
+    }
+
+    @MainActor func testV311QiantangFloodLinksToDatedSeaWall() {
+        let app = openSearchEvent("新纪记浙江溢", id: "v311_qiantang_overflow")
+        openEventGuide("v311_obj_sea_wall", title: "五代吴越钱氏捍海塘遗址", in: app)
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("900年七月", also: "910", in: app)
+        assertReadingText("多排滉柱", also: "填石竹笼", in: app)
+        shot("v311-sea-wall", app)
+    }
+
+    @MainActor func testV311TangChapterReadsGuiyiAppointment() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-guanghua-court-and-south"]
+        reach(chapter, in: app, attempts: 18)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v311_obj_dunhuang"]
+        revealAboveTabBar(reading, in: app)
+        shot("v311-tang-chapter-links", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["归义军节度的制书写了哪些地方"].waitForExistence(timeout: 8))
+        assertReadingText("瓜、沙、伊、西", also: "实际出兵", in: app)
+        shot("v311-guiyi-appointment", app)
+    }
+
     @MainActor func testV310HuazhouGuideDistinguishesDetentionsAndKillings() {
         let app = openSearchEvent("韩建矫制围十六宅", id: "v310_shidi")
         openEventGuide("v310_obj_guards", title: "华州驻跸期间，昭宗怎样失去亲军", in: app)
