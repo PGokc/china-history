@@ -6736,6 +6736,130 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV325JinanReadingDistinguishesTheTwoSieges() {
+        let app = openSearchEvent("晋安寨粮尽", id: "v325_jinan_camp")
+        XCTAssertTrue(app.staticTexts["清泰三年闰十一月9日（936）"].exists)
+        openEventGuide("v325_obj_taiyuan", title: "晋阳解围后，为什么晋安寨转入长围", in: app)
+        assertReadingText("张敬达退入晋安寨", also: "草料和军粮用尽", in: app)
+        assertReadingText("晋安寨仍在后唐军手中", also: "石敬瑭另日入洛", in: app)
+        shot("v325-jinan", app)
+    }
+
+    @MainActor func testV325LaterTangEndKeepsTheIntercalaryCivilYear() {
+        let app = openSearchEvent("李从珂在洛阳玄武楼自焚", id: "v54_reign_fd_congke_b")
+        XCTAssertTrue(app.staticTexts["清泰三年闰十一月26日（937）"].exists)
+        assertReadingText("公元937年", also: "石敬瑭随后另日进入洛城", in: app)
+        shot("v325-luoyang", app)
+    }
+
+    @MainActor func testV325YanyunReadingRetainsBothAccountsOfYunzhou() {
+        let app = openSearchEvent("后晋遣使交十六州图籍", id: "v55_e01")
+        XCTAssertTrue(app.staticTexts["会同元年十一月（938）"].exists)
+        openEventGuide("v325_obj_frontier", title: "十六州如何从约定进入州县交接", in: app)
+        assertReadingText("亲至城下、吴峦降", also: "围攻半年不下", in: app)
+        assertReadingText("才明确记后晋使者献十六州图籍", also: "先记在天福二年正月", in: app)
+        shot("v325-yanyun", app)
+    }
+
+    @MainActor func testV325JinlingReadingDistinguishesRoyalPatentFromImperialAccession() {
+        let app = openSearchEvent("徐诰在金陵即皇帝位", id: "v54_reign_fd_nt_bian_a")
+        XCTAssertTrue(app.staticTexts["升元元年十月5日（937）"].exists)
+        openEventGuide("v325_obj_jiangnan", title: "江都交出玺绶之前，金陵已有了什么", in: app)
+        assertReadingText("二月吴遣宜阳王", also: "十月徐诰才即皇帝位", in: app)
+        assertReadingText("故宫博物院资料采用", also: "直接书唐", in: app)
+        shot("v325-jinling", app)
+    }
+
+    @MainActor func testV325MinReadingLinksPalaceGuardAndTaxes() {
+        let app = openSearchEvent("闽国工程与征敛并起", id: "v325_min_taxes")
+        openEventGuide("v325_obj_min", title: "福州换主以后，谁掌宫兵和财计", in: app)
+        assertReadingText("次年王继鹏改元通文", also: "逃往吴越", in: app)
+        assertReadingText("各项劳役并起", also: "果菜、畜禽征收", in: app)
+        shot("v325-min", app)
+    }
+
+    @MainActor func testV325PaintedFigurinesPreserveTheirMuseumAndReignDate() {
+        let app = openSearchEvent("徐诰在金陵即皇帝位", id: "v54_reign_fd_nt_bian_a")
+        openEventGuide("v325_obj_figurines", title: "南唐李昪钦陵彩绘陶俑", in: app)
+        assertReadingText("上海博物馆著录", also: "南京博物院调拨", in: app)
+        assertReadingText("馆藏纪年为保大元年", also: "俑在今馆、陵墓在出土地", in: app)
+        shot("v325-figurines", app)
+    }
+
+    @MainActor func testV325ZhaoDejunLongReadConnectsTheRoadToTheSiege() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("赵德钧")
+        let result = app.buttons["search_person_fd_zhaodejun"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示赵德钧") }
+        reach(result, in: app)
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["团柏谷与辽州为何不能看成同一座兵营"]
+        XCTAssertTrue(chapter.exists)
+        chapter.tap()
+        assertReadingText("范延光所领魏博军另在辽州", also: "两支兵未能在晋安寨外共同攻击", in: app)
+        shot("v325-zhao", app)
+    }
+
+    @MainActor func testV325DynastyContentsOpenTheTaiyuanReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-taiyuan-luoyang-936"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v325_obj_fieldwork"]
+        revealAboveTabBar(reading, in: app)
+        shot("v325-dynasty", app)
+        reading.tap()
+        assertReadingText("让镇州输绢", also: "另征镇、冀民车运粮", in: app)
+    }
+
+    @MainActor func testV325SongLiaoGuideConnectsToYanyunFromTheOtherDynasty() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-yanyun-handoff-936-938"]
+        reach(chapter, in: app, attempts: 20)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v325_obj_frontier"]
+        revealAboveTabBar(reading, in: app)
+        shot("v325-liao-guide", app)
+        reading.tap()
+        assertReadingText("柳林册立一节", also: "按年输帛", in: app)
+    }
+
+    @MainActor func testV325QinlingSearchOpensTheSourcedTomb() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("南唐烈祖钦陵")
+        let tomb = app.buttons["search_tomb_v325_qinling"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示南唐烈祖钦陵") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["江苏省南京市江宁区祖堂山南麓"].exists)
+        assertReadingText("钦陵与李璟顺陵并列", also: "保大元年", in: app)
+        shot("v325-qinling", app)
+    }
+
     @MainActor func testV324ShuReadingSeparatesLocalAppointmentsAndTheRoyalPatent() {
         let app = openSearchEvent("孟知祥用墨制", id: "v324_shu_black_edict")
         XCTAssertTrue(app.staticTexts["长兴四年二月2日（933）"].exists)

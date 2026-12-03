@@ -1,5 +1,5 @@
 {
-  "version": 298,
+  "version": 299,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -12397,7 +12397,13 @@
         "v324_c278",
         "v324_c279",
         "v324_princes",
-        "v324_an"
+        "v324_an",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12414,7 +12420,15 @@
       "parent": null,
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12613,7 +12627,15 @@
         "v320_chron",
         "v308_wu",
         "v323_chron_27",
-        "v323_chron_30"
+        "v323_chron_30",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12636,7 +12658,15 @@
         "v309_adoption_study",
         "v317_chron14",
         "v318_chron18",
-        "v308_wu"
+        "v308_wu",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12847,7 +12877,11 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13493,7 +13527,14 @@
       "note": "人物经历按正史与作品材料交叉核对，后世传说不作确定事实。",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13711,7 +13752,12 @@
       "parent": "s_liao_taizu",
       "sources": [
         "v55_liaoshi",
-        "v55_songshi"
+        "v55_songshi",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -36542,6 +36588,100 @@
         "v286_museum",
         "v323_ren"
       ]
+    },
+    {
+      "id": "fd_zhaodejun",
+      "name": "赵德钧",
+      "call": "由卢龙节度使出援晋安寨的后唐大将",
+      "summary": "守幽州时在阎沟、潞县和三河筑防护运，后奉命援太原，另与契丹交涉，潞州战败被俘。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v324_c278"
+      ]
+    },
+    {
+      "id": "fd_zhangjingda",
+      "name": "张敬达",
+      "call": "围过晋阳，又被围在晋安寨的后唐主将",
+      "summary": "在河东代州分屯兵，石敬瑭拒命后领诸军攻晋阳。契丹援兵到后退守晋安寨，饷粮断绝时被杨光远等所杀。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3"
+      ]
+    },
+    {
+      "id": "fd_songqiqiu",
+      "name": "宋齐丘",
+      "call": "在江都与金陵之间进退的南唐建国谋臣",
+      "summary": "早年为徐知诰谋划，在齐国幕府任司马、丞相。对于何时受禅多有保留，进入南唐后仍曾复出议政。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v323_chron_30"
+      ]
+    },
+    {
+      "id": "fd_zhouzong",
+      "name": "周宗",
+      "call": "参与吴末迁都、传位两项争议的金陵近臣",
+      "summary": "曾任徐知诰都押牙，议从江都迁都及传位，因争议出贬池州。后任内枢使，继续参与金陵政务。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
+      ]
     }
   ],
   "sources": [
@@ -53578,6 +53718,96 @@
       "title": "《新五代史》卷六十八·闽世家",
       "url": "https://zh.wikisource.org/wiki/新五代史/卷68",
       "note": "闽世家记王氏军府更迭、宝皇宫与闽王延钧称帝的经过。"
+    },
+    {
+      "id": "v325_chron936",
+      "title": "《资治通鉴》卷二八〇·后晋纪一",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷280",
+      "note": "编年记河东移镇、晋阳围守、柳林册立、晋安寨投降和入洛。"
+    },
+    {
+      "id": "v325_chron937",
+      "title": "《资治通鉴》卷二八一·后晋纪二",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷281",
+      "note": "记天福二年东巡汴州、范延光举兵、吴主禅让及福州政令。"
+    },
+    {
+      "id": "v325_late939",
+      "title": "《资治通鉴》卷二八二·后晋纪三",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷282",
+      "note": "可对读徐诰复姓更名及南唐、闽等后续史事。"
+    },
+    {
+      "id": "v325_jin",
+      "title": "《新五代史》卷八·晋本纪",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷08",
+      "note": "记晋高祖早年军职、战事、即位与天福政令。"
+    },
+    {
+      "id": "v325_zhang",
+      "title": "《旧五代史》卷七十·张敬达传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷70",
+      "note": "张敬达在两朝所领军职、晋阳作战与晋安寨之死。"
+    },
+    {
+      "id": "v325_zhao",
+      "title": "《旧五代史》卷九十八·赵德钧传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷98",
+      "note": "记赵德钧镇幽州、太原援军和北俘。"
+    },
+    {
+      "id": "v325_sang",
+      "title": "《旧五代史》卷八十九·桑维翰传",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷89",
+      "note": "记桑维翰掌河东书记、奉使、参政与后晋施政。"
+    },
+    {
+      "id": "v325_liao3",
+      "title": "《辽史》卷三·太宗本纪上",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷3",
+      "note": "记天显十一年援晋与战事，天显十二年云州抵抗的另一种叙述。"
+    },
+    {
+      "id": "v325_liao4",
+      "title": "《辽史》卷四·太宗本纪下",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷4",
+      "note": "会同元年十一月记十六州图籍来献及诸京名号调整。"
+    },
+    {
+      "id": "v325_nt",
+      "title": "《新五代史》卷六十二·南唐世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷62",
+      "note": "记937年受禅初用齐号，后来复李姓、改唐号。"
+    },
+    {
+      "id": "v325_song",
+      "title": "陆游《南唐书》卷四·宋齐丘传",
+      "url": "https://zh.wikisource.org/wiki/南唐書_(陸游,_四庫全書本)/卷04",
+      "note": "记宋齐丘筹策、出入中枢及不同史家对其的评价。"
+    },
+    {
+      "id": "v325_zhou",
+      "title": "陆游《南唐书》卷五·周宗传",
+      "url": "https://www.shidianguji.com/zh/book/SK0957/chapter/1la050515urkq",
+      "note": "记周宗从事徐知诰府、传禅之议、任枢密使及后来官历。"
+    },
+    {
+      "id": "v325_palace",
+      "title": "故宫博物院·李昪",
+      "url": "https://www.dpm.org.cn/lemmas/243133.html",
+      "note": "采用937年即位建大齐的说法，并说明李姓与徐姓的变迁。"
+    },
+    {
+      "id": "v325_museum",
+      "title": "上海博物馆·彩绘陶俑",
+      "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00004908",
+      "note": "著录两件钦陵出土陶俑的尺寸、泥质、工艺、年代与调拨来源。"
+    },
+    {
+      "id": "v325_mausoleum",
+      "title": "南京市江宁区·南唐二陵",
+      "url": "https://www.jiangning.gov.cn/ztzl/why/cgjs/202311/t20231108_4093085.html",
+      "note": "记钦陵、顺陵的墓主人、出土物与全国重点文物保护单位身份。"
     }
   ],
   "relations": [
@@ -75340,23 +75570,35 @@
     },
     {
       "id": "v54_p03",
-      "year": "936",
+      "year": "清泰三年十一月12日（936）",
       "sortYear": 936,
-      "title": "后晋建立与燕云割让",
-      "body": "石敬瑭借契丹军力即位，并割让燕云十六州。",
-      "impact": "政权名义变化之后，军镇、官僚和地方控制仍需重新组合。",
+      "title": "石敬瑭册立时与契丹约交十六州、岁输帛",
+      "body": "册立时编年并列幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、云、应、寰、朔、蔚与每年三十万匹帛的约定。",
+      "impact": "这里是约定之日。《辽史》另记938年奉献图籍，具体州城也各有接管、驻军和抵抗经过。",
       "people": [
-        "fd_jingtang"
+        "fd_jingtang",
+        "s_liao_taizong",
+        "fd_sang_weihan"
       ],
       "peopleRoles": {
-        "fd_jingtang": "相关行动者或在位者"
+        "fd_jingtang": "应允交地与岁输",
+        "s_liao_taizong": "接受约定",
+        "fd_sang_weihan": "参与此前求援交涉"
       },
       "sources": [
-        "v54_zztj",
-        "v54_new"
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_frontier",
+        "v325_obj_taiyuan"
+      ]
     },
     {
       "id": "v54_p04",
@@ -76237,23 +76479,32 @@
     },
     {
       "id": "v54_s03",
-      "year": "936",
-      "sortYear": 936,
-      "title": "燕云地区易属",
-      "body": "石敬瑭借契丹军力即位后，燕云十六州转入辽朝控制。当地居民并非随一纸割让整体搬迁，而是在新的军政、赋役和交通体系中继续生活；边界也成为贸易、使节、冲突与人口往来的空间。",
-      "impact": "燕云易属改变中原北部防御格局并影响宋辽关系，但把它只写成个人“卖国”会遮蔽契丹扩张、军镇竞争和当地社会延续。",
+      "year": "天福二年六月（937）",
+      "sortYear": 937,
+      "title": "《通鉴》记吴峦守云州，后晋请撤围",
+      "body": "吴峦派人南下求助，后晋为其向契丹致书，云州撤围，吴峦被召往后晋任职。守军由地方官暂领，文书经由间道送到石敬瑭一方，城内的军民从这些手续中得到另一条出路，沙彦珣及其他出迎将领各有不同去向。",
+      "impact": "《辽史》将吴峦降记于天显十二年正月。拒守与后来图籍交接显示各州并非仅被一纸同时接管。",
       "people": [
-        "fd_jingtang"
+        "fd_jingtang",
+        "s_liao_taizong"
       ],
       "peopleRoles": {
-        "fd_jingtang": "相关行动者或在位者"
+        "fd_jingtang": "致书契丹",
+        "s_liao_taizong": "在编年中应请撤围"
       },
       "sources": [
-        "v54_zztj",
-        "v54_new"
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "社会"
+      "category": "社会",
+      "objects": [
+        "v325_obj_frontier"
+      ]
     },
     {
       "id": "v54_s04",
@@ -76775,47 +77026,68 @@
     },
     {
       "id": "v54_reign_fd_congke_b",
-      "year": "936",
-      "sortYear": 936,
-      "title": "李从珂统治终结",
-      "body": "李从珂在936年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "year": "清泰三年闰十一月26日（937）",
+      "sortYear": 937,
+      "title": "李从珂在洛阳玄武楼自焚",
+      "body": "李从珂与曹太后、刘皇后、李重美等入玄武楼自焚。王淑妃和许王另行躲避。",
+      "impact": "传统纪年仍作清泰三年闰十一月，已跨到公元937年。石敬瑭随后另日进入洛城。",
       "people": [
         "fd_congke",
-        "fd_conghou"
+        "fd_jingtang"
       ],
       "peopleRoles": {
-        "fd_congke": "本政权在位者或前任",
-        "fd_conghou": "本政权在位者或前任"
+        "fd_congke": "玄武楼自焚",
+        "fd_jingtang": "后晋军此时南下洛阳"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "lunarYear": 936
     },
     {
       "id": "v54_reign_fd_jingtang_a",
-      "year": "936",
+      "year": "天显十一年十一月12日（936）",
       "sortYear": 936,
-      "title": "石敬瑭进入统治序列",
-      "body": "借契丹军力建后晋并割让燕云十六州",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "耶律德光在晋阳册立石敬瑭为皇帝",
+      "body": "契丹主命备礼，于晋阳附近坛场册立石敬瑭，编年记即位于柳林。后晋随即组织中枢。",
+      "impact": "此时晋安寨仍由唐军把守、洛阳也未易主。改元天福及入洛各有后续记日。",
       "people": [
         "fd_jingtang",
-        "fd_congke"
+        "s_liao_taizong",
+        "fd_zhangjingda"
       ],
       "peopleRoles": {
-        "fd_jingtang": "本政权在位者或前任",
-        "fd_congke": "本政权在位者或前任"
+        "fd_jingtang": "在柳林即皇帝位",
+        "s_liao_taizong": "行册立礼",
+        "fd_zhangjingda": "仍守晋安寨"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ]
     },
     {
       "id": "v54_reign_fd_jingtang_b",
@@ -77290,45 +77562,72 @@
     },
     {
       "id": "v54_reign_fd_wu_pu_b",
-      "year": "937",
+      "year": "吴天祚三年九月17日（937）",
       "sortYear": 937,
-      "title": "杨溥统治终结",
-      "body": "杨溥在937年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "杨溥命江夏王奉玺绶赴金陵",
+      "body": "杨溥先下传位之诏，到九月再命江夏王杨璘到金陵交奉玺绶。",
+      "impact": "十月徐诰才即皇帝位。杨溥随后仍有让皇名号，一段时期保留原吴仪制。",
       "people": [
         "fd_wu_pu",
-        "fd_wu_longyan"
-      ],
-      "peopleRoles": {
-        "fd_wu_pu": "本政权在位者或前任",
-        "fd_wu_longyan": "本政权在位者或前任"
-      },
-      "sources": [
-        "v54_new",
-        "v54_zztj"
-      ],
-      "kind": "历史事件",
-      "category": "政治"
-    },
-    {
-      "id": "v54_reign_fd_nt_bian_a",
-      "year": "937",
-      "sortYear": 937,
-      "title": "李昪进入统治序列",
-      "body": "取代吴朝，恢复李姓并经营江淮",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
-      "people": [
         "fd_nt_bian"
       ],
       "peopleRoles": {
-        "fd_nt_bian": "本政权在位者或前任"
+        "fd_wu_pu": "派宗室奉玺绶",
+        "fd_nt_bian": "金陵受玺"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_jiangnan"
+      ]
+    },
+    {
+      "id": "v54_reign_fd_nt_bian_a",
+      "year": "升元元年十月5日（937）",
+      "sortYear": 937,
+      "title": "徐诰在金陵即皇帝位，改元升元",
+      "body": "徐诰受吴玺绶后于金陵即位，杨溥随后被尊为让皇。这里所说徐诰即后来复姓李、更名昪的南唐烈祖。",
+      "impact": "《新五代史》说升元元年初号齐，稍后复姓改称唐。《通鉴》在这一日径书国号唐。",
+      "people": [
+        "fd_nt_bian",
+        "fd_wu_pu",
+        "fd_songqiqiu",
+        "fd_zhouzong"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "在金陵即位",
+        "fd_wu_pu": "其后获让皇号",
+        "fd_songqiqiu": "此前未署劝进表",
+        "fd_zhouzong": "参与齐国中枢"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "kind": "历史事件",
+      "category": "政治",
+      "objects": [
+        "v325_obj_jiangnan",
+        "v325_obj_figurines"
+      ]
     },
     {
       "id": "v54_reign_fd_nt_bian_b",
@@ -77348,7 +77647,10 @@
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_figurines"
+      ]
     },
     {
       "id": "v54_reign_fd_nt_jing_a",
@@ -77825,47 +78127,59 @@
     },
     {
       "id": "v54_reign_fd_min_yanjun_b",
-      "year": "935",
+      "year": "清泰二年十月19日（935）",
       "sortYear": 935,
-      "title": "王延钧统治终结",
-      "body": "王延钧在935年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "福州宫兵哗变，王延钧遇害",
+      "body": "李倣一方先杀李可殷。王延钧得知后过问，李倣引兵入宫，王延钧被刺，陈皇后等亦遭杀。",
+      "impact": "次日王继鹏自称奉皇太后令监国而即位。两日的宫中行动可在编年分查。",
       "people": [
         "fd_min_yanjun",
-        "fd_min_yanhan"
+        "fd_min_jipeng"
       ],
       "peopleRoles": {
-        "fd_min_yanjun": "本政权在位者或前任",
-        "fd_min_yanhan": "本政权在位者或前任"
+        "fd_min_yanjun": "在宫变中遇害",
+        "fd_min_jipeng": "与李倣一方相关，次日即位"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_min"
+      ]
     },
     {
       "id": "v54_reign_fd_min_jipeng_a",
-      "year": "935",
+      "year": "清泰二年十月20日（935）",
       "sortYear": 935,
-      "title": "王继鹏进入统治序列",
-      "body": "依赖道教与亲军，后被兵变杀死",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "王继鹏在福州即位，更名王昶",
+      "body": "王继鹏以皇太后令的名义监国，随即即皇帝位。即位后又用权知福建节度事名义向后唐奉表。",
+      "impact": "在国内称帝与对后唐所用官衔同时存在。次年改通文。",
       "people": [
         "fd_min_jipeng",
         "fd_min_yanjun"
       ],
       "peopleRoles": {
-        "fd_min_jipeng": "本政权在位者或前任",
-        "fd_min_yanjun": "本政权在位者或前任"
+        "fd_min_jipeng": "即位、更名并遣使",
+        "fd_min_yanjun": "前一日被杀"
       },
       "sources": [
-        "v54_new",
-        "v54_zztj"
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v325_obj_min"
+      ]
     },
     {
       "id": "v54_reign_fd_min_jipeng_b",
@@ -79798,23 +80112,32 @@
     },
     {
       "id": "v55_e01",
-      "year": "938",
+      "year": "会同元年十一月（938）",
       "sortYear": 938,
-      "title": "燕云地区纳入辽朝",
-      "body": "辽取得农业城市密集的燕云地区，财政和统治结构随之变化。",
-      "impact": "农牧、城市、榷场和跨境贸易共同构成财政基础，战争会改变流通路径。",
+      "title": "后晋遣使交十六州图籍，州县户税另有归属",
+      "body": "《辽史》记赵莹以十六州图籍来献，朝廷同时宣布升幽州为南京、旧南京为东京。图籍与接掌地方赋税相连，记事未列每州的户数与应税额。",
+      "impact": "柳林册立时已有关于十六州的约定。《通鉴》将幽州为南京系于937年初，两书的建置日期有异。",
       "people": [
-        "s_liao_taizong"
+        "s_liao_taizong",
+        "fd_jingtang"
       ],
       "peopleRoles": {
-        "s_liao_taizong": "相关行动者、在位者或记录者"
+        "s_liao_taizong": "接受图籍并下诏改京府",
+        "fd_jingtang": "遣使送州县图籍"
       },
       "sources": [
-        "v55_songshi",
-        "v55_liaoshi"
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "经济"
+      "category": "经济",
+      "objects": [
+        "v325_obj_frontier"
+      ]
     },
     {
       "id": "v55_e02",
@@ -219310,7 +219633,8 @@
       ],
       "objects": [
         "v323_obj_south",
-        "v324_obj_southern"
+        "v324_obj_southern",
+        "v325_obj_jiangnan"
       ],
       "year": "天成四年十一月（929）",
       "sortYear": 929
@@ -220287,7 +220611,9 @@
         "v307_calendar"
       ],
       "objects": [
-        "v324_obj_land"
+        "v324_obj_land",
+        "v325_obj_frontier",
+        "v325_obj_fieldwork"
       ],
       "year": "长兴三年九月1日（932）",
       "sortYear": 932
@@ -220373,7 +220699,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v324_obj_southern"
+        "v324_obj_southern",
+        "v325_obj_min"
       ],
       "year": "长兴四年正月（933）",
       "sortYear": 933
@@ -220743,7 +221070,8 @@
         "v307_calendar"
       ],
       "objects": [
-        "v324_obj_court"
+        "v324_obj_court",
+        "v325_obj_fieldwork"
       ],
       "year": "应顺元年四月（934）",
       "sortYear": 934,
@@ -220856,6 +221184,1391 @@
       ],
       "year": "清泰元年八月2日（934）",
       "sortYear": 934
+    },
+    {
+      "id": "v325_min_yonghe",
+      "title": "闽主王延钧大赦，改元永和",
+      "body": "闽在福州用龙启纪年后，于当年正月朔宣布大赦、改元永和。",
+      "impact": "改元时仍由王延钧在位，福州宫变与继任者改通文年号分别在后来。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanjun"
+      ],
+      "peopleRoles": {
+        "fd_min_yanjun": "颁赦、改元"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_min"
+      ],
+      "year": "清泰二年正月1日（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_min_empress",
+      "title": "王延钧从淑妃立陈氏为皇后",
+      "body": "闽主册陈氏为后，陈氏族人亦入宫任职。她是陈金凤，早年曾在王审知宫中侍奉。",
+      "impact": "史书对陈氏有强烈的品评。其册后、近亲任职和后来在宫变中遇害可另依事件核查。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_yanjun",
+        "fd_min_jipeng"
+      ],
+      "peopleRoles": {
+        "fd_min_yanjun": "立后",
+        "fd_min_jipeng": "当时为福王"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_min"
+      ],
+      "year": "清泰二年二月（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_river_loan",
+      "title": "后唐向河东有蓄积的民户借菽粟",
+      "body": "禁军驻幽、并，石敬瑭与赵德钧屡请加兵、运粮，后唐下令借民间所藏豆粟。",
+      "impact": "编年没有记何户所借和归还详情。后一天才下达调绢买粮和征车的命令。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhaodejun"
+      ],
+      "peopleRoles": {
+        "fd_congke": "颁借粮诏",
+        "fd_jingtang": "请增运粮",
+        "fd_zhaodejun": "请增运粮"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork",
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰二年六月21日（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_zhen_carts",
+      "title": "镇州输绢籴粮，镇冀民车运赴太原",
+      "body": "后唐命镇州向总管府输绢以筹购军粮，并从镇、冀征调车辆。编年记绢五万匹、车一千五百辆。",
+      "impact": "两支征调分别承担采购和转输，纸面调发数不能直接作实际到达太原的物资数。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhaodejun"
+      ],
+      "peopleRoles": {
+        "fd_congke": "发调运令",
+        "fd_jingtang": "任河东军帅",
+        "fd_zhaodejun": "先前请求增加军粮"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "清泰二年六月22日（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_split_army",
+      "title": "张敬达屯代州，朝廷分河东兵权",
+      "body": "朝廷任张敬达为北面行营副总管，领兵屯代州。",
+      "impact": "屯兵既是边地布防，也由洛阳另置军职牵制石敬瑭，次年张敬达转而主持围攻晋阳。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "任命副总管",
+        "fd_jingtang": "权力受分",
+        "fd_zhangjingda": "领兵驻代州"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰二年七月13日（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_qi_ten",
+      "title": "吴进封徐知诰为齐王，划十州为齐国",
+      "body": "杨溥朝授徐知诰太师、大元帅等职，进封齐王，以升、润、宣等十州为封国所领。",
+      "impact": "此处为杨吴授封，实际举行齐王册礼另在937年。南唐受禅还要更晚。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "在位吴帝",
+        "fd_nt_bian": "进封齐王并辞若干殊礼"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "吴天祚元年十月（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_min_guard",
+      "title": "王继鹏一方伏兵内殿，杀李倣",
+      "body": "新主与林延皓等在宫中擒杀一度掌军卫的李倣。李倣的部下攻应天门未克，焚启圣门而奔吴越。",
+      "impact": "李倣先拥王继鹏，后来其部又在福州宫城内外抵抗。闽王和军队首领关系有迅速变动。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_jipeng",
+        "fd_wy_yuanguan"
+      ],
+      "peopleRoles": {
+        "fd_min_jipeng": "与宿卫诸将谋诛李倣",
+        "fd_wy_yuanguan": "当时治接收逃兵的吴越"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_min"
+      ],
+      "year": "清泰二年十一月21日（935）",
+      "sortYear": 935
+    },
+    {
+      "id": "v325_qi_offices",
+      "title": "徐知诰建大元帅府，幕职分管诸部",
+      "body": "徐知诰以幕府官员分掌吏、户、礼、兵、刑、工与盐铁，陆续为长子及宋齐丘、徐玠安排职事。",
+      "impact": "吴主仍居江都，金陵幕府已经能办理分部政事。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian",
+        "fd_songqiqiu"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "当时在江都",
+        "fd_nt_bian": "建元帅府",
+        "fd_songqiqiu": "随后入府为左司马"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "清泰三年正月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_min_tongwen",
+      "title": "福州改元通文，李氏受册为皇后",
+      "body": "王继鹏即位后，以通文为年号，原贤妃李氏受册为后。",
+      "impact": "此前王延钧曾用永和，册后及改元发生在新君继位次年。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_jipeng",
+        "fd_min_yanjun"
+      ],
+      "peopleRoles": {
+        "fd_min_jipeng": "改元、立后",
+        "fd_min_yanjun": "前任闽君"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_min"
+      ],
+      "year": "清泰三年三月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_peace_counsel",
+      "title": "李崧、吕琦为后唐议先与契丹通好",
+      "body": "两人认为应先送还仍在唐的契丹人员，并以礼币修好，以免河东有事借外援。薛文遇反对，李从珂未采纳。",
+      "impact": "早先两方围绕所获人员的交涉并未解决，洛阳的对外选择也有多人主张。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_congke": "未取和议",
+        "fd_jingtang": "所镇河东为议论焦点",
+        "s_liao_taizong": "为拟修好对象"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ],
+      "year": "清泰三年三月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_yun_transfer",
+      "title": "后唐拟徙石敬瑭为天平节度使",
+      "body": "李从珂听薛文遇建言，命石敬瑭离开河东赴郓州，并授宋审虔河东节度使。",
+      "impact": "此诏在石敬瑭上表请去兵权之后。原河东人马是否随动，是后来大会战的起点。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "下制徙镇",
+        "fd_jingtang": "被命调郓州",
+        "fd_zhangjingda": "随后受任讨河东"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年五月3日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_taiyuan_decree",
+      "title": "洛阳削石敬瑭官爵，张敬达继领军围太原",
+      "body": "石敬瑭拒命，并上表要求李从珂传位许王。朝廷削其爵位，接连命张敬达领太原行营，杨光远为副。",
+      "impact": "削官、军帅职务变化和实地围城逐次进行。晋安寨最初是后唐军营所在。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "颁削爵之制",
+        "fd_jingtang": "据河东拒命",
+        "fd_zhangjingda": "其后任攻太原行营主帅"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年五月14日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_wei_threat",
+      "title": "后唐遣范延光讨魏博，北线兵力分行",
+      "body": "魏博兵变后张令昭据牙城，先受权职又拒徙。朝廷改让范延光讨魏州，同时仍以张敬达等攻太原。",
+      "impact": "魏博和河东分别调将用兵，两处藩镇的举动在同一阶段牵制洛阳。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "组织两路行营",
+        "fd_zhangjingda": "仍领太原方面军"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年六月17日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_household",
+      "title": "石敬瑭两子被捕，藏匿他们的民户也受株连",
+      "body": "在洛任职的石重殷、石重裔得知父亲举兵后逃匿，最终被捕。朝廷也处死收容者家属。",
+      "impact": "编年分别写本家与被株连者，收容之事不能推定为该地民户普遍参与战事。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_congke": "在位时追捕石氏亲族",
+        "fd_jingtang": "两子被捕杀"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_fieldwork"
+      ],
+      "year": "清泰三年七月2日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_seek_aid",
+      "title": "石敬瑭遣使向契丹求援，桑维翰草表",
+      "body": "石敬瑭请称臣奉父礼，约胜后割卢龙和雁门关以北若干州。刘知远建议以厚币致援，反对割地与父礼。",
+      "impact": "当时是求援条件。十六州的具体列表随后在册立条及后来的图籍记录中出现。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan",
+        "fd_zhiyuan",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "决定遣使求援",
+        "fd_sang_weihan": "执笔草表",
+        "fd_zhiyuan": "劝勿许地、勿奉父礼",
+        "s_liao_taizong": "回书允援"
+      },
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ],
+      "year": "清泰三年七月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_rain_siege",
+      "title": "晋阳围垒遇夏潦，城中粮食日紧",
+      "body": "张敬达筑长围，朝廷催进攻；围营受风雨冲毁，晋阳守军粮储也越来越少。",
+      "impact": "围攻工程与守方粮仓都受战事延长影响。契丹军抵晋阳后，围困对象转向晋安寨。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhangjingda",
+        "fd_jingtang",
+        "fd_zhiyuan"
+      ],
+      "peopleRoles": {
+        "fd_zhangjingda": "督围攻晋阳",
+        "fd_jingtang": "晋阳一方守城",
+        "fd_zhiyuan": "领城中部队"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_fieldwork"
+      ],
+      "year": "清泰三年八月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_fen_battle",
+      "title": "耶律德光至晋阳，汾水北侧唐军战败",
+      "body": "契丹兵抵汾北虎北口，与后唐骑步军交战，石敬瑭遣刘知远相助。张敬达等退保晋安寨。",
+      "impact": "《通鉴》将抵阵交战系在辛丑，《辽史》分记次太原、发使和合战。这里保留后唐编年的日次。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "s_liao_taizong",
+        "fd_zhangjingda",
+        "fd_zhiyuan",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "s_liao_taizong": "亲率契丹军",
+        "fd_zhangjingda": "兵退守寨",
+        "fd_zhiyuan": "领河东兵助战",
+        "fd_jingtang": "晋阳守方"
+      },
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v325_zhang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ],
+      "year": "清泰三年九月15日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_heyang_delays",
+      "title": "李从珂至河阳后留驻，遣人督各路援军",
+      "body": "政事堂讨论是否可越太行。卢文纪等主张保河南、且督三路兵，李从珂遂留河阳。",
+      "impact": "朝廷所发诸军分驻上党、辽州等地，救援能否会师要另外查行军记录。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_zhaodejun",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "驻河阳督战",
+        "fd_zhaodejun": "另率卢龙军从河北转西",
+        "fd_zhangjingda": "在晋安寨待援"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年十月（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_zhao_commander",
+      "title": "赵德钧为诸道行营都统，救晋安寨",
+      "body": "后唐使赵德钧统诸道及原领东北面招讨。同月赵延寿到西汤与父会合，赵德钧又驻团柏谷口。",
+      "impact": "都统职名与控制范延光所领魏博军有别，诸军牵制令救援难以同日到达。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_zhaodejun",
+        "fd_zhangjingda"
+      ],
+      "peopleRoles": {
+        "fd_congke": "任都统",
+        "fd_zhaodejun": "领军至团柏谷",
+        "fd_zhangjingda": "在寨待援"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年十一月3日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_jinling_west",
+      "title": "杨吴命金陵建百官，称西都",
+      "body": "吴主下诏许徐知诰所领齐国置百官，并以金陵府为西都。",
+      "impact": "西都与江都同时运作，办事官署和此前大元帅府各有位次。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "下诏",
+        "fd_nt_bian": "在金陵建官署"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "清泰三年十一月8日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_tianfu",
+      "title": "后晋宣布改元天福，诏多用明宗旧制",
+      "body": "石敬瑭行即位礼后颁赦，另立天福为年号，并宣布法制多依后唐明宗旧例。",
+      "impact": "此时李从珂还在后唐本国在位，天福与清泰纪年在同一冬并存。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "颁赦、改元",
+        "fd_sang_weihan": "受任中枢职事"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan"
+      ],
+      "year": "天福元年十一月14日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_zhao_other",
+      "title": "赵氏另遣密使，桑维翰为晋争援",
+      "body": "《通鉴》记赵德钧又向契丹提议拥立自己。桑维翰到契丹帐前陈说利害，耶律德光仍维持对晋的约定。",
+      "impact": "密使内容和对话出自事后传述，赵军仍未打通往寨中的军路。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhaodejun",
+        "fd_sang_weihan",
+        "s_liao_taizong",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_zhaodejun": "另向契丹交涉",
+        "fd_sang_weihan": "为晋继续请援",
+        "s_liao_taizong": "维持先前约定",
+        "fd_jingtang": "所部获契丹支援"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ],
+      "year": "天福元年闰十一月（936）",
+      "sortYear": 936,
+      "lunarDayBefore": 9
+    },
+    {
+      "id": "v325_jinan_camp",
+      "title": "晋安寨粮尽，杨光远等杀张敬达出降",
+      "body": "军营被围数月，草料与粮食用尽，外援始终未至，杨光远一方杀张敬达后向契丹投降。",
+      "impact": "《辽史》记耶律德光命以礼葬张敬达。晋阳获援、寨中投降和赵德钧败走是三个节点。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhangjingda",
+        "s_liao_taizong",
+        "fd_jingtang",
+        "fd_congke"
+      ],
+      "peopleRoles": {
+        "fd_zhangjingda": "在寨中被杀",
+        "s_liao_taizong": "受降并令葬其主将",
+        "fd_jingtang": "随后接收部分兵马",
+        "fd_congke": "原驻晋安寨军瓦解"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_fieldwork"
+      ],
+      "year": "清泰三年闰十一月9日（936）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_zhao_surrender",
+      "title": "潞州外赵德钧父子迎降，被送往契丹",
+      "body": "赵军在团柏谷附近败散，赵德钧与赵延寿退到潞州。后在高河一带迎降。",
+      "impact": "《辽史》写追兵在团柏谷后受降，《通鉴》另记父子在潞州外迎见的日期，保留各书记事位置。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_zhaodejun",
+        "fd_jingtang",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_zhaodejun": "战败降契丹",
+        "fd_jingtang": "与契丹主至潞州",
+        "s_liao_taizong": "受降"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_frontier"
+      ],
+      "year": "天福元年闰十一月19日（937）",
+      "sortYear": 937,
+      "lunarYear": 936
+    },
+    {
+      "id": "v325_luoyang_evacuation",
+      "title": "北军败讯传洛阳，雍王令百姓任从所适",
+      "body": "居民闻北军败而四出逃亡，城门官请求禁行，河南尹李重美认为不能阻断居民寻求安置，遂准自便。",
+      "impact": "记事在从珂回河阳之前。与宫城后来的自焚另作一事，能看到城防消息如何影响居民。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_congke": "洛阳仍为后唐治所",
+        "fd_jingtang": "其军已向南进逼"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork",
+        "v325_obj_taiyuan"
+      ],
+      "year": "清泰三年闰十一月（936—937）",
+      "sortYear": 936
+    },
+    {
+      "id": "v325_bei_death",
+      "title": "李从珂遣人杀昭信节度使李赞华",
+      "body": "后唐退离河阳时，李从珂遣人杀李赞华于洛阳私第。李赞华即原东丹人皇王耶律倍。",
+      "impact": "《辽史》在记后唐燃宫前亦载其死。后晋入洛后另赠燕王、遣送其丧北归。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_congke",
+        "s_liao_yelubei",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_congke": "发杀令",
+        "s_liao_yelubei": "在洛阳遇害",
+        "s_liao_taizong": "其弟，时在北线领兵"
+      },
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_frontier"
+      ],
+      "year": "清泰三年闰十一月22日（937）",
+      "sortYear": 937,
+      "lunarYear": 936
+    },
+    {
+      "id": "v325_jin_enters",
+      "title": "石敬瑭入洛阳宫，大赦并处置后唐官员",
+      "body": "后晋进宫后颁赦，许多数旧官继续留用或另行任用。张延朗等因旧事另被追究。",
+      "impact": "入洛与柳林即位相隔一段时间，此日仍用天福元年，公元已是937年。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_congke",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "以晋帝入洛",
+        "fd_congke": "此前在洛阳自焚",
+        "fd_sang_weihan": "任后晋执政"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_taiyuan",
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福元年闰十一月29日（937）",
+      "sortYear": 937,
+      "lunarYear": 936
+    },
+    {
+      "id": "v325_shu_peer",
+      "title": "后晋遣使赴成都报即位，后蜀依敌国礼答书",
+      "body": "石敬瑭向蜀告位，书中谈及姻亲。孟昶的朝廷以独立政权之间相对的礼节复书。",
+      "impact": "所谓敌国礼在这里指两国相对的国书仪式，军事敌对还要另看当时攻守。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_ls_mengchang"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "遣使告位",
+        "fd_ls_mengchang": "蜀主，另依敌国礼回书"
+      },
+      "sources": [
+        "v325_chron937",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork",
+        "v324_obj_shu"
+      ],
+      "year": "天福二年三月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_yun_initial",
+      "title": "契丹过云州，城中推吴峦守城拒受新命",
+      "body": "大同节度使沙彦珣出城迎契丹主被留下。城内军民推节度判官吴峦暂领州事，闭城拒命。",
+      "impact": "《通鉴》记继续被围，《辽史》称正月契丹太宗至城下后吴峦降，两书记述不同。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "s_liao_taizong",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "s_liao_taizong": "命兵围城",
+        "fd_jingtang": "后来致书请求解围"
+      },
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_frontier"
+      ],
+      "year": "天福二年二月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_sang_council",
+      "title": "后晋任李崧、桑维翰同掌枢密",
+      "body": "朝廷任李崧为中书侍郎、同平章事并充枢密使，桑维翰兼枢密使。桑陈修军备、恢复农商及安抚各镇。",
+      "impact": "后晋既要处理契丹往来，又需在兵事耗费后的州县恢复收入，建言与地方实际执行有别。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_sang_weihan",
+        "fd_jingtang"
+      ],
+      "peopleRoles": {
+        "fd_sang_weihan": "兼任枢密使并陈施政",
+        "fd_jingtang": "任命二人"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork",
+        "v325_obj_frontier"
+      ],
+      "year": "天福二年正月25日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_qi_shrines",
+      "title": "齐王在金陵建立太庙和社稷",
+      "body": "徐知诰改金陵为江宁府，以节度使牙城为宫城，设太庙、社稷，任宋齐丘与徐玠为左右丞相。",
+      "impact": "设庙、定官署在二月受齐王册之前，江都仍有吴主杨溥。",
+      "category": "文化",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian",
+        "fd_songqiqiu",
+        "fd_zhouzong",
+        "fd_wu_pu"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "建立齐国礼制",
+        "fd_songqiqiu": "任左丞相",
+        "fd_zhouzong": "任内枢使",
+        "fd_wu_pu": "仍为吴帝"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "吴天祚三年正月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_qi_patent",
+      "title": "吴遣宜阳王在西都册徐知诰为齐王",
+      "body": "杨溥遣宜阳王持册到金陵，徐知诰受王册、赦其境内，配偶受册为王后。",
+      "impact": "齐王受册、南北官署并存与后来即帝位分别记日。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian",
+        "fd_songqiqiu",
+        "fd_zhouzong"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "派宗室持册",
+        "fd_nt_bian": "受王册",
+        "fd_songqiqiu": "为齐国官署办事",
+        "fd_zhouzong": "任齐国内枢职"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "吴天祚三年二月5日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_jin_east_trip",
+      "title": "后晋以下令东巡应对漕运与魏州局势",
+      "body": "石敬瑭宣布因洛阳漕转有缺，拟往汴州。桑维翰认为汴梁水陆通达，距魏州又较近。",
+      "impact": "朝廷到次年才正式建东京并改汴州为开封府，此时所载是东巡命令。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "宣东巡令",
+        "fd_sang_weihan": "陈汴州漕运和驻兵之利"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年三月13日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_wu_renames",
+      "title": "徐知诰更名徐诰，追尊养父徐温",
+      "body": "齐国建立礼制，徐温被追尊为太祖武王；原名徐知诰的齐王同月改名徐诰。",
+      "impact": "后来恢复李姓、更名李昪是另一次名讳变化，不等同于本年去知字。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "更名徐诰",
+        "fd_xuwen": "获追尊"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "吴天祚三年三月19日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_jin_arrives",
+      "title": "石敬瑭从洛阳抵汴州",
+      "body": "后晋从洛阳东行，留张从宾处置东都巡检。石敬瑭四月抵汴，次日颁赦。",
+      "impact": "东巡起因包含漕运和军情。之后洛阳与汴梁之间又因张从宾举兵而成为争夺通道。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "率朝廷东行至汴",
+        "fd_sang_weihan": "此前主张东行"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年四月4日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_sea_envoys",
+      "title": "徐诰派海路使者与契丹通好",
+      "body": "徐诰采纳宋齐丘建议，遣使带礼物泛海与契丹取得联系，后者派人来报。",
+      "impact": "此时杨溥仍为吴主。金陵对北联络与后晋向契丹奉表属于不同往来。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian",
+        "fd_songqiqiu",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "令使者赴契丹",
+        "fd_songqiqiu": "建议修好",
+        "s_liao_taizong": "遣使答复"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v325_liao3",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan",
+        "v325_obj_frontier"
+      ],
+      "year": "吴天祚三年五月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_weibo_rising",
+      "title": "后晋获报范延光起兵，魏州军渡河",
+      "body": "朝廷使者从魏州还报范延光将反。魏军渡河焚草市，石敬瑭调白奉进赴白马津。",
+      "impact": "京畿和渡口之所以紧张，在于汴梁与魏博之间的道路供运输和部队调度共用。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "遣人守白马津",
+        "fd_sang_weihan": "时任枢密使"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年六月13日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_luoyang_store",
+      "title": "张从宾举兵入洛阳，取内库财物给军",
+      "body": "原奉晋命讨魏州的张从宾转附范延光，先杀两地的皇子军帅，后取内库钱帛以赏部下。",
+      "impact": "官府库藏和城市财用不能只看名义上的在位者，府库由谁接管在兵变中有直接影响。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "遣将护汴州",
+        "fd_sang_weihan": "在汴梁参与部署军务"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年六月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_min_taxes",
+      "title": "闽国工程与征敛并起，编年记卖官和重征",
+      "body": "福州兴造宫寺，《通鉴》记官府许纳财求职，加紧人户稽核，对果菜鸡豚等重征。",
+      "impact": "隐匿年龄、人口和逃亡的处分各有条文。对征敛难以由书中概括推知各州每户的实际数目。",
+      "category": "经济",
+      "kind": "历史事件",
+      "people": [
+        "fd_min_jipeng"
+      ],
+      "peopleRoles": {
+        "fd_min_jipeng": "当时在福州掌政"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_min"
+      ],
+      "year": "天福二年六月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_sishui",
+      "title": "张从宾攻汜水，桑维翰劝石敬瑭留汴",
+      "body": "汜水巡检使宋廷浩被杀。石敬瑭一度准备退回晋阳，桑维翰认为兵锋不可持久，劝其继续驻汴。",
+      "impact": "范延光军、洛阳部兵及滑州之变各有起因，汜水关之战使它们在汴州以西形成急迫军情。",
+      "category": "军事",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "fd_sang_weihan"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "在汴决定不撤",
+        "fd_sang_weihan": "劝继续据城"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年七月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_redeem",
+      "title": "后晋下令赎还历代留在契丹的使者和被掠士民",
+      "body": "后晋下令遣使赎回梁、唐以来因奉使或俘掠留在契丹的士民，送回各家。",
+      "impact": "此项记载说明入境、被留、送还几种经历均接续此前战争与使节往来，人数与执行细节未完全记载。",
+      "category": "社会",
+      "kind": "历史事件",
+      "people": [
+        "fd_jingtang",
+        "s_liao_taizong"
+      ],
+      "peopleRoles": {
+        "fd_jingtang": "下令赎还",
+        "s_liao_taizong": "当时统契丹"
+      },
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_frontier",
+        "v325_obj_fieldwork"
+      ],
+      "year": "天福二年八月（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_wu_yang_meng",
+      "title": "杨濛出走庐州，吴旧将周本未能收留",
+      "body": "杨濛被置于看守之下，后杀守将，逃去求旧将周本接纳。周本的儿子阻止开门，杨濛被送交吴廷方面，最终被杀。",
+      "impact": "这里的周本曾受杨氏旧恩，与参与传禅事务的周宗不是同一个人。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian"
+      ],
+      "peopleRoles": {
+        "fd_wu_pu": "吴国在位君主",
+        "fd_nt_bian": "史书称其遣使以诏命杀杨濛"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "吴天祚三年八月14日（937）",
+      "sortYear": 937
+    },
+    {
+      "id": "v325_jing_renamed",
+      "title": "徐诰长子景通更名璟",
+      "body": "徐诰在金陵称帝后，曾辅吴主的景通受封吴王。《通鉴》十一月记更名为璟。",
+      "impact": "景通与后来的李璟为一人，吴王是册封称号，和此前杨溥的吴国帝号应分开。",
+      "category": "政治",
+      "kind": "历史事件",
+      "people": [
+        "fd_nt_bian",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_bian": "在位时改其子名",
+        "fd_nt_jing": "受封及更名"
+      },
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v325_obj_jiangnan"
+      ],
+      "year": "升元元年十一月6日（937）",
+      "sortYear": 937
     }
   ],
   "objects": [
@@ -240870,6 +242583,172 @@
         "v324_wyarch",
         "v324_wyyearbook"
       ]
+    },
+    {
+      "id": "v325_obj_taiyuan",
+      "title": "晋阳解围后，为什么晋安寨转入长围",
+      "subtitle": "调镇、援兵、驻营军粮与柳林册立",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "为什么后唐朝廷一度想留下石敬瑭\n\n935年北边战事紧张，粮需从镇冀等地走车运往河东。李从珂调张敬达屯代州，朝廷一面继续借粮，一面试着分开河东兵柄。次年石敬瑭请求解除兵柄，明宗旧臣对此有分歧，朝廷最终调其赴郓州。他拒命，洛阳随后削其官，命张敬达攻晋阳。\n\n谁在城内守粮，谁在城外断粮\n\n晋阳守军一度缺粮，唐军所筑长围也被夏雨冲坏。石敬瑭遣使对契丹许下奉父礼、割地等条件，耶律德光率军南下，击破城外的唐军。张敬达退入晋安寨，反被围困，草料和军粮用尽，外来的赵德钧等军未能和寨内会合。\n\n石敬瑭即位时，何处仍在后唐手中\n\n耶律德光在晋阳附近行册立礼，石敬瑭在柳林即帝位，后以天福纪年。晋安寨仍在后唐军手中，杨光远等后来杀张敬达出降，北军才继续南下。李从珂在洛阳宫中自焚，石敬瑭另日入洛。晋阳即位和接管洛阳各有时日。",
+      "note": "",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhangjingda",
+        "s_liao_taizong",
+        "fd_zhiyuan",
+        "fd_sang_weihan",
+        "fd_zhaodejun"
+      ],
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3"
+      ]
+    },
+    {
+      "id": "v325_obj_frontier",
+      "title": "十六州如何从约定进入州县交接",
+      "subtitle": "柳林册命、云州守拒与幽州改南京异载",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "求援书先写了哪些承诺\n\n石敬瑭求援时允让卢龙与雁门关以北地方。柳林册立一节，《通鉴》列幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、云、应、寰、朔、蔚十六州，以及按年输帛的约定。这两类条件涉及州县所属和定期给付，需要分别读。\n\n云州为何没有立即改奉新命\n\n后唐大同节度使沙彦珣出迎契丹主后被留，城中推判官吴峦领事，闭城自守。《辽史》说耶律德光亲至城下、吴峦降，《通鉴》说围攻半年不下，晋致书后解围并召吴峦南归。两书记载不同，都能看出城内军民要面对具体的交接决定。\n\n何时能在正史里看到十六州图籍\n\n《辽史》到会同元年十一月才明确记后晋使者献十六州图籍，并记幽州升南京。《通鉴》把幽州为南京先记在天福二年正月。建立军事控制、转交土地文书、设置京府各有时间线，州城与原有居民同处一地，并未因为约书而整体迁徙。",
+      "note": "",
+      "people": [
+        "fd_jingtang",
+        "s_liao_taizong",
+        "fd_zhaodejun",
+        "fd_sang_weihan",
+        "s_liao_yelubei"
+      ],
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin"
+      ]
+    },
+    {
+      "id": "v325_obj_jiangnan",
+      "title": "江都交出玺绶之前，金陵已有了什么",
+      "subtitle": "大元帅府、齐王受册与升元初年的国号",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "为什么会同时出现江都与金陵的官员\n\n徐知诰镇金陵，以子弟和同僚留江都辅佐杨溥。936年他设置大元帅府，幕职分管吏、户、礼、兵、刑、工和盐铁；到937年又为齐王建太庙、社稷和官署。此时杨溥仍在江都为吴主，齐国一侧已有各部处理自己的事务。\n\n先受齐王之册，再受皇帝的玺绶\n\n937年二月吴遣宜阳王到金陵册齐王，九月再命江夏王杨璘奉玺绶，十月徐诰才即皇帝位，改元升元。杨溥获尊为让皇，一度保留吴仪，到后来才移居润州。宋齐丘曾不署劝进表，周宗也曾因为传禅的先后意见被贬。\n\n何以会看到齐、唐两种记载\n\n《新五代史》及故宫博物院资料采用937年即位时称齐，后来复姓李、称李昪，并改号唐的次序。《资治通鉴》在937年即位条直接书唐。升元开始、姓氏与政权名称是各自的问题，读史时可以同时看见两种写法及其各自的来源。",
+      "note": "",
+      "people": [
+        "fd_wu_pu",
+        "fd_nt_bian",
+        "fd_xuwen",
+        "fd_songqiqiu",
+        "fd_zhouzong",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
+      ]
+    },
+    {
+      "id": "v325_obj_fieldwork",
+      "title": "从河东借粮到汴州东巡，运输由谁承担",
+      "subtitle": "储粮民户、镇冀车队、朔方屯田与汴梁水陆",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "为什么镇州输的是绢，还得备车\n\n935年洛阳下令向河东有积粮之家借豆粟，又让镇州输绢到总管府买军粮，另征镇、冀民车运粮。买粮的钱从外州来，赶车、搬粮与在路上耗费的粮草又记在另一套账上。战后也有地方改用屯田以省长途漕运。\n\n汴州如何把水运与魏州军情连在一起\n\n937年石敬瑭以洛阳漕运有缺为由东巡大梁。桑维翰另看重这里水路通江淮、陆路接河北，离范延光所屯魏州较近。命令先写东巡，到次年又正式建立东京并改汴州为开封府。粮道和督兵的需求都在变动中。\n\n军队变向后，百姓又受哪些役使\n\n范延光起兵时有焚草市的记载，张从宾转附后在洛阳取内库钱帛发给军士，又截住汜水关。城里的库物和城外的渡口、集市都被卷入。不同史事留下钱、谷、役车几种记录，各项数额难以折成同一种支出。",
+      "note": "",
+      "people": [
+        "fd_congke",
+        "fd_jingtang",
+        "fd_zhaodejun",
+        "fd_zhangjingda",
+        "fd_sang_weihan"
+      ],
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
+      ]
+    },
+    {
+      "id": "v325_obj_min",
+      "title": "福州换主以后，谁掌宫兵和财计",
+      "subtitle": "王延钧、王继鹏与宫门兵变",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "宫门里先后是谁受到攻击\n\n935年王延钧病重，皇城使李倣一方先杀李可殷。王延钧一度起视朝，问及其死状，旋即被入宫军士刺伤而死，陈皇后也被杀。王继鹏随后以遗命的名义继位并改名昶。这里的闽王昶与成都的孟昶姓氏、经历均不同。\n\n曾拥立新主，为什么很快又有宫门兵变\n\n李倣继而专领军卫，王继鹏与林延皓等又在内殿杀李倣。其部下攻应天门未成，焚启圣门后逃往吴越。次年王继鹏改元通文，以李氏为皇后。继位所凭的宫门兵力、控制朝政和稍后的册后，不在同一次仪式完成。\n\n营宫和征收怎么被写在同一年\n\n937年闽府营紫微宫等工程。《通鉴》记各项劳役并起，执政允许以财求官，且强化人户稽查及果菜、畜禽征收。编年带有批评新君的立场，但写下了宫室经费会怎样联系到户籍、刑罚和日常买卖。",
+      "note": "",
+      "people": [
+        "fd_min_yanjun",
+        "fd_min_jipeng",
+        "fd_wy_yuanguan"
+      ],
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou"
+      ]
+    },
+    {
+      "id": "v325_obj_figurines",
+      "title": "南唐李昪钦陵彩绘陶俑",
+      "subtitle": "上海博物馆藏文吏俑与侍女俑",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "person.2",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "两件俑在什么地方出土\n\n上海博物馆著录这两件陶俑1950年在南京南郊的李昪陵出土，后由南京博物院调拨。文吏俑高47.3厘米，侍女俑高47.7厘米，均为泥质灰陶，尚可由残留辨识彩绘。\n\n发髻和衣着能提供什么线索\n\n馆方注意到部分女俑发髻有小孔，尚有金属附着残迹，提示原有配件。帽式、姿态、服装可与其他俑和文献对读。墓葬里的仪卫和侍奉场景经过丧葬选择，观察时应保留这层用途。\n\n保大元年与升元元年相隔多久\n\n馆藏纪年为保大元年，即943年。李昪于937年在金陵即位，这些俑来自身后陵墓。钦陵和其子李璟的顺陵都在祖堂山南麓，可根据发掘和玉册等材料区分墓主，俑在今馆、陵墓在出土地。",
+      "note": "",
+      "people": [
+        "fd_nt_bian",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v325_museum",
+        "v325_mausoleum",
+        "v325_nt"
+      ]
     }
   ],
   "sequence": [
@@ -245121,6 +247000,36 @@
         "v324_wyreg",
         "v324_wyarch",
         "v324_wyyearbook"
+      ]
+    },
+    {
+      "id": "v325_qinling",
+      "person": "fd_nt_bian",
+      "title": "南唐烈祖钦陵",
+      "area": "江苏南京",
+      "location": "江苏省南京市江宁区祖堂山南麓",
+      "status": "全国重点文物保护单位南唐二陵的组成部分。",
+      "body": "李昪葬于今南京江宁祖堂山南麓。钦陵与李璟顺陵并列，考古发现有玉哀册、陶俑与墓室装饰。上海博物馆著录有钦陵出土的彩绘文吏俑、侍女俑。出土器物所系保大元年对应李昪身后葬仪，可与937年升元即位分别查读。",
+      "note": "",
+      "sources": [
+        "v325_museum",
+        "v325_mausoleum",
+        "v325_nt"
+      ]
+    },
+    {
+      "id": "v325_shunling",
+      "person": "fd_nt_jing",
+      "title": "南唐中主顺陵",
+      "area": "江苏南京",
+      "location": "江苏省南京市江宁区祖堂山南麓",
+      "status": "全国重点文物保护单位南唐二陵的组成部分。",
+      "body": "顺陵为李璟墓，与其父李昪的钦陵是不同的墓室及发掘记录。两陵均为多室砖墓，玉哀册等文字材料可帮助确定墓主。位于祖堂山南麓，二陵的出土器物仍应按墓室分别辨认。",
+      "note": "",
+      "sources": [
+        "v325_museum",
+        "v325_mausoleum",
+        "v325_nt"
       ]
     }
   ],
@@ -317904,6 +319813,32 @@
             "fd_jingtang",
             "fd_siyuan"
           ]
+        },
+        {
+          "id": "fd_congke_v325_extension",
+          "title": "由调河东帅到从河阳退回洛阳",
+          "text": "李从珂先增设代州军职以分石敬瑭兵柄，再令石赴郓州。后唐围晋阳的大军败退晋安寨，援兵未能解围。他从河阳退回洛阳，在闰十一月辛巳自焚。传统断代列为清泰三年，公元时点已经进入937年。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang"
+          ],
+          "events": [
+            "v325_split_army",
+            "v325_yun_transfer",
+            "v325_jinan_camp",
+            "v54_reign_fd_congke_b"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_zhangjingda",
+            "fd_zhaodejun"
+          ]
         }
       ],
       "sources": [
@@ -317916,7 +319851,13 @@
         "v324_c278",
         "v324_c279",
         "v324_princes",
-        "v324_an"
+        "v324_an",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
       ]
     },
     {
@@ -318043,6 +319984,33 @@
             "v54_new",
             "v54_zztj"
           ]
+        },
+        {
+          "id": "fd_jingtang_v325_extension",
+          "title": "先在柳林即位，再接收洛阳与汴梁",
+          "text": "石敬瑭以河东军和契丹援兵败唐军，受册于晋阳附近。晋安寨后来才降，洛阳更在公元937年初易手。随后他又下令东巡汴州，朝议既说洛阳漕运有缺，也考虑汴州离魏博较近。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v54_reign_fd_jingtang_a",
+            "v325_jinan_camp",
+            "v325_jin_enters",
+            "v325_jin_east_trip"
+          ],
+          "people": [
+            "s_liao_taizong",
+            "fd_zhangjingda",
+            "fd_sang_weihan"
+          ]
         }
       ],
       "sources": [
@@ -318051,7 +320019,15 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3"
       ]
     },
     {
@@ -319533,6 +321509,32 @@
             "fd_xuwen",
             "fd_nt_bian"
           ]
+        },
+        {
+          "id": "fd_wu_pu_v325_extension",
+          "title": "吴主交玺，如何成为让皇",
+          "text": "吴主先派人至金陵册齐王，又于937年九月令江夏王奉玺绶。徐诰即位以后给杨溥上让皇号，一度仍保留原吴宗庙、仪式。随后让皇移到润州。禅位礼被写在杨氏家族仍在各地任职和受封的同一段史事中。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_qi_patent",
+            "v54_reign_fd_wu_pu_b",
+            "v54_reign_fd_nt_bian_a"
+          ],
+          "people": [
+            "fd_nt_bian",
+            "fd_nt_jing",
+            "fd_songqiqiu"
+          ]
         }
       ],
       "sources": [
@@ -319546,7 +321548,15 @@
         "v320_chron",
         "v308_wu",
         "v323_chron_27",
-        "v323_chron_30"
+        "v323_chron_30",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
       ]
     },
     {
@@ -319696,6 +321706,32 @@
             "fd_xuzhixun",
             "fd_wu_longyan"
           ]
+        },
+        {
+          "id": "fd_nt_bian_v325_extension",
+          "title": "从徐知诰到徐诰，再到李昪",
+          "text": "杨溥在位末，徐知诰领齐王并经营金陵百官，937年更名徐诰。受玺即位后采用升元纪年。《新五代史》与故宫博物院资料称先建齐、后复李姓改唐，《通鉴》在即位时已书唐。其自叙为唐宗室后代的说法，仍需作为当时追认的世系理解。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_qi_patent",
+            "v325_wu_renames",
+            "v54_reign_fd_nt_bian_a"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_songqiqiu",
+            "fd_zhouzong"
+          ]
         }
       ],
       "sources": [
@@ -319710,7 +321746,15 @@
         "v309_adoption_study",
         "v317_chron14",
         "v318_chron18",
-        "v308_wu"
+        "v308_wu",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
       ]
     },
     {
@@ -321177,6 +323221,28 @@
             "fd_min_jipeng",
             "fd_min_yanjun"
           ]
+        },
+        {
+          "id": "fd_min_jipeng_v325_extension",
+          "title": "从福王入主福州，到宫兵再变",
+          "text": "福州宫变后王继鹏先用皇太后命监国，继而即位更名昶，也曾以权知福建节度事身份向后唐上表。掌兵李倣很快又被伏杀，其旧部转去吴越。改元通文后，福州继续兴作宫室，史书留下户籍与财计方面的记载。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v324_fuzhou"
+          ],
+          "events": [
+            "v54_reign_fd_min_jipeng_a",
+            "v325_min_guard",
+            "v325_min_tongwen",
+            "v325_min_taxes"
+          ],
+          "people": [
+            "fd_min_yanjun",
+            "fd_wy_yuanguan"
+          ]
         }
       ],
       "sources": [
@@ -321185,7 +323251,11 @@
         "v54_zztj",
         "v54_chnm",
         "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou"
       ]
     },
     {
@@ -325695,6 +327765,32 @@
             "fd_jingtang",
             "fd_chonggui"
           ]
+        },
+        {
+          "id": "fd_sang_weihan_v325_extension",
+          "title": "太原请援之后，又如何议大梁驻朝",
+          "text": "桑维翰在河东时为给契丹的求援书执笔，赵德钧另行交涉时又赴营谈判。后晋即位后，他参与部署军政，论及汴梁靠近河北并可通江淮漕运，后来张从宾逼近汜水，桑力劝石敬瑭仍留汴州。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang"
+          ],
+          "events": [
+            "v325_seek_aid",
+            "v325_zhao_other",
+            "v325_jin_east_trip",
+            "v325_sishui"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_zhaodejun",
+            "s_liao_taizong"
+          ]
         }
       ],
       "sources": [
@@ -325703,7 +327799,14 @@
         "v54_zztj",
         "v54_wudaihuiyao",
         "v54_chnm",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
       ]
     },
     {
@@ -327303,6 +329406,30 @@
             "v125_nopss_liao_capitals",
             "v55_kaogu"
           ]
+        },
+        {
+          "id": "s_liao_taizong_v325_extension",
+          "title": "援立石敬瑭、接管云州和接收图籍",
+          "text": "936年耶律德光率军到晋阳、册立石敬瑭，晋方约交十六州。云州守军随后拒受命，《辽史》与《通鉴》记结束方式不同。会同元年接收州县图籍，幽州升南京的年份在两书中也存在差别。交地约定、军事行动与设官分别叙述。",
+          "kind": "史实与解读",
+          "sources": [
+            "v325_chron936",
+            "v325_chron937",
+            "v325_liao3",
+            "v325_liao4",
+            "v325_jin"
+          ],
+          "events": [
+            "v54_p03",
+            "v325_yun_initial",
+            "v54_s03",
+            "v55_e01"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_zhaodejun",
+            "s_liao_yelubei"
+          ]
         }
       ],
       "sources": [
@@ -327310,7 +329437,12 @@
         "v126_liaoshi_3",
         "v55_songshi",
         "v125_nopss_liao_capitals",
-        "v55_kaogu"
+        "v55_kaogu",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin"
       ]
     },
     {
@@ -478102,6 +480234,680 @@
           ]
         }
       ]
+    },
+    {
+      "person": "fd_zhaodejun",
+      "title": "赵德钧如何守幽州，又为何在援兵路上失势",
+      "dek": "守幽州时在阎沟、潞县和三河筑防护运，后奉命援太原，另与契丹交涉，潞州战败被俘。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v324_c278"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhaodejun_v325_1",
+          "title": "为什么幽州的粮路需要另筑小城",
+          "text": "赵德钧领卢龙时，城外有来往契丹骑兵，涿州运粮到幽州常在阎沟遭截。编年记他在阎沟筑城设戍，另筑潞县和三河。阎沟防的是西南来粮，三河护持通蓟州的路线。经营这些小城，同时涉及军需和普通居民是否敢出近郊耕作。卢龙的据点依赖涿、蓟之间的地方运输。朝廷是否能调来更多车粮，又关系到他可抽出多少本部兵去外地作战。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v324_lu_lung",
+            "v325_river_loan"
+          ],
+          "people": [
+            "fd_siyuan",
+            "fd_congke"
+          ]
+        },
+        {
+          "id": "fd_zhaodejun_v325_2",
+          "title": "从守一镇到受命援晋阳，原计划是什么",
+          "text": "李从珂攻石敬瑭，张敬达兵退晋安寨后，任赵德钧统诸道援军。唐廷起初希望他由北路绕在契丹军后接应。他想调本部精骑经镇州方向再向西，与董温琪等部相合。卢龙军何时经过易州、几部人抵何处，比用一个都统职名概括实际战力更有意义。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v325_fen_battle",
+            "v325_zhao_commander"
+          ],
+          "people": [
+            "fd_congke",
+            "fd_zhangjingda"
+          ]
+        },
+        {
+          "id": "fd_zhaodejun_v325_3",
+          "title": "团柏谷与辽州为何不能看成同一座兵营",
+          "text": "赵延寿与父亲会合后，赵德钧率军到团柏谷口。范延光所领魏博军另在辽州，没按赵的意愿南来。后唐诏令屡催，两支兵未能在晋安寨外共同攻击契丹军。这种迟滞又给柴草、军食已经难继的寨中守军增加时间压力，终使营中有人提出交出主将。与此同时李从珂的军驾留在河阳，朝廷另外分派从河南、河北到达各关口的队伍，晋安寨所等的实际有好几条援军路线。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v325_zhao_commander",
+            "v325_jinan_camp"
+          ],
+          "people": [
+            "fd_zhangjingda",
+            "fd_congke"
+          ]
+        },
+        {
+          "id": "fd_zhaodejun_v325_4",
+          "title": "为何史书又写赵德钧曾向契丹密议",
+          "text": "当石敬瑭已经接受晋帝册命、但后唐仍掌洛阳时，《通鉴》记赵德钧遣使许财并请求契丹助他称帝。桑维翰也赴契丹营中维持先约。交涉所见言辞主要靠后来的史家和列传传下，能确认的是契丹没有改助赵氏，晋安寨仍等待原来的援军。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v325_zhao_other",
+            "v54_reign_fd_jingtang_a"
+          ],
+          "people": [
+            "fd_sang_weihan",
+            "fd_jingtang",
+            "s_liao_taizong"
+          ]
+        },
+        {
+          "id": "fd_zhaodejun_v325_5",
+          "title": "出降发生在怎样的一段退路上",
+          "text": "晋安寨降，晋与契丹军南进。赵德钧等败于团柏一带，余兵向潞州退。编年在潞州城外的高河再记赵氏父子迎见晋主和契丹主，随即被送往北方。《辽史》把受降叙在团柏之后，所写地点链条有压缩，宜按各书记事次序分读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v325_jinan_camp",
+            "v325_zhao_surrender"
+          ],
+          "people": [
+            "s_liao_taizong",
+            "fd_jingtang",
+            "fd_zhangjingda"
+          ]
+        },
+        {
+          "id": "fd_zhaodejun_v325_6",
+          "title": "幽州旧财为什么不能作为献给新主的田宅",
+          "text": "《通鉴》记赵德钧见述律太后时，欲将随身财物与幽州田宅都交给契丹。太后反问幽州已经属谁，指出土地的管辖改变也使田宅失去原先的政治含义。这类答话带有列传刻画，幽州行政归向另可对读十六州图籍及诸京建置的纪事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v324_c278"
+          ],
+          "events": [
+            "v325_zhao_surrender",
+            "v55_e01"
+          ],
+          "people": [
+            "s_liao_taizong",
+            "fd_jingtang"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhangjingda",
+      "title": "张敬达为何围晋阳数月，却死在晋安寨",
+      "dek": "在河东代州分屯兵，石敬瑭拒命后领诸军攻晋阳。契丹援兵到后退守晋安寨，饷粮断绝时被杨光远等所杀。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhangjingda_v325_1",
+          "title": "张敬达何时从边军将领成为代州副总管",
+          "text": "张敬达在庄宗、明宗时都任武职。《旧五代史》记其出身和边郡历任，到了清泰朝朝廷担心石敬瑭独掌河东，命他率军屯代州。当时北边的禁军和地方兵都需供给，洛阳先向河东借粮，又从镇州运绢、征车，守北边与分权是并行的安排。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_split_army",
+            "v325_river_loan",
+            "v325_zhen_carts"
+          ],
+          "people": [
+            "fd_congke",
+            "fd_jingtang",
+            "fd_zhaodejun"
+          ]
+        },
+        {
+          "id": "fd_zhangjingda_v325_2",
+          "title": "攻晋阳时要怎样安排围城的军队",
+          "text": "李从珂徙石敬瑭去郓州而遭拒，削其官爵，张敬达先后领太原四面行营与招讨之职。围城需组织步骑，也需筑垒、壕沟。朝廷曾另遣军讨魏州，即使同奉后唐号令，从魏博直赴太原和从洛阳途经河阳上太行，也是两条不同的路线，行营分设关系兵粮如何调动。编年分别写张、杨、高、符等将领及随后驻扎的军营。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_taiyuan_decree",
+            "v325_wei_threat"
+          ],
+          "people": [
+            "fd_congke",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "fd_zhangjingda_v325_3",
+          "title": "围城的一方也要应付什么困难",
+          "text": "晋阳城里粮储逐渐吃紧，唐兵多次筑长围，却遇夏秋雨潦，不能一直封闭全城。刘知远守城，石敬瑭在外组织使者求援。张敬达想久困对手，既要维护围城工事，也要防止北面援骑到来。围城内外的军事和饥迫情况，随月份各不相同。正当晋阳等待外援时，唐阵中也有军士改从河东一方，主将无法仅依每个军号的原先编制估算仍有多少人可供调度。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_rain_siege",
+            "v325_seek_aid"
+          ],
+          "people": [
+            "fd_jingtang",
+            "fd_zhiyuan",
+            "fd_sang_weihan"
+          ]
+        },
+        {
+          "id": "fd_zhangjingda_v325_4",
+          "title": "退守晋安寨后，谁在外面等会师",
+          "text": "耶律德光率兵抵汾北，后唐骑步兵受挫，张敬达退入原有晋安营垒。朝廷又遣卢龙等部来救，赵德钧到团柏谷，而范延光仍在辽州。军报传播和几支兵马会师都一度不畅，寨中先前发向晋阳方向的压力此后反过来落在自己身上。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_fen_battle",
+            "v325_zhao_commander"
+          ],
+          "people": [
+            "fd_zhaodejun",
+            "fd_congke",
+            "s_liao_taizong"
+          ]
+        },
+        {
+          "id": "fd_zhangjingda_v325_5",
+          "title": "为什么主将与部下对投降意见不同",
+          "text": "两部史书都记晋安寨刍粮耗尽，马匹死后被士兵分食。《通鉴》记张敬达仍寄望外援，杨光远、安审琦等曾劝降，终杀张而出。饥饿只给出寨中困境的一个解释，军官眼中守令或让部众活命的决定也不一样，须从各人位置来读。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_jinan_camp"
+          ],
+          "people": [
+            "fd_congke",
+            "s_liao_taizong",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "fd_zhangjingda_v325_6",
+          "title": "为什么这位后唐将领由契丹一方令葬",
+          "text": "《辽史》记耶律德光听说张敬达至死不肯降，令依礼安葬，并另记将受降兵马交给石敬瑭。入寨后怎样安置死者和活下来的兵，属于连续两道处置；李从珂还未自焚，晋阳已经有晋帝，所以两边书对将帅的归属仍用各自称法。司马光把张敬达的末路放在闰十一月北军持续南下的叙事中，另见其死后并未立即就有洛阳的入宫之礼。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3"
+          ],
+          "events": [
+            "v325_jinan_camp",
+            "v54_reign_fd_congke_b"
+          ],
+          "people": [
+            "s_liao_taizong",
+            "fd_jingtang",
+            "fd_congke"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_songqiqiu",
+      "title": "宋齐丘怎样参与金陵的建国，又对劝进持保留",
+      "dek": "早年为徐知诰谋划，在齐国幕府任司马、丞相。对于何时受禅多有保留，进入南唐后仍曾复出议政。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v323_chron_30"
+      ],
+      "sections": [
+        {
+          "id": "fd_songqiqiu_v325_1",
+          "title": "他为什么常与早年的徐知诰议论相争",
+          "text": "宋齐丘字子嵩，早入徐知诰之幕。《新五代史》记徐知诰延揽文士，把宋当作参与政事的谋客。徐后来向陈觉回想，两人年轻时商议常相争，宋有时想离去，徐又挽留。这样的传述反映私交与议政相互牵连，故史书称旧交多年。《通鉴》还记徐让陈觉去辅佐年轻的徐景迁，是原主从交流方式成为教导下一代的例子。掌兵者会用幕僚姓名和官名来安排继承，也会给他们留下议政的空间。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v323_wu_xu",
+            "v325_qi_offices"
+          ],
+          "people": [
+            "fd_nt_bian",
+            "fd_xuwen"
+          ]
+        },
+        {
+          "id": "fd_songqiqiu_v325_2",
+          "title": "在江都议政与到金陵任职有什么不同",
+          "text": "徐知诰外镇金陵之初，宋曾和王令谋等在江都协助徐景通。徐府经营大元帅府时，又以宋为左司马，随后担任齐国左丞相。主官名号和办公地逐步变化。在江都仍能以吴朝官员议政，在金陵则可协助徐氏设置自己的属官与文书。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v325_qi_offices",
+            "v325_qi_patent"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian",
+            "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "fd_songqiqiu_v325_3",
+          "title": "周宗因什么建议受到他的反对",
+          "text": "周宗曾向江都试探传禅，宋齐丘认为时机尚未成熟，请处分周宗，徐知诰最终只令周出池州。《通鉴》又写人事竞争的动机，没有另一套独立账目证明谁因何态度倒向另一方。明确的是两人都在徐氏系统内，对事情何时可以推进有分歧。宋也曾劝徐营金陵宫城，让杨溥西迁。处理都城和处理帝号是不同办法，两名谋臣不一定在所有安排上站到相同位置。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v325_qi_ten",
+            "v325_qi_patent"
+          ],
+          "people": [
+            "fd_zhouzong",
+            "fd_nt_bian",
+            "fd_wu_pu"
+          ]
+        },
+        {
+          "id": "fd_songqiqiu_v325_4",
+          "title": "为什么在吴主仍在位时派海使",
+          "text": "937年五月，徐诰用宋齐丘之策，让使者带礼物经海路去契丹，后者遣使往复。后晋也奉表对契丹、但借兵和交州的条件各不相同。徐诰此时还是吴所册立的齐王，海路交通让金陵能在北边局势变化时先建立自己的联络。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v325_sea_envoys",
+            "v54_p03"
+          ],
+          "people": [
+            "fd_nt_bian",
+            "s_liao_taizong",
+            "fd_jingtang"
+          ]
+        },
+        {
+          "id": "fd_songqiqiu_v325_5",
+          "title": "受禅一日，史书怎样写他没有署名",
+          "text": "编年所记劝进由李德诚等集合将吏，宋齐丘不署表。徐诰即位后，李德诚又拿出宋劝自己不要劝进的信，徐不看而称彼此为旧交。两件事相互呼应。宋的官位随后还有提升，保留意见是否等于反对一切易代，史料给不出如此简单的归结。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v54_reign_fd_wu_pu_b",
+            "v54_reign_fd_nt_bian_a"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian",
+            "fd_zhouzong"
+          ]
+        },
+        {
+          "id": "fd_songqiqiu_v325_6",
+          "title": "南唐成立后，他为什么仍争论自己能否议政",
+          "text": "编年翌年仍记宋齐丘以丞相身份自陈未能参与政事，曾退归私第，徐诰命李璟持手诏召回。陆游列传又把他后来对中主的建议和贬转写得很细。由此可见，开国官号、旧交身份和日常政事的决策权在不同时期并不会完全重合。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v323_chron_30"
+          ],
+          "events": [
+            "v54_reign_fd_nt_bian_a",
+            "v325_jing_renamed"
+          ],
+          "people": [
+            "fd_nt_bian",
+            "fd_nt_jing"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "fd_zhouzong",
+      "title": "周宗怎样在江都与金陵之间传话和议政",
+      "dek": "曾任徐知诰都押牙，议从江都迁都及传位，因争议出贬池州。后任内枢使，继续参与金陵政务。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
+      ],
+      "sections": [
+        {
+          "id": "fd_zhouzong_v325_1",
+          "title": "徐知诰府的都押牙能办哪些事务",
+          "text": "周宗早年给事徐知诰左右，后来见为都押牙等职。徐镇金陵而杨溥居江都时，使者需传递吴主与徐府的决定，府中亲吏可就出行、用度、府舍和人事提议。周宗所议的迁都与传位并非其一人能决定，多处记载显示仍需与江都朝臣协商。吴君与幕主分别在两地，承送文书、候问和回传意见成为影响决策先后的具体工作。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v323_wu_xu",
+            "v325_qi_offices"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian"
+          ]
+        },
+        {
+          "id": "fd_zhouzong_v325_2",
+          "title": "听到要迁都，周宗何以劝阻",
+          "text": "徐知诰想让吴主西来金陵，曾预备宫城和府舍。周宗则说若吴主西来，徐还须往东，耗费大而人多不愿，杨溥最终遣人传话撤销。迁都牵动主从位置、官署所在、仪仗和物资运送，更非把一个朝廷简单挪进另一座现成宫城。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_jinling_west",
+            "v325_qi_patent"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian",
+            "fd_songqiqiu"
+          ]
+        },
+        {
+          "id": "fd_zhouzong_v325_3",
+          "title": "他反对迁都，为何又提早试探传位",
+          "text": "徐知诰见鬓须变白叹年渐老，周宗知意，主动试探由杨氏传位。宋齐丘认为条件未到，曾请杀周宗以谢吴。徐知诰后来贬周宗至池州。后世史书记二人有先后意见之争，传位与迁都本就是不同的选项，对前一件的反对并不妨碍他推动后一件。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_qi_ten",
+            "v54_reign_fd_wu_pu_b"
+          ],
+          "people": [
+            "fd_songqiqiu",
+            "fd_nt_bian",
+            "fd_wu_pu"
+          ]
+        },
+        {
+          "id": "fd_zhouzong_v325_4",
+          "title": "从池州回来后，进的是吴朝还是齐国官署",
+          "text": "吴准在金陵置官后，徐知诰建自己的宗庙、社稷，任周宗为内枢使，宋齐丘、徐玠为左右丞相。周的任命出现在齐王已经掌权而吴主尚未奉玺绶的阶段。此间官名和旧吴相似，但任命朝廷、办公地点与日后实际的帝号仍有变化。在杨溥仍为吴帝时另建社稷和宗庙，也让原官员需要面对如何称呼政权、在何处当值的实际问题。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_jinling_west",
+            "v325_qi_patent"
+          ],
+          "people": [
+            "fd_songqiqiu",
+            "fd_nt_bian",
+            "fd_wu_pu"
+          ]
+        },
+        {
+          "id": "fd_zhouzong_v325_5",
+          "title": "为何要把周宗和拒纳杨濛的周本分开",
+          "text": "周本是吴国早期军将，后来镇庐州，其子阻止旧主宗室杨濛进城。周宗是在江都与金陵间处理消息和议政的另一名官员。杨濛遭杀和齐王受吴玺绶都在937年，史书写到周氏人物时应看清名字和官职，才能读懂亲旧关系与军府决断。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v325_wu_yang_meng",
+            "v54_reign_fd_nt_bian_a"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian",
+            "fd_songqiqiu"
+          ]
+        },
+        {
+          "id": "fd_zhouzong_v325_6",
+          "title": "从传位文书还能看到什么有别于个人意愿",
+          "text": "杨溥先下诏，再命宗室杨璘奉玺绶，到十月徐诰即位。虽然周宗与其他幕僚都在这场变化中，但各步骤中直接发令和经手的人并不相同。所谓禅让在传文里还包括告庙、授旧君号、留下或移置吴属官，须把个人建议放回具体年月和文书中读。晚些时候周宗在南唐还任地方官和侍中，他经手的事务在幕府、军镇和宫廷之间继续变动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace"
+          ],
+          "events": [
+            "v54_reign_fd_wu_pu_b",
+            "v54_reign_fd_nt_bian_a"
+          ],
+          "people": [
+            "fd_wu_pu",
+            "fd_nt_bian",
+            "fd_songqiqiu"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -520746,6 +523552,92 @@
         "v324_c279",
         "v323_shu"
       ]
+    },
+    {
+      "from": "fd_congke",
+      "to": "fd_zhangjingda",
+      "role": "领太原招讨军、驻守晋安寨的主将",
+      "inverse": "命其围攻晋阳的后唐君主",
+      "period": "935—937年",
+      "note": "在河东代州分屯兵，石敬瑭拒命后领诸军攻晋阳。契丹援兵到后退守晋安寨，饷粮断绝时被杨光远等所杀。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
+      ]
+    },
+    {
+      "from": "fd_congke",
+      "to": "fd_zhaodejun",
+      "role": "掌卢龙，后任救晋安寨的诸道都统",
+      "inverse": "授其诸道都统的后唐君主",
+      "period": "935—937年",
+      "note": "守幽州时在阎沟、潞县和三河筑防护运，后奉命援太原，另与契丹交涉，潞州战败被俘。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
+      ]
+    },
+    {
+      "from": "s_liao_taizong",
+      "to": "fd_zhaodejun",
+      "role": "潞州战败后向契丹出降的唐将",
+      "inverse": "受其请援、后来收缚送北的契丹君主",
+      "period": "935—937年",
+      "note": "守幽州时在阎沟、潞县和三河筑防护运，后奉命援太原，另与契丹交涉，潞州战败被俘。",
+      "sources": [
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v325_zhao"
+      ]
+    },
+    {
+      "from": "fd_nt_bian",
+      "to": "fd_songqiqiu",
+      "role": "在吴末入幕、参与齐国置官与对北交涉",
+      "inverse": "曾在吴国府中资其参谋、入齐国后任其为相",
+      "period": "935—937年",
+      "note": "早年为徐知诰谋划，在齐国幕府任司马、丞相。对于何时受禅多有保留，进入南唐后仍曾复出议政。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
+      ]
+    },
+    {
+      "from": "fd_nt_bian",
+      "to": "fd_zhouzong",
+      "role": "参与金陵和江都间议政的内枢使",
+      "inverse": "委其处理幕府和内枢事务的吴末权臣及新君",
+      "period": "935—937年",
+      "note": "曾任徐知诰都押牙，议从江都迁都及传位，因争议出贬池州。后任内枢使，继续参与金陵政务。",
+      "sources": [
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
+      ]
     }
   ],
   "dynasties": [
@@ -523217,6 +526109,49 @@
             "v324_obj_qian_tomb",
             "v320_obj_star"
           ]
+        },
+        {
+          "id": "fd-taiyuan-luoyang-936",
+          "title": "晋阳、晋安寨与洛阳易手",
+          "text": "935年太原需要更多兵粮，朝廷向河东积谷之家借粮、从镇州调绢籴粮，又发镇冀车辆。张敬达奉命屯代州，河东兵权出现另一支受洛阳节制的力量。次年石敬瑭被徙郓州而拒命，张又以行营主将围晋阳。洛阳还同时派兵应付魏博，北面的兵粮调度更紧张。\n\n石敬瑭以土地、礼制和岁输为条件求契丹来援。在城内缺粮、城外围垒遇水的情形下，耶律德光率骑兵至汾北，张敬达退到晋安寨。石敬瑭先在柳林受册改元，赵德钧等后唐援军仍隔在山口。寨中兵出降之后，赵氏父子才兵败被俘。\n\n后唐末主在公元937年初的清泰三年闰十一月自焚，石敬瑭几日后入洛。这一更替随即又遇魏州举兵、汜水关争夺与迁驻汴梁。迁驻之初的诏令说洛阳漕运不足，桑维翰也看重汴州能通江淮又便于应付魏州。后晋即位、掌洛和以汴为东京有各自的时间。",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_jin",
+            "v325_zhang",
+            "v325_zhao",
+            "v325_sang",
+            "v325_liao3",
+            "v325_liao4"
+          ],
+          "readings": [
+            "v325_obj_taiyuan",
+            "v325_obj_fieldwork"
+          ]
+        },
+        {
+          "id": "fd-jiangdu-jinling-937",
+          "title": "江都与金陵的玺绶交接",
+          "text": "在杨溥居江都时，徐知诰已长期在金陵理军政。齐王幕下设置元帅府，由官员分掌诸部和盐铁。937年杨溥遣使册齐王，金陵另立太庙社稷，其后杨氏宗室起事、当朝诸将劝进与向契丹互派使者，都发生在这个已有两套官署并行的阶段。\n\n杨溥令宗室奉玺绶到金陵，徐诰在十月即帝位，改元升元。《新五代史》记国号先齐后来唐，《通鉴》在即位处径书唐。此前去知字更名徐诰，后来再恢复李姓为李昪，相关手续各有源流。祖堂山钦陵的彩绘陶俑可帮助了解死后丧葬及物质文化，馆藏年代为943年。\n\n东南还有由王延钧到王继鹏的闽宫更立。太后命监国、宫兵驿路逃往吴越、王继鹏在福州改元以及向北方提出设邸，是不同层面的决策。营建宫寺后，编年又记户籍、卖官和市物征税，福州的统治变动可同时从宫门、州县、财政来读。",
+          "sources": [
+            "v324_c279",
+            "v325_chron936",
+            "v325_chron937",
+            "v325_late939",
+            "v325_nt",
+            "v325_song",
+            "v325_zhou",
+            "v325_palace",
+            "v324_fuzhou",
+            "v325_museum",
+            "v325_mausoleum"
+          ],
+          "readings": [
+            "v325_obj_jiangnan",
+            "v325_obj_min",
+            "v325_obj_figurines"
+          ]
         }
       ],
       "sources": [
@@ -523344,7 +526279,22 @@
         "v324_wytomb",
         "v324_wyreg",
         "v324_wyarch",
-        "v324_wyyearbook"
+        "v324_wyyearbook",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v325_museum",
+        "v325_mausoleum"
       ]
     },
     {
@@ -523411,6 +526361,21 @@
           "readings": [
             "v322_obj_dongdan"
           ]
+        },
+        {
+          "id": "slxj-yanyun-handoff-936-938",
+          "title": "援立后晋与燕云州县交接",
+          "text": "石敬瑭据晋阳求援时提出奉契丹君主父礼，允让卢龙道和雁门关以北若干州；刘知远先建议只多给财帛，不以地方和这种称呼为条件。契丹军落脚太原附近后击破后唐外军，围困晋安寨。936年柳林册立时的记事列明十六州，并写每年输帛的数量。册立和军事交通线易手在不同战地陆续发生。\n\n在云州，大同节度使沙彦珣出迎不归，吴峦由城中人奉推掌州事、闭城拒命。《辽史》记耶律德光亲至后吴峦降，《通鉴》则写围城未下、由晋廷交涉才解围，吴峦回到后晋任职。云州的守拒与魏博、洛阳同时面临的政局不同，表明州县居民和军士的实际处境由地方行动来决定。\n\n《辽史》记会同元年十一月后晋以十六州图籍来献，幽州升南京，旧南京改东京，还记改州名和增置官属。《通鉴》把幽州成为南京记在937年初。图籍来献、对外建置名号与实际接管军民各有叙述范围，也分别涉及在地行政官、远道使臣和军队。不把这一过程压成一场战斗或一纸诏书，才能看清边界变化对于治所和交通路的影响。",
+          "sources": [
+            "v325_chron936",
+            "v325_chron937",
+            "v325_liao3",
+            "v325_liao4",
+            "v325_jin"
+          ],
+          "readings": [
+            "v325_obj_frontier"
+          ]
         }
       ],
       "sources": [
@@ -523439,7 +526404,12 @@
         "v320_liao",
         "v322_chron_25",
         "v322_chron_26",
-        "v322_ming"
+        "v322_ming",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin"
       ]
     },
     {
@@ -539687,7 +542657,9 @@
       "people": [
         "fd_jingtang",
         "fd_conghou",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "fd_zhangjingda",
+        "fd_zhaodejun"
       ],
       "events": [
         "v54_m04",
@@ -539696,7 +542668,23 @@
         "v54_reign_fd_jingtang_a",
         "v324_rent",
         "v324_qingtai",
-        "v324_arrears"
+        "v324_arrears",
+        "v325_river_loan",
+        "v325_zhen_carts",
+        "v325_split_army",
+        "v325_peace_counsel",
+        "v325_yun_transfer",
+        "v325_taiyuan_decree",
+        "v325_wei_threat",
+        "v325_household",
+        "v325_seek_aid",
+        "v325_rain_siege",
+        "v325_fen_battle",
+        "v325_heyang_delays",
+        "v325_zhao_commander",
+        "v325_jinan_camp",
+        "v325_luoyang_evacuation",
+        "v325_bei_death"
       ],
       "sources": [
         "v54_new",
@@ -539705,7 +542693,15 @@
         "v324_c279",
         "v324_princes",
         "v324_an",
-        "v307_calendar"
+        "v307_calendar",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_jin",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang",
+        "v325_liao3",
+        "v325_liao4"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -539728,11 +542724,36 @@
         "v54_m04",
         "v54_s03",
         "v54_reign_fd_jingtang_a",
-        "v54_reign_fd_jingtang_b"
+        "v54_reign_fd_jingtang_b",
+        "v325_tianfu",
+        "v325_zhao_other",
+        "v325_jinan_camp",
+        "v325_zhao_surrender",
+        "v325_jin_enters",
+        "v325_shu_peer",
+        "v325_yun_initial",
+        "v325_sang_council",
+        "v325_jin_east_trip",
+        "v325_jin_arrives",
+        "v325_weibo_rising",
+        "v325_luoyang_store",
+        "v325_sishui",
+        "v325_redeem",
+        "v55_e01"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v307_calendar",
+        "v324_c279",
+        "v325_zhang",
+        "v325_zhao",
+        "v325_sang"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -540075,7 +543096,15 @@
         "v323_wu_emperor",
         "v323_wu_envoys",
         "v323_yuezhou",
-        "v323_wu_xu"
+        "v323_wu_xu",
+        "v325_qi_ten",
+        "v325_qi_offices",
+        "v325_jinling_west",
+        "v325_qi_shrines",
+        "v325_qi_patent",
+        "v325_wu_renames",
+        "v325_sea_envoys",
+        "v325_wu_yang_meng"
       ],
       "sources": [
         "v54_new",
@@ -540096,7 +543125,16 @@
         "v322_ming",
         "v323_chron_27",
         "v323_chron_30",
-        "v323_jingnan"
+        "v323_jingnan",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v325_liao3"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -540112,17 +543150,29 @@
       "people": [
         "fd_wu_pu",
         "fd_nt_jing",
-        "fd_zhuwen"
+        "fd_zhuwen",
+        "fd_songqiqiu",
+        "fd_zhouzong"
       ],
       "events": [
         "v54_p07",
         "v54_reign_fd_nt_bian_a",
         "v54_reign_fd_nt_bian_b",
-        "v54_reign_fd_nt_jing_a"
+        "v54_reign_fd_nt_jing_a",
+        "v325_jing_renamed"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -540448,7 +543498,9 @@
         "v323_min_monks",
         "v324_min_second_siege",
         "v324_min_ritual_retreat",
-        "v324_min_emperor"
+        "v324_min_emperor",
+        "v325_min_yonghe",
+        "v325_min_empress"
       ],
       "sources": [
         "v54_new",
@@ -540463,7 +543515,9 @@
         "v324_c279",
         "v324_fuzhou",
         "v320_wuyue",
-        "v308_wu"
+        "v308_wu",
+        "v325_chron936",
+        "v325_chron937"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -540484,11 +543538,19 @@
       "events": [
         "v54_reign_fd_min_jipeng_a",
         "v54_reign_fd_min_jipeng_b",
-        "v54_reign_fd_min_yanxi_a"
+        "v54_reign_fd_min_yanxi_a",
+        "v325_min_guard",
+        "v325_min_tongwen",
+        "v325_min_taxes"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v324_c279",
+        "v325_chron936",
+        "v325_chron937",
+        "v324_fuzhou",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -541524,7 +544586,8 @@
         "s_liao_taizu",
         "s_liao_shizong",
         "s_liao_muzong",
-        "s_liao_yelubei"
+        "s_liao_yelubei",
+        "fd_zhaodejun"
       ],
       "events": [
         "v55_p02",
@@ -541535,12 +544598,36 @@
         "v56_政治_01",
         "v56_社会_01",
         "v56_文化_01",
-        "v96s_liao_yanyun"
+        "v96s_liao_yanyun",
+        "v325_seek_aid",
+        "v325_fen_battle",
+        "v54_reign_fd_jingtang_a",
+        "v54_p03",
+        "v325_jinan_camp",
+        "v325_zhao_surrender",
+        "v325_yun_initial",
+        "v54_s03",
+        "v325_sea_envoys"
       ],
       "sources": [
         "v55_liaoshi",
         "v55_songshi",
-        "v56_liaoshi_72"
+        "v56_liaoshi_72",
+        "v325_chron936",
+        "v325_chron937",
+        "v325_liao3",
+        "v325_liao4",
+        "v325_jin",
+        "v325_sang",
+        "v307_calendar",
+        "v325_zhang",
+        "v324_c279",
+        "v325_zhao",
+        "v325_late939",
+        "v325_nt",
+        "v325_song",
+        "v325_zhou",
+        "v325_palace"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },
