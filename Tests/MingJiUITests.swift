@@ -6736,6 +6736,79 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV310HuazhouGuideDistinguishesDetentionsAndKillings() {
+        let app = openSearchEvent("韩建矫制围十六宅", id: "v310_shidi")
+        openEventGuide("v310_obj_guards", title: "华州驻跸期间，昭宗怎样失去亲军", in: app)
+        assertReadingText("甲兵交韩建", also: "大云桥", in: app)
+        assertReadingText("石堤谷杀害", also: "《新唐书》本纪列九位", in: app)
+        shot("v310-huazhou-accounts", app)
+    }
+
+    @MainActor func testV310HeirGuideOpensBothParents() {
+        let app = openSearchEvent("德王祐受立为太子", id: "v310_heir")
+        openEventGuide("v310_obj_heir", title: "德王入东宫和何氏立后，史书各记何时", in: app)
+        assertReadingText("897年十一月", also: "898年四月", in: app)
+        let portrait = app.buttons["explore_t_dewang_yu"]
+        revealAboveTabBar(portrait, in: app)
+        portrait.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李裕")
+        let relations = app.buttons["category_relationships"]
+        revealAboveTabBar(relations, in: app)
+        relations.tap()
+        let mother = app.buttons["parent_t_he_zhaozong"]
+        XCTAssertTrue(mother.waitForExistence(timeout: 5))
+        XCTAssertTrue(mother.label.contains("母"))
+        XCTAssertTrue(app.buttons["parent_t_zhaozong"].exists)
+        shot("v310-heir-parents", app)
+        mother.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "何皇后")
+    }
+
+    @MainActor func testV310QingkouLinksToLaterCanalArchaeology() {
+        let app = openSearchEvent("清口战败，庞师古身亡", id: "v310_qingkou")
+        openEventGuide("v310_obj_canal", title: "清口枢纽明清水工遗址", in: app)
+        assertReadingText("顺黄坝、天妃坝", also: "明清", in: app)
+        assertReadingText("营寨位置", also: "保留证据的范围", in: app)
+        shot("v310-qingkou-archaeology", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v310_canal"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.label.contains("大运河博物馆"))
+        shot("v310-qingkou-museum-source", app)
+    }
+
+    @MainActor func testV310SuzhouExchangeKeepsRegnalAndCivilYears() {
+        let app = openSearchEvent("杨行密以成及等换回魏约等", id: "v310_exchange")
+        XCTAssertTrue(app.staticTexts["光化元年十二月（编年）（899）"].exists)
+        openEventGuide("v310_obj_suzhou", title: "苏州和昆山如何先后易手", in: app)
+        assertReadingText("秦裴仍守昆山", also: "城坏粮尽", in: app)
+        assertReadingText("钱镠同意", also: "西历899年", in: app)
+        shot("v310-suzhou-exchange", app)
+    }
+
+    @MainActor func testV310QiyunPoemSeparatesTextFromPerformance() {
+        let app = openSearchEvent("齐云楼西望长安", id: "v310_pusa")
+        XCTAssertTrue(app.staticTexts["乾宁四年七月1日（旧纪）（897）"].exists)
+        openEventGuide("v310_obj_pusa", title: "齐云楼所唱《菩萨蛮》的史籍传本", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("录末章", also: "旧纪", in: app)
+        assertReadingText("唐代手稿", also: "完整曲调", in: app)
+        shot("v310-qiyun-poem", app)
+    }
+
+    @MainActor func testV310ReturnGuideKeepsThreeSeparateActions() {
+        let app = openSearchEvent("长安大赦，改元光化", id: "v310_return_era")
+        XCTAssertTrue(app.staticTexts["光化元年八月27日（编年）（898）"].exists)
+        openEventGuide("v310_obj_palaces", title: "昭宗如何返回长安，修宫的人和材料从哪里来", in: app)
+        assertReadingText("蔡敬思督工", also: "工材", in: app)
+        assertReadingText("己未发华州", also: "甲子大赦", in: app)
+        shot("v310-return-to-capital", app)
+    }
+
     @MainActor func testV309HezhongSuccessionLeadsToTheAdoptiveFather() {
         let app = openSearchEvent("王重盈卒，河中军推王珂为留后", id: "v309_hezhong_loss")
         openEventGuide("v309_obj_hezhong_succession", title: "河中军府为什么出现三套继任人选", in: app)

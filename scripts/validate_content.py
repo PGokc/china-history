@@ -1768,6 +1768,8 @@ if d['version']>=95:
   expected_sections.extend(('tang-jingfu-jianghuai-and-coast', 'tang-jingfu-xingyuan-and-xingping'))
  if d['version'] >= 283:
   expected_sections.extend(('tang-qianning-hezhong-and-huazhou', 'tang-qianning-huainan-and-yuezhou'))
+ if d['version'] >= 284:
+  expected_sections.extend(('tang-huazhou-succession-and-return', 'tang-qianning-qingkou-and-regional-commands'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7142,11 +7144,15 @@ if d['version'] >= 273:
  for pid, order in [('t_likan_wei', 4), ('t_xizong', 5)]:
   assert people[pid]['birthOrder'] == order and pid in records['v299_two_princes']['people']
  assert articles['t_xizong']['sections'][0]['id'] == 't_xizong_v299_1'
+ cross_period_readings = {
+  ('tang', 'tang-qianning-qingkou-and-regional-commands', 'v310_obj_canal'),
+ }
  for profile in d['dynastyProfiles']:
   for section in profile['sections']:
    readings = section.get('readings', [])
    assert len(readings) == len(set(readings))
-   assert all(profile['id'] in items[identifier]['dynasties'] for identifier in readings)
+   assert all(profile['id'] in items[identifier]['dynasties'] or
+              (profile['id'], section['id'], identifier) in cross_period_readings for identifier in readings)
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
  endings = {row['id']: row.get('readings') for row in tang['sections']
             if row['id'] in {'tang-dazhong-xiantong', 'tang-xiantong-networks', 'tang-xiantong-reconstruction'}}
@@ -7666,3 +7672,41 @@ if d['version'] >= 283:
  assert len(topics) == 11 and all(items[e]['isTopic'] and items[e]['hasReadingSections'] and
       any(e in records[ev]['objects'] for ev in additions) for e in topics)
  print('V283 PASS: 49 events, 11 topics, eight biographies, two adoptive relationships, a museum artefact and civil-year chronology')
+
+if d['version'] >= 284:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ events_v310 = {name[5:]: event for name, event in records.items() if name.startswith('v310_')}
+ assert len(events_v310) == 47
+ context = contexts['t_zhaozong']
+ assert {event['id'] for event in events_v310.values()} <= set(context['events'])
+ assert {event['category'] for event in events_v310.values()} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(event['sources'] and event['objects'] and set(event['peopleRoles']) == set(event['people'])
+            for event in events_v310.values())
+ for name, date in [('return_leave', '八月22日'), ('return_arrive', '八月25日'), ('return_era', '八月27日')]:
+  assert date in events_v310[name]['year'], name
+ for name, civil_year in [('wang_chao', 898), ('luzhou', 899), ('exchange', 899)]:
+  assert (events_v310[name]['sortYear'], events_v310[name]['lunarYear']) == (civil_year, civil_year - 1)
+ assert '闰十月' in events_v310['runmonth']['year'] and '九位' in events_v310['shidi']['impact']
+ assert '庚子' in events_v310['empress_decree']['body'] and '丙寅' in events_v310['empress_decree']['body']
+ people_v310 = {pid: row for pid, row in articles.items() if row['sections'] and '_v310_' in row['sections'][0]['id']}
+ assert len(people_v310) == 7 and people_v310.keys() <= set(context['people'])
+ assert 't_dewang_yu' not in emperors
+ for pid, bio in people_v310.items():
+  authored = [row for row in bio['sections'] if f'{pid}_v310_' in row['id']]
+  assert len(authored) == 6 and all(len(row['people']) >= 2 and row['events'] and row['sources'] for row in authored)
+ for child, parent, kind in [('t_dewang_yu', 't_zhaozong', 'father'), ('t_dewang_yu', 't_he_zhaozong', 'mother'),
+                             ('t_aidi', 't_he_zhaozong', 'mother'), ('t_he_zhaozong', 't_zhaozong', 'spouse')]:
+  assert sum((entry['from'], entry['to'], entry['kind']) == (child, parent, kind) and bool(entry['sources'])
+             for entry in d['familyLinks']) == 1
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapter_ids = {'tang-huazhou-succession-and-return', 'tang-qianning-qingkou-and-regional-commands'}
+ linked = [item for row in tang['sections'] if row['id'] in chapter_ids for item in row['readings']]
+ assert len(linked) == 11 and set(linked) == {name for name in items if name.startswith('v310_obj_')}
+ assert all(items[item]['hasReadingSections'] and len(items[item]['body'].split('\n\n')) == 6 and
+            any(item in event['objects'] for event in events_v310.values()) for item in linked)
+ assert sum(items[item]['isTopic'] for item in linked) == 9
+ canal = items['v310_obj_canal']
+ assert set(canal['dynasties']) == {'ming', 'qing'} and 'v310_canal' in canal['sources']
+ assert '明清' in canal['subtitle'] or '明清' in canal['title']
+ print('V284 PASS: Huazhou and Qingkou chronology, 47 events, seven biographies, sourced family links and 11 linked readings')
