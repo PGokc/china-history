@@ -6736,6 +6736,75 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV340EasternAdvanceKeepsTheTwoRetreatsDistinct() {
+        let app = openSearchEvent("宋东路军败于岐沟关", id: "v340_defeat")
+        openEventGuide("v340_obj_qigou", title: "从涿州到岐沟关，粮道如何影响战局", in: app)
+        assertReadingText("第一次撤往雄州", also: "再进与再退", in: app)
+        shot("v340-qigou", app)
+    }
+
+    @MainActor func testV340ChenValleyPreservesTheSongAndLiaoMonths() {
+        let app = openSearchEvent("陈家谷未得接应", id: "v340_chen_battle")
+        openEventGuide("v340_obj_chen", title: "陈家谷的接应为何落空", in: app)
+        assertReadingText("雍熙三年八月", also: "统和四年七月", in: app)
+        shot("v340-chen", app)
+    }
+
+    @MainActor func testV340YangYanzhaoLongReadDistinguishesHisBrother() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("杨延昭")
+        let person = app.buttons["search_person_v340_yang_yanzhao"]
+        guard person.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示杨延昭") }
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["父子在986年的经历"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("臂中流矢", also: "同军死者有杨延玉", in: app)
+        shot("v340-yanzhao", app)
+    }
+
+    @MainActor func testV340ReliefReadingConnectsTransportWorkersAndDisplacedHouseholds() {
+        let app = openSearchEvent("运粮未归人户", id: "v340_relief")
+        openEventGuide("v340_obj_households", title: "战事怎样改变民户的账和居所", in: app)
+        assertReadingText("运粮而未归的民户免役二年", also: "给粟三石", in: app)
+        assertReadingText("河南府、许、汝", also: "收割", in: app)
+        shot("v340-households", app)
+    }
+
+    @MainActor func testV340ShuowenDistinguishesTheFirstPrintingFromTheSurvivingEdition() {
+        let app = openSearchEvent("徐铉等进新定", id: "v340_shuowen_print")
+        openEventGuide("v340_obj_shuowen", title: "宋刻元修本《说文解字》", in: app)
+        assertReadingText("后来在元代修补", also: "丁晏跋", in: app)
+        shot("v340-shuowen", app)
+    }
+
+    @MainActor func testV340DynastyChapterOpensTheLinzhouSiteAboveTheTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-yongxi-residents-and-books-986"]
+        reach(chapter, in: app, attempts: 40)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v340_obj_site"]
+        revealAboveTabBar(reading, in: app)
+        shot("v340-linzhou-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["麟州故城"].waitForExistence(timeout: 8))
+        assertReadingText("第六批全国重点文物保护单位", also: "唐至明", in: app)
+        shot("v340-linzhou", app)
+    }
+
     @MainActor func testV339ChengtianTitleAndEarlierRegencyRemainDistinct() {
         let app = openSearchEvent("辽尊萧绰为承天皇太后", id: "v339_tonghe")
         XCTAssertTrue(app.staticTexts["统和元年六月甲午（983）"].waitForExistence(timeout: 5))
