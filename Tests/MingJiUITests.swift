@@ -6736,6 +6736,118 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV316LuzhouConnectsSiegeAndRecovery() {
+        let app = openSearchEvent("晋军破上党夹寨", id: "v316_luzhou")
+        XCTAssertTrue(app.staticTexts["天祐五年五月1日（908）"].exists)
+        openEventGuide("v316_obj_shangdang", title: "上党围城怎样影响河东继承和潞州生计", in: app)
+        assertReadingText("切断内外供给", also: "丁会归河东", in: app)
+        assertReadingText("李嗣昭劝课农桑、宽租缓刑", also: "才经数年恢复", in: app)
+        let profile = app.buttons["explore_fd_lisizhao"]
+        revealAboveTabBar(profile, in: app)
+        shot("v316-luzhou-recovery", app)
+        profile.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李嗣昭")
+        shot("v316-lisizhao", app)
+    }
+
+    @MainActor func testV316GuanglingDistinguishesActingAndFormalAppointments() {
+        let app = openSearchEvent("广陵奉史氏教", id: "v316_yang_regency")
+        XCTAssertTrue(app.staticTexts["天祐五年五月9日（908）"].exists)
+        openEventGuide("v316_obj_guangling", title: "从杨渥遇害到杨隆演受封，广陵经历了什么", in: app)
+        assertReadingText("经李俨承制领节", also: "910年另见嗣吴王", in: app)
+        let profile = app.buttons["explore_fd_yankeqiu"]
+        revealAboveTabBar(profile, in: app)
+        shot("v316-guangling", app)
+        profile.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "严可求")
+    }
+
+    @MainActor func testV316EarlierYangWoCardShowsHowHeLostPower() {
+        let app = openSearchEvent("杨渥失权与广陵换帅", id: "v54_reign_fd_wu_wo_b")
+        assertReadingText("907年两牙杀其亲信", also: "908年张颢遣纪祥等杀杨渥", in: app)
+        openEventGuide("v316_obj_guangling", title: "从杨渥遇害到杨隆演受封，广陵经历了什么", in: app)
+        assertReadingText("经李俨承制领节", also: "910年另见嗣吴王", in: app)
+        shot("v316-yang-wo-sequence", app)
+    }
+
+    @MainActor func testV316TeaOfficesDistinguishTransportFromTributeQuantity() {
+        let app = openSearchEvent("马殷奏置回图务", id: "v316_tea_offices")
+        openEventGuide("v316_obj_tea", title: "湖南的茶怎样成为商货、贡物与军费", in: app)
+        assertReadingText("民间采茶、跨镇商贩", also: "未列各处茶户", in: app)
+        assertReadingText("二十五万斤是岁贡所列数字", also: "没有逐年交割账册", in: app)
+        shot("v316-chu-tea", app)
+    }
+
+    @MainActor func testV316BaixiangConnectsRolloverAndCivilianDisplacement() {
+        let app = openSearchEvent("王景仁率梁军进屯柏乡", id: "v316_camp")
+        XCTAssertTrue(app.staticTexts["开平四年十二月21日（911）"].exists)
+        shot("v316-baixiang-rollover", app)
+        openEventGuide("v316_obj_baix", title: "深冀借戍怎样演变成柏乡合战", in: app)
+        assertReadingText("魏州仍在梁手", also: "掳走壮丁、杀害老弱", in: app)
+        shot("v316-baixiang-aftermath", app)
+    }
+
+    @MainActor func testV316YonglingReliefConnectsPhysicalEvidenceAndMuseumSource() {
+        let app = openSearchEvent("王建在成都祀南郊", id: "v316_shu_altar")
+        openEventGuide("v316_obj_music", title: "前蜀王建永陵二十四伎乐石刻", in: app)
+        assertReadingText("伎乐浮雕列于棺床腰部", also: "南面居中一对是舞伎", in: app)
+        assertReadingText("具体908年郊祭用过哪些曲子", also: "须另查", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v316_music"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.label.contains("成都博物馆"))
+        shot("v316-yongling-source", app)
+    }
+
+    @MainActor func testV316CalendarAndEraRemainDistinct() {
+        let app = openSearchEvent("所进《永昌历》", id: "v316_calendar")
+        XCTAssertTrue(app.staticTexts["武成二年十月2日（909）"].exists)
+        openEventGuide("v316_obj_ritual", title: "前蜀建国后，怎样定礼仪、历法与储位", in: app)
+        assertReadingText("909年十月初二", also: "武成和后来永平", in: app)
+        shot("v316-shu-calendar", app)
+    }
+
+    @MainActor func testV316YonglingSearchFindsWangJiansTombInChengdu() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("王建永陵")
+        let tomb = app.buttons["search_tomb_v316_yongling"]
+        guard tomb.waitForExistence(timeout: 8) else { return XCTFail("王建永陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["四川省成都市金牛区，成都永陵博物馆。"].exists)
+        assertReadingText("永陵为平地起建的陵墓", also: "二十四伎乐浮雕", in: app)
+        shot("v316-yongling-tomb", app)
+    }
+
+    @MainActor func testV316FiveDynastiesChapterOpensRegionalReading() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        XCTAssertTrue(app.navigationBars["理解五代十国"].waitForExistence(timeout: 5))
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-southern-states-908"]
+        reach(chapter, in: app, attempts: 18)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v316_obj_jiangxi"]
+        revealAboveTabBar(reading, in: app)
+        shot("v316-five-dynasties-chapter", app)
+        reading.tap()
+        assertReadingText("卢光稠在909年归附淮南", also: "两边的职名", in: app)
+    }
+
     @MainActor func testV315WeiboDistinguishesPeopleAndHouseholdsInTheSources() {
         let app = openSearchEvent("魏州牙军及家属遭杀", id: "v315_wei_families")
         XCTAssertTrue(app.staticTexts["天祐三年正月15—16日（906）"].exists)

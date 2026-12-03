@@ -36,6 +36,12 @@ struct DynastyDetailPage: View {
     }
 }
 
+private extension Dynasty {
+    var interpretationTitle: String {
+        name.count == 1 ? "理解\(name)代" : "理解\(name)"
+    }
+}
+
 private struct DynastyInterpretationEntry: View {
     let dynasty: Dynasty
     let profile: DynastyProfile
@@ -43,7 +49,7 @@ private struct DynastyInterpretationEntry: View {
     var body: some View {
         NavigationLink(value: DetailRoute.dynastyInterpretation(dynasty.id)) {
             VStack(alignment: .leading, spacing: 8) {
-                Text("理解\(dynasty.name)代")
+                Text(dynasty.interpretationTitle)
                     .font(.system(.title2, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
                 Text(profile.sections.map(\.title).prefix(3).joined(separator: "、"))
                     .font(.subheadline).foregroundStyle(Theme.text).lineSpacing(4)
@@ -73,7 +79,7 @@ struct DynastyInterpretationPage: View {
                     VStack(alignment: .leading, spacing: 9) {
                         Text("时代专题")
                             .font(.caption.weight(.medium)).foregroundStyle(Theme.cinnabar)
-                        Text("理解\(dynasty.name)代")
+                        Text(dynasty.interpretationTitle)
                             .font(.system(size: 36, weight: .medium, design: .serif)).foregroundStyle(Theme.ink)
                         Text(profile.subtitle)
                             .font(.title3).foregroundStyle(Theme.text).lineSpacing(4)
@@ -134,7 +140,7 @@ struct DynastyInterpretationPage: View {
             }
         }
         .background(Theme.paper)
-        .navigationTitle("理解\(dynasty.name)代")
+        .navigationTitle(dynasty.interpretationTitle)
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(Theme.paper, for: .navigationBar)
         .toolbarBackground(.visible, for: .navigationBar)
