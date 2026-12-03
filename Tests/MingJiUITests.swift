@@ -6736,6 +6736,85 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV329LaterHanSiegeTracksFoodAndLabor() {
+        let app = openSearchEvent("河中存粮渐尽", id: "v329_hezhong_hunger")
+        openEventGuide("v329_obj_siege", title: "围住河中以后，后汉怎样平三镇", in: app)
+        assertReadingText("官军凭州县转运得粮", also: "民夫掘壕筑围", in: app)
+        shot("v329-siege", app)
+    }
+
+    @MainActor func testV329HanCollapseKeepsCivilAndReignYearsVisible() {
+        let app = openSearchEvent("后汉军败于刘子陂", id: "v54_reign_fd_chengyou_b")
+        XCTAssertTrue(app.staticTexts["乾祐三年十一月21日（951）"].exists)
+        openEventGuide("v329_obj_kaifeng", title: "从宫中清洗到澶州拥立", in: app)
+        assertReadingText("官民房屋同遭抢掠", also: "持弓防卫", in: app)
+        assertReadingText("军士用黄旗拥立", also: "次年正月在大梁即位", in: app)
+        shot("v329-kaifeng", app)
+    }
+
+    @MainActor func testV329ZhouTaxReadingConnectsGrainAndMoney() {
+        let app = openSearchEvent("后周即位诏禁仓库额外加收", id: "v329_zhou_granary")
+        XCTAssertTrue(app.staticTexts["广顺元年正月5日（951）"].exists)
+        openEventGuide("v329_obj_accounts", title: "从仓门到市井，后汉的钱粮如何收付", in: app)
+        assertReadingText("官府收纳按八十，支出按七十七", also: "省陌", in: app)
+        shot("v329-accounts", app)
+    }
+
+    @MainActor func testV329MaChuCapitalAndOutlyingPrefecturesHaveSeparatePaths() {
+        let app = openSearchEvent("马希崇向边镐请降", id: "v54_reign_fd_chu_xichong_b")
+        openEventGuide("v329_obj_hunan", title: "马楚亡后，潭州、朗州与桂州去了哪里", in: app)
+        assertReadingText("朗州武平军仍在刘言等手中", also: "南汉又趁势取桂州", in: app)
+        shot("v329-hunan", app)
+    }
+
+    @MainActor func testV329LiaoSourceDatesSeparatelyFromTheCoup() {
+        let app = openSearchEvent("耶律璟即位，辽改元应历", id: "v55_reign_s_liao_muzong_a")
+        XCTAssertTrue(app.staticTexts["应历元年九月8日（951）"].exists)
+        openEventGuide("v329_obj_liao", title: "北汉请援与辽世宗、穆宗的交接", in: app)
+        assertReadingText("九月癸亥", also: "火神淀", in: app)
+        shot("v329-liao", app)
+    }
+
+    @MainActor func testV329BianHaoBiographyConnectsThePetitionAndRelief() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("边镐")
+        let result = app.buttons["search_person_v329_bian_hao"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示边镐") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["开仓以后，边镐如何取得长沙人的一时支持"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("开马氏仓发粟", also: "瀏阳门楼", in: app)
+        shot("v329-bian", app)
+    }
+
+    @MainActor func testV329MaChuOverviewLinksToTheMuseumCoin() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-ma-chu-end-948-951"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v329_obj_coin"]
+        revealAboveTabBar(reading, in: app)
+        shot("v329-coin-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["“天策府宝”鎏金铜钱"].waitForExistence(timeout: 8))
+        assertReadingText("这件为铜质鎏金", also: "铜、铁两种", in: app)
+        shot("v329-coin", app)
+    }
+
     @MainActor func testV328ZhongduDistinguishesArmySurrenderFromCourtSubmission() {
         let app = openSearchEvent("率后晋北军降契丹", id: "v328_zhongdu_surrender")
         XCTAssertTrue(app.staticTexts["开运三年十二月10日（947）"].exists)
