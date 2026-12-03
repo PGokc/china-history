@@ -56,7 +56,9 @@ struct DetailScreen: View {
             }
             Text(o.subtitle).font(.headline).foregroundStyle(Theme.muted)
             Text(o.body).lineSpacing(6)
-            block(o.collectionCategory.detailNoteTitle, o.note)
+            if !o.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                block(o.collectionCategory.detailNoteTitle, o.note)
+            }
             linkedPeople(o.people, opensFamilyForEmperors: false)
             SourcesView(store: store, ids: o.sources)
         }

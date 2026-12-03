@@ -6658,3 +6658,37 @@ if d['version'] >= 262:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V262 PASS: intercalary relief, purchase, unperformed investiture, Lulong handoff, government and five biographies verified')
+
+if d['version'] >= 263:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wuzong')
+ additions = [row for row in records.values() if row['id'].startswith('v289_')]
+ assert len(additions) == 49
+ assert {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert all(row['sortYear'] == 843 and row['sources'] and row['peopleRoles'] for row in additions)
+ assert {row['id'] for row in additions} | {'v43t_zhaoyi'} <= set(ctx['events'])
+ for key, month in [('shi_rescue','正月'),('shi_report','正至二月'),('prin_return','二至三月'),
+                    ('guiyi_reassign','二月'),('guiyi_report','三月'),('campaign','五月'),('edict','九月'),
+                    ('market_diary','六月27日'),('market_annals','八月'),('en_report','七月2日')]:
+  assert records['v289_' + key]['year'] == f'会昌三年{month}（843）'
+ assert '会昌三年十二月（843—844）' == records['v289_taiyuan_pay']['year']
+ assert all(fragment in items['v289_obj_home']['body'] for fragment in ('章敬寺','安定大长公主','定安公主'))
+ assert all(fragment in items['v289_obj_market']['body'] for fragment in ('六月二十七日','八月','一火异记或先后两火'))
+ assert all(fragment in items['v289_obj_diary']['body'] for fragment in ('丁雄万','惟晓','春明门'))
+ assert all(fragment in items['v289_obj_pay']['body'] for fragment in ('两匹','一匹','会昌四年正月'))
+ assert all(fragment in items['v289_obj_orders']['body'] for fragment in ('大小箕村','桑麻田苗'))
+ assert 'v289_edict' in items['v289_obj_orders']['sources']
+ assert all(fragment in items['v288_obj_archives']['body'] for fragment in ('保存旧本','四十卷'))
+ assert 'v289_obj_home' in records['v288_winter_coat']['objects']
+ assert 'v289_obj_diary' in records['v43t_huichang_buddhism']['objects']
+ for pid in ('t_shixiong_tang','t_liuzhen_zhaoyi','t_lihui_tang','t_hehongjing','t_wangzai_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v289_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('home','guiyi','zhaoyi','three','orders','diary','market','pay'):
+  item = items['v289_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V263 PASS: separated return dates, military reassignment reports, source conflicts, temple households, army stipends and five biographies')

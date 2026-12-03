@@ -1,5 +1,5 @@
 {
-  "version": 262,
+  "version": 263,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3900,7 +3900,10 @@
         "v287_chron",
         "v288_ann",
         "v288_chron",
-        "v288_hui"
+        "v288_hui",
+        "v289_chron",
+        "v289_ann",
+        "v287_diary4"
       ],
       "dynasty": "tang"
     },
@@ -29393,7 +29396,7 @@
       "name": "太和公主",
       "call": "宪宗之女，长庆元年赴回鹘和亲",
       "summary": "宪宗之女，长庆年间和亲回鹘。回鹘牙帐失守后随乌介部众在唐北边，多次遣使传递消息，会昌三年归唐。",
-      "note": "史籍亦写作太和长公主，归唐后又有定安封号。",
+      "note": "《资治通鉴》记归朝后封安定大长公主，《新唐书》列传题定安公主，记始封太和。",
       "parent": "t_xianzong",
       "dynasty": "tang",
       "era": "唐宪宗、穆宗时期",
@@ -29408,7 +29411,10 @@
         "v288_hui",
         "v288_princess",
         "v288_ann",
-        "v288_letter"
+        "v288_letter",
+        "v289_ann",
+        "v289_chron",
+        "v289_shi"
       ]
     },
     {
@@ -29720,7 +29726,9 @@
         "v280_liu",
         "v279_chron",
         "v279_jing",
-        "v280_zai"
+        "v280_zai",
+        "v289_chron",
+        "v289_liu"
       ]
     },
     {
@@ -30500,7 +30508,9 @@
         "v287_diary",
         "v287_catalog",
         "v287_culture",
-        "v287_diary2"
+        "v287_diary2",
+        "v287_diary4",
+        "v289_ann"
       ]
     },
     {
@@ -30688,6 +30698,109 @@
         "v286_ann",
         "v285_shi",
         "v287_ann"
+      ]
+    },
+    {
+      "id": "t_shixiong_tang",
+      "name": "石雄",
+      "call": "河东将领，迎太和公主归唐后转赴昭义",
+      "summary": "从徐州军校起家，曾在讨伐李同捷时任职，又因被劾长流白州。复用后从刘沔，会昌三年迎回太和公主，继而参与昭义战事。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v289_shi",
+        "v289_ann",
+        "v289_chron",
+        "v288_mian",
+        "v288_princess",
+        "v289_liu",
+        "v289_zai"
+      ]
+    },
+    {
+      "id": "t_liuzhen_zhaoyi",
+      "name": "刘稹",
+      "call": "刘从谏之侄，争领昭义军务",
+      "summary": "刘从谏去世后，刘稹在昭义军府支持下暂掌军务，请朝廷授节。朝命令其护丧东归，未准接任。844年，刘稹被部将郭谊所杀。",
+      "note": "编年记其父为刘从素。刘从谏是其叔父。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v289_liu",
+        "v289_chron",
+        "v289_ann",
+        "v289_shi",
+        "v289_he",
+        "v289_hui_mission",
+        "v289_edict"
+      ]
+    },
+    {
+      "id": "t_lihui_tang",
+      "name": "李回",
+      "call": "户部侍郎兼御史中丞，会昌三年奉使河朔",
+      "summary": "长庆初进士，又登制科。会昌三年代表朝廷与河朔军镇交涉，昭义平定后入相。",
+      "note": "本名李躔，后来避武宗庙讳改名。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v289_hui_mission",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "id": "t_hehongjing",
+      "name": "何弘敬",
+      "call": "何进滔之子，魏博节度使",
+      "summary": "父死后由军中推领魏博，次年获朝廷授节。会昌三年赐今名，在军事与外交压力下加入对昭义的战争。",
+      "note": "编年在较早条目中沿用弘敬，本纪作重霸，编年作重顺。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v289_he",
+        "v289_ann",
+        "v289_chron",
+        "v289_hui_mission",
+        "v289_zai"
+      ]
+    },
+    {
+      "id": "t_wangzai_tang",
+      "name": "王宰",
+      "call": "忠武节度使，兼掌河阳行营军务",
+      "summary": "王智兴之子，早年随军参加平淄青。会昌三年以忠武军参加对昭义的战争，后又兼河阳行营招讨。",
+      "note": "两《唐书》另可见王晏宰之名。",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v289_zai",
+        "v289_chron",
+        "v289_ann",
+        "v289_he",
+        "v289_edict",
+        "v289_shi"
       ]
     }
   ],
@@ -44839,6 +44952,54 @@
       "title": "《旧唐书》卷一百七十七·崔珙传",
       "url": "https://zh.wikisource.org/wiki/舊唐書/卷177#崔珙",
       "note": "载京兆分水灌田、领盐铁及后来出入。"
+    },
+    {
+      "id": "v289_ann",
+      "title": "《旧唐书》卷十八上·会昌三年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷18上#會昌三年",
+      "note": "记太和公主还京、讨刘稹制、东市火及《宪宗实录》进呈。"
+    },
+    {
+      "id": "v289_chron",
+      "title": "《资治通鉴》卷二百四十七·会昌三年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷247",
+      "note": "记北边战事、昭义继任、三镇交涉、太原出军和犒赐。"
+    },
+    {
+      "id": "v289_liu",
+      "title": "《旧唐书》卷一百六十一·刘从谏",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷161#劉從諫",
+      "note": "记刘从谏卒、郭谊等匿丧、刘稹争领军镇及裴氏。"
+    },
+    {
+      "id": "v289_shi",
+      "title": "《旧唐书》卷一百六十一·石雄",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷161#石雄",
+      "note": "记早年从军、流白州、复用、奉命迎公主与出征昭义。"
+    },
+    {
+      "id": "v289_hui_mission",
+      "title": "《旧唐书》卷一百七十三·李回",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷173#李回",
+      "note": "记科举、历官、河朔奉使、入相及宣宗朝任免。"
+    },
+    {
+      "id": "v289_he",
+      "title": "《旧唐书》卷一百八十一·何弘敬",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷181#進滔子_弘敬",
+      "note": "记何进滔子袭魏博、赐名及出兵昭义。"
+    },
+    {
+      "id": "v289_zai",
+      "title": "《新唐书》卷一百七十二·王宰",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷172#智興子_晏宰",
+      "note": "王宰为王智兴之子，亦见名晏宰，传载从军及出镇。"
+    },
+    {
+      "id": "v289_edict",
+      "title": "李德裕《讨刘稹制》",
+      "url": "https://www.shidianguji.com/zh/book/SK2274/chapter/1m12vj6pc38y1",
+      "note": "《会昌一品集》存其制文，可查官军纪律和保护田宅的条款。"
     }
   ],
   "relations": [
@@ -51728,16 +51889,43 @@
       "id": "v43t_zhaoyi",
       "year": "843—844年",
       "title": "泽潞战争",
-      "body": "刘从谏死后刘稹据昭义军求承袭，武宗采李德裕等意见进讨，借军事与地方分化终结其抗命。",
-      "impact": "中央再次阻止一镇自行继承，但不同藩镇受到的控制仍不相同。",
+      "body": "843年刘从谏死，侄刘稹暂领昭义并请授节，武宗未准。李回奉命宣慰河朔，成德、魏博与邻镇先后参加战事。次年郭谊杀刘稹，石雄奉命赴潞受降。",
+      "impact": "这场战争横跨两年。昭义前后两次继任办法、唐廷与河朔各镇交涉、民户受战事波及的经历，可沿各分条阅读。",
       "kind": "历史事件",
       "category": "军事",
       "people": [
         "t_wuzong",
-        "t_lideyu"
+        "t_lideyu",
+        "t_liucongjian",
+        "t_liuzhen_zhaoyi",
+        "t_shixiong_tang",
+        "t_lihui_tang",
+        "t_hehongjing",
+        "t_wangzai_tang"
       ],
       "sources": [
-        "v43t_jts18a"
+        "v43t_jts18a",
+        "v289_ann",
+        "v289_chron",
+        "v289_liu",
+        "v289_shi",
+        "v289_edict"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "拒授节并布置讨昭义",
+        "t_lideyu": "议昭义继任和用兵",
+        "t_liucongjian": "昭义前节度使",
+        "t_liuzhen_zhaoyi": "请节未得，后为部将所杀",
+        "t_shixiong_tang": "先领行营，后赴潞受降",
+        "t_lihui_tang": "奉使河朔",
+        "t_hehongjing": "魏博出军",
+        "t_wangzai_tang": "忠武军兼河阳行营"
+      },
+      "objects": [
+        "v289_obj_zhaoyi",
+        "v289_obj_three",
+        "v289_obj_orders",
+        "v289_obj_pay"
       ]
     },
     {
@@ -51761,7 +51949,8 @@
         "t_ennin": "在行记中记录会昌宗教限制"
       },
       "objects": [
-        "v287_obj_ennin"
+        "v287_obj_ennin",
+        "v289_obj_diary"
       ]
     },
     {
@@ -151116,10 +151305,12 @@
         "v277_b",
         "v277_hui",
         "v288_princess",
-        "v288_hui"
+        "v288_hui",
+        "v289_ann"
       ],
       "objects": [
-        "v288_obj_letters"
+        "v288_obj_letters",
+        "v289_obj_home"
       ]
     },
     {
@@ -153877,10 +154068,13 @@
       "sources": [
         "v279_chron",
         "v279_jing",
-        "v280_liu"
+        "v280_liu",
+        "v289_chron",
+        "v289_liu"
       ],
       "objects": [
-        "v277_obj_hebei"
+        "v277_obj_hebei",
+        "v289_obj_zhaoyi"
       ]
     },
     {
@@ -155374,10 +155568,12 @@
       },
       "sources": [
         "v282_chron",
-        "v280_wen"
+        "v280_wen",
+        "v289_shi"
       ],
       "objects": [
-        "v282_obj_weibo"
+        "v282_obj_weibo",
+        "v289_obj_home"
       ]
     },
     {
@@ -157042,7 +157238,8 @@
         "v283_wen",
         "v282_chron",
         "v283_wei",
-        "v283_dey"
+        "v283_dey",
+        "v289_chron"
       ],
       "objects": [
         "v283_obj_weizhou"
@@ -157070,7 +157267,8 @@
       "sources": [
         "v282_chron",
         "v283_wei",
-        "v283_dey"
+        "v283_dey",
+        "v289_chron"
       ],
       "objects": [
         "v283_obj_weizhou"
@@ -161629,9 +161827,12 @@
       },
       "sources": [
         "v288_ann",
-        "v288_chron"
+        "v288_chron",
+        "v289_he"
       ],
-      "objects": []
+      "objects": [
+        "v289_obj_three"
+      ]
     },
     {
       "id": "v288_huichang_era",
@@ -161832,9 +162033,12 @@
       },
       "sources": [
         "v288_ann",
-        "v288_chron"
+        "v288_chron",
+        "v289_he"
       ],
-      "objects": []
+      "objects": [
+        "v289_obj_three"
+      ]
     },
     {
       "id": "v288_monthly_records",
@@ -162481,11 +162685,13 @@
       "sources": [
         "v288_ann",
         "v288_chron",
-        "v288_hui"
+        "v288_hui",
+        "v289_chron"
       ],
       "objects": [
         "v288_obj_food",
-        "v288_obj_roads"
+        "v288_obj_roads",
+        "v289_obj_guiyi"
       ]
     },
     {
@@ -162650,10 +162856,13 @@
       },
       "sources": [
         "v288_chron",
-        "v288_princess"
+        "v288_princess",
+        "v289_ann",
+        "v289_chron"
       ],
       "objects": [
-        "v288_obj_letters"
+        "v288_obj_letters",
+        "v289_obj_home"
       ]
     },
     {
@@ -162824,6 +163033,1266 @@
       "objects": [
         "v288_obj_lulong"
       ]
+    },
+    {
+      "id": "v289_new_year",
+      "year": "会昌三年正月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "武宗因边军在外停元日朝会",
+      "body": "元日原有大朝会，武宗本纪记当年因军队尚在野外，停办元会。",
+      "impact": "这是当年宫廷节仪的变动。公主归朝时另有百官奉诏出迎的安排。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_home"
+      ]
+    },
+    {
+      "id": "v289_shi_rescue",
+      "year": "会昌三年正月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "石雄在塞外战事中迎回太和公主",
+      "body": "刘沔部将石雄出塞与乌介部交战，迎得太和公主归唐。编年将此事系于正月庚子。",
+      "impact": "先有塞外迎回，再有河东奏捷和长安入觐。乌介此后仍见于北边记载。",
+      "people": [
+        "t_shixiong_tang",
+        "t_taihe_princess",
+        "t_liumian_tang",
+        "t_ujie_khagan",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_shixiong_tang": "从河东出塞迎公主",
+        "t_taihe_princess": "随唐军回塞内",
+        "t_liumian_tang": "河东主帅",
+        "t_ujie_khagan": "率部离战地",
+        "t_wuzong": "在位时接报"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_shi",
+        "v288_hui"
+      ],
+      "objects": [
+        "v289_obj_home"
+      ]
+    },
+    {
+      "id": "v289_shi_report",
+      "year": "会昌三年正至二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "河东奏回鹘战事，石雄获擢升",
+      "body": "河东上奏战果及迎回太和公主，石雄随后任天德军防御使。武宗本纪将奏报记在二月。",
+      "impact": "奏报中的战果为唐军统计。公主此时已归唐营，后来才到京。",
+      "people": [
+        "t_liumian_tang",
+        "t_shixiong_tang",
+        "t_taihe_princess",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liumian_tang": "以河东奏捷",
+        "t_shixiong_tang": "因迎回公主受擢",
+        "t_taihe_princess": "奏报涉及归朝行程",
+        "t_wuzong": "接奏任官"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v289_shi"
+      ],
+      "objects": [
+        "v289_obj_home"
+      ]
+    },
+    {
+      "id": "v289_guiyi_reassign",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "唐廷停归义军，令部众分隶诸道",
+      "body": "李思忠请携数位归附首领赴京，唐廷随后下停归义军之命，安排所属士卒分隶诸道并优给粮赐。",
+      "impact": "分隶是朝廷的安置命令。三月所载河东军报显示，一批士卒抗拒分隶，遭到杀害。",
+      "people": [
+        "t_wenmosi",
+        "t_wuzong",
+        "t_liumian_tang"
+      ],
+      "peopleRoles": {
+        "t_wenmosi": "请与数人赴阙",
+        "t_wuzong": "下停军分隶之命",
+        "t_liumian_tang": "其后上报部众拒命"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v288_hui"
+      ],
+      "objects": [
+        "v289_obj_guiyi"
+      ]
+    },
+    {
+      "id": "v289_jiaofang",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "朝廷申令禁在六坊内立私庙",
+      "body": "朝廷对若干京城坊内立官员私家祭祀庙宇的做法重新定界。武宗本纪记六坊内不许，偏坊先前已有的可以保留。",
+      "impact": "此处私庙为私家祭祖设施，和圆仁日记所记寺院住僧是不同事务。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_kyrgyz_horses",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "黠戛斯使者注吾合索入朝献马",
+      "body": "黠戛斯遣注吾合索献名马二匹，唐廷由太仆卿赵蕃宴劳，武宗随后接见。",
+      "impact": "使团到京有编年可循。随后讨论册命、安西和北庭，各有独立议程。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_home"
+      ]
+    },
+    {
+      "id": "v289_anxi_debate",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "议安西、北庭时，朝臣追问驻军粮运",
+      "body": "武宗想通过黠戛斯接洽安西、北庭。李德裕等以路远、须置戍兵、粮食不知从何处运输为由劝止。",
+      "impact": "奏议留下对人员和供给成本的判断。议案当时停止。",
+      "people": [
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lideyu": "奏陈驻兵和输粮困难",
+        "t_wuzong": "听议后停止"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_guiyi"
+      ]
+    },
+    {
+      "id": "v289_gong_out",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "崔珙离开相位，任右仆射",
+      "body": "编年记中书侍郎、同平章事崔珙罢为右仆射。本传把罢相与会昌年间对旧事的追究相连。",
+      "impact": "崔珙的前任盐铁转运和后来升贬可沿本传读。会昌三年另一位崔姓宰相崔铉在五月入相。",
+      "people": [
+        "t_cuigong_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_cuigong_tang": "罢相转任右仆射",
+        "t_wuzong": "在位时改任"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_he_named",
+      "year": "会昌三年二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "魏博节度使获赐名何弘敬",
+      "body": "编年在本年二月记赐名弘敬。史书对赐名前本名称呼不同，武宗本纪作重霸，编年作重顺。",
+      "impact": "何进滔去世后军中推其子，次年朝廷给节度，赐名又在会昌三年。",
+      "people": [
+        "t_hehongjing",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_hehongjing": "魏博在任时获赐名",
+        "t_wuzong": "赐名弘敬"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_he"
+      ],
+      "objects": [
+        "v289_obj_three",
+        "v289_obj_zhaoyi"
+      ]
+    },
+    {
+      "id": "v289_prin_return",
+      "year": "会昌三年二至三月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "太和公主入长安，朝廷迎谒改封",
+      "body": "公主抵京，百官在章敬寺前奉迎。她到光顺门易服上表，武宗遣人慰劳，随后入宫。",
+      "impact": "编年系二月并作安定大长公主，武宗本纪系三月，《新唐书》列传题定安公主。",
+      "people": [
+        "t_taihe_princess",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_taihe_princess": "入朝并改封",
+        "t_wuzong": "命百官迎接"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v288_princess"
+      ],
+      "objects": [
+        "v289_obj_home"
+      ]
+    },
+    {
+      "id": "v289_kyrgyz_envoy",
+      "year": "会昌三年三月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "赵蕃获命安抚黠戛斯，另议册命",
+      "body": "唐廷命赵蕃为安抚使，李德裕奉命起草给黠戛斯可汗的书信。书中提出遣使通意，待回奏之后再行册礼。",
+      "impact": "命使和完成礼仪须分别确认；书中援引同姓的外交语言，不能充当双方家族谱系的实证。",
+      "people": [
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lideyu": "奉命草书",
+        "t_wuzong": "命赵蕃为使"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_guiyi_report",
+      "year": "会昌三年三月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "刘沔奏报归义军拒绝分隶后遭杀",
+      "body": "《资治通鉴》载河东刘沔奏称，三千余士卒和四十三名首领拒绝改隶，皆遭杀害。",
+      "impact": "数目来自唐军奏报。同条另报幽州接收人数，各有自己的群体范围，不能相加为一批。",
+      "people": [
+        "t_liumian_tang",
+        "t_wenmosi",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liumian_tang": "向朝廷具奏",
+        "t_wenmosi": "此前归义军主将",
+        "t_wuzong": "在位时收到河东军报"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_guiyi"
+      ]
+    },
+    {
+      "id": "v289_weizhou_review",
+      "year": "会昌三年三月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李德裕重论维州旧案，悉怛谋获追赠",
+      "body": "李德裕上奏重述当年悉怛谋归附而被送还吐蕃，希望朝廷给予追赠。武宗追赠悉怛谋为右卫将军。",
+      "impact": "这是一方当事人十余年后递交的申论，原决策还须和文宗朝当时的议论互读。",
+      "people": [
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lideyu": "递交重论维州之奏",
+        "t_wuzong": "下追赠之命"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": [
+        "v283_obj_weizhou"
+      ]
+    },
+    {
+      "id": "v289_liu_money",
+      "year": "会昌三年春间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "昭义牙府曾从马牧、商旅和盐铁取给",
+      "body": "编年在叙刘从谏末年时，追记昭义有马牧与盐铁方面的收益，也有富商得牙职而经商牟利。",
+      "impact": "概括来自编年对此前事务的回叙。史书附有财用数额，但缺少逐笔账簿，难求准确实收。",
+      "people": [
+        "t_liucongjian",
+        "t_liuzhen_zhaoyi",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liucongjian": "任内军府经营",
+        "t_liuzhen_zhaoyi": "继任所面对的军府",
+        "t_wuzong": "在位时所见昭义局势"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_liu"
+      ],
+      "objects": [
+        "v289_obj_zhaoyi"
+      ]
+    },
+    {
+      "id": "v289_liu_dies",
+      "year": "会昌三年四月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "昭义节度使刘从谏去世，初未公开发丧",
+      "body": "刘从谏病重时，昭义军府已布置接掌事宜。其死后郭谊等匿丧，刘稹在军府支持下权领。",
+      "impact": "病中预做安排、死亡、公开发丧各有时间。编年记刘稹生父刘从素，刘从谏是他的叔父。",
+      "people": [
+        "t_liucongjian",
+        "t_liuzhen_zhaoyi",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liucongjian": "去世前安排镇务",
+        "t_liuzhen_zhaoyi": "侄，权掌军务",
+        "t_wuzong": "此后处置昭义交接"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_liu"
+      ],
+      "objects": [
+        "v289_obj_zhaoyi"
+      ]
+    },
+    {
+      "id": "v289_zhen_claim",
+      "year": "会昌三年四至五月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘稹请领昭义，朝命护丧赴洛",
+      "body": "刘稹一方希望朝廷认可留后并给符节。武宗命其护送刘从谏丧柩赴洛阳、听候处置，刘稹未奉行。",
+      "impact": "敬宗时刘从谏先暂领、后来获节度；这一次军府的推举未获同样认可。",
+      "people": [
+        "t_liuzhen_zhaoyi",
+        "t_liucongjian",
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liuzhen_zhaoyi": "昭义暂领，求正式授节",
+        "t_liucongjian": "此前的昭义节度使",
+        "t_lideyu": "议如何处置刘稹",
+        "t_wuzong": "命护丧归洛"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_liu"
+      ],
+      "objects": [
+        "v289_obj_zhaoyi",
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_zhen_debate",
+      "year": "会昌三年五月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "昭义继任廷议出现亲王遥领与出兵两案",
+      "body": "部分廷臣倾向以亲王遥领，给镇中缓办的余地。李德裕强调昭义地近京畿，应及时处置，武宗支持用兵。",
+      "impact": "亲王遥领在前已有施用，军府实掌和名义领衔各有其人。此处仍是廷议中的方案。",
+      "people": [
+        "t_lideyu",
+        "t_liuzhen_zhaoyi",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lideyu": "主张及时处置",
+        "t_liuzhen_zhaoyi": "交接争议所涉人",
+        "t_wuzong": "裁决出兵"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_zhaoyi",
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_campaign",
+      "year": "会昌三年五月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "朝廷削刘稹官爵，命诸镇讨昭义",
+      "body": "编年五月记削刘稹官爵，并分派成德、魏博等镇及邻近军镇承担行营事务。",
+      "impact": "武宗本纪在九月录载相关制书。命兵和本纪录制的月次分开列出。",
+      "people": [
+        "t_wuzong",
+        "t_liuzhen_zhaoyi",
+        "t_hehongjing",
+        "t_wangzai_tang"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "下令诸镇出兵",
+        "t_liuzhen_zhaoyi": "被削官爵",
+        "t_hehongjing": "魏博受命",
+        "t_wangzai_tang": "忠武军参战"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_liu"
+      ],
+      "objects": [
+        "v289_obj_orders",
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_procession",
+      "year": "会昌三年五月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "武宗限诸道长官的随身人员数",
+      "body": "本纪记节度使随身人员不得过六十人，观察使四十人，经略使、都护三十人。",
+      "impact": "这些是朝廷对不同地方官职随身人员设置的上限。实际人数还需核对军府名册。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_temple_construction",
+      "year": "会昌三年五月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "长安营造望仙设施",
+      "body": "武宗本纪在本年记营建望仙观，编年另见望仙台的写法。",
+      "impact": "纪传写宫廷营造时用名不同。把它同后来寺院查检并读，可见京城同时存在的多类宗教活动。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_qiu_leaves",
+      "year": "会昌三年六月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "仇士良致仕，退出神策军权中心",
+      "body": "编年记仇士良在六月致仕。本纪与圆仁日记还在这一月记载其去世。",
+      "impact": "致仕与死亡是两项记录。此前仇士良参与文武两朝交接，掌军时的经历可由人物页回读。",
+      "people": [
+        "t_qiushiliang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_qiushiliang": "去职，另有去世记载",
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v287_diary4"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_buddhist_texts",
+      "year": "会昌三年六月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "圆仁记长安焚佛教章疏",
+      "body": "圆仁日记六月条转述皇帝命焚若干佛教章疏，记述中见《涅槃》相关疏文。",
+      "impact": "这里是当年针对佛书的消息。寺院查籍与会昌五年的大规模废寺有不同时间。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "记寺中所得消息",
+        "t_wuzong": "在位时发生"
+      },
+      "sources": [
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_shenlong_fire",
+      "year": "会昌三年六月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "武宗本纪记神龙寺失火",
+      "body": "武宗本纪在六月记录神龙寺火。圆仁同月也记录京中寺院、草场或市场起火的消息。",
+      "impact": "先按各史料所用地名分别记。东市和神龙寺应分条阅读。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "日记另记京中火情",
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann",
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_market"
+      ]
+    },
+    {
+      "id": "v289_market_diary",
+      "year": "会昌三年六月27日（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "圆仁记长安东市失火，波及市肆货物",
+      "body": "圆仁六月二十七日写东市失火，提到烧到市肆和货物，日记还记有当时估计的受损家数。",
+      "impact": "本纪八月也记东市火。现有文字不足以确认两条是否同一场火，其所载数额亦无逐户清单可校。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "日记载东市所闻",
+        "t_wuzong": "在位时发生"
+      },
+      "sources": [
+        "v287_diary4",
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_market"
+      ]
+    },
+    {
+      "id": "v289_en_report",
+      "year": "会昌三年七月2日（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "圆仁具牒登记寺中同住的僧人与行者",
+      "body": "圆仁记七月二日奉命验寺中住户，具牒报自己、惟正、惟晓及行者丁雄万的身份。",
+      "impact": "这份住处名单是圆仁的个人记录，保存了寺院如何应对查籍。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "在日记中录下住处人员",
+        "t_wuzong": "在位时长安查籍"
+      },
+      "sources": [
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_lihui_depart",
+      "year": "会昌三年七月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "御史中丞李回奉命宣慰河朔",
+      "body": "朝廷派李回赴河朔商议昭义之役，向魏博、成德等镇说明朝廷对节度继承的裁决和用兵意向。",
+      "impact": "奉使任命的范围、两镇出兵进度和对幽州的协调，可对读编年与李回传。",
+      "people": [
+        "t_lihui_tang",
+        "t_hehongjing",
+        "t_zhangzhongwu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lihui_tang": "以御史中丞奉使",
+        "t_hehongjing": "魏博节帅受宣慰",
+        "t_zhangzhongwu": "传记记有协调之事",
+        "t_wuzong": "遣使"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v289_hui_mission"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_lu_recruit",
+      "year": "会昌三年七月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "卢钧受昭义招抚差遣",
+      "body": "时在山南东道的卢钧获命承办昭义招抚，朝廷在出兵过程中也布置接触、安抚事宜。",
+      "impact": "招抚职衔体现朝廷对地方接收的安排，不能据任命推当时已入潞州。",
+      "people": [
+        "t_lujun_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lujun_tang": "受昭义招抚差遣",
+        "t_wuzong": "下任命"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_orders"
+      ]
+    },
+    {
+      "id": "v289_shi_deputy",
+      "year": "会昌三年七月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "昭义行营先以石雄为李彦佐之副",
+      "body": "李彦佐受行营任命而行程延缓，朝廷先让石雄协助。石雄此前奉命任天德军防御使。",
+      "impact": "任副使和后来实际接替各有阶段，诸书对职衔和月次并不完全相同。",
+      "people": [
+        "t_shixiong_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_shixiong_tang": "由北边转参与昭义行营",
+        "t_wuzong": "命石雄为副"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_shi"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_weixiao_burial",
+      "year": "会昌三年七月下旬（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "惟晓病逝，圆仁向寺院递牒求葬地",
+      "body": "惟晓久病于长安，七月二十四日去世。圆仁记次日为墓地向寺中执事具牒，后来葬于春明门外一带。",
+      "impact": "从申文到出城安葬中留下时间和地点，墓地的精确位置未能据此确认。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "记同住弟子的病逝和安葬",
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_chen_out",
+      "year": "会昌三年八月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "陈夷行外任河中",
+      "body": "此前参与回鹘赈粮和前朝宰相处分等朝议的陈夷行，离中枢出任河中节度使。",
+      "impact": "河中调任可接续阅读会昌初年陈夷行再次入相的条目。",
+      "people": [
+        "t_chenyixing",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_chenyixing": "外任河中",
+        "t_wuzong": "任命方镇节帅"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_ennin_home",
+      "year": "会昌三年八月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "圆仁向长安的新罗出身军官打听归国",
+      "body": "圆仁八月到访永昌坊，向新罗出身的神策军官李元佐等求助，希望得到归国的途径。",
+      "impact": "私人求助经过日记可查。正式获许出城和后来渡海归国各有后续行程。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "亲记在长安求助经过",
+        "t_wuzong": "在位时圆仁居京"
+      },
+      "sources": [
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_market_annals",
+      "year": "会昌三年八月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "武宗本纪记长安东市火",
+      "body": "武宗本纪将东市火列于八月。东市也是圆仁当年日记提到发生火灾的地点。",
+      "impact": "本纪与日记的月次不同，单凭地点吻合无法判定是否同一场火。",
+      "people": [
+        "t_wuzong",
+        "t_ennin"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时京城失火",
+        "t_ennin": "同年六月日记另记东市火"
+      },
+      "sources": [
+        "v289_ann",
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_market"
+      ]
+    },
+    {
+      "id": "v289_he_moves",
+      "year": "会昌三年八月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王宰获命取道魏境，何弘敬继而出兵",
+      "body": "编年叙朝廷命忠武军王宰经魏博趋磁，何弘敬随后上报渡漳出兵。",
+      "impact": "读魏博表态时需分清收到朝命、上奏意向与实际动兵三步。",
+      "people": [
+        "t_hehongjing",
+        "t_wangzai_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_hehongjing": "上报魏博出军",
+        "t_wangzai_tang": "奉命取道魏境",
+        "t_wuzong": "调动诸镇"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_zai",
+        "v289_he",
+        "v289_hui_mission"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_battle_report",
+      "year": "会昌三年八月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "科斗寨受攻，河阳告急",
+      "body": "编年记昭义将薛茂卿攻陷科斗寨，河阳方面告急。此后朝廷重新安排河阳的供饷与行营差遣。",
+      "impact": "各军早期报告的兵力和伤亡来自当事方叙述，宜与后来围绕天井关的进退合读。",
+      "people": [
+        "t_liuzhen_zhaoyi",
+        "t_wuzong",
+        "t_wangzai_tang"
+      ],
+      "peopleRoles": {
+        "t_liuzhen_zhaoyi": "薛茂卿所属昭义军",
+        "t_wuzong": "在位时接战报",
+        "t_wangzai_tang": "此后兼领河阳行营"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_orders"
+      ]
+    },
+    {
+      "id": "v289_edict",
+      "year": "会昌三年九月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "讨刘稹制申明保护民居、坟墓和田苗",
+      "body": "武宗本纪录制书，申明官军不得毁坏民居、侵掘坟墓、擒执平民，并对原户桑麻、田苗加以保护。",
+      "impact": "文书可以说明朝廷对军纪的要求，十一月编年仍见战事中有焚村记录。",
+      "people": [
+        "t_wuzong",
+        "t_lideyu",
+        "t_wangzai_tang",
+        "t_liuzhen_zhaoyi"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "发布制书",
+        "t_lideyu": "奉命起草制文",
+        "t_wangzai_tang": "前线将领",
+        "t_liuzhen_zhaoyi": "制书所讨"
+      },
+      "sources": [
+        "v289_ann",
+        "v289_edict",
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_orders"
+      ]
+    },
+    {
+      "id": "v289_zai_heyang",
+      "year": "会昌三年九月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王宰兼管河阳行营，地方另有人筹饷",
+      "body": "王茂元去世后，朝廷以王宰兼河阳行营军务，敬昕办理地方供馈。",
+      "impact": "领兵和供给并置，由不同官员经办。河阳因近东都，也牵涉洛阳的防守。",
+      "people": [
+        "t_wangzai_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wangzai_tang": "兼行营军务",
+        "t_wuzong": "调整河阳及行营差遣"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_zai"
+      ],
+      "objects": [
+        "v289_obj_orders",
+        "v289_obj_pay"
+      ]
+    },
+    {
+      "id": "v289_shi_replaces",
+      "year": "会昌三年秋间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "石雄接替李彦佐经办昭义行营",
+      "body": "编年秋间记用石雄代李彦佐，接手原由李彦佐领办的行营事务。",
+      "impact": "纪传关于正式招讨职衔及月份有异，行动与任官记载适合分开读。",
+      "people": [
+        "t_shixiong_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_shixiong_tang": "从副手接替主将",
+        "t_wuzong": "调整行营人员"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_shi"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_monk_registry",
+      "year": "会昌三年秋间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "圆仁记长安查校僧籍，涉及名册与居处",
+      "body": "圆仁记查验僧尼资格和名册，缺名者面临还俗。他此前也记寺院清点一房住户。",
+      "impact": "日记保存圆仁居处和所得消息。各地实行时间和人数需另据地方材料。",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_ennin": "在长安记录僧籍查验",
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v287_diary4"
+      ],
+      "objects": [
+        "v289_obj_diary"
+      ]
+    },
+    {
+      "id": "v289_archives_finish",
+      "year": "会昌三年十月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "李绅监修进呈新修《宪宗实录》四十卷",
+      "body": "武宗本纪记李绅监修、史官郑亚等进新修《宪宗实录》四十卷。此前奉诏重修时已要求保留旧本。",
+      "impact": "进书条明记新本卷数。旧本是否在此时同时进呈，不能仅由旧诏确定。",
+      "people": [
+        "t_lishen_tang",
+        "t_wuzong",
+        "t_chenyixing"
+      ],
+      "peopleRoles": {
+        "t_lishen_tang": "监修进书",
+        "t_wuzong": "受进书",
+        "t_chenyixing": "曾参与旧本修撰"
+      },
+      "sources": [
+        "v289_ann"
+      ],
+      "objects": [
+        "v288_obj_archives"
+      ]
+    },
+    {
+      "id": "v289_shi_award",
+      "year": "会昌三年十月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "石雄战报至朝，赐帛分给军中",
+      "body": "编年载石雄接替李彦佐后攻取五寨；十月武宗在朝议中称许。石雄将受赐之帛分给部属。",
+      "impact": "军功报告和朝廷受报各有时点。分帛记在编年石雄受赏之下。",
+      "people": [
+        "t_shixiong_tang",
+        "t_wuzong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_shixiong_tang": "上报战果，获赐后分帛",
+        "t_wuzong": "论功加赏",
+        "t_lideyu": "在朝参与议论"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_shi"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_lishi_he_dong",
+      "year": "会昌三年十月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘沔调义成，李石接河东",
+      "body": "朝廷调河东刘沔赴义成，以曾任荆南节度使的李石接掌河东。",
+      "impact": "编年将调任与幽州、河东两帅不协相连。传记因纪事重点不同，所述调任因由尚须互证。",
+      "people": [
+        "t_liumian_tang",
+        "t_lishi_wenzong",
+        "t_zhangzhongwu",
+        "t_lihui_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liumian_tang": "由河东移义成",
+        "t_lishi_wenzong": "接河东节度",
+        "t_zhangzhongwu": "前此参与北边军务",
+        "t_lihui_tang": "曾奉使协调",
+        "t_wuzong": "调任两地军帅"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v288_mian",
+        "v289_hui_mission"
+      ],
+      "objects": [
+        "v289_obj_pay",
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_official_cost",
+      "year": "会昌三年十一月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "朝廷命吏部逐条论减冗官",
+      "body": "本纪记吏部奉命条列应减官员。官籍厘核涉及各地官额和长期俸给。",
+      "impact": "这一年所见是核议之命，后来裁减时另有数额，不能将后来的统计提前。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_ann"
+      ],
+      "objects": [
+        "v288_obj_archives"
+      ]
+    },
+    {
+      "id": "v289_tangut_six",
+      "year": "会昌三年十一月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "灵、夏等六道以兖王领衔安抚党项",
+      "body": "盐州、邠宁先后上报边情。李德裕请以皇子统六道，朝廷以兖王李岐挂衔，命李回为副、郑亚办判官事务。",
+      "impact": "衔称所及有诸道和百姓。编年载李回为副，皇子是否亲到州镇还需另据行程。",
+      "people": [
+        "t_lihui_tang",
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lihui_tang": "受安抚党项副使之命",
+        "t_lideyu": "奏请跨镇协调",
+        "t_wuzong": "任兖王领衔"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": [
+        "v289_obj_three"
+      ]
+    },
+    {
+      "id": "v289_annam_work",
+      "year": "会昌三年冬间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "安南修城役引发军士作乱",
+      "body": "编年记安南经略使武浑役将士修城，军士作乱，焚城楼、劫府库。武浑奔广州，监军段士则随后安抚军众。",
+      "impact": "修城用人、军众举动和地方权力接手是连续的三件事。编年未留修城工役簿。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": []
+    },
+    {
+      "id": "v289_zai_pass",
+      "year": "会昌三年十一至十二月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "天井关在昭义与王宰军间反复得失",
+      "body": "编年十一月先载王宰取天井关、再记昭义军一度复关及陵川之战。武宗本纪十二月又记王宰奏收天井关。",
+      "impact": "月次和奏报有各自叙事节奏。这几条不可简写成同一日永久易手。",
+      "people": [
+        "t_wangzai_tang",
+        "t_liuzhen_zhaoyi",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wangzai_tang": "忠武军争天井关",
+        "t_liuzhen_zhaoyi": "所属昭义军一度复关",
+        "t_wuzong": "收到前线军报"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_zai"
+      ],
+      "objects": [
+        "v289_obj_orders"
+      ]
+    },
+    {
+      "id": "v289_villages_burn",
+      "year": "会昌三年十一月（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "天井关战事波及大小箕村",
+      "body": "编年记王宰所部取关后焚大小箕村。此前制书对破坏民居与擒执平民有禁令。",
+      "impact": "记载能确认村庄卷入战争，受损住宅、田亩和人口无详册。",
+      "people": [
+        "t_wangzai_tang",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wangzai_tang": "所部在此期间进军",
+        "t_wuzong": "此前下有保护民居制书"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_edict"
+      ],
+      "objects": [
+        "v289_obj_orders"
+      ]
+    },
+    {
+      "id": "v289_zhen_offer",
+      "year": "会昌三年冬间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "李石收到昭义来书，朝廷议受降条件",
+      "body": "刘稹遣人携李恬信致李石，提出归命并护刘从谏之丧赴洛。李石上闻，李德裕请须刘稹正式到境请罪，再派人接纳。",
+      "impact": "来信和唐廷同意的接纳办法分别可见，尚未达成当年受降。",
+      "people": [
+        "t_liuzhen_zhaoyi",
+        "t_lishi_wenzong",
+        "t_lideyu",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_liuzhen_zhaoyi": "遣人致书",
+        "t_lishi_wenzong": "收到书信后上闻",
+        "t_lideyu": "议接纳条件",
+        "t_wuzong": "采纳奏议"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_liu"
+      ],
+      "objects": [
+        "v289_obj_zhaoyi"
+      ]
+    },
+    {
+      "id": "v289_taiyuan_pay",
+      "year": "会昌三年十二月（843—844）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "太原出征军士例给两匹绢，临行只发一匹",
+      "body": "编年记河东出军有给绢旧例，府库不足，节度使李石取私绢相助，每名军士临行实得一匹。",
+      "impact": "犒赐争执发生在岁末。后来的杨弁兵变另系会昌四年正月。",
+      "people": [
+        "t_lishi_wenzong",
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_lishi_wenzong": "河东府库不足时筹绢",
+        "t_wuzong": "在位时命河东发军"
+      },
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ],
+      "objects": [
+        "v289_obj_pay"
+      ]
+    },
+    {
+      "id": "v289_mountain_rain",
+      "year": "会昌三年秋间（843）",
+      "sortYear": 843,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "河州附近大风与溪谷涨水伴随吐蕃内战",
+      "body": "编年叙吐蕃内战时记河州一带飞沙、大风、溪谷水涨，并记战斗期间有人溺亡。",
+      "impact": "这则材料以战事为主。灾时地貌和行军受阻可据文概知，民户受灾人数及田地损失无详载。",
+      "people": [
+        "t_wuzong"
+      ],
+      "peopleRoles": {
+        "t_wuzong": "在位时所记"
+      },
+      "sources": [
+        "v289_chron"
+      ],
+      "objects": []
     }
   ],
   "objects": [
@@ -173985,18 +175454,20 @@
       "people": [
         "t_wuzong",
         "t_lideyu",
-        "t_chenyixing"
+        "t_chenyixing",
+        "t_lishen_tang"
       ],
       "symbol": "doc.text",
       "image": null,
       "dynasties": [
         "tang"
       ],
-      "body": "旧本和新本为何须同时进呈\n\n陈夷行在文宗朝参与修《宪宗实录》。会昌元年武宗诏史官重修，又令勿改坏旧本，待新本完成一同进呈。旧本、重修本的关系在诏令中明确。\n\n朝廷又怎样安排日常记录\n\n中书先奏宰相按月修时政记送史馆；岁末提交实录书写办法，强调公开听闻和可查诏案，认为传闻和来自家藏的密疏不宜据入官史。\n\n谁受这套规则影响\n\n《旧唐书》记史臣批评李德裕欲删父亲李吉甫的负面事迹。诏令是可核的书写规则，编者的解释须同当时政治处境与改修动机一起对读。",
+      "body": "旧本和新本为何须同时进呈\n\n陈夷行在文宗朝参与修《宪宗实录》。会昌元年武宗诏史官重修，又令勿改坏旧本，待新本完成一同进呈。旧本、重修本的关系在诏令中明确。\n\n朝廷又怎样安排日常记录\n\n中书先奏宰相按月修时政记送史馆；岁末提交实录书写办法，强调公开听闻和可查诏案，认为传闻和来自家藏的密疏不宜据入官史。\n\n谁受这套规则影响\n\n《旧唐书》记史臣批评李德裕欲删父亲李吉甫的负面事迹。诏令是可核的书写规则，编者的解释须同当时政治处境与改修动机一起对读。\n\n新修本何时送进宫\n\n会昌三年十月，本纪记李绅监修、郑亚等进新修《宪宗实录》四十卷。早先诏令要求保存旧本，十月的进书条只记新本卷数。两条分别留下对旧本的要求和新本已成的记录。",
       "note": "",
       "sources": [
         "v288_ann",
-        "v286_chen"
+        "v286_chen",
+        "v289_ann"
       ]
     },
     {
@@ -174018,6 +175489,193 @@
       "sources": [
         "v288_gong",
         "v288_ann"
+      ]
+    },
+    {
+      "id": "v289_obj_home",
+      "title": "太和公主归朝，三段行程与两个封号写法",
+      "subtitle": "迎回、奏捷和入京在史书中分开登记",
+      "people": [
+        "t_taihe_princess",
+        "t_shixiong_tang",
+        "t_liumian_tang",
+        "t_wuzong",
+        "t_ujie_khagan"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "从和亲到北边重逢\n\n长庆年间太和公主和亲回鹘。回鹘牙帐崩溃后，她先卷入护送受阻和乌介部迁徙，期间遣使接通唐廷。会昌二年唐廷曾遣人送冬衣，直到三年正月，刘沔部将石雄才在塞外战事中迎回公主。\n\n何时到长安\n\n《资治通鉴》把迎回、河东奏捷和入京分条；《旧唐书》武宗本纪二月记捷报、三月记公主至京，编年则将到京系于二月。到塞内与到宫城也有距离，须顺着各条行程辨读。\n\n封号和归朝礼仪\n\n编年写公主到章敬寺前受百官迎，再至光顺门上表，朝廷遣使慰劳，并安排进见与祭告。《资治通鉴》用安定大长公主，《新唐书》列传题定安公主、记原封太和。封号写法与月次都保留两书的记载。",
+      "note": "",
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v288_princess",
+        "v288_hui",
+        "v289_shi"
+      ]
+    },
+    {
+      "id": "v289_obj_guiyi",
+      "title": "归义军的编置与撤并",
+      "subtitle": "从天德求援、赐名领军到分隶诸道",
+      "people": [
+        "t_wenmosi",
+        "t_liumian_tang",
+        "t_zhangzhongwu",
+        "t_wuzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "归义军原由谁领\n\n嗢没斯早先率部求谷，而后归附。唐廷授归义军差遣并赐名李思忠。此处军名指唐廷曾设的一支军，与稍后沙州张议潮所领的归义军相隔数年。\n\n朝命安置与河东奏报\n\n李思忠请求与数位首领赴京。会昌三年二月，唐廷停归义军，令所部士卒分隶诸道并优给粮赐。编年随后载刘沔奏称有三千余士卒拒绝分隶，和四十三名首领一道被杀。这是编年所录一方军报。\n\n不同归附人群的遭遇\n\n张仲武名下另有卢龙收降与分送诸道的记录。两地所报涉及不同军队、批次和时点。朝廷允许部分首领进京，也有士卒被转隶乃至杀害，军籍变化落在具体的人身上。",
+      "note": "",
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v288_hui",
+        "v288_mian"
+      ]
+    },
+    {
+      "id": "v289_obj_zhaoyi",
+      "title": "从刘悟到刘稹，昭义节度可以继承吗",
+      "subtitle": "军中暂领、护丧归洛与朝廷授节",
+      "people": [
+        "t_liucongjian",
+        "t_liuzhen_zhaoyi",
+        "t_wuzong",
+        "t_lideyu",
+        "t_hehongjing"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "先看一次得到认可的继任\n\n敬宗朝刘悟死后，昭义军府支持刘从谏接手。朝廷经过廷议，先用他暂领，后正式授节。到843年，同一军镇再次由军中安排继任时，朝廷面对的是另一套局势。\n\n看病榻、军府和上报\n\n编年叙刘从谏病重时已有继任部署，刘稹一方秘不发丧，继而请为留后。唐廷命其护送刘从谏丧柩赴洛阳，廷议一度考虑以亲王遥领缓办，李德裕主张及时处置。\n\n为何河朔旧例成了争执焦点\n\n刘稹向朝廷解释其请，朝臣则区分魏博、成德等镇已被承认的交接与昭义新请。此前刘从谏获准接任也曾经过两道任命。这些差别说明军府事实、朝廷承认与正式官职需要逐条查验。",
+      "note": "",
+      "sources": [
+        "v289_ann",
+        "v289_chron",
+        "v289_liu",
+        "v289_hui_mission"
+      ]
+    },
+    {
+      "id": "v289_obj_three",
+      "title": "李回奉使河朔，三镇各自面对什么",
+      "subtitle": "成德、魏博出兵，卢龙与河东协调军务",
+      "people": [
+        "t_lihui_tang",
+        "t_hehongjing",
+        "t_zhangzhongwu",
+        "t_liumian_tang",
+        "t_wangzai_tang",
+        "t_lideyu"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "一使受命，数镇各有事务\n\n李回传交代出使缘由，会昌三年朝廷欲使昭义不能联结河朔。成德与魏博邻接昭义东部州县，朝廷希望两镇担任邻近方向的军事任务。出使的任命范围和每一站的事迹须按材料分别读。\n\n从表态到动兵还有距离\n\n成德王元逵和魏博何弘敬先后受命。编年对王元逵实际到军、何弘敬等待和朝廷放出忠武军过魏境的命令分有记录。朝廷需要两镇合作，后者也要衡量部众、辖境以及昭义方面的交涉。\n\n幽州和太原的另一件事\n\n幽州张仲武、河东刘沔此前都经办回鹘事务，史书叙两人不协。李回传写朝廷希望他们协调。刘沔调义成和李石接河东另可在十月条中查到。",
+      "note": "",
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_hui_mission",
+        "v289_he"
+      ]
+    },
+    {
+      "id": "v289_obj_orders",
+      "title": "《讨刘稹制》怎样约束入境官军",
+      "subtitle": "保存民居、坟墓、桑麻与田苗的制书",
+      "people": [
+        "t_wuzong",
+        "t_lideyu",
+        "t_wangzai_tang",
+        "t_shixiong_tang",
+        "t_liuzhen_zhaoyi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "文告发布给哪些人\n\n《会昌一品集》存李德裕起草的讨刘稹制，武宗本纪也录有关制书。文字同时宣布对刘稹的处置、各镇分工，以及官军进入州县以后的纪律。\n\n战时什么仍归百姓\n\n制书不许毁坏民居、发掘坟墓、捉拿平民，对桑麻田苗另有约束。规定所触及的是住宅、祖坟和赖以维生的作物。\n\n诏令落地怎样查\n\n十一月编年记王宰所部焚大小箕村，河东、泽潞双方文书也谈到兵与民。禁毁条文见于中央命令，村落损失要再读各时各地的报告，方能理解诏令与实际的距离。",
+      "note": "",
+      "sources": [
+        "v289_edict",
+        "v289_ann",
+        "v289_chron"
+      ]
+    },
+    {
+      "id": "v289_obj_diary",
+      "title": "圆仁日记里的长安寺院和居住文书",
+      "subtitle": "七月登记同住者，以及为弟子求墓地",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "同住的人如何进入簿册\n\n会昌三年七月二日，圆仁记奉命清点寺中住处。他在牒中分列自己、僧人惟正和惟晓、行者丁雄万，注明房内无其他客僧及俗客。禁令要求寺院不得擅留未登记的僧、沙弥和俗客。\n\n一场丧事经过哪些人\n\n七月下旬惟晓久病去世，圆仁次日递交多份文书，其中一份说师徒无钱买地，请寺中执事拨地。惟晓于二十七日葬在春明门外资圣寺瓦窑北角地。日记留下住所、寺院管理和送葬行程，能补朝廷政令里少有的个人经验。\n\n这是毁佛前哪个阶段\n\n日记还记六月部分佛教章疏被焚、秋间查核僧籍。所见涉及京城和传到京城的消息。会昌五年的全国性处置有另条法令，阅读时按年份和地点辨明各项限制。",
+      "note": "",
+      "sources": [
+        "v287_diary4",
+        "v289_ann"
+      ]
+    },
+    {
+      "id": "v289_obj_market",
+      "title": "长安东市失火，两种史料怎样记",
+      "subtitle": "一条日记与一条本纪，月份各有写法",
+      "people": [
+        "t_ennin",
+        "t_wuzong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "圆仁记下了货物和市家\n\n圆仁在会昌三年六月二十七日条记东市大火，连及市场中储存的货物。日记记有四千余家、绢帛与药材等受损，其范围和数字缺少官府逐户清册可供核对。\n\n本纪把东市火排在八月\n\n《旧唐书》武宗本纪八月也有东市失火条。两条都指出东市，月份有异，不能据这两则简短记录确认究竟为一火异记或先后两火。\n\n宫寺也有失火记录\n\n本纪在六月另记神龙寺火，圆仁同月还写长安别处起火。阅读可先区分地点，再谈有无关联，居住区、寺院和市肆各自保存的消息并不一样。",
+      "note": "",
+      "sources": [
+        "v287_diary4",
+        "v289_ann"
+      ]
+    },
+    {
+      "id": "v289_obj_pay",
+      "title": "太原兵出征前为何只发一匹绢",
+      "subtitle": "军中旧例、府库不足和李石的筹措",
+      "people": [
+        "t_lishi_wenzong",
+        "t_liumian_tang",
+        "t_wuzong",
+        "t_liuzhen_zhaoyi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "北边战事后又准备出军\n\n刘沔离任河东后，李石接任。昭义战事延续，朝廷又命太原发军。编年说一部分军士此前戍守横水，希望过正旦再行，仍须按令当时开拔。\n\n应给两匹，实给一匹\n\n编年记河东旧例出军给绢两匹，府库不足，李石出私绢相助，实际每人给一匹。这里记的是临行犒赐，可与州县官俸、平日军粮分开看。\n\n年底的争执怎样接到后来\n\n这一条系会昌三年十二月，已近下一公历年。会昌四年正月杨弁逐李石的事另见编年。库绢从哪里来、此前有没有久积欠发，现存文字未留完整账目。",
+      "note": "",
+      "sources": [
+        "v289_chron",
+        "v289_ann"
       ]
     }
   ],
@@ -203051,7 +204709,10 @@
         "v287_chron",
         "v288_ann",
         "v288_chron",
-        "v288_hui"
+        "v288_hui",
+        "v289_chron",
+        "v289_ann",
+        "v287_diary4"
       ],
       "sections": [
         {
@@ -203184,6 +204845,31 @@
             "v288_ann",
             "v288_chron",
             "v288_hui"
+          ]
+        },
+        {
+          "id": "t_wuzong_v289_1",
+          "title": "北边形势转向昭义的一年",
+          "text": "会昌三年初，河东奏得太和公主，唐廷另与黠戛斯议使节。继而昭义刘从谏去世，围绕刘稹请节又有亲王遥领、宣慰河朔、分道出兵等不同安排。同年圆仁记长安住处开始造册，朝廷还要处理军士给绢等事。按不同日期看，更能读出宫廷与州镇何时各有应对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_taihe_princess",
+            "t_liuzhen_zhaoyi",
+            "t_lihui_tang",
+            "t_ennin",
+            "t_lishi_wenzong"
+          ],
+          "events": [
+            "v289_prin_return",
+            "v289_zhen_debate",
+            "v289_lihui_depart",
+            "v289_en_report",
+            "v289_taiyuan_pay"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_ann",
+            "v287_diary4"
           ]
         }
       ]
@@ -361899,6 +363585,29 @@
             "v288_princess",
             "v288_letter"
           ]
+        },
+        {
+          "id": "t_taihe_princess_v289_1",
+          "title": "在塞外获迎后，几时才到长安",
+          "text": "会昌三年石雄出塞迎回公主，旧唐书本纪二月记河东捷报，三月记公主至京。编年则在二月写她到章敬寺前受百官迎，随后入宫，称她为安定大长公主；《新唐书》列传题定安公主。把报捷、到京和新封号分开，才能接续她从求使、领冬衣到回宫的经历。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_shixiong_tang",
+            "t_liumian_tang"
+          ],
+          "events": [
+            "v288_winter_coat",
+            "v289_shi_rescue",
+            "v289_shi_report",
+            "v289_prin_return"
+          ],
+          "sources": [
+            "v289_ann",
+            "v289_chron",
+            "v288_princess",
+            "v289_shi"
+          ]
         }
       ],
       "sources": [
@@ -361909,7 +363618,10 @@
         "v288_hui",
         "v288_princess",
         "v288_ann",
-        "v288_letter"
+        "v288_letter",
+        "v289_ann",
+        "v289_chron",
+        "v289_shi"
       ]
     },
     {
@@ -364007,13 +365719,35 @@
             "v280_zai",
             "v280_liu"
           ]
+        },
+        {
+          "id": "t_liucongjian_v289_1",
+          "title": "临终安排为何需要回看昭义家产与军府",
+          "text": "编年叙刘从谏时提到战马饲牧、盐铁收入以及大商获得牙职，又写他病时用人布置。后来叔死侄掌和家属向诸将妻室求助，各见于不同史条。由此可以把节帅家庭、使府旧人和商业财源放在一起看，史书写定的金帛数目仍无逐笔账簿相校。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liuzhen_zhaoyi",
+            "t_wuzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v289_liu_money",
+            "v289_liu_dies",
+            "v289_zhen_claim"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_liu"
+          ]
         }
       ],
       "sources": [
         "v280_liu",
         "v279_chron",
         "v279_jing",
-        "v280_zai"
+        "v280_zai",
+        "v289_chron",
+        "v289_liu"
       ]
     },
     {
@@ -369220,13 +370954,52 @@
             "v287_catalog",
             "v287_culture"
           ]
+        },
+        {
+          "id": "t_ennin_v289_1",
+          "title": "在圆仁房中，谁需要写进文书",
+          "text": "会昌三年七月，圆仁按朝命为居处具牒，把本人、同住僧人和行者列出。二十余日后，惟晓病逝，又要向寺中执事申请葬地，后来安葬在春明门外一带。对居住、死亡和出城的记叙，留下寺院日常运作的细部，也给秋间僧籍查检提供了具体背景。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_qiushiliang"
+          ],
+          "events": [
+            "v289_en_report",
+            "v289_weixiao_burial",
+            "v289_monk_registry"
+          ],
+          "sources": [
+            "v287_diary4"
+          ]
+        },
+        {
+          "id": "t_ennin_v289_2",
+          "title": "东市火的消息怎样进入两种文字",
+          "text": "圆仁日记六月记东市火和受损的市肆，本纪写东市火在八月。两条文字都很短，不能由同一地名确定是否同一次灾害。圆仁同时也有向长安新罗人联系归国的记述。同年日记的城市片段可以同朝廷纪年并读，保留各自的消息来源和取材角度。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_qiushiliang"
+          ],
+          "events": [
+            "v289_market_diary",
+            "v289_market_annals",
+            "v289_ennin_home"
+          ],
+          "sources": [
+            "v287_diary4",
+            "v289_ann"
+          ]
         }
       ],
       "sources": [
         "v287_diary",
         "v287_culture",
         "v287_catalog",
-        "v287_diary2"
+        "v287_diary2",
+        "v287_diary4",
+        "v289_ann"
       ]
     },
     {
@@ -370386,6 +372159,698 @@
         "v288_chron",
         "v285_shi",
         "v287_ann"
+      ]
+    },
+    {
+      "person": "t_shixiong_tang",
+      "title": "石雄如何从边将转入昭义战场",
+      "dek": "从徐州军校起家，曾在讨伐李同捷时任职，又因被劾长流白州。复用后从刘沔，会昌三年迎回太和公主，继而参与昭义战事。",
+      "sections": [
+        {
+          "id": "t_shixiong_tang_v289_1",
+          "title": "从徐州军校到白州流人",
+          "text": "石雄早年在徐州军中任事，王智兴讨李同捷时曾用他掌一部军。后来王智兴表劾石雄，朝廷免其死而流白州。本传把处分与军中人心、主帅疑忌联系起来。表劾文书和完整案卷没有一同保存，传记的解释与可确认的流放处分宜分别读。白州在岭南，后来复用又将他带回北边军镇，两段任命的环境相隔甚远。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liumian_tang"
+          ],
+          "events": [
+            "v282_shi_xiong_exile",
+            "v289_shi_rescue"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_chron"
+          ]
+        },
+        {
+          "id": "t_shixiong_tang_v289_2",
+          "title": "怎样回到北边任事",
+          "text": "流放以后石雄重新被起用，会昌初在河东主帅刘沔麾下任将。回鹘局势已由牙帐崩溃转成部众南行、在塞边求食或交战，河东也需同幽州、振武等地通报。监军、节度帅和分道出兵诸将各有权限，石雄的任用要从刘沔主管北边事务说起。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liumian_tang",
+            "t_zhangzhongwu"
+          ],
+          "events": [
+            "v288_hui_break",
+            "v288_three_areas",
+            "v289_shi_rescue"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_chron",
+            "v288_mian"
+          ]
+        },
+        {
+          "id": "t_shixiong_tang_v289_3",
+          "title": "迎公主以后，哪件事先上闻",
+          "text": "刘沔遣石雄出塞，在与乌介一部的战事中迎得太和公主。编年正月记迎回，本纪二月记捷报。石雄获擢天德军防御使。公主从塞内后来到京，武宗还另命百官迎谒。人的行程和军将受赏是两条可互校的时间线。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liumian_tang",
+            "t_taihe_princess",
+            "t_ujie_khagan"
+          ],
+          "events": [
+            "v289_shi_rescue",
+            "v289_shi_report",
+            "v289_prin_return"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_chron",
+            "v289_ann",
+            "v288_princess"
+          ]
+        },
+        {
+          "id": "t_shixiong_tang_v289_4",
+          "title": "从副使到接替行营",
+          "text": "昭义继任争执期间，朝廷先命李彦佐领行营。编年记其久未前进，先用石雄为副，后又令石雄代办。史书有时按职衔记录，有时按实际上军时间写。分开读这几条，可见他由天德军职迅速调往另一方向，其间已有一道副使任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_wangzai_tang"
+          ],
+          "events": [
+            "v289_shi_deputy",
+            "v289_shi_replaces",
+            "v289_zai_heyang"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_shixiong_tang_v289_5",
+          "title": "前线报功与军中分帛",
+          "text": "编年记石雄接领军务后攻取五寨，后来将战果报朝廷，武宗在十月朝议中称许，赐以帛。编年和本传都留下石雄分赏给士卒的记述。传中以此表彰将领，连续数月的军费和犒赐还须考察河东等地的另外记载。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lideyu",
+            "t_lishi_wenzong"
+          ],
+          "events": [
+            "v289_shi_award",
+            "v289_shi_replaces",
+            "v289_taiyuan_pay"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_shixiong_tang_v289_6",
+          "title": "接纳潞州来降时还有哪些人",
+          "text": "次年昭义部将郭谊杀刘稹，遣使归降，《旧唐书》记石雄受命前往潞州，拘执有关将领。他在前期迎公主、秋间转行营、次年接纳降方所做的事各异。王宰、何弘敬等人的任命和活动可沿相邻事件读，传记叙功各有重心。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_wangzai_tang",
+            "t_hehongjing"
+          ],
+          "events": [
+            "v289_shi_rescue",
+            "v289_zai_pass",
+            "v289_shi_award",
+            "v43t_zhaoyi"
+          ],
+          "sources": [
+            "v289_shi",
+            "v289_liu",
+            "v289_zai",
+            "v289_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v289_shi",
+        "v289_chron",
+        "v288_mian",
+        "v289_ann",
+        "v288_princess",
+        "v289_liu",
+        "v289_zai"
+      ]
+    },
+    {
+      "person": "t_liuzhen_zhaoyi",
+      "title": "从昭义军府的继任安排到朝廷拒绝授节",
+      "dek": "刘从谏去世后，刘稹在昭义军府支持下暂掌军务，请朝廷授节。朝命令其护丧东归，未准接任。844年，刘稹被部将郭谊所杀。",
+      "sections": [
+        {
+          "id": "t_liuzhen_zhaoyi_v289_1",
+          "title": "刘稹在昭义刘氏家族中的位置",
+          "text": "刘稹是刘从谏的侄子。《资治通鉴》记刘稹的父亲为刘从素，《旧唐书》叙刘从谏死时也称刘稹为侄，石雄传在接掌军务一段则作子。家内称谓和掌镇安排相连，读人物世系仍以可核的生父、叔侄分别解释。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liucongjian",
+            "t_wuzong"
+          ],
+          "events": [
+            "v289_liu_dies",
+            "v289_zhen_claim"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_liu",
+            "v289_shi"
+          ]
+        },
+        {
+          "id": "t_liuzhen_zhaoyi_v289_2",
+          "title": "先前那一次节度交接",
+          "text": "刘稹成长前后的昭义由刘氏两代掌握。此前刘悟死后刘从谏受军中支持，朝廷讨论许久，先让他暂领，后来才正式任节度。到843年，昭义再次请沿类似方式交接。理解刘稹的请节理由，需要把昭义本地成例与魏博等镇的用人安排都放进来。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liucongjian",
+            "t_wuzong",
+            "t_hehongjing"
+          ],
+          "events": [
+            "v280_liu_interim",
+            "v280_liu_granted",
+            "v289_zhen_claim"
+          ],
+          "sources": [
+            "v289_liu",
+            "v289_chron",
+            "v289_ann",
+            "v289_he"
+          ]
+        },
+        {
+          "id": "t_liuzhen_zhaoyi_v289_3",
+          "title": "谁在病丧前后参与接掌",
+          "text": "编年写刘从谏病重时已安排若干军府人事。刘从谏卒，郭谊等秘不举丧，刘稹被推上前台。刘从谏妻裴氏在列传里另有安抚诸将家属的事迹。把病中布置、将领匿丧和裴氏后来的一次宴会分开，才能把各人可核的行动分辨清楚。列传把宴会系于拒命之后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liucongjian",
+            "t_wuzong"
+          ],
+          "events": [
+            "v289_liu_dies",
+            "v289_zhen_claim",
+            "v289_campaign"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_liu",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_liuzhen_zhaoyi_v289_4",
+          "title": "请节和应当护丧赴洛的争执",
+          "text": "刘稹先以军镇继任为目标，希望获得符节。朝廷答以护丧赴洛，曾讨论以亲王遥领给一段过渡时间。李德裕主张出兵，武宗同意。刘稹后来又上书解释请求，朝臣则反复援引昭义靠近京畿、此前授节方式不同等理由加以反对。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liucongjian",
+            "t_lideyu",
+            "t_wuzong"
+          ],
+          "events": [
+            "v289_zhen_claim",
+            "v289_zhen_debate",
+            "v289_campaign",
+            "v289_lihui_depart"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_ann",
+            "v289_liu",
+            "v289_hui_mission"
+          ]
+        },
+        {
+          "id": "t_liuzhen_zhaoyi_v289_5",
+          "title": "当战事推到州县和村落",
+          "text": "昭义所辖的州县在战事发展中并不都同声同向。有将领向朝廷归附，有部将曾与前线的王宰秘密联络。王宰取天井关后一度又失，后来转争陵川。相关军报须结合朝廷制书和村落受损并读，方能看到军府之外当地人的处境。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_wangzai_tang",
+            "t_shixiong_tang"
+          ],
+          "events": [
+            "v289_edict",
+            "v289_zai_pass",
+            "v289_villages_burn"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_ann",
+            "v289_edict"
+          ]
+        },
+        {
+          "id": "t_liuzhen_zhaoyi_v289_6",
+          "title": "书信所求与最终的结局",
+          "text": "刘稹曾遣人给河东李石送来洺州刺史李恬的信，表示全族归命、奉先帅丧归葬。李德裕奏定临境接纳的条件，当时没有受降结果。到会昌四年郭谊杀刘稹，石雄奉命赴潞。这里的不同来书、受降方案和最终军府内部行动各有发生时间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_liucongjian",
+            "t_wuzong",
+            "t_shixiong_tang",
+            "t_lishi_wenzong"
+          ],
+          "events": [
+            "v289_zhen_offer",
+            "v43t_zhaoyi"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_liu",
+            "v289_shi"
+          ]
+        }
+      ],
+      "sources": [
+        "v289_chron",
+        "v289_liu",
+        "v289_shi",
+        "v289_ann",
+        "v289_he",
+        "v289_hui_mission",
+        "v289_edict"
+      ]
+    },
+    {
+      "person": "t_lihui_tang",
+      "title": "李回怎样从办文书和钱谷到出使河朔",
+      "dek": "长庆初进士，又登制科。会昌三年代表朝廷与河朔军镇交涉，昭义平定后入相。",
+      "sections": [
+        {
+          "id": "t_lihui_tang_v289_1",
+          "title": "李躔与李回为何是同一人",
+          "text": "《旧唐书》记李回字昭度，先名躔，后因避武宗庙讳改名。长庆初登进士，再应贤良方正制科，早年任滑台从事、扬州掌书记，继入御史台与京兆府。这些职历使他有了处理使府文书、京城户事和朝廷奏案的经历。滑台是义成军所在，扬州属淮南使府。此后他由地方进入御史台，所任官职的管辖范围随之改变。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v289_lihui_depart",
+            "v289_tangut_six"
+          ],
+          "sources": [
+            "v289_hui_mission"
+          ]
+        },
+        {
+          "id": "t_lihui_tang_v289_2",
+          "title": "入朝办案，再兼御史中丞",
+          "text": "仕途中他任职方员外郎时判户部案，又任吏部员外郎、判南曹，并曾在制诰、刑部任事。武宗即位后由工部侍郎转户部侍郎，会昌三年兼御史中丞。传中所列职名分属钱谷、用人和监察，奉使时他是带着朝命交涉的朝官。七月本纪还记朝议原拟张贾，最终才决定派李回。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lideyu"
+          ],
+          "events": [
+            "v289_lihui_depart",
+            "v289_archives_finish"
+          ],
+          "sources": [
+            "v289_hui_mission",
+            "v289_ann",
+            "v289_chron"
+          ]
+        },
+        {
+          "id": "t_lihui_tang_v289_3",
+          "title": "在魏博和成德怎样解说朝命",
+          "text": "昭义争节以后，唐廷希望魏博和成德就近出兵。《旧唐书》记李回向两镇解释朝廷曾认可两镇的交接办法，并强调昭义地近京畿，当另行裁决。此言出自负责交涉的一方，仍需对读刘稹请节和地方上奏的理由。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_hehongjing"
+          ],
+          "events": [
+            "v289_zhen_claim",
+            "v289_lihui_depart",
+            "v289_he_moves"
+          ],
+          "sources": [
+            "v289_hui_mission",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_lihui_tang_v289_4",
+          "title": "奉使还涉及幽州与太原",
+          "text": "李回传还叙幽州张仲武、河东刘沔之间有隙，朝廷用李回传达希望协力的意思。编年后来仍写两帅之间未能尽释前嫌，随后出现调刘沔去义成、以李石接河东的命令。两种文字对使者调解的效果侧重不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangzhongwu",
+            "t_liumian_tang",
+            "t_lishi_wenzong",
+            "t_wuzong"
+          ],
+          "events": [
+            "v289_lihui_depart",
+            "v289_lishi_he_dong"
+          ],
+          "sources": [
+            "v289_hui_mission",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_lihui_tang_v289_5",
+          "title": "为什么又受命协理六道",
+          "text": "盐州、邠宁奏边患后，李德裕请由皇子名义统合相关各道，另用朝臣办事务。兖王受任大使，李回为副，史官郑亚为判官，另有安抚地方百姓的职责。中央设这些衔名可见于编年，落到各地的办案与调解成效仍少同日记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lideyu",
+            "t_wuzong",
+            "t_liumian_tang"
+          ],
+          "events": [
+            "v289_tangut_six",
+            "v289_lishi_he_dong"
+          ],
+          "sources": [
+            "v289_chron",
+            "v289_hui_mission"
+          ]
+        },
+        {
+          "id": "t_lihui_tang_v289_6",
+          "title": "从会昌入相到外任",
+          "text": "昭义之事结束后，李回获同平章事。武宗去世后本传记他办理山陵，再赴西川。大中初又有调湖南和贬州事，稍后仍回中枢并再任西川节度。把任免顺序、传记对他与李德裕关系的解释及新朝处置分开读，才能看出一次出使以外的仕途变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lideyu",
+            "t_hehongjing"
+          ],
+          "events": [
+            "v43t_zhaoyi",
+            "v289_lihui_depart",
+            "v289_tangut_six"
+          ],
+          "sources": [
+            "v289_hui_mission",
+            "v289_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v289_hui_mission",
+        "v289_ann",
+        "v289_chron"
+      ]
+    },
+    {
+      "person": "t_hehongjing",
+      "title": "何弘敬继领魏博以后如何面对昭义之争",
+      "dek": "父死后由军中推领魏博，次年获朝廷授节。会昌三年赐今名，在军事与外交压力下加入对昭义的战争。",
+      "sections": [
+        {
+          "id": "t_hehongjing_v289_1",
+          "title": "何氏在魏博怎样立足",
+          "text": "何弘敬的父亲何进滔先在魏博军中任职，田弘正讨淄青时也曾随军。太和年间魏博军人杀史宪诚，推何进滔知留后，之后得到朝廷任命。这个过程可用来解释魏博军中职位和朝廷给节为何在不同时间发生，也说明父子接掌之前还有一段军中人事史。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi"
+          ],
+          "events": [
+            "v288_weibo_interim",
+            "v288_weibo_granted",
+            "v289_zhen_claim"
+          ],
+          "sources": [
+            "v289_he",
+            "v289_chron"
+          ]
+        },
+        {
+          "id": "t_hehongjing_v289_2",
+          "title": "父死后，军中推领与朝廷给节",
+          "text": "何进滔去世，军中推其子掌镇。列传记朝廷曾通过河中、沧州方面派人劝他入朝另候命令，何氏没有依从，最终获授魏博节度。武宗初两年的本纪与编年有月次差别，可确认先推掌、再暂领、继而正式授节的次序。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liucongjian"
+          ],
+          "events": [
+            "v288_weibo_interim",
+            "v288_weibo_granted",
+            "v289_he_named"
+          ],
+          "sources": [
+            "v289_he",
+            "v289_ann",
+            "v289_chron"
+          ]
+        },
+        {
+          "id": "t_hehongjing_v289_3",
+          "title": "重霸、重顺和弘敬",
+          "text": "《旧唐书》武宗本纪在先前的魏博交接记载里写何重霸，《资治通鉴》会昌三年赐名条作何重顺。何弘敬是后来通行的名字，列传则从头用弘敬称之。军镇相同、父子关系相同、同年赐名的事件可核，据此识别这些记法所指人物。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lihui_tang"
+          ],
+          "events": [
+            "v289_he_named",
+            "v288_weibo_interim",
+            "v289_lihui_depart"
+          ],
+          "sources": [
+            "v289_ann",
+            "v289_chron",
+            "v289_he"
+          ]
+        },
+        {
+          "id": "t_hehongjing_v289_4",
+          "title": "收到朝命后为什么还要等",
+          "text": "昭义起争后，唐廷命魏博承担邻近州县的军事事务。《旧唐书》说何弘敬未立即出动；编年还记录其上奏和双方联络。魏博已经取得朝廷给节，它既须回答朝使，又须决定是否实际调动本军。有使者来传朝意和军队真正出发，中间隔有时间。",
+          "kind": "史实与解读",
+          "people": [
+            "t_lihui_tang",
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_wangzai_tang"
+          ],
+          "events": [
+            "v289_campaign",
+            "v289_lihui_depart",
+            "v289_he_moves"
+          ],
+          "sources": [
+            "v289_he",
+            "v289_chron",
+            "v289_hui_mission"
+          ]
+        },
+        {
+          "id": "t_hehongjing_v289_5",
+          "title": "渡漳出兵可在哪些文字里看到",
+          "text": "编年把王宰受命取道魏博与何弘敬随后率军渡漳连叙。何弘敬传又写在成德进兵以后他才出师。两书各用一段事情解释数镇如何参战。将魏博所领任务、成德接到命令的时间、王宰后改兼河阳分别看，便能分辨同役各军的位置。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_wangzai_tang",
+            "t_lihui_tang"
+          ],
+          "events": [
+            "v289_he_moves",
+            "v289_zai_heyang",
+            "v289_zai_pass"
+          ],
+          "sources": [
+            "v289_he",
+            "v289_chron",
+            "v289_zai",
+            "v289_hui_mission"
+          ]
+        },
+        {
+          "id": "t_hehongjing_v289_6",
+          "title": "又一次父子交接和军中态度",
+          "text": "宣宗朝何弘敬继续受加官，咸通初去世后何全皞继领魏博，也获朝廷降符节。其后何全皞为军人所害，魏博再推新帅。本传将几次交接连续记述，显示家族延续依赖军中接受和中央授命，两者在不同阶段可能各有先后。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_wangzai_tang"
+          ],
+          "events": [
+            "v288_weibo_granted",
+            "v289_he_named",
+            "v43t_zhaoyi"
+          ],
+          "sources": [
+            "v289_he",
+            "v289_chron"
+          ]
+        }
+      ],
+      "sources": [
+        "v289_he",
+        "v289_chron",
+        "v289_ann",
+        "v289_hui_mission",
+        "v289_zai"
+      ]
+    },
+    {
+      "person": "t_wangzai_tang",
+      "title": "从平淄青到会昌行营，王宰与军镇差遣",
+      "dek": "王智兴之子，早年随军参加平淄青。会昌三年以忠武军参加对昭义的战争，后又兼河阳行营招讨。",
+      "sections": [
+        {
+          "id": "t_wangzai_tang_v289_1",
+          "title": "何以又称王晏宰",
+          "text": "《新唐书》记王智兴有子晏宰，后来去掉晏字而称王宰。元和十三年会攻李师道时，晏平和晏宰随父参与。王宰长成后隶神策军，又先后外任。把书中两种名写法和父兄职历对上，才能从淄青的旧战事走到武宗朝的忠武节帅。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_shixiong_tang"
+          ],
+          "events": [
+            "v289_he_moves",
+            "v289_zai_heyang"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_chron"
+          ]
+        },
+        {
+          "id": "t_wangzai_tang_v289_2",
+          "title": "从光州、盐州到领忠武",
+          "text": "王宰曾为光州刺史，传记载观察使段文昌荐举，后来调盐州，并历邠宁等地。列传评价他持法严，这属史臣所存治事印象。会昌回鹘战事之后王宰徙领忠武，因昭义争节，忠武军很快受到朝廷在东面和河阳之间的调遣。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_shixiong_tang"
+          ],
+          "events": [
+            "v289_shi_rescue",
+            "v289_campaign",
+            "v289_zai_heyang"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_wangzai_tang_v289_3",
+          "title": "取道魏博的命令为何值得单读",
+          "text": "王宰曾奉命经魏博趋磁州。编年紧接着写何弘敬渡漳出军，王宰传也把这件事与催促魏博联系起来。忠武军先获的差遣与后改河阳行营的差遣各有时间，它们交错反映了朝廷在要求各镇出兵的同时也在调整人力与地段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_hehongjing",
+            "t_lihui_tang"
+          ],
+          "events": [
+            "v289_he_moves",
+            "v289_zai_heyang",
+            "v289_lihui_depart"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_chron",
+            "v289_he"
+          ]
+        },
+        {
+          "id": "t_wangzai_tang_v289_4",
+          "title": "河阳为何分给两人经办",
+          "text": "王茂元死后，王宰以忠武节帅兼河阳行营，另有敬昕办理地方供饷。朝廷一边要让军队在前线持续作战，一边须维持河阳及其所邻东都的运输与守备。行营职任与地方经费交付不同人经办，使传记的一段军职安排也能接到当年的钱粮故事。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_lishi_wenzong",
+            "t_liuzhen_zhaoyi"
+          ],
+          "events": [
+            "v289_zai_heyang",
+            "v289_battle_report",
+            "v289_taiyuan_pay"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_chron",
+            "v289_ann"
+          ]
+        },
+        {
+          "id": "t_wangzai_tang_v289_5",
+          "title": "关口得失之外还牵涉村庄",
+          "text": "十一月编年先记王宰入天井关，再记昭义军复关，继而王宰攻陵川；本纪在十二月另载王宰奏收天井关。编年还记其所部在这一阶段焚大小箕村。同年制书曾申明保护居民住宅和田苗，两类文件对照后，地方生计受到的影响才看得更具体。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_liuzhen_zhaoyi",
+            "t_shixiong_tang"
+          ],
+          "events": [
+            "v289_zai_pass",
+            "v289_villages_burn",
+            "v289_edict"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_chron",
+            "v289_ann",
+            "v289_edict"
+          ]
+        },
+        {
+          "id": "t_wangzai_tang_v289_6",
+          "title": "昭义之后为何又见河东",
+          "text": "昭义军府内部杀刘稹，王宰、石雄各有事迹见于纪传。之后王宰曾任河东节度，宣宗朝又调河阳等职。个人在不同书传中争功、论职的叙述有所侧重，按每一次领军、奏事和调镇分开查，可循官职从忠武、河阳到太原的变化。",
+          "kind": "史实与解读",
+          "people": [
+            "t_wuzong",
+            "t_shixiong_tang",
+            "t_liuzhen_zhaoyi"
+          ],
+          "events": [
+            "v43t_zhaoyi",
+            "v289_zai_pass",
+            "v289_shi_award"
+          ],
+          "sources": [
+            "v289_zai",
+            "v289_shi",
+            "v289_chron",
+            "v289_ann"
+          ]
+        }
+      ],
+      "sources": [
+        "v289_zai",
+        "v289_chron",
+        "v289_ann",
+        "v289_he",
+        "v289_edict",
+        "v289_shi"
       ]
     }
   ],
@@ -408367,6 +410832,134 @@
       "sources": [
         "v288_gong"
       ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_shixiong_tang",
+      "role": "先迎回太和公主，后赴昭义行营",
+      "inverse": "论边功、调赴昭义的皇帝",
+      "period": "会昌三年",
+      "note": "天德受职和兼行营各有任命。",
+      "sources": [
+        "v289_shi",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_liuzhen_zhaoyi",
+      "role": "争承昭义节度的刘从谏之侄",
+      "inverse": "未准给节并下制讨昭义的皇帝",
+      "period": "会昌三年",
+      "note": "先有护丧赴洛之诏，后出兵。",
+      "sources": [
+        "v289_chron",
+        "v289_ann",
+        "v289_liu"
+      ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_lihui_tang",
+      "role": "奉朝命宣慰河朔的御史中丞",
+      "inverse": "命李回奉使河朔的皇帝",
+      "period": "会昌三年",
+      "note": "同年另任安抚党项副使。",
+      "sources": [
+        "v289_hui_mission",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_hehongjing",
+      "role": "获赐弘敬之名的魏博节度使",
+      "inverse": "赐名并下令魏博赴昭义的皇帝",
+      "period": "会昌三年",
+      "note": "史书对旧名有写法差异。",
+      "sources": [
+        "v289_he",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_wangzai_tang",
+      "role": "领忠武军并兼河阳行营的主将",
+      "inverse": "安排忠武军和河阳行营的皇帝",
+      "period": "会昌三年",
+      "note": "供饷和军务分别设置差遣。",
+      "sources": [
+        "v289_zai",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_wuzong",
+      "to": "t_lishi_wenzong",
+      "role": "由荆南调任河东、筹发军绢的节度使",
+      "inverse": "命李石接掌河东的皇帝",
+      "period": "会昌三年",
+      "note": "李石到任不久即须为出军筹绢。",
+      "sources": [
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_liucongjian",
+      "to": "t_liuzhen_zhaoyi",
+      "role": "亲侄，后权领昭义军务",
+      "inverse": "叔父，前任昭义节度使",
+      "period": "会昌三年",
+      "note": "编年另记其生父为刘从素。",
+      "sources": [
+        "v289_liu",
+        "v289_chron"
+      ]
+    },
+    {
+      "from": "t_taihe_princess",
+      "to": "t_shixiong_tang",
+      "role": "从塞外迎其归唐的军将",
+      "inverse": "会昌三年获迎的公主",
+      "period": "会昌三年",
+      "note": "石雄从刘沔出塞，到京迎谒另有记录。",
+      "sources": [
+        "v289_shi",
+        "v289_chron",
+        "v289_ann"
+      ]
+    },
+    {
+      "from": "t_lihui_tang",
+      "to": "t_hehongjing",
+      "role": "所赴宣慰的魏博节度使",
+      "inverse": "受命解释朝旨的朝臣",
+      "period": "会昌三年",
+      "note": "魏博后来出兵，另见编年。",
+      "sources": [
+        "v289_hui_mission",
+        "v289_chron",
+        "v289_he"
+      ]
+    },
+    {
+      "from": "t_wangzai_tang",
+      "to": "t_hehongjing",
+      "role": "得知忠武将过魏境后发军的魏博节帅",
+      "inverse": "一度奉命取道魏境的忠武节帅",
+      "period": "会昌三年",
+      "note": "两军最后所赴方向分别见于编年。",
+      "sources": [
+        "v289_zai",
+        "v289_chron",
+        "v289_he"
+      ]
     }
   ],
   "dynasties": [
@@ -418277,7 +420870,13 @@
         "t_zhangzhongwu",
         "t_cuigong_tang",
         "t_taihe_princess",
-        "t_chenyixing"
+        "t_chenyixing",
+        "t_shixiong_tang",
+        "t_liuzhen_zhaoyi",
+        "t_lihui_tang",
+        "t_hehongjing",
+        "t_wangzai_tang",
+        "t_lishi_wenzong"
       ],
       "events": [
         "v43t_zhaoyi",
@@ -418340,7 +420939,56 @@
         "v288_wenmo_supplies",
         "v288_return_prices",
         "v288_families_taiyuan",
-        "v288_liu_offer"
+        "v288_liu_offer",
+        "v289_new_year",
+        "v289_shi_rescue",
+        "v289_shi_report",
+        "v289_guiyi_reassign",
+        "v289_jiaofang",
+        "v289_kyrgyz_horses",
+        "v289_anxi_debate",
+        "v289_gong_out",
+        "v289_he_named",
+        "v289_prin_return",
+        "v289_kyrgyz_envoy",
+        "v289_guiyi_report",
+        "v289_weizhou_review",
+        "v289_liu_money",
+        "v289_liu_dies",
+        "v289_zhen_claim",
+        "v289_zhen_debate",
+        "v289_campaign",
+        "v289_procession",
+        "v289_temple_construction",
+        "v289_qiu_leaves",
+        "v289_buddhist_texts",
+        "v289_shenlong_fire",
+        "v289_market_diary",
+        "v289_en_report",
+        "v289_lihui_depart",
+        "v289_lu_recruit",
+        "v289_shi_deputy",
+        "v289_weixiao_burial",
+        "v289_chen_out",
+        "v289_ennin_home",
+        "v289_market_annals",
+        "v289_he_moves",
+        "v289_battle_report",
+        "v289_edict",
+        "v289_zai_heyang",
+        "v289_shi_replaces",
+        "v289_monk_registry",
+        "v289_archives_finish",
+        "v289_shi_award",
+        "v289_lishi_he_dong",
+        "v289_official_cost",
+        "v289_tangut_six",
+        "v289_annam_work",
+        "v289_zai_pass",
+        "v289_villages_burn",
+        "v289_zhen_offer",
+        "v289_taiyuan_pay",
+        "v289_mountain_rain"
       ],
       "sources": [
         "v43t_jts18a",
@@ -418349,7 +420997,11 @@
         "v287_chron",
         "v288_ann",
         "v288_chron",
-        "v288_gong"
+        "v288_gong",
+        "v289_ann",
+        "v289_chron",
+        "v287_diary4",
+        "v289_edict"
       ],
       "note": ""
     },

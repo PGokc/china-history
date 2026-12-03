@@ -6614,6 +6614,86 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV289PrincessReturnShowsConflictingMonthsAndTitles() {
+        let app = openSearchEvent("太和公主入长安", id: "v289_prin_return")
+        XCTAssertTrue(app.staticTexts["会昌三年二至三月（843）"].exists)
+        shot("v289-princess-event", app)
+        let reading = app.buttons["eventObject_v289_obj_home"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太和公主归朝，三段行程与两个封号写法"].waitForExistence(timeout: 8))
+        let passage = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "安定大长公主")).firstMatch
+        reach(passage, in: app)
+        XCTAssertTrue(passage.label.contains("定安公主"))
+        shot("v289-princess-titles", app)
+    }
+
+    @MainActor func testV289ZhaoyiSuccessionOpensLiuZhenBiography() {
+        let app = openSearchEvent("刘稹请领昭义", id: "v289_zhen_claim")
+        XCTAssertTrue(app.staticTexts["会昌三年四至五月（843）"].exists)
+        let person = app.buttons["explore_t_liuzhen_zhaoyi"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "刘稹")
+        shot("v289-liu-profile", app)
+        openArticle(in: app)
+        let section = app.staticTexts["刘稹在昭义刘氏家族中的位置"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v289-liu-reading", app)
+    }
+
+    @MainActor func testV289CampaignEdictLinksCivilianRulesAndSource() {
+        let app = openSearchEvent("讨刘稹制申明保护民居", id: "v289_edict")
+        XCTAssertTrue(app.staticTexts["会昌三年九月（843）"].exists)
+        let reading = app.buttons["eventObject_v289_obj_orders"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《讨刘稹制》怎样约束入境官军"].waitForExistence(timeout: 8))
+        let rules = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "对桑麻田苗另有约束")).firstMatch
+        reach(rules, in: app)
+        shot("v289-edict-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let edict = app.buttons["source_v289_edict"]
+        reach(edict, in: app)
+        XCTAssertLessThan(edict.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertEqual(app.staticTexts["sourceKind_v289_edict"].label, "古籍转录　shidianguji.com")
+        shot("v289-edict-sources", app)
+    }
+
+    @MainActor func testV289EnninDiaryConnectsHouseholdAndBurial() {
+        let app = openSearchEvent("圆仁具牒登记寺中同住", id: "v289_en_report")
+        XCTAssertTrue(app.staticTexts["会昌三年七月2日（843）"].exists)
+        shot("v289-diary-event", app)
+        let reading = app.buttons["eventObject_v289_obj_diary"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["圆仁日记里的长安寺院和居住文书"].waitForExistence(timeout: 8))
+        let burial = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "春明门外")).firstMatch
+        reach(burial, in: app)
+        XCTAssertTrue(burial.exists)
+        XCTAssertFalse(app.staticTexts["阅读线索"].exists)
+        shot("v289-diary-reading", app)
+    }
+
+    @MainActor func testV289TaiyuanPayShowsMusterAndActualAllowance() {
+        let app = openSearchEvent("太原出征军士例给两匹绢", id: "v289_taiyuan_pay")
+        XCTAssertTrue(app.staticTexts["会昌三年十二月（843—844）"].exists)
+        let reading = app.buttons["eventObject_v289_obj_pay"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太原兵出征前为何只发一匹绢"].waitForExistence(timeout: 8))
+        let pay = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "应给两匹，实给一匹")).firstMatch
+        reach(pay, in: app)
+        XCTAssertTrue(pay.exists)
+        shot("v289-taiyuan-reading", app)
+    }
+
     @MainActor func testV288FrontierReliefDistinguishesGrantFromPurchase() {
         let app = openSearchEvent("回鹘赈粮先议三万斛", id: "v288_relief_grain")
         XCTAssertTrue(app.staticTexts["会昌元年闰九月（841）"].exists)
