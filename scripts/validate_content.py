@@ -1975,6 +1975,8 @@ if d['version']>=99:
   expected.extend(['slxj-chunhua-prices-and-appellate-review-990-992','slxj-chunhua-liao-xia-and-goryeo-990-992','slxj-chunhua-palace-money-and-print-990-992'])
  if d['version']>=317:
   expected.extend(['slxj-chunhua-shu-uprising-993-994','slxj-chunhua-relief-documents-993-994','slxj-chunhua-border-settlements-993-994'])
+ if d['version']>=318:
+  expected.extend(['slxj-zhidao-lingzhou-and-fuzhou-995-997','slxj-zhidao-recovery-and-supply-995-997','slxj-zhidao-accession-and-rubbings-995-997'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9115,3 +9117,40 @@ if d['version'] >= 317:
   sections=articles['v343_'+code]['sections']
   assert len(sections)==length and all(row['events'] and row['sources'] for row in sections),code
  print('V317 PASS: 41 linked events, three dynasty chapters, six biographies and nine readings; variant accounts and site photo license checked')
+
+if d['version'] >= 318:
+ added={eid: row for eid,row in events.items() if eid.startswith('v344_')}
+ assert len(added)==43 and {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert {row['sortYear'] for row in added.values()}=={995,996,997}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in added.values())
+ for code,date in {
+  'tax_books':'至道元年六月己卯（995）',
+  'crown_decree':'至道元年八月壬辰（995）',
+  'crown_rite':'至道元年九月丁卯（995）',
+  'ling_siege':'至道二年五月癸卯奏至（996）',
+  'accession':'至道三年三月癸巳（997）',
+  'tomb_burial':'至道三年十月己酉（997）',
+ }.items():
+  assert added['v344_'+code]['year']==date,code
+ assert sum(oid.startswith('v344_obj_') for oid in objects)==8
+ for code,terms in {
+  'ling':('曹璨','张洎倾向放弃灵州','窦神宝','张鉴'),
+  'fuzhou':('子河汊','折惟正','安集朔州流民'),
+  'accounts':('县里造册送州复核','七十一事','追'),
+  'water':('五百八十万石','惠民、金水、五丈、汴水','王曾'),
+  'crown':('八月壬辰','九月丁卯','实录、国史旧文不载'),
+  'shu':('张余','刘旴','997年'),
+  'rubbing':('故帖000011N000000000','经史故事三十纸','淳化阁帖'),
+  'tomb':('十月己酉','西村镇滹沱村','升祔'),
+ }.items():
+  assert all(term in objects['v344_obj_'+code]['body'] for term in terms),code
+ rubbing=objects['v344_obj_rubbing']
+ assert not rubbing['isTopic'] and rubbing['image']=='heritage_song_zhidao_rubbing_npm'
+ assert 'CC BY 4.0' in rubbing['note'] and {'v344_modelbook','v344_leaf','v344_license'}<=set(rubbing['sources'])
+ assert {'v344_obj_crown'}<=set(events['v343_capital_yin']['objects'])
+ assert {'v344_obj_rubbing'}<=set(events['v342_ge_tie']['objects'])
+ assert '997年十月己酉' in next(row for row in d['tombs'] if row['id']=='v62_tomb_yongxi')['status']
+ for code,length in {'lu_duan':6,'zhang_ji':6,'zhe_yuqing':5,'bi_shian':5}.items():
+  sections=articles['v344_'+code]['sections']
+  assert len(sections)==length and all(row['events'] and row['sources'] for row in sections),code
+ print('V318 PASS: 43 linked events, three dynasty chapters, four biographies and eight readings; accession dates, policy versions, rubbing license and Yongxi tomb verified')

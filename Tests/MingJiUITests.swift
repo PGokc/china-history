@@ -6736,6 +6736,89 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV344CrownReadingDistinguishesDecreeRiteAndAccession() {
+        let app = openSearchEvent("赵恒在朝元殿受皇太子册宝", id: "v344_crown_rite")
+        openEventGuide("v344_obj_crown", title: "赵元侃何时改名赵恒，何时受册和即位", in: app)
+        assertReadingText("995年八月壬辰", also: "九月丁卯", in: app)
+        assertReadingText("997年三月癸巳", also: "实录、国史旧文不载", in: app)
+        shot("v344-crown", app)
+    }
+
+    @MainActor func testV344LingzhouGuideSeparatesSupplyLossFromTheSiege() {
+        let app = openSearchEvent("李继迁在浦洛河截宋军粮运", id: "v344_puluo")
+        openEventGuide("v344_obj_ling", title: "灵州为何一再要粮，朝廷为何争论守弃", in: app)
+        assertReadingText("袭扰宋军转运", also: "灵州当时仍由宋方守住", in: app)
+        assertReadingText("窦神宝使人在河外购粮", also: "牲畜损失、春耕在即", in: app)
+        shot("v344-ling", app)
+    }
+
+    @MainActor func testV344TaxLedgerShowsCountyRecordsAndPrefecturalReview() {
+        let app = openSearchEvent("宋颁州县两税长卷格式", id: "v344_tax_books")
+        openEventGuide("v344_obj_accounts", title: "从一册两税长卷认识宋初州县财计", in: app)
+        assertReadingText("县里造册送州复核", also: "州印盖在纸缝", in: app)
+        assertReadingText("合计七十一事", also: "给陈恕商议", in: app)
+        shot("v344-accounts", app)
+    }
+
+    @MainActor func testV344WaterTransportKeepsTheAnnualNumberAndCounteraccount() {
+        let app = openSearchEvent("宋太宗询汴河沿革", id: "v344_canal")
+        openEventGuide("v344_obj_water", title: "汴河粮船如何供给开封", in: app)
+        assertReadingText("五百八十万石", also: "常规岁额", in: app)
+        assertReadingText("李焘在张洎奏下附王曾", also: "上行重载困难", in: app)
+        shot("v344-water", app)
+    }
+
+    @MainActor func testV344LuDuanLongReadIdentifiesTheSourcesForTheDispute() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("吕端")
+        let person = app.buttons["search_person_v344_lu_duan"]
+        guard person.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示吕端") }
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["即位当天的叙事从哪里来"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("吕诲给先人作的补传", also: "早期实录和国史没有这段", in: app)
+        shot("v344-lu-duan", app)
+    }
+
+    @MainActor func testV344YongxiReadingDistinguishesNamingAndInterment() {
+        let app = openSearchEvent("宋葬太宗于永熙陵", id: "v344_tomb_burial")
+        openEventGuide("v344_obj_tomb", title: "永熙陵的神道石刻与山陵礼", in: app)
+        assertReadingText("四月吕端上陵名永熙", also: "十月己酉下葬", in: app)
+        assertReadingText("巩义西村镇滹沱村", also: "神道石像生", in: app)
+        shot("v344-tomb", app)
+    }
+
+    @MainActor func testV344DynastyGuideOpensTheRubbingAndMuseumCredits() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-zhidao-accession-and-rubbings-995-997"]
+        reach(chapter, in: app, attempts: 56)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v344_obj_rubbing"]
+        revealAboveTabBar(reading, in: app)
+        shot("v344-rubbing-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["宋拓至道御书法帖"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v344-rubbing", app)
+        assertReadingText("故帖000011N000000000", also: "晋平公问叔向", in: app)
+        assertReadingText("國立故宮博物院", also: "CC BY 4.0", in: app)
+        shot("v344-rubbing-credit", app)
+    }
+
     @MainActor func testV343UprisingPlacesAndAttributedSloganRemainDistinct() {
         let app = openSearchEvent("王小波在川西聚众起事", id: "v343_start")
         openEventGuide("v343_obj_markets", title: "川峡的布帛、铁钱与均贫富诉求", in: app)

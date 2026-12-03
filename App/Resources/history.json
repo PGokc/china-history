@@ -1,5 +1,5 @@
 {
-  "version": 317,
+  "version": 318,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -38420,6 +38420,99 @@
         "v343_talin",
         "v343_long36"
       ]
+    },
+    {
+      "id": "v344_lu_duan",
+      "name": "吕端",
+      "call": "从开封府判官到主持皇位交接",
+      "summary": "两度任开封府判官，995年入相，真宗即位后仍任宰辅。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang",
+        "v344_long39"
+      ]
+    },
+    {
+      "id": "v344_zhang_ji",
+      "name": "张洎",
+      "call": "从南唐制诰到宋初漕运与边计",
+      "summary": "入宋前试知制诰，995年任参知政事，曾论汴漕与灵州守弃。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_song267"
+      ]
+    },
+    {
+      "id": "v344_zhe_yuqing",
+      "name": "折御卿",
+      "call": "府州世将与子河汊守战",
+      "summary": "折氏世守府州，995年迎击韩德威，年末病卒于边地。",
+      "kind": "将领",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v339_song5"
+      ]
+    },
+    {
+      "id": "v344_bi_shian",
+      "name": "毕士安",
+      "call": "从王府官到京府与东宫的衔接",
+      "summary": "曾在吴越纳土后任台州，后为开封府判官兼太子右庶子。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang",
+        "v342_song266"
+      ]
     }
   ],
   "sources": [
@@ -56920,6 +57013,72 @@
       "title": "上海市文旅局·馆藏珍贵文物名录",
       "url": "https://whlyj.sh.gov.cn/cmsres/60/602f995e04104bab8fc479b39d07e94b/47e3f2fe6d3d38cb46fe39b303525d20.pdf#page=22",
       "note": "列有上海博物馆藏应运元宝，可对看不同钱文。"
+    },
+    {
+      "id": "v344_long37",
+      "title": "《续资治通鉴长编》卷三十七·至道元年上",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷037",
+      "note": "记张余败亡后处置、府州战报、吕端入相及三司官吏条陈。"
+    },
+    {
+      "id": "v344_long38",
+      "title": "《续资治通鉴长编》卷三十八·至道元年下",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷038",
+      "note": "记两税簿籍、募书刻帖、储君制命与册仪、汴渠漕运及浑仪。"
+    },
+    {
+      "id": "v344_long39",
+      "title": "《续资治通鉴长编》卷三十九·至道二年上",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷039",
+      "note": "记灵州守弃之议与京畿按田、蜀民蠲租。"
+    },
+    {
+      "id": "v344_long40",
+      "title": "《续资治通鉴长编》卷四十·至道二年下",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷040",
+      "note": "记关辅粮役、乌白池战报、淮南盐禁及陈恕的三司条对。"
+    },
+    {
+      "id": "v344_long41",
+      "title": "《续资治通鉴长编》卷四十一·至道三年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷041",
+      "note": "记张鉴进言、真宗即位、吕端补传异文、求言与山陵事务。"
+    },
+    {
+      "id": "v344_duan",
+      "title": "《宋史》卷二八一·吕端、毕士安",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷281",
+      "note": "两传分别记吕端两度任开封府判官及真宗即位叙事、毕士安王府与东宫官历。"
+    },
+    {
+      "id": "v344_zhe",
+      "title": "《宋史》卷二五三·折德扆附折御卿",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷253",
+      "note": "记府州折氏父子兄弟递任、子河汊接战、惟正继署。"
+    },
+    {
+      "id": "v344_modelbook",
+      "title": "国立故宫博物院·宋拓至道御书法帖册",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1939?dep=P",
+      "note": "全册编号故帖000011N000000000。馆藏档案列各开、题跋及印记。"
+    },
+    {
+      "id": "v344_leaf",
+      "title": "国立故宫博物院·宋拓至道御书法帖册（一）",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22646?dep=P",
+      "note": "本幅第一开馆方影像，著录页有逐开释文。"
+    },
+    {
+      "id": "v344_license",
+      "title": "开放图像许可｜CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "馆方中阶开放图像按此许可署名。"
+    },
+    {
+      "id": "v344_yongxi",
+      "title": "郑州市文物局·守望宋陵",
+      "url": "https://wwj.zhengzhou.gov.cn/xqdt/9420469.jhtml",
+      "note": "记永熙陵位于巩义西村镇滹沱村，以及陵前石刻的保存。"
     }
   ],
   "relations": [
@@ -244481,7 +244640,8 @@
       "objects": [
         "v342_obj_copy",
         "v342_obj_coin",
-        "v338_obj_rubbing"
+        "v338_obj_rubbing",
+        "v344_obj_rubbing"
       ]
     },
     {
@@ -245182,7 +245342,9 @@
       ],
       "objects": [
         "v343_obj_xia",
-        "v343_obj_site"
+        "v343_obj_site",
+        "v344_obj_ling",
+        "v344_obj_fuzhou"
       ]
     },
     {
@@ -245266,7 +245428,8 @@
       ],
       "objects": [
         "v343_obj_chengdu",
-        "v343_obj_return"
+        "v343_obj_return",
+        "v344_obj_shu"
       ]
     },
     {
@@ -245422,7 +245585,8 @@
       ],
       "objects": [
         "v343_obj_return",
-        "v343_obj_records"
+        "v343_obj_records",
+        "v344_obj_shu"
       ]
     },
     {
@@ -245450,7 +245614,8 @@
         "v339_song245"
       ],
       "objects": [
-        "v343_obj_records"
+        "v343_obj_records",
+        "v344_obj_crown"
       ]
     },
     {
@@ -245679,6 +245844,1295 @@
       ],
       "objects": [
         "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v344_reign",
+      "title": "宋改元至道，减京畿部分囚罪",
+      "year": "至道元年正月戊申朔（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋朝以德音改元，京畿流罪以下递降一等，杖罪释放，并免陕西前一年部分秋税。",
+      "impact": "同一诏令涉及在押者和此前受税农户。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "改元并颁减罪减税令"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_accounts",
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_zihe",
+      "title": "折御卿在子河汊迎击韩德威",
+      "year": "至道元年正月癸亥（995）",
+      "sortYear": 995,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《宋史》记辽将韩德威自振武进兵，折御卿率兵迎击。勒浪等部在交战中反击辽军。",
+      "impact": "《长编》依据宋方纪事，子河窼与子河汊为版本异写。",
+      "people": [
+        "s_taizong",
+        "v344_zhe_yuqing"
+      ],
+      "peopleRoles": {
+        "s_taizong": "在位时府州对辽应战",
+        "v344_zhe_yuqing": "以府州将领率军迎击"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v344_burials",
+      "title": "宋令川峡诸州收葬战后骸骨",
+      "year": "至道元年二月甲申（995）",
+      "sortYear": 995,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "太宗令川峡诸州收葬暴露的骸骨。《宋史》不久又记嘉州送张余首至行营。",
+      "impact": "善后措置发生在成都复城后，记载所涉为一组州县。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命川峡收殓战后遗骸"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_shu"
+      ]
+    },
+    {
+      "id": "v344_zhangyu",
+      "title": "嘉州送张余首到西川行营",
+      "year": "至道元年二月丙午（995）",
+      "sortYear": 995,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "嘉州一方报送张余首级。《宋史》在此记余众悉平。",
+      "impact": "这是王小波、李顺起事延续到995年的重要节点。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "在位时接收地方战后奏报",
+        "v343_wang_jien": "任西川招安使期间余部平定"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_shu"
+      ]
+    },
+    {
+      "id": "v344_chancellor",
+      "title": "吕蒙正罢相，吕端入相",
+      "year": "至道元年四月癸未（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "吕蒙正改右仆射，吕端由参知政事迁户部侍郎、同平章事。",
+      "impact": "太宗随后还调整了参知政事署印与中书奏事的安排。",
+      "people": [
+        "s_taizong",
+        "v344_lu_duan",
+        "v341_lu_mengzheng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "任吕端为相",
+        "v344_lu_duan": "由参政升任宰相",
+        "v341_lu_mengzheng": "离开相位任右仆射"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_ji_promote",
+      "title": "张洎由翰林入中书参政",
+      "year": "至道元年四月（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太宗罢苏易简政事，命翰林学士张洎为给事中、参知政事。",
+      "impact": "张洎在中书后来既论漕运，也参与灵州守弃之议。",
+      "people": [
+        "s_taizong",
+        "v344_zhang_ji"
+      ],
+      "peopleRoles": {
+        "s_taizong": "调整中书参政",
+        "v344_zhang_ji": "由翰林改参知政事"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_water",
+        "v344_obj_ling"
+      ]
+    },
+    {
+      "id": "v344_xiong",
+      "title": "何承矩在雄州拒辽军",
+      "year": "至道元年四月乙酉（995）",
+      "sortYear": 995,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《宋史》载辽军犯雄州，知州何承矩击退。",
+      "impact": "雄州既是边防城镇，也与水田、塘泺和民地相连。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "在位时雄州守军对辽接战"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_liao13"
+      ],
+      "objects": [
+        "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v344_clerks",
+      "title": "李溥等条列三司利害七十一事",
+      "year": "至道元年五月己未（995）",
+      "sortYear": 995,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "太宗召问经手簿领的官吏。李溥等呈书，中书先认可以下四十四条，又命陈恕等议十九条。",
+      "impact": "条陈数量是所上建议总数，部分建议须另议才行。",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "召问计司基层经办人",
+        "v342_chen_shu": "受命继续审议部分方案"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_tax_books",
+      "title": "宋颁州县两税长卷格式",
+      "year": "至道元年六月己卯（995）",
+      "sortYear": 995,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "县登记每户夏秋两税、苗亩桑功和附收之物，州复核盖印，另置柜封存。每次开征前按式重造。",
+      "impact": "州县分别留存簿籍，可以对照征收和核查职责。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令重造两税版籍"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_books",
+      "title": "裴愈赴江南购募图书并带御书拓本",
+      "year": "至道元年六月乙酉（995）",
+      "sortYear": 995,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "愿献书者优给书价，其余可借抄后归还。裴愈并奉命向寺观、名山和地方士人分赐御书刻帖。",
+      "impact": "《长编》指出实录将刻帖分赐另系戊戌，本卷附书于买书条下。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命江南访书并分赐御书"
+      },
+      "sources": [
+        "v344_long38",
+        "v344_long41",
+        "v344_modelbook",
+        "v344_leaf",
+        "v344_license"
+      ],
+      "objects": [
+        "v344_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v344_waste_land",
+      "title": "宋准请佃旷土为永业，先免三年租",
+      "year": "至道元年六月丁酉（995）",
+      "sortYear": 995,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "愿请佃各州旷土者可得永业，前三年免租，其后先输三分之一。官吏劝垦成绩登记入册。",
+      "impact": "赋役依所颁条件处理，不能从一次诏令推定各县垦成面积。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "颁招佃及租税期限"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_crown_decree",
+      "title": "寿王赵元侃被立为太子，改名赵恒",
+      "year": "至道元年八月壬辰（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋制立开封尹寿王赵元侃为皇太子，改名恒，仍兼判开封府。",
+      "impact": "八月是制立及改名，册礼另在九月。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "制立皇太子",
+        "s_zhenzong": "以寿王及京尹身份受立"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_crown_staff",
+      "title": "宋命李至、李沆兼太子宾客",
+      "year": "至道元年八月癸巳（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "两名近臣获任东宫宾客。毕士安由开封府判官兼太子右庶子，办府务亦入东宫官序。",
+      "impact": "宾客、庶子和开封府属官职掌有别。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong",
+        "v344_bi_shian"
+      ],
+      "peopleRoles": {
+        "s_taizong": "为新立太子配属官员",
+        "s_zhenzong": "受立后设东宫辅臣",
+        "v344_bi_shian": "开封府判官兼太子右庶子"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_canal",
+      "title": "宋太宗询汴河沿革，张洎论京师漕粮",
+      "year": "至道元年九月丁未（995）",
+      "sortYear": 995,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》先列本年漕数，再记张洎谈开封四渠。王曾谈水害与航运困难的文字附于其后。",
+      "impact": "当年汴河运米与不同河道的岁额勿混算。",
+      "people": [
+        "s_taizong",
+        "v344_zhang_ji"
+      ],
+      "peopleRoles": {
+        "s_taizong": "问汴河沿革",
+        "v344_zhang_ji": "陈四渠与京师粮运"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_water"
+      ]
+    },
+    {
+      "id": "v344_crown_rite",
+      "title": "赵恒在朝元殿受皇太子册宝",
+      "year": "至道元年九月丁卯（995）",
+      "sortYear": 995,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "储君自东宫赴朝元殿，改服冠衣后受册、宝，百官赴东宫参贺。",
+      "impact": "册礼的日期与制立的八月壬辰分别见载。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "主持朝元殿册礼",
+        "s_zhenzong": "正式受册与宝"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_music",
+      "title": "宋宫中出示九弦琴和五弦阮",
+      "year": "至道元年冬十月乙酉（995）",
+      "sortYear": 995,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗增琴阮弦数，命乐工试奏并造新谱。朱文济与蔡裔对于应否增弦意见不同。",
+      "impact": "编年保留宫廷试制和乐工分歧，不能据此认定民间琴阮普遍照改。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "改弦并出示新器"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v344_withdraw",
+      "title": "宋命西川另设招安使，召王继恩回京",
+      "year": "至道元年十一月（995）",
+      "sortYear": 995,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "上官正、雷有终受任西川招安使。宋廷将成都战后继续处理的军务交给新任。",
+      "impact": "召还诏命见本年纪事，调兵安抚在此前已多次进行。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命二将接领",
+        "v343_wang_jien": "接到召还命令"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_shu"
+      ]
+    },
+    {
+      "id": "v344_fuzhou_heir",
+      "title": "宋廷闻折御卿卒，命其子知府州",
+      "year": "至道元年十二月丁酉闻讣（995）",
+      "sortYear": 995,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "折御卿在边军中病故。《长编》系太宗闻丧于丁酉，赠侍中，命其子折惟正知府州事。",
+      "impact": "丁酉是朝廷闻讯日期。",
+      "people": [
+        "s_taizong",
+        "v344_zhe_yuqing"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赠官并命继守",
+        "v344_zhe_yuqing": "卒于边地"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v344_instrument",
+      "title": "韩显符主持铸造的新浑仪告成",
+      "year": "至道元年十二月庚辰（995）",
+      "sortYear": 995,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "韩显符请择工铸造铜浑仪、候仪，朝廷给资。浑仪完成后命筑台安置于司天监。",
+      "impact": "《长编》区分张思训与韩显符所造仪器。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命给工料并安置浑仪"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v344_liao_granary",
+      "title": "辽设义仓",
+      "year": "统和十三年十月乙亥（995）",
+      "sortYear": 995,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《辽史》圣宗纪记设置义仓。997年又见辽开义仓粟赈南京诸县。",
+      "impact": "置仓与动用仓粮各有纪年。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "在位时置义仓"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_accounts",
+        "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v344_puluo",
+      "title": "李继迁在浦洛河截宋军粮运",
+      "year": "至道二年春（996）",
+      "sortYear": 996,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《宋史》夏国传记宋派白守荣等将军粮送灵州，粮队被李继迁袭击、辎重损失。",
+      "impact": "战斗发生在送粮途中，灵州仍由宋守。",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命护送灵州军储",
+        "v339_li_jiqian": "在浦洛河截断粮队"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_ling"
+      ]
+    },
+    {
+      "id": "v344_jing_famine",
+      "title": "宋遣员查开封旱田并议减租",
+      "year": "至道二年五月辛丑（996）",
+      "sortYear": 996,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "杨徽之等查看开封府所属田亩，旱甚者蠲租。寇准既主张恤贫，也忧有势力的户冒领。",
+      "impact": "《长编》指出另一本实录系于次年六月，本文列《宝训》时点。",
+      "people": [
+        "s_taizong",
+        "s_kouzhun"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣员按验受旱田亩",
+        "s_kouzhun": "就减免对象进言"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_ling_siege",
+      "title": "曹璨入奏李继迁围灵州",
+      "year": "至道二年五月癸卯奏至（996）",
+      "sortYear": 996,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "曹璨自河西入奏，太宗召宰辅谈解围、储粮及城中告急。",
+      "impact": "癸卯为曹璨入奏，《长编》未定开始围城的日子。",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_taizong": "闻报召议",
+        "v339_li_jiqian": "围灵州",
+        "v344_lu_duan": "参与筹议援军牵制方案"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v344_duan"
+      ],
+      "objects": [
+        "v344_obj_ling"
+      ]
+    },
+    {
+      "id": "v344_memo",
+      "title": "太宗命宰辅分议灵州守弃与转饷",
+      "year": "至道二年五月辛亥（996）",
+      "sortYear": 996,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "手诏问护送粮草要动员多少军民，进兵由谁将领。张洎上疏主张弃灵州，太宗退还其疏。",
+      "impact": "张洎所陈的关辅粮役与皇帝最后决定须分别阅读。",
+      "people": [
+        "s_taizong",
+        "v344_lu_duan",
+        "v344_zhang_ji"
+      ],
+      "peopleRoles": {
+        "s_taizong": "发手诏问策",
+        "v344_lu_duan": "议救援与合奏办法",
+        "v344_zhang_ji": "主张放弃灵州以减转输"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v344_duan",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_ling"
+      ]
+    },
+    {
+      "id": "v344_west_remit",
+      "title": "宋免峡路诸州前一年逋租",
+      "year": "至道二年七月戊辰（996）",
+      "sortYear": 996,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "朝廷放免峡路州县前一年所欠租税。",
+      "impact": "这一地区刚经历起事和驻军调整，可对读石普所陈民户处境。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令放免积欠"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_shu",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_debt",
+      "title": "宋令江浙福建债务没入的男女归家",
+      "year": "至道二年闰月庚寅（996）",
+      "sortYear": 996,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷诏令因欠债被没入者归还其家，对藏匿者定罪。",
+      "impact": "此条适用于所举地区及债务情形。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命归还因民间债务被没入者"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_salt_liao",
+      "title": "辽减南京道新定重税",
+      "year": "统和十四年十二月甲寅（996）",
+      "sortYear": 996,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "辽纪记南京道新定税法负担过重，朝廷下令减税。",
+      "impact": "这是辽南京道税法调整，可与宋方灾年核免并读。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "下令减南京道重税"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_armament_shu",
+      "title": "宋令川峡民户限期交出所藏兵器",
+      "year": "至道二年九月（996）",
+      "sortYear": 996,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋诏川峡民家若先藏有兵器，限一百日送官，逾期隐匿严办。",
+      "impact": "招复业、税租蠲免和武器收缴在战后都见于诏令。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令州县收缴民间所藏兵器"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_shu"
+      ]
+    },
+    {
+      "id": "v344_saltponds",
+      "title": "夏延两路报宋军在乌白池得胜",
+      "year": "至道二年九月己卯奏至（996）",
+      "sortYear": 996,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "夏州、延州行营报合兵击李继迁，获其部将，李继迁脱身。",
+      "impact": "宋方捷报不表示周边一路尽定，同年另有行军迟误而获罪者。",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v338_li_jilong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "收到行营战报",
+        "v339_li_jiqian": "军势受挫后离去",
+        "v338_li_jilong": "参与同一轮西北进兵"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_ling"
+      ]
+    },
+    {
+      "id": "v344_mint",
+      "title": "宋以池州新钱监为永丰监",
+      "year": "至道二年十月己未（996）",
+      "sortYear": 996,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "调饶州永平监部分匠人去池州，利用当地条件另铸钱。",
+      "impact": "监名与铸地为铸钱史的线索，不能由年号钱直接推定铸监。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命池州铸钱机构名永丰"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_huainan_salt",
+      "title": "宋采杨允恭议，调整淮南盐禁",
+      "year": "至道二年十一月甲午（996）",
+      "sortYear": 996,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "淮南本有行禁和不禁的州军，发运使杨允恭请求统一执行，三司一度反对，太宗最终批准。",
+      "impact": "官盐定价、跨州贩运与国家收入在议论里相互牵连。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "准杨允恭统一盐禁之请"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ],
+      "objects": [
+        "v344_obj_water",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_fiscal_cost",
+      "title": "张鉴陈报关辅承担灵州转运之苦",
+      "year": "至道三年正月辛卯（997）",
+      "sortYear": 997,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "太宗调陕西诸州军储。张鉴称多年运输使民户牲畜损失，部分旧运又被追科，春耕将至，望减再运。",
+      "impact": "《长编》据上疏所说首春，考订为再命调发之后。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "重新安排边储并听到民役奏报"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v344_long41"
+      ],
+      "objects": [
+        "v344_obj_ling",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_burial_song",
+      "title": "孝章宋皇后陪葬永昌陵",
+      "year": "至道三年正月乙酉（997）",
+      "sortYear": 997,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太祖孝章宋皇后在至道三年陪葬永昌陵。",
+      "impact": "当年十月太宗所葬为永熙陵，两座陵同在巩义西村陵区。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "在位时办理孝章皇后山陵"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_yongxi"
+      ],
+      "objects": [
+        "v344_obj_tomb"
+      ]
+    },
+    {
+      "id": "v344_accession",
+      "title": "太宗崩，赵恒奉遗制即位",
+      "year": "至道三年三月癸巳（997）",
+      "sortYear": 997,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《长编》记温仲舒宣遗制，赵恒在柩前即位。旧国史与后出补传对吕端、王继恩等宫中行动详略有别。",
+      "impact": "即位、接受听政之请和五月御正殿分属不同日期。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong",
+        "v344_lu_duan",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "崩于万岁殿",
+        "s_zhenzong": "奉遗制即位",
+        "v344_lu_duan": "补传载其镇定宫中争议",
+        "v343_wang_jien": "后出材料载其参与异议"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown",
+        "v344_obj_tomb"
+      ]
+    },
+    {
+      "id": "v344_court",
+      "title": "真宗先于崇政殿西序见群臣",
+      "year": "至道三年四月戊戌（997）",
+      "sortYear": 997,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "新君先于崇政殿西序见群臣，五月才御正殿视朝。",
+      "impact": "丧期礼仪与实际接见的地点和次序各有记录。",
+      "people": [
+        "s_zhenzong",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "先在西序接见群臣",
+        "v344_lu_duan": "以宰相事新君"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_buy_reserve",
+      "title": "真宗令两制议积粮，三司趁稔市籴",
+      "year": "至道三年五月庚午（997）",
+      "sortYear": 997,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "真宗命两制议足食，另命三司趁收成好时购粮充实仓廪。",
+      "impact": "一项是讨论政策，一项是购买粮食的政令。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "开朝初命议粮储并购粮入仓"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_water",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_return_yuan",
+      "title": "宋真宗恢复兄长赵元佐楚王爵",
+      "year": "至道三年六月甲辰（997）",
+      "sortYear": 997,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "赵元佐此前已失楚王爵。真宗即位后恢复其封爵。",
+      "impact": "另一回事是997年即位前后部分记载所言的立长争议。",
+      "people": [
+        "s_zhenzong",
+        "v339_zhao_yuanzuo"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "恢复兄长的封爵",
+        "v339_zhao_yuanzuo": "再次受封楚王"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ],
+      "objects": [
+        "v344_obj_crown"
+      ]
+    },
+    {
+      "id": "v344_rubbing_grant",
+      "title": "宋真宗分赐太宗御书于名山",
+      "year": "至道三年六月乙未（997）",
+      "sortYear": 997,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "真宗下诏向名山胜地颁赐太宗书迹，处在尊谥、山陵诸事相继举行之时。",
+      "impact": "995年裴愈所带刻帖另有一次记载。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命分赐父亲书迹"
+      },
+      "sources": [
+        "v344_long38",
+        "v344_long41",
+        "v344_modelbook",
+        "v344_leaf",
+        "v344_license",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v344_wu_shu",
+      "title": "西川广武军卒刘旴聚众，上官正等讨平",
+      "year": "至道三年八月庚申（997）",
+      "sortYear": 997,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "刘旴逐原巡检使，军卒扰蜀、汉等州。上官正、马知节等进讨。",
+      "impact": "与淳化年间王小波、李顺起事是两次不同事件。",
+      "people": [
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命地方将领处置军变"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_shu"
+      ]
+    },
+    {
+      "id": "v344_tomb_burial",
+      "title": "宋葬太宗于永熙陵",
+      "year": "至道三年十月己酉（997）",
+      "sortYear": 997,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "四月拟定陵名，十月太宗下葬，十一月其神主入太庙。",
+      "impact": "葬地在巩义西村陵区，可延伸至陵前石刻与保护资料。",
+      "people": [
+        "s_zhenzong",
+        "s_taizong",
+        "v344_lu_duan"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "办理父亲山陵",
+        "s_taizong": "葬于永熙陵",
+        "v344_lu_duan": "此前奏上陵名"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang",
+        "v344_yongxi"
+      ],
+      "objects": [
+        "v344_obj_tomb"
+      ]
+    },
+    {
+      "id": "v344_archive",
+      "title": "宋命钱若水修《太宗实录》",
+      "year": "至道三年十一月己巳（997）",
+      "sortYear": 997,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "真宗命钱若水修先帝实录，钱若水约柴成务等同修，后来成书八十卷。",
+      "impact": "另有修订《太祖实录》的诏命，两部实录应分开。",
+      "people": [
+        "s_zhenzong",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "命编修先帝实录",
+        "v342_qian_ruoshui": "奉诏参与编修"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_song266"
+      ],
+      "objects": [
+        "v344_obj_rubbing",
+        "v344_obj_accounts"
+      ]
+    },
+    {
+      "id": "v344_western_titles",
+      "title": "宋授李继迁定难军节度使",
+      "year": "至道三年十二月甲辰（997）",
+      "sortYear": 997,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋纪以赵保吉旧称记李继迁受定难军节度使。同年辽另封他为西平王。",
+      "impact": "史书称名和两朝授衔需要核对年份与授予者。",
+      "people": [
+        "s_zhenzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_zhenzong": "在即位当年授职",
+        "v339_li_jiqian": "从宋受定难军节度使"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v43s_ss006"
+      ],
+      "objects": [
+        "v344_obj_ling",
+        "v344_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v344_liao_ten_years",
+      "title": "辽募民耕滦州荒地，免租十年",
+      "year": "统和十五年三月戊辰（997）",
+      "sortYear": 997,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "辽纪记招募人户开垦滦州荒地，给十年免租。同年辽南京又有免逋税、发义仓的诏令。",
+      "impact": "招垦与赈粮各有对象，不能合为一项普免税令。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "颁招垦和免租期限"
+      },
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ],
+      "objects": [
+        "v344_obj_accounts",
+        "v344_obj_fuzhou"
       ]
     }
   ],
@@ -269561,6 +271015,230 @@
         "v343_coin_study",
         "v343_shanghai"
       ]
+    },
+    {
+      "id": "v344_obj_ling",
+      "title": "灵州为何一再要粮，朝廷为何争论守弃",
+      "subtitle": "从城外粮道到开封手诏",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "截走辎重与攻取城池是两件事\n\n996年李继迁一方袭扰宋军转运，再围灵州。曹璨从河西入奏，宋廷讨论援军走何路、谁护送粮草及途中水源。史书记军中多有死伤，递送急报也曾受阻。灵州当时仍由宋方守住，城防的困境是如何维持接济。\n\n吕端与张洎各自如何估计风险\n\n吕端一度主张分兵牵制，迫使李继迁顾及所部驻地。太宗忧虑多路兵马未必及时会合，要求宰辅分别报出所需人力。张洎倾向放弃灵州，以免长期耗费关辅转输。太宗曾动摇，最终将张洎的奏疏退还。\n\n城里的粮和路上的粮各有一套账\n\n《长编》记内侍窦神宝使人在河外购粮，夜间运入城中。997年张鉴再奉命调陕西诸州军储，却陈报民户已数年承担科役，牲畜损失、春耕在即、旧运还被追征。军报记一次围解，粮饷奏疏追问以后能否长守。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v338_li_jilong",
+        "v344_lu_duan",
+        "v344_zhang_ji"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v342_song267",
+        "v344_duan"
+      ]
+    },
+    {
+      "id": "v344_obj_fuzhou",
+      "title": "折氏守府州与辽宋两面的军报",
+      "subtitle": "子河汊、旧州守将与继任",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "府州折氏如何从地方要职进入宋廷官序\n\n折德扆入宋时仍镇府州，其子折御勋先接手。御勋改镇之后，折御卿获命知府州，参与攻岚州、岢岚等役。家世使折氏熟悉黄河转折处的道路和来往部族，差遣和加官仍由宋廷任命。\n\n子河汊战事怎样见于宋朝军报\n\n995年韩德威从振武一带进兵，折御卿在子河汊迎击。《长编》还写勒浪等部在交战中反击辽军。年末又传韩德威进兵，折御卿带病领兵，同年去世。史书有战果数目，宜连同记述者的身份来读。\n\n兵事过后还须处理移民和边地耕种\n\n折御卿死后宋命其子折惟正知府州。辽纪在另一年的役事中，既记韩德威报捷，也记安集朔州流民、免流民税和募民耕种。军报与招户种地的记录，分别呈现战争和边地日常治理。",
+      "note": "",
+      "people": [
+        "v344_zhe_yuqing",
+        "s_taizong",
+        "v339_li_jiqian",
+        "s_liao_shengzong"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ]
+    },
+    {
+      "id": "v344_obj_accounts",
+      "title": "从一册两税长卷认识宋初州县财计",
+      "subtitle": "纸卷、印缝、灾伤与关辅民役",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "把一县应纳的东西逐项记进长卷\n\n995年宋颁行重造州县两税版籍的格式。夏秋两税、田苗桑功和附收之物，以大纸排行如实登记。县里造册送州复核，州印盖在纸缝，封存于长吏厅侧。下一次开征之前还要造帐，县留应征簿交给令佐。\n\n三司办事人可以主动提改法\n\n太宗召李溥等经手钱谷簿书的人询问弊病。李溥等请逐项书陈，合计七十一事，中书先选出可行者，另留一部分给陈恕商议。改办财计时，既有皇帝和长官的设想，也有经办人对账簿和收支步骤的经验。\n\n核减田租之后，还要面对差役和旧债\n\n996年开封府遣员查旱田、议免租，寇准担心减免被强户冒领。陈靖等讨论招复流民时又指出，归乡便登记差役、手中无屋无物，旧债仍追。一次蠲租能减轻应纳的钱粮，居民能否复耕还与耕具、住所和借债相关。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu",
+        "v344_zhang_ji",
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ]
+    },
+    {
+      "id": "v344_obj_water",
+      "title": "汴河粮船如何供给开封",
+      "subtitle": "江淮漕粮与京城四渠",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "米、豆、粟分别从哪里来\n\n《长编》列汴河运江淮米与菽，黄河来粟与菽，并附其他水道的运输数。至道元年记汴河运米五百八十万石，这是该年一项记数。常规岁额、当年实运和几条河的合计各有口径。\n\n张洎讲京城怎么依赖四条水道\n\n太宗问汴河沿革，张洎以惠民、金水、五丈、汴水四渠为例，说明开封兵民食用和各地货物如何到京。汴水借黄河及江淮之利，对京城尤其重要。沿途仍要面对水情、航季与漕船运行成本。\n\n王曾所说的河患也在同一卷里\n\n李焘在张洎奏下附王曾的另一种说法，谈黄河来水后航道湍急、上行重载困难，雨季决溢还影响京城。水运给开封带来粮货，受灾地和承担运输者的处境，则需从别处所记逐条读出。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v344_zhang_ji",
+        "v342_chen_shu",
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v342_song267"
+      ]
+    },
+    {
+      "id": "v344_obj_crown",
+      "title": "赵元侃何时改名赵恒，何时受册和即位",
+      "subtitle": "开封尹、皇太子与新君",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "八月已立太子，九月才行册礼\n\n994年赵元侃以寿王任开封尹。995年八月壬辰，制立为皇太子、改名恒，仍兼判开封府。九月丁卯才到朝元殿受册、宝。礼官还要厘定哪些公文由判官署名、哪些由太子亲署。史书记下改名、任职、册礼三个不同环节。\n\n遗制即位与后来所载宫中争议\n\n997年三月癸巳太宗崩，遗制令太子柩前即位。《长编》另据吕诲为吕端所作补传和司马光《记闻》补写王继恩等图立赵元佐，说明实录、国史旧文不载这段经过。《宋史》吕端传也保存了较详的叙事。\n\n即位以后还要重新安排名号和政务\n\n真宗四月尊李皇后为皇太后，接受群臣请听政，五月始御正殿视朝。同月王继恩等受处分。六月恢复元佐楚王封号。朝会、加官、军政任命和尊亲分别颁布，日期也与三月即位不同。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_zhenzong",
+        "v344_lu_duan",
+        "v344_bi_shian",
+        "v343_wang_jien"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "id": "v344_obj_shu",
+      "title": "川峡战后怎样收兵、减租与复业",
+      "subtitle": "张余败亡、减免旧租与军镇复安",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "成都复城以后还打到哪里\n\n994年五月宋军复取成都，张余所部继续活动于嘉、渝及峡江州县。995年二月宋纪才书嘉州送张余首至行营。太宗另外令川峡诸州收葬暴露的骸骨，记载中的战事结束、善后和裁撤驻兵各有安排。\n\n将领怎样解释民户继续流离\n\n996年石普在朝中谈及当地起事和复聚者，称赋敛迫急、农业失业，请对相关百姓减租。此前张咏在益州曾招胁从者归田，也整顿驻军。复城后仍有国家调粮、地方供给和恢复耕地的矛盾，故还有后续蠲免与安抚。\n\n新君接手后仍有军卒起事\n\n997年益州方面又见广武卒刘旴逐巡检、掠蜀汉等州，宋遣上官正、马知节等讨平。史书将这次军卒聚乱和王小波、李顺一事分别记年。追查同一地区恢复进度时，既要看民户能否复业，也要看驻军秩序。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_zhenzong",
+        "v343_zhang_yong",
+        "v343_wang_jien"
+      ],
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v343_wang",
+        "v343_zhang"
+      ]
+    },
+    {
+      "id": "v344_obj_rubbing",
+      "title": "宋拓至道御书法帖",
+      "subtitle": "国立故宫博物院藏　第一开",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "doc.text",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "第一开上能看到什么\n\n馆藏全册编号故帖000011N000000000。第一开纸面保存白字、黑地、补缺与印记，可辨右侧晋平公问叔向的经史故事。图下保留了原拍摄的编号和色标，便于对应馆方档案。版面上的破口和钤印也保留了拓本经历的线索。\n\n至道年间的草书怎样传播\n\n995年六月，《长编》记裴愈赴江南购募书籍。太宗另取自书经史故事三十纸，经吕文仲读出、列秘阁官属名位后刻石摹印，由裴愈向名山、道宫、佛寺及地方士人分赐。购募书籍与分发刻帖是使者同时办理的两件事。\n\n题籤、拓印和原书属于不同阶段\n\n馆方将传世册著录为宋拓，另列各开、题跋与收藏印。摹刻依据更早的书迹，一张纸本实际取拓的时点要由版本和实物来判。至道御书法帖可以与淳化阁帖对看，前者保留太宗御书，后者另有内府所藏历代法书的编选背景。",
+      "note": "宋拓至道御書法帖　冊（一）。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw。图为第一开。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v344_long38",
+        "v344_long41",
+        "v344_modelbook",
+        "v344_leaf",
+        "v344_license"
+      ],
+      "image": "heritage_song_zhidao_rubbing_npm"
+    },
+    {
+      "id": "v344_obj_tomb",
+      "title": "永熙陵的神道石刻与山陵礼",
+      "subtitle": "河南巩义　西村陵区",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "山陵名号和下葬的时间\n\n997年太宗三月崩。四月吕端上陵名永熙，同年十月己酉下葬。十一月另有奉神主入太庙的礼仪。定陵名、下葬与升祔分别办理，陵园为当年丧葬留下可以到访的空间。\n\n看地面的石像生与陵台\n\n永熙陵在河南巩义西村镇滹沱村一带，属于北宋皇陵西村陵区。郑州市文物局记这里神道石像生保存较整齐。石刻列置于通向上宫的神道，与陵台、门阙等遗迹一起构成礼仪路径。\n\n一座陵园还有后陵和附属遗存\n\n西村陵区并非只有永熙陵，同区还有永安、永昌等陵。陪葬墓、后陵和帝陵各有保护范围。读地图先分清各陵，再对照地面的石刻和封土。皇位交接细节则仍要回到宫廷记载及其出处。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "s_zhenzong",
+        "v344_lu_duan"
+      ],
+      "sources": [
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_yongxi",
+        "v62_gongyi_plan"
+      ]
     }
   ],
   "sequence": [
@@ -273255,13 +274933,16 @@
       "title": "永熙陵",
       "area": "河南 · 巩义北宋皇陵",
       "location": "河南巩义西村陵区",
-      "status": "宋太宗赵炅陵寝。",
-      "body": "永熙陵延续北宋早期帝陵的上宫、神道、陵台与附属空间。它可与太宗扩张和继承叙事对读，但陵园本身不能证明皇位继承争议中的某一种说法。石刻位置、后陵和陪葬墓需要按保护规划分别识别。",
+      "status": "宋太宗赵炅陵寝，997年十月己酉下葬。",
+      "body": "太宗于997年三月崩，四月吕端奏上陵名永熙，十月下葬，十一月神主祔于太庙。永熙陵位于巩义西村镇滹沱村一带。神道石像生、陵台及相关遗迹可以沿保护区分辨。西村陵区另有永安陵和永昌陵，陪葬墓与帝陵各有位置。石像生的原位及地下结构仍需参照考古与保护资料。",
       "note": "陵区可确认；对地下结构、盗扰层次和器物原位保持谨慎。",
       "sources": [
         "v62_zzww_songling",
         "v62_gongyi_plan",
-        "v43s_ss005"
+        "v43s_ss005",
+        "v344_long41",
+        "v344_yongxi",
+        "v43s_ss006"
       ]
     },
     {
@@ -519813,6 +521494,623 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v344_lu_duan",
+      "title": "吕端：从开封府判官到主持皇位交接",
+      "dek": "两度任开封府判官，995年入相，真宗即位后仍任宰辅。",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang",
+        "v344_long39"
+      ],
+      "sections": [
+        {
+          "id": "v344_lu_duan_section_1",
+          "title": "早年的地方差遣与使辽、使高丽",
+          "text": "吕端字易直，幽州安次人，因家门恩荫入仕，历任馆职、县令、州官。太祖朝随郝崇信使契丹，后来又出使高丽。《宋史》记使高丽途中遇大风折桅，他仍读书。这是列传借使事描写性情的一段，官历可与出使时间分别查证。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "s_taizong",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v344_chancellor"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        },
+        {
+          "id": "v344_lu_duan_section_2",
+          "title": "为何两次在亲王主持的开封府办事",
+          "text": "吕端先任秦王廷美所领开封府判官，后又佐许王元僖尹京。廷美府吏因买竹木等事使他连坐，元僖病卒后又因辅佐失当被降官。亲王居官，辅臣既参与地方行政，也会承担府内治理责任。吕端受降后再被朝廷擢用。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "s_taizong",
+            "v342_zhao_yuanxi"
+          ],
+          "events": [
+            "v342_yuanxi_death",
+            "v344_chancellor"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        },
+        {
+          "id": "v344_lu_duan_section_3",
+          "title": "从吕蒙正手中接过相位",
+          "text": "995年吕蒙正罢相，吕端由参知政事升任同平章事。他请让参知政事与宰相分日押班、掌印，以同升政事堂。中书中人经历、位次各异，宋太宗又令重要奏事先经吕端酌定。通过掌印、议奏和准奏规则，可看出相权怎样在中书日常运作。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "v341_lu_mengzheng",
+            "s_kouzhun",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_chancellor",
+            "v344_ji_promote"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        },
+        {
+          "id": "v344_lu_duan_section_4",
+          "title": "灵州解围不能只看城外兵数",
+          "text": "李继迁围灵州后，吕端主张分兵牵制，太宗追问粮草、水源及会兵之处。要求辅臣各自作答后，吕端又提出合写一份方案。张洎想另呈弃灵州之议。《长编》保存讨论过程，能让人看到军机决定怎样受到意见分歧和补给所限。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "v344_zhang_ji",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_ling_siege",
+            "v344_memo"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        },
+        {
+          "id": "v344_lu_duan_section_5",
+          "title": "即位当天的叙事从哪里来",
+          "text": "宋纪写太宗崩与真宗奉遗制即位。《长编》又据吕诲给先人作的补传及《记闻》，写吕端留王继恩在中书、请卷帘确认新君等事。李焘明言早期实录和国史没有这段。吕端在即位后加右仆射，与废立叙事各有证据。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "s_zhenzong",
+            "v343_wang_jien"
+          ],
+          "events": [
+            "v344_accession",
+            "v344_court"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        },
+        {
+          "id": "v344_lu_duan_section_6",
+          "title": "上陵名、监修国史和病中谢事",
+          "text": "真宗初吕端奏上陵名永熙，又监修国史。后来患病，朝廷免其常参，仍令赴中书，继而以太子太保罢。真宗到其家探病，吕端卒后赠司空，谥正惠。其后裔的授官及家资处置，也见于本传身后附记。吕端卒后诸子曾将宅第典出，真宗因旧臣之家欠债，后来才以钱赎还。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_lu_duan",
+            "s_zhenzong",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_tomb_burial",
+            "v344_archive"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long39"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v344_zhang_ji",
+      "title": "张洎：从南唐制诰到宋初漕运与边计",
+      "dek": "入宋前试知制诰，995年任参知政事，曾论汴漕与灵州守弃。",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_song267"
+      ],
+      "sections": [
+        {
+          "id": "v344_zhang_ji_section_1",
+          "title": "在南唐写制命与参与礼议",
+          "text": "张洎为滁州全椒人，在南唐登进士后任上元尉，参与李弘冀谥号讨论。李煜继位后，张洎迁中书舍人、清辉殿学士，参与机密。其工作既关乎替朝廷拟写文书，也有辨析名号使用先例的一面。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "fd_liyu"
+          ],
+          "events": [
+            "v344_ji_promote"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        },
+        {
+          "id": "v344_zhang_ji_section_2",
+          "title": "南唐亡后仍在新的朝廷拟文",
+          "text": "南唐归宋后张洎入宋为官。吴越钱俶薨，张洎在判考功任上拟覆议，张佖认为其中用《易》典故失当。张洎另写对状援引文义答辩。这件事继承了他此前的礼议与制诰经验，也反映新朝怎样表述已经归附的旧王。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_ji_promote",
+            "v341_wu_yue_end"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        },
+        {
+          "id": "v344_zhang_ji_section_3",
+          "title": "翰林与中书是两种差遣",
+          "text": "太宗曾读张洎所上谢表，加以嘉奖，擢其为翰林学士。995年苏易简罢参知政事，张洎入中书。《长编》记他与苏易简曾同在翰林，也记他与寇准在吏部选事上的往来。旧交与官署里分工，在调动以后都有变化。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "s_kouzhun",
+            "v344_lu_duan",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_ji_promote",
+            "v344_chancellor"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        },
+        {
+          "id": "v344_zhang_ji_section_4",
+          "title": "用四条水道解释京师如何得到给养",
+          "text": "太宗问汴河由来，张洎说京城经惠民、金水、五丈、汴水四渠得到给养，尤赖汴河联接黄河与江淮。编年附录王曾对航季、逆水重载和决溢的批评。张洎着重都城供给，王曾分析运输的成本与风险。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_canal"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        },
+        {
+          "id": "v344_zhang_ji_section_5",
+          "title": "当灵州缺粮时提出撤守",
+          "text": "996年张洎说灵州远隔、夏日塞外水少，单解一次围也会留下年年护送的负担，因此劝弃灵州。吕端所主张的分兵牵制是同一次讨论中的另一条路。太宗最后退回张洎疏。陈说过的选择和执行过的诏令有别。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "v344_lu_duan",
+            "s_taizong",
+            "v339_li_jiqian"
+          ],
+          "events": [
+            "v344_puluo",
+            "v344_ling_siege",
+            "v344_memo"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        },
+        {
+          "id": "v344_zhang_ji_section_6",
+          "title": "末年从政事堂退职",
+          "text": "至道三年正月张洎罢参知政事、为刑部侍郎。《宋史》以他辩论敏捷写其在南唐、宋两朝履历，并对部分行事有严厉评论。可把各项官历、留下的奏议及本传的评价出发点分别阅读。他的漕运和州县供给讨论，仍能与当时运输数量、各地灾情相互核对。宋初的这两项讨论都把民众供给与州县运输列入朝廷议程。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhang_ji",
+            "s_taizong",
+            "v344_lu_duan"
+          ],
+          "events": [
+            "v344_memo",
+            "v344_fiscal_cost"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v342_song267"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v344_zhe_yuqing",
+      "title": "折御卿：府州世将与子河汊守战",
+      "dek": "折氏世守府州，995年迎击韩德威，年末病卒于边地。",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v339_song5"
+      ],
+      "sections": [
+        {
+          "id": "v344_zhe_yuqing_section_1",
+          "title": "折氏为什么长期在府州任职",
+          "text": "折御卿的父亲折德扆为府州豪族，历事后周、宋。其兄折御勋接任府州，后改授别镇。折御卿年轻时由兄署兵马都校，经朝廷召命后知府州。家族在黄河沿边有长期经营，实际接任仍体现于宋廷差遣。府州立永安军始于后周。祖父折从阮与父亲折德扆曾同时领不同节镇，同一个军号在不同时段也会出现不同差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhe_yuqing",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_zihe",
+            "v344_fuzhou_heir"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v344_zhe_yuqing_section_2",
+          "title": "在子河汊一战之前曾参与攻岚州",
+          "text": "太宗北伐北汉时，折御卿与尹宪会兵，进攻岚州、岢岚军等地，有所擒获，因军功升迁。《宋史》把这些记录接在知府州之后。府州兵能承担本地守城，也在朝廷调遣下进到附近州军。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhe_yuqing",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_zihe",
+            "v337_pan_plan"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v344_zhe_yuqing_section_3",
+          "title": "夏州出兵并非只有开封将领",
+          "text": "994年李继隆攻夏州时，折御卿以府州部兵相助，又报银夏附近有户落归附。朝廷授他永安节度使。接收归附户落与率兵助战都是边将所办的事，温饱、生计、牧地与归附经由不同传报进入宋廷。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhe_yuqing",
+            "v338_li_jilong",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_capture_bao",
+            "v343_demolish"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v344_zhe_yuqing_section_4",
+          "title": "子河汊战事里的部族也会改变立场",
+          "text": "995年宋方记录韩德威带兵自振武进犯，折御卿出兵迎战。勒浪等部原本参与辽军行动，却在战局之中转而反击。《长编》写折御卿军与部族行动，不宜把战报所列参与者一概看成稳定不变的联盟。折御卿本传将战事系于升任节度使以后，再写其病和辽军复来。《宋史》本纪把子河汊战事明确记到995年正月。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhe_yuqing",
+            "s_liao_shengzong",
+            "v339_li_jiqian",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_zihe"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v339_song5"
+          ]
+        },
+        {
+          "id": "v344_zhe_yuqing_section_5",
+          "title": "病中仍领兵，闻讣以后由谁继任",
+          "text": "同年末辽军再来，折御卿带病迎敌，后来病故。《长编》在丁酉记宋太宗闻讣。宋追赠侍中，命其子折惟正知府州。本传又记惟正归朝后弟惟昌继之。区分在边地病故、京师闻报、诏命任官，才看得清交接过程。惟昌又参与守卫麟府及转送军粮，后续军务仍由家族成员分担。惟昌在咸平年间也遇李继迁部众侵扰边寨，负伤脱出。家族并非每战获胜，也曾有近亲战死。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_zhe_yuqing",
+            "s_taizong",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v344_fuzhou_heir"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v339_song5"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v344_bi_shian",
+      "title": "毕士安：从王府官到京府与东宫的衔接",
+      "dek": "曾在吴越纳土后任台州，后为开封府判官兼太子右庶子。",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang",
+        "v342_song266"
+      ],
+      "sections": [
+        {
+          "id": "v344_bi_shian_section_1",
+          "title": "接管吴越州县时如何看税籍",
+          "text": "毕士安字仁叟，乾德四年登第，曾办州榷及三门发运。吴越纳土后朝廷任他知台州，他认为吴越呈上的图籍可能高估赋额，请仍按旧例，得到批准。这一任所做的是接收政权以后具体的税收衔接。吴越献地由钱俶、宋廷办理，州县按哪一份图籍向人户征收，则落实到新命长吏。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_bi_shian",
+            "s_taizong"
+          ],
+          "events": [
+            "v344_tax_books",
+            "v54_p10"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v344_bi_shian_section_2",
+          "title": "从王府记室到开封府判官",
+          "text": "雍熙时毕士安任冀王府记室参军，因旧名士元有一字犯亲王讳而改名。后来赵元侃以寿王任开封尹，辟他为判官。亲王封号有更动，旧府官也可能随任进入新差遣，核其官历可知同一君臣关系怎样延续。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_bi_shian",
+            "s_taizong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v343_capital_yin",
+            "v344_crown_staff"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v344_bi_shian_section_3",
+          "title": "兼太子右庶子以后还有京府事务",
+          "text": "赵恒受立为太子，毕士安兼右庶子，部分职务依旧在开封府。真宗即位后让他权知开封府。本传还记京中有人家定婚女子被近臣强取，他上奏使之归家。宫府属官往往还须判理京城的民事。赵恒后来授宫府旧人外任，也让毕士安在离京前加以劝勉。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_bi_shian",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v344_crown_decree",
+            "v344_crown_staff",
+            "v344_accession"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v344_bi_shian_section_4",
+          "title": "修刻史书前如何处置难读的史例",
+          "text": "咸平初毕士安还翰林，参与校典。有人说晋史多鄙恶之事、不宜流行，他认为史书应兼载善恶，恶事也能戒后，真宗接受后下令刊刻。他辩的是修史应该保留什么，与同时馆阁组织校勘、刻书的差遣有关。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_bi_shian",
+            "v342_qian_ruoshui",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v344_archive",
+            "v344_rubbing_grant"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v344_bi_shian_section_5",
+          "title": "推荐寇准以及稍后的议和",
+          "text": "景德初辽军深入，真宗拟任毕士安为相，毕士安荐寇准和自己一道履任。后来王继忠自辽传议和信息，毕士安主张先通其请。真宗北行以后，两朝盟约逐渐确定。武备、驻跸和通使是在不同场合议定的决策。盟后毕士安参与安排边地守臣，也建议归还沿塞取得的境外牛马、恢复互市和招集流亡。次年病卒，谥文简。真宗后来谈到毕士安自王府、东宫至辅相一贯相随，所以其王府履历也见于身后对话。",
+          "kind": "史实与解读",
+          "people": [
+            "v344_bi_shian",
+            "s_kouzhun",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v43s_chanyuan"
+          ],
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v342_song266"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -564604,6 +566902,166 @@
         "v343_talin",
         "v343_long36"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v344_lu_duan",
+      "role": "至道元年由参政升任的宰相",
+      "inverse": "任吕端为相的宋帝",
+      "period": "至道年间",
+      "note": "至道元年由参政升任的宰相",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v344_zhang_ji",
+      "role": "至道间议汴漕及灵州守弃的参知政事",
+      "inverse": "召张洎议国计的皇帝",
+      "period": "至道年间",
+      "note": "至道间议汴漕及灵州守弃的参知政事",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v342_song267"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v344_zhe_yuqing",
+      "role": "守府州并拒韩德威的边将",
+      "inverse": "授御卿永安军节度使的皇帝",
+      "period": "至道年间",
+      "note": "守府州并拒韩德威的边将",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v344_bi_shian",
+      "role": "参与开封府事务又兼太子右庶子的府僚",
+      "inverse": "为东宫设置官属的宋帝",
+      "period": "至道年间",
+      "note": "参与开封府事务又兼太子右庶子的府僚",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v344_lu_duan",
+      "role": "即位初继续任相并上永熙陵名",
+      "inverse": "即位初任用吕端主持中书的皇帝",
+      "period": "至道年间",
+      "note": "即位初继续任相并上永熙陵名",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v344_bi_shian",
+      "role": "由开封府判官、右庶子转权知开封府的旧僚",
+      "inverse": "在宫府与即位后继续任用毕士安的君主",
+      "period": "至道年间",
+      "note": "由开封府判官、右庶子转权知开封府的旧僚",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v343_wang_jien",
+      "role": "即位初降官安置均州的前朝内侍",
+      "inverse": "即位后下诏处理王继恩的宋帝",
+      "period": "至道年间",
+      "note": "即位初降官安置均州的前朝内侍",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v43s_ss006",
+        "v344_duan",
+        "v343_wang"
+      ]
+    },
+    {
+      "from": "v344_lu_duan",
+      "to": "v344_zhang_ji",
+      "role": "同议灵州军情、另陈撤守的参政",
+      "inverse": "议灵州援守与中书合奏的宰相",
+      "period": "至道年间",
+      "note": "同议灵州军情、另陈撤守的参政",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v344_duan",
+        "v342_song267"
+      ]
+    },
+    {
+      "from": "v344_zhe_yuqing",
+      "to": "v338_li_jilong",
+      "role": "曾率府州兵赴夏州助军的守将",
+      "inverse": "994年领兵入夏州的主将",
+      "period": "至道年间",
+      "note": "曾率府州兵赴夏州助军的守将",
+      "sources": [
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v339_song485",
+        "v342_liao13",
+        "v344_zhe",
+        "v343_long35"
+      ]
     }
   ],
   "dynasties": [
@@ -568587,6 +571045,71 @@
             "v343_obj_site",
             "v343_obj_liao"
           ]
+        },
+        {
+          "id": "slxj-zhidao-lingzhou-and-fuzhou-995-997",
+          "title": "府州战报与灵州粮道",
+          "text": "995年府州折御卿在子河汊与韩德威所领辽军交战。宋书记勒浪等部战中反击辽军，也记同年末辽军再进，折御卿带病出战，死后由其子折惟正知府州。镇守使职的授受与部族力量临战的转向，一起改变黄河两侧态势。\n\n996年宋军向灵州送军储，在浦洛河被李继迁截粮。随后灵州遭围，宋廷要在失去粮队后再议接济。吕端一度主张分兵牵制，张洎主张考虑撤守。太宗询问多路会军、护粮人力与水源，并退回张洎所上奏疏。窦神宝在城中另派人买粮，于夜间运入，这与关辅各州的大宗转饷各有办法。\n\n乌白池又有宋方报捷，次年张鉴仍陈军储差役之重，称不少民户旧运未结、牲畜已经损耗、春耕在即。真宗继位后仍须面对西北军情，岁末宋授李继迁定难军节度使，辽纪同年另有西平王封号。有关粮道受阻与转饷损耗的奏议，也留下了边疆决策怎样影响关辅居民的线索。997年诸州重新备粮时，又须赶在耕期前核定可征的人力和牲畜。",
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v339_song485",
+            "v342_liao13",
+            "v344_zhe",
+            "v344_duan",
+            "v342_song267"
+          ],
+          "readings": [
+            "v344_obj_fuzhou",
+            "v344_obj_ling"
+          ]
+        },
+        {
+          "id": "slxj-zhidao-recovery-and-supply-995-997",
+          "title": "川峡复业、县账与京城漕运",
+          "text": "成都复城后，张余所部继续在川峡活动。995年嘉州才向西川行营送张余首，宋廷另令收瘞当地遗骸。石普随后应对余众再聚，上言赋敛急、农民不能复业。朝廷对峡路旧租又有放免，并要求民户交出先藏兵器。安抚、减免和约束武装在善后期间交错发生。\n\n这一阶段宋颁下两税簿籍的细式：县里用长卷逐户写入应纳之数，送州核校并盖印，开征前再造一册。三司同时召李溥等实际操作簿书的人条陈钱谷利病。996年杨徽之等查看开封旱田，寇准认定贫户和新归业者应受惠，也忧豪户钻空。免租落到哪户，取决于地方取据、申诉和管账。\n\n京城还需要跨地区运输。张洎列汴水等四渠说明都城怎样取得粮货，王曾所谈的水害、逆流和装载风险也见于同卷。真宗即位后又令朝臣议足食、三司趁岁稔市籴。读朝廷的库存，既能沿州县税簿查询征收，也能从漕河与购粮命令了解粮食怎样到仓。州县征得的粮和太仓最后收到的粮，是两段各有账簿的流程。",
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long39",
+            "v344_long40",
+            "v344_long41",
+            "v342_song267",
+            "v343_wang"
+          ],
+          "readings": [
+            "v344_obj_shu",
+            "v344_obj_accounts",
+            "v344_obj_water"
+          ]
+        },
+        {
+          "id": "slxj-zhidao-accession-and-rubbings-995-997",
+          "title": "东宫册礼、继位与太宗遗墨",
+          "text": "赵元侃先以寿王任开封尹。995年八月制立为太子、改名恒，仍兼判开封府。九月才到朝元殿受册、宝。新设东宫官属与开封府的差遣并行，哪些公事由太子画可、哪些由府属官送交，也需要各定规则。\n\n997年太宗崩，真宗依遗制即位。吕端处置王继恩等人、确认新君身份的宫中故事，由《长编》据后出的补传和杂记补入。史书所见的群臣请听政、御正殿与恢复赵元佐楚王爵各有月份。四月吕端奏定永熙陵名，十月下葬，十一月太宗神主入太庙。可以从巩义西村陵区的神道石刻接着认识山陵礼所依托的空间。\n\n在太宗生前，裴愈已受命赴江南访书，并向寺观、士人分赐太宗写经史故事的刻帖。真宗又下诏向名山分赐父亲书迹。馆藏《宋拓至道御书法帖》第一开留有可辨的字面和收藏印，读拓本要将当年御书的传播、实际取拓和后来的递藏分别核对。全册另有题签、印记和跋文可查。书迹分赐各地之后，也进入宫廷之外的收藏与阅读。",
+          "sources": [
+            "v344_long37",
+            "v344_long38",
+            "v344_long41",
+            "v339_song5",
+            "v43s_ss006",
+            "v344_duan",
+            "v343_wang",
+            "v344_long38",
+            "v344_long41",
+            "v344_modelbook",
+            "v344_leaf",
+            "v344_license",
+            "v344_yongxi"
+          ],
+          "readings": [
+            "v344_obj_crown",
+            "v344_obj_tomb",
+            "v344_obj_rubbing"
+          ]
         }
       ],
       "sources": [
@@ -568763,7 +571286,20 @@
         "v343_goryeo82",
         "v343_hengde",
         "v343_talin",
-        "v343_tongwan"
+        "v343_tongwan",
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v344_zhe",
+        "v344_duan",
+        "v342_song267",
+        "v43s_ss006",
+        "v344_modelbook",
+        "v344_leaf",
+        "v344_license",
+        "v344_yongxi"
       ]
     },
     {
@@ -580158,7 +582694,11 @@
         "v343_wang_xiaobo",
         "v343_li_shun",
         "v343_wang_jien",
-        "v343_zhang_yong"
+        "v343_zhang_yong",
+        "v344_lu_duan",
+        "v344_zhang_ji",
+        "v344_zhe_yuqing",
+        "v344_bi_shian"
       ],
       "events": [
         "v43s_yongxi",
@@ -580389,7 +582929,40 @@
         "v343_grain_transport",
         "v343_learn",
         "v343_xichuan",
-        "v343_change_finance"
+        "v343_change_finance",
+        "v344_reign",
+        "v344_zihe",
+        "v344_burials",
+        "v344_zhangyu",
+        "v344_chancellor",
+        "v344_ji_promote",
+        "v344_xiong",
+        "v344_clerks",
+        "v344_tax_books",
+        "v344_books",
+        "v344_waste_land",
+        "v344_crown_decree",
+        "v344_crown_staff",
+        "v344_canal",
+        "v344_crown_rite",
+        "v344_music",
+        "v344_withdraw",
+        "v344_fuzhou_heir",
+        "v344_instrument",
+        "v344_puluo",
+        "v344_jing_famine",
+        "v344_ling_siege",
+        "v344_memo",
+        "v344_west_remit",
+        "v344_debt",
+        "v344_armament_shu",
+        "v344_saltponds",
+        "v344_mint",
+        "v344_huainan_salt",
+        "v344_fiscal_cost",
+        "v344_burial_song",
+        "v344_accession",
+        "v344_tomb_burial"
       ],
       "sources": [
         "v43s_ss004",
@@ -580486,7 +583059,15 @@
         "v343_goryeo3",
         "v343_goryeo82",
         "v343_hengde",
-        "v343_talin"
+        "v343_talin",
+        "v344_long37",
+        "v344_long38",
+        "v344_long39",
+        "v344_long40",
+        "v344_long41",
+        "v43s_ss006",
+        "v344_duan",
+        "v344_zhe"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -580512,7 +583093,10 @@
         "v341_wang_yucheng",
         "v342_zhao_yuanxi",
         "v342_qian_ruoshui",
-        "v342_chen_shu"
+        "v342_chen_shu",
+        "v344_lu_duan",
+        "v344_bi_shian",
+        "v343_wang_jien"
       ],
       "events": [
         "v43s_chanyuan",
@@ -580520,7 +583104,16 @@
         "v43s_champa",
         "v43s_liao_zhongjing",
         "v56_军事_02",
-        "v98s_zhenzong_society"
+        "v98s_zhenzong_society",
+        "v344_accession",
+        "v344_court",
+        "v344_buy_reserve",
+        "v344_return_yuan",
+        "v344_rubbing_grant",
+        "v344_wu_shu",
+        "v344_tomb_burial",
+        "v344_archive",
+        "v344_western_titles"
       ],
       "sources": [
         "v43s_ss006",
@@ -580531,7 +583124,13 @@
         "v43s_ls10",
         "v43s_ls14",
         "v43s_ss173",
-        "v55_zztj"
+        "v55_zztj",
+        "v344_long37",
+        "v344_long38",
+        "v344_long41",
+        "v339_song5",
+        "v344_duan",
+        "v343_wang"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -588708,7 +591307,10 @@
         "v343_pongsan",
         "v343_request",
         "v343_return_captives",
-        "v343_ten_evils"
+        "v343_ten_evils",
+        "v344_liao_granary",
+        "v344_salt_liao",
+        "v344_liao_ten_years"
       ],
       "sources": [
         "v55_liaoshi",
