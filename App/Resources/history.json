@@ -1,5 +1,5 @@
 {
-  "version": 315,
+  "version": 316,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5693,7 +5693,11 @@
         "v340_liao11",
         "v341_long30",
         "v339_song5",
-        "v341_song265"
+        "v341_song265",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song256"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -5745,7 +5749,14 @@
       "note": "主张真宗在澶州危机中亲临前线，晚年卷入宫廷权力斗争而远贬。",
       "parent": null,
       "sources": [
-        "v43s_ss281"
+        "v43s_ss281",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293",
+        "v339_song245"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -37812,7 +37823,12 @@
         "v336_song478",
         "v339_long27",
         "v339_song5",
-        "v340_shuowen"
+        "v340_shuowen",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song266",
+        "v341_song293"
       ]
     },
     {
@@ -38007,7 +38023,11 @@
         "v339_song5",
         "v341_long29",
         "v341_liao12",
-        "v340_liao11"
+        "v340_liao11",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13"
       ]
     },
     {
@@ -38194,7 +38214,73 @@
         "v341_liao12",
         "v340_liao11",
         "v341_long30",
-        "v339_song5"
+        "v339_song5",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13"
+      ]
+    },
+    {
+      "id": "v342_qian_ruoshui",
+      "name": "钱若水",
+      "call": "从同州推官到国史修撰",
+      "summary": "同州复核疑案，淳化初入史馆，992年领理检院，后参与修《太宗实录》。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ]
+    },
+    {
+      "id": "v342_zhao_yuanxi",
+      "name": "赵元僖",
+      "call": "许王、开封尹与身后追赠",
+      "summary": "宋太宗次子，曾名德明、元佑，988年进封许王。992年病卒后获赠皇太子。",
+      "kind": "宗室",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": "s_taizong",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5",
+        "v341_long28"
+      ]
+    },
+    {
+      "id": "v342_chen_shu",
+      "name": "陈恕",
+      "call": "从搜检州簿到掌管三司",
+      "summary": "出身洪州县吏，太平兴国二年登第，曾任盐铁使和参知政事，主理官府会计与茶法。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267",
+        "v342_song266"
       ]
     }
   ],
@@ -56492,6 +56578,96 @@
       "title": "开封铁塔照片许可｜CC0 1.0",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "许可适用于 Gary Todd 拍摄的现状照片。"
+    },
+    {
+      "id": "v342_long31",
+      "title": "《续资治通鉴长编》卷三十一·淳化元年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷031",
+      "note": "记改元、浙南等地渔禁、刑部详覆、淳化钱文与钱若水仕同州。"
+    },
+    {
+      "id": "v342_long32",
+      "title": "《续资治通鉴长编》卷三十二·淳化二年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷032",
+      "note": "记西北赎人、复置折博仓、提点刑狱、设审刑院和请立许王。"
+    },
+    {
+      "id": "v342_long33",
+      "title": "《续资治通鉴长编》卷三十三·淳化三年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷033",
+      "note": "记糊名考校、理检、常平、许王薨、赵普卒与闻讣的异日。"
+    },
+    {
+      "id": "v342_liao13",
+      "title": "《辽史》卷十三·圣宗纪",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷13",
+      "note": "记统和八至十年括田罢田、赈济、处置降卒、两李入奏与辽向高丽出兵。"
+    },
+    {
+      "id": "v342_song256",
+      "title": "《宋史》卷二五六·赵普",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷256",
+      "note": "记赵普晚年移任西京留守、病卒和身后赠谥。"
+    },
+    {
+      "id": "v342_song266",
+      "title": "《宋史》卷二六六·钱若水",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷266",
+      "note": "记同州推官、入馆、理检、实录与继任差遣。"
+    },
+    {
+      "id": "v342_song267",
+      "title": "《宋史》卷二六七·陈恕等",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷267",
+      "note": "记会计、盐铁、枢密并政前后任免和江南家世。"
+    },
+    {
+      "id": "v342_goryeo",
+      "title": "《高丽史》卷九十四·徐熙传",
+      "url": "https://zh.wikisource.org/wiki/高麗史/卷九十四",
+      "note": "记高丽成宗十二年徐熙分军备边、辽军攻蓬山与后续交涉。"
+    },
+    {
+      "id": "v342_npm_coin",
+      "title": "国立故宫博物院·淳化元宝",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/9822?dep=U",
+      "note": "馆藏购钱000484N000000000，钱面楷书，钱背无文。"
+    },
+    {
+      "id": "v342_npm_iiif",
+      "title": "国立故宫博物院·淳化元宝正背面影像",
+      "url": "https://digitalarchive.npm.gov.tw/Integrate/IIIFViewer?dep=U&id=9822",
+      "note": "馆方开放的正面、背面图像，应用采用正面。"
+    },
+    {
+      "id": "v342_license",
+      "title": "开放图像许可｜CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "本条所用国立故宫博物院典藏图像按此许可署名。"
+    },
+    {
+      "id": "v342_nmc_coin",
+      "title": "中国国家博物馆·淳化元宝铜钱",
+      "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/t20220228_253689.shtml",
+      "note": "说明真、行、草三体及御书钱。该馆钱币与台北国立故宫博物院藏品分别著录。"
+    },
+    {
+      "id": "v342_nmc_gold",
+      "title": "中国国家博物馆·淳化元宝金钱",
+      "url": "https://www.chnmuseum.cn/zp/zpml/hb/202008/t20200824_247126.shtml",
+      "note": "馆藏为五台山所出佛教供养金钱，可与日用钱制对读。"
+    },
+    {
+      "id": "v342_rubbing",
+      "title": "故宫博物院·《淳化阁帖》专题",
+      "url": "https://img.dpm.org.cn/subject_chunhua/mobile/preface.html",
+      "note": "说明992年王著主持编次摹勒、后世拓本和翻刻系统。"
+    },
+    {
+      "id": "v342_rubbing_sh",
+      "title": "上海博物馆·《淳化阁帖》最善本入藏",
+      "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/E00000049",
+      "note": "馆方介绍所藏第四、六、七、八卷及其版本判断。"
     }
   ],
   "relations": [
@@ -241811,19 +241987,25 @@
       "impact": "《长编》将赵元僖奏附在四月末，说明确日不详；奏疏显出征集丁壮对春耕的影响。",
       "people": [
         "s_taizong",
-        "v338_li_fang"
+        "v338_li_fang",
+        "v342_zhao_yuanxi"
       ],
       "peopleRoles": {
         "s_taizong": "察纳反对强征的意见",
-        "v338_li_fang": "联名奏陈征丁之弊"
+        "v338_li_fang": "联名奏陈征丁之弊",
+        "v342_zhao_yuanxi": "奏请减少河南点集、在边州留兵自守"
       },
       "sources": [
         "v341_long28",
-        "v339_song5"
+        "v339_song5",
+        "v342_long32",
+        "v342_long33",
+        "v339_song245"
       ],
       "objects": [
         "v341_obj_court",
-        "v341_obj_relief"
+        "v341_obj_relief",
+        "v342_obj_succession"
       ]
     },
     {
@@ -242718,10 +242900,14 @@
         "v341_long28",
         "v341_long30",
         "v341_song181",
-        "v339_song5"
+        "v339_song5",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33"
       ],
       "objects": [
-        "v341_obj_grain"
+        "v341_obj_grain",
+        "v342_obj_prices"
       ]
     },
     {
@@ -242779,6 +242965,1275 @@
       "objects": [
         "v341_obj_court",
         "v341_obj_secret"
+      ]
+    },
+    {
+      "id": "v342_chunhua",
+      "title": "宋改元淳化，京畿系囚获减罪",
+      "year": "淳化元年正月戊寅朔（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太宗在朝元殿受尊号，曲赦京城系囚并改元。诏书另有赐贫弱者钱、免欠负等规定。",
+      "impact": "正月朔日是本次改元的正式时点。同年五月的钱文改铸另有诏记。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "受册、减罪并改元"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_justice",
+        "v342_obj_coin"
+      ]
+    },
+    {
+      "id": "v342_pu_luoyang",
+      "title": "赵普因病离相位，改西京留守",
+      "year": "淳化元年正月戊子（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "赵普病重反复请退，太宗命他为西京留守、兼中书令，暂离中书日常视事。",
+      "impact": "西京即洛阳。改任距赵普去世还有两年。",
+      "people": [
+        "s_taizong",
+        "s_zhaopu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "准请移任",
+        "s_zhaopu": "从中书出守西京"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song256"
+      ],
+      "objects": [
+        "v342_obj_succession",
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_envoys",
+      "title": "宋分别遣使前往高丽和交州",
+      "year": "淳化元年正月庚寅（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "柴成务、赵化成往高丽，宋镐、王世则往交州，奉命将加恩制书分别交王治与黎桓。",
+      "impact": "《长编》保留使者在交州的航路和接待见闻。记录者是从宋廷出发的使团。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣出两路使臣"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_liao"
+      ]
+    },
+    {
+      "id": "v342_fishery",
+      "title": "宋除江南、两浙、淮西、岭南诸州渔禁",
+      "year": "淳化元年二月丁未朔（990）",
+      "sortYear": 990,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《宋史·太宗纪》记同一天对四区诸州解除渔禁。",
+      "impact": "八月另有宿松等地的鱼池税减免。捕捞限制与鱼池税是不同的管理事项。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "解除相关地区渔禁"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_loans",
+      "title": "宋为江州德安陈兢家岁贷官米",
+      "year": "淳化元年四月癸丑（990）",
+      "sortYear": 990,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "江州报告陈兢家族历世同居、用粮困难，太宗令按年贷给官米。",
+      "impact": "这是编年所载对特定家户的借贷安排。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命地方按年借粮"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_review_clerks",
+      "title": "宋置刑部详覆官与御史台推勘官",
+      "year": "淳化元年五月辛卯（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "刑部详覆官专阅地方送来的案牍，御史台推勘官在州县有大狱时奉命调查。",
+      "impact": "一类职务主要阅中央送审的文书，一类职务着重就地推问。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "厘定两类复核人员的差遣"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_half_salary",
+      "title": "宋给部分致仕旧官半俸",
+      "year": "淳化元年五月甲午（990）",
+      "sortYear": 990,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋诏曾任内外职事的致仕官给半俸，《长编》还记可用其他物品充其俸。",
+      "impact": "受给条件涉及前任差遣，实际给付也可能以钱粮以外实物充抵。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "规定致仕给俸"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_chunhua_cash",
+      "title": "宋改铸淳化元宝，钱文见真行草三体",
+      "year": "淳化元年五月乙未（990）",
+      "sortYear": 990,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "淳化元年五月宋改铸带新年号的钱币。《长编》与《宋史·食货志》均将三种书体的钱文归于太宗。",
+      "impact": "馆藏实物可对照书体与形制，台北国立故宫博物院公开的是一枚楷书钱。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "亲书钱文并改铸年号钱"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_npm_coin",
+        "v342_npm_iiif",
+        "v342_license",
+        "v342_nmc_coin",
+        "v342_nmc_gold"
+      ],
+      "objects": [
+        "v342_obj_coin",
+        "v342_obj_copy"
+      ]
+    },
+    {
+      "id": "v342_catchment",
+      "title": "京师粮价上涨，宋遣使开仓减价出售",
+      "year": "淳化元年七月（990）",
+      "sortYear": 990,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "京畿多县出现旱情，京师粮价高，宋遣使开仓减价分售谷物。同月部分县田租减半。",
+      "impact": "已经存粮怎样卖、受灾田租怎样减，由两个方面处理。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命就京师开廪、核减部分田租"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_qian_early",
+      "title": "钱若水从同州推官入直史馆",
+      "year": "淳化元年十月乙巳（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "钱若水在同州参与审案，后受推荐召试，任秘书丞、直史馆。",
+      "impact": "同州案情为《长编》因任官补叙，案发确日没有写明。",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui",
+        "s_kouzhun"
+      ],
+      "peopleRoles": {
+        "s_taizong": "召试任用钱若水",
+        "v342_qian_ruoshui": "由同州推官入馆",
+        "s_kouzhun": "掌选期间推荐钱若水"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_liao_drought",
+      "title": "辽赈济因旱乏食的部民",
+      "year": "统和八年四月庚午（990）",
+      "sortYear": 990,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "辽纪记岁旱、诸部多艰食，朝廷下诏赈给。同年十一月另有吐谷浑贫饥的救济。",
+      "impact": "编年记出赈理由与受助群体，给付办法与规模未详。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "诏赈因旱缺粮诸部",
+        "s_liao_xiaochuo": "摄政期间辽发赈"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao",
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_liao_register",
+      "title": "辽诏括民田",
+      "year": "统和八年五月（990）",
+      "sortYear": 990,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《辽史》在统和八年五月记下括民田令，次年正月又载停止括田。",
+      "impact": "括田通过丈查或核报田亩掌握土地。诏书未详当地量地办法。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "命查民田"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao"
+      ]
+    },
+    {
+      "id": "v342_liao_award",
+      "title": "辽遣使封李继迁为夏国王",
+      "year": "统和八年十二月庚戌（990）",
+      "sortYear": 990,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽纪载朝廷遣使授李继迁夏国王，次年又有遣使谢册的条目。",
+      "impact": "此处是辽廷给李继迁的册封称号。李元昊建国相隔数十年。",
+      "people": [
+        "s_liao_shengzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "遣使册封",
+        "v339_li_jiqian": "辽所封夏国王"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li"
+      ]
+    },
+    {
+      "id": "v342_save_xia",
+      "title": "宋遣翟守素率兵援夏州赵保忠",
+      "year": "淳化二年正月丙子（991）",
+      "sortYear": 991,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "太宗遣翟守素援夏州。赵保忠此前以定难节度使归镇，在与李继迁的接战中求援。",
+      "impact": "同年宋又授李继迁新官，军事援助与招纳往来并行。",
+      "people": [
+        "s_taizong",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_taizong": "派兵援夏州",
+        "v341_li_jipeng": "求援，获宋军来助",
+        "v339_li_jiqian": "对夏州施压"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li"
+      ]
+    },
+    {
+      "id": "v342_recover_homes",
+      "title": "宋招陕西流亡民户复业，按口借粮",
+      "year": "淳化二年正月己丑（991）",
+      "sortYear": 991,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋命陕西长吏招还逃亡迁徙的人户，复业者按人口贷粟、给复二年。",
+      "impact": "借贷维持回乡后的口粮，给复用于恢复原有生产生活。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命招复业并贷粮"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_liao_history",
+      "title": "辽监修国史室昉等进《实录》",
+      "year": "统和九年正月乙酉（991）",
+      "sortYear": 991,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "兼任监修国史的室昉等进书，辽帝赏赐。辽纪此条称所进为《实录》。",
+      "impact": "进书载在本纪，编修人员、书册和是否流传下来须分别考查。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "受进《实录》"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao",
+        "v342_obj_copy"
+      ]
+    },
+    {
+      "id": "v342_liao_troops",
+      "title": "辽选宋降卒五百置宣力军",
+      "year": "统和九年正月戊子（991）",
+      "sortYear": 991,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "辽廷从宋降卒中选五百人，另立宣力军。上年五月另有让降卒分隶诸军的安排。",
+      "impact": "降卒入军有分隶旧军与置新军两种记事。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "定降卒新军编制"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao"
+      ]
+    },
+    {
+      "id": "v342_liao_stop",
+      "title": "辽免三京诸道租赋，罢括田",
+      "year": "统和九年正月辛卯（991）",
+      "sortYear": 991,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "辽在一条命令中免三京诸道租赋并罢括田，七月又诏普查户口。",
+      "impact": "核查田亩、统计户口、减租各有具体命令。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "免租并停括田"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao",
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_liao_cases",
+      "title": "辽分遣朝臣复决各地滞狱",
+      "year": "统和九年闰二月壬申、三月戊申（991）",
+      "sortYear": 991,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "邢抱朴等人先赴诸道复审，随后又派马守琪、祁正、崔祐等官分行。",
+      "impact": "两道差遣先后见于闰二月和三月，包含翰林、财计、地方与县官等不同职官。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "分两批遣官处理滞狱",
+        "s_liao_xiaochuo": "摄政期间赴道按狱"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12",
+        "v342_long32"
+      ],
+      "objects": [
+        "v342_obj_justice",
+        "v342_obj_liao"
+      ]
+    },
+    {
+      "id": "v342_chen_promote",
+      "title": "张齐贤、陈恕参与政事，寇准入枢府",
+      "year": "淳化二年四月辛巳（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋命张齐贤、陈恕为参知政事，以温仲舒、寇准并任枢密副使，同时另有枢密院人事调动。",
+      "impact": "参知政事所在为政务中枢，枢密副使另管军政机务。",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu",
+        "v341_zhang_qixian",
+        "s_kouzhun"
+      ],
+      "peopleRoles": {
+        "s_taizong": "调整宰执与枢府",
+        "v342_chen_shu": "首次参知政事",
+        "v341_zhang_qixian": "由枢密副使改参知政事",
+        "s_kouzhun": "入枢密院任副使"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267"
+      ],
+      "objects": [
+        "v342_obj_justice",
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_intendant",
+      "title": "宋置诸路提点刑狱官",
+      "year": "淳化二年五月庚子（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋朝在诸路置提点刑狱官，差官纠察地方州县的审狱事务。",
+      "impact": "这是分路的差遣。八月在京设审刑院是另一项复审措施。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "设置路级司法差遣"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_grain_return",
+      "title": "宋复办折博仓",
+      "year": "淳化二年五月乙巳（991）",
+      "sortYear": 991,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记五月复设折博仓，并以夹注指其即前设折中仓。",
+      "impact": "这里接续开封纳粟的制度。边塞交粮亦称折中，可回读端拱二年两项记载。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "复置京师折博仓"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v341_long30"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_bian",
+      "title": "汴水决浚仪县，宋调卫士堵堤",
+      "year": "淳化二年六月乙酉（991）",
+      "sortYear": 991,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "汴水在京畿浚仪决口，堤防受损。太宗督卫士施堵。",
+      "impact": "同年另见多地河水外溢。京畿堵堤有人力调派的具体记录。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "督卫士堵浚仪堤口"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_redeem",
+      "title": "宋令官赎被卖入邻界部落的人口",
+      "year": "淳化二年七月己亥（991）",
+      "sortYear": 991,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "陕西缘边诸州饥民中，有人将子女卖入邻近部落，宋令出官财赎回。",
+      "impact": "诏文将饥荒、跨边交易和赎还连在一起，仍须与宋对其他流亡民户贷粮给复的对象区分。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令边州官赎饥民所卖男女"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li",
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_baoji",
+      "title": "宋授李继迁银州观察使，赐名赵保吉",
+      "year": "淳化二年七月丙午（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "翟守素率军来援后，李继迁上表归顺，宋授银州观察使、赐赵姓，名保吉。",
+      "impact": "赵保吉是李继迁。端拱元年已赐名赵保忠者是李继捧。",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v341_li_jipeng"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赐姓并改授官",
+        "v339_li_jiqian": "受名赵保吉",
+        "v341_li_jipeng": "以赵保忠名见宋朝记录"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li"
+      ]
+    },
+    {
+      "id": "v342_audit_yard",
+      "title": "宋置审刑院，复议各地上奏案牍",
+      "year": "淳化二年八月己卯（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋在禁中设审刑院，李昌龄知院事，另有详议官。案卷先登记，再交大理寺、刑部断覆，审刑院复议后交中书。",
+      "impact": "《长编》据实录定在八月。道安案导致设院的说法，在时间先后上还有疑问。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "设立审刑院并规定流程"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_wine",
+      "title": "宋销毁两浙前吴越的陈败官酒，免追赔",
+      "year": "淳化二年八月丁卯朔（991）",
+      "sortYear": 991,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "湖州、衢州、台州、越州仍有钱俶时榷酤积存的官酒。酒已陈坏，地方仍督经手人偿还，宋诏销毁并停止追偿。",
+      "impact": "军政交接多年之后，地方账簿仍保留前一政权的征收责任。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下诏销酒并免偿"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_lv_out",
+      "title": "吕蒙正罢相，李昉和张齐贤并相",
+      "year": "淳化二年九月己亥（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太宗对宋沆等请立许王元僖不满。宋沆为吕蒙正妻族，诏书责吕蒙正引进亲近之人，调任吏部尚书。李昉、张齐贤任相。",
+      "impact": "请立许王是臣下提议。吕蒙正罢相与前后宰执人事调整可分别核对。",
+      "people": [
+        "s_taizong",
+        "v342_zhao_yuanxi",
+        "v341_lu_mengzheng",
+        "v341_zhang_qixian",
+        "v338_li_fang"
+      ],
+      "peopleRoles": {
+        "s_taizong": "改任宰相",
+        "v342_zhao_yuanxi": "宋沆奏请立为皇太子",
+        "v341_lu_mengzheng": "罢相，任吏部尚书",
+        "v341_zhang_qixian": "入相",
+        "v338_li_fang": "重新受相任"
+      },
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_succession"
+      ]
+    },
+    {
+      "id": "v342_daoan",
+      "title": "徐铉因道安案被贬，王禹偁为其争辩",
+      "year": "淳化二年九月戊戌（991）",
+      "sortYear": 991,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "道安诬告徐铉，王禹偁力争，并请按法追究诬告。朝廷将徐铉贬静难军行军司马，将王禹偁贬商州团练副使。",
+      "impact": "这是同一案件牵涉的不同责任与处分。设审刑院缘由在史料中另有说法。",
+      "people": [
+        "v336_xu_xuan",
+        "v341_wang_yucheng",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "v336_xu_xuan": "因被诬告等情由获谪",
+        "v341_wang_yucheng": "上疏为徐铉争辩后受谪",
+        "s_taizong": "裁定处分"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_liao_submission",
+      "title": "辽纪载李继捧来附，受封西平王",
+      "year": "统和九年十月丁丑（991）",
+      "sortYear": 991,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《辽史》载定难军节度使李继捧来附，辽授多种加衔并封西平王。",
+      "impact": "李继捧此前受宋名赵保忠。李继迁同月另遣使向辽出示宋敕命。",
+      "people": [
+        "s_liao_shengzong",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "授李继捧辽封",
+        "v341_li_jipeng": "由辽得封西平王",
+        "v339_li_jiqian": "使者同月来上宋敕"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li"
+      ]
+    },
+    {
+      "id": "v342_suzhai",
+      "title": "宋太宗赐苏易简飞白书“玉堂之署”",
+      "year": "淳化二年九月（991）",
+      "sortYear": 991,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗把自己所写“玉堂之署”赐翰林承旨苏易简。李至、钱若水、王著等同观题字，有诗作记其事。",
+      "impact": "玉堂在此与翰林职官相连。次年秘阁另获题额。",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赐飞白书",
+        "v342_qian_ruoshui": "见于同观题额的馆臣"
+      },
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v342_rubbing",
+        "v342_rubbing_sh",
+        "v338_rubbing",
+        "v338_court",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_copy"
+      ]
+    },
+    {
+      "id": "v342_proctor",
+      "title": "宋命苏易简等受命即入贡院",
+      "year": "淳化三年正月辛丑（992）",
+      "sortYear": 992,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "各地应举者汇于开封，太宗任苏易简等知贡举。考官接诏后径赴贡院，回避考试之前的请托。",
+      "impact": "从进院到阅卷各有防请托的环节。糊名另见同年殿试。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "选定知贡举官"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_waive_stock",
+      "title": "宋免杭州仓吏钱俶朝旧欠米盐",
+      "year": "淳化三年二月甲申（992）",
+      "sortYear": 992,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "杭州仓吏叶彦安等所负部分官仓旧欠，积自吴越王钱俶时期，宋在此年豁免。",
+      "impact": "八月另有豁免杭州民户旧息钱。仓吏的官仓欠负与居民所负借债各有范围。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命豁免杭州官仓欠负"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_liao_lingzhou",
+      "title": "辽纪载韩德威至灵州俘掠",
+      "year": "统和十年二月（992）",
+      "sortYear": 992,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "韩德威奏李继迁称故未出，自己进至灵州俘掠回师。李继迁亦遣使报告，辽朝发诏安慰。",
+      "impact": "灵州的消息出自不同人的奏报。宋辽关系和李继迁双方受官的选择交织。",
+      "people": [
+        "s_liao_shengzong",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "受两方战事奏报",
+        "v339_li_jiqian": "未随军出兵并遣使"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_two_li"
+      ]
+    },
+    {
+      "id": "v342_quasi_anonymous",
+      "title": "宋在崇政殿复试进士，令糊名考校",
+      "year": "淳化三年三月戊戌（992）",
+      "sortYear": 992,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "将作监丞陈靖建议隐去卷面考生姓名，太宗命两省和三馆文士糊名考校，再按文分等。",
+      "impact": "本条记录的是淳化三年殿廷复试中施行的做法。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "纳陈靖议，令糊名考校"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_goryeo_degree",
+      "title": "宋授高丽宾贡进士秘书郎后遣还",
+      "year": "淳化三年三月戊午（992）",
+      "sortYear": 992,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "《宋史·太宗纪》记高丽宾贡进士四十人受授秘书省秘书郎，随后遣还。",
+      "impact": "授衔与遣归同见于本纪。此条可与后来辽、高丽在边地交涉的记事并读。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赏授高丽宾贡进士"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_goryeo"
+      ],
+      "objects": [
+        "v342_obj_testing",
+        "v342_obj_liao"
+      ]
+    },
+    {
+      "id": "v342_doctors",
+      "title": "宋遣太医署良医巡诊京城病者",
+      "year": "淳化三年五月戊申（992）",
+      "sortYear": 992,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "京师有疫病，太宗令太医署选医察看患者，给钱置药，并遣中黄门按视。",
+      "impact": "编年把医药支出、医者差遣和督视并记。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣医并给医药费用"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_appeals",
+      "title": "宋置理检院，命钱若水领之",
+      "year": "淳化三年五月辛亥（992）",
+      "sortYear": 992,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "廷置理检院，命钱若水领事，可与同时期鞫狱、申诉的记载对读。《宋史》太宗本纪称理检司。",
+      "impact": "《长编》说此举沿唐旧制。厘清机构法定权限要参看具体的申诉处置。",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命设理检机构",
+        "v342_qian_ruoshui": "领理检院"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "objects": [
+        "v342_obj_justice"
+      ]
+    },
+    {
+      "id": "v342_ever_normal",
+      "title": "宋在京城四门置场买粮，设常平仓",
+      "year": "淳化三年六月辛卯（992）",
+      "sortYear": 992,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "京畿丰收、谷价低，朝廷遣使在京城四门增价收粮，储入附近仓库，待荒歉减价卖给贫民。",
+      "impact": "常平安排兼顾丰年筹粮与歉年减价售粮。990年京师已有一次遇贵籴而开仓的举措。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令设常平仓"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_liao_return",
+      "title": "辽对朔州流民给复三年",
+      "year": "统和十年五月癸巳（992）",
+      "sortYear": 992,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "辽朝下令对朔州归复的流民给予三年复除。二月也见免云州租赋、给复云州流民等事。",
+      "impact": "各条优惠所属州和期限有别，能够看到南境州县人口流动纳入财赋处理。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "下令优复朔州流民"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12"
+      ],
+      "objects": [
+        "v342_obj_liao",
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_pu_death",
+      "title": "赵普卒于西京，宋太宗数日后闻讣",
+      "year": "淳化三年七月乙巳卒、己酉闻讣（992）",
+      "sortYear": 992,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《长编》据神道碑定赵普七月十四日乙巳去世，十八日己酉太宗闻报。宋本纪在己酉书赵普薨。",
+      "impact": "碑刻与宫廷纪事可以补充彼此，卒日和闻讣相隔四日。",
+      "people": [
+        "s_zhaopu",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_zhaopu": "在西京病卒",
+        "s_taizong": "于京师闻讣并命护丧"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song256"
+      ],
+      "objects": [
+        "v342_obj_succession"
+      ]
+    },
+    {
+      "id": "v342_library",
+      "title": "崇文院秘阁扩建落成，宋太宗赐额",
+      "year": "淳化三年八月壬戌朔至戊辰（992）",
+      "sortYear": 992,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "秘阁扩建完成，秘书监李至请赐题额，太宗以飞白书“秘阁”二字，并令宰执及馆职观书。",
+      "impact": "秘阁早在988年已设。这次是增修后的落成与赐额。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命增修，竣工后赐额"
+      },
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v342_rubbing",
+        "v342_rubbing_sh",
+        "v338_rubbing",
+        "v338_court",
+        "v341_long29"
+      ],
+      "objects": [
+        "v342_obj_copy",
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_debt",
+      "title": "宋豁免杭州欠钱俶时期息钱的民户",
+      "year": "淳化三年八月戊子（992）",
+      "sortYear": 992,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记杭州二千五百余人共负钱氏时息钱，宋诏全部放免。",
+      "impact": "这批债务是息钱，与二月销杭州仓吏米盐旧欠分属两道诏令。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "免杭州民户旧息钱"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_prices"
+      ]
+    },
+    {
+      "id": "v342_review_officials",
+      "title": "宋分置京朝官与州县官考课",
+      "year": "淳化三年十月壬午（992）",
+      "sortYear": 992,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋命王沔等考京朝官，张宏等考幕职州县官，称磨勘院。另派官员校三班官员功过。",
+      "impact": "京朝官、幕职州县官和武职差遣按职类有各自的考课人员。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "明确多组考课人员"
+      },
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_testing"
+      ]
+    },
+    {
+      "id": "v342_yuanxi_death",
+      "title": "许王赵元僖病卒，先获追赠皇太子",
+      "year": "淳化三年十一月己亥（992）",
+      "sortYear": 992,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "许王早朝前不适，回府后去世。太宗前往探视，随后追赠皇太子。其后朝廷因许王府内受到告发而罢赠册之礼。",
+      "impact": "生前官爵和身后尊号需按先后读。他死前仍以许王、开封尹见于纪事。",
+      "people": [
+        "s_taizong",
+        "v342_zhao_yuanxi"
+      ],
+      "peopleRoles": {
+        "s_taizong": "探疾、追赠与另命治丧",
+        "v342_zhao_yuanxi": "病卒，获追赠"
+      },
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ],
+      "objects": [
+        "v342_obj_succession"
+      ]
+    },
+    {
+      "id": "v342_ge_tie",
+      "title": "宋命王著编次摹刻《淳化阁帖》",
+      "year": "淳化三年冬十一月（992）",
+      "sortYear": 992,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗出内府法书，令翰林侍书王著选辑摹勒。阁帖编为十卷，传本卷尾可见淳化三年十一月题款。",
+      "impact": "北宋初刻之后有不同翻刻系统，1185年修内司本属南宋皇家翻刻。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命编次法书摹刻"
+      },
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v342_rubbing",
+        "v342_rubbing_sh",
+        "v338_rubbing",
+        "v338_court"
+      ],
+      "objects": [
+        "v342_obj_copy",
+        "v342_obj_coin",
+        "v338_obj_rubbing"
+      ]
+    },
+    {
+      "id": "v342_korea_launch",
+      "title": "辽命萧恒德等向高丽出兵",
+      "year": "统和十年十二月（992）",
+      "sortYear": 992,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《辽史》在统和十年岁末记以萧恒德等伐高丽。《高丽史》徐熙传在成宗十二年记辽军进抵北界和徐熙奉命备边。",
+      "impact": "辽纪的岁末纪年与高丽方开始记战的年份可以并读。战事和议的具体内容属于次年的史事。",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "遣兵向高丽",
+        "s_liao_xiaochuo": "摄政期间辽向高丽用兵"
+      },
+      "sources": [
+        "v342_liao13",
+        "v341_liao12",
+        "v342_goryeo"
+      ],
+      "objects": [
+        "v342_obj_liao"
       ]
     }
   ],
@@ -265593,7 +267048,9 @@
         "v338_long23",
         "v338_song265",
         "v338_court",
-        "v338_rubbing"
+        "v338_rubbing",
+        "v342_rubbing",
+        "v342_rubbing_sh"
       ]
     },
     {
@@ -266220,6 +267677,204 @@
         "v341_cc0"
       ],
       "image": "heritage_song_kaifeng_iron_pagoda"
+    },
+    {
+      "id": "v342_obj_justice",
+      "title": "地方大案怎样复核，百姓怎样上诉",
+      "subtitle": "详覆官、推勘官、提点刑狱与理检院",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "阅卷与赴现场各有其人\n\n990年刑部置详覆官六员，专阅上呈案牍。御史台另置推勘官二十人，州县有大案时赴当地审讯。太宗在推勘官出发前告诫及时处事，返回后还问案件详情。两职由朝廷另定人数，一在中央看卷，一到事发处办案。\n\n地方监司与京中复审并行\n\n991年宋设诸路提点刑狱官，京中又设审刑院。《长编》按实录将设院系在八月。旧说把设院归因于道安告徐铉一案，牵涉官员的处分在九月。李焘把月份与解释一并列出，指出其间先后仍需考订。\n\n一道申诉还能送到哪里\n\n992年置理检院，命知制诰钱若水领之。此前同州有女子失踪，原案把富户一家按杀人论，钱若水找到活着的女子后始报州官。官员复核可能看供词和案牍，也可能面对互相抵牾的证词另找当事人。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui",
+        "v341_wang_yucheng"
+      ],
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ]
+    },
+    {
+      "id": "v342_obj_prices",
+      "title": "从灾年减价卖粮到京城常平仓",
+      "subtitle": "开封放粮、四门籴粜与两浙旧债",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "一次开仓怎样应对粮价正在涨\n\n990年京师谷价高，朝廷命开仓按较低价格分售。京畿受旱县有减田租措施，开封另延免役。州县因灾核减的是应征的账，开仓减价解决的是居民当时买粮的负担。\n\n怎样趁谷价低的时候补库存\n\n992年京畿收成好，谷价低。朝廷在京城四门设场，出较高价格买谷、存入近仓，等歉收时减价卖给贫民。《长编》将此安排称作常平。990年已见临时减价出售，992年的记载同时交代了平时籴入与歉年粜出的办法。\n\n仓簿上还保留了旧政权的账\n\n991年太宗下令毁弃钱俶时两浙积存的坏酒，解除经手人的赔偿责任。992年又开除杭州仓吏旧欠的米盐，并豁免一批民户所欠旧息钱。这三件事涉及酒课、仓库盘欠和民间借款。钱氏纳土以后，旧账又存续了十多年。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu"
+      ],
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v341_long30"
+      ]
+    },
+    {
+      "id": "v342_obj_two_li",
+      "title": "银夏两位李氏为何都受宋辽授职",
+      "subtitle": "赵保忠、赵保吉与灵州军报",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "同一年，来自辽与宋的官衔先后出现\n\n《辽史》记990年十二月遣使封李继迁为夏国王，次年四月使者谢册。宋朝则在991年授他银州观察使、赐名赵保吉。夏国王是辽朝当时给的名号，李元昊建立西夏在数十年之后。\n\n赵保忠也出现在辽朝授职名单中\n\n李继捧早在988年由宋赐名赵保忠，返任定难军。《辽史》另载991年十月李继捧来附，辽封西平王。同月还载李继迁向辽出示宋所授敕命。这两条分别指两个人，领地、军队和对两朝的往来也要逐条查。\n\n灵州一带的消息由谁报上去\n\n统和十年二月，韩德威向辽廷报告李继迁称故未出兵，己方到灵州一带俘掠后回军。李继迁也派使报告韩军的行动，辽廷发诏安慰。两份记录保存了不同一方的报告，仍须结合宋方州城守备材料了解实际后果。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v339_li_jiqian",
+        "v341_li_jipeng",
+        "s_liao_shengzong"
+      ],
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13",
+        "v339_song485",
+        "v339_song5"
+      ]
+    },
+    {
+      "id": "v342_obj_liao",
+      "title": "辽朝如何在征战间登记田户、收治滞狱",
+      "subtitle": "括田的推行与停止、降卒编军、边地赈济",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "括田与括户是两道不同的命令\n\n990年辽诏括民田。991年正月令免三京诸道租赋，并罢括田，七月又记通括户口。前一项针对田地查核，后一项针对人口与户籍。辽纪同时还记诸部因旱艰食时赈济，具体以当时各道与部族为范围。\n\n宋方降卒怎样被编入军伍\n\n990年辽将一批宋降卒分别隶入诸军，991年又选五百人为宣力军。辽方还把宋俘迁到新筑的杏堝。迁置生口与军伍编制分属不同条目，五百是宣力军当条的人数。\n\n清狱、流民复业和出兵高丽\n\n991年闰二月、三月先后遣官赴诸道清理滞狱，992年又给云州、朔州流民免役。辽纪在统和十年十二月记命东京留守萧恒德等伐高丽，高丽徐熙传从成宗十二年记辽军进入北界及应战。两方史书分别记下发兵与战事展开。",
+      "note": "",
+      "people": [
+        "s_liao_shengzong",
+        "s_liao_xiaochuo",
+        "s_liao_handerang"
+      ],
+      "sources": [
+        "v342_liao13",
+        "v341_liao12",
+        "v342_goryeo"
+      ]
+    },
+    {
+      "id": "v342_obj_succession",
+      "title": "许王赵元僖生前、死后各有什么名号",
+      "subtitle": "开封尹、请立奏书与册礼的取消",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "许王与开封尹是两种身份\n\n赵元僖是太宗之子，早称元佑，封陈王后改元僖，又进封许王。他任开封尹，管京城府政。987年他曾就抽丁妨碍耕作上奏，建议将乡兵留在边地守城。亲王封爵与开封尹差遣分别载于编年。\n\n有人请立，朝廷怎样回应\n\n991年宋沆等人到宫门请立许王为皇太子，太宗震怒，奏请者相继被降职。吕蒙正与宋沆有姻亲，也在这次处置中罢相。许王仍以亲王和开封尹的名号见于此后记事。\n\n先追赠，后来罢的是册礼\n\n992年十一月，元僖在早朝前病发，归府后去世，太宗追赠皇太子。其后因许王府内诸事遭告发，朝廷停赠册仪式，以一品仪仗下葬。真宗即位后又诏中外称太子之号。史书对突然病发的成因有转述，确切病因未明。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v342_zhao_yuanxi",
+        "v339_zhao_yuanzuo",
+        "s_zhenzong"
+      ],
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ]
+    },
+    {
+      "id": "v342_obj_testing",
+      "title": "贡院的锁门与试卷的糊名",
+      "subtitle": "入院避请托、992年殿试考校、太学书目",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "试官受命即入贡院\n\n992年正月，苏易简等受命同知贡举，接诏后直接入贡院，以免试前受人请托。贡院组织礼部试，合格者后来还要在殿廷复试。两处考试由不同人员办理。\n\n试卷上先把姓名遮起来\n\n《长编》说当时应举者常竞速写诗赋，陈靖奏请糊名。三月在崇政殿复试时，宋廷命两省、三馆文士遮住姓名后考校，按文分等。此条明确记当次殿试采用糊名，日后誊录与分开收卷的制度仍可沿后世记录查阅。\n\n考试快与任官慎重之间\n\n同次考试的钱易很快交出三题，却因言者认为轻俊而被黜。官府对选人还有任后考课。992年末京朝官与幕职州县官分由不同官员磨勘，官职差异还会影响考绩的途径。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui",
+        "v341_wang_yucheng"
+      ],
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5"
+      ]
+    },
+    {
+      "id": "v342_obj_coin",
+      "title": "淳化元宝",
+      "subtitle": "国立故宫博物院藏　北宋楷书钱",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "看方孔四面的钱文\n\n这枚馆藏钱为圆形方孔，藏品编号购钱000484N000000000。看正面可沿上、右、下、左读“淳、化、元、宝”。钱面有锈蚀，背面留作光背，馆方典藏链接可切换正背面。\n\n一种钱文为什么会有三种字形\n\n990年五月，宋改铸淳化元宝。《长编》说太宗书写真、行、草三体钱文。这枚实物由馆方定为楷书。真书是楷书的一种旧称，行、草体可查同种年号的其他版别。钱文承自御书，经翻模铸造才成为钱面所见的形态。\n\n同样的四个字也用于供养钱\n\n中国国家博物馆另有五台山所出淳化元宝金钱，背面有佛像一类纹饰，与常见的铜钱用途有别。看名称时同时核对材质、正背纹样以及出土或收藏地点，可辨日用货币和供养遗物。",
+      "note": "淳化元寶。國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw。图为馆藏正面。",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v342_long31",
+        "v342_npm_coin",
+        "v342_npm_iiif",
+        "v342_license",
+        "v342_nmc_coin",
+        "v342_nmc_gold"
+      ],
+      "image": "heritage_song_chunhua_yuanbao_npm"
+    },
+    {
+      "id": "v342_obj_copy",
+      "title": "淳化阁帖怎样从宫中墨迹传到今天",
+      "subtitle": "992年王著编次、翻刻与拓片",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "先选书迹，再摹勒刻帖\n\n992年太宗命翰林侍书王著取内府所藏墨迹编次，合为十卷。这里的王著是在淳化年间任翰林侍书的人。《长编》还记991年这位王著与苏易简等同观飞白题额。按职名和活动年代可辨同姓名的官员。\n\n992年题款与后来取拓的时间\n\n传本的卷尾常保留淳化三年十一月六日的题款。刻面留下的是所据原迹的印记，拓片是后来从刻面取下的纸本。后世翻刻也可能保留旧款，所以题款可以用来追踪它所沿用的编年，纸本具体年代还要看纸墨、行款和递藏。\n\n先认展签上的版本名\n\n上海博物馆的修内司本是南宋淳熙十二年，即1185年的皇家翻刻系统。故宫博物院另藏懋勤殿本。上博将安思远旧藏四卷列作北宋祖刻最善本，故宫专题对可信祖本存世更谨慎。各馆的鉴定判断可与作品版本名一起阅读。",
+      "note": "",
+      "people": [
+        "s_taizong"
+      ],
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v342_rubbing",
+        "v342_rubbing_sh",
+        "v338_rubbing",
+        "v338_court"
+      ]
     }
   ],
   "sequence": [
@@ -306864,7 +308519,11 @@
         "v340_liao11",
         "v341_long30",
         "v339_song5",
-        "v341_song265"
+        "v341_song265",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song256"
       ],
       "sections": [
         {
@@ -306939,6 +308598,26 @@
             "v341_long30",
             "v339_song5",
             "v341_song265"
+          ]
+        },
+        {
+          "id": "s_zhaopu_v342_extension",
+          "title": "出守洛阳与朝中闻讣",
+          "text": "990年赵普告病离开相位，改西京留守。他于992年七月去世，《长编》用神道碑说明乙巳为卒日，己酉为太宗闻讣日。《宋史》本纪将赵普薨写入己酉。死后太宗派范杲护丧，并撰神道碑，朝廷的治丧制度由此可见。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong"
+          ],
+          "events": [
+            "v342_pu_luoyang",
+            "v342_pu_death"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song256"
           ]
         }
       ]
@@ -307131,7 +308810,14 @@
       "dek": "主张真宗在澶州危机中亲临前线，晚年卷入宫廷权力斗争而远贬。",
       "sources": [
         "v43s_ss281",
-        "v43s_ss007"
+        "v43s_ss007",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293",
+        "v339_song245"
       ],
       "sections": [
         {
@@ -307177,6 +308863,34 @@
             "s_zhenzong"
           ],
           "events": []
+        },
+        {
+          "id": "s_kouzhun_v342_extension",
+          "title": "荐同州推官及淳化入枢府",
+          "text": "钱若水为同州观察推官时，寇准列荐他和另外四名官员，宋召试后让钱若水直史馆。991年寇准又与温仲舒同受枢密副使职。选举文官与参与边事的差遣需要按先后阅读，后世杂记把赵元僖生前称东宫并将废立归功于寇准，李焘已据这里的官历和许王追号驳去。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "v342_zhao_yuanxi",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_qian_early",
+            "v342_chen_promote",
+            "v342_yuanxi_death"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293",
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5"
+          ]
         }
       ]
     },
@@ -512167,7 +513881,12 @@
         "v336_song478",
         "v339_long27",
         "v339_song5",
-        "v340_shuowen"
+        "v340_shuowen",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song266",
+        "v341_song293"
       ],
       "sections": [
         {
@@ -512333,6 +514052,29 @@
             "v339_long27",
             "v339_song5",
             "v340_shuowen"
+          ]
+        },
+        {
+          "id": "v336_xu_xuan_v342_extension",
+          "title": "淳化二年的处分和留下的文书",
+          "text": "991年道安诬诉徐铉，徐铉谪任静难军行军司马，王禹偁亦因替他论案而谪。李焘在设审刑院条下对照《会要》与实录，认为此案处分和设院先后有待厘清。《宋史》还载徐铉此后卒于贬所。可以从他早年的《说文》校勘与留存尺牍，接读宋初文臣生活的另一面。",
+          "kind": "史实与解读",
+          "people": [
+            "v341_wang_yucheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_daoan",
+            "v342_audit_yard"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293",
+            "v336_song441"
           ]
         }
       ]
@@ -513562,7 +515304,11 @@
         "v339_song5",
         "v341_long29",
         "v341_liao12",
-        "v340_liao11"
+        "v340_liao11",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13"
       ],
       "sections": [
         {
@@ -513704,6 +515450,30 @@
             "v339_song485",
             "v341_liao12",
             "v340_liao11"
+          ]
+        },
+        {
+          "id": "v339_li_jiqian_v342_extension",
+          "title": "赵保吉受自宋，夏国王受自辽",
+          "text": "990年岁末辽遣使封李继迁夏国王，991年宋又授银州观察使、赐名赵保吉。同年李继迁遣人将宋敕呈给辽廷。《辽史》次年还分别记韩德威在灵州一带行动和李继迁遣使奏报。官衔、受诏的使者与实地军事行动都有需要分开追查的时间。",
+          "kind": "史实与解读",
+          "people": [
+            "s_taizong",
+            "v341_li_jipeng",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v342_liao_award",
+            "v342_baoji",
+            "v342_liao_lingzhou"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v342_liao13",
+            "v339_song485",
+            "v339_song5"
           ]
         }
       ]
@@ -514888,7 +516658,11 @@
         "v341_liao12",
         "v340_liao11",
         "v341_long30",
-        "v339_song5"
+        "v339_song5",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_liao13"
       ],
       "sections": [
         {
@@ -515026,6 +516800,471 @@
             "v340_liao11",
             "v341_long30",
             "v339_song5"
+          ]
+        },
+        {
+          "id": "v341_li_jipeng_v342_extension",
+          "title": "定难军节度使也受辽封西平王",
+          "text": "淳化二年宋遣翟守素援赵保忠，并在夏州战事后的招纳中给李继迁赐名保吉。辽纪记录李继捧当年十月来附，并给西平王等封衔。这与宋在988年命他重新管理夏州的记载并存。称赵保忠是按宋廷赐名，称西平王则出辽朝文书。",
+          "kind": "史实与解读",
+          "people": [
+            "v339_li_jiqian",
+            "s_taizong",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v342_save_xia",
+            "v342_baoji",
+            "v342_liao_submission"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v342_liao13",
+            "v339_song485",
+            "v339_song5"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v342_qian_ruoshui",
+      "title": "钱若水：从同州推官到国史修撰",
+      "dek": "同州复核疑案，淳化初入史馆，992年领理检院，后参与修《太宗实录》。",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ],
+      "sections": [
+        {
+          "id": "v342_qian_ruoshui_section_1",
+          "title": "父亲钱文敏与他早年的差遣",
+          "text": "钱若水字澹成，一字长卿，河南新安人。父钱文敏曾在州府任职，本传记他不肯依藩帅私取官库钱，后来奉命知泸州。钱若水雍熙年间登进士后任同州观察推官。这段经历让两代人的官历从掌公款的州吏延伸到查案的州官。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "s_kouzhun",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_qian_early"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        },
+        {
+          "id": "v342_qian_ruoshui_section_2",
+          "title": "失踪的女子怎样被找到",
+          "text": "同州富户一名婢女失踪，其父母报官。掌案者认定富户一家杀人，严讯后取得口供，州官准备断死罪。钱若水暂缓结案，私下派人查访并找回女子，请州官让其父母辨认。编年把事情放在钱若水入馆前作回叙，案发确日未载。事件告一段落后，州官要上报他的功劳，钱若水以原审官员也会因此受责为由辞谢。本传由这次处理讲到他判断案情，也讲到同僚之间如何担责。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_qian_early",
+            "v342_review_clerks"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        },
+        {
+          "id": "v342_qian_ruoshui_section_3",
+          "title": "寇准荐举之后仍有召试",
+          "text": "淳化初寇准掌选，荐钱若水等五人。几人召试翰林，本传称若水成绩最优，于是授秘书丞、直史馆。991年苏易简获赐“玉堂之署”，钱若水等到馆中同观并赋诗，可见他进入馆阁后还参与翰林文士的往来。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "s_kouzhun",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_qian_early",
+            "v342_suzhai"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        },
+        {
+          "id": "v342_qian_ruoshui_section_4",
+          "title": "理检与同州推官分别在何处任职",
+          "text": "992年朝廷置理检院，地点在乾元门外，钱若水以右正言、知制诰领事。前一阶段任同州推官，负责州内具体案牍。这个机构在开封，由京官领事。之后他同知贡举，又奉命赴原州、盐州等地查看边事，回朝任翰林学士。他还曾知银台通进封驳司。几项差遣都涉及朝廷接受文书，但有各自的名称和职掌。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_appeals",
+            "v342_audit_yard"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        },
+        {
+          "id": "v342_qian_ruoshui_section_5",
+          "title": "修实录时怎样决定一条材料是否收入",
+          "text": "真宗即位后命钱若水等修《太宗实录》，柴成务、宗度、吴淑、杨亿同修，成八十卷。李至曾希望写入太宗所养驯犬在帝去世后的故事，若水未采。后来又与王禹偁等重修《太祖实录》，就一位皇族的称谓引用早年诏令当廷争辨。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "s_zhenzong",
+            "v341_wang_yucheng"
+          ],
+          "events": [
+            "v342_library",
+            "v342_pu_death"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        },
+        {
+          "id": "v342_qian_ruoshui_section_6",
+          "title": "从史馆再次走到边地",
+          "text": "真宗朝钱若水还曾知开封府、天雄军，议过傅潜等将领任用及边储。奉诏实地察看筑绥州工程时，他核问周边供粮和越河转运，陈述久守所需成本，朝廷罢役。把这段经历放回他的调任，可以看见编史文臣也曾对兵站与边地民役作具体查核。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_qian_ruoshui",
+            "v339_li_jiqian",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v342_save_xia",
+            "v342_liao_lingzhou"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v342_zhao_yuanxi",
+      "title": "赵元僖：许王、开封尹与身后追赠",
+      "dek": "宋太宗次子，曾名德明、元佑，988年进封许王。992年病卒后获赠皇太子。",
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5",
+        "v341_long28"
+      ],
+      "sections": [
+        {
+          "id": "v342_zhao_yuanxi_section_1",
+          "title": "德明、元佑与元僖是同一人",
+          "text": "赵元僖是太宗次子，初名德明。982年同兄赵德崇出阁受封，自领广平郡王。983年进封陈王，改名元佑。太宗随后将宰相朝班列在年少亲王之上，《宋史》把这项礼次变化与封王一并叙述。后来编年中以元僖称他，又可接上开封尹的官历。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "s_taizong",
+            "v339_zhao_yuanzuo"
+          ],
+          "events": [
+            "v339_palace_tutors",
+            "v341_jiti"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v342_zhao_yuanxi_section_2",
+          "title": "为什么会出现在开封府的政务中",
+          "text": "986年朝廷改元佑名为元僖，十月任他为开封尹，988年进封许王。开封尹是实际差遣，府中有判官、推官等分办政务。太宗亲召张去华、陈载等辅佐，提醒近臣同时看到皇子的封爵和在京所承担的事务。太宗为他娶李谦溥之女为夫人。淳化元年吕蒙正还请求把宰相班次列到诸王之下，皇帝没有同意。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_jiti",
+            "v341_prime_ministers"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v342_zhao_yuanxi_section_3",
+          "title": "他怎样议论选兵与春耕",
+          "text": "987年元僖上疏谈点集乡兵，指出内州丁壮正忙春耕、临时编伍难有效用，建议挑选久经军旅的人守边，河朔地方编兵留在本处护城。《长编》把奏疏附在春夏之际，对上奏确日有所保留。这是他在京尹时期留有较多详情的一封奏书。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "s_taizong",
+            "v338_li_fang"
+          ],
+          "events": [
+            "v341_conscription"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v342_zhao_yuanxi_section_4",
+          "title": "请立储君的奏章由宋沆等人提出",
+          "text": "淳化二年宋沆等赴宫门上书，希望立许王为皇太子。太宗责斥其进言，吕蒙正也因用亲近者受责而罢相。有上书人获罪并外调。许王在后续记事中继续以开封尹出现，朝中关于何人当立的议论需连着实际册命日期阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "v341_lu_mengzheng",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_lv_out"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v342_zhao_yuanxi_section_5",
+          "title": "病卒、追赠和葬仪前后分三步",
+          "text": "992年十一月，元僖早朝前不适，回府后病势转重，太宗亲临探视。不久卒，获赠皇太子，谥恭孝。许王身后被告出府中诸事，王继恩奉命查问，府里僚属与亲近人员受到处理。太宗随后停册礼，准用一品仪卫下葬。列传将张氏擅自惩处府中人、越礼葬亲等事写在身后查办的经过中。它与元僖早朝时发病属于前后两段记录，传闻中的病因还无法确定。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "s_taizong",
+            "v339_zhao_yuanzuo"
+          ],
+          "events": [
+            "v342_yuanxi_death"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        },
+        {
+          "id": "v342_zhao_yuanxi_section_6",
+          "title": "后世为什么称他昭成太子",
+          "text": "真宗即位后才诏中外称元僖太子之号，乾兴初改谥，后称昭成太子。他没有亲生儿子，《宋史》记仁宗时让赵元佐一支的宗保出继为他孙辈。追赠、改谥、后来为死者立嗣，构成这支皇族在史书里延续的三段记载。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_zhao_yuanxi",
+            "v339_zhao_yuanzuo",
+            "s_zhenzong",
+            "s_renzong"
+          ],
+          "events": [
+            "v342_yuanxi_death"
+          ],
+          "sources": [
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5",
+            "v341_long28"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v342_chen_shu",
+      "title": "陈恕：从搜检州簿到掌管三司",
+      "dek": "出身洪州县吏，太平兴国二年登第，曾任盐铁使和参知政事，主理官府会计与茶法。",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267",
+        "v342_song266"
+      ],
+      "sections": [
+        {
+          "id": "v342_chen_shu_section_1",
+          "title": "从县吏做起，怎样进入州府",
+          "text": "陈恕字仲言，洪州南昌人，早年做县吏。南唐平定后王明知洪州，送他应举，陈恕于977年中进士。初授洪州通判，他因是本乡而辞，改赴澧州。所查的主要是官吏借文书舞弊，早年接触的簿书后来成为他在三司办事的重要经验。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_chen_promote"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v342_chen_shu_section_2",
+          "title": "修城急时怎样对待征发",
+          "text": "辽军压力下，陈恕知大名府，受命增浚城壕，工用物资向民间征集、一时难以齐备。他扣押当地大户逼其按期交纳，工程很快完成。列传借此表其办事严厉，也留下征发落到地方豪户与民家的情形。战备所需、工役和地方官惩处权在此碰在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_walls",
+            "v341_relief_again"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v342_chen_shu_section_3",
+          "title": "他为什么反对让募兵同做农夫",
+          "text": "朝廷拟营田，陈恕提醒太宗，宋兵出自招募、以官给衣食为生，遇战用兵、农时普遍下田可能引起变动。列传记太宗最后让他先修城、导沟，营田当次搁置。此议针对这项安排，此后河北依然曾另设营田。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_taizong",
+            "v341_zhang_qixian"
+          ],
+          "events": [
+            "v341_zhang_return",
+            "v342_chen_promote"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v342_chen_shu_section_4",
+          "title": "991年从盐铁入政事又离开",
+          "text": "陈恕任盐铁使后受命参知政事。太宗谈到户部使樊知古所部事务，陈恕将话私告知古，知古向太宗解释时说出来源，二人被罢。陈恕随后出知江陵府。处理计司的缺失、在官员之间传话、朝廷判定泄语，是同一事件中的几个步骤。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_taizong",
+            "v336_fan_ruoshui"
+          ],
+          "events": [
+            "v342_chen_promote",
+            "v342_lv_out"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v342_chen_shu_section_5",
+          "title": "后来怎样改三司的账",
+          "text": "淳化四年朝廷分左右计使，陈恕一度总判，认为政令从多个机关发出难以长行。后来太宗再议三司时，他把磨勘、理欠、凭由、支收等分开陈述，说明公物怎样从京师拨往各地、须凭哪些到账文记勾销，故不宜把所有簿书部门简单合掉。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_taizong"
+          ],
+          "events": [
+            "v342_waive_stock",
+            "v342_debt"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
+          ]
+        },
+        {
+          "id": "v342_chen_shu_section_6",
+          "title": "茶商的意见怎样进入官府方案",
+          "text": "制定茶法时，陈恕召茶商条列利害，在能供公家与商人周转的意见中再行裁择。本传说他将来议按取利深浅和公私能否兼顾分等，最后裁定三法。商人提出的获利办法要经过官府筛选，才会变为通行的规程。真宗朝他荐寇准接任计使，本传记寇准收集其前后规程编成册，仍请陈恕署押。到李谘掌三司时，茶法又改，原先的规程遂逐渐更张。商业意见、官员定条与继任交接可沿此例逐项读。",
+          "kind": "史实与解读",
+          "people": [
+            "v342_chen_shu",
+            "s_kouzhun",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v342_grain_return",
+            "v342_ever_normal"
+          ],
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song267",
+            "v342_song266"
           ]
         }
       ]
@@ -559526,6 +561765,141 @@
         "v339_song5",
         "v341_song265"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v342_zhao_yuanxi",
+      "role": "曾任开封尹、身后获追赠的次子",
+      "inverse": "任命赵元僖为开封尹的父亲",
+      "period": "淳化前后",
+      "note": "曾任开封尹、身后获追赠的次子",
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ]
+    },
+    {
+      "from": "v342_zhao_yuanxi",
+      "to": "v339_zhao_yuanzuo",
+      "role": "早年同日受封的兄长",
+      "inverse": "早年同日受封的弟弟",
+      "period": "淳化前后",
+      "note": "早年同日受封的兄长",
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v342_zhao_yuanxi",
+      "role": "即位后下诏中外称其太子之号的兄长",
+      "inverse": "即帝位后恢复元僖太子称号的弟弟",
+      "period": "淳化前后",
+      "note": "即位后下诏中外称其太子之号的兄长",
+      "sources": [
+        "v342_long32",
+        "v342_long33",
+        "v339_song245",
+        "v339_song5"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v342_qian_ruoshui",
+      "role": "受召入馆、后来领理检院的文臣",
+      "inverse": "召试钱若水并使领理检院的君主",
+      "period": "淳化前后",
+      "note": "受召入馆、后来领理检院的文臣",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ]
+    },
+    {
+      "from": "s_kouzhun",
+      "to": "v342_qian_ruoshui",
+      "role": "掌选时举荐入馆的同僚",
+      "inverse": "曾在掌选时举荐钱若水的官员",
+      "period": "淳化前后",
+      "note": "掌选时举荐入馆的同僚",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v342_qian_ruoshui",
+      "role": "奉命参加修《太宗实录》的馆臣",
+      "inverse": "下诏让钱若水编修先帝实录的皇帝",
+      "period": "淳化前后",
+      "note": "奉命参加修《太宗实录》的馆臣",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song266",
+        "v341_song293"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v342_chen_shu",
+      "role": "淳化二年一度参知政事的计司长官",
+      "inverse": "掌盐铁期间受命辅政的宋帝",
+      "period": "淳化前后",
+      "note": "淳化二年一度参知政事的计司长官",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267"
+      ]
+    },
+    {
+      "from": "v341_zhang_qixian",
+      "to": "v342_chen_shu",
+      "role": "淳化二年同日任参知政事的同僚",
+      "inverse": "与陈恕一同进入政事堂的同官",
+      "period": "淳化前后",
+      "note": "淳化二年同日任参知政事的同僚",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267"
+      ]
+    },
+    {
+      "from": "s_zhenzong",
+      "to": "v342_chen_shu",
+      "role": "真宗时继续任计司等差遣的前朝重臣",
+      "inverse": "继续任用陈恕掌财计的皇帝",
+      "period": "淳化前后",
+      "note": "真宗时继续任计司等差遣的前朝重臣",
+      "sources": [
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v339_song5",
+        "v342_song267"
+      ]
     }
   ],
   "dynasties": [
@@ -563374,6 +565748,75 @@
             "v341_obj_collection",
             "v341_obj_tower"
           ]
+        },
+        {
+          "id": "slxj-chunhua-prices-and-appellate-review-990-992",
+          "title": "四门常平与州县案卷",
+          "text": "淳化元年改元时，京畿部分罪囚获减等。五月宋在刑部设详覆官阅地方案牍、御史台设推勘官出京调查。翌年提点刑狱官分行诸路，京中置审刑院。道安告徐铉、王禹偁为徐铉争辩的案件和设院同在一年。《宋会要》将两者联系起来，李焘按实录指出置院记在八月、当事人处分记在九月。到992年又置理检院，钱若水由馆职领事，呈现地方案卷入京后多种复核途径。\n\n开封同一时期遇谷价变化。990年京师高价买粮困难，太宗命开仓低价分售。992年京畿丰收，朝廷在京城四门开场较高价收进谷物，待歉收再减价粜给贫民。宋也在991年为回到陕西故业的流亡户分别借给口粮和减免差役，后来又为邻界部落里的被卖者赎身。不同诏令写的是留在京城的市民、回乡耕种者以及因饥被卖的人。\n\n两浙尚有吴越时期官府的旧账。991年宋诏毁弃陈败官酒，停止向掌酒人追赔，次年又放免杭州旧仓米盐和民户息钱。擅动官簿曾涉及官员问责，宽免文书能进一步说明纳土以后地方经手人员仍承担哪些责任。",
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_song266",
+            "v341_song293"
+          ],
+          "readings": [
+            "v342_obj_justice",
+            "v342_obj_prices",
+            "v342_obj_testing"
+          ]
+        },
+        {
+          "id": "slxj-chunhua-liao-xia-and-goryeo-990-992",
+          "title": "银夏两位李氏与辽境田户",
+          "text": "宋在988年让李继捧复镇夏州并赐名赵保忠，西北的接战很快再起。990年岁末辽封李继迁为夏国王，次年宋遣翟守素援夏州，又给李继迁银州观察使，赐名赵保吉。李继迁一面将宋敕呈到辽廷，李继捧一面也见于辽的授爵记录，受封西平王。两位李氏的宋名相近，查书时要先把人和授予官名的朝廷对清。\n\n辽朝在南征以后还要安置宋俘与降卒。990年分隶诸军、在杏堝迁入宋俘，次年又从中选出宣力军。北面、西面也有因旱赈济和救治滞狱的奏报。辽廷先后颁括田、罢括田、通括户口的诏令，接着又对云、朔归复流民作不同期限的减免。各条所涉既有战后移民，也有原来登记在不同部与州的编户。\n\n992年辽将韩德威自灵州一带还报，李继迁也就这次行动遣使。此后辽在年末命萧恒德等伐高丽，高丽徐熙传在成宗十二年（993）记对辽备战和交涉。将辽纪派兵与高丽叙战的记录并列，可从银夏、灵州战事过渡到辽的东面边局。",
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v342_liao13",
+            "v339_song485",
+            "v339_song5",
+            "v342_goryeo"
+          ],
+          "readings": [
+            "v342_obj_two_li",
+            "v342_obj_liao"
+          ]
+        },
+        {
+          "id": "slxj-chunhua-palace-money-and-print-990-992",
+          "title": "钱文、阁帖和没有册立的许王",
+          "text": "宋在正月改元淳化，五月更铸淳化元宝。太宗所书钱文有真、行、草，馆藏的楷书一枚可以把钱面四字、方穿和铸币工艺拉回到实物上。同一名号也见于五台山出土的供养金钱，年代、正背纹饰和用途要分别根据馆方档案确认。\n\n这种宫廷书写还落在馆阁题额与法帖上。991年苏易简受赐“玉堂之署”，次年崇文院秘阁扩建竣工获赐新额，又有王著编次摹勒《淳化阁帖》。书迹移上刻面，纸拓再由刻面取得。淳化年题款、传世宋拓和南宋皇家翻版构成不同阶段，可由上海博物馆藏修内司本认识后者。\n\n馆阁兴修之时，中书和宗室的座次也已有调整。赵普990年离相，992年卒于西京。许王赵元僖仍以开封尹参与府政，有人请立他为太子反遭处分。992年他病卒才受追赠，随后又罢册礼，真宗朝恢复对其太子之号的正式称呼。关于亲王能否继位的议论，与诏书实际授爵、撤礼和追谥的日期，可以沿这些条目逐一对看。许王身后立嗣则已是仁宗时事。",
+          "sources": [
+            "v342_long31",
+            "v342_long32",
+            "v342_long33",
+            "v339_song5",
+            "v342_long31",
+            "v342_npm_coin",
+            "v342_npm_iiif",
+            "v342_license",
+            "v342_nmc_coin",
+            "v342_nmc_gold",
+            "v342_long32",
+            "v342_long33",
+            "v342_rubbing",
+            "v342_rubbing_sh",
+            "v338_rubbing",
+            "v338_court",
+            "v342_long32",
+            "v342_long33",
+            "v339_song245",
+            "v339_song5"
+          ],
+          "readings": [
+            "v342_obj_coin",
+            "v342_obj_copy",
+            "v338_obj_rubbing",
+            "v342_obj_succession"
+          ]
         }
       ],
       "sources": [
@@ -563521,7 +565964,20 @@
         "v341_song265",
         "v341_pagoda",
         "v341_pagoda_ph",
-        "v341_cc0"
+        "v341_cc0",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song266",
+        "v342_liao13",
+        "v342_goryeo",
+        "v342_npm_coin",
+        "v342_npm_iiif",
+        "v342_license",
+        "v342_nmc_coin",
+        "v342_nmc_gold",
+        "v342_rubbing",
+        "v342_rubbing_sh"
       ]
     },
     {
@@ -574909,7 +577365,10 @@
         "v341_lu_mengzheng",
         "v341_zhang_qixian",
         "v341_wang_yucheng",
-        "v341_li_jipeng"
+        "v341_li_jipeng",
+        "v342_zhao_yuanxi",
+        "v342_qian_ruoshui",
+        "v342_chen_shu"
       ],
       "events": [
         "v43s_yongxi",
@@ -575076,7 +577535,43 @@
         "v341_exchange_border",
         "v341_exchange_capital",
         "v341_drought_counsel",
-        "v341_record"
+        "v341_record",
+        "v342_chunhua",
+        "v342_pu_luoyang",
+        "v342_envoys",
+        "v342_fishery",
+        "v342_loans",
+        "v342_review_clerks",
+        "v342_half_salary",
+        "v342_chunhua_cash",
+        "v342_catchment",
+        "v342_qian_early",
+        "v342_save_xia",
+        "v342_recover_homes",
+        "v342_chen_promote",
+        "v342_intendant",
+        "v342_grain_return",
+        "v342_bian",
+        "v342_redeem",
+        "v342_baoji",
+        "v342_audit_yard",
+        "v342_wine",
+        "v342_lv_out",
+        "v342_daoan",
+        "v342_suzhai",
+        "v342_proctor",
+        "v342_waive_stock",
+        "v342_quasi_anonymous",
+        "v342_goryeo_degree",
+        "v342_doctors",
+        "v342_appeals",
+        "v342_ever_normal",
+        "v342_pu_death",
+        "v342_library",
+        "v342_debt",
+        "v342_review_officials",
+        "v342_yuanxi_death",
+        "v342_ge_tie"
       ],
       "sources": [
         "v43s_ss004",
@@ -575147,7 +577642,22 @@
         "v341_song257",
         "v341_pagoda",
         "v341_pagoda_ph",
-        "v341_cc0"
+        "v341_cc0",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_song256",
+        "v342_song266",
+        "v342_npm_coin",
+        "v342_npm_iiif",
+        "v342_license",
+        "v342_nmc_coin",
+        "v342_nmc_gold",
+        "v342_liao13",
+        "v342_song267",
+        "v342_rubbing",
+        "v342_rubbing_sh",
+        "v342_goryeo"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -575170,7 +577680,10 @@
         "v340_yang_yanzhao",
         "v341_lu_mengzheng",
         "v341_zhang_qixian",
-        "v341_wang_yucheng"
+        "v341_wang_yucheng",
+        "v342_zhao_yuanxi",
+        "v342_qian_ruoshui",
+        "v342_chen_shu"
       ],
       "events": [
         "v43s_chanyuan",
@@ -583348,7 +585861,18 @@
         "v341_han_chu",
         "v341_ji_marriage",
         "v341_yizhou_market",
-        "v341_land"
+        "v341_land",
+        "v342_liao_drought",
+        "v342_liao_register",
+        "v342_liao_award",
+        "v342_liao_history",
+        "v342_liao_troops",
+        "v342_liao_stop",
+        "v342_liao_cases",
+        "v342_liao_submission",
+        "v342_liao_lingzhou",
+        "v342_liao_return",
+        "v342_korea_launch"
       ],
       "sources": [
         "v55_liaoshi",
@@ -583368,7 +585892,12 @@
         "v341_long28",
         "v341_long29",
         "v341_long30",
-        "v339_song485"
+        "v339_song485",
+        "v342_liao13",
+        "v342_long31",
+        "v342_long32",
+        "v342_long33",
+        "v342_goryeo"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

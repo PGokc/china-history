@@ -6736,6 +6736,69 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV342AppellateReviewKeepsTheCourtAndTheAccusationDistinct() {
+        let app = openSearchEvent("宋置审刑院", id: "v342_audit_yard")
+        openEventGuide("v342_obj_justice", title: "地方大案怎样复核，百姓怎样上诉", in: app)
+        assertReadingText("将设院系在八月", also: "处分在九月", in: app)
+        shot("v342-justice", app)
+    }
+
+    @MainActor func testV342EverNormalWarehousesExplainHowGrainMovedBothWays() {
+        let app = openSearchEvent("宋在京城四门置场买粮", id: "v342_ever_normal")
+        openEventGuide("v342_obj_prices", title: "从灾年减价卖粮到京城常平仓", in: app)
+        assertReadingText("990年京师谷价高", also: "较低价格分售", in: app)
+        assertReadingText("992年京畿收成好", also: "京城四门设场", in: app)
+        shot("v342-grain", app)
+    }
+
+    @MainActor func testV342XiaReadingDistinguishesNamesAndTitles() {
+        let app = openSearchEvent("辽纪载李继捧来附", id: "v342_liao_submission")
+        openEventGuide("v342_obj_two_li", title: "银夏两位李氏为何都受宋辽授职", in: app)
+        assertReadingText("赐名赵保吉", also: "夏国王", in: app)
+        assertReadingText("宋赐名赵保忠", also: "辽封西平王", in: app)
+        shot("v342-xia", app)
+    }
+
+    @MainActor func testV342YuanxiReadingShowsThePosthumousTitleAndCanceledCeremony() {
+        let app = openSearchEvent("许王赵元僖病卒", id: "v342_yuanxi_death")
+        openEventGuide("v342_obj_succession", title: "许王赵元僖生前、死后各有什么名号", in: app)
+        assertReadingText("请立许王为皇太子", also: "奏请者相继被降职", in: app)
+        assertReadingText("太宗追赠皇太子", also: "停赠册仪式", in: app)
+        shot("v342-yuanxi", app)
+    }
+
+    @MainActor func testV342CalligraphyReadingDistinguishesCompilationAndTheLaterEdition() {
+        let app = openSearchEvent("宋命王著编次摹刻", id: "v342_ge_tie")
+        openEventGuide("v342_obj_copy", title: "淳化阁帖怎样从宫中墨迹传到今天", in: app)
+        assertReadingText("992年太宗命翰林侍书王著", also: "合为十卷", in: app)
+        assertReadingText("1185年", also: "南宋", in: app)
+        shot("v342-copy", app)
+    }
+
+    @MainActor func testV342DynastyGuideOpensTheMuseumCoinAndCredits() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-chunhua-palace-money-and-print-990-992"]
+        reach(chapter, in: app, attempts: 48)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v342_obj_coin"]
+        revealAboveTabBar(reading, in: app)
+        shot("v342-coin-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["淳化元宝"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v342-coin", app)
+        assertReadingText("购钱000484N000000000", also: "淳、化、元、宝", in: app)
+        assertReadingText("國立故宮博物院", also: "CC BY 4.0", in: app)
+        shot("v342-coin-credit", app)
+    }
+
     @MainActor func testV341DingzhouReadingShowsBothBattlesAndTheirDating() {
         let app = openSearchEvent("定州唐河交战", id: "v341_tang_988")
         openEventGuide("v341_obj_dingzhou", title: "定州一带为什么会有两次唐河战事", in: app)
