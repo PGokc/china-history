@@ -1,5 +1,5 @@
 {
-  "version": 316,
+  "version": 317,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -38282,6 +38282,144 @@
         "v342_song267",
         "v342_song266"
       ]
+    },
+    {
+      "id": "v343_wang_xiaobo",
+      "name": "王小波",
+      "call": "川西起事与均贫富",
+      "summary": "993年川西起事领袖，江原交战受伤后去世。",
+      "kind": "起事领袖",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "id": "v343_li_shun",
+      "name": "李顺",
+      "call": "成都建号大蜀",
+      "summary": "承接王小波部众，994年入成都称大蜀王，建元应运。",
+      "kind": "起事领袖",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_coin"
+      ]
+    },
+    {
+      "id": "v343_wang_jien",
+      "name": "王继恩",
+      "call": "从内侍差遣到西川招安使",
+      "summary": "后周入内侍班，宋太宗时领兵入川，获授另置的宣政使。",
+      "kind": "内侍",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "id": "v343_zhang_yong",
+      "name": "张咏",
+      "call": "封驳、益州复业与钱价",
+      "summary": "宋太宗时管奏章收发，994年赴益州，面对军纪、粮草与百姓归业。",
+      "kind": "文臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "北宋",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_cashlaw"
+      ]
+    },
+    {
+      "id": "v343_seo_hui",
+      "name": "徐熙",
+      "call": "蓬山议和与鸭绿江筑城",
+      "summary": "高丽成宗朝重臣，993年持国书赴辽营，随后督筑北界州镇。",
+      "kind": "高丽使臣",
+      "dynasty": "song_liao_xia_jin",
+      "era": "高丽",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
+    },
+    {
+      "id": "v343_xiao_hengde",
+      "name": "萧恒德",
+      "call": "东京留守与徐熙交涉",
+      "summary": "字逊宁，辽圣宗朝出镇东京，曾攻高丽并议定边境往来。",
+      "kind": "辽将",
+      "dynasty": "song_liao_xia_jin",
+      "era": "辽",
+      "temple": "",
+      "parent": null,
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
     }
   ],
   "sources": [
@@ -56668,6 +56806,120 @@
       "title": "上海博物馆·《淳化阁帖》最善本入藏",
       "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/E00000049",
       "note": "馆方介绍所藏第四、六、七、八卷及其版本判断。"
+    },
+    {
+      "id": "v343_long34",
+      "title": "《续资治通鉴长编》卷三十四·淳化四年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷034",
+      "note": "记分遣巡抚、河北屯田、三司合使与江淮发运。"
+    },
+    {
+      "id": "v343_long35",
+      "title": "《续资治通鉴长编》卷三十五·淳化五年正月至四月",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷035",
+      "note": "记李顺入成都、两路出兵、赵保忠被执、夏州迁民与起居院。"
+    },
+    {
+      "id": "v343_long36",
+      "title": "《续资治通鉴长编》卷三十六·淳化五年五月至十二月",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷036",
+      "note": "记宋军入成都、川峡续战、张咏赴任与高丽乞师。"
+    },
+    {
+      "id": "v343_jishi",
+      "title": "《宋史纪事本末》卷十六·李顺之乱",
+      "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷16",
+      "note": "明代汇编，另载蜀地博买布帛、均贫富之语和王小波籍地。"
+    },
+    {
+      "id": "v343_wang",
+      "title": "《宋史》卷四六六·王继恩",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷466",
+      "note": "记王继恩从北疆至两川的差遣、军中失纪及身后追复。"
+    },
+    {
+      "id": "v343_zhang",
+      "title": "《宋史》卷二九三·张咏",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷293",
+      "note": "记张咏官历、银台通进封驳与在益州治理。"
+    },
+    {
+      "id": "v343_lei",
+      "title": "《宋史》卷二七八·雷有终",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷278",
+      "note": "记峡路兵食调发、广安军接战及知益州。"
+    },
+    {
+      "id": "v343_cashlaw",
+      "title": "《宋史》卷一八〇·食货志·钱币",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷180",
+      "note": "记淳化二年试铸大铁钱与五年拒绝再试，川峡铜、铁钱折值。"
+    },
+    {
+      "id": "v343_goryeo3",
+      "title": "《高丽史》卷三·成宗世家",
+      "url": "https://zh.wikisource.org/wiki/高麗史/卷三",
+      "note": "记出兵次序、萧逊宁来书、改用辽年号与入宋请兵。"
+    },
+    {
+      "id": "v343_goryeo82",
+      "title": "《高丽史》卷八十二·兵志·城堡",
+      "url": "https://zh.wikisource.org/wiki/高麗史/卷八十二",
+      "note": "按年分别记长兴、归化二镇及郭、龟二州与安义、兴化二镇。"
+    },
+    {
+      "id": "v343_talin",
+      "title": "《辽史》卷八十五·萧挞凛",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷85",
+      "note": "列传在统和十一年记萧挞凛与萧恒德共同伐高丽。"
+    },
+    {
+      "id": "v343_hengde",
+      "title": "《辽史》卷八十八·萧恒德",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷88",
+      "note": "明载恒德字逊宁、任东京留守及高丽、兀惹战事。"
+    },
+    {
+      "id": "v343_tongwan",
+      "title": "统万城国家考古遗址公园·统万城的历史",
+      "url": "https://www.tongwanchengyizhi.com/portal/tsyj/detail/id/4.html",
+      "note": "遗址位置、赫连夏营都及北宋毁城迁民。"
+    },
+    {
+      "id": "v343_tonglayout",
+      "title": "夏州城的历史与考古布局",
+      "url": "https://www.nopss.gov.cn/NMediaFile/2013/0402/MAIN201304021600000026162746146.pdf#page=4",
+      "note": "说明西城瓮城和跨时期遗址所见。"
+    },
+    {
+      "id": "v343_tongphoto",
+      "title": "统万城西门瓮城·鲍向阳摄",
+      "url": "https://commons.wikimedia.org/wiki/File:大夏国都统万城西门瓮城_-_panoramio.jpg",
+      "note": "2010年遗址原照，授权为CC BY-SA 3.0。"
+    },
+    {
+      "id": "v343_tonglicense",
+      "title": "开放图像许可｜CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "本条统万城照片按原许可提供。"
+    },
+    {
+      "id": "v343_coin",
+      "title": "中国国家博物馆·应运通宝铁钱",
+      "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/t20220228_253796.shtml",
+      "note": "藏品直径2.3厘米、重3.7克，隶书旋读，光背。原照见馆藏页。"
+    },
+    {
+      "id": "v343_coin_study",
+      "title": "中国国家博物馆·《古钱极品》",
+      "url": "https://www.chnmuseum.cn/yj/xscg/xszz/201609/t20160906_5338.shtml",
+      "note": "该馆研究著作目录另列应运元宝与应感通宝。"
+    },
+    {
+      "id": "v343_shanghai",
+      "title": "上海市文旅局·馆藏珍贵文物名录",
+      "url": "https://whlyj.sh.gov.cn/cmsres/60/602f995e04104bab8fc479b39d07e94b/47e3f2fe6d3d38cb46fe39b303525d20.pdf#page=22",
+      "note": "列有上海博物馆藏应运元宝，可对看不同钱文。"
     }
   ],
   "relations": [
@@ -64992,13 +65244,31 @@
       "title": "王小波李顺起事与四川社会压力",
       "category": "社会",
       "kind": "历史事件",
-      "body": "四川发生王小波、李顺领导的起事，宋廷出兵镇压。",
-      "impact": "地方税赋、贸易与社会矛盾需要联系观察；官方以盗乱描述的群体，其诉求和处境不能因此被略去。",
+      "body": "993年王小波在川西聚众，死后李顺接领。次年起事队伍入成都，号大蜀、改元应运。宋取成都后，张余等继续在川峡作战，995年才见其败亡。",
+      "impact": "起事缘由与博买、粮价及地方治理有关。均贫富之语见后出的《宋史纪事本末》。成都易手与地方居民复业可由不同专题继续阅读。",
       "people": [
-        "s_taizong"
+        "s_taizong",
+        "v343_wang_xiaobo",
+        "v343_li_shun",
+        "v343_wang_jien",
+        "v343_zhang_yong"
       ],
       "sources": [
-        "v43s_ss005"
+        "v43s_ss005",
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_markets",
+        "v343_obj_chengdu",
+        "v343_obj_return",
+        "v343_obj_iron"
       ]
     },
     {
@@ -243174,7 +243444,9 @@
       ],
       "objects": [
         "v342_obj_coin",
-        "v342_obj_copy"
+        "v342_obj_copy",
+        "v343_obj_markets",
+        "v343_obj_iron"
       ]
     },
     {
@@ -243632,7 +243904,8 @@
         "v339_song5"
       ],
       "objects": [
-        "v342_obj_two_li"
+        "v342_obj_two_li",
+        "v343_obj_xia"
       ]
     },
     {
@@ -243659,7 +243932,8 @@
         "v341_song293"
       ],
       "objects": [
-        "v342_obj_justice"
+        "v342_obj_justice",
+        "v343_obj_records"
       ]
     },
     {
@@ -244233,7 +244507,1178 @@
         "v342_goryeo"
       ],
       "objects": [
-        "v342_obj_liao"
+        "v342_obj_liao",
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_inspection",
+      "title": "宋遣八名巡抚使访灾与招集流民",
+      "year": "淳化四年二月己卯（993）",
+      "sortYear": 993,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "江淮、两浙和陕西旱灾后，韩授、潘慎修等分道询民、决狱，得就地采取惠民措施。",
+      "impact": "诏令还要求上报苛刻或不能任事的官吏。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "派近臣分道访灾"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_start",
+      "title": "王小波在川西聚众起事",
+      "year": "淳化四年春（993）",
+      "sortYear": 993,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《宋史》在二月记青城民王小波聚众，也记彭山知县齐元振遇害。后出的《宋史纪事本末》写青神，记均贫富之语。",
+      "impact": "两书写的籍地有出入，县令遇害见于宋朝一方的叙事。",
+      "people": [
+        "v343_wang_xiaobo"
+      ],
+      "peopleRoles": {
+        "v343_wang_xiaobo": "发起川西起事"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_markets",
+        "v343_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v343_grain_reports",
+      "title": "宋命知州通判合奏均税及流亡事",
+      "year": "淳化四年三月辛亥（993）",
+      "sortYear": 993,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "州级长贰须限一月陈报税役、招流亡和孤穷救济办法，别有见解可另递奏疏。",
+      "impact": "地方建议先到中书复核。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "令州府合报地方税役"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_rice",
+      "title": "何承矩受命主持河北缘边屯田",
+      "year": "淳化四年三月壬子（993）",
+      "sortYear": 993,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "借雄、莫、霸等州及平戎等军陂塘之水治田，黄懋参与规划。早期遇霜稻不成，后来改种早稻。",
+      "impact": "《长编》对建设决定与正式任命日期分开考订。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命何承矩与黄懋主持营田"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_single",
+      "title": "宋撤盐铁等三使，暂设一名三司使",
+      "year": "淳化四年五月戊申（993）",
+      "sortYear": 993,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "三司使统判，另设判官、推官和勾院职掌，属吏仍按旧例。",
+      "impact": "同年又试左右计，次年末复归三部。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "先合设三司长官"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records",
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_rescript",
+      "title": "宋恢复给事中的封驳职掌",
+      "year": "淳化四年六月戊寅（993）",
+      "sortYear": 993,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋纪记恢复封驳差遣。九月又诏将给事中封驳隶入银台、通进司。",
+      "impact": "从复置职掌到改定归属，经过两道诏令。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "恢复封驳并随后改隶"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_tea",
+      "title": "宋恢复沿江部分榷务，置茶盐制置使",
+      "year": "淳化四年七月戊戌（993）",
+      "sortYear": 993,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋初在江边设征榷机构，淳化四年二月废沿江八务，七月又复沿江务，并置诸路茶盐制置使。",
+      "impact": "与蜀地布帛博买是不同的制度，可对读官府怎样插手贸易。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "调整沿江榷务和茶盐差遣"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_markets"
+      ]
+    },
+    {
+      "id": "v343_intake",
+      "title": "向敏中与张咏同知银台、通进司",
+      "year": "淳化四年八月癸酉（993）",
+      "sortYear": 993,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "二人管理章奏案牍的收发和核验。",
+      "impact": "一年后张咏受命赴蜀，京中差遣与益州任事各有起讫。",
+      "people": [
+        "s_taizong",
+        "v343_zhang_yong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "选二人同管奏章出入",
+        "v343_zhang_yong": "核验章奏案牍"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_zhang"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_liao_flood",
+      "title": "桑干河与羊河涨溢，辽南京一带受灾",
+      "year": "统和十一年七月己丑（993）",
+      "sortYear": 993,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "居庸关以西河水涨溢，辽纪称禾稼损失严重，奉圣州与南京许多居民房屋遭淹。",
+      "impact": "994年辽另免南京被水户租赋。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "本纪记辖境居民受灾"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_river_flood",
+      "title": "河坏澶州、江陷涪州，宋发廪赈济",
+      "year": "淳化四年九月（993）",
+      "sortYear": 993,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋廷为水灾亡者提供入殓物资，另向两处给钱并发粮。",
+      "impact": "同一年不同水系受灾。《宋史》另记十月黄河决澶州，水入御河。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "下令发廪给钱"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_reverse",
+      "title": "宋撤提点刑狱司，分还转运司",
+      "year": "淳化四年十月壬戌（993）",
+      "sortYear": 993,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "朝廷认为提点刑狱司未达到平反滞狱的预期，撤相关差遣，事务归转运司。",
+      "impact": "991年曾设诸路提点刑狱，淳化后期又有改变。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "撤销早先设置的地方刑狱差遣"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v342_long32"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_two_accounts",
+      "title": "宋分左右计，随后置总计度使",
+      "year": "淳化四年十月庚午至闰月己酉（993）",
+      "sortYear": 993,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "天下州县分十道，两京分左右计，闰月再置总计度使。",
+      "impact": "一年多以后，计司复按盐铁、度支、户部分工。",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "分置左右与总计",
+        "v342_chen_shu": "其列传也记这次计司变动"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v342_song267"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_three_armies",
+      "title": "高丽分三军赴北界应辽军",
+      "year": "成宗十二年冬十月（993）",
+      "sortYear": 993,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "高丽任朴良柔、徐熙、崔亮分别领上中下军，驻北界。",
+      "impact": "高丽世家在此前已记女真两次报契丹军情。",
+      "people": [
+        "v343_seo_hui",
+        "v343_xiao_hengde"
+      ],
+      "peopleRoles": {
+        "v343_seo_hui": "任中军使",
+        "v343_xiao_hengde": "率辽军向高丽北界进兵"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_pongsan",
+      "title": "辽攻破蓬山，高丽遣徐熙请和",
+      "year": "成宗十二年闰十月（993）",
+      "sortYear": 993,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王治行至安北府，闻蓬山郡被破，回军后遣徐熙向辽将萧逊宁交涉。",
+      "impact": "《辽史》以萧恒德本名称之，记处分鸭绿江东边地。《高丽史》保存往返问答。",
+      "people": [
+        "v343_seo_hui",
+        "v343_xiao_hengde",
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "v343_seo_hui": "奉国书入营交涉",
+        "v343_xiao_hengde": "率兵攻破蓬山并与徐熙议和",
+        "s_liao_shengzong": "辽方本纪记奉表与江东地处分"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_jiangyuan",
+      "title": "江原交战后，众人改推李顺",
+      "year": "淳化四年十二月戊申（993）",
+      "sortYear": 993,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王小波与西川都巡检使张玘在江原交战，张玘战死，王小波中箭后去世。",
+      "impact": "《宋史》将战事与队伍主帅更换连记。",
+      "people": [
+        "v343_wang_xiaobo",
+        "v343_li_shun"
+      ],
+      "peopleRoles": {
+        "v343_wang_xiaobo": "江原交战中受伤身亡",
+        "v343_li_shun": "其后被推为首领"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v343_chengdu_in",
+      "title": "李顺入成都，号大蜀王并改元应运",
+      "year": "淳化五年正月己巳（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李顺军先取汉州、彭州，随后攻入成都，郭载、樊知古等退至梓州。",
+      "impact": "宋代编年在此写大蜀建号，传世钱币保留了应运钱文。",
+      "people": [
+        "v343_li_shun",
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "v343_li_shun": "入城建大蜀政权",
+        "s_taizong": "随后遣将入川"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_coin"
+      ],
+      "objects": [
+        "v343_obj_chengdu",
+        "v343_obj_iron"
+      ]
+    },
+    {
+      "id": "v343_food_loans",
+      "title": "宋许出粟借给饥民者受爵",
+      "year": "淳化五年正月（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷在发粮赈济之外，另鼓励州县有人拿出粮食借给饥民。",
+      "impact": "官仓赈济与鼓励私人出粮是在同月见载的两种办法。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "用赐爵鼓励出粟"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_campaign",
+      "title": "宋命王继恩率军入川",
+      "year": "淳化五年正月甲戌（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "王继恩任两川招安使，获临机制置军事之权，部分狱案可便宜处理。",
+      "impact": "二月另遣王杲、尹元从剑门、峡路分进，仍受王继恩节度。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "授两川招安使节制诸军",
+        "v343_wang_jien": "以招安使入蜀"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_chengdu",
+        "v343_obj_return"
+      ]
+    },
+    {
+      "id": "v343_river_letter",
+      "title": "高丽收到萧逊宁关于沿江筑城的来书",
+      "year": "成宗十三年二月（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "来信列辽方拟筑城郭、请高丽勘察道路并筹役夫等事。世家将开始使用辽统和年号也写在此月。",
+      "impact": "来书讲拟议，高丽兵志按年列实际筑城。",
+      "people": [
+        "v343_xiao_hengde",
+        "v343_seo_hui"
+      ],
+      "peopleRoles": {
+        "v343_xiao_hengde": "致书讨论勘路和筑城",
+        "v343_seo_hui": "其后奉命经营沿江州镇"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_pass",
+      "title": "上官正、宿翰在剑门挡住李顺北军",
+      "year": "淳化五年二月乙未（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "李顺分兵北进，剑门都监上官正迎击，宿翰所部适至并同战。",
+      "impact": "剑门得守后，北面栈道仍可供宋军入川。",
+      "people": [
+        "v343_li_shun",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "v343_li_shun": "分军向剑门",
+        "v343_wang_jien": "所领宋军随后循北道入川"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v343_field_tool",
+      "title": "宋仿造踏犁给宋州百姓",
+      "year": "淳化五年三月（994）",
+      "sortYear": 994,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋州、亳州居民往江淮买牛未及送到。武允成进人力运作的踏犁，宋遣陈尧叟等到宋州仿造。",
+      "impact": "史料将农具制作与春耕不能误期相联系。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命人依式制犁"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_pardon",
+      "title": "宋令行营放免归顺的受胁者",
+      "year": "淳化五年三月甲寅（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋将在前线遭遇的抗拒者与受胁而归顺的人分别处置，后者释放并安抚。",
+      "impact": "六月另有赦免牵连者的诏令。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "经行营颁处置条令",
+        "v343_wang_jien": "受诏约束所部"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_return"
+      ]
+    },
+    {
+      "id": "v343_capture_bao",
+      "title": "赵光嗣开夏州城，赵保忠被执",
+      "year": "淳化五年三月（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "赵保忠遭李继迁袭帐、返城后为部下赵光嗣所执，李继隆入城。",
+      "impact": "《长编》将开门列在丁丑，并辨秦翰传里的郊迎记载。",
+      "people": [
+        "v338_li_jilong",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "peopleRoles": {
+        "v338_li_jilong": "率宋军入夏州",
+        "v341_li_jipeng": "返城后被拘并送京师",
+        "v339_li_jiqian": "袭赵保忠帐后离去"
+      },
+      "sources": [
+        "v343_long35",
+        "v343_long36",
+        "v339_song485",
+        "v342_liao13"
+      ],
+      "objects": [
+        "v343_obj_xia"
+      ]
+    },
+    {
+      "id": "v343_demolish",
+      "title": "宋命毁夏州故城，迁居民往银绥",
+      "year": "淳化五年四月乙酉（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "朝廷下令毁故城，迁居民往绥、银等州，分官地给迁户。",
+      "impact": "朝廷未采纳李继隆等保留朔方旧镇的奏议。",
+      "people": [
+        "s_taizong",
+        "v338_li_jilong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "颁毁城、迁户和给地之令",
+        "v338_li_jilong": "遣人奏请保存朔方旧镇"
+      },
+      "sources": [
+        "v343_long35",
+        "v343_long36",
+        "v339_song485",
+        "v342_liao13",
+        "v343_tongwan"
+      ],
+      "objects": [
+        "v343_obj_xia",
+        "v343_obj_site"
+      ]
+    },
+    {
+      "id": "v343_diary",
+      "title": "宋设起居院，恢复修起居注",
+      "year": "淳化五年四月丙戌（994）",
+      "sortYear": 994,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "张佖建议补记君臣言动。宋命梁周翰、李宗谔分任起居郎与舍人之职。",
+      "impact": "起居注和时政记随后按月送史馆。",
+      "people": [
+        "s_taizong",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_taizong": "采张佖之议",
+        "v342_qian_ruoshui": "其后编修实录，可接读史馆材料的用途"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_college",
+      "title": "宋恢复国子监名号并改讲书为直讲",
+      "year": "淳化五年春夏（994）",
+      "sortYear": 994,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "《长编》将李至请复国子监列于三月戊辰。《宋史》将国子监更名和起居院同列四月丙戌。",
+      "impact": "十一月太宗到国子监，孙奭讲《尚书》。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "听李至所请复称国子监"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_chengdu_out",
+      "title": "王继恩率宋军再入成都",
+      "year": "淳化五年五月丁巳（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《长编》和《宋史》都记成都被宋军攻取，李顺被获。",
+      "impact": "张余仍在川峡活动。宋随后降成都府为益州。",
+      "people": [
+        "v343_wang_jien",
+        "v343_li_shun"
+      ],
+      "peopleRoles": {
+        "v343_wang_jien": "率宋军攻入成都",
+        "v343_li_shun": "宋方编年记被获"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_chengdu",
+        "v343_obj_return"
+      ]
+    },
+    {
+      "id": "v343_kuizhou",
+      "title": "张余军攻夔州，在西津口失利",
+      "year": "淳化五年五月庚午（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "张余转战沿江州县，随后攻夔州。白继赟与解守颙在西津口合兵将其击退。",
+      "impact": "川峡州县战事延续到成都易手之后。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣白继赟任峡路都大巡检",
+        "v343_wang_jien": "两川招安任务仍在继续"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_chengdu"
+      ]
+    },
+    {
+      "id": "v343_clinic",
+      "title": "开封疫病，宋遣医官煮药给病者",
+      "year": "淳化五年六月（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "都城发生疫病，宋命医官分头煮药给病者。",
+      "impact": "992年京城曾有遣太医署医员巡诊的记载，两次各有纪年。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣医给药"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v342_long33"
+      ],
+      "objects": [
+        "v343_obj_relief"
+      ]
+    },
+    {
+      "id": "v343_request",
+      "title": "高丽使元郁赴宋乞师，宋礼遣还",
+      "year": "淳化五年六月至七月（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "元郁以辽军入侵为由请求援军。宋以北边甫安为由，没有派兵，七月礼送使者归国。",
+      "impact": "高丽世家也记六月入宋乞师。可与此前辽丽议和、开始改用年号并读。",
+      "people": [
+        "s_taizong",
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "决定礼遣使者而不出师",
+        "s_liao_shengzong": "辽与高丽战后开始另建往来"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36",
+        "v339_song5"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_honor",
+      "title": "宋新置宣政使，以授王继恩",
+      "year": "淳化五年八月甲午（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "中书拟授宣徽使，宋太宗担心内侍由此进入政事决策，命张洎、钱若水议置宣政使。",
+      "impact": "军功获赏与朝廷所授权力有不同限度。",
+      "people": [
+        "s_taizong",
+        "v343_wang_jien",
+        "v342_qian_ruoshui"
+      ],
+      "peopleRoles": {
+        "s_taizong": "别置名号",
+        "v343_wang_jien": "获授宣政使",
+        "v342_qian_ruoshui": "奉诏参与议名"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_return",
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_appointment",
+      "title": "宋命张咏赴益州，秋到任",
+      "year": "淳化五年八月辛丑至九月（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "《宋史》记八月诏赴部。《长编》判断春天有授任之命，至秋才遣行，九月到益州。",
+      "impact": "春授、秋赴、到任见于不同材料，履历需分开写。",
+      "people": [
+        "s_taizong",
+        "v343_zhang_yong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命张咏赴任并许便宜从事",
+        "v343_zhang_yong": "赴益州任事",
+        "v343_wang_jien": "与新任州守同处成都"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_return",
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_capital_yin",
+      "title": "襄王赵元侃改封寿王，领开封尹",
+      "year": "淳化五年九月壬申（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "太宗命赵元侃担任开封尹并改封寿王。",
+      "impact": "同一京尹职当年此前由不同官员经办，亲王任职与正式立储各有记事。",
+      "people": [
+        "s_taizong",
+        "s_zhenzong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "命子元侃尹京",
+        "s_zhenzong": "以寿王领开封尹"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v339_song245"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_return_captives",
+      "title": "高丽请还被俘人畜，辽诏赎还",
+      "year": "统和十二年三月丁巳（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《辽史》记高丽派使者请求归还被俘的人与牲畜，辽命赎回。",
+      "impact": "灭失与转掠后的实际回归人数记载有限。高丽世家另在四月记朴良柔奉表并请还俘口。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "诏赎还人畜"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_ten_evils",
+      "title": "辽诏契丹人犯十恶依汉律",
+      "year": "统和十二年七月庚午（994）",
+      "sortYear": 994,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "辽朝对契丹人犯十恶的处断指定采用汉律。",
+      "impact": "十恶是重罪类别。这条命令写明适用对象与范围，可与两种法制并行的背景对读。",
+      "people": [
+        "s_liao_shengzong"
+      ],
+      "peopleRoles": {
+        "s_liao_shengzong": "下令借用汉律处断特定重罪"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_towns",
+      "title": "高丽筑长兴、归化二镇与郭、龟二州",
+      "year": "成宗十三年（994）",
+      "sortYear": 994,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "《高丽史》兵志记徐熙奉命率兵进入女真活动的地区，在沿江方向筑城。",
+      "impact": "次年才再筑安义、兴化两镇。",
+      "people": [
+        "v343_seo_hui"
+      ],
+      "peopleRoles": {
+        "v343_seo_hui": "奉命经略并筑州镇"
+      },
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_liao"
+      ]
+    },
+    {
+      "id": "v343_grain_transport",
+      "title": "宋置江淮两浙发运使，协调诸路漕粮",
+      "year": "淳化五年七月癸亥（994）",
+      "sortYear": 994,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "杨允恭汇整各路所运物资与运卒，改由各州选人督运。",
+      "impact": "《长编》对照会要与本传所记差遣，说明茶盐、缉盗与漕运的职衔范围。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "设发运差遣以统筹诸路"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_relief",
+        "v343_obj_markets"
+      ]
+    },
+    {
+      "id": "v343_learn",
+      "title": "宋太宗赴国子监听孙奭讲《尚书》",
+      "year": "淳化五年十一月丙寅（994）",
+      "sortYear": 994,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "太宗在国子监令直讲孙奭讲《尚书·说命》，赐服色及束帛。",
+      "impact": "讲经与国子监更名同年，可以对照学校名号、教官职务和讲读内容。",
+      "people": [
+        "s_taizong"
+      ],
+      "peopleRoles": {
+        "s_taizong": "赴国子监听讲"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ],
+      "objects": [
+        "v343_obj_records"
+      ]
+    },
+    {
+      "id": "v343_salt_for_rice",
+      "title": "益州张咏减盐价，许居民以米换盐",
+      "year": "淳化五年九月（994）",
+      "sortYear": 994,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "《长编》记驻军缺粮，张咏探得民间有余米而嫌盐价高，遂减官盐价格，许以米换盐。",
+      "impact": "居民获得盐，军仓收到米，地方交换补充了长途转饷。",
+      "people": [
+        "v343_zhang_yong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "v343_zhang_yong": "以盐价调整筹措驻军粮米",
+        "v343_wang_jien": "所部驻军需要余粮接济"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_return",
+        "v343_obj_markets"
+      ]
+    },
+    {
+      "id": "v343_xichuan",
+      "title": "宋派张鉴、冯守规安抚西川并整军",
+      "year": "淳化五年十二月辛巳（994）",
+      "sortYear": 994,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "张咏上奏整顿军纪，朝廷以安抚名义派使。张鉴等到后与州府分遣部分驻军。",
+      "impact": "成都已复，居民复业仍取决于军纪和驻军如何安排。",
+      "people": [
+        "s_taizong",
+        "v343_zhang_yong",
+        "v343_wang_jien"
+      ],
+      "peopleRoles": {
+        "s_taizong": "遣安抚使",
+        "v343_zhang_yong": "上奏军纪并参与分遣兵员",
+        "v343_wang_jien": "受督继续讨捕"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "objects": [
+        "v343_obj_return"
+      ]
+    },
+    {
+      "id": "v343_change_finance",
+      "title": "宋撤两京十道计的分法，三司复归三部",
+      "year": "淳化五年十二月辛丑（994）",
+      "sortYear": 994,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "各置使一人，三部各设判官、推官、都监，原勾院亦分为三。",
+      "impact": "接续993年先合使、再分左右计的尝试。",
+      "people": [
+        "s_taizong",
+        "v342_chen_shu"
+      ],
+      "peopleRoles": {
+        "s_taizong": "恢复三部分职",
+        "v342_chen_shu": "列传记录其后有关三司制度的建议"
+      },
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v342_song267"
+      ],
+      "objects": [
+        "v343_obj_records"
       ]
     }
   ],
@@ -267874,6 +269319,247 @@
         "v342_rubbing_sh",
         "v338_rubbing",
         "v338_court"
+      ]
+    },
+    {
+      "id": "v343_obj_markets",
+      "title": "川峡的布帛、铁钱与均贫富诉求",
+      "subtitle": "从官府收购、货币折值到青城起事",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "布帛与粮食是两条不同的线索\n\n《宋史纪事本末》将起事放在蜀亡后的财政和贸易变化中，记博买务限制民间布帛交易，又记兼并之家贱买贵卖粮食。布帛涉及谁能收购，粮食涉及价格与储藏的优势。两项经营活动写在同一段叙事里，各有自己的环节。\n\n铸大铁钱是较早的一次政策尝试\n\n《宋史·食货志》记991年赵安易请在川峡铸一当十的大铁钱，换取旧小铁钱。初期允许两种铁钱兼用，试铸产量有限，也有不便之议，于是停止。994年赵安易复请被拒，朝廷维持一铜钱当十铁钱的规定。大铁钱与小铁钱的折值、铜钱与铁钱的折值，应分两件事读。\n\n均贫富如何留在史书里\n\n《宋史》本纪写青城县民王小波起事，后出的《宋史纪事本末》写青神，并记有均贫富之语。青城与青神是不同县名。留下口号的是后出的汇编，此处保留它所记的诉求与籍地差异，具体参与者的职业及这句话的传播范围仍缺少同等细密的记载。",
+      "note": "",
+      "people": [
+        "v343_wang_xiaobo",
+        "v343_li_shun",
+        "s_taizong"
+      ],
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_cashlaw"
+      ]
+    },
+    {
+      "id": "v343_obj_chengdu",
+      "title": "成都两次易手之间发生了什么",
+      "subtitle": "江原、剑门、梓州到夔州",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "江原一战后改推李顺\n\n993年十二月王小波与宋西川都巡检使张玘在江原交战，两人先后死于这次战事。《宋史》记起事队伍改推李顺。次年正月，汉州、彭州连失，成都也被李顺攻入。郭载和转运使樊知古等出成都投梓州。\n\n成都以北仍有宋军控制的地点\n\n李顺号大蜀王，改元应运，分兵向外。出川北的剑门一带仍有宋将上官正、宿翰把守，梓州也在张雍、卢斌等人守备下挺过围攻。宋军从北面栈道和东面的峡路分进，两路有不同的集结地和补给难处。\n\n五月入成都之后还有川峡战事\n\n994年五月宋军再入成都，《长编》和《宋史》记获李顺。此后张余仍率众攻取嘉、戎、泸、渝等州，又向夔州推进，在西津口受挫。次年宋纪才记张余被杀与余众平定。成都的易手和川峡战事的结束分属两个年份。",
+      "note": "",
+      "people": [
+        "v343_wang_xiaobo",
+        "v343_li_shun",
+        "v343_wang_jien",
+        "v343_zhang_yong"
+      ],
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "id": "v343_obj_return",
+      "title": "收复州县后，怎样让居民回乡",
+      "subtitle": "赦免胁从、军队约束与灾年复业",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "赦令分辨哪些人可以归业\n\n994年三月朝廷下诏，仍抗宋军者由军前处置，受胁迫而归顺者释放安抚。六月再赦因李顺起事而受胁从牵连者，八月又放免剑南、峡路的亡命者。几项诏令分别涉及军前遭遇者、已经牵连的人和逃亡人户。\n\n进城的军队也会扰民\n\n王继恩属下侵夺居民财物，出城讨捕又迟缓。《长编》记张咏以成都草场被焚、粮草终须取自民间为由，反问军中长期闭城如何取给。对送交府中处置的一批被指为起事者，张咏让他们返乡复业。史书也写他处置军卒的严酷一面。\n\n让民户以米换盐怎样补军粮\n\n《长编》记张咏听说民间有余米、官盐一向价高，便减盐价，许百姓以米换盐。这样官仓取得了军粮，居民得到所需之盐，和从陕西调人走长途运粮有别。史书记有短时间收米数额，实际各户换盐多少没有留下明细。\n\n开封仍须调停地方与军方\n\n994年十二月宋遣张鉴、冯守规以安抚名义入蜀。张鉴担心突然变动驻军引起猜惧，先用相对缓和的名义进入，再与张咏分遣驻军和王继恩属员。诏赦规定了原则，州府还得面对征粮、驻兵和居民能否实际返乡的问题。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v343_zhang_yong",
+        "v343_wang_jien"
+      ],
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "id": "v343_obj_relief",
+      "title": "旱灾、水患和救济怎样进奏到开封",
+      "subtitle": "巡抚查灾、沿河发仓与河北水田",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "巡抚使先找流亡者，再查所负租役\n\n993年江、淮、两浙和陕西比岁旱灾，宋遣八人分路巡抚。使者负责劝流民安业、听狱、举劾地方官，并可以把不适合本地的诏令上奏。朝廷另要求知州、通判合报均税、恤孤和地方不便之事，再送中书舍人详定。\n\n冬春旱、秋雨成灾，救法随情形换\n\n这一年秋天久雨，黄河水坏澶州，江水又陷涪州。编年记录对溺死者供给敛具、发仓赈救，还分别记两地给付所用的钱。994年宋、亳粮牛转运迟到时，武允成献用人力的踏犁，陈尧叟等受命仿造，以免错过耕作时机。\n\n看收成还要看哪一种稻\n\n993年何承矩受命主持河北缘边屯田，黄懋参与。州军筑堰、置斗门，把陂塘里的水引向稻田。晚熟稻遇早霜失收，黄懋建议改用江东早稻，《长编》写换种后八月成熟。当地的水源、霜期和品种都进入了政策判断。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v341_lu_mengzheng"
+      ],
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36"
+      ]
+    },
+    {
+      "id": "v343_obj_liao",
+      "title": "萧逊宁与徐熙议和以后怎么筑城",
+      "subtitle": "从蓬山至鸭绿江，三部史书并读",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "对照发兵、接战和议和三条时间\n\n《辽史》在统和十年岁末记遣萧恒德伐高丽，次年正月条已记朴良柔奉表。《高丽史》成宗十二年将分军备北界列在冬十月，蓬山失守和徐熙请和列在其后闰月。宋、辽、高丽各记己方得知或办理的环节，辽纪正月与高丽纪年相关条目也有先后出入。\n\n两个名字指同一位辽将\n\n《辽史》说萧恒德字逊宁，高丽记事称他萧逊宁。徐熙奉国书入辽营，交涉中争论旧疆、女真所控制的道路和两国往来。高丽列传详记双方答话，辽本纪则将奉表与援许江东地写在同条，两处材料的叙事角度不同。\n\n议过的筑城数与动工处要分开看\n\n994年高丽世家录萧逊宁来书，提到拟在鸭江西里筑五城，并请高丽踏勘江东要地。高丽兵志另载当年筑长兴、归化二镇及郭、龟二州，995年再筑安义、兴化二镇。后来所称江东六州可以从陆续修筑的地点理解，营中一次谈判并未完成这些工程。",
+      "note": "",
+      "people": [
+        "v343_seo_hui",
+        "v343_xiao_hengde",
+        "s_liao_shengzong",
+        "s_liao_xiaochuo"
+      ],
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
+    },
+    {
+      "id": "v343_obj_xia",
+      "title": "夏州城门打开之后，居民去了哪里",
+      "subtitle": "赵光嗣、宋军入城与银绥迁户",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "帐外的交战与城门内的变局\n\n994年宋遣李继隆讨李继迁，赵保忠先出城屯驻，称与李继迁解仇，乞宋停兵。李继迁随后袭其帐，赵保忠回奔夏州。宋方材料有赵光嗣拘执保忠、开城迎军的说法，秦翰本传另叙奉使郊迎。《长编》比较两种叙事，取赵光嗣开门的经过。\n\n毁故城的命令还包括迁户\n\n宋太宗命毁夏州故城，迁居民于绥、银等州，并分官地给他们。李继隆等曾主张保留朔方旧镇与增置守备，朝廷未予答复。这里的迁户事出一道诏令，具体各户抵达何处和分到多少地，记载远不如朝廷决策详明。\n\n赵保忠获释，李继迁继续用兵和遣使\n\n赵保忠械送开封，获释后封宥罪侯。李继迁先引众离去，朝廷撤回赐名赵保吉，他又送使者和弟弟入宋。十一月宋遣张崇贵到边地传诏并赐物。守城、迁户与重新通使在同一年并行。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v338_li_jilong",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "sources": [
+        "v343_long35",
+        "v343_long36",
+        "v339_song485",
+        "v342_liao13"
+      ]
+    },
+    {
+      "id": "v343_obj_records",
+      "title": "宋初诏令和君臣问答怎样进入国史",
+      "subtitle": "封驳司、起居院与史馆",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "先把奏报的收发查清\n\n993年向敏中、张咏同知银台、通进司，核对各处奏章案牍出入。给事中封驳职后来隶入，即对敕命中可疑或不妥之处提出复核。核对章奏流转和审察制敕可以由相邻机构处理，办理的是两种事务。\n\n为记言与记事各定办法\n\n994年张佖请求建立起居院，说旧有日历偏重奏报与敕书，君臣问答、官职升黜和制度变化容易遗漏。梁周翰掌起居郎事、李宗谔掌起居舍人事，分别直殿记言动，按月送交。枢密院机密事项仍由本院另编。\n\n今人读到的编年并非当场笔记的原样\n\n起居注、时政记和各司按制度所送材料能成为日历、实录和后世编年史的依据。《长编》碰到张咏入蜀的月份不一，便对照实录、地方记载与碑文，分开任命和赴任。留下不同年月的书，也记录着文书在各环节形成的时间。",
+      "note": "",
+      "people": [
+        "s_taizong",
+        "v343_zhang_yong",
+        "v342_qian_ruoshui"
+      ],
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_zhang"
+      ]
+    },
+    {
+      "id": "v343_obj_site",
+      "title": "统万城遗址",
+      "subtitle": "陕西靖边　赫连夏都城与唐宋夏州故址",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "building.columns",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "无定河边的城经历过哪些朝代\n\n遗址在今陕西靖边县红墩界镇白城则村。统万城始筑于413年，原为赫连勃勃所建大夏都城，北魏以后又为地方治所。隋唐及五代至宋所称夏州故城沿用此处。读994年奏议时，会看到吕蒙正正是从赫连夏的建城史说起。\n\n西门瓮城可以看哪几处\n\n照片显示西门一带夯土遗存，门道两侧墙体仍可辨认。瓮城是在城门之外另作围护，实际城门、墙基和护城壕位置以发掘平面为准。遗址在数个时代反复使用，由现在所见墙体很难给某一段夯土直接定出宋以前的营筑年份。\n\n迁户诏令与地表遗存各能说明什么\n\n《长编》记994年宋廷命毁夏州故城并迁民于银、绥，另给官地。现存城垣仍有高处，地表所见来自长期使用、废弃与风蚀的叠加。诏令记下当时的处置目标，居民实迁数量和每段城墙何时坍毁需要另找材料。",
+      "note": "图为统万城西门瓮城遗址。鲍向阳摄，2010年。维基共享资源，CC BY-SA 3.0，原图未裁切。",
+      "people": [
+        "s_taizong",
+        "v338_li_jilong",
+        "v341_li_jipeng",
+        "v339_li_jiqian"
+      ],
+      "sources": [
+        "v343_long35",
+        "v343_long36",
+        "v339_song485",
+        "v342_liao13",
+        "v343_tongwan",
+        "v343_tonglayout",
+        "v343_tongphoto",
+        "v343_tonglicense"
+      ],
+      "image": "heritage_song_tongwan_west_gate"
+    },
+    {
+      "id": "v343_obj_iron",
+      "title": "应运通宝铁钱",
+      "subtitle": "中国国家博物馆藏　直径2.3厘米",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "绕着方孔读一圈\n\n馆藏这枚铁钱重3.7克，钱文为隶书，顺时针从上方读“应、运、通、宝”，背面无文。从钱文、材质和读序辨认实物时，可在资料出处打开中国国家博物馆的藏品原照。\n\n同一时期有通宝与元宝\n\n《长编》记李顺入成都后建号大蜀、改元应运。中国国家博物馆将所藏铁钱定为应运年间所铸。上海博物馆另藏应运元宝。中文钱名中两字不同，钱种也应逐件对照。\n\n钱可以见到年号，数量仍需别证\n\n宋廷原有川峡铜钱、铁钱的折值规定，应运钱又把地方政权的纪年写上钱面。少数传世实物能说明当时铸过何种钱，货币实际流通到哪些县、使用多久，还要靠出土组合、官府账簿或其他文书来追查。",
+      "note": "",
+      "people": [
+        "v343_li_shun",
+        "v343_wang_xiaobo"
+      ],
+      "sources": [
+        "v343_long35",
+        "v343_cashlaw",
+        "v343_coin",
+        "v343_coin_study",
+        "v343_shanghai"
       ]
     }
   ],
@@ -517268,6 +518954,865 @@
           ]
         }
       ]
+    },
+    {
+      "person": "v343_wang_xiaobo",
+      "title": "王小波：川西起事与均贫富",
+      "dek": "993年川西起事领袖，江原交战受伤后去世。",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "sections": [
+        {
+          "id": "v343_wang_xiaobo_section_1",
+          "title": "青城与青神的两种记载",
+          "text": "王小波在现存材料中首先以起事者身份出现。《宋史·太宗纪》称他是永康军青城县民，《宋史纪事本末》改写作蜀青神民。青城邻近今天的都江堰，青神在今天眉山，两处地名可以分别指认。现存叙事对其生年、家庭和起事以前的经历交代很少。宋本纪用青城县民来介绍他，并未交代是在该地出生，还是当时居于该县。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_xiaobo",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_start"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_xiaobo_section_2",
+          "title": "为何有人响应均贫富",
+          "text": "明代《宋史纪事本末》把王小波所说的均贫富和布帛交易受限、粮食贱买贵卖的处境并列。布帛是否能自售关系到织户和商人的收入，收成不足时米价又影响许多家庭。史料留下了口号与编者对背景的解释，响应者各自参加的原因还难以逐户查证。读者可以同时查宋初铁钱折值的另组记录，了解贸易办法的变化。钱价在各州也可能不同，不能用一道法令推算每户所得。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_xiaobo",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_start",
+            "v343_tea"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_xiaobo_section_3",
+          "title": "彭山知县遭杀与各地响应",
+          "text": "《宋史》在起事条目里记眉州彭山县令齐元振遇害，后出的汇编补叙官员敛财与报复情节。这些记载交代了起事由聚集走向攻击官署，只是官府的记录详叙县令之死，对跟随者的姓名、谋生方式和本地居民遭遇所载有限。在成都任职的吴元载此前因苛察而招怨，《长编》在叙成都易手时才回头写到这件事。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_xiaobo",
+            "v343_li_shun"
+          ],
+          "events": [
+            "v343_start"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_xiaobo_section_4",
+          "title": "江原一战后由谁接续",
+          "text": "淳化四年十二月，西川都巡检使张玘与王小波在江原作战，两人都在这次战事后身亡。起事者推李顺接领。关于两人的私人关系，明代《宋史纪事本末》称李顺是王小波妻弟。《宋史》本纪称同党。随后进攻汉、彭和成都的主帅已是李顺。王小波没有看到后来采用的应运年号。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_xiaobo",
+            "v343_li_shun"
+          ],
+          "events": [
+            "v343_jiangyuan",
+            "v343_chengdu_in"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v343_li_shun",
+      "title": "李顺：成都建号大蜀",
+      "dek": "承接王小波部众，994年入成都称大蜀王，建元应运。",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_coin"
+      ],
+      "sections": [
+        {
+          "id": "v343_li_shun_section_1",
+          "title": "江原后接领起事队伍",
+          "text": "《宋史》将李顺被推为主帅记在王小波死后。明代《宋史纪事本末》说两人还有姻亲关系。李顺早历少见于宋朝记录，能逐月核对的经过主要从江原以后开始。次年正月的汉州、彭州、成都都很快陷落，原来在成都主持府政、转输的官员逃至梓州。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_li_shun",
+            "v343_wang_xiaobo",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_jiangyuan",
+            "v343_chengdu_in"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_coin"
+          ]
+        },
+        {
+          "id": "v343_li_shun_section_2",
+          "title": "入成都之后建立什么名号",
+          "text": "李顺进入成都，号大蜀王、改元应运，并派兵向诸州进取。《长编》用宋臣的措辞记录这些举动。馆藏的应运通宝铁钱则从钱文留下同一个年号。用编年说明建政时点，用钱币说明铸钱实物，可以把不同性质的两件证据合在一起读。应运通宝与应运元宝都是年号钱的称呼，实物有自己的钱文、材质和来源。《长编》报的是李顺所定名号，并未开列发钱数额。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_li_shun",
+            "v343_wang_jien"
+          ],
+          "events": [
+            "v343_chengdu_in"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_coin"
+          ]
+        },
+        {
+          "id": "v343_li_shun_section_3",
+          "title": "守住成都与控制栈道是两回事",
+          "text": "李顺一方派兵北向剑门，史书称上官正与宿翰合击使之退败。梓州在相贵围攻下也由张雍、卢斌守住。宋军后来沿北道和峡路进入。围攻坚城、断绝援兵、取用州县仓储关系不同，成都最盛时也仍有多处州军据点与其对峙。梓州在得到救兵以前坚持八十余日，城中设置守备、收集物资，这些情况见于宋方对张雍与卢斌受赏的追叙。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_li_shun",
+            "v343_wang_jien"
+          ],
+          "events": [
+            "v343_pass",
+            "v343_campaign"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_coin"
+          ]
+        },
+        {
+          "id": "v343_li_shun_section_4",
+          "title": "成都失守以后，川峡仍有战事",
+          "text": "《宋史》和《长编》同在淳化五年五月条下记宋军取成都、获李顺。张余其后又攻嘉州及峡江诸州，次年才见其败亡。应运铁钱被国博定在994至995年间，馆藏断代可用于辨识这一时期铸币，这类断代无法用于推定李顺个人在世的末年。宋方把取城、俘获与隔年追讨分条记录，按年月能辨认三件事的关系。994年的战报也还有军队在夔州水陆交战的记载。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_li_shun",
+            "v343_wang_jien",
+            "v343_zhang_yong"
+          ],
+          "events": [
+            "v343_chengdu_out",
+            "v343_kuizhou"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_coin"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v343_wang_jien",
+      "title": "王继恩：从内侍差遣到西川招安使",
+      "dek": "后周入内侍班，宋太宗时领兵入川，获授另置的宣政使。",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ],
+      "sections": [
+        {
+          "id": "v343_wang_jien_section_1",
+          "title": "受赐名与早年的军职",
+          "text": "王继恩为陕州陕县人，早年养在张家，名德钧。后周时任内班高品，入宋得太祖准许恢复本宗并赐名，后随军经采石赴江南。太祖丧事中参与勘察陵地、任永昌陵使。内侍官员也会奉命护送军队、管理器械或承担山陵差遣。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_campaign"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_jien_section_2",
+          "title": "先在河朔督兵和修城",
+          "text": "雍熙北伐时王继恩领军屯易州，后任天雄军驻泊都监。宋北伐失利，河朔城寨受损，朝廷令他与翟守素、田仁朗等分赴各地按行增筑。筑城差遣和后来屯中山一带的排阵军职，为入川之前已经承担过的军务提供了背景。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "s_taizong"
+          ],
+          "events": [
+            "v341_walls",
+            "v340_defeat"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_jien_section_3",
+          "title": "入川得到哪些临机权限",
+          "text": "994年任两川招安使，军情得临机处置，若非诏令所列重罪，可以便宜处理所辖囚犯。分兵北走剑门、东溯峡路时，王杲、尹元等受其节度。三月军前须放免归顺的受胁者，朝廷同时用这项诏令约束行营处置。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "v343_li_shun",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_campaign",
+            "v343_pass",
+            "v343_pardon"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_jien_section_4",
+          "title": "收复成都后获授新官",
+          "text": "五月宋军入成都。朝中讨论王继恩之赏，宰相主张给宣徽使，太宗顾虑这一职务接近执政，让张洎、钱若水议置宣政使，位在昭宣使之上。官名相近，真正的分歧是内侍以军功受赏之后能否进入更高的政务层级。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "s_taizong",
+            "v342_qian_ruoshui"
+          ],
+          "events": [
+            "v343_chengdu_out",
+            "v343_honor"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_jien_section_5",
+          "title": "守成都也要面对军纪和军粮",
+          "text": "《长编》及本传批评王继恩久驻成都，其麾下欺占财物，外州仍有战事。张咏就驻军用粮和讨捕进度上奏，十二月朝廷派张鉴、冯守规入蜀，与州府协调分遣部分军士。朝廷既需要行营继续追讨，也要限制将领在地方的势力。本传还记部将王文寿被本营士卒杀害，朝廷招抚后又令归降者协助引路。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "v343_zhang_yong"
+          ],
+          "events": [
+            "v343_appointment",
+            "v343_xichuan"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        },
+        {
+          "id": "v343_wang_jien_section_6",
+          "title": "真宗朝受贬后的处理",
+          "text": "太宗末年王继恩仍以近侍参与山陵事务。真宗初，因与执政官往来、泄漏机事等事，被降官安置均州，其家产查没。999年卒于贬所，到大中祥符年间才获追复官爵。《宋史》叙述其军功和处分各自所涉事情，可以按前后两朝对看。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_wang_jien",
+            "s_zhenzong",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_honor",
+            "v343_xichuan"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v343_zhang_yong",
+      "title": "张咏：封驳、益州复业与钱价",
+      "dek": "宋太宗时管奏章收发，994年赴益州，面对军纪、粮草与百姓归业。",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_cashlaw"
+      ],
+      "sections": [
+        {
+          "id": "v343_zhang_yong_section_1",
+          "title": "从县官到转运使",
+          "text": "张咏字复之，濮州鄄城人，980年登进士第，任鄂州崇阳县令。后来李沆、宋湜、寇准荐其才，任荆湖北路转运使，奏罢归、峡二州承担的水上递运夫役。其早年地方差遣屡涉县治和转运，在到益州之前已经管过沿江夫役。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "s_kouzhun",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_grain_transport"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        },
+        {
+          "id": "v343_zhang_yong_section_2",
+          "title": "封还诏书的依据是什么",
+          "text": "太宗召张咏回开封，与向敏中同知银台通进封驳司。张永德杖死下属，朝廷下令追究，张咏主张封还诏书，以免边将权威受损。太宗未采纳。此例留下两种处理方向，也显示封驳官可提出异议，裁决仍由君主作出。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_intake",
+            "v343_rescript"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        },
+        {
+          "id": "v343_zhang_yong_section_3",
+          "title": "从任命到抵达益州",
+          "text": "《长编》考实录与地方记载，认为张咏春天有初授之命，秋天才赴任，九月到益州。《宋史》八月明记诏遣赴部。成都此时已由宋军收回，城郊仍有战事，主帅、州守与中央使者的职权将在同一处交错。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "v343_wang_jien",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_chengdu_out",
+            "v343_appointment"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        },
+        {
+          "id": "v343_zhang_yong_section_4",
+          "title": "让受胁者归业，也约束占掠的士卒",
+          "text": "史书载王继恩交一批人给张咏处置，他准其返乡复业。至于王继恩属下的军卒因掠财夜逃，张咏又有严酷处置的记载。百姓如何脱离行营、现役军队如何受约束，这两道难题在他初至益州时一起出现。他还让民户用余米换盐，以缓驻军缺粮。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "v343_wang_jien",
+            "v343_li_shun"
+          ],
+          "events": [
+            "v343_pardon",
+            "v343_appointment",
+            "v343_salt_for_rice",
+            "v343_xichuan"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        },
+        {
+          "id": "v343_zhang_yong_section_5",
+          "title": "利州、绵州、益州的钱价为什么不同",
+          "text": "张咏本传记他以旅途实见反对一律按一铜钱当十铁钱折算，称利州、绵州、益州各为一当五、当六、当八，提出按旬核价折纳。具体数字出于他的上奏，显示同一币种在不同市镇的换价可以有别，赋税折纳也随之轻重各异。官府收税按何种钱折算，影响居民需要先兑换多少现钱，与市场上如何付账相连。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "s_taizong",
+            "v342_chen_shu"
+          ],
+          "events": [
+            "v343_grain_transport",
+            "v343_change_finance"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        },
+        {
+          "id": "v343_zhang_yong_section_6",
+          "title": "两度知益州和杭州歉收",
+          "text": "真宗时张咏曾知杭州，歉收时允许因贫私卖盐而被捕者离去，待秋成恢复原法。咸平五年又知益州。一次处理驻军与居民的冲突，另一次根据收成权衡盐法，处置都有特定时地。其本传自号乖崖，卒谥忠定。第二次从益州回朝后曾掌登闻检院，受理文书又成其在京差遣的一部分。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_zhang_yong",
+            "s_zhenzong"
+          ],
+          "events": [
+            "v343_appointment",
+            "v343_xichuan"
+          ],
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_cashlaw"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v343_seo_hui",
+      "title": "徐熙：蓬山议和与鸭绿江筑城",
+      "dek": "高丽成宗朝重臣，993年持国书赴辽营，随后督筑北界州镇。",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "sections": [
+        {
+          "id": "v343_seo_hui_section_1",
+          "title": "出使宋朝在交涉契丹之前",
+          "text": "徐熙小字廉允，父徐弼曾任内议令。高丽光宗朝中甲科，历任内议侍郎。列传记其奉使宋朝，获太祖授检校兵部尚书，回国仍从高丽官历升迁。成宗时为兵官御事、内史侍郎，参与朝中决策。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde"
+          ],
+          "events": [
+            "v343_three_armies"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_seo_hui_section_2",
+          "title": "蓬山失守前后，守军还剩哪些选择",
+          "text": "993年女真先后向高丽报告辽兵动向。高丽以三将驻北界，徐熙领中军。辽将萧逊宁取蓬山，成宗从安北府回师。朝议出现割西京之北与辽的意见，徐熙认为还可凭兵粮守城，反对仓促退让。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v343_three_armies",
+            "v343_pongsan"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_seo_hui_section_3",
+          "title": "保护西京粮仓也是他的奏议",
+          "text": "高丽列传记朝廷曾开西京仓给民，欲将剩粮投入大同江，避免留资给来军。徐熙说城守与百姓都赖粮食，劝王制止。朝廷未立即割地，安戎镇守军将辽兵挡住以后，双方继续遣人往返，直到徐熙带国书入营。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde"
+          ],
+          "events": [
+            "v343_pongsan"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_seo_hui_section_4",
+          "title": "谈判中的旧疆和道路",
+          "text": "徐熙与萧逊宁在相见礼上争执，最后升堂对坐。辽将提出高句丽旧地和高丽取海道交宋的问题。徐熙将通使受阻归因于道路受女真部众阻隔，提出经略沿江、筑城后再修聘问。这段对答主要由高丽方面保存，可与辽纪的简载对看。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v343_pongsan",
+            "v343_river_letter"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_seo_hui_section_5",
+          "title": "第二年的筑城与外交还在推进",
+          "text": "994年高丽记沿鸭绿江踏勘和筑城的来书。《高丽史》兵志记徐熙其后逐女真而筑郭、龟等州镇，995年又增筑安义、兴化。高丽已经开始行辽年号，同年元郁仍赴宋乞师。世家另见朴良柔奉表赴辽，请还此前被俘之人。战后所做的外交与在江边所做的工程有各自日程。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde",
+            "s_taizong"
+          ],
+          "events": [
+            "v343_river_letter",
+            "v343_towns",
+            "v343_request"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_seo_hui_section_6",
+          "title": "晚年为越职陈事者辩护",
+          "text": "列传还记供宾令郑又玄因向成宗陈论时政得失而忤旨，徐熙主张听取官位较低者的意见，成宗随后任郑又玄为监察御史。徐熙升太保、内史令，后病居开国寺，卒于穆宗元年。其子徐讷也入仕。列传把赙赠所用的布、粮和茶分列，也留下了高丽朝廷对重臣治丧的细节。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_seo_hui",
+            "v343_xiao_hengde"
+          ],
+          "events": [
+            "v343_towns"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v343_xiao_hengde",
+      "title": "萧恒德：东京留守与徐熙交涉",
+      "dek": "字逊宁，辽圣宗朝出镇东京，曾攻高丽并议定边境往来。",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ],
+      "sections": [
+        {
+          "id": "v343_xiao_hengde_section_1",
+          "title": "从驸马、林牙到东京留守",
+          "text": "萧恒德字逊宁。《辽史》记他在圣宗统和初娶越国公主，拜驸马都尉，任南面林牙，随后改北面林牙。雍熙战争时与耶律休哥议军，后来任东京留守。统和六年随辽太后、圣宗攻宋，在沙堆受箭伤，太后来视，赐药。高丽文献里负责出兵的萧逊宁就是这位东京留守。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_xiao_hengde",
+            "s_liao_shengzong",
+            "s_liao_xiaochuo"
+          ],
+          "events": [
+            "v342_korea_launch",
+            "v343_three_armies"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_xiao_hengde_section_2",
+          "title": "同一次出兵有多种时间标记",
+          "text": "《辽史》本纪统和十年岁末记派萧恒德等出兵，《辽史》萧挞凛传称统和十一年和萧恒德共同伐高丽。高丽方面写到次年冬十月的分军及闰月蓬山之战。诏命、从征、到达与求和分处不同条目，日期需要标明出自哪方。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_xiao_hengde",
+            "v343_seo_hui",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v342_korea_launch",
+            "v343_pongsan"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_xiao_hengde_section_3",
+          "title": "军事对峙以后怎样谈通使",
+          "text": "萧恒德攻破高丽边城后，徐熙来营交涉。高丽列传记恒德称旧疆相争，又言高丽越海事宋，徐熙则将双方交聘困难与沿江道路联系起来。两人有往返的书信，也有面对面的礼节和条件交涉，相关话语主要由高丽一方保存。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_xiao_hengde",
+            "v343_seo_hui"
+          ],
+          "events": [
+            "v343_pongsan",
+            "v343_river_letter"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_xiao_hengde_section_4",
+          "title": "江边筑城议定后仍有边战",
+          "text": "994年萧逊宁致书讨论筑城地点、道路和征役。辽国后来又遣将攻兀惹，萧恒德与奚和朔奴同往。本纪将遣将与削官分写于统和十三年、十四年，列传另记该军远行时粮乏。此后他还受命攻蒲卢毛朵部。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_xiao_hengde",
+            "v343_seo_hui",
+            "s_liao_xiaochuo",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v343_river_letter",
+            "v343_towns"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        },
+        {
+          "id": "v343_xiao_hengde_section_5",
+          "title": "辽与高丽后来又议婚",
+          "text": "辽纪统和十四年载王治乞婚，并许以萧恒德之女嫁之。萧恒德作为驸马和留守，同高丽王室又有议婚的联系。十五年高丽遣使吊越国公主之丧。辽纪分别写请求婚事与使者来吊，未在同一条给出这些事之间的因果。辽本传将公主之死和萧恒德后来的获罪并叙，又记他身后追封兰陵郡王。列传最后记其子萧匹敌，幼年养在宫中，长成后也成为驸马，曾任殿前都点检。父子两人的婚姻和任官分别见于同卷。",
+          "kind": "史实与解读",
+          "people": [
+            "v343_xiao_hengde",
+            "v343_seo_hui",
+            "s_liao_xiaochuo",
+            "s_liao_shengzong"
+          ],
+          "events": [
+            "v343_pongsan",
+            "v343_return_captives"
+          ],
+          "sources": [
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -561900,6 +564445,165 @@
         "v339_song5",
         "v342_song267"
       ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v343_wang_xiaobo",
+      "role": "淳化年间在川西聚众的起事者",
+      "inverse": "起事时在位的宋帝",
+      "period": "淳化四至五年",
+      "note": "淳化年间在川西聚众的起事者",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v343_li_shun",
+      "role": "在成都建立大蜀的起事领袖",
+      "inverse": "派王继恩率军入川的宋帝",
+      "period": "淳化四至五年",
+      "note": "在成都建立大蜀的起事领袖",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "v343_wang_xiaobo",
+      "to": "v343_li_shun",
+      "role": "江原战事后接任主帅",
+      "inverse": "率领过这支起事队伍的前任主帅",
+      "period": "淳化四至五年",
+      "note": "江原战事后接任主帅",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v343_wang_jien",
+      "role": "派入川峡节制诸军的内侍",
+      "inverse": "授两川招安使并命议置宣政使的君主",
+      "period": "淳化四至五年",
+      "note": "派入川峡节制诸军的内侍",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "s_taizong",
+      "to": "v343_zhang_yong",
+      "role": "亲命赴益州处理复业与军纪的州守",
+      "inverse": "授封驳及益州差遣的君主",
+      "period": "淳化四至五年",
+      "note": "亲命赴益州处理复业与军纪的州守",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "v343_wang_jien",
+      "to": "v343_zhang_yong",
+      "role": "同在成都、主张安民和整顿军纪的州守",
+      "inverse": "统领入川行营的主帅",
+      "period": "淳化四至五年",
+      "note": "同在成都、主张安民和整顿军纪的州守",
+      "sources": [
+        "v339_song5",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei"
+      ]
+    },
+    {
+      "from": "s_liao_shengzong",
+      "to": "v343_xiao_hengde",
+      "role": "奉命率辽军经略高丽的东京留守",
+      "inverse": "任命其统兵并接纳请和的辽帝",
+      "period": "淳化四至五年",
+      "note": "奉命率辽军经略高丽的东京留守",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
+    },
+    {
+      "from": "s_liao_shengzong",
+      "to": "v343_seo_hui",
+      "role": "参与议和并筹办北界城镇的高丽代表",
+      "inverse": "本纪记高丽奉表及沿江土地事宜的辽帝",
+      "period": "淳化四至五年",
+      "note": "参与议和并筹办北界城镇的高丽代表",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
+    },
+    {
+      "from": "v343_xiao_hengde",
+      "to": "v343_seo_hui",
+      "role": "入辽营交涉的高丽代表",
+      "inverse": "蓬山战后与徐熙议和的辽将",
+      "period": "淳化四至五年",
+      "note": "入辽营交涉的高丽代表",
+      "sources": [
+        "v342_liao13",
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
+      ]
     }
   ],
   "dynasties": [
@@ -565817,6 +568521,72 @@
             "v338_obj_rubbing",
             "v342_obj_succession"
           ]
+        },
+        {
+          "id": "slxj-chunhua-shu-uprising-993-994",
+          "title": "青城起事与成都两次易手",
+          "text": "宋取后蜀以后，蜀地继续向朝廷输送钱物。后出的《宋史纪事本末》把地方不满与布帛博买、粮食商人逐利相联系，还保存王小波均贫富的说法。《宋史》称王小波为青城人，明代汇编写青神。两地名相近却分属不同县。993年王小波与张玘在江原交战后身亡，李顺接领队伍，次年由汉、彭二州进占成都。\n\n李顺入成都后称大蜀王，改元应运。馆藏的应运通宝铁钱可由钱文对照其新年号。成都向北虽通剑门和栈道，李顺所遣前军仍被上官正、宿翰阻退，梓州也由张雍、卢斌守住。王继恩随后遣两支宋军分别由剑门与峡路进取。五月成都被宋收回，张余仍沿嘉、戎、泸、渝诸州活动，又与宋军战于夔州西津口。\n\n战事延续时，宋也向川峡颁赦并调整驻兵。张咏入益州后准一批被胁从者归业，又上奏约束军队。成都两次易手发生在一年里，复业、调兵和接续战事却跨入次年。读州县农户经历，要接着看这些命令在守城和驻军中的落实。",
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_jishi",
+            "v343_wang",
+            "v343_zhang",
+            "v343_lei",
+            "v343_long35",
+            "v343_cashlaw",
+            "v343_coin",
+            "v343_coin_study",
+            "v343_shanghai"
+          ],
+          "readings": [
+            "v343_obj_markets",
+            "v343_obj_chengdu",
+            "v343_obj_return",
+            "v343_obj_iron"
+          ]
+        },
+        {
+          "id": "slxj-chunhua-relief-documents-993-994",
+          "title": "治水、救荒和朝廷怎样收文书",
+          "text": "993年宋遣使往江淮、两浙与陕西访旱，招回流亡人户，听地方官申报赋役不便。到了秋天，澶、涪两地又分别受河水、江水所灾。官府应对的办法包含发粟、给钱和验看受水田亩。翌年宋、亳田家所购耕牛未到，朝廷另遣人仿造踏犁，以补耕作所急。\n\n与此同时，何承矩和黄懋利用河北边州积水营田。筑堰、置斗门以后，初种稻因霜早而不成，后来取江东早稻种，才见收获。州县积水可以是灾害，也可以在水利条件合适的地方用于种植。判断成败还要核对地势、霜期和农时。\n\n这些措施通过地方奏报、中书审核及诏书施行。向敏中与张咏先在银台、通进司核查章奏出入，随后封驳职也有改隶。994年又置起居院，将君臣言动、官职变更和制度更迭按月送史馆。三司在同一时期先合使、后设左右计、再归三部。沿文书和办公机构的变动，可以读出改令怎样传下去，地方办理的细节又怎样进入史书。一份奏书既可能成为施政依据，也可能在后续记述里保留下来。",
+          "sources": [
+            "v339_song5",
+            "v343_long34",
+            "v343_long35",
+            "v343_long36",
+            "v343_zhang"
+          ],
+          "readings": [
+            "v343_obj_relief",
+            "v343_obj_records"
+          ]
+        },
+        {
+          "id": "slxj-chunhua-border-settlements-993-994",
+          "title": "从夏州迁户到鸭绿江筑城",
+          "text": "994年宋军入夏州。赵保忠先遭李继迁夜袭，返城后又为赵光嗣拘执。《长编》另检秦翰本传的郊迎说法，指出两个记载对入城经过不同。朝廷命毁夏州故城、迁人到绥银等州，再拨官地，李继隆等主张保留旧镇。迁户之诏和居民最终如何安置，是两种不同的证据问题。\n\n更东面，辽命东京留守萧恒德向高丽出兵。《高丽史》称这位将领萧逊宁。高丽北界三军备战，蓬山郡失守，徐熙奉国书去辽营交涉。双方史书对奉表与罢兵写法和系年各有侧重。高丽方面还记录谈判中的水陆通道与女真部众，可和辽方关于鸭绿江东地的简载互读。\n\n到994年，萧逊宁来书讨论筑城，徐熙所督长兴、归化等镇开始见于兵志。其后另有州镇陆续修筑。高丽当年开始使用辽年号，也遣元郁越海向宋求援，宋礼遣使者回国。诏令、互派使者和州镇实地工程各有时间，沿着这些不同记录才能看出边界如何形成。留存的统万城西门遗址，也可与宋廷迁户诏令一同阅读。",
+          "sources": [
+            "v343_long35",
+            "v343_long36",
+            "v339_song485",
+            "v342_liao13",
+            "v342_liao13",
+            "v342_goryeo",
+            "v343_goryeo3",
+            "v343_goryeo82",
+            "v343_hengde",
+            "v343_talin",
+            "v343_long36",
+            "v343_tongwan"
+          ],
+          "readings": [
+            "v343_obj_xia",
+            "v343_obj_site",
+            "v343_obj_liao"
+          ]
         }
       ],
       "sources": [
@@ -565977,7 +568747,23 @@
         "v342_nmc_coin",
         "v342_nmc_gold",
         "v342_rubbing",
-        "v342_rubbing_sh"
+        "v342_rubbing_sh",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_cashlaw",
+        "v343_coin",
+        "v343_coin_study",
+        "v343_shanghai",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_tongwan"
       ]
     },
     {
@@ -577368,7 +580154,11 @@
         "v341_li_jipeng",
         "v342_zhao_yuanxi",
         "v342_qian_ruoshui",
-        "v342_chen_shu"
+        "v342_chen_shu",
+        "v343_wang_xiaobo",
+        "v343_li_shun",
+        "v343_wang_jien",
+        "v343_zhang_yong"
       ],
       "events": [
         "v43s_yongxi",
@@ -577571,7 +580361,35 @@
         "v342_debt",
         "v342_review_officials",
         "v342_yuanxi_death",
-        "v342_ge_tie"
+        "v342_ge_tie",
+        "v343_inspection",
+        "v343_grain_reports",
+        "v343_rice",
+        "v343_single",
+        "v343_rescript",
+        "v343_tea",
+        "v343_intake",
+        "v343_river_flood",
+        "v343_reverse",
+        "v343_two_accounts",
+        "v343_chengdu_in",
+        "v343_food_loans",
+        "v343_campaign",
+        "v343_field_tool",
+        "v343_pardon",
+        "v343_demolish",
+        "v343_diary",
+        "v343_college",
+        "v343_kuizhou",
+        "v343_clinic",
+        "v343_request",
+        "v343_honor",
+        "v343_appointment",
+        "v343_capital_yin",
+        "v343_grain_transport",
+        "v343_learn",
+        "v343_xichuan",
+        "v343_change_finance"
       ],
       "sources": [
         "v43s_ss004",
@@ -577657,7 +580475,18 @@
         "v342_song267",
         "v342_rubbing",
         "v342_rubbing_sh",
-        "v342_goryeo"
+        "v342_goryeo",
+        "v343_long34",
+        "v343_long35",
+        "v343_long36",
+        "v343_jishi",
+        "v343_wang",
+        "v343_zhang",
+        "v343_lei",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin"
       ],
       "note": "并立君主表示当时的战争、外交与制度背景，不是宋朝臣属。"
     },
@@ -585819,7 +588648,9 @@
         "s_liao_handerang",
         "s_liao_xiaotalin",
         "s_liao_zhangjian",
-        "s_liao_yeluxiuge"
+        "s_liao_yeluxiuge",
+        "v343_xiao_hengde",
+        "v343_seo_hui"
       ],
       "events": [
         "v55_p03",
@@ -585872,7 +588703,12 @@
         "v342_liao_submission",
         "v342_liao_lingzhou",
         "v342_liao_return",
-        "v342_korea_launch"
+        "v342_korea_launch",
+        "v343_liao_flood",
+        "v343_pongsan",
+        "v343_request",
+        "v343_return_captives",
+        "v343_ten_evils"
       ],
       "sources": [
         "v55_liaoshi",
@@ -585897,7 +588733,12 @@
         "v342_long31",
         "v342_long32",
         "v342_long33",
-        "v342_goryeo"
+        "v342_goryeo",
+        "v343_goryeo3",
+        "v343_goryeo82",
+        "v343_hengde",
+        "v343_talin",
+        "v343_long36"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

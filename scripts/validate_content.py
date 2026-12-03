@@ -1973,6 +1973,8 @@ if d['version']>=99:
   expected.extend(['slxj-post-yongxi-frontier-987-989','slxj-grain-exchange-and-xiazhou-987-989','slxj-duangong-court-library-and-pagoda-988-989'])
  if d['version']>=316:
   expected.extend(['slxj-chunhua-prices-and-appellate-review-990-992','slxj-chunhua-liao-xia-and-goryeo-990-992','slxj-chunhua-palace-money-and-print-990-992'])
+ if d['version']>=317:
+  expected.extend(['slxj-chunhua-shu-uprising-993-994','slxj-chunhua-relief-documents-993-994','slxj-chunhua-border-settlements-993-994'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9077,3 +9079,39 @@ if d['version'] >= 316:
   assert len(sections)==6 and all(row['events'] and row['sources'] for row in sections),pid
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(row['text'] for row in sections)))>=600,pid
  print('V316 PASS: 47 events, three dynasty chapters, three biographies and eight readings; overlapping titles, judicial records and licensed coin photograph verified')
+
+if d['version'] >= 317:
+ added={eid: row for eid,row in events.items() if eid.startswith('v343_')}
+ assert len(added)==41 and {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert {row['sortYear'] for row in added.values()}=={993,994}
+ assert all(row['objects'] and len(row['sources'])>=2 and row['peopleRoles'] for row in added.values())
+ for code,date in {
+  'pongsan':'成宗十二年闰十月（993）',
+  'jiangyuan':'淳化四年十二月戊申（993）',
+  'chengdu_in':'淳化五年正月己巳（994）',
+  'chengdu_out':'淳化五年五月丁巳（994）',
+  'demolish':'淳化五年四月乙酉（994）',
+  'appointment':'淳化五年八月辛丑至九月（994）',
+ }.items():
+  assert added['v343_'+code]['year']==date,code
+ assert sum(oid.startswith('v343_obj_') for oid in objects)==9
+ for code,terms in {
+  'markets':('青城县民','写青神','一当十的大铁钱'),
+  'chengdu':('江原','张余','西津口'),
+  'return':('放免剑南、峡路的亡命者','许百姓以米换盐','张鉴、冯守规'),
+  'liao':('统和十年岁末','冬十月','萧恒德字逊宁','995年再筑安义、兴化'),
+  'xia':('赵光嗣拘执保忠','秦翰本传','分官地'),
+  'site':('始筑于413年','西门一带夯土遗存','994年'),
+  'iron':('重3.7克','隶书','上海博物馆另藏应运元宝'),
+ }.items():
+  assert all(term in objects['v343_obj_'+code]['body'] for term in terms),code
+ assert {'v343_obj_iron','v343_obj_chengdu'}<=set(events['v43s_shuchuan']['objects'])
+ assert {'v343_obj_liao'}<=set(events['v342_korea_launch']['objects'])
+ site=objects['v343_obj_site']
+ assert not site['isTopic'] and site['image']=='heritage_song_tongwan_west_gate'
+ assert '鲍向阳' in site['note'] and {'v343_tongphoto','v343_tonglicense'}<=set(site['sources'])
+ assert sources['v343_coin']['url'].endswith('t20220228_253796.shtml')
+ for code,length in {'wang_xiaobo':4,'li_shun':4,'wang_jien':6,'zhang_yong':6,'seo_hui':6,'xiao_hengde':5}.items():
+  sections=articles['v343_'+code]['sections']
+  assert len(sections)==length and all(row['events'] and row['sources'] for row in sections),code
+ print('V317 PASS: 41 linked events, three dynasty chapters, six biographies and nine readings; variant accounts and site photo license checked')

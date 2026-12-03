@@ -6736,6 +6736,92 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV343UprisingPlacesAndAttributedSloganRemainDistinct() {
+        let app = openSearchEvent("王小波在川西聚众起事", id: "v343_start")
+        openEventGuide("v343_obj_markets", title: "川峡的布帛、铁钱与均贫富诉求", in: app)
+        assertReadingText("青城县民", also: "写青神", in: app)
+        shot("v343-markets", app)
+    }
+
+    @MainActor func testV343ChengduRecaptureKeepsTheLaterRiverCampaignVisible() {
+        let app = openSearchEvent("王继恩率宋军再入成都", id: "v343_chengdu_out")
+        openEventGuide("v343_obj_chengdu", title: "成都两次易手之间发生了什么", in: app)
+        assertReadingText("994年五月宋军再入成都", also: "西津口", in: app)
+        shot("v343-chengdu", app)
+    }
+
+    @MainActor func testV343RiceReadingExplainsWhyTheSeedChanged() {
+        let app = openSearchEvent("何承矩受命主持河北缘边屯田", id: "v343_rice")
+        openEventGuide("v343_obj_relief", title: "旱灾、水患和救济怎样进奏到开封", in: app)
+        assertReadingText("晚熟稻遇早霜失收", also: "江东早稻", in: app)
+        shot("v343-relief", app)
+    }
+
+    @MainActor func testV343GoryeoReadingSeparatesNegotiationAndConstruction() {
+        let app = openSearchEvent("辽攻破蓬山", id: "v343_pongsan")
+        openEventGuide("v343_obj_liao", title: "萧逊宁与徐熙议和以后怎么筑城", in: app)
+        assertReadingText("萧恒德字逊宁", also: "高丽记事称他萧逊宁", in: app)
+        assertReadingText("长兴、归化二镇", also: "995年再筑安义、兴化", in: app)
+        shot("v343-goryeo", app)
+    }
+
+    @MainActor func testV343IronCoinLinksToTheMuseumCatalogue() {
+        let app = openSearchEvent("李顺入成都", id: "v343_chengdu_in")
+        openEventGuide("v343_obj_iron", title: "应运通宝铁钱", in: app)
+        assertReadingText("馆藏这枚铁钱重3.7克", also: "钱文为隶书", in: app)
+        assertReadingText("上海博物馆另藏应运元宝", also: "钱种也应逐件对照", in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v343_coin"]
+        revealAboveTabBar(museum, in: app)
+        XCTAssertTrue(museum.label.contains("中国国家博物馆"))
+        shot("v343-iron-source", app)
+    }
+
+    @MainActor func testV343ZhangYongLongReadComparesLocalCoinRates() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("张咏")
+        let person = app.buttons["search_person_v343_zhang_yong"]
+        guard person.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示北宋张咏") }
+        person.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["利州、绵州、益州的钱价为什么不同"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("利州、绵州、益州各为一当五", also: "按旬核价", in: app)
+        shot("v343-zhang", app)
+    }
+
+    @MainActor func testV343DynastyGuideOpensTheTongwanRuinsAndCredits() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 16)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-chunhua-border-settlements-993-994"]
+        reach(chapter, in: app, attempts: 48)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v343_obj_site"]
+        revealAboveTabBar(reading, in: app)
+        shot("v343-site-entry", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["统万城遗址"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.images["artifactImage"].exists)
+        shot("v343-site", app)
+        assertReadingText("西门一带夯土遗存", also: "发掘平面为准", in: app)
+        assertReadingText("鲍向阳摄", also: "CC BY-SA 3.0", in: app)
+        shot("v343-site-credit", app)
+    }
+
     @MainActor func testV342AppellateReviewKeepsTheCourtAndTheAccusationDistinct() {
         let app = openSearchEvent("宋置审刑院", id: "v342_audit_yard")
         openEventGuide("v342_obj_justice", title: "地方大案怎样复核，百姓怎样上诉", in: app)
