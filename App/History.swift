@@ -21,6 +21,9 @@ enum SourceProvenance: String {
         let title = originalTitle.lowercased()
         let historicalTextHosts = ["zh.wikisource.org", "ctext.org", "shidianguji.com", "drbachinese.org", "laoziliao.net"]
         if historicalTextHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) { return .historicalText }
+        if sourceHost == "deerpark.app", URL(string: url)?.path.hasPrefix("/cbeta/") == true {
+            return .historicalText
+        }
 
         let museumHosts = [
             "dpm.org.cn", "chnmuseum.cn", "npm.gov.tw", "metmuseum.org", "chinamuseum.org.cn",
@@ -40,7 +43,7 @@ enum SourceProvenance: String {
 
         let newsHosts = ["chinanews.com.cn", "xinhuanet.com", "people.com.cn"]
         if newsHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) { return .news }
-        if sourceHost.hasSuffix(".gov.cn") || sourceHost == "gov.cn" || sourceHost.hasSuffix(".gov.hk") { return .publicInstitution }
+        if sourceHost.hasSuffix(".gov.cn") || sourceHost == "gov.cn" || sourceHost.hasSuffix(".gov.hk") || sourceHost.hasSuffix(".go.jp") { return .publicInstitution }
         return .reference
     }
 }

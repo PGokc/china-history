@@ -2655,8 +2655,8 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(event.descendants(matching: .any)["dynastyPage"].waitForExistence(timeout: 10))
         event.buttons["globalSearch"].tap()
         let search = event.searchFields.firstMatch
-        XCTAssertTrue(search.waitForExistence(timeout: 5)); search.tap(); search.typeText("梁太后临朝")
-        let result = event.buttons["search_event_v52h_liang_dowager_regency"]
+        XCTAssertTrue(search.waitForExistence(timeout: 5)); search.tap(); search.typeText("蔡伦奏上改进造纸")
+        let result = event.buttons["search_event_v49h_paper"]
         XCTAssertTrue(result.waitForExistence(timeout: 5)); result.tap()
         let sources = event.buttons["资料与出处"]
         reach(sources, in: event, attempts: 16); sources.tap()
@@ -6612,6 +6612,124 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(source.exists)
         XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
         shot("v208-jiangling-source-and-safe-ending", app)
+    }
+
+    @MainActor func testV287SuccessionReadingKeepsAppointmentAndInvestitureSeparate() {
+        let app = openSearchEvent("被立为皇太弟，李成美复为陈王", id: "v287_younger_heir")
+        XCTAssertTrue(app.staticTexts["开成五年正月2日（840）"].exists)
+        shot("v287-succession-event", app)
+        let reading = app.buttons["eventObject_v287_obj_handoff"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["从陈王立储到皇太弟承统"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "十四日受册")).firstMatch, in: app)
+        shot("v287-succession-reading", app)
+    }
+
+    @MainActor func testV287ChenPrinceCanBeReadFromHeirAppointment() {
+        let app = openSearchEvent("诏立侄儿李成美", id: "v287_cheng_heir")
+        XCTAssertTrue(app.staticTexts["开成四年十月（839）"].exists)
+        let person = app.buttons["explore_t_lichengmei"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李成美")
+        shot("v287-chengmei-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["陈王与文宗是什么关系"], in: app)
+        shot("v287-chengmei-reading", app)
+    }
+
+    @MainActor func testV287CrownPrinceDeathOpensDatedLament() {
+        let app = openSearchEvent("太子李永在少阳院去世", id: "v287_yong_dies")
+        XCTAssertTrue(app.staticTexts["开成三年十月16日（838）"].exists)
+        let reading = app.buttons["eventObject_v287_obj_lament"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《庄恪太子哀册文》"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "十二月十二日葬于骊山北原")).firstMatch, in: app)
+        shot("v287-lament-reading", app)
+    }
+
+    @MainActor func testV287EnninCatalogueLinksToKyotoCollection() {
+        let app = openSearchEvent("圆仁编报在扬州求得", id: "v287_en_inventory")
+        let reading = app.buttons["eventObject_v287_obj_ennin"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["圆仁承和五年求法目录"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "137部201卷")).firstMatch, in: app)
+        shot("v287-ennin-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v287_catalog"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertEqual(app.staticTexts["sourceKind_v287_catalog"].label, "文博机构　emuseum.nich.go.jp")
+        XCTAssertEqual(app.staticTexts["sourceKind_v287_culture"].label, "公共机构　online.bunka.go.jp")
+        XCTAssertEqual(app.staticTexts["sourceKind_v287_diary"].label, "古籍转录　deerpark.app")
+        shot("v287-ennin-sources", app)
+    }
+
+    @MainActor func testV287LiYongLinksToHisMother() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("李永")
+        let result = app.buttons["search_person_t_liyong_wenzong"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        result.tap()
+
+        let relationships = app.buttons["category_relationships"]
+        reach(relationships, in: app)
+        relationships.tap()
+        let mother = app.buttons["parent_t_wangdefei_wenzong"]
+        reach(mother, in: app)
+        XCTAssertTrue(mother.label.contains("母亲"))
+        shot("v287-yong-family", app)
+        mother.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "王德妃")
+    }
+
+    @MainActor func testV287ZhanglingCanBeFoundInSearch() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("唐文宗章陵")
+        let tomb = app.buttons["search_tomb_v287_tomb_zhangling"]
+        XCTAssertTrue(tomb.waitForExistence(timeout: 10))
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "富平天乳山")).firstMatch, in: app)
+        shot("v287-zhangling", app)
+    }
+
+    @MainActor func testV287LocustReliefConnectsToCountyReports() {
+        let app = openSearchEvent("上年蝗灾地区免欠赋", id: "v287_grain_loan")
+        XCTAssertTrue(app.staticTexts["开成三年正月（838）"].exists)
+        let reading = app.buttons["eventObject_v287_obj_famine"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["开成末年的州县报灾与赈贷"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "可用本处常平仓赈贷")).firstMatch, in: app)
+        shot("v287-relief", app)
     }
 
     @MainActor func testV286PosthumousRestorationLinksToCaseAndAftermath() {

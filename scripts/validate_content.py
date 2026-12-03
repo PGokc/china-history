@@ -6593,3 +6593,36 @@ if d['version'] >= 260:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V260 PASS: burial and restoration chronology, intercalary relief, state collections, stone counts, finance and five biographies verified')
+
+if d['version'] >= 261:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ wen_events = set(contexts['t_wenzong']['events'])
+ wu_events = set(contexts['t_wuzong']['events'])
+ additions = [row for row in records.values() if row['id'].startswith('v287_')]
+ assert len(additions) == 45 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} <= wen_events | wu_events
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v287_yong_dies']['year'] == '开成三年十月16日（838）'
+ assert records['v287_yong_title']['year'] == '开成三年十一月24日（838）'
+ assert records['v287_cheng_heir']['year'] == '开成四年十月（839）'
+ assert '正式册礼尚未举行' in records['v287_cheng_heir']['impact']
+ for key, day in [('younger_heir',2),('wen_dies',4),('cheng_dies',6),('wu_installed',14)]:
+  assert records['v287_' + key]['year'] == f'开成五年正月{day}日（840）'
+ assert 'v287_younger_heir' in wen_events - wu_events
+ assert {'v287_cheng_dies','v287_wu_installed','v287_zhang_tomb'} <= wu_events - wen_events
+ assert all(fragment in items['v287_obj_ennin']['body'] for fragment in ('137部201卷','开成四年','1095'))
+ assert any(row['from']=='t_lichengmei' and row['to']=='t_jingzong' and row['kind']=='father' for row in d['familyLinks'])
+ assert any(row['from']=='t_liyong_wenzong' and row['to']=='t_wangdefei_wenzong' and row['kind']=='mother' for row in d['familyLinks'])
+ assert any(row['person']=='t_wenzong' and row['id']=='v287_tomb_zhangling' and '天乳山' in row['location'] for row in d['tombs'])
+ for pid in ('t_yangsifu','t_lijue_tang','t_weiwen_wenzong','t_lichengmei','t_ennin'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v287_')]
+  assert len(sections) == 6 and pid in contexts['t_wenzong']['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('heir','handoff','famine','copper','yiding','ennin','lament','chronicle'):
+  item = items['v287_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V261 PASS: separated succession and burial dates, verified family paths, local relief, Ennin catalogue and five biographies')
