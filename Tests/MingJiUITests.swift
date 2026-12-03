@@ -6614,6 +6614,88 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV288FrontierReliefDistinguishesGrantFromPurchase() {
+        let app = openSearchEvent("回鹘赈粮先议三万斛", id: "v288_relief_grain")
+        XCTAssertTrue(app.staticTexts["会昌元年闰九月（841）"].exists)
+        shot("v288-grain-event", app)
+        let reading = app.buttons["eventObject_v288_obj_food"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["天德、振武的粮食交涉"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "籴粮三千石")).firstMatch, in: app)
+        shot("v288-grain-reading", app)
+    }
+
+    @MainActor func testV288PrincessCorrespondenceLinksToOriginalLetter() {
+        let app = openSearchEvent("乌介册礼未行", id: "v288_envoy_halted")
+        XCTAssertTrue(app.staticTexts["会昌二年三月（842）"].exists)
+        let reading = app.buttons["eventObject_v288_obj_letters"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["太和公主传出的消息与唐廷回书"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "拒借振武驻城")).firstMatch, in: app)
+        shot("v288-princess-reading", app)
+
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let letter = app.buttons["source_v288_letter"]
+        app.swipeUp()
+        reach(letter, in: app)
+        XCTAssertLessThan(letter.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertEqual(app.staticTexts["sourceKind_v288_letter"].label, "古籍转录　shidianguji.com")
+        shot("v288-princess-sources", app)
+    }
+
+    @MainActor func testV288WenmosiNameLinksToHisBiography() {
+        let app = openSearchEvent("朝廷赐嗢没斯姓名李思忠", id: "v288_wenmo_name")
+        XCTAssertTrue(app.staticTexts["会昌二年六至八月（842）"].exists)
+        let person = app.buttons["explore_t_wenmosi"]
+        app.swipeUp()
+        reach(person, in: app)
+        XCTAssertLessThan(person.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "嗢没斯")
+        shot("v288-wenmosi-profile", app)
+        openArticle(in: app)
+        reach(app.staticTexts["嗢没斯为何先到天德一带"], in: app)
+        shot("v288-wenmosi-reading", app)
+    }
+
+    @MainActor func testV288LulongAppointmentOpensSuccessionReading() {
+        let app = openSearchEvent("张仲武获朝廷委任", id: "v288_lulong_appointed")
+        XCTAssertTrue(app.staticTexts["会昌二年正月（842）"].exists)
+        let reading = app.buttons["eventObject_v288_obj_lulong"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["卢龙换帅与张仲武的任命"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "张绛与时为雄武军使的张仲武")).firstMatch, in: app)
+        shot("v288-lulong-reading", app)
+    }
+
+    @MainActor func testV288SalaryAdvanceOpensCountyFinanceReading() {
+        let app = openSearchEvent("边远州县新任官可预借", id: "v288_wage_advance")
+        XCTAssertTrue(app.staticTexts["会昌二年二月（842）"].exists)
+        let reading = app.buttons["eventObject_v288_obj_pay"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["边远州县官为什么要预借俸钱"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "预借两个月的加给")).firstMatch, in: app)
+        shot("v288-salary-reading", app)
+    }
+
+    @MainActor func testV288RecordRevisionShowsOldCopyRetention() {
+        let app = openSearchEvent("命保存旧本", id: "v288_remake_records")
+        XCTAssertTrue(app.staticTexts["会昌元年四月（841）"].exists)
+        let reading = app.buttons["eventObject_v288_obj_archives"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["《宪宗实录》为何重修，又怎样取材"].waitForExistence(timeout: 8))
+        reach(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "待新本完成一同进呈")).firstMatch, in: app)
+        shot("v288-archives-reading", app)
+    }
+
     @MainActor func testV287SuccessionReadingKeepsAppointmentAndInvestitureSeparate() {
         let app = openSearchEvent("被立为皇太弟，李成美复为陈王", id: "v287_younger_heir")
         XCTAssertTrue(app.staticTexts["开成五年正月2日（840）"].exists)

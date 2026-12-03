@@ -6626,3 +6626,35 @@ if d['version'] >= 261:
   assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
   assert any(item['id'] in row['objects'] for row in additions)
  print('V261 PASS: separated succession and burial dates, verified family paths, local relief, Ennin catalogue and five biographies')
+
+if d['version'] >= 262:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ contexts = {row['person']: row for row in d['reignContexts']}
+ wen_events = set(contexts['t_wenzong']['events'])
+ wu_events = set(contexts['t_wuzong']['events'])
+ additions = [row for row in records.values() if row['id'].startswith('v288_')]
+ assert len(additions) == 55 and {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert {row['id'] for row in additions} - {'v288_chang_an_water'} <= wu_events
+ assert 'v288_chang_an_water' in wen_events - wu_events
+ assert all(row['sources'] and row['peopleRoles'] for row in additions)
+ assert records['v288_huichang_era']['year'] == '会昌元年正月（841）'
+ assert records['v288_relief_grain']['year'] == '会昌元年闰九月（841）'
+ assert records['v288_credit_food']['year'] == '会昌二年五月（842）'
+ assert all(fragment in items['v288_obj_food']['body'] for fragment in ('三万斛','二万斛','籴粮三千石'))
+ assert '苗缜最终未成行' in records['v288_envoy_halted']['body']
+ assert records['v288_lulong_retainer']['year'] != records['v288_lulong_appointed']['year']
+ assert records['v288_wenmo_submits']['year'] != records['v288_wenmo_army']['year']
+ assert '赐名李思忠' in people['t_wenmosi']['note']
+ assert 'v288_obj_letters' in records['v277_tai_depart']['objects']
+ assert 'v288_obj_trial' in records['v287_younger_heir']['objects']
+ for pid in ('t_ujie_khagan','t_wenmosi','t_liumian_tang','t_zhangzhongwu','t_cuigong_tang'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v288_')]
+  assert len(sections) == 6 and pid in contexts['t_wuzong']['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ for key in ('roads','food','letters','lulong','trial','pay','archives','villages'):
+  item = items['v288_obj_' + key]
+  assert item['symbol'] == 'doc.text' and item['dynasties'] == ['tang'] and item['sources']
+  assert any(item['id'] in row['objects'] for row in additions)
+ print('V262 PASS: intercalary relief, purchase, unperformed investiture, Lulong handoff, government and five biographies verified')
