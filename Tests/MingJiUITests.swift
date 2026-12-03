@@ -6644,11 +6644,24 @@ final class MingJiUITests: XCTestCase {
 
     @MainActor private func revealAboveTabBar(_ row: XCUIElement, in app: XCUIApplication) {
         let tabBar = app.tabBars.firstMatch
-        for _ in 0..<6 {
-            if row.isHittable && row.frame.maxY < tabBar.frame.minY - 12 { break }
-            app.swipeUp()
+        let navigationBar = app.navigationBars.firstMatch
+        let middle = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.53))
+        let lower = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.73))
+        let upper = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.33))
+        for _ in 0..<8 {
+            if !row.exists {
+                app.swipeUp()
+                continue
+            }
+            let frame = row.frame
+            let top = navigationBar.frame.maxY + 12
+            let bottom = tabBar.frame.minY - 12
+            if row.isHittable && frame.minY > top && frame.maxY < bottom { break }
+            middle.press(forDuration: 0.1, thenDragTo: frame.minY <= top ? lower : upper,
+                         withVelocity: .slow, thenHoldForDuration: 0.1)
         }
         XCTAssertTrue(row.isHittable)
+        XCTAssertGreaterThan(row.frame.minY, navigationBar.frame.maxY + 12)
         XCTAssertLessThan(row.frame.maxY, tabBar.frame.minY - 12)
     }
 
@@ -6684,10 +6697,118 @@ final class MingJiUITests: XCTestCase {
         let fieldReport = app.buttons["source_v299_layer"]
         reach(fieldReport, in: app)
         XCTAssertTrue(fieldReport.isHittable)
+        XCTAssertTrue(app.staticTexts["sourceKind_v299_layer"].label.contains("考古与遗产"))
         shot("v299-dala-excavation-sources", app)
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(reading.waitForExistence(timeout: 5))
         XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV300TangChapterOpensDatedPrint() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-xiantong-soldiers-print"]
+        XCTAssertTrue(chapter.waitForExistence(timeout: 5))
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts["桂州归兵、泗州粮船与敦煌印卷"].isHittable)
+        let reading = app.buttons["dynastyReading_v60_obj_diamond"]
+        revealAboveTabBar(reading, in: app)
+        shot("v300-tang-readings", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["咸通九年雕版《金刚经》"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["典籍文书"].exists)
+        assertReadingText("馆藏目录列此本长499.5厘米", also: "七张印纸", in: app)
+        assertReadingText("题记署咸通九年四月十五日", also: "王玠为二亲", in: app)
+        assertReadingText("莫高窟藏经洞发现", also: "最初雕印地点", in: app)
+        shot("v300-diamond-scroll", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let archive = app.buttons["source_v300_diamond"]
+        revealAboveTabBar(archive, in: app)
+        XCTAssertTrue(archive.label.contains("Or.8210/P.2"))
+        shot("v300-diamond-source", app)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(reading.isHittable)
+    }
+
+    @MainActor func testV300GarrisonDurationAndCountsStayDistinct() {
+        let app = openSearchEvent("徐泗不更换久戍桂州", id: "v300_garrison_delay")
+        openEventGuide("v300_obj_supply", title: "三年一代为何拖到六年", in: app)
+        assertReadingText("赴邕管戍守拟募三千", also: "分八百别戍桂州", in: app)
+        assertReadingText("最初约三年一代", also: "把旧戍再留一年", in: app)
+        assertReadingText("起事的徐州戍卒五百", also: "沿途扩充", in: app)
+        shot("v300-garrison-duration", app)
+    }
+
+    @MainActor func testV300SizhouGrainAndXinBiography() {
+        let app = openSearchEvent("辛谠接引盐米船", id: "v300_xin_provisions")
+        openEventGuide("v300_obj_river", title: "泗州的盐米怎样送进城", in: app)
+        assertReadingText("米舟三艘、盐舟一艘", also: "米舟九艘", in: app)
+        assertReadingText("旧纪把解围写在八月", also: "四月战事段", in: app)
+        shot("v300-sizhou-grain", app)
+        let xin = app.buttons["explore_t_xindang"]
+        revealAboveTabBar(xin, in: app)
+        xin.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["辛谠如何为孤城筹援"].waitForExistence(timeout: 5))
+        shot("v300-xin-longread", app)
+    }
+
+    @MainActor func testV300TaxReliefSeparatesLocalResidentsAndTroops() {
+        let app = openSearchEvent("徐、宿、濠、泗获免三年税役", id: "v300_exemption")
+        XCTAssertTrue(app.staticTexts["咸通十年十月（869）"].exists)
+        openEventGuide("v300_obj_aftermath", title: "战后怎样归田、减税和恤伤", in: app)
+        assertReadingText("夏秋两税和各色差役", also: "另行勘验", in: app)
+        assertReadingText("允许归来的旧主辨认田宅", also: "原有仓窖也应归还", in: app)
+        assertReadingText("可以不继续领军粮", also: "永久伤残者", in: app)
+        shot("v300-after-war", app)
+    }
+
+    @MainActor func testV300SeaReportAndEngravingDatesAreSeparate() {
+        let app = openSearchEvent("高骈奏报清理安南", id: "v300_sea_report")
+        XCTAssertTrue(app.staticTexts["咸通八年三月（867）"].exists)
+        openEventGuide("v300_obj_sea", title: "天威遥碑怎样记开海路", in: app)
+        assertReadingText("咸通九年", also: "咸通十一年刻立的可能", in: app)
+        assertReadingText("雷电神助", also: "施工手段的直接证据", in: app)
+        shot("v300-sea-inscription", app)
+    }
+
+    @MainActor func testV300PrincessMarriageAndLaterOfficeAreSeparate() {
+        let app = openSearchEvent("同昌公主下嫁韦保衡", id: "v300_tong_marriage")
+        XCTAssertTrue(app.staticTexts["咸通十年正月（869）"].exists)
+        openEventGuide("v300_obj_court", title: "同昌公主赐第与驸马入翰林", in: app)
+        assertReadingText("懿宗和郭淑妃之女", also: "广化里", in: app)
+        assertReadingText("三月充翰林学士", also: "咸通十一年四月", in: app)
+        shot("v300-tongchang-marriage", app)
+    }
+
+    @MainActor func testV300TreasuryReadsPaymentTermsAndAccounts() {
+        let app = openSearchEvent("曹确请把备边钱绢", id: "v300_treasury_route")
+        XCTAssertTrue(app.staticTexts["咸通八年九月（867）"].exists)
+        openEventGuide("v300_obj_treasury", title: "备边钱绢为何改道进京", in: app)
+        assertReadingText("三月和九月两限", also: "除陌钱抵补旧欠", in: app)
+        assertReadingText("别编一纲", also: "入库与账目却分开", in: app)
+        let cao = app.buttons["explore_t_caoque"]
+        revealAboveTabBar(cao, in: app)
+        cao.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        openArticle(in: app)
+        let contents = app.buttons["articleContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        app.buttons["一年的钱绢分几时入库"].tap()
+        assertReadingText("大中八年至咸通四年", also: "六至八年重新积欠", in: app)
+        shot("v300-treasury-accounts", app)
     }
 
     @MainActor func testV299PrinceAccountShowsBothRoyalTitles() {

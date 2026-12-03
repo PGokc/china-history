@@ -32,7 +32,7 @@ enum SourceProvenance: String {
         ]
         if museumHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || title.contains("博物馆") || title.contains("museum") { return .museum }
 
-        let heritageHosts = ["ncha.gov.cn", "whc.unesco.org", "kaogu.cssn.cn", "cach.org.cn", "ihchina.cn", "fhac.com.cn", "qingxiling.com", "shanxiqianling.com"]
+        let heritageHosts = ["ncha.gov.cn", "whc.unesco.org", "kaogu.cssn.cn", "cach.org.cn", "ihchina.cn", "fhac.com.cn", "qingxiling.com", "shanxiqianling.com", "hoangthanhthanglong.vn"]
         if heritageHosts.contains(where: { sourceHost == $0 || sourceHost.hasSuffix("." + $0) }) || sourceHost.hasPrefix("wwj.") || title.contains("考古") || title.contains("文化遗产") { return .heritage }
 
         let archiveHosts = [
