@@ -6736,6 +6736,101 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV315WeiboDistinguishesPeopleAndHouseholdsInTheSources() {
+        let app = openSearchEvent("魏州牙军及家属遭杀", id: "v315_wei_families")
+        XCTAssertTrue(app.staticTexts["天祐三年正月15—16日（906）"].exists)
+        shot("v315-weibo-event", app)
+        openEventGuide("v315_obj_wei_army", title: "魏博牙军之变为何波及数州与家属", in: app)
+        assertReadingText("旧纪系己巳夜", also: "编年写八千家", in: app)
+        assertReadingText("高唐城中兵民有大量死伤", also: "供给由魏博承担", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let old = app.buttons["source_v314_old"]
+        revealAboveTabBar(old, in: app)
+        XCTAssertTrue(old.label.contains("哀帝本纪"))
+        shot("v315-weibo-sources", app)
+    }
+
+    @MainActor func testV315CangzhouLinksLunarRolloverAndReliefGrain() {
+        let app = openSearchEvent("长芦围解，刘守文向退兵者求余粮", id: "v315_granary_relief")
+        XCTAssertTrue(app.staticTexts["天祐三年闰十二月26日（907）"].exists)
+        openEventGuide("v315_obj_cangzhou", title: "沧州围中怎样筹兵、运粮并等到解围", in: app)
+        assertReadingText("置驿亭并准备酒饭", also: "持续多月", in: app)
+        assertReadingText("刘守文请以余粮", also: "留下数囷", in: app)
+        let profile = app.buttons["explore_t_dinghui_luzhou"]
+        revealAboveTabBar(profile, in: app)
+        shot("v315-cangzhou-grain", app)
+        profile.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "丁会")
+        shot("v315-dinghui-profile", app)
+    }
+
+    @MainActor func testV315Early908ArmyDecreePreservesKaipingYear() {
+        let app = openSearchEvent("后梁诏许有军籍文记的逃兵归乡", id: "v315_release_soldiers")
+        XCTAssertTrue(app.staticTexts["开平元年十一月29日（908）"].exists)
+        assertReadingText("诏赦并准文面者归乡", also: "乡里也不敢收容", in: app)
+        shot("v315-kaiping-winter", app)
+    }
+
+    @MainActor func testV315ImperialCityGateShowsTheTangAndLaterWallLayers() {
+        let app = openSearchEvent("韩建移青州，王重师接京兆", id: "v315_changan_chiefs")
+        openEventGuide("v315_obj_hanguang", title: "唐长安皇城含光门遗址", in: app)
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("原有多条门道", also: "夯土墙", in: app)
+        assertReadingText("只留东门道通行", also: "沿用原皇城南墙", in: app)
+        assertReadingText("主要随明代扩筑定型", also: "清代维修和现代保护", in: app)
+        shot("v315-hanguang-wall", app)
+    }
+
+    @MainActor func testV315AccessionAndCalendarChangeRemainSeparate() {
+        let app = openSearchEvent("朱晃御大梁金祥殿，受册即位", id: "v315_enthrone")
+        XCTAssertTrue(app.staticTexts["天祐四年四月18日（907）"].exists)
+        shot("v315-liang-accession", app)
+        openEventGuide("v315_obj_switch", title: "三月传位、四月登基与改元为何分开", in: app)
+        assertReadingText("只书月日", also: "戊辰方见大赦改开平", in: app)
+        assertReadingText("迁往曹州", also: "军士看守", in: app)
+        shot("v315-switch-documents", app)
+    }
+
+    @MainActor func testV315LuoYinPoetryEditionIncludesCatalogueAndCourtDebate() {
+        let app = openSearchEvent("罗隐劝钱镠起兵反对后梁", id: "v315_qian_invite")
+        openEventGuide("v315_obj_edition", title: "宋临安陈宅书籍铺刻本《甲乙集》", in: app)
+        XCTAssertTrue(app.staticTexts["典籍文书"].waitForExistence(timeout: 5))
+        assertReadingText("第01071号", also: "黄丕烈跋", in: app)
+        assertReadingText("907年的劝说见编年与传记", also: "他的诗作则留在刻印本中", in: app)
+        let sources = app.buttons["资料与出处"]
+        revealAboveTabBar(sources, in: app)
+        sources.tap()
+        let catalogue = app.buttons["source_v315_rare"]
+        revealAboveTabBar(catalogue, in: app)
+        XCTAssertTrue(catalogue.label.contains("国家珍贵古籍名录"))
+        shot("v315-luoyin-catalogue", app)
+    }
+
+    @MainActor func testV315TangChapterLeadsToTheDifferentCalendars() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_tang-liang-handoff-907"]
+        reach(chapter, in: app, attempts: 23)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v315_obj_eras"]
+        revealAboveTabBar(reading, in: app)
+        shot("v315-tang-liang-guide", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["907年各地为什么用了不同年号"].waitForExistence(timeout: 8))
+        assertReadingText("河东、凤翔、淮南仍用天祐", also: "西川用天复", in: app)
+        assertReadingText("声称因朝命不通而承制封拜", also: "王建九月即帝位称大蜀", in: app)
+        shot("v315-different-calendars", app)
+    }
+
     @MainActor func testV314WhiteHorseSeparatesNamedDecreeAndChronicleCount() {
         let app = openSearchEvent("朝廷下七臣赐死诏", id: "v314_baima")
         XCTAssertTrue(app.staticTexts["天祐二年六月1日（905）"].exists)
