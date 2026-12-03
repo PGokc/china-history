@@ -1741,6 +1741,8 @@ if d['version']>=95:
   expected_sections.insert(3,'tang-zhongzong')
  if d['version']>=271:
   expected_sections.append('tang-dazhong-xiantong')
+ if d['version']>=272:
+  expected_sections.append('tang-xiantong-networks')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7024,3 +7026,52 @@ if d['version'] >= 271:
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
  assert any(row['id'] == 'tang-dazhong-xiantong' and 'v297_next' in row['sources'] for row in tang['sections'])
  print('V271 PASS: 54 events across two reigns, 11 readings, seven biographies, verified family, Zhenling and dating distinctions')
+
+if d['version'] >= 272:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ yi = contexts['t_yizong']
+ additions = {key for key in records if key.startswith('v298_')}
+ assert len(additions) == 41 and additions <= set(yi['events'])
+ assert {records[key]['category'] for key in additions} == {'政治', '军事', '经济', '文化', '社会'}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('liang_action', '咸通二年（861）'), ('liang_report', '咸通四年三月（863）'),
+  ('lingnan_division', '咸通三年五月（862）'), ('jiaozhi_falls', '咸通四年岁首（863）'),
+  ('haimen_setup', '咸通四年六月（863）'), ('haimen_restore', '咸通四年七月（863）'),
+  ('haimen_refugees', '咸通四年七月（863）'), ('three_princes', '咸通三年十月（862）'),
+ ]:
+  assert records['v298_' + key]['year'] == label
+ for suffix, terms in {
+  'liang': ('S.6342', '咸通二年', '咸通三年三月', '咸通四年三月'),
+  'circuit': ('广州为东道', '邕州为西道', '龚、象、藤、岩'),
+  'jiaozhi': ('四年正月', '三年冬', '二月初七', '七月'),
+  'routes': ('湘江', '福建', '广州', '商舟', '舟人'),
+  'trade': ('溪洞', '两税、丁钱', '茶药', '采珠'),
+  'manshu': ('云南志', '竹索', '麝香'),
+  'xuzhou': ('田牟', '温璋', '忠武、义成', '庞勋'),
+  'ordination': ('长安两街四寺', '延英殿', '迎佛骨'),
+  'flood': ('沈丘、汝阴、颍上', '861年二月'),
+  'princes': ('李佾封魏、李侹封凉、李佶封蜀', '凉王乾符六年'),
+ }.items():
+  item = items['v298_obj_' + suffix]
+  paragraphs = item['body'].split('\n\n')
+  assert all(term in item['body'] for term in terms), suffix
+  assert item['hasReadingSections'] and item['dynasties'] == ['tang'] and len(paragraphs) == 6
+  assert min(map(len, paragraphs[1::2])) > 45 and item['sources']
+  assert any(item['id'] in records[key]['objects'] for key in additions)
+ for pid in ('t_caixi_annam', 't_caijing_tang', 't_fanchuo_tang', 't_chenpanshi', 't_songrong_tang',
+             't_xiaofang_tang', 't_wenzhang_tang', 't_weizhou_tang', 't_liutui_tang', 't_zhengyu_tang', 't_shilong_nanzhao'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v298_')]
+  assert 6 <= len(chapters) <= 7 and pid in yi['people']
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ for order, pid in enumerate(('t_liyi_wei', 't_liting_liang', 't_liji_shu'), 1):
+  assert people[pid]['birthOrder'] == order and 'v298_prince_order' in people[pid]['sources']
+  assert pid in records['v298_three_princes']['peopleRoles'] and len(articles[pid]['sections']) >= 5
+  assert any(row['from'] == pid and row['to'] == 't_yizong' and row['kind'] == 'father'
+             and 'v298_sons' in row['sources'] for row in d['familyLinks'])
+ assert records['v51t_annam_relief']['year'] == '咸通四年七月（863）'
+ assert 'v298_obj_trade' in records['v51t_annam_relief']['objects']
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ assert any(row['id'] == 'tang-xiantong-networks' and 'v298_liang' in row['sources'] for row in tang['sections'])
+ print('V272 PASS: 41 events, ten sourced readings, fourteen biographies, three family links and independent dates for Liangzhou and Jiaozhi')

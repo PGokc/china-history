@@ -3196,6 +3196,14 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(lateTang.isHittable)
         XCTAssertLessThan(lateTang.frame.minY, app.tabBars.firstMatch.frame.minY)
         shot("v297-tang-overview-transition", app)
+        contents.tap()
+        let networksChapter = app.buttons["dynastyChapter_tang-xiantong-networks"]
+        XCTAssertTrue(networksChapter.waitForExistence(timeout: 5))
+        networksChapter.tap()
+        let networks = app.staticTexts["咸通初年，河西守城与岭南转运"]
+        XCTAssertTrue(networks.isHittable)
+        XCTAssertLessThan(networks.frame.minY, app.tabBars.firstMatch.frame.minY)
+        shot("v298-tang-overview-networks", app)
         reach(app.buttons["资料与出处"], in: app, attempts: 10)
         XCTAssertTrue(app.buttons["资料与出处"].isHittable)
         shot("v121-tang-interpretation-ending", app)
@@ -6632,6 +6640,108 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(source.exists)
         XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
         shot("v208-jiangling-source-and-safe-ending", app)
+    }
+
+    @MainActor func testV298LiangzhouKeepsAllThreeDates() {
+        let app = openSearchEvent("敦煌奏文回记张议潮克凉州", id: "v298_liang_action")
+        XCTAssertTrue(app.staticTexts["咸通二年（861）"].exists)
+        openEventGuide("v298_obj_liang", title: "凉州何时克复，奏报为何跨年", in: app)
+        assertReadingText("敦煌写本S.6342", also: "咸通二年收凉州", in: app)
+        assertReadingText("《新唐书》记咸通三年三月", also: "《资治通鉴》记咸通四年三月", in: app)
+        shot("v298-liangzhou-dates", app)
+    }
+
+    @MainActor func testV298HaimenSeparatesOfficeFromRecovery() {
+        let app = openSearchEvent("海门镇暂设行交州", id: "v298_haimen_setup")
+        XCTAssertTrue(app.staticTexts["咸通四年六月（863）"].exists)
+        openEventGuide("v298_obj_jiaozhi", title: "交趾城陷之后，安南都护府迁到哪里", in: app)
+        assertReadingText("咸通四年正月", also: "二月初七", in: app)
+        assertReadingText("七月在行交州再置安南都护府", also: "地点仍是海门", in: app)
+        shot("v298-haimen-offices", app)
+    }
+
+    @MainActor func testV298ShippingShowsMerchantsAndBoatWorkers() {
+        let app = openSearchEvent("运粮官借和雇之名扣留商船", id: "v298_merchant_ships")
+        openEventGuide("v298_obj_routes", title: "从湘江到海路，战时粮食怎样运", in: app)
+        assertReadingText("江西和湖南的运粮队要溯湘江", also: "澪渠及漓水", in: app)
+        assertReadingText("请造千斛大舟", also: "沿海运到广州", in: app)
+        assertReadingText("以和雇之名征取商舟", also: "限制额外扣船", in: app)
+        shot("v298-shipping-workers", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let decree = app.buttons["source_v298_later_decree"]
+        reach(decree, in: app)
+        XCTAssertTrue(decree.isHittable)
+        shot("v298-shipping-sources", app)
+    }
+
+    @MainActor func testV298ReliefKeepsTaxAndCommerceSeparate() {
+        let app = openSearchEvent("唐廷减安南受害户税", id: "v51t_annam_relief")
+        XCTAssertTrue(app.staticTexts["咸通四年七月（863）"].exists)
+        openEventGuide("v298_obj_trade", title: "从溪洞到珠池，战时诏书关心哪些生计", in: app)
+        assertReadingText("宋戎、李良瑍", also: "量事救恤", in: app)
+        assertReadingText("两税、丁钱暂免两年", also: "茶药", in: app)
+        shot("v298-relief-and-trade", app)
+    }
+
+    @MainActor func testV298FanchuoConnectsBookWithAuthor() {
+        let app = openSearchEvent("樊绰撰《蛮书》", id: "v298_fanchuo_book")
+        let person = app.buttons["explore_t_fanchuo_tang"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "樊绰")
+        openArticle(in: app)
+        assertReadingText("《宋史》艺文志著录樊绰《云南志》", also: "向达、木芹", in: app)
+        shot("v298-fanchuo-reader", app)
+    }
+
+    @MainActor func testV298PrincesOpenSourcedParent() {
+        let app = openSearchEvent("李佾、李侹、李佶分封", id: "v298_three_princes")
+        XCTAssertTrue(app.staticTexts["咸通三年十月（862）"].exists)
+        openEventGuide("v298_obj_princes", title: "魏、凉、蜀三王为何见于同一日", in: app)
+        assertReadingText("李佾封魏、李侹封凉、李佶封蜀", also: "同日受封", in: app)
+        let prince = app.buttons["explore_t_liting_liang"]
+        reach(prince, in: app)
+        prince.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "李侹")
+        reach(app.buttons["category_relationships"], in: app)
+        app.buttons["category_relationships"].tap()
+        let father = app.buttons["parent_t_yizong"]
+        reach(father, in: app)
+        XCTAssertTrue(father.label.contains("父亲"))
+        shot("v298-liang-prince-parent", app)
+        father.tap()
+        XCTAssertEqual(app.staticTexts["personName"].label, "李漼")
+        reach(app.buttons["category_relationships"], in: app)
+        app.buttons["category_relationships"].tap()
+        let children = app.buttons["allChildren"]
+        reach(children, in: app)
+        children.tap()
+        let wei = app.buttons["member_t_liyi_wei"]
+        let liang = app.buttons["member_t_liting_liang"]
+        let shu = app.buttons["member_t_liji_shu"]
+        XCTAssertTrue(wei.waitForExistence(timeout: 5))
+        for prince in [wei, liang, shu] {
+            reach(prince, in: app)
+            XCTAssertTrue(prince.isHittable)
+        }
+        XCTAssertTrue(wei.label.contains("长子"))
+        XCTAssertTrue(liang.label.contains("第2子"))
+        XCTAssertTrue(shu.label.contains("第3子"))
+        XCTAssertLessThan(wei.frame.minY, liang.frame.minY)
+        XCTAssertLessThan(liang.frame.minY, shu.frame.minY)
+        shot("v298-yizong-children", app)
+    }
+
+    @MainActor func testV298XuzhouSeparatesOfficerAndMilitaryReorganization() {
+        let app = openSearchEvent("徐州武宁军逐节度使温璋", id: "v298_wen_expelled")
+        XCTAssertTrue(app.staticTexts["咸通三年七月（862）"].exists)
+        openEventGuide("v298_obj_xuzhou", title: "武宁军为何在862年被拆分", in: app)
+        assertReadingText("温璋被军人驱逐", also: "咸通三年七月", in: app)
+        assertReadingText("忠武、义成兵随王式赴徐州", also: "各地", in: app)
+        shot("v298-xuzhou-reorganization", app)
     }
 
     @MainActor func testV297RegencyAndAccessionStaySeparate() {
