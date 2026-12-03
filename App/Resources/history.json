@@ -1,5 +1,5 @@
 {
-  "version": 270,
+  "version": 271,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -3937,7 +3937,13 @@
         "v293_tibet",
         "v293_cave156",
         "v293_cave17",
-        "v293_later"
+        "v293_later",
+        "v297_chron",
+        "v297_next",
+        "v296_chron",
+        "v297_ann",
+        "v297_after",
+        "v297_new"
       ],
       "dynasty": "tang"
     },
@@ -3953,7 +3959,12 @@
       "note": "咸通时期的战争、戍卒负担与宫廷耗费并存，庞勋兵变和南诏战事显露统治成本。",
       "parent": "t_xuanzong_late",
       "sources": [
-        "v43t_jts19a"
+        "v43t_jts19a",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_ann",
+        "v297_next"
       ],
       "dynasty": "tang"
     },
@@ -31625,6 +31636,153 @@
         "v296_chron",
         "v296_kiln"
       ]
+    },
+    {
+      "id": "t_lizi_kui",
+      "name": "李滋",
+      "call": "宣宗之子，受封夔王",
+      "summary": "宣宗晚年一度属意的皇子。859年即位的是其兄郓王李温；李滋到咸通四年才去世，列传与墓志著录可对照。",
+      "note": "",
+      "parent": "t_xuanzong_late",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_princes",
+        "v297_chron",
+        "v297_new",
+        "v297_zhi",
+        "v295_ann_new",
+        "v297_after",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "t_jiangshen_tang",
+      "name": "蒋伸",
+      "call": "史馆修撰出身，宣宗、懿宗两朝宰相",
+      "summary": "字大直。先任史馆修撰，后入翰林、判户部。宣宗末入相，懿宗即位后仍知政事，后出镇河中。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_jiang",
+        "v297_chron",
+        "v297_ann",
+        "v297_after",
+        "v296_ann",
+        "v297_new",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "t_dushenquan",
+      "name": "杜审权",
+      "call": "曾主礼部贡举，宣懿之际进入中枢",
+      "summary": "字殷衡。由地方幕府历中书舍人、礼部贡举和陕虢观察，其入相月年须对读本纪与列传。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_du",
+        "v297_chron",
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "t_wangshi_late",
+      "name": "王式",
+      "call": "先任安南都护，后任浙东观察使",
+      "summary": "在安南有恢复上供、重通使者的记载。咸通初受命接掌浙东，曾令县仓赈济贫乏。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new",
+        "v297_wang_study",
+        "v297_wang",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "t_qiufu_tang",
+      "name": "裘甫",
+      "call": "大中末至咸通初在浙东聚众",
+      "summary": "编年作裘甫，两唐书相关条目作仇甫。其众由象山、剡县一带扩大，后被王式所部擒送京师。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "t_chao_yuanzhao",
+      "name": "晁氏",
+      "call": "懿宗与万寿公主的生母",
+      "summary": "早年入宣宗王邸，宣宗即位后为美人。大中年间身故获赠昭容，懿宗即位以后追尊为元昭皇太后。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_women",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "t_facheng_dunhuang",
+      "name": "法成",
+      "call": "河西讲经、译经僧",
+      "summary": "生活于吐蕃统治河西至归义军初期，通晓梵、汉、藏文。敦煌保存其译本及听讲者的分门记、手记。",
+      "note": "",
+      "parent": null,
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v297_lecture",
+        "v297_notes",
+        "v297_idp",
+        "v297_fragments",
+        "v297_transmission"
+      ]
     }
   ],
   "sources": [
@@ -46411,6 +46569,126 @@
       "title": "《普门学报》第三十二期·敦煌寺院财务文书",
       "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-MAG/mag134095.pdf#page=33",
       "note": "列S.6350-2为大中十年寺主德胜、神嗣交割匹段文书。"
+    },
+    {
+      "id": "v297_ann",
+      "title": "《旧唐书》卷十八下·宣宗末年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下#大中十二年",
+      "note": "载大中末政事、八月七日遗诏与宣宗卒、次年葬贞陵。"
+    },
+    {
+      "id": "v297_after",
+      "title": "《旧唐书》卷十九上·懿宗大中末与咸通元年",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷19上#大中十三年",
+      "note": "载监国、柩前即位、追尊、贞陵葬事及十一月郊祀改元。"
+    },
+    {
+      "id": "v297_new",
+      "title": "《新唐书》卷九·懿宗本纪",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷009#懿宗",
+      "note": "载癸巳即位，与旧纪日次有异；记杜审权入相、贞陵及仇甫、播州。"
+    },
+    {
+      "id": "v297_chron",
+      "title": "《资治通鉴》卷二百四十九·大中十二至十三年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷249",
+      "note": "载晚年立储争议、南方军镇、洪水、859年继位及南诏换代。"
+    },
+    {
+      "id": "v297_next",
+      "title": "《资治通鉴》卷二百五十·咸通元年",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷250",
+      "note": "载县仓赈济、薛调禁科率议、裘甫入京、李德裕追复与改元。"
+    },
+    {
+      "id": "v297_compare",
+      "title": "《资治通鉴》四库本卷二百四十九·胡注及考异",
+      "url": "https://zh.wikisource.org/zh-hant/資治通鑑_(四庫全書本)/卷249",
+      "note": "并列崔慎由出镇的不同叙事，辨安南李涿名号、旧戍与南诏入境纪事。"
+    },
+    {
+      "id": "v297_women",
+      "title": "《新唐书》卷七十七·元昭晁皇后",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷077#宣宗元昭晁皇后",
+      "note": "载由王邸入宫、生郓王与万寿公主、赠昭容、追尊及庆陵。"
+    },
+    {
+      "id": "v297_princes",
+      "title": "《旧唐书》卷一百七十五·宣宗诸子",
+      "url": "https://zh.wikisource.org/zh-hant/舊唐書/卷175#宣宗子",
+      "note": "载李滋封夔王、咸通四年卒，可核李漼与诸弟的世系。"
+    },
+    {
+      "id": "v297_zhi",
+      "title": "石河子大学学位论文·《唐故夔王墓志》撰者表",
+      "url": "https://lwtj.shzu.edu.cn/openfile?dbid=72&lwsing=2bc561d9e73049842d2ca7aebc58309a&objid=49_55_51_49_50#page=18",
+      "note": "据墓志录文列志主李滋和奉敕撰志的驸马于琮。"
+    },
+    {
+      "id": "v297_jiang",
+      "title": "《新唐书》卷一百三十二·蒋伸",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷132#乂子_伸",
+      "note": "载蒋伸进士、史馆、判户部、辅政及咸通时出镇。"
+    },
+    {
+      "id": "v297_du",
+      "title": "《旧唐书》卷一百七十七·杜审权",
+      "url": "https://zh.wikisource.org/zh-hant/舊唐書/卷177#杜審權",
+      "note": "载字殷衡、江西幕府、主贡举及镇海转饷；入相系年与编年有异。"
+    },
+    {
+      "id": "v297_wang",
+      "title": "《新唐书》卷一百六十七·王氏列传",
+      "url": "https://zh.wikisource.org/zh-hant/新唐書/卷167",
+      "note": "王播、王起诸传及相关家世，王式所出尚可与墓志材料互证。"
+    },
+    {
+      "id": "v297_wang_study",
+      "title": "中央研究院历史语言研究所·王氏家世考订",
+      "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/3293bzYXvij.pdf#page=6",
+      "note": "黄清连对读王播神道碑、王龟墓志、传世文献，指出王式父系有不同记法。"
+    },
+    {
+      "id": "v297_tomb",
+      "title": "陕西省地方志·《陕西省志·建设志》贞陵",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923623109161543.pdf#page=141",
+      "note": "记仲山南麓的陵址、因山为陵、门阙与石刻调查。"
+    },
+    {
+      "id": "v297_stele",
+      "title": "西安理工大学数字唐陵·帝陵石刻",
+      "url": "https://ysdh-ysxy.xaut.edu.cn/lmjj/skdb.htm",
+      "note": "比较各陵华表等石刻，著录贞陵八棱柱身和蔓草纹线刻。"
+    },
+    {
+      "id": "v297_lecture",
+      "title": "《浙江大学学报》·法成《瑜伽师地论》讲解流程考",
+      "url": "https://www.zjujournals.com/soc/CN/Y2024/V54/I11/5",
+      "note": "据敦煌诸本分经文、分门记与手记，对读抄写、科分、讲解过程。"
+    },
+    {
+      "id": "v297_notes",
+      "title": "国家图书馆·法成《瑜伽师地论》笔记写卷著录",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=4ccca7a2787e4ccf8c409e80beaa8bcefDc0OTEz0.96g3_f6gUkKWrn9qK2YIWtCylh4II32F_GsNYk1ahIY_&page=",
+      "note": "唐末福惠写卷；著录把手记、手镜记、分门记与法成讲经联系起来。"
+    },
+    {
+      "id": "v297_idp",
+      "title": "国际敦煌项目·法成译本与智惠山听讲题记",
+      "url": "https://idp.bl.uk/references/Petersen_1998/",
+      "note": "OA 102-MS-12 的第一卷的朱书题记载大中九年三月十五日智惠山随学听。"
+    },
+    {
+      "id": "v297_transmission",
+      "title": "释理扬·敦煌藏文写卷P.T.705考释",
+      "url": "https://www.fuyan.org.tw/download/journal/seminer/1050925-4.pdf#page=9",
+      "note": "整理法成讲经时段异说与弟子法镜、悟真后来讲经的材料，另辨P.T.705的归属。"
+    },
+    {
+      "id": "v297_fragments",
+      "title": "全国哲学社会科学工作办公室·张涌泉论敦煌文献缀合",
+      "url": "https://www.nopss.gov.cn/BIG5/n1/2023/0104/c448883-32599638.html",
+      "note": "研究者辨析法成与玄奘异译，说明跨收藏机构辨认写本与缀合的方法。"
     }
   ],
   "relations": [
@@ -53446,7 +53724,9 @@
         "v295_census_catalog",
         "v295_census_compare",
         "v296_p2511",
-        "v296_textiles"
+        "v296_textiles",
+        "v297_lecture",
+        "v297_idp"
       ],
       "objects": [
         "v293_obj_passes",
@@ -53457,7 +53737,8 @@
         "v295_obj_lands",
         "v295_obj_cave",
         "v296_obj_atlas",
-        "v296_obj_temples"
+        "v296_obj_temples",
+        "v297_obj_workshops"
       ],
       "sortYear": 848,
       "peopleRoles": {
@@ -53480,7 +53761,11 @@
         "t_kangchengxun"
       ],
       "sources": [
-        "v43t_jts19a"
+        "v43t_jts19a",
+        "v297_du"
+      ],
+      "objects": [
+        "v297_obj_appointments"
       ]
     },
     {
@@ -170685,12 +170970,14 @@
       },
       "objects": [
         "v293_obj_verdict",
-        "v293_obj_books"
+        "v293_obj_books",
+        "v297_obj_scholar"
       ],
       "sources": [
         "v293_chron",
         "v293_ann",
-        "v291_case"
+        "v291_case",
+        "v297_next"
       ]
     },
     {
@@ -173171,10 +173458,14 @@
         "t_xuanzong_late": "在位时事"
       },
       "objects": [
-        "v296_obj_labor"
+        "v296_obj_labor",
+        "v297_obj_treasury",
+        "v297_obj_relief"
       ],
       "sources": [
-        "v296_chron"
+        "v296_chron",
+        "v297_chron",
+        "v297_next"
       ]
     },
     {
@@ -173272,12 +173563,15 @@
       },
       "objects": [
         "v296_obj_circuits",
-        "v54_obj_yueyao"
+        "v54_obj_yueyao",
+        "v297_obj_zhedong"
       ],
       "sources": [
         "v296_ann",
         "v296_chron",
-        "v296_ne"
+        "v296_ne",
+        "v297_chron",
+        "v297_next"
       ]
     },
     {
@@ -173756,11 +174050,13 @@
       },
       "objects": [
         "v296_obj_altars",
-        "v295_obj_temple"
+        "v295_obj_temple",
+        "v297_obj_workshops"
       ],
       "sources": [
         "v296_chron",
-        "v295_chron"
+        "v295_chron",
+        "v297_lecture"
       ]
     },
     {
@@ -173783,12 +174079,16 @@
         "t_xiaoye_tang": "原拟拜相"
       },
       "objects": [
-        "v296_obj_appointment"
+        "v296_obj_appointment",
+        "v297_obj_appointments"
       ],
       "sources": [
         "v296_chron",
         "v296_shenzhi",
-        "v296_ye"
+        "v296_ye",
+        "v297_chron",
+        "v297_ann",
+        "v297_after"
       ]
     },
     {
@@ -174178,6 +174478,1419 @@
         "v296_ann",
         "v296_chron",
         "v296_ye"
+      ]
+    },
+    {
+      "id": "v297_listen_lecture",
+      "year": "大中九年三月15日（855）",
+      "sortYear": 855,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "智惠山在经卷记下随学听讲",
+      "body": "国际敦煌项目所录OA 102-MS-12有朱书题记，记大中九年三月十五日智惠山随学听。卷中所存首卷文字被目录认作法成所译。",
+      "impact": "写本把一位听讲者、经文和日期放在一起，可与不同馆藏的分门记、手记对读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_facheng_dunhuang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_facheng_dunhuang": "译本相关的敦煌讲经僧"
+      },
+      "objects": [
+        "v297_obj_workshops"
+      ],
+      "sources": [
+        "v297_idp",
+        "v297_lecture",
+        "v297_notes"
+      ]
+    },
+    {
+      "id": "v297_wang_annam",
+      "year": "大中十二年正月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "王式由康王傅出任安南都护",
+      "body": "编年大中十二年正月载王式由康王傅、分司改任安南都护、经略使。他到任后参与重新整理地方事务。",
+      "impact": "此时已见边地侵扰和旧戍调整。王式咸通初再赴浙东，不能把两次任职合并。",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangshi_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_wangshi_late": "出任安南都护"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_liu_chancellor",
+      "year": "大中十二年正月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘瑑由判度支进同平章事",
+      "body": "编年载刘瑑由河东召入，任户部侍郎判度支，正月进同平章事。他与崔慎由又就官员取舍如何评议。",
+      "impact": "刘瑑早年所辑大中法书属另一阶段；财赋差遣、议政和选官意见可查当时官职与奏对。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhuan_tang",
+        "t_cuishenzhi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liuzhuan_tang": "进同平章事",
+        "t_cuishenzhi": "同列宰臣"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v297_chron",
+        "v294_liu"
+      ]
+    },
+    {
+      "id": "v297_xuanyuan_arrives",
+      "year": "大中十二年正月前后（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "轩辕集到长安，宣宗问养生之道",
+      "body": "编年载宣宗遣人迎罗浮山轩辕集，后来召问长生；答语以节欲崇德为先，又记轩辕集坚请返山。",
+      "impact": "年初的问答和几个月后还山是编年叙事的两段。这些问答可见当时的观念，不能当作药物疗效记录。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare",
+        "v296_ann"
+      ]
+    },
+    {
+      "id": "v297_ling_rites",
+      "year": "大中十二年二月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "罢公卿朝拜光陵与忌日赴陵行香",
+      "body": "编年记朝廷停止公卿到穆宗光陵朝拜和忌日行香，并把供奉宫人移往诸陵。",
+      "impact": "朝拜与日常供奉各有执行人。陵寝礼节的调整没有取消陵号，也不能据此判断地面石刻发生变化。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_tomb"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_shen_east",
+      "year": "大中十二年二月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "崔慎由离相位出任东川节度使",
+      "body": "编年二月载崔慎由改镇东川。关于离相，传记有同列关系，《唐阙史》系统有赦礼、立储的奏对。",
+      "impact": "《考异》保存各家叙事。出镇可核，促成这次任命的单一原因仍不能由其中一条独断。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuishenzhi",
+        "t_yizong",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuishenzhi": "转任梓州、东川",
+        "t_yizong": "当时仍是郓王",
+        "t_linghutao_tang": "参与赦礼奏对"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare",
+        "v296_shenzhi"
+      ]
+    },
+    {
+      "id": "v297_bohai_change",
+      "year": "大中十二年二月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "渤海王大彝震去世，弟大虔晃继立",
+      "body": "编年在大中十二年二月载渤海王大彝震卒，大虔晃继立。",
+      "impact": "官书给出渤海王位承接，与次年唐朝自身皇位交接可各循纪年对读。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_lingnan_start",
+      "year": "大中十二年四月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "岭南都将作乱，囚节度使杨发",
+      "body": "编年载都将王令寰作乱，杨发被囚。次月朝廷重新议岭南节度使人选。",
+      "impact": "囚帅和朝廷改派不是同一日。后续是否受命赴镇，还会受到给事中封驳。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_zi_chancellor",
+      "year": "大中十二年四至五月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "盐铁转运使夏侯孜受命入相",
+      "body": "编年将授夏侯孜同平章事列于四月，本纪列五月；两书均记他以兵部侍郎、盐铁转运使任之。",
+      "impact": "保留授职月次不同。旧传重点另记懿宗即位后以本官继续知政事。",
+      "people": [
+        "t_xuanzong_late",
+        "t_xiahouzi"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_xiahouzi": "领转运时获授相职"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v297_obj_treasury"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_ann",
+        "v296_zi"
+      ]
+    },
+    {
+      "id": "v297_liu_dies",
+      "year": "大中十二年五月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘瑑在相位去世",
+      "body": "编年五月记工部尚书、同平章事刘瑑去世，并说病重仍有手疏。",
+      "impact": "刘瑑早年的刑法汇编和晚年宰相任事来源不同，从任官可对读两段仕历。",
+      "people": [
+        "t_xuanzong_late",
+        "t_liuzhuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_liuzhuan_tang": "在相位去世"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v295_obj_law"
+      ],
+      "sources": [
+        "v297_chron",
+        "v294_liu"
+      ]
+    },
+    {
+      "id": "v297_li_sui_review",
+      "year": "大中十二年五月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "萧倣封还制书，岭南改遣李承勋",
+      "body": "编年载李燧原拟领岭南，给事中萧倣封还制书，此后用李承勋。《考异》交代这段放在五月的依据。",
+      "impact": "朝廷已准备传命，仍可因封还而改议。史书所记出镇者与原拟人选可分别核对。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_handoff",
+        "v296_obj_court"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_hunan_shuai",
+      "year": "大中十二年五月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "湖南军逐观察使韩悰",
+      "body": "编年记湖南都将石载顺等逐观察使韩悰。史家把起事与主帅待将士失礼相联。",
+      "impact": "湖南与岭南同月有事，所属军镇与人物不同。后来朝廷遣山南东道兵处理湖南。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_handoff",
+        "v297_obj_treasury"
+      ],
+      "sources": [
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_jiangxi_shuai",
+      "year": "大中十二年六月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "江西都将逐观察使郑宪",
+      "body": "编年六月记江西都将毛鹤逐观察使郑宪；旧纪写毛合，并将攻掠与宣州事合列八月。",
+      "impact": "可依编年接读年底韦宙的奏报。人物异名和事件月份保留各书记法。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "v297_southern_border",
+      "year": "大中十二年六月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "安南告边事，官书所记来兵有异",
+      "body": "旧纪六月称南蛮攻安南府，编年结合早年的罢戍、部落关系与南诏侵境解释形势。《考异》还辨旧纪与《蛮书》的叙述。",
+      "impact": "边户归附、军食与州府受扰需要分别核对，不能把所有前事都写成发生在六月。",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangshi_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_wangshi_late": "当时任安南都护"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_xuanzhou_shuai",
+      "year": "大中十二年七月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "宣州军逐郑薰，郑薰奔淮南",
+      "body": "编年七月记宣州都将康全泰逐观察使郑薰，郑薰奔扬州。旧纪同类条目写康全大。",
+      "impact": "随后崔铉由淮南兼管宣歙，温璋率先受团练差遣。编年保留本地与邻道处置的先后。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuixuan_tang": "时镇淮南，随后兼宣歙"
+      },
+      "objects": [
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "v297_surplus_plea",
+      "year": "大中十二年七月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "张潜请奖节支的羡余，勿以加征减饷邀功",
+      "body": "张潜指出藩府交任时常报库中羡余，担心其中有加重税敛、削减衣粮所得。建议从节宴游、省浮费求余，宣宗采纳。",
+      "impact": "账面有余只说明留存的钱物，不能单凭结余评价交任者；还要看军民所负担和该发款物。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_treasury",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_wang_tribute",
+      "year": "大中十二年七月前后（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "编年记王式恢复安南上供并重通使者",
+      "body": "编年叙安南经历饥乱后长期未上供，王式任内恢复贡赋、犒军，又同占城、真腊恢复使节往来。",
+      "impact": "这段是史书概述任内治理，所叙事项未逐一列月日。上供、军粮和使节各有事务。",
+      "people": [
+        "t_xuanzong_late",
+        "t_wangshi_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_wangshi_late": "安南都护任内恢复贡赋"
+      },
+      "objects": [
+        "v297_obj_southern",
+        "v297_obj_treasury"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_flood_xusi",
+      "year": "大中十二年八月前后（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "河南、河北和淮南水灾，徐泗尤重",
+      "body": "编年在八月条附近记河南北、淮南大水，徐州、泗州一带有数万家被淹之说。",
+      "impact": "数万家是史书记下的量级。缺少逐户册籍时，流亡与受灾数量只能依来源范围陈述。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_relief"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_cui_dual",
+      "year": "大中十二年八月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "崔铉兼宣歙观察使，温璋任团练使",
+      "body": "编年记淮南节度使崔铉奏已出兵应对宣州事；八月加兼宣歙观察使，并以温璋为团练使。",
+      "impact": "同一时段有兼管与当地新差遣，局势缓和后崔铉辞兼，温璋另获观察使任命。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuixuan_tang": "淮南兼宣歙"
+      },
+      "objects": [
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron",
+        "v290_xuan"
+      ]
+    },
+    {
+      "id": "v297_prefect_audience",
+      "year": "大中十二年十月前后（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年载刺史迁调须先到京面察",
+      "body": "史书叙宣宗想在刺史任命前面询其施政。又载令狐绹所拟官员曾便道赴任，成为执行争论。",
+      "impact": "皇帝所定程序与个别任命怎样办理可以分读。编年未逐县留下受询人数。",
+      "people": [
+        "t_xuanzong_late",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_linghutao_tang": "参与拟任及解释便道赴任"
+      },
+      "objects": [
+        "v296_obj_atlas",
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_wen_takes",
+      "year": "大中十二年十一月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "崔铉辞兼宣歙，温璋任观察使",
+      "body": "编年记宣州事已处理，崔铉请辞兼职，十一月授温璋宣歙观察使。",
+      "impact": "温璋先有团练使、后有观察使的任命。地方应急差遣和正式接任要逐月读。",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_cuixuan_tang": "辞宣歙兼任"
+      },
+      "objects": [
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron",
+        "v290_xuan"
+      ]
+    },
+    {
+      "id": "v297_jiang_appointments",
+      "year": "大中十二年十二月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年记蒋伸论官赏后拜相",
+      "body": "蒋伸以兵部侍郎、判户部事向宣宗谈官爵授予过易。编年十二月载任同平章事。",
+      "impact": "《旧唐书》次年四月又以不同官衔记同平章事。本条的十二月以编年为据。",
+      "people": [
+        "t_xuanzong_late",
+        "t_jiangshen_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_jiangshen_tang": "面陈官赏并获相命"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_ann",
+        "v297_jiang"
+      ]
+    },
+    {
+      "id": "v297_jiangxi_end",
+      "year": "大中十二年十二月（858）",
+      "sortYear": 858,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "韦宙奏洪州恢复控制",
+      "body": "宣宗任韦宙为江西观察使后，编年十二月载其奏洪州告平。旧纪另记攻掠与发兵。",
+      "impact": "一个是先前军逐观察使，后来另有接任与告成。官书的军事结果不能代替地方居民损失资料。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v297_obj_handoff",
+        "v297_obj_relief"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "v297_du_hubu",
+      "year": "大中十三年正月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "杜审权由陕虢入判户部",
+      "body": "《旧唐书》宣宗纪在大中十三年正月载陕虢观察使杜审权入为户部侍郎、判户部事。",
+      "impact": "这一职务不同于此前负责贡举和其后拜相。《旧唐书》与编年对后者也有不同写法。",
+      "people": [
+        "t_xuanzong_late",
+        "t_dushenquan"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_dushenquan": "由地方入判户部"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_du"
+      ]
+    },
+    {
+      "id": "v297_datong_jurisdiction",
+      "year": "大中十三年三月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "云、蔚、朔三州改隶大同军",
+      "body": "编年三月记河东所领云、蔚、朔三州改隶大同军。",
+      "impact": "此条能查行政与军政隶属发生变化，并未说明各州人口、府库同日迁移。",
+      "people": [
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事"
+      },
+      "objects": [
+        "v296_obj_atlas",
+        "v297_obj_handoff"
+      ],
+      "sources": [
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_ye_removed",
+      "year": "大中十三年三月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧纪载萧邺罢知政事，守吏部尚书",
+      "body": "旧纪大中十三年三月列宰相萧邺罢知政事。懿宗纪十月又列其依前知政事，编年十一月出荆南。",
+      "impact": "同年出现罢与仍知政事两类文字，可逐条对读，缺少明确材料时不强定复相的月日。",
+      "people": [
+        "t_xuanzong_late",
+        "t_xiaoye_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_xiaoye_tang": "本纪记去知政事"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_after",
+        "v297_chron",
+        "v296_ye"
+      ]
+    },
+    {
+      "id": "v297_jiang_ann",
+      "year": "大中十三年四月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧纪载蒋伸以翰林承旨、兵部侍郎入相",
+      "body": "宣宗纪在四月以蒋伸本官同平章事，编年则已见前一年十二月拜相。",
+      "impact": "史书还有其后解除判户部、升中书侍郎的叙述，须分别核官衔与实际职掌。",
+      "people": [
+        "t_xuanzong_late",
+        "t_jiangshen_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_jiangshen_tang": "旧纪记获授相命者"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_chron",
+        "v297_jiang"
+      ]
+    },
+    {
+      "id": "v297_emperor_ailing",
+      "year": "大中十三年五月起（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "宣宗患病，逾月不能临朝",
+      "body": "旧纪说宣宗五月不豫，逾月未视朝。编年又载服药后背疽与晚年病情。",
+      "impact": "病发与服药的联系属于史书叙事，缺少可独立核查的诊疗案，病因不作医学定论。",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_lizi_kui"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_yizong": "当时仍是郓王",
+        "t_lizi_kui": "当时仍是夔王"
+      },
+      "objects": [
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_reserve_dilemma",
+      "year": "大中十三年夏秋之间（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宣宗晚年迟未正式建储",
+      "body": "编年于大中十三年记郓王李温为长子，而宣宗爱夔王李滋，因长幼之序迟未正式建东宫。",
+      "impact": "史书所叙君意与公开册立分开核查。八月病中最后几道传令仍有不同版本。",
+      "people": [
+        "t_xuanzong_late",
+        "t_lizi_kui",
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_lizi_kui": "编年与新纪记宣宗曾属意",
+        "t_yizong": "当时封郓王，宣宗长子"
+      },
+      "objects": [
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v297_princes"
+      ]
+    },
+    {
+      "id": "v297_death_xuan",
+      "year": "大中十三年八月7日（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "宣宗在大明宫去世",
+      "body": "旧纪载大中十三年八月七日宣宗崩于大明宫，并在同日叙立太子诏。编年所列诏令、冢宰和继位的日次与本纪有异。",
+      "impact": "亡日、监国和宫中重新分配权力相接，安葬则发生于次年二月。",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_lizi_kui",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_xuanzong_late": "在位时事",
+        "t_yizong": "随后监国、即位",
+        "t_lizi_kui": "储位争议中的夔王",
+        "t_linghutao_tang": "随后摄冢宰"
+      },
+      "objects": [
+        "v297_obj_succession",
+        "v297_obj_tomb"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_after",
+        "v297_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_regent",
+      "year": "大中十三年八月7日（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "郓王李温立为皇太子监国，改名李漼",
+      "body": "据《旧唐书》懿宗本纪，八月七日宣遗诏立郓王为皇太子、监国，改名为漼。《资治通鉴》记权理军国政事。",
+      "impact": "此时记的是监国，旧纪另列八月十三日柩前即位。两唐书与编年的日次及对内廷传令的说法有异。",
+      "people": [
+        "t_yizong",
+        "t_xuanzong_late",
+        "t_lizi_kui"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_xuanzong_late": "去世后宣遗诏",
+        "t_lizi_kui": "未被公开立为储君"
+      },
+      "objects": [
+        "v297_obj_succession",
+        "v297_obj_reign_title"
+      ],
+      "sources": [
+        "v297_after",
+        "v297_ann",
+        "v297_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_enthronement",
+      "year": "大中十三年八月13日（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧纪载李漼在宣宗柩前即位",
+      "body": "《旧唐书》懿宗纪系在八月十三日。《新唐书》写癸巳，《资治通鉴》写丙申。三书都记李漼即皇帝位。",
+      "impact": "本条日号沿用旧纪，其他两种干支同时列出。即位仍在859年，正式改元另在860年。",
+      "people": [
+        "t_yizong",
+        "t_xuanzong_late",
+        "t_lizi_kui",
+        "t_linghutao_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_xuanzong_late": "前任皇帝、李漼生父",
+        "t_lizi_kui": "兄长承继皇位",
+        "t_linghutao_tang": "在交接时摄冢宰"
+      },
+      "objects": [
+        "v297_obj_succession",
+        "v297_obj_reign_title"
+      ],
+      "sources": [
+        "v297_after",
+        "v297_new",
+        "v297_chron"
+      ]
+    },
+    {
+      "id": "v297_two_empresses",
+      "year": "大中十三年八至九月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "郑太后尊为太皇太后，晁氏被追尊",
+      "body": "编年记八月尊皇太后为太皇太后，所指宣宗生母郑氏；九月又追尊懿宗生母晁昭容为元昭皇太后。",
+      "impact": "一位是祖母受尊号，一位是生母身后受尊。两道礼命分别连接两代皇帝的母系。",
+      "people": [
+        "t_yizong",
+        "t_zheng_xiaoming",
+        "t_chao_yuanzhao"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_zheng_xiaoming": "宣宗生母，获尊太皇太后",
+        "t_chao_yuanzhao": "懿宗生母，身后追尊"
+      },
+      "objects": [
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_ministers_continue",
+      "year": "大中十三年十月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "懿宗初令原宰臣依前知政事",
+      "body": "旧纪记令狐绹、萧邺、夏侯孜、蒋伸等加改官衔，明确依前知政事，又见若干方镇调动。",
+      "impact": "皇位承接时宰臣仍有留任；随后去留各不相同，不能一概写成新君即位当天全数换相。",
+      "people": [
+        "t_yizong",
+        "t_linghutao_tang",
+        "t_xiaoye_tang",
+        "t_xiahouzi",
+        "t_jiangshen_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_linghutao_tang": "初仍辅政",
+        "t_xiaoye_tang": "仍有旧纪任职记载",
+        "t_xiahouzi": "依前知政事",
+        "t_jiangshen_tang": "依前知政事"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_after",
+        "v297_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_ye_leaves",
+      "year": "大中十三年十一月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "萧邺带同平章事出领荆南",
+      "body": "编年十一月载萧邺出镇荆南，仍带同平章事。《新唐书》在同月用罢字记离开中枢。",
+      "impact": "带相衔到外镇与在京主持议政应分读。两种叙述可分别理解其官衔和所在。",
+      "people": [
+        "t_yizong",
+        "t_xiaoye_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_xiaoye_tang": "由中枢出任荆南"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v296_ye"
+      ]
+    },
+    {
+      "id": "v297_du_new_record",
+      "year": "大中十三年十二月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年与新纪载杜审权入相",
+      "body": "编年及新纪十二月记翰林学士承旨、兵部侍郎杜审权同平章事。旧纪同月却记任河中，至次年二月另列入相。",
+      "impact": "保留三个材料的记录差异。判户部、入翰林、出镇和同平章事，属于可以分别查验的职衔。",
+      "people": [
+        "t_yizong",
+        "t_dushenquan"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_dushenquan": "新纪与编年所载新宰相"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v297_after",
+        "v297_du"
+      ]
+    },
+    {
+      "id": "v297_bai_returns",
+      "year": "大中十三年十二月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "令狐绹出河中，白敏中由荆南回朝",
+      "body": "编年十二月载令狐绹带相衔出河中，白敏中转司徒兼门下侍郎、同平章事。旧纪将令狐绹出镇列于次年二月。",
+      "impact": "皇位交接至新朝任命相隔数月。编年与本纪提供不同系月。",
+      "people": [
+        "t_yizong",
+        "t_linghutao_tang",
+        "t_baiminzhong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_linghutao_tang": "出领河中",
+        "t_baiminzhong": "回朝知政事"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v297_after"
+      ]
+    },
+    {
+      "id": "v297_xiangshan",
+      "year": "大中十三年十二月（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "裘甫聚众攻入象山，浙东州县告急",
+      "body": "编年在大中十三年十二月记裘甫攻象山、逼近剡县。浙东观察使郑祗德遣兵并请求别州协作。",
+      "impact": "此处是起事蔓延的早段。次年正月裘甫入剡县与朝廷换帅见于另卷。",
+      "people": [
+        "t_yizong",
+        "t_qiufu_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_qiufu_tang": "聚众攻象山"
+      },
+      "objects": [
+        "v297_obj_zhedong",
+        "v296_obj_circuits"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_nanzhao_court",
+      "year": "大中十三年（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "南诏丰祐去世、酋龙继立，唐廷未行新册礼",
+      "body": "编年叙唐使来告宣宗之丧时丰祐也已去世，酋龙认为未得吊祭；唐廷又以对方未报丧及名讳等为由未行册礼。",
+      "impact": "告哀、吊祭与授册没有衔接，史书保留两方争执。播州的军事变化另见同年条。",
+      "people": [
+        "t_yizong",
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_xuanzong_late": "其死讯为告哀使出行缘由"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v267_nanzhao"
+      ]
+    },
+    {
+      "id": "v297_bozhou_taken",
+      "year": "大中十三年（859）",
+      "sortYear": 859,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "新纪载南诏攻陷播州",
+      "body": "新纪在大中末纪年下记南诏兵陷播州。编年把这件事接在南诏酋龙自行建号之后。",
+      "impact": "播州与安南交趾为两地。次年李鄠复取播州，而交趾年末又失守。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_chron",
+        "v297_new",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_shan_entered",
+      "year": "咸通元年正月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "裘甫进入剡县，开库募众",
+      "body": "编年正月记裘甫入剡县，开府库与募众。新纪同年以仇甫记起事。",
+      "impact": "起事者所获物资、聚众数和波及州县并不等同。规模数据宜保留史书语境。",
+      "people": [
+        "t_yizong",
+        "t_qiufu_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_qiufu_tang": "进入剡县、扩充其众"
+      },
+      "objects": [
+        "v297_obj_zhedong"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_zhenling_burial",
+      "year": "咸通元年二月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "唐宣宗葬于泾阳仲山贞陵",
+      "body": "旧纪宣宗纪称大中十四年二月葬贞陵，懿宗纪记于咸通元年二月；新纪与编年均以二月丙申记葬。",
+      "impact": "两套年号指公元860年。今日地面可读门阙与石刻遗存，陵址和葬日各见不同材料。",
+      "people": [
+        "t_yizong",
+        "t_xuanzong_late"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_xuanzong_late": "贞陵墓主"
+      },
+      "objects": [
+        "v297_obj_tomb",
+        "v297_obj_reign_title"
+      ],
+      "sources": [
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v297_next",
+        "v297_tomb",
+        "v297_stele"
+      ]
+    },
+    {
+      "id": "v297_du_old_record",
+      "year": "咸通元年二月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧纪载杜审权自河中召入并获相衔",
+      "body": "旧纪咸通元年二月记杜审权由河中节度使入为兵部侍郎、判度支，寻以本官同平章事。",
+      "impact": "与新纪、编年859年冬授相不同，此处保留旧纪的调任经过和月次。",
+      "people": [
+        "t_yizong",
+        "t_dushenquan"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_dushenquan": "旧纪所载由河中还朝的新宰相"
+      },
+      "objects": [
+        "v297_obj_appointments"
+      ],
+      "sources": [
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_du"
+      ]
+    },
+    {
+      "id": "v297_wang_zhe",
+      "year": "咸通元年二至三月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "夏侯孜荐王式接掌浙东",
+      "body": "编年载郑祗德告急、向邻道请援，朝廷议更帅，夏侯孜荐前安南都护王式，三月乃有王式入对。",
+      "impact": "新纪将起事和任命并书正月。任命、京中面见和赴越州交政有前后，应分别查读。",
+      "people": [
+        "t_yizong",
+        "t_wangshi_late",
+        "t_xiahouzi",
+        "t_qiufu_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_wangshi_late": "获任浙东观察使",
+        "t_xiahouzi": "荐王式赴浙东",
+        "t_qiufu_tang": "其起事后朝廷改派主帅"
+      },
+      "objects": [
+        "v297_obj_zhedong",
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_open_granaries",
+      "year": "咸通元年四月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "王式到越州交政，命诸县开仓赈贫",
+      "body": "编年记王式四月到任，命诸县开仓。有人忧虑军粮，他仍令赈济，并在事后就饥民为何需要口粮作解释。",
+      "impact": "和宣宗朝常平义仓核实灾户之法相接读，可以看到战时打开县仓的个案。编年未列放粮总数。",
+      "people": [
+        "t_yizong",
+        "t_wangshi_late",
+        "t_qiufu_tang"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_wangshi_late": "下令县仓赈济",
+        "t_qiufu_tang": "起事造成地方动荡"
+      },
+      "objects": [
+        "v297_obj_relief",
+        "v295_obj_grain"
+      ],
+      "sources": [
+        "v297_next",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v297_surtax",
+      "year": "咸通元年五月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "经济",
+      "title": "薛调奏禁州县税外科率",
+      "body": "编年记薛调说征敛无度，逃户有转入聚众者，建议州县额外征派一律禁止，由长吏纠察，朝廷从之。",
+      "impact": "薛调所说的比例是奏议估计。禁令内容可核，各县后来执行程度仍需其他材料。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事"
+      },
+      "objects": [
+        "v297_obj_treasury",
+        "v297_obj_relief",
+        "v296_obj_labor"
+      ],
+      "sources": [
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_qiu_captured",
+      "year": "咸通元年六月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "裘甫在剡县一带被擒，随后押送京师",
+      "body": "编年六月记裘甫被擒后至越州，王式将裘甫送往长安。旧纪用二月条概记浙东平，新纪则列八月结案。",
+      "impact": "被擒、押送与京市处置各是不同节点。对科率和赈济的讨论也不能因军事行动告一段落而省去。",
+      "people": [
+        "t_yizong",
+        "t_qiufu_tang",
+        "t_wangshi_late"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_qiufu_tang": "被擒送京",
+        "t_wangshi_late": "负责浙东军政"
+      },
+      "objects": [
+        "v297_obj_zhedong"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_qiu_judgement",
+      "year": "咸通元年八月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "编年载裘甫到长安东市受刑",
+      "body": "编年与新纪均记八月裘甫在京师被处置，编年又列王式及诸将获赏。",
+      "impact": "六月浙东擒获和八月京师结案分别有记录。旧纪二月条的概述须与编年互相参看。",
+      "people": [
+        "t_yizong",
+        "t_qiufu_tang",
+        "t_wangshi_late",
+        "t_xiahouzi"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_qiufu_tang": "官书作裘甫或仇甫",
+        "t_wangshi_late": "随后获加官",
+        "t_xiahouzi": "编年记曾支持供给需求"
+      },
+      "objects": [
+        "v297_obj_zhedong"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_deyu_restored",
+      "year": "咸通元年九至十月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "刘邺奏请褒恤李德裕，懿宗复官赠官",
+      "body": "编年九月载刘邺请褒恤贬逐后去世的李德裕，十月复其太子少保、卫国公，并赠左仆射。",
+      "impact": "这一命令是身后复官赠官。吴湘覆按、逐步贬任可另在宣宗初年条目查读。",
+      "people": [
+        "t_yizong",
+        "t_lideyu"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_lideyu": "去世后获复官、赠官"
+      },
+      "objects": [
+        "v297_obj_scholar"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "v297_bozhou_retake",
+      "year": "咸通元年十月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "李鄠复取播州",
+      "body": "新纪十月载安南都护李鄠克播州，编年同月亦有恢复记录。859年此地曾被南诏占据。",
+      "impact": "播州与安南府治所在交趾，不能因经手者同为安南都护而合写。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_new",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_bi_replaces",
+      "year": "咸通元年十月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "政治",
+      "title": "旧相夏侯孜出镇，毕諴由判度支进同平章事",
+      "body": "编年记夏侯孜带平章事出领西川，户部尚书、判度支毕諴改礼部尚书并入相；新纪亦记相位更替。",
+      "impact": "毕諴早年任邠宁、昭义、河东，这次由财计官入政事堂，可沿不同阶段查读。",
+      "people": [
+        "t_yizong",
+        "t_bixian_tang",
+        "t_xiahouzi"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_bixian_tang": "入相",
+        "t_xiahouzi": "出镇西川"
+      },
+      "objects": [
+        "v297_obj_appointments",
+        "v296_obj_finance"
+      ],
+      "sources": [
+        "v297_new",
+        "v297_next",
+        "v295_bi",
+        "v296_zi"
+      ]
+    },
+    {
+      "id": "v297_era_decree",
+      "year": "咸通元年十一月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "文化",
+      "title": "懿宗郊祀后大赦，颁行咸通年号",
+      "body": "旧纪载十一月行郊庙礼，礼毕御丹凤门而赦、改元；编年同月记祀圆丘及改元。",
+      "impact": "史书已经用咸通元年统摄这一年较早的记事。年首标题与下诏的十一月都应保留。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事"
+      },
+      "objects": [
+        "v297_obj_reign_title"
+      ],
+      "sources": [
+        "v297_after",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_jiaozhi_lost",
+      "year": "咸通元年十二月（860）",
+      "sortYear": 860,
+      "kind": "历史事件",
+      "category": "军事",
+      "title": "交趾失守，安南都护李鄠奔武州",
+      "body": "编年十二月记地方力量与南诏军合而攻交趾，安南都护李鄠同监军退往武州。",
+      "impact": "和十月复取播州是两处不同事件。此后唐廷另调邻道军与安南长官，进入下一阶段。",
+      "people": [
+        "t_yizong"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事"
+      },
+      "objects": [
+        "v297_obj_southern"
+      ],
+      "sources": [
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_prince_dies",
+      "year": "咸通四年（863）",
+      "sortYear": 863,
+      "kind": "历史事件",
+      "category": "社会",
+      "title": "宗室传载夔王李滋去世",
+      "body": "《旧唐书·宣宗诸子》列夔王李滋在咸通四年去世。相关墓志著录还有奉敕撰者于琮。",
+      "impact": "这条在859年交接数年后。争储叙事与他的去世时间应分别看。",
+      "people": [
+        "t_yizong",
+        "t_lizi_kui"
+      ],
+      "peopleRoles": {
+        "t_yizong": "在位时事",
+        "t_lizi_kui": "旧纪宗室传记咸通四年卒"
+      },
+      "objects": [
+        "v297_obj_succession"
+      ],
+      "sources": [
+        "v297_princes",
+        "v297_zhi"
       ]
     }
   ],
@@ -187387,6 +189100,278 @@
         "v295_rang",
         "v296_lang"
       ]
+    },
+    {
+      "id": "v297_obj_succession",
+      "title": "李温怎样从郓王走到柩前即位",
+      "subtitle": "监国、受位与储位异记",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_lizi_kui",
+        "t_linghutao_tang",
+        "t_chao_yuanzhao"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "宣宗在位末年为何仍未正式立储\n\n李温是宣宗长子，封郓王。编年和《新唐书》又记宣宗属意夔王李滋，长幼与君意之间未能早定。本纪写到宣宗病重以后才正式出现立太子监国的公开诏令。\n\n同一个八月有两道节点\n\n《旧唐书》懿宗纪把立太子、监国与改名漼系在大中十三年八月初七，将柩前即位系于十三日。监国是代理军国事务，即位是继承皇位。分开读可知新旧两朝怎样交接。\n\n禁中传令为何留下两种裁断\n\n《新唐书》说王宗实等矫诏立郓王，《资治通鉴》则记王宗实反过来指责王归长等矫诏。两书对即位日干支也不同。公开结果可以确认，临终私命和谁改动诏书需保留各书记法。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_ann",
+        "v297_princes"
+      ]
+    },
+    {
+      "id": "v297_obj_reign_title",
+      "title": "懿宗即位以后，为何还有大中纪年",
+      "subtitle": "859年受位与860年十一月改元",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "即位当年还在大中十三年\n\n859年八月，郓王李漼继位，九月又追尊生母晁氏。两件事都在大中十三年。皇帝的年序从即位开始，正式颁行年号另有礼仪和日期。\n\n书里的咸通元年包含二月\n\n《旧唐书》宣宗纪把葬贞陵写成大中十四年二月；懿宗纪已把同一年的全段放在咸通元年之下。编年和《新唐书》也把贞陵葬事列在860年二月。年号写法有异，葬事仍在同一年。\n\n改元诏到十一月才出现\n\n旧纪记十一月郊庙礼毕御丹凤门，随后大赦、改元；编年记郊祭圆丘后赦、改元。史书用新年号统摄这一年早先月份，和改元命令的颁行时间可以同时保留。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_obj_tomb",
+      "title": "从仲山南麓读宣宗贞陵",
+      "subtitle": "葬期、陵园门阙与残存石刻",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong"
+      ],
+      "symbol": "building.columns",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "去世和安葬分别是哪一年\n\n宣宗于大中十三年八月去世，次年二月葬贞陵。《旧唐书》宣宗纪和懿宗纪分别用大中十四年、咸通元年记葬期，都指860年。贞陵的命名不意味着去世当月已经下葬。\n\n因山为陵如何识读\n\n《陕西省志·建设志》记陵在泾阳崔黄村仲山南麓，陵园四门外见成对土阙，并记录华表、翼马等地面石刻。山体、门阙与置石是此前调查可以辨认的部分。\n\n华表上哪些细节得以保存\n\n数字唐陵项目用形制比较贞陵、端陵等陵的华表，可见八棱柱身及线刻蔓草纹。现存、残损和旧志著录应分别核查。此处依据地面材料释读，地下空间尚无足够依据作细部复原。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_tomb",
+        "v297_stele",
+        "v297_ann",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_obj_treasury",
+      "title": "藩镇库有余钱，朝廷为什么仍要问来路",
+      "subtitle": "张潜奏议、衣粮与税外征派",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_cuixuan_tang",
+        "t_jiangshen_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "交任为何要报仓库盈余\n\n张潜说藩府更换长官时会上报仓库所存，朝廷把羡余多寡当作考绩的一项依据。应缴、应发与账上结余分属不同栏目，余额多只能先回答交任时库里还剩多少。\n\n他担心谁承担了多出来的数\n\n张潜问，若不超征、不减将士衣粮，盈余从何而来。他主张不加赋、不减军粮，以节宴游和省浮费所得者方可奖励。朝廷嘉纳其言，具体地方是否照办还需别证。\n\n两年后薛调又从逃户提出问题\n\n咸通元年薛调说各地征敛无度，流入聚众的有许多逃户，请禁州县税外科率并令长吏察办。两道奏议内容相接，当事人不同，能看到征派与地方秩序的关系。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_chron",
+        "v297_next"
+      ]
+    },
+    {
+      "id": "v297_obj_workshops",
+      "title": "法成讲席留下经文、分门记和手记",
+      "subtitle": "敦煌写卷的朱书题记与听讲笔记",
+      "people": [
+        "t_facheng_dunhuang",
+        "t_zhangyichao",
+        "t_hongbian_dunhuang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "经卷为何记有听讲的日子\n\n国际敦煌项目所录OA 102-MS-12的《瑜伽师地论》卷一有朱书题记，记大中九年三月十五日智惠山随学听。带经赴讲的时间可核，题记并没有写法成在这一天翻译了整部论书。\n\n分门记和手记各读什么\n\n研究将写本归为经文、分门记和手记。分门记着重分科，展开论书结构；手记多是随讲解释与问答内容。对读这些卷页，可复原僧人预抄经文、读诵和解释的若干环节。\n\n同一论书也有两种汉译\n\n《瑜伽师地论》通行汉译可见玄奘本，敦煌还存法成异译残本。题记可辨抄者和讲者，正文可核译本关系。馆藏中的不同卷次与不同文字需要逐卷分辨。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_lecture",
+        "v297_idp",
+        "v297_notes",
+        "v297_fragments"
+      ]
+    },
+    {
+      "id": "v297_obj_handoff",
+      "title": "858年的南方军镇为何接连换帅",
+      "subtitle": "岭南、湖南、宣歙与江西各有处置",
+      "people": [
+        "t_xuanzong_late",
+        "t_cuixuan_tang",
+        "t_wangshi_late"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "数地接连告乱\n\n大中十二年编年先写岭南都将囚杨发，随后有湖南逐韩悰、江西逐郑宪、宣州逐郑薰。发生地点、月份及本地当事人不同，可按方镇分别对照，不宜归结为一次跨道的共同起事。\n\n诏命亦会被封还\n\n岭南更帅时，编年记给事中萧倣封还李燧的任命制书，此后另以李承勋出镇。编者《考异》说明这段的编年推定依据。地方发生军乱、朝廷择帅和制书被封还，各有记载。\n\n宣州与江西的继任由各道协作\n\n崔铉本镇淮南，又兼宣歙并奏告宣州处置结果；江西任韦宙为观察使，年底报洪州平。编年叙事详于任命，旧纪又有康全大、毛合等异名，分条保留。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_ann",
+        "v297_chron",
+        "v297_compare"
+      ]
+    },
+    {
+      "id": "v297_obj_zhedong",
+      "title": "裘甫起事之后，浙东怎样换帅与安民",
+      "subtitle": "859年末象山、860年剡县与越州",
+      "people": [
+        "t_yizong",
+        "t_qiufu_tang",
+        "t_wangshi_late",
+        "t_xiahouzi"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "前后两年发生在哪些地方\n\n大中十三年十二月，编年写裘甫攻取象山，局势扩至剡县。次年正月裘甫入剡县后开库募人，州县文书与编年所载兵数不宜等同人口统计。两唐书也有仇甫一名。\n\n赴任与实际交政有时间差\n\n郑祗德先向邻道请援，夏侯孜后荐前安南都护王式。编年接记三月王式入对、四月到越州交政，任命和接办当地事务是两个步骤。\n\n裘甫被擒与京师处置还隔一段\n\n编年载裘甫六月被擒，八月至长安处置；新纪也列八月。旧纪把王式平浙东概记于二月条下。三种时间可分别对照，不以平定一词替代各项经过。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "id": "v297_obj_relief",
+      "title": "战时县仓怎样同时关系到军粮和民食",
+      "subtitle": "徐泗水灾、浙东开仓与禁止额外科率",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_wangshi_late",
+        "t_qiufu_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "徐泗大水后的数字是什么\n\n大中十二年编年记河南、河北与淮南发生水灾，徐、泗特别严重，称数万家受淹。这是传世记事中的量级，找不到逐州逐户清册时，应留其奏报性质。\n\n王式为什么主张给贫户粮食\n\n浙东军费和军粮吃紧，王式到任却令诸县开仓赈贫。编年记其解释，饥民得到口粮便可减少走投无路者。此为主事者自己的理由，实际开仓数量和受助各县未一一列出。\n\n税外科率与饥民处境\n\n薛调随后请禁税外征派，指出地方加征与居民逃散有关。要看一地百姓如何受影响，仓廪、征派和安置是三类材料。855年的差科簿则属于此前对常规差役的规定。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v296_chron"
+      ]
+    },
+    {
+      "id": "v297_obj_southern",
+      "title": "安南与南诏的关系为何在两朝之间转紧",
+      "subtitle": "王式到任、告哀使节与播州",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_wangshi_late",
+        "t_ducong_tang"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "安南的边地供给先有问题\n\n编年把罢林西原防冬兵、边地归附改变和858年安南受扰连在一起。《考异》引《蛮书》说罢戍发生更早，亦辨旧纪所指进攻一方。史料对军镇失序的解释有差异。\n\n同一时期两边都有丧事\n\n宣宗身故后唐遣告哀使，南诏丰祐也已去世，酋龙继位。编年写告哀、吊祭和新王册礼没有接上。史书还记成都接待入贡人员和在蜀学习者的开支此前已经使双方争执。\n\n播州与交趾不能并成一次失守\n\n859年新纪载南诏攻陷播州，编年记酋龙自行建号；860年李鄠复取播州，年末交趾又受攻而失。两地所在与前后控制者不同，安南之后的求援应接着次年读。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_ann",
+        "v297_chron",
+        "v297_compare",
+        "v297_next",
+        "v297_new",
+        "v267_nanzhao"
+      ]
+    },
+    {
+      "id": "v297_obj_scholar",
+      "title": "后朝怎样重审李德裕的旧处置",
+      "subtitle": "刘邺上言与860年复官赠官",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_lideyu"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "宣宗初的数次贬任\n\n会昌时李德裕参与军政，宣宗即位后先后改任地方及分司机关，覆按吴湘案后再贬，最终卒于崖州。每次迁谪可循任命条核对，身后复官并未抹掉这些任职事实。\n\n懿宗朝的奏议具体请求什么\n\n咸通元年九月刘邺上言其家在贬逐后的处境，又称李德裕父子任相有成效，请身后予以荣典。编年十月载复太子少保、卫国公，赠左仆射。\n\n复官与案件复查有哪些边界\n\n本条有依奏追复官爵的记载，未见逐条翻案的判词。它能反映新朝对前朝大臣的重新评价，若要判断原案各方责任，还须看先前的覆按、奏章和列传。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_next",
+        "v297_after",
+        "v297_ann"
+      ]
+    },
+    {
+      "id": "v297_obj_appointments",
+      "title": "两朝交替时，宰相日期为何在史书中不齐",
+      "subtitle": "蒋伸、杜审权与兼任差遣",
+      "people": [
+        "t_xuanzong_late",
+        "t_yizong",
+        "t_jiangshen_tang",
+        "t_dushenquan",
+        "t_linghutao_tang",
+        "t_baiminzhong"
+      ],
+      "symbol": "doc.text",
+      "image": null,
+      "dynasties": [
+        "tang"
+      ],
+      "body": "蒋伸在宣宗朝何时议政\n\n编年大中十二年十二月载蒋伸入相，旧纪十三年四月又载翰林学士承旨、兵部侍郎蒋伸同平章事。两条以不同官衔写入，保留各自月年，不把四月写成无异记的初任。\n\n杜审权在新朝官职怎样写\n\n编年与新纪在859年十二月载杜审权入相，旧纪把该月写为出镇河中，至860年二月另列召任、入相。本传又系于咸通三年。几套材料可按任命、实任和官衔原文分别查。\n\n留任与出镇也在这个冬天发生\n\n令狐绹在宣宗末摄冢宰，懿宗初仍知政事，此后出镇河中；编年还载白敏中由荆南回到中枢。职衔暂留和继续在京处置政务各有不同。",
+      "note": "",
+      "hasReadingSections": true,
+      "sources": [
+        "v297_chron",
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v297_jiang",
+        "v297_du"
+      ]
     }
   ],
   "sequence": [
@@ -187725,7 +189710,7 @@
       "id": "t_20",
       "person": "t_yizong",
       "years": "859—873",
-      "transition": "宣宗死后由宦官拥立",
+      "transition": "先立郓王监国，后于宣宗柩前即位",
       "eraLabel": "咸通"
     },
     {
@@ -191044,15 +193029,20 @@
     {
       "id": "v61_tomb_zhenling",
       "person": "t_xuanzong_late",
-      "title": "贞陵",
+      "title": "唐宣宗贞陵",
       "area": "陕西 · 唐十八陵",
-      "location": "陕西泾阳县仲山",
-      "status": "唐宣宗李忱陵号为贞陵。",
-      "body": "贞陵属于晚唐仍持续营建的帝陵。宣宗朝常被后世概括为短暂振作，陵寝材料只能说明礼制与营建的延续，不能单独证明政治已经恢复到盛唐状态。",
-      "note": "晚唐诸陵保存和调查程度不一；地点采用文保通行归属，细部不作过度复原。",
+      "location": "陕西泾阳仲山南麓，崔黄村一带",
+      "status": "宣宗卒于859年八月，860年二月葬于贞陵。",
+      "body": "《旧唐书》宣宗本纪称大中十四年二月葬贞陵，懿宗本纪将同月列在咸通元年。两种纪年都指860年二月，改元诏另见该年十一月。\n\n《陕西省志·建设志》著录贞陵因山为陵，四门前有相对的土阙，并录华表、翼马等遗存。数字唐陵项目据残存石刻比较贞陵与建陵、端陵等陵华表，记录贞陵八棱柱面有线刻蔓草。\n\n陵寝信息据葬期和地面遗存整理。陵园历经损毁，旧志石刻数和今日保存情形应随各次调查分别核对。",
+      "note": "关中唐十八陵之一。墓室内部未据地面遗存复原。",
       "sources": [
         "v61_shaanxi_tombs",
-        "v43t_jts18b"
+        "v43t_jts18b",
+        "v297_tomb",
+        "v297_stele",
+        "v297_ann",
+        "v297_after",
+        "v297_new"
       ]
     },
     {
@@ -195132,6 +197122,36 @@
       "sources": [
         "v294_ling",
         "v294_ling_new"
+      ]
+    },
+    {
+      "from": "t_lizi_kui",
+      "to": "t_xuanzong_late",
+      "kind": "father",
+      "note": "《旧唐书·宣宗诸子》记夔王李滋。",
+      "sources": [
+        "v297_princes",
+        "v297_chron"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_chao_yuanzhao",
+      "kind": "mother",
+      "note": "《旧唐书·懿宗本纪》记生母晁氏。",
+      "sources": [
+        "v297_after",
+        "v297_new",
+        "v297_women"
+      ]
+    },
+    {
+      "from": "t_wanshou_princess",
+      "to": "t_chao_yuanzhao",
+      "kind": "mother",
+      "note": "《新唐书·元昭晁皇后》载她生郓王和万寿公主。",
+      "sources": [
+        "v297_women"
       ]
     }
   ],
@@ -216739,7 +218759,13 @@
         "v293_tibet",
         "v293_cave156",
         "v293_cave17",
-        "v293_later"
+        "v293_later",
+        "v297_chron",
+        "v297_next",
+        "v296_chron",
+        "v297_ann",
+        "v297_after",
+        "v297_new"
       ],
       "sections": [
         {
@@ -216912,6 +218938,48 @@
             "v293_ann",
             "v293_later"
           ]
+        },
+        {
+          "id": "t_xuanzong_late_v297_1",
+          "title": "大中后期怎样评议地方的盈余",
+          "text": "858年南方多镇告乱，张潜称交任以羡余多为考绩，容易促使地方增敛、减军粮。他提议只有节减游宴和浮费所得才应奖励。此前县制差科簿、州检署轮差，后来懿宗朝又禁税外科率。三条议论可接起来读，效果仍各需地方证据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_cuixuan_tang",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_surplus_plea",
+            "v296_labor_register",
+            "v297_surtax"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_next",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_xuanzong_late_v297_2",
+          "title": "病重之后留下多少可核的传位材料",
+          "text": "宣宗多月不能视朝，史书又记未早议定长子与所爱皇子之间的名位。旧纪列公开宣遗诏日期，新纪和编年对宫中私命及矫诏各有交代。宣宗去世、郓王监国、改名、柩前即位可以分开读，不能由其中一书记叙独定全部细节。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_lizi_kui",
+            "t_linghutao_tang"
+          ],
+          "events": [
+            "v297_death_xuan",
+            "v297_regent",
+            "v297_enthronement"
+          ],
+          "sources": [
+            "v297_ann",
+            "v297_after",
+            "v297_new",
+            "v297_chron"
+          ]
         }
       ]
     },
@@ -216920,7 +218988,12 @@
       "title": "李漼：懿宗",
       "dek": "咸通时期的战争、戍卒负担与宫廷耗费并存，庞勋兵变和南诏战事显露统治成本。",
       "sources": [
-        "v43t_jts19a"
+        "v43t_jts19a",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_ann",
+        "v297_next"
       ],
       "sections": [
         {
@@ -216937,6 +219010,71 @@
           "people": [
             "t_xuanzong_late",
             "t_baiminzhong"
+          ]
+        },
+        {
+          "id": "t_yizong_v297_1",
+          "title": "从郓王李温到大中十三年即位",
+          "text": "懿宗为宣宗长子，本名温，受封郓王。依旧纪，859年八月七日立太子监国并改名漼，十三日柩前即位。另两书记日干支有异，且对内廷矫诏的归责不同。公开继位结果明确，临终命令需保留各书异记。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lizi_kui",
+            "t_chao_yuanzhao"
+          ],
+          "events": [
+            "v297_regent",
+            "v297_enthronement",
+            "v297_two_empresses"
+          ],
+          "sources": [
+            "v297_after",
+            "v297_new",
+            "v297_chron"
+          ]
+        },
+        {
+          "id": "t_yizong_v297_2",
+          "title": "即位、葬先帝和改元为什么跨年",
+          "text": "即位当年仍用大中。860年二月安葬宣宗，旧纪前后两卷分别称大中十四年和咸通元年。到十一月，旧纪才写郊礼后在丹凤门赦天下、改元。史书以咸通纪年统摄同一年的较早事目，不能据此把即位时日移到改元当天。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_linghutao_tang"
+          ],
+          "events": [
+            "v297_enthronement",
+            "v297_zhenling_burial",
+            "v297_era_decree"
+          ],
+          "sources": [
+            "v297_ann",
+            "v297_after",
+            "v297_next",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_yizong_v297_3",
+          "title": "早期浙东与南方为何分别读",
+          "text": "裘甫起事始于大中末，次年王式整顿地方、开县仓，薛调奏请禁税外征派。南诏与安南方面则有丰祐去世、告哀使争执、播州分合与交趾失守。两地同在新朝初期，影响地方秩序的因素并不一样。",
+          "kind": "史实与解读",
+          "people": [
+            "t_qiufu_tang",
+            "t_wangshi_late",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v297_xiangshan",
+            "v297_open_granaries",
+            "v297_surtax",
+            "v297_bozhou_retake",
+            "v297_jiaozhi_lost"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_next",
+            "v297_new"
           ]
         },
         {
@@ -390226,6 +392364,884 @@
         "v296_chron",
         "v296_kiln"
       ]
+    },
+    {
+      "person": "t_lizi_kui",
+      "title": "夔王李滋为何没有成为储君",
+      "dek": "宣宗晚年一度属意的皇子。859年即位的是其兄郓王李温；李滋到咸通四年才去世，列传与墓志著录可对照。",
+      "sources": [
+        "v297_princes",
+        "v297_chron",
+        "v297_new",
+        "v297_zhi",
+        "v295_ann_new",
+        "v297_after",
+        "v297_ann"
+      ],
+      "sections": [
+        {
+          "id": "t_lizi_kui_v297_1",
+          "title": "会昌六年获封夔王",
+          "text": "《旧唐书》在宣宗诸子条下记李滋在会昌六年封夔王，封王在宣宗即位之年。太子和亲王的名位有别。郓王李温同是宣宗之子，后来进入储位的也是他。两人的公开名位可按获得爵号与立储的文书分时核对。诸王封号在宗室传中各有条目，也同后来能否监国无必然关系。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_reserve_dilemma"
+          ],
+          "sources": [
+            "v297_princes",
+            "v295_ann_new",
+            "v297_after"
+          ]
+        },
+        {
+          "id": "t_lizi_kui_v297_2",
+          "title": "储位何以久未确定",
+          "text": "《新唐书》懿宗纪和《资治通鉴》都说宣宗喜欢夔王，有意让他继位。李温是长子，官书记载宣宗因长幼次序没有及早定储。现有材料留下史家所述的意向，还须同大中末公开的立太子和监国诏合读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_reserve_dilemma",
+            "v297_emperor_ailing"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_new",
+            "v297_ann"
+          ]
+        },
+        {
+          "id": "t_lizi_kui_v297_3",
+          "title": "病中传令哪些地方有异",
+          "text": "《新唐书》写宣宗病笃时将立夔王的事交付王归长、马公儒、王居方等，接着指王宗实方面矫诏。编年把王宗实入宫后指责另一方矫诏的说法也保存下来。双方是否持有可核真伪的文书，今日难以完整重建。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_death_xuan",
+            "v297_regent",
+            "v297_enthronement"
+          ],
+          "sources": [
+            "v297_new",
+            "v297_chron",
+            "v297_after"
+          ]
+        },
+        {
+          "id": "t_lizi_kui_v297_4",
+          "title": "公开改名和即位属于李温",
+          "text": "旧纪在859年八月初七记郓王监国并改名李漼，十三日柩前即位。另两书对即位日干支有异。夔王在这两道公开制度中没有获得太子或皇帝的记录，读家族页时应当由父子、兄弟线索辨清两个名字。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_regent",
+            "v297_enthronement"
+          ],
+          "sources": [
+            "v297_after",
+            "v297_new",
+            "v297_chron",
+            "v297_princes"
+          ]
+        },
+        {
+          "id": "t_lizi_kui_v297_5",
+          "title": "他何时在宗室传中去世",
+          "text": "《旧唐书》卷一百七十五列夔王滋卒于咸通四年。这是863年，距大中末储位争议已数年。因此可以把他的身后记载接在懿宗朝，而不会和当年内廷官员受处置的记录混同。关于死因，所据宗室条没有详述。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_prince_dies"
+          ],
+          "sources": [
+            "v297_princes",
+            "v297_chron",
+            "v297_zhi"
+          ]
+        },
+        {
+          "id": "t_lizi_kui_v297_6",
+          "title": "墓志与本纪各能回答什么",
+          "text": "整理资料著录奉敕撰写的《唐故夔王墓志》，列志主李滋、撰者为驸马于琮。本纪重点在皇位交接，墓志是为身故宗室所作，记录人、爵与葬礼另有侧重。核对时宜看录文、撰者题署，并区分碑文称谓与官书所列排行。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_prince_dies",
+            "v297_reserve_dilemma"
+          ],
+          "sources": [
+            "v297_zhi",
+            "v297_princes",
+            "v297_chron"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_jiangshen_tang",
+      "title": "蒋伸如何从史馆进入两朝政事堂",
+      "dek": "字大直。先任史馆修撰，后入翰林、判户部。宣宗末入相，懿宗即位后仍知政事，后出镇河中。",
+      "sources": [
+        "v297_jiang",
+        "v297_chron",
+        "v297_ann",
+        "v297_after",
+        "v296_ann",
+        "v297_new",
+        "v297_next"
+      ],
+      "sections": [
+        {
+          "id": "t_jiangshen_tang_v297_1",
+          "title": "蒋氏几代为何见于史馆",
+          "text": "蒋伸字大直，进士出身。《新唐书》将他附在蒋乂之后，并写蒋氏成员相继历任史馆，旧时称蒋氏日历。蒋伸由右补阙兼史馆修撰，后来兼知制诰。修纂前朝记载与撰写当朝命令是两类文职。传把他兼史馆修撰系于大中二年。他的兄弟蒋偕则在大中八年参与修撰《文宗实录》，两人的史馆履历可以分别查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_weiao"
+          ],
+          "events": [
+            "v297_jiang_appointments",
+            "v295_wenzong_records"
+          ],
+          "sources": [
+            "v297_jiang"
+          ]
+        },
+        {
+          "id": "t_jiangshen_tang_v297_2",
+          "title": "幕府与财赋履历怎样衔接",
+          "text": "白敏中领邠宁时曾表荐蒋伸自副，蒋伸随后又在中央知户部侍郎。大中九年入翰林，后来为承旨、兵部侍郎并判户部。幕府经历、翰林近职和财计差遣不必相互排斥，年月宜随本传和官书对照。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v296_xiahou_accounts",
+            "v297_jiang_appointments"
+          ],
+          "sources": [
+            "v297_jiang",
+            "v297_chron",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_jiangshen_tang_v297_3",
+          "title": "为何在御前谈官赏过易",
+          "text": "编年和本传都记宣宗问政，蒋伸谈爵赏容易使人图侥幸。本传写皇帝反复召留与问话。它提供史家关于信任形成的叙述，不能凭这段对话恢复所有宰相人选的排序。任命仍应按两处有纪年的文字阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_cuishenzhi"
+          ],
+          "events": [
+            "v297_jiang_appointments",
+            "v297_jiang_ann"
+          ],
+          "sources": [
+            "v297_jiang",
+            "v297_chron"
+          ]
+        },
+        {
+          "id": "t_jiangshen_tang_v297_4",
+          "title": "宣宗末两书如何写入相",
+          "text": "《资治通鉴》把蒋伸同平章事列在大中十二年十二月，称兵部侍郎、判户部。旧纪十三年四月以翰林承旨、兵部侍郎等不同衔记之。本传还记四月后解除户部并加中书侍郎，入相与罢兼差各有线索。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_dushenquan"
+          ],
+          "events": [
+            "v297_jiang_appointments",
+            "v297_jiang_ann"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_ann",
+            "v297_jiang"
+          ]
+        },
+        {
+          "id": "t_jiangshen_tang_v297_5",
+          "title": "懿宗登极后缘何仍任中枢",
+          "text": "宣宗去世后，旧纪记蒋伸与令狐绹、萧邺、夏侯孜等继续知政事。本传另见兼刑部尚书、监修国史。改朝时并未同时更换全部宰辅。以史馆起步的蒋伸，再次以宰相身份领修国史，职衔已不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_linghutao_tang",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v297_ministers_continue",
+            "v297_bai_returns"
+          ],
+          "sources": [
+            "v297_after",
+            "v297_jiang",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_jiangshen_tang_v297_6",
+          "title": "出任河中后的相衔",
+          "text": "蒋伸后来出领河中，仍带同中书门下平章事。本传将之系咸通二年，编年在三年正月列其出镇，任月与年仍可分别引用。继历宣武、分司东都、任华州，最终获准致仕。地方任事与在京知政事各有阶段。本传称其卒后赠太尉，身后追赠与在河中实任的节度使也须分别读。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiaoye_tang"
+          ],
+          "events": [
+            "v297_ministers_continue"
+          ],
+          "sources": [
+            "v297_next",
+            "v297_jiang"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_dushenquan",
+      "title": "杜审权的贡举、入相与浙西转饷",
+      "dek": "字殷衡。由地方幕府历中书舍人、礼部贡举和陕虢观察，其入相月年须对读本纪与列传。",
+      "sources": [
+        "v297_du",
+        "v297_chron",
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v296_ann"
+      ],
+      "sections": [
+        {
+          "id": "t_dushenquan_v297_1",
+          "title": "杜氏家世之外怎样入仕",
+          "text": "杜审权字殷衡，京兆人。旧传载其父杜元绛，伯父杜元颖也曾入相。审权先登进士，任江西观察判官，再以书判拔萃入京任拾遗、补阙。进士、幕职、官员补选是先后的经历，不能用门第替代这些实际任命。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_duyuanying"
+          ],
+          "events": [
+            "v297_du_hubu",
+            "v297_du_new_record"
+          ],
+          "sources": [
+            "v297_du"
+          ]
+        },
+        {
+          "id": "t_dushenquan_v297_2",
+          "title": "从拟诏到主礼部贡举",
+          "text": "大中初他历司勋官，后知制诰、为中书舍人。旧纪大中十年九月命他知贡举。传又写次年取士三十人，很多后来显达。试官取得任命、举行考试和考生之后的仕历是三种材料，不能据后人名位倒推当年的选试标准。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_lijingrang"
+          ],
+          "events": [
+            "v296_exam_review",
+            "v297_du_hubu"
+          ],
+          "sources": [
+            "v297_du",
+            "v296_ann"
+          ]
+        },
+        {
+          "id": "t_dushenquan_v297_3",
+          "title": "陕虢赴户部做了什么转换",
+          "text": "他任礼部侍郎，继出领陕虢观察。《旧唐书》大中十三年正月载由陕虢入判户部。礼部贡举负责选举考试，陕虢所管是地方，户部又涉及财计。旧纪还在大中十一年九月另列他赴陕州的官衔，和此前任礼部侍郎、其后回朝判户部各有文字可查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v297_du_hubu"
+          ],
+          "sources": [
+            "v297_du",
+            "v297_ann"
+          ]
+        },
+        {
+          "id": "t_dushenquan_v297_4",
+          "title": "入相条文为何前后相差数年",
+          "text": "编年和新纪859年十二月载杜审权入相，旧纪十二月却记河中，至次年二月写召还拜相。本传又记咸通三年。不同记载所列任职和时间应同时提供，分别确认首次相命、随后迁官或史传合叙，避免为求整齐定一日期。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_linghutao_tang",
+            "t_baiminzhong"
+          ],
+          "events": [
+            "v297_du_new_record",
+            "v297_du_old_record"
+          ],
+          "sources": [
+            "v297_after",
+            "v297_chron",
+            "v297_new",
+            "v297_du"
+          ]
+        },
+        {
+          "id": "t_dushenquan_v297_5",
+          "title": "罢相后为何又管浙西粮运",
+          "text": "列传写他后来离中枢赴镇海，治润州，领苏、杭、常等州。庞勋据徐、泗期间，他同令狐绹、崔铉等奉诏应对，传中强调浙西饷运相续。读府镇时，出兵与保证运送粮饷各有功用，也分别留下记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_linghutao_tang",
+            "t_cuixuan_tang"
+          ],
+          "events": [
+            "v297_du_old_record",
+            "v43t_pangxun"
+          ],
+          "sources": [
+            "v297_du"
+          ]
+        },
+        {
+          "id": "t_dushenquan_v297_6",
+          "title": "兼衔说明了哪种责任",
+          "text": "地方节度使可以带检校官或同平章事。杜审权的陕虢、河中、镇海履历要以驻地及实际差遣辨认，不宜把一切高位称号都当成在长安处理政务。由他曾监贡举、判户部和在浙西馈运，可以分读晚唐朝廷与方镇的协作。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_jiangshen_tang"
+          ],
+          "events": [
+            "v297_du_hubu",
+            "v297_du_old_record"
+          ],
+          "sources": [
+            "v297_du",
+            "v297_chron",
+            "v297_after"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_wangshi_late",
+      "title": "王式在安南和浙东接手了哪些事务",
+      "dek": "在安南有恢复上供、重通使者的记载。咸通初受命接掌浙东，曾令县仓赈济贫乏。",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new",
+        "v297_wang_study",
+        "v297_wang",
+        "v297_compare"
+      ],
+      "sections": [
+        {
+          "id": "t_wangshi_late_v297_1",
+          "title": "王氏家世与最早可核的任命",
+          "text": "传世王氏列传把王式列在王起名下。中央研究院历史语言研究所黄清连对比王播神道碑、王龟墓志等，指出父系记法有分歧。行迹上，编年可明确看到858年王式由康王傅、分司出任安南都护。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_wang_annam"
+          ],
+          "sources": [
+            "v297_wang",
+            "v297_wang_study",
+            "v297_chron"
+          ]
+        },
+        {
+          "id": "t_wangshi_late_v297_2",
+          "title": "安南上供与地方事务如何恢复",
+          "text": "编年称安南饥乱相继，长期未上供，王式任内复行贡赋、给犒赏，又重通占城与真腊使节。材料保留的是在任政事的概述，具体数额与办理日期不能一概推算。安南边事与他后来赴浙东的任命分别有记录。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_wang_annam",
+            "v297_wang_tribute",
+            "v297_southern_border"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_compare"
+          ]
+        },
+        {
+          "id": "t_wangshi_late_v297_3",
+          "title": "朝廷为什么让他到越州",
+          "text": "浙东告急，郑祗德向邻道请援。夏侯孜荐前安南都护王式，编年记三月他在朝议支援及其开销，四月至越州接印交政。任命、新主官抵达和接手城中具体事务之间相隔一段，可见诏命何时在地方落实。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiahouzi",
+            "t_qiufu_tang"
+          ],
+          "events": [
+            "v297_wang_zhe"
+          ],
+          "sources": [
+            "v297_next",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_wangshi_late_v297_4",
+          "title": "开仓是否会减少军粮",
+          "text": "史书保存王式到任后命诸县开仓赈贫的故事。当地有人以军粮急为由不赞同。王式后来称给饥者以口粮，能减少居民因困窘走入聚众。理由属于主事者自述，所读文字未留下各县出粮和给付名单。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_qiufu_tang"
+          ],
+          "events": [
+            "v297_open_granaries",
+            "v297_surtax"
+          ],
+          "sources": [
+            "v297_next"
+          ]
+        },
+        {
+          "id": "t_wangshi_late_v297_5",
+          "title": "六月报告和八月结案各记什么",
+          "text": "编年记录六月擒获裘甫，随后由越州遣送长安；八月才在京师处置。旧纪把平浙东的结果概写在二月项下。将两个端点按编年分别列出，读者可同时核对地方接办、俘获、京师结案并非一事。编年在八月附录朝廷给王式的加官和诸将所获赏赐，以另一种记录呈现收尾。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_qiufu_tang"
+          ],
+          "events": [
+            "v297_qiu_captured",
+            "v297_qiu_judgement"
+          ],
+          "sources": [
+            "v297_next",
+            "v297_after",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_wangshi_late_v297_6",
+          "title": "地方秩序的其他证据在哪里",
+          "text": "王式所涉安南与浙东，一处留下上供与通使，一处留下州县开仓与军务。朝廷在浙东事中又听薛调请禁税外科率，反映地方争议还有财政的一面。立场各异的奏报与史家转述可互看，民户实际负担仍要另查。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v297_wang_tribute",
+            "v297_open_granaries",
+            "v297_surtax"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_next"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_qiufu_tang",
+      "title": "裘甫起事如何波及浙东州县",
+      "dek": "编年作裘甫，两唐书相关条目作仇甫。其众由象山、剡县一带扩大，后被王式所部擒送京师。",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new",
+        "v296_chron"
+      ],
+      "sections": [
+        {
+          "id": "t_qiufu_tang_v297_1",
+          "title": "裘甫和仇甫为什么都是检索线索",
+          "text": "《资治通鉴》在大中末及咸通初多写裘甫，两唐书懿宗相关条目则写仇甫。名字异写对应同一场浙东起事。可分别核对时间、地点及浙东观察使的姓名；现有官书对其籍贯、职业和早年经历没有留下同样详细的材料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangshi_late"
+          ],
+          "events": [
+            "v297_xiangshan",
+            "v297_shan_entered"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_next",
+            "v297_after",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_qiufu_tang_v297_2",
+          "title": "先见于象山，再进入剡县",
+          "text": "大中十三年末，官书写危及象山与明州一带、渐逼剡县。次年开春，又载裘甫入剡、开库招募。该地的遭遇同前几年李讷被逐之后的方镇变化各有前因，不能把855年的军乱直接写成裘甫起事的同一阶段。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_line_tang"
+          ],
+          "events": [
+            "v297_xiangshan",
+            "v297_shan_entered",
+            "v296_zhedong_mutiny"
+          ],
+          "sources": [
+            "v297_chron",
+            "v297_next",
+            "v296_chron"
+          ]
+        },
+        {
+          "id": "t_qiufu_tang_v297_3",
+          "title": "何以有人聚集到其部下",
+          "text": "编年写开府库、募人，称有数千乃至数万之众，但这是史书所录量级。薛调另从征派、逃户角度解释居民处境，王式又从口粮着眼。参与者可能来自多处，应保留史料的说话人，不凭一条奏议归纳所有人的行动。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangshi_late"
+          ],
+          "events": [
+            "v297_shan_entered",
+            "v297_surtax",
+            "v297_open_granaries"
+          ],
+          "sources": [
+            "v297_next"
+          ]
+        },
+        {
+          "id": "t_qiufu_tang_v297_4",
+          "title": "有年号和印名的记录意味着什么",
+          "text": "《资治通鉴》载裘甫称天下都知兵马使，另用罗平年号、天平印名。称号、年号和印名说明编年如何记其组织扩张，现存材料中并无可逐日对照的自立政权政令，不能直接按史书的数字重建所辖版图。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangshi_late"
+          ],
+          "events": [
+            "v297_shan_entered"
+          ],
+          "sources": [
+            "v297_next"
+          ]
+        },
+        {
+          "id": "t_qiufu_tang_v297_5",
+          "title": "浙东地方官做了哪些处置",
+          "text": "郑祗德向邻道求援，夏侯孜荐王式，后来王式抵越州接事。编年在战争叙述中同时记县仓发粮和请求禁止额外科率。这些是不同人的任命、地方开仓及谏议，能显示一些进入战事叙述的居民生活问题。编年还提到越州有人准备舟船、裹粮拟避，记下普通住户在军报之间的另一种动向。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangshi_late",
+            "t_xiahouzi"
+          ],
+          "events": [
+            "v297_wang_zhe",
+            "v297_open_granaries",
+            "v297_surtax"
+          ],
+          "sources": [
+            "v297_next",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_qiufu_tang_v297_6",
+          "title": "何时被擒，何时在京结案",
+          "text": "编年在六月记裘甫被擒，由越州送京；八月记抵长安后被处置。新纪也列八月，旧纪则在二月一段概记平浙东。若想对照相关年份，可先把军报结语与有月日的经过分开，再看旧县、县仓和逃户的后续。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wangshi_late"
+          ],
+          "events": [
+            "v297_qiu_captured",
+            "v297_qiu_judgement"
+          ],
+          "sources": [
+            "v297_next",
+            "v297_after",
+            "v297_new"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_chao_yuanzhao",
+      "title": "晁氏如何由王邸旧人被追尊为元昭皇太后",
+      "dek": "早年入宣宗王邸，宣宗即位后为美人。大中年间身故获赠昭容，懿宗即位以后追尊为元昭皇太后。",
+      "sources": [
+        "v297_women",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_ann"
+      ],
+      "sections": [
+        {
+          "id": "t_chao_yuanzhao_v297_1",
+          "title": "从王邸到宣宗宫中",
+          "text": "《新唐书》后妃传说晁氏早年进入王邸，宣宗即位任她为美人。传中明确说其家世不详。旧纪能核她是懿宗生母，却未详载入邸的年龄、地点和亲属身份，读她的早年只可依据这一段有限文字。旧纪另给出懿宗生于太和七年十一月十四日、出生地为藩邸，所记是儿子的生辰。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_two_empresses"
+          ],
+          "sources": [
+            "v297_women",
+            "v297_after"
+          ]
+        },
+        {
+          "id": "t_chao_yuanzhao_v297_2",
+          "title": "谁把她的子女写入墓铭",
+          "text": "后妃传记晁氏生郓王李温和万寿公主，大中年间去世，赠昭容。朝廷命翰林学士萧寘撰铭，这一身后文书保留了子女身份的文字。亲缘可与懿宗本纪所记生母互核，公主的婚姻及郓王即位则各有其他史料。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_wanshou_princess"
+          ],
+          "events": [
+            "v297_regent",
+            "v297_two_empresses"
+          ],
+          "sources": [
+            "v297_women",
+            "v297_after"
+          ]
+        },
+        {
+          "id": "t_chao_yuanzhao_v297_3",
+          "title": "郓王出阁为何影响身世议论",
+          "text": "后妃传写郓王居外而另几位皇子在内院，懿宗即位后有人议论排行。传文还记萧寘以此前所撰铭辞示外廷。铭辞内容在此由史家转述，仍可看见文臣怎样援母族和宗室文书回应继位议论。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_lizi_kui"
+          ],
+          "events": [
+            "v297_reserve_dilemma",
+            "v297_regent",
+            "v297_enthronement"
+          ],
+          "sources": [
+            "v297_women",
+            "v297_after",
+            "v297_chron",
+            "v297_new"
+          ]
+        },
+        {
+          "id": "t_chao_yuanzhao_v297_4",
+          "title": "昭容和皇太后为何见于不同段",
+          "text": "晁氏身故后先赠昭容。旧纪大中十三年九月才记懿宗追尊生母为太后，谥元昭。后妃传将后来的追尊继续写到配享与亲属加官，还说按亲等授官。宗室礼制与外家获官均记在追尊之后。不能从太后称号倒推她在宣宗任内已在宫中有此地位。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_two_empresses"
+          ],
+          "sources": [
+            "v297_women",
+            "v297_after"
+          ]
+        },
+        {
+          "id": "t_chao_yuanzhao_v297_5",
+          "title": "郑氏与晁氏的尊号怎么区分",
+          "text": "同年宣宗生母郑氏受尊为太皇太后，懿宗生母晁氏身后受尊为皇太后。两道尊号各自有时间，亲缘也不同。郑氏是懿宗祖母，晁氏是生母；列传称孝明与元昭，依各自谥号可以在宗庙记载中辨认。",
+          "kind": "史实与解读",
+          "people": [
+            "t_yizong",
+            "t_zheng_xiaoming"
+          ],
+          "events": [
+            "v297_two_empresses"
+          ],
+          "sources": [
+            "v297_after",
+            "v297_new",
+            "v297_chron",
+            "v297_women"
+          ]
+        },
+        {
+          "id": "t_chao_yuanzhao_v297_6",
+          "title": "庆陵与宣宗庙留下哪些名目",
+          "text": "后妃传记晁氏之主配享宣宗庙，另为她的陵寝称庆陵并置宫寝。庙中祭祀与陵园命名同出身后礼遇，各有用途。宣宗葬贞陵又有独立纪年。现仅循传世文献解释庆陵其名，相关遗址和内部形制仍须考古证据。",
+          "kind": "史实与解读",
+          "people": [
+            "t_xuanzong_late",
+            "t_yizong"
+          ],
+          "events": [
+            "v297_two_empresses",
+            "v297_zhenling_burial"
+          ],
+          "sources": [
+            "v297_women",
+            "v297_ann",
+            "v297_after"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "t_facheng_dunhuang",
+      "title": "法成的敦煌讲席怎样留下几种写本",
+      "dek": "生活于吐蕃统治河西至归义军初期，通晓梵、汉、藏文。敦煌保存其译本及听讲者的分门记、手记。",
+      "sources": [
+        "v297_lecture",
+        "v297_notes",
+        "v297_idp",
+        "v297_fragments",
+        "v297_transmission"
+      ],
+      "sections": [
+        {
+          "id": "t_facheng_dunhuang_v297_1",
+          "title": "为什么称他为翻译僧和讲经僧",
+          "text": "法成活跃于吐蕃统治河西及归义军初期。研究据相关汉、藏文写本，称他通晓梵、汉、藏文。可以从译文核对语言交流，也能从听讲笔记读到他在沙州向僧众讲论。译著写成和寺中开讲两个环节证据不同。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_lecture",
+            "v297_fragments"
+          ]
+        },
+        {
+          "id": "t_facheng_dunhuang_v297_2",
+          "title": "朱书题记是哪位听众留下的",
+          "text": "国际敦煌项目目录著录OA 102-MS-12的《瑜伽师地论》卷一，卷首尾有卷题，并存朱书题记，记大中九年三月十五日智惠山随学听。目录把该经文辨为法成异译。题记的人名和日期，提供了观察听讲过程的线索。目录还指出，同一听众有一份同文抄本曾由僧人悟真收藏。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_idp",
+            "v297_lecture"
+          ]
+        },
+        {
+          "id": "t_facheng_dunhuang_v297_3",
+          "title": "经文可以先抄再带进讲席",
+          "text": "浙江大学学报论文将若干写本互相对读，认为听讲者有提前抄好经文再赴讲的做法，讲时依次读诵、解题、科分、解释。写本可见同一阶段的经文本与笔记，这些实际遗存帮助理解讲论活动不只发生在口头。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_lecture",
+            "v297_idp",
+            "v297_notes"
+          ]
+        },
+        {
+          "id": "t_facheng_dunhuang_v297_4",
+          "title": "分门记给结构，手记保留释义",
+          "text": "分门记将经论按讨论层次整理，帮助僧人辨明从哪一部转到哪一部；手记多保存具体词义和讲解。国家图书馆著录的福惠写卷提示抄录、讲授与以后传藏分别涉及不同人。题名相近的卷页也要逐卷查卷次。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_lecture",
+            "v297_notes"
+          ]
+        },
+        {
+          "id": "t_facheng_dunhuang_v297_5",
+          "title": "玄奘译本怎样参与对照",
+          "text": "同一种论书可有不同的汉译。国际敦煌项目把智惠山所抄本和玄奘译文相应处列作可对照的资料。张涌泉讨论敦煌残卷缀合时也区分两种译本。是否出自同一卷书，可比文字、保存部位、纸张和书写形态。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_idp",
+            "v297_fragments",
+            "v297_lecture"
+          ]
+        },
+        {
+          "id": "t_facheng_dunhuang_v297_6",
+          "title": "弟子后来是否继续讲论",
+          "text": "现代研究讨论了法成持续讲经的年份，有学者把较晚的记录系在859年，另有研究断至858年。法镜等人的后续讲经写卷还需按题记辨认。可以按文字判别谁讲、谁记录及何时誊写，不能因为内容近似就都题为法成亲笔。",
+          "kind": "史实与解读",
+          "people": [
+            "t_zhangyichao",
+            "t_hongbian_dunhuang"
+          ],
+          "events": [
+            "v297_listen_lecture"
+          ],
+          "sources": [
+            "v297_transmission",
+            "v297_lecture",
+            "v297_notes"
+          ]
+        }
+      ]
     }
   ],
   "portraits": [
@@ -429211,6 +432227,173 @@
       "sources": [
         "v296_lang"
       ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_lizi_kui",
+      "role": "受封夔王、曾获考虑立储的儿子",
+      "inverse": "在位时曾考虑立夔王的父亲",
+      "note": "夔王直到懿宗咸通四年才去世。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_princes",
+        "v297_chron",
+        "v297_new"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_jiangshen_tang",
+      "role": "曾任史馆、判户部而后入相的蒋伸",
+      "inverse": "向蒋伸问政的皇帝",
+      "note": "旧纪和编年记入相的月年不同。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_ann",
+        "v297_chron",
+        "v297_jiang"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_dushenquan",
+      "role": "由陕虢召回判户部的杜审权",
+      "inverse": "在位末年授杜审权户部差遣的皇帝",
+      "note": "杜此前曾主贡举。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_ann",
+        "v297_du"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_wangshi_late",
+      "role": "受命赴安南的都护王式",
+      "inverse": "王式出掌安南时在位的皇帝",
+      "note": "858年任安南、860年任浙东。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_chron",
+        "v297_next"
+      ]
+    },
+    {
+      "from": "t_xuanzong_late",
+      "to": "t_facheng_dunhuang",
+      "role": "大中年间在沙州讲经的法成",
+      "inverse": "法成在沙州授课时在位的皇帝",
+      "note": "这段年代据多地敦煌写卷题记。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_idp",
+        "v297_lecture",
+        "v297_notes"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_lizi_kui",
+      "role": "曾出现在储位议论中的弟弟夔王",
+      "inverse": "由郓王承继皇位的兄长",
+      "note": "859年先立郓王监国，李滋后来仍见咸通卒年。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_after",
+        "v297_princes",
+        "v297_chron"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_jiangshen_tang",
+      "role": "初年继续知政事、兼修史的蒋伸",
+      "inverse": "即位后以蒋伸留任的皇帝",
+      "note": "宣懿两朝有连续任职。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_after",
+        "v297_jiang"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_dushenquan",
+      "role": "纪传在任月上有异的宰臣杜审权",
+      "inverse": "在位时启用杜审权的皇帝",
+      "note": "新纪与旧纪记法不同。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_new",
+        "v297_after",
+        "v297_chron",
+        "v297_du"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_wangshi_late",
+      "role": "受命接办浙东军政的王式",
+      "inverse": "王式接掌浙东时在位的皇帝",
+      "note": "王式到越州后令诸县开仓。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_chao_yuanzhao",
+      "role": "在即位后追尊为元昭太后的生母",
+      "inverse": "即位后追尊晁氏的儿子李漼",
+      "note": "晁氏也生万寿公主。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_women",
+        "v297_after",
+        "v297_chron"
+      ]
+    },
+    {
+      "from": "t_yizong",
+      "to": "t_qiufu_tang",
+      "role": "在859年末、860年于浙东起事的裘甫",
+      "inverse": "裘甫起事时在位的皇帝",
+      "note": "裘甫另作仇甫，编年分六月被擒、八月京师处置。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_after",
+        "v297_new"
+      ]
+    },
+    {
+      "from": "t_wangshi_late",
+      "to": "t_qiufu_tang",
+      "role": "赴越州后所对付的浙东聚众领袖",
+      "inverse": "赴越州接办并处置起事的观察使",
+      "note": "按两年的地名、月份及官员调动串读。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_chron",
+        "v297_next",
+        "v297_new"
+      ]
+    },
+    {
+      "from": "t_zhangyichao",
+      "to": "t_facheng_dunhuang",
+      "role": "归义军初期在沙州讲经的翻译僧",
+      "inverse": "沙州讲经时期归义军节度使",
+      "note": "并时据题记与官书，现存材料各有明载。",
+      "period": "大中末与咸通初",
+      "sources": [
+        "v297_lecture",
+        "v297_idp",
+        "v293_ann"
+      ]
     }
   ],
   "dynasties": [
@@ -430078,6 +433261,19 @@
             "v256_poem",
             "v256_museum"
           ]
+        },
+        {
+          "id": "tang-dazhong-xiantong",
+          "title": "从大中到咸通，晚唐的地方压力怎样显现",
+          "text": "大中朝先后调整会昌旧政、接纳河陇地方力量并整顿赋役。地方上，县令照差科簿轮派，刺史按例验署。军镇却可能以多留库钱物作为考绩，张潜因而请朝廷分辨节用、额外征派和减发衣粮。查看这些具体办法，比仅用大中之治评价宣宗更能看出政策怎样影响州县。\n\n859年的交接经历立太子监国、柩前即位。新朝官员留任与调换持续数月，860年十一月郊祀后才颁行咸通年号。浙东的裘甫起事、王式开县仓与薛调请禁税外科率，和南诏、安南战事各有地方条件。读宫廷纪年和各地账簿、奏议，才能把更替的影响放回同一段时代里。在同时期的敦煌，法成的讲经又留下带日期的经卷与听讲笔记，保存了官书记事以外的寺院生活。",
+          "sources": [
+            "v297_ann",
+            "v297_after",
+            "v297_chron",
+            "v297_next",
+            "v297_lecture",
+            "v297_idp"
+          ]
         }
       ],
       "sources": [
@@ -430216,7 +433412,13 @@
         "v256_next",
         "v256_liu",
         "v256_poem",
-        "v256_museum"
+        "v256_museum",
+        "v297_ann",
+        "v297_after",
+        "v297_chron",
+        "v297_next",
+        "v297_lecture",
+        "v297_idp"
       ]
     },
     {
@@ -439423,7 +442625,12 @@
         "t_xiahouzi",
         "t_xiaoye_tang",
         "t_zhenglang_tang",
-        "t_line_tang"
+        "t_line_tang",
+        "t_lizi_kui",
+        "t_jiangshen_tang",
+        "t_dushenquan",
+        "t_wangshi_late",
+        "t_facheng_dunhuang"
       ],
       "events": [
         "v43t_dazhong_reversal",
@@ -439654,7 +442861,37 @@
         "v296_zheng_retirement",
         "v296_chengde_second_grant",
         "v296_zheng_mourning",
-        "v296_financial_rotation"
+        "v296_financial_rotation",
+        "v297_listen_lecture",
+        "v297_wang_annam",
+        "v297_liu_chancellor",
+        "v297_xuanyuan_arrives",
+        "v297_ling_rites",
+        "v297_shen_east",
+        "v297_bohai_change",
+        "v297_lingnan_start",
+        "v297_zi_chancellor",
+        "v297_liu_dies",
+        "v297_li_sui_review",
+        "v297_hunan_shuai",
+        "v297_jiangxi_shuai",
+        "v297_southern_border",
+        "v297_xuanzhou_shuai",
+        "v297_surplus_plea",
+        "v297_wang_tribute",
+        "v297_flood_xusi",
+        "v297_cui_dual",
+        "v297_prefect_audience",
+        "v297_wen_takes",
+        "v297_jiang_appointments",
+        "v297_jiangxi_end",
+        "v297_du_hubu",
+        "v297_datong_jurisdiction",
+        "v297_ye_removed",
+        "v297_jiang_ann",
+        "v297_emperor_ailing",
+        "v297_reserve_dilemma",
+        "v297_death_xuan"
       ],
       "sources": [
         "v43t_jts18b",
@@ -439686,7 +442923,12 @@
         "v296_ann",
         "v296_chron",
         "v296_p2511",
-        "v296_kiln"
+        "v296_kiln",
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_next"
       ],
       "note": ""
     },
@@ -439703,7 +442945,13 @@
         "t_kangchengxun",
         "t_baiminzhong",
         "t_liugongquan",
-        "t_gaopian"
+        "t_gaopian",
+        "t_lizi_kui",
+        "t_jiangshen_tang",
+        "t_dushenquan",
+        "t_wangshi_late",
+        "t_qiufu_tang",
+        "t_chao_yuanzhao"
       ],
       "events": [
         "v43t_pangxun",
@@ -439711,7 +442959,31 @@
         "v60t_s06",
         "v51t_annam_recovery",
         "v51t_annam_relief",
-        "v61t_p03"
+        "v61t_p03",
+        "v297_regent",
+        "v297_enthronement",
+        "v297_two_empresses",
+        "v297_ministers_continue",
+        "v297_ye_leaves",
+        "v297_du_new_record",
+        "v297_bai_returns",
+        "v297_xiangshan",
+        "v297_nanzhao_court",
+        "v297_bozhou_taken",
+        "v297_shan_entered",
+        "v297_zhenling_burial",
+        "v297_du_old_record",
+        "v297_wang_zhe",
+        "v297_open_granaries",
+        "v297_surtax",
+        "v297_qiu_captured",
+        "v297_qiu_judgement",
+        "v297_deyu_restored",
+        "v297_bozhou_retake",
+        "v297_bi_replaces",
+        "v297_era_decree",
+        "v297_jiaozhi_lost",
+        "v297_prince_dies"
       ],
       "sources": [
         "v43t_jts19a",
@@ -439719,7 +442991,12 @@
         "v51t_jts182",
         "v60_nmc_print",
         "v60_nlc_dunhuang",
-        "v61_nopss_clerks"
+        "v61_nopss_clerks",
+        "v297_ann",
+        "v297_after",
+        "v297_new",
+        "v297_chron",
+        "v297_next"
       ],
       "note": "白敏中仅关联859—861年初期任事；安南收复在本纪与高骈传之间有一年纪年差异，页面保留分歧。"
     },

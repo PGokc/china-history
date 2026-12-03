@@ -70,34 +70,57 @@ private struct DynastyInterpretationPage: View {
     let profile: DynastyProfile
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 28) {
-                VStack(alignment: .leading, spacing: 9) {
-                    Text("时代专题")
-                        .font(.caption.weight(.medium)).foregroundStyle(Theme.cinnabar)
-                    Text("理解\(dynasty.name)代")
-                        .font(.system(size: 36, weight: .medium, design: .serif)).foregroundStyle(Theme.ink)
-                    Text(profile.subtitle)
-                        .font(.title3).foregroundStyle(Theme.text).lineSpacing(4)
-                }
-                VStack(alignment: .leading, spacing: 0) {
-                    ForEach(profile.sections) { section in
-                        VStack(alignment: .leading, spacing: 10) {
-                            Text(section.title)
-                                .font(.system(.title3, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
-                            Text(section.text)
-                                .font(.body).foregroundStyle(Theme.text).lineSpacing(7)
-                        }
-                        .padding(.vertical, 20)
-                        .accessibilityIdentifier("dynastyInterpretationSection_\(section.id)")
-                        if section.id != profile.sections.last?.id {
-                            Divider().overlay(Theme.line.opacity(0.55))
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 28) {
+                    VStack(alignment: .leading, spacing: 9) {
+                        Text("时代专题")
+                            .font(.caption.weight(.medium)).foregroundStyle(Theme.cinnabar)
+                        Text("理解\(dynasty.name)代")
+                            .font(.system(size: 36, weight: .medium, design: .serif)).foregroundStyle(Theme.ink)
+                        Text(profile.subtitle)
+                            .font(.title3).foregroundStyle(Theme.text).lineSpacing(4)
+                    }
+                    VStack(alignment: .leading, spacing: 0) {
+                        ForEach(profile.sections) { section in
+                            VStack(alignment: .leading, spacing: 10) {
+                                Text(section.title)
+                                    .font(.system(.title3, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
+                                Text(section.text)
+                                    .font(.body).foregroundStyle(Theme.text).lineSpacing(7)
+                            }
+                            .padding(.vertical, 20)
+                            .id(section.id)
+                            .accessibilityIdentifier("dynastyInterpretationSection_\(section.id)")
+                            if section.id != profile.sections.last?.id {
+                                Divider().overlay(Theme.line.opacity(0.55))
+                            }
                         }
                     }
+                    SourcesView(store: store, ids: profile.sources)
                 }
-                SourcesView(store: store, ids: profile.sources)
+                .padding(.horizontal, 24).padding(.top, 22).padding(.bottom, Theme.pageBottom)
             }
-            .padding(.horizontal, 24).padding(.top, 22).padding(.bottom, Theme.pageBottom)
+            .toolbar {
+                if profile.sections.count > 1 {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Menu {
+                            ForEach(profile.sections) { section in
+                                Button(section.title) {
+                                    proxy.scrollTo(section.id, anchor: .top)
+                                }
+                                .accessibilityIdentifier("dynastyChapter_\(section.id)")
+                            }
+                        } label: {
+                            Image(systemName: "list.bullet")
+                                .font(.system(size: 17, weight: .medium))
+                                .accessibilityLabel("目录")
+                        }
+                        .menuOrder(.fixed)
+                        .accessibilityIdentifier("dynastyContents")
+                    }
+                }
+            }
         }
         .background(Theme.paper)
         .navigationTitle("理解\(dynasty.name)代")

@@ -3149,9 +3149,13 @@ final class MingJiUITests: XCTestCase {
 
         XCTAssertTrue(app.descendants(matching: .any)["dynastyInterpretationPage_sui"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["从北周禅代到灭陈，统一分成许多步骤"].exists)
+        app.buttons["dynastyContents"].tap()
+        let collapseChapter = app.buttons["dynastyChapter_sui-collapse"]
+        XCTAssertTrue(collapseChapter.waitForExistence(timeout: 5))
+        collapseChapter.tap()
         let collapse = app.staticTexts["隋末不是一场起义或一次禅让"]
-        reach(collapse, in: app, attempts: 20)
-        XCTAssertTrue(collapse.exists)
+        XCTAssertTrue(collapse.isHittable)
+        XCTAssertLessThan(collapse.frame.minY, app.tabBars.firstMatch.frame.minY)
         reach(app.buttons["资料与出处"], in: app, attempts: 10)
         XCTAssertTrue(app.buttons["资料与出处"].isHittable)
         shot("v120-sui-interpretation-ending", app)
@@ -3173,9 +3177,25 @@ final class MingJiUITests: XCTestCase {
 
         XCTAssertTrue(app.descendants(matching: .any)["dynastyInterpretationPage_tang"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["建国、统一和贞观秩序不是同一时刻"].exists)
-        let transformation = app.staticTexts["安史以后是结构转型，不是一百五十年连续衰败"]
-        reach(transformation, in: app, attempts: 22)
-        XCTAssertTrue(transformation.exists)
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.isHittable)
+        contents.tap()
+        let transformation = app.buttons["dynastyChapter_tang-transformation"]
+        XCTAssertTrue(transformation.waitForExistence(timeout: 5))
+        transformation.tap()
+        let transformationHeading = app.staticTexts["安史以后是结构转型，不是一百五十年连续衰败"]
+        XCTAssertTrue(transformationHeading.isHittable)
+        XCTAssertLessThan(transformationHeading.frame.minY, app.tabBars.firstMatch.frame.minY)
+
+        contents.tap()
+        let lateTangChapter = app.buttons["dynastyChapter_tang-dazhong-xiantong"]
+        XCTAssertTrue(lateTangChapter.waitForExistence(timeout: 5))
+        shot("v297-tang-overview-contents", app)
+        lateTangChapter.tap()
+        let lateTang = app.staticTexts["从大中到咸通，晚唐的地方压力怎样显现"]
+        XCTAssertTrue(lateTang.isHittable)
+        XCTAssertLessThan(lateTang.frame.minY, app.tabBars.firstMatch.frame.minY)
+        shot("v297-tang-overview-transition", app)
         reach(app.buttons["资料与出处"], in: app, attempts: 10)
         XCTAssertTrue(app.buttons["资料与出处"].isHittable)
         shot("v121-tang-interpretation-ending", app)
@@ -6612,6 +6632,119 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(source.exists)
         XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
         shot("v208-jiangling-source-and-safe-ending", app)
+    }
+
+    @MainActor func testV297RegencyAndAccessionStaySeparate() {
+        let app = openSearchEvent("郓王李温立为皇太子监国", id: "v297_regent")
+        XCTAssertTrue(app.staticTexts["大中十三年八月7日（859）"].exists)
+        openEventGuide("v297_obj_succession", title: "李温怎样从郓王走到柩前即位", in: app)
+        assertReadingText("八月初七", also: "十三日", in: app)
+        shot("v297-regency-and-accession", app)
+        assertReadingText("说王宗实等矫诏立郓王", also: "指责王归长等矫诏", in: app)
+        shot("v297-succession-accounts", app)
+    }
+
+    @MainActor func testV297ReignTitleFollowsTheNovemberDecree() {
+        let app = openSearchEvent("懿宗郊祀后大赦", id: "v297_era_decree")
+        XCTAssertTrue(app.staticTexts["咸通元年十一月（860）"].exists)
+        openEventGuide("v297_obj_reign_title", title: "懿宗即位以后，为何还有大中纪年", in: app)
+        assertReadingText("大中十四年二月", also: "咸通元年", in: app)
+        assertReadingText("十一月郊庙礼毕御丹凤门", also: "随后大赦、改元", in: app)
+        shot("v297-reign-name-dates", app)
+    }
+
+    @MainActor func testV297ZhenlingShowsBurialAndSite() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "tang"]
+        app.launch()
+        let globalSearch = app.buttons["globalSearch"]
+        XCTAssertTrue(globalSearch.waitForExistence(timeout: 10))
+        globalSearch.tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("唐宣宗贞陵")
+        let tomb = app.buttons["search_tomb_v61_tomb_zhenling"]
+        guard tomb.waitForExistence(timeout: 10) else { return XCTFail("唐宣宗贞陵未显示在搜索结果中") }
+        reach(tomb, in: app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["陵寝与历史"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["陕西泾阳仲山南麓，崔黄村一带"].exists)
+        assertReadingText("因山为陵", also: "线刻蔓草", in: app)
+        shot("v297-zhenling-archaeology", app)
+        let disclosure = app.buttons["资料与出处"]
+        reach(disclosure, in: app)
+        disclosure.tap()
+        let source = app.buttons["source_v297_tomb"]
+        reach(source, in: app)
+        XCTAssertTrue(app.staticTexts["sourceKind_v297_tomb"].label.contains("dfz.shaanxi.gov.cn"))
+        shot("v297-zhenling-sources", app)
+    }
+
+    @MainActor func testV297PrinceReadingConnectsAccessionWithLaterDeath() {
+        let app = openSearchEvent("宗室传载夔王李滋去世", id: "v297_prince_dies")
+        XCTAssertTrue(app.staticTexts["咸通四年（863）"].exists)
+        let person = app.buttons["explore_t_lizi_kui"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "李滋")
+        openArticle(in: app)
+        let chapter = app.staticTexts["会昌六年获封夔王"]
+        reach(chapter, in: app)
+        XCTAssertTrue(chapter.exists)
+        shot("v297-prince-reader", app)
+    }
+
+    @MainActor func testV297EmpressReadingShowsBothChildren() {
+        let app = openSearchEvent("郑太后尊为太皇太后", id: "v297_two_empresses")
+        let person = app.buttons["explore_t_chao_yuanzhao"]
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "晁氏")
+        openArticle(in: app)
+        assertReadingText("晁氏生郓王李温和万寿公主", also: "翰林学士萧寘撰铭", in: app)
+        shot("v297-chao-family-reading", app)
+    }
+
+    @MainActor func testV297TreasuryGuideDistinguishesSavingsFromLevies() {
+        let app = openSearchEvent("张潜请奖节支的羡余", id: "v297_surplus_plea")
+        XCTAssertTrue(app.staticTexts["大中十二年七月（858）"].exists)
+        openEventGuide("v297_obj_treasury", title: "藩镇库有余钱，朝廷为什么仍要问来路", in: app)
+        assertReadingText("不加赋、不减军粮", also: "省浮费", in: app)
+        shot("v297-surplus-accounts", app)
+    }
+
+    @MainActor func testV297DunhuangLectureShowsDatedStudentNotes() {
+        let app = openSearchEvent("智惠山在经卷记下随学听讲", id: "v297_listen_lecture")
+        openEventGuide("v297_obj_workshops", title: "法成讲席留下经文、分门记和手记", in: app)
+        assertReadingText("OA 102-MS-12", also: "三月十五日智惠山随学听", in: app)
+        assertReadingText("分门记着重分科", also: "手记多是随讲解释", in: app)
+        shot("v297-dunhuang-lecture-text", app)
+        let disclosure = app.buttons["资料与出处"]
+        reach(disclosure, in: app)
+        disclosure.tap()
+        let source = app.buttons["source_v297_idp"]
+        reach(source, in: app)
+        XCTAssertEqual(app.staticTexts["sourceKind_v297_idp"].label, "图像与档案　idp.bl.uk")
+        shot("v297-dunhuang-lecture-source", app)
+    }
+
+    @MainActor func testV297ZhedongKeepsCaptureAndCapitalJudgmentSeparate() {
+        let app = openSearchEvent("裘甫在剡县一带被擒", id: "v297_qiu_captured")
+        XCTAssertTrue(app.staticTexts["咸通元年六月（860）"].exists)
+        openEventGuide("v297_obj_zhedong", title: "裘甫起事之后，浙东怎样换帅与安民", in: app)
+        assertReadingText("六月被擒", also: "八月至长安", in: app)
+        shot("v297-zhedong-phases", app)
+    }
+
+    @MainActor func testV297CountyReliefExplainsLocalDecision() {
+        let app = openSearchEvent("王式到越州交政", id: "v297_open_granaries")
+        XCTAssertTrue(app.staticTexts["咸通元年四月（860）"].exists)
+        openEventGuide("v297_obj_relief", title: "战时县仓怎样同时关系到军粮和民食", in: app)
+        assertReadingText("王式到任却令诸县开仓赈贫", also: "主事者自己的理由", in: app)
+        shot("v297-zhedong-granary", app)
     }
 
     @MainActor func testV296LaborRegisterExplainsHouseholdRankAndReview() {

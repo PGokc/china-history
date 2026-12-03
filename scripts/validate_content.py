@@ -1739,6 +1739,8 @@ if d['version']>=95:
  expected_sections=['tang-foundation','tang-government','tang-wuzhou','tang-world','tang-transformation']
  if d['version']>=210:
   expected_sections.insert(3,'tang-zhongzong')
+ if d['version']>=271:
+  expected_sections.append('tang-dazhong-xiantong')
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -6972,3 +6974,53 @@ if d['version'] >= 270:
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
  assert any(row['from'] == 't_cuishenzhi' and row['to'] == 't_xiaoye_tang' for row in d['associations'])
  print('V270 PASS: 45 events, 12 guides, Yue kiln archaeology, five six-chapter biographies and sourced chronology variants')
+
+if d['version'] >= 271:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ xuan, yi = (contexts[pid] for pid in ('t_xuanzong_late', 't_yizong'))
+ additions = {key for key in records if key.startswith('v297_')}
+ before = additions.intersection(xuan['events'])
+ after = additions.intersection(yi['events'])
+ assert len(additions) == 54 and len(before) == 30 and len(after) == 24 and not before.intersection(after)
+ for group in (before, after):
+  assert {records[key]['category'] for key in group} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[key]['peopleRoles'] and records[key]['sources'] and records[key]['objects'] for key in additions)
+ for key, label in [
+  ('listen_lecture', '大中九年三月15日（855）'), ('surplus_plea', '大中十二年七月（858）'),
+  ('death_xuan', '大中十三年八月7日（859）'), ('regent', '大中十三年八月7日（859）'),
+  ('enthronement', '大中十三年八月13日（859）'), ('xiangshan', '大中十三年十二月（859）'),
+  ('zhenling_burial', '咸通元年二月（860）'), ('qiu_captured', '咸通元年六月（860）'),
+  ('qiu_judgement', '咸通元年八月（860）'), ('era_decree', '咸通元年十一月（860）'),
+  ('prince_dies', '咸通四年（863）'),
+ ]:
+  assert records['v297_' + key]['year'] == label
+ for key, terms in {
+  'succession': ('八月初七', '十三日', '王宗实', '王归长'),
+  'reign_title': ('大中十四年二月', '十一月', '丹凤门'),
+  'tomb': ('仲山南麓', '土阙', '八棱柱身'),
+  'workshops': ('OA 102-MS-12', '朱书题记', '分门记', '玄奘'),
+  'zhedong': ('六月被擒', '八月至长安', '旧纪'),
+  'treasury': ('不加赋', '不减军粮', '税外'),
+ }.items():
+  assert all(term in items['v297_obj_' + key]['body'] for term in terms), key
+ for key in ('succession', 'reign_title', 'tomb', 'treasury', 'workshops', 'handoff', 'zhedong', 'relief',
+             'southern', 'scholar', 'appointments'):
+  item = items['v297_obj_' + key]
+  paragraphs = item['body'].split('\n\n')
+  assert item['dynasties'] == ['tang'] and item['hasReadingSections']
+  assert len(paragraphs) == 6 and min(map(len, paragraphs[1::2])) > 45, key
+  assert any(item['id'] in records[event_id]['objects'] for event_id in additions)
+ for pid in ('t_lizi_kui', 't_jiangshen_tang', 't_dushenquan', 't_wangshi_late', 't_qiufu_tang', 't_facheng_dunhuang', 't_chao_yuanzhao'):
+  chapters = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v297_')]
+  assert len(chapters) == 6 and pid in set(xuan['people'] + yi['people'])
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in chapters) >= 500, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in chapters)
+ links = {(row['from'], row['to'], row['kind']) for row in d['familyLinks']}
+ assert {('t_lizi_kui', 't_xuanzong_late', 'father'), ('t_yizong', 't_chao_yuanzhao', 'mother'),
+         ('t_wanshou_princess', 't_chao_yuanzhao', 'mother')} <= links
+ zhenling = next(row for row in d['tombs'] if row['id'] == 'v61_tomb_zhenling')
+ assert '860年二月' in zhenling['status'] and 'v297_tomb' in zhenling['sources']
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ assert any(row['id'] == 'tang-dazhong-xiantong' and 'v297_next' in row['sources'] for row in tang['sections'])
+ print('V271 PASS: 54 events across two reigns, 11 readings, seven biographies, verified family, Zhenling and dating distinctions')
