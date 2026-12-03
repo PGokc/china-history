@@ -6736,6 +6736,83 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV330GaopingSeparatesTheBattleFromRetreat() {
+        let app = openSearchEvent("柴荣在巴公原击败北汉军", id: "v54_m05")
+        XCTAssertTrue(app.staticTexts["显德元年三月19日（954）"].exists)
+        openEventGuide("v330_obj_gaoping", title: "高平取胜之后，后周为何撤离晋阳", in: app)
+        assertReadingText("史彦超又在忻口附近战死", also: "焚弃部分军粮", in: app)
+        shot("v330-gaoping", app)
+    }
+
+    @MainActor func testV330CampFarmlandLinksAssetsToCountyRegistration() {
+        let app = openSearchEvent("后周撤营田务", id: "v330_camp_land")
+        XCTAssertTrue(app.staticTexts["广顺三年正月14日（953）"].exists)
+        openEventGuide("v330_obj_grain", title: "后周怎样重订牛皮、营田与盐禁", in: app)
+        assertReadingText("随田负担税役", also: "原佃户以所佃田业登记州县", in: app)
+        shot("v330-land", app)
+    }
+
+    @MainActor func testV330SonglingPreservesThePrimarySourcesDates() {
+        let app = openSearchEvent("后周葬郭威于新郑嵩陵", id: "v330_songling_burial")
+        XCTAssertTrue(app.staticTexts["显德元年四月（954）"].exists)
+        openEventGuide("v330_obj_tomb", title: "后周太祖嵩陵", in: app)
+        assertReadingText("以乙巳记为灵驾启程", also: "乙卯记为入葬", in: app)
+        shot("v330-songling", app)
+    }
+
+    @MainActor func testV330LaterZhouPrintingLinksTheTwoEditions() {
+        let app = openSearchEvent("田敏进呈", id: "v330_nine_classics")
+        XCTAssertTrue(app.staticTexts["广顺三年六月9日（953）"].exists)
+        openEventGuide("v330_obj_editions", title: "两套《九经》如何在五代末年刻印", in: app)
+        assertReadingText("毋昭裔私人出资", also: "田敏在版刻完成后进呈印本", in: app)
+        shot("v330-books", app)
+    }
+
+    @MainActor func testV330ChangshaRetreatLinksSupplyAndCivilianFlight() {
+        let app = openSearchEvent("边镐夜离长沙", id: "v330_bian_retreat")
+        openEventGuide("v330_obj_wuping", title: "南唐为何只守了一年长沙", in: app)
+        assertReadingText("醴陵门桥发生坍塌", also: "援军未到时离城", in: app)
+        shot("v330-changsha", app)
+    }
+
+    @MainActor func testV330ZhouXingfengBiographyLinksTheTwoReliefEpisodes() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("周行逢")
+        let result = app.buttons["search_person_v330_zhou_xingfeng"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示周行逢") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["954年为什么在潭州而不是朗州开仓"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("三年前边镐曾开马氏仓", also: "同一城的救荒", in: app)
+        shot("v330-zhou", app)
+    }
+
+    @MainActor func testV330WupingOverviewReachesLocalHistoryAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-wuping-after-nantang-952-954"]
+        reach(chapter, in: app, attempts: 25)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v330_obj_wuping"]
+        revealAboveTabBar(reading, in: app)
+        shot("v330-wuping-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["南唐为何只守了一年长沙"].waitForExistence(timeout: 8))
+    }
+
     @MainActor func testV329LaterHanSiegeTracksFoodAndLabor() {
         let app = openSearchEvent("河中存粮渐尽", id: "v329_hezhong_hunger")
         openEventGuide("v329_obj_siege", title: "围住河中以后，后汉怎样平三镇", in: app)
