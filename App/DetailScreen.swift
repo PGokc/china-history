@@ -55,7 +55,7 @@ struct DetailScreen: View {
                     .accessibilityIdentifier("artifactImage")
             }
             Text(o.subtitle).font(.headline).foregroundStyle(Theme.muted)
-            Text(o.body).lineSpacing(6)
+            objectReading(o)
             if !o.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                 block(o.collectionCategory.detailNoteTitle, o.note)
             }
@@ -63,6 +63,20 @@ struct DetailScreen: View {
             SourcesView(store: store, ids: o.sources)
         }
     }
+    @ViewBuilder
+    private func objectReading(_ object: Artifact) -> some View {
+        let paragraphs = object.body.components(separatedBy: "\n\n")
+        if object.hasReadingSections == true, paragraphs.count.isMultiple(of: 2) {
+            VStack(alignment: .leading, spacing: 22) {
+                ForEach(Array(stride(from: 0, to: paragraphs.count, by: 2)), id: \.self) { index in
+                    block(paragraphs[index], paragraphs[index + 1])
+                }
+            }
+        } else {
+            Text(object.body).lineSpacing(6)
+        }
+    }
+
     func tombContent(_ t: Tomb) -> some View {
         Group {
             title(store.person(t.person).call, t.title)

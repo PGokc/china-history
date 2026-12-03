@@ -108,6 +108,7 @@ struct Artifact: Codable, Identifiable {
     let image: String?
     let people, sources: [String]
     let dynasties: [String]?
+    let hasReadingSections: Bool?
     var collectionCategory: CollectionCategory {
         if symbol == "brain.head.profile" { return .ideas }
         if ["book.closed", "music.note", "doc.text"].contains(symbol) { return .texts }

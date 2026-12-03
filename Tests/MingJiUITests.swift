@@ -6614,6 +6614,97 @@ final class MingJiUITests: XCTestCase {
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
+    @MainActor func testV291TempleCensusLinksToSeparateDecreeStages() {
+        let app = openSearchEvent("祠部清查寺院、兰若与僧尼", id: "v291_temple_census")
+        XCTAssertTrue(app.staticTexts["会昌五年四至五月（845）"].exists)
+        shot("v291-census-event", app)
+        let reading = app.buttons["eventObject_v291_obj_policy"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["寺院如何从清查走到并省"].waitForExistence(timeout: 8))
+        let limit = app.staticTexts["两京分别保留多少"]
+        reach(limit, in: app)
+        XCTAssertTrue(limit.exists)
+        let names = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "西明、庄严")).firstMatch
+        XCTAssertTrue(names.exists)
+        shot("v291-census-reading", app)
+    }
+
+    @MainActor func testV291TempleTotalsKeepBothLandReadings() {
+        let app = openSearchEvent("会昌八月制书公布拆寺", id: "v291_decree_totals")
+        XCTAssertTrue(app.staticTexts["会昌五年八月（845）"].exists)
+        let reading = app.buttons["eventObject_v291_obj_totals"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["会昌制书中的数字能读出什么"].waitForExistence(timeout: 8))
+        let land = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "数千万顷")).firstMatch
+        reach(land, in: app)
+        XCTAssertTrue(land.label.contains("约数千顷"))
+        shot("v291-land-figures", app)
+    }
+
+    @MainActor func testV291CopperOrderConnectsCoinAndMuseumRecord() {
+        let app = openSearchEvent("废寺铜像与钟磬交盐铁使铸钱", id: "v291_mint_order")
+        XCTAssertTrue(app.staticTexts["会昌五年七月（845）"].exists)
+        let coin = app.buttons["eventObject_v291_obj_coin"]
+        reach(coin, in: app)
+        coin.tap()
+        XCTAssertTrue(app.staticTexts["会昌开元通宝"].waitForExistence(timeout: 8))
+        reach(app.staticTexts["钱面和钱背分别看什么"], in: app)
+        shot("v291-coin-reading", app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let museum = app.buttons["source_v291_mint"]
+        reach(museum, in: app)
+        XCTAssertLessThan(museum.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        XCTAssertTrue(app.staticTexts["sourceKind_v291_mint"].label.contains("shanghaimuseum.net"))
+        shot("v291-coin-sources", app)
+    }
+
+    @MainActor func testV291EnninDepartureConnectsDepartureAndCoastalWait() {
+        let app = openSearchEvent("圆仁从春明门离开长安", id: "v291_ennin_leaves")
+        XCTAssertTrue(app.staticTexts["会昌五年五月15日（845）"].exists)
+        let reading = app.buttons["eventObject_v291_obj_journey"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["圆仁离开长安，如何把经书带到海边"].waitForExistence(timeout: 8))
+        let travel = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "847年才渡海归国")).firstMatch
+        reach(travel, in: app)
+        XCTAssertTrue(travel.exists)
+        shot("v291-journey-reading", app)
+    }
+
+    @MainActor func testV291CareHousesExplainsHowMealsWereFunded() {
+        let app = openSearchEvent("朝廷给悲田养病坊寺田作粥料", id: "v291_care_houses")
+        XCTAssertTrue(app.staticTexts["会昌五年十一月（845）"].exists)
+        shot("v291-care-event", app)
+        let reading = app.buttons["eventObject_v291_obj_welfare"]
+        reach(reading, in: app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["僧尼还俗后，谁来维持养病坊"].waitForExistence(timeout: 8))
+        let rations = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "七至十顷")).firstMatch
+        reach(rations, in: app)
+        XCTAssertTrue(rations.label.contains("粥料支给"))
+        shot("v291-care-reading", app)
+    }
+
+    @MainActor func testV291WuXiangReviewOpensHisBiography() {
+        let app = openSearchEvent("御史覆按吴湘案", id: "v291_xiang_review")
+        XCTAssertTrue(app.staticTexts["会昌五年二月（845）"].exists)
+        let person = app.buttons["explore_t_wuxiang_jiangdu"]
+        app.swipeUp()
+        reach(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["personName"].label, "吴湘")
+        openArticle(in: app)
+        let section = app.staticTexts["吴湘的家世和江都任职"]
+        reach(section, in: app)
+        XCTAssertTrue(section.exists)
+        shot("v291-wuxiang-reading", app)
+    }
+
     @MainActor func testV290TaiyuanSeparatesMutinyFromSupplyDispute() {
         let app = openSearchEvent("杨弁率军士据太原", id: "v290_yang_mutiny")
         XCTAssertTrue(app.staticTexts["会昌四年正月1日（844）"].exists)

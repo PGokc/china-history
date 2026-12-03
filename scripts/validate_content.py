@@ -6727,3 +6727,37 @@ if d['version'] >= 264:
   assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
   assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
  print('V264 PASS: Taiyuan dates, three prefectures, surrender and sentencing, tax relief, competing count records and six biographies')
+
+if d['version'] >= 265:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ ctx = next(row for row in d['reignContexts'] if row['person'] == 't_wuzong')
+ additions = [row for row in records.values() if row['id'].startswith('v291_')]
+ assert len(additions) == 45
+ assert {row['category'] for row in additions} == {'政治','军事','文化','经济','社会'}
+ assert all(row['sortYear'] == 845 and row['peopleRoles'] and row['sources'] for row in additions)
+ assert {row['id'] for row in additions} | {'v43t_huichang_buddhism'} <= set(ctx['events'])
+ for key, month in [('temple_census','四至五月'),('temple_decree','七月'),('decree_totals','八月'),
+                    ('ennin_changes_clothes','五月13日'),('ennin_pass','五月14日'),('ennin_leaves','五月15日'),
+                    ('mint_order','七月'),('care_houses','十一月')]:
+  assert records['v291_' + key]['year'] == f'会昌五年{month}（845）'
+ assert all(fragment in items['v291_obj_totals']['body']
+            for fragment in ('四千六百余所','四万余所','二十六万五百','数千万顷','约数千顷'))
+ assert all(fragment in items['v291_obj_coin']['body'] for fragment in ('23.89毫米','三朵云','钱背'))
+ assert items['v291_obj_coin']['symbol'] == 'circle.circle'
+ assert items['v291_obj_coin']['sources'][:2] == ['v291_mint','v291_national']
+ assert 'v291_obj_welfare' in records['v51t_wuzong_property']['objects']
+ assert 'v291_obj_journey' in records['v289_en_report']['objects']
+ for key in ('policy','totals','journey','metal','coin','welfare','drought','trial','funds','belief'):
+  item = items['v291_obj_' + key]
+  assert item['dynasties'] == ['tang'] and item['sources'] and item['hasReadingSections'] is True
+  paragraphs = item['body'].split('\n\n')
+  assert len(paragraphs) == 6
+  assert all(len(heading) < 24 and len(body) > 45 for heading, body in zip(paragraphs[::2], paragraphs[1::2]))
+  assert any(item['id'] in row['objects'] for row in additions)
+ for pid in ('t_zhaoguizhen','t_weibo_tang','t_luhongxuan','t_yangjingzhi','t_wuxiang_jiangdu'):
+  sections = [row for row in articles[pid]['sections'] if row['id'].startswith(pid + '_v291_')]
+  assert len(sections) == 6 and pid in ctx['people']
+  assert sum(len(re.findall(r'[\u4e00-\u9fff]', row['text'])) for row in sections) >= 550, pid
+  assert all(row['sources'] and row['events'] and len(row['people']) >= 2 for row in sections)
+ print('V265 PASS: distinct census, decree and travel dates, money and relief links, sourced count variants, guide headings and five biographies')
