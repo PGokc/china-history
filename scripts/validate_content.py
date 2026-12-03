@@ -1983,6 +1983,8 @@ if d['version']>=99:
   expected.extend(['slxj-xianping-qingyuan-and-lingzhou-1001-1003','slxj-xianping-xiongzhou-and-wangdu-1001-1003','slxj-xianping-prefectural-government-and-books-1001-1003'])
  if d['version']>=321:
   expected.extend(['slxj-jingde-campaign-and-envoys-1004-1005','slxj-jingde-markets-and-returning-farmers-1005-1006','slxj-jingde-western-negotiations-and-records-1004-1006'])
+ if d['version']>=322:
+  expected.extend(['slxj-xiangfu-debate-1007-1009','slxj-xiangfu-rites-1007-1009','slxj-xiangfu-after-1007-1009'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -9252,3 +9254,30 @@ if d['version'] >= 321:
   sections=articles['v347_'+code]['sections']
   assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
  print('V321 PASS: war and negotiation dates, both oaths, recovery, the Li lineage and the sourced SN 1006 image verified')
+
+
+if d['version'] >= 322:
+ added={eid:row for eid,row in events.items() if eid.startswith('v348_')}
+ assert len(added)==35 and {row['sortYear'] for row in added.values()}=={1007,1008,1009}
+ assert {row['category'] for row in added.values()}=={'政治','军事','文化','经济','社会'}
+ assert all(row['sources'] and row['objects'] and row['peopleRoles'] for row in added.values())
+ for code,date in {
+  'set_date':'大中祥符元年四月4日甲午（1008）',
+  'feng':'大中祥符元年十月24日辛亥（1008）',
+  'shan':'大中祥符元年十月25日壬子（1008）',
+  'remission':'大中祥符元年十月26日癸丑（1008）',
+ }.items():
+  assert added['v348_'+code]['year']==date,code
+ assert '木工董祚' in added['v348_mountain_report']['body'] and '奏称' in added['v348_mountain_report']['body']
+ assert '出行计划已经颁定' in added['v348_set_date']['impact']
+ assert set(added['v348_canal']['objects']) & set(added['v348_new_wall']['objects'])=={'v348_obj_frontier','v347_obj_oaths'}
+ assert {'v348_obj_origins','v348_obj_rites','v348_obj_supply','v348_obj_stele'}<=set(events['v43s_fengshan']['objects'])
+ stele=objects['v348_obj_stele']
+ assert not stele['isTopic'] and '1972年迁入岱庙' in stele['body']
+ assert {'v348_stele','v348_gazetteer'}<=set(stele['sources'])
+ for code in ('ding_wei','chen_yaosou','wang_zeng'):
+  pid='v348_'+code
+  assert pid in contexts['s_zhenzong']['people']
+  sections=articles[pid]['sections']
+  assert len(sections)==5 and all(row['events'] and row['sources'] for row in sections)
+ print('V322 PASS: dated Fengshan stages, court biographies, work and fiscal decrees, frontier records and documented stele verified')

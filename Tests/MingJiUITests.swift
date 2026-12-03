@@ -6801,6 +6801,62 @@ final class MingJiUITests: XCTestCase {
         shot("v344-tomb", app)
     }
 
+    @MainActor func testV348FengshanReadsTheTwoRitesOnSeparateDays() {
+        let app = openSearchEvent("宋真宗在社首山禅祭皇地祇", id: "v348_shan")
+        XCTAssertTrue(app.staticTexts["大中祥符元年十月25日壬子（1008）"].exists)
+        openEventGuide("v348_obj_rites", title: "泰山祭天与社首祭地分在两日", in: app)
+        shot("v348-rites", app)
+        assertReadingText("泰山上设圜台", also: "祭昊天上帝", in: app)
+        assertReadingText("翌日真宗到社首山", also: "禅礼", in: app)
+    }
+
+    @MainActor func testV348YellowSilkReportsDistinguishPalaceAndTaishan() {
+        let app = openSearchEvent("王钦若奏报在泰山发现黄素", id: "v348_mountain_report")
+        openEventGuide("v348_obj_origins", title: "两地黄帛与宋真宗封禅之议", in: app)
+        assertReadingText("左承天门有黄帛", also: "出自皇帝自述", in: app)
+        assertReadingText("四月朝廷已下诏定十月东封", also: "六月王钦若奏称木工董祚", in: app)
+        shot("v348-origins", app)
+    }
+
+    @MainActor func testV348TaxReliefConnectsToRoadAndFarmOrders() {
+        let app = openSearchEvent("东封礼毕，宋颁赦并按地减税", id: "v348_remission")
+        openEventGuide("v348_obj_supply", title: "东封所需的粮草、道路和州县差役", in: app)
+        assertReadingText("汴、蔡、御河", also: "兖、郓兵承担山下差役", in: app)
+        assertReadingText("修行宫不得占民田", also: "减免另有等差", in: app)
+        shot("v348-supply", app)
+    }
+
+    @MainActor func testV348ExaminationSeparatesSealingAndRescoring() {
+        let app = openSearchEvent("礼部贡举另派官封印卷首", id: "v348_sealed")
+        openEventGuide("v348_obj_exam", title: "贡院里谁封卷，谁复考", in: app)
+        assertReadingText("周起、滕元晏掌试卷封印", also: "负责封卷与阅读试卷评定等第", in: app)
+        assertReadingText("再送官员覆考", also: "殿试", in: app)
+        shot("v348-exams", app)
+    }
+
+    @MainActor func testV348PalaceLaborLinksToWangZeng() {
+        let app = openSearchEvent("昭应宫三伏土工奉诏暂停", id: "v348_labor")
+        openEventGuide("v348_obj_work", title: "玉清昭应宫的工地与王曾五议", in: app)
+        assertReadingText("王曾为知制诰", also: "三伏期间的土作", in: app)
+        assertReadingText("禁军按月更代", also: "厢军至冬休息", in: app)
+        shot("v348-work", app)
+        let person = app.buttons["explore_v348_wang_zeng"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        let name = app.staticTexts["personName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 6))
+        XCTAssertEqual(name.label, "王曾")
+        shot("v348-wang-zeng", app)
+    }
+
+    @MainActor func testV348SteleFromRitesShowsProvenanceAndAuthor() {
+        let app = openSearchEvent("泰安封禅台立《大宋封祀坛颂》碑", id: "v348_stele")
+        openEventGuide("v348_obj_stele", title: "大宋封祀坛颂碑", in: app)
+        assertReadingText("1972年迁入岱庙", also: "泰安城东南封禅台旧址", in: app)
+        assertReadingText("王旦奉敕撰文", also: "封禅大礼使", in: app)
+        shot("v348-stele", app)
+    }
+
     @MainActor func testV347OathsShowSeparateDatesAndBoundaryRules() {
         let app = openSearchEvent("李继昌奉宋誓书赴辽", id: "v347_song_oath")
         XCTAssertTrue(app.staticTexts["景德元年十二月七日丙戌（1005）"].exists)
