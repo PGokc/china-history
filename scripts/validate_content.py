@@ -1579,7 +1579,7 @@ if d['version'] >= 74:
  for pid in deepened:
   article=articles[pid]
   baseline_sections = [section for section in article['sections'] if not any(
-   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331))]
+   section['id'].startswith(f'{pid}_v{stage}_') for stage in (308, 309, 315, 316, 317, 318, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332))]
   assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
@@ -1839,6 +1839,8 @@ if d['version']>=96:
   expected.extend(['fd-guowei-revenue-and-rotation-952-954','fd-wuping-after-nantang-952-954'])
  if d['version']>=305:
   expected.extend(['fd-shizong-copper-capital-955-956','fd-qin-feng-cheng-jie-955','fd-huainan-first-siege-955-956'])
+ if d['version']>=306:
+  expected.extend(['fd-huai-to-yangtze-957-958','fd-guannan-and-succession-959'])
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -1888,7 +1890,7 @@ if d['version']>=98:
  ]
  seen={}
  legacy_people = {pid for pid in fd_people if any(row['id'].startswith(pid+'-v54-') for row in articles[pid]['sections'])}
- assert len(legacy_people) == (72 if d['version'] >= 305 else 73)
+ assert len(legacy_people) == (71 if d['version'] >= 306 else 72 if d['version'] >= 305 else 73)
  for pid in legacy_people:
   article=articles[pid]
   sections=[section for section in article['sections'] if section['id'].startswith(pid+'-v54-')]
@@ -1935,6 +1937,8 @@ if d['version']>=99:
   expected.append('slxj-liao-muzong-northern-han-951')
  if d['version']>=304:
   expected.append('slxj-gaoping-jinyang-liao-954')
+ if d['version']>=306:
+  expected.append('slxj-song-founding-960')
  assert [section['id'] for section in profile['sections']]==expected
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=450
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=320 for section in profile['sections'])
@@ -1974,7 +1978,7 @@ if d['version']>=100:
   sections=article['sections']
   sections=[section for section in sections if not section['id'].startswith(f'{pid}_v318_')]
   sections = [section for section in sections
-              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension')]
+              if section['id'] not in (f'{pid}_v325_extension', f'{pid}_v328_extension', f'{pid}_v329_extension', f'{pid}_v330_extension', f'{pid}_v332_extension')]
   assert len(sections)==5 and all(section['id']==f'{pid}-v126-{index}' for index,section in enumerate(sections,1)),(pid,'wrong section structure')
   assert all(section['title'] not in seen_titles for section in sections),(pid,'cross-person repeated title')
   seen_titles.update(section['title'] for section in sections)
@@ -8697,7 +8701,34 @@ if d['version'] >= 305:
  ids = {'v331_li_gu','v331_liu_renshan','v331_sun_sheng'}
  assert {pid for pid in people if pid.startswith('v331_')} == ids
  for pid in ids | {'fd_wang_pu'}:
-  sections = articles[pid]['sections']
-  assert len(sections) == 6 and all(section['id'].startswith(f'{pid}_v331_') for section in sections)
+  sections = [sec for sec in articles[pid]['sections'] if sec['id'].startswith(f'{pid}_v331_')]
+  assert len(sections) == 6
   assert len(re.findall(r'[\u4e00-\u9fff]',''.join(section['text'] for section in sections))) >= (900 if pid=='fd_wang_pu' else 620)
  print('V305 PASS: 49 linked events, three biographies, rewritten Wang Pu biography, six topics, a catalogued coin and three dynasty chapters')
+
+if d['version'] >= 306:
+ records = {eid: row for eid, row in events.items() if eid.startswith('v332_')}
+ assert len(records) == 32 and all(row.get('objects') and len(row['sources']) >= 2 for row in records.values())
+ assert {row['category'] for row in records.values()} == {'政治','军事','文化','经济','社会'}
+ for eid, day in [
+  ('v332_shou_surrender','显德四年三月21日（957）'),
+  ('v332_shou_relocates','显德四年三月23日（957）'),
+  ('v332_qianning','显德六年四月17日（959）'),
+  ('v54_reign_fd_zongxun_a','显德六年六月20日（959）'),
+  ('v332_qing_burial','显德六年十一月1日（959）'),
+  ('v54_p06','显德七年正月4日（960）'),
+  ('v332_yang_falls','建隆元年十一月11日（960）'),
+ ]:
+  assert events[eid]['year'] == day, eid
+ assert '周廷构、孙羽' in records['v332_shou_surrender']['body']
+ assert '幽州仍归辽' in events['v54_m08']['impact']
+ assert 'v332_coin' in objects['v332_obj_coin']['sources'] and objects['v332_obj_coin']['isTopic'] is False
+ assert all(year in objects['v332_obj_coin']['body'] for year in ('958年','959年'))
+ for tid, pid in [('v332_qingling','fd_chairong'),('v332_shunling','fd_zongxun')]:
+  tomb = next(row for row in d['tombs'] if row['id'] == tid)
+  assert tomb['person'] == pid and 'v332_tomb' in tomb['sources']
+ for pid in ('v332_han_tong','v332_li_jun','v332_li_chongjin','fd_zongxun'):
+  sections = articles[pid]['sections']
+  assert len(sections) == 6 and all(section['id'].startswith(f'{pid}_v332_') for section in sections)
+  assert len(re.findall(r'[\u4e00-\u9fff]',''.join(section['text'] for section in sections))) >= (850 if pid == 'fd_zongxun' else 620)
+ print('V306 PASS: 32 linked events, three new biographies, a rewritten imperial biography, two tombs, a coin and three dynasty chapters')

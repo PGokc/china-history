@@ -1,5 +1,5 @@
 {
-  "version": 305,
+  "version": 306,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5306,7 +5306,10 @@
       "parent": "s_zhaohongyin",
       "sources": [
         "v43s_ss001",
-        "v43s_ss003"
+        "v43s_ss003",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 2,
@@ -12553,7 +12556,14 @@
         "v331_hui12",
         "v331_hui27",
         "v331_c293",
-        "v331_old116"
+        "v331_old116",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_old119",
+        "v332_liao",
+        "v332_old120",
+        "v332_xin12"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12570,7 +12580,16 @@
       "parent": "fd_chairong",
       "sources": [
         "v54_old",
-        "v54_zztj"
+        "v54_zztj",
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_tomb",
+        "v43s_ss003"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12745,7 +12764,11 @@
         "v331_c293",
         "v331_old115",
         "v331_old116",
-        "v331_nt11"
+        "v331_nt11",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin"
       ],
       "dynasty": "five_dynasties"
     },
@@ -13953,7 +13976,10 @@
         "v330_c291",
         "v330_c292",
         "v330_old114",
-        "v330_liao6"
+        "v330_liao6",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
       ],
       "dynasty": "song_liao_xia_jin"
     },
@@ -37291,7 +37317,8 @@
         "v331_old116",
         "v331_old129",
         "v331_song262",
-        "v329_c290"
+        "v329_c290",
+        "v332_old117"
       ]
     },
     {
@@ -37312,6 +37339,74 @@
         "v331_old115",
         "v331_old116",
         "v331_nt11"
+      ]
+    },
+    {
+      "id": "v332_han_tong",
+      "name": "韩通",
+      "call": "后周侍卫副帅，督筑开封与霸州",
+      "summary": "从后汉军校到后周宿卫副帅，参与都城、河渠与北边营建，陈桥军变时在开封遇害。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v331_c293",
+        "v332_old117"
+      ]
+    },
+    {
+      "id": "v332_li_jun",
+      "name": "李筠",
+      "call": "后周昭义节度使，宋初据泽潞举兵",
+      "summary": "从后唐军官做到后周昭义主帅，多次出兵北汉。960年据泽潞举兵并向北汉求援，死于泽州城陷。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v328_c287"
+      ]
+    },
+    {
+      "id": "v332_li_chongjin",
+      "name": "李重进",
+      "call": "郭威外甥，后周侍卫帅与淮南节度使",
+      "summary": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "dynasty": "five_dynasties",
+      "era": "五代十国",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v331_c293",
+        "v332_old117",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
       ]
     }
   ],
@@ -54829,6 +54924,90 @@
       "title": "陆游《南唐书》卷十一·孙晟传",
       "url": "https://zh.wikisource.org/wiki/南唐書_(陸游,_四庫全書本)/卷11",
       "note": "记孙晟出仕、在周唐之间奉使及遇害，与编年记事互见。"
+    },
+    {
+      "id": "v332_c294",
+      "title": "《资治通鉴》卷二九四·后周纪五",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷294",
+      "note": "记周唐交割、海陵盐、汴渠、关南行军和显德末年政局。"
+    },
+    {
+      "id": "v332_old117",
+      "title": "《旧五代史》卷一一七·周世宗纪四",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷117",
+      "note": "载紫金山、寿州受降和迁治后的赦令。"
+    },
+    {
+      "id": "v332_old118",
+      "title": "《旧五代史》卷一一八·周世宗纪五",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷118",
+      "note": "载楚州、画江议和和战后减免。"
+    },
+    {
+      "id": "v332_old119",
+      "title": "《旧五代史》卷一一九·周世宗纪六",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷119",
+      "note": "记北征、置雄霸二州、宫廷顾命与禁军职务改任。"
+    },
+    {
+      "id": "v332_old120",
+      "title": "《旧五代史》卷一二〇·周恭帝纪",
+      "url": "https://zh.wikisource.org/wiki/舊五代史/卷120",
+      "note": "记周恭帝即位、退位以及为郑王后的去向。"
+    },
+    {
+      "id": "v332_xin12",
+      "title": "《新五代史》卷十二·周本纪",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷12",
+      "note": "载世宗、恭帝本纪，可对读嗣位和禅代的叙述。"
+    },
+    {
+      "id": "v332_xin62",
+      "title": "《新五代史》卷六十二·南唐世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷62",
+      "note": "记江北交涉、大钱兴废、储位和迁都。"
+    },
+    {
+      "id": "v332_liao",
+      "title": "《辽史》卷六·穆宗本纪",
+      "url": "https://zh.wikisource.org/wiki/遼史/卷6",
+      "note": "应历九年条载周军入境、萧思温受命及三关失守。"
+    },
+    {
+      "id": "v332_long1",
+      "title": "李焘《续资治通鉴长编》卷一",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷001",
+      "note": "建隆元年记政权交接、泽潞和扬州兵事，并注明若干异说。"
+    },
+    {
+      "id": "v332_song1",
+      "title": "《宋史》卷一·太祖本纪",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+      "note": "载开国诏令、前朝任官、泽州与扬州攻守。"
+    },
+    {
+      "id": "v332_song484",
+      "title": "《宋史》卷四八四·周三臣传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷484",
+      "note": "附录韩通、李筠、李重进，保存其仕周、入宋及遇难记载。"
+    },
+    {
+      "id": "v332_tomb",
+      "title": "郑州市文物局·后周皇陵",
+      "url": "https://wwj.zhengzhou.gov.cn/country/3176952.jhtml",
+      "note": "公布嵩、庆、顺、懿四陵的位置、陵主和现存遗存。"
+    },
+    {
+      "id": "v332_coin",
+      "title": "国立历史博物馆藏永通泉货·国家文化记忆库",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=14000140570&indexCode=MOCCOLLECTIONS",
+      "note": "馆藏83-01149，载实物直径、钱文、钱背及入藏信息，铸造年份与编年史记载对读。"
+    },
+    {
+      "id": "v332_song431",
+      "title": "《宋史》卷四三一·聂崇义传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷431",
+      "note": "载后周祭器之议及宋初《三礼图》的上呈和参议。"
     }
   ],
   "relations": [
@@ -63010,19 +63189,37 @@
     },
     {
       "id": "v43s_chenqiao",
-      "year": "960",
+      "year": "显德七年正月4日（960）",
       "title": "陈桥兵变与宋朝建立",
       "category": "政治",
       "kind": "历史事件",
-      "body": "后周禁军将领赵匡胤在陈桥兵变后取代周恭帝，建立宋朝。赵普、赵光义等参与权力转移。",
-      "impact": "新政权仍需整合后周官僚与军队；黄袍加身的细节来自后来的官方叙述，不能据此认定整个行动毫无预谋。",
+      "body": "据宋代史籍，周廷接镇、定边报，命殿前都点检赵匡胤出师。军队夜宿陈桥，翌晨拥立赵匡胤，当天折返大梁。柴宗训退位，赵匡胤即位，隔日改元建隆并定国号宋。",
+      "impact": "营中拥立、禁军入城、宫廷礼仪与改元是相接的几项行动。宋代叙事详写黄袍和约束军士，具体对话仍须结合成书立场阅读。",
       "people": [
+        "fd_zongxun",
+        "fd_zhao_kuangyin",
         "s_taizu",
-        "s_taizong",
-        "s_zhaopu"
+        "s_zhaopu",
+        "s_taizong"
       ],
       "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_xin12",
+        "v332_old120",
         "v43s_ss001"
+      ],
+      "sortYear": 960,
+      "peopleRoles": {
+        "fd_zongxun": "退位后封郑王",
+        "fd_zhao_kuangyin": "以周将身份率军出城",
+        "s_taizu": "受禅并改元建隆",
+        "s_zhaopu": "参与此次权力转移",
+        "s_taizong": "参与军中联络"
+      },
+      "objects": [
+        "v332_obj_handover"
       ]
     },
     {
@@ -76665,25 +76862,40 @@
     },
     {
       "id": "v54_p06",
-      "year": "960",
+      "year": "显德七年正月4日（960）",
       "sortYear": 960,
-      "title": "陈桥兵变",
-      "body": "赵匡胤受军士拥立，后周恭帝禅位。",
-      "impact": "政权名义变化之后，军镇、官僚和地方控制仍需重新组合。",
+      "title": "陈桥兵变，赵匡胤入开封受禅",
+      "body": "据宋代史籍，周廷接镇、定边报，命殿前都点检赵匡胤出师。军队夜宿陈桥，翌晨拥立赵匡胤，当天折返大梁。柴宗训退位，赵匡胤即位，隔日改元建隆并定国号宋。",
+      "impact": "营中拥立、禁军入城、宫廷礼仪与改元是相接的几项行动。宋代叙事详写黄袍和约束军士，具体对话仍须结合成书立场阅读。",
       "people": [
         "fd_zongxun",
-        "fd_zhao_kuangyin"
+        "fd_zhao_kuangyin",
+        "s_taizu",
+        "s_zhaopu",
+        "s_taizong"
       ],
       "peopleRoles": {
-        "fd_zongxun": "相关行动者或在位者",
-        "fd_zhao_kuangyin": "相关行动者或在位者"
+        "fd_zongxun": "退位后封郑王",
+        "fd_zhao_kuangyin": "以周将身份率军出城",
+        "s_taizu": "受禅并改元建隆",
+        "s_zhaopu": "参与此次权力转移",
+        "s_taizong": "参与军中联络"
       },
       "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_xin12",
+        "v332_old120",
         "v54_zztj",
-        "v54_new"
+        "v54_new",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v332_obj_handover"
+      ]
     },
     {
       "id": "v54_p07",
@@ -76984,23 +77196,37 @@
     },
     {
       "id": "v54_m08",
-      "year": "959",
+      "year": "显德六年四月至五月（959）",
       "sortYear": 959,
       "title": "后周北取关南",
-      "body": "柴荣夺取瀛莫等地，北伐因病停止。",
-      "impact": "战役结果同时改变边界、粮运、军队归属和普通人的生计。",
+      "body": "柴荣从独流口溯水至益津关，终廷晖降。赵匡胤先到瓦桥关，姚内斌开关。莫、瀛两州陆续归周。《辽史》并记益津、瓦桥、淤口三关失守。",
+      "impact": "柴荣在瓦桥议攻幽州时患病，随后南返。幽州仍归辽。两方史书详略不同，诸州关也并非同日易手。",
       "people": [
-        "fd_chairong"
+        "fd_chairong",
+        "fd_zhao_kuangyin",
+        "v332_han_tong",
+        "v332_li_chongjin",
+        "s_liao_muzong"
       ],
       "peopleRoles": {
-        "fd_chairong": "相关行动者或在位者"
+        "fd_chairong": "北征至瓦桥后患病",
+        "fd_zhao_kuangyin": "统水军到瓦桥",
+        "v332_han_tong": "领陆路军",
+        "v332_li_chongjin": "领军续到瓦桥",
+        "s_liao_muzong": "命萧思温应对"
       },
       "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
         "v54_zztj",
         "v54_new"
       ],
       "kind": "历史事件",
-      "category": "军事"
+      "category": "军事",
+      "objects": [
+        "v332_obj_north"
+      ]
     },
     {
       "id": "v54_m09",
@@ -78464,47 +78690,63 @@
     },
     {
       "id": "v54_reign_fd_zongxun_a",
-      "year": "959",
+      "year": "显德六年六月20日（959）",
       "sortYear": 959,
-      "title": "柴宗训进入统治序列",
-      "body": "幼年继位，陈桥兵变后禅位于宋",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "柴宗训在柩前继位",
+      "body": "柴荣病重时召范质等顾命，六月癸巳去世。次日宣读遗诏，梁王柴宗训即位，仍用显德年号。《新五代史》记他时年七岁。",
+      "impact": "相臣、枢密与宿卫官继续掌握本职，幼主继立后的朝政主要经由这些机构运转。",
       "people": [
-        "fd_zongxun",
-        "fd_chairong"
+        "fd_chairong",
+        "fd_zongxun"
       ],
       "peopleRoles": {
-        "fd_zongxun": "本政权在位者或前任",
-        "fd_chairong": "本政权在位者或前任"
+        "fd_chairong": "病中召顾命，次日由遗诏命嗣位",
+        "fd_zongxun": "奉遗诏在柩前即位"
       },
       "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v307_calendar"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v332_obj_handover"
+      ]
     },
     {
       "id": "v54_reign_fd_zongxun_b",
-      "year": "960",
+      "year": "显德七年正月4日（960）",
       "sortYear": 960,
-      "title": "柴宗训统治终结",
-      "body": "柴宗训在960年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "柴宗训退位后封郑王",
+      "body": "甲辰，柴宗训逊位，宋廷封他为郑王，符氏仍受周太后之号。后周陵庙由有司继续奉祭。",
+      "impact": "郑王后来居房州，973年去世后归葬庆陵旁。退位、迁居和归葬分别有记载。",
       "people": [
         "fd_zongxun",
-        "fd_chairong"
+        "s_taizu"
       ],
       "peopleRoles": {
-        "fd_zongxun": "本政权在位者或前任",
-        "fd_chairong": "本政权在位者或前任"
+        "fd_zongxun": "退位后封郑王",
+        "s_taizu": "受禅后封前朝君主为郑王"
       },
       "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_xin12",
+        "v332_old120",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v332_obj_mausoleums"
+      ]
     },
     {
       "id": "v54_reign_fd_wu_xingmi_a",
@@ -231217,6 +231459,862 @@
       ],
       "year": "显德三年（956）",
       "sortYear": 956
+    },
+    {
+      "id": "v332_changshan",
+      "year": "947年闰七月",
+      "sortYear": 947,
+      "title": "李筠等夺常山兵库，留驻辽军北撤",
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "契丹北撤时，一部军队仍在常山。李筠和王饶等约期取兵库，引城中军民交战。事后诸将争功，冯道等暂推白再荣领军府。",
+      "impact": "《宋史》李筠传写旧军粮饷紧张、守军和市民参战，也记争功时由先前军职较高者留后。",
+      "people": [
+        "v332_li_jun"
+      ],
+      "peopleRoles": {
+        "v332_li_jun": "与诸将约期夺库、参加战斗"
+      },
+      "objects": [
+        "v328_obj_succession"
+      ],
+      "sources": [
+        "v332_song484",
+        "v328_c287"
+      ]
+    },
+    {
+      "id": "v332_shou_relief",
+      "title": "李重进奏破紫金山外寨",
+      "year": "显德四年正月（957）",
+      "sortYear": 957,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "南唐诸将在紫金山连寨，与寿春城内互通烽火，并筑夹道准备输粮。李重进截击，夺取两寨后报捷。",
+      "impact": "外围的两寨失守，整条援军防线仍在。柴荣随后亲赴淮上。",
+      "people": [
+        "fd_chairong",
+        "v332_li_chongjin",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "决定再次亲征",
+        "v332_li_chongjin": "截击南唐援军",
+        "v331_liu_renshan": "守寿州待援",
+        "fd_nt_jing": "派兵援寿"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_shou"
+      ]
+    },
+    {
+      "id": "v332_huai_fleet",
+      "title": "后周命降卒训练汴水舟师",
+      "year": "显德四年二月（957）",
+      "sortYear": 957,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "后周在大梁城西汴水边造战舰，命归降的南唐士卒教水战。再次南下时，王环领舟师经颍水入淮。",
+      "impact": "舰只、水手和可通航的水道都要在开战前安排。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "组织造舰和训练"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_ritual_plan",
+      "title": "柴荣命聂崇义考订祭器并绘图",
+      "year": "显德四年二月（957）",
+      "sortYear": 957,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "后周诏有司另作祭器、祭玉等物，命国子博士聂崇义讨论礼制并绘图。",
+      "impact": "从经典里的器名到礼官可以据以制作的形制，需要图样和尺寸，这项工作跨越周、宋政权交接。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "命有司整定祭器"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117",
+        "v332_old119",
+        "v332_song431"
+      ],
+      "objects": [
+        "v332_obj_mausoleums"
+      ]
+    },
+    {
+      "id": "v332_shou_break",
+      "title": "周军切断紫金山夹道",
+      "year": "显德四年三月（957）",
+      "sortYear": 957,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "柴荣渡淮抵寿春城下，赵匡胤领军击破山寨并切断甬道。朱元在南唐改派主将后率所部降周，后周进破余寨，俘许文稹、边镐等。",
+      "impact": "寿春和濠州之间的补给被切断，南唐再难通过原有山寨解围。",
+      "people": [
+        "fd_chairong",
+        "fd_zhao_kuangyin",
+        "v331_liu_renshan",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "督兵渡淮",
+        "fd_zhao_kuangyin": "率军攻寨断道",
+        "v331_liu_renshan": "坚守寿春",
+        "fd_nt_jing": "改派援军主将"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117"
+      ],
+      "objects": [
+        "v332_obj_shou"
+      ]
+    },
+    {
+      "id": "v332_shou_surrender",
+      "title": "寿春守军开城受降",
+      "year": "显德四年三月21日（957）",
+      "sortYear": 957,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "周军在城北受降。《资治通鉴》记刘仁赡病重，由周廷构、孙羽等作表并抬他出城。《旧五代史》以刘仁赡上表、与将佐出降叙述。",
+      "impact": "两书对呈表主体和出城情状的写法不同，均记他不久去世。",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "城北受降并遣使慰劳",
+        "v331_liu_renshan": "病重中由将佐抬出城"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_shou"
+      ]
+    },
+    {
+      "id": "v332_shou_relocates",
+      "title": "寿州治所迁到下蔡",
+      "year": "显德四年三月23日（957）",
+      "sortYear": 957,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "后周迁寿州州治至下蔡，《旧五代史》记旧寿州置为寿春县。此前已在下蔡架桥，镇淮军又设跨淮两城。",
+      "impact": "城名和州名由此分开。战事中的寿州城是旧治寿春，交接后的州府在下蔡。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "下诏迁州"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_shou"
+      ]
+    },
+    {
+      "id": "v332_shou_relief_edict",
+      "title": "寿州战后复业与收赎被掠家人",
+      "year": "显德四年三月（957）",
+      "sortYear": 957,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "后周赦境内部分罪，准曾受南唐文书聚集者复业。旧城周围五十里内免当年两税，允许家属认领被掠人口，由官府出物收赎。",
+      "impact": "赦令还涉及暴露尸骨的收埋和制止居民报复。具体复业与认领的规模，诏书未记。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "颁寿州战后诏令"
+      },
+      "sources": [
+        "v331_c293",
+        "v332_old117"
+      ],
+      "objects": [
+        "v332_obj_shou"
+      ]
+    },
+    {
+      "id": "v332_chu_water",
+      "title": "后周浚鹳水引舰入江",
+      "year": "显德五年正月（958）",
+      "sortYear": 958,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "战舰被北神堰阻在淮水一侧。柴荣到楚州西北察看水势，发当地民夫浚鹳水，大舰遂得入江。",
+      "impact": "水道打通后，能把在汴、淮训练的舰队投入沿江作战。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "察看水道并命浚治"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_chuzhou",
+      "title": "张彦卿拒守，周军攻克楚州",
+      "year": "显德五年正月（958）",
+      "sortYear": 958,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "南唐防御使张彦卿和都监郑昭业守楚州。围攻逾四十日后，柴荣督攻破城，两人仍率部抵抗并死于城陷。",
+      "impact": "楚州易手后，《旧五代史》还载破城后的掳掠、军民遇害与房舍焚毁，所载死伤数难以逐一核对。",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "督军攻楚州",
+        "fd_nt_jing": "楚州为其镇将驻守"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_yangzhou_small",
+      "title": "扬州旧城内另筑小城",
+      "year": "显德五年二月（958）",
+      "sortYear": 958,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "柴荣令韩令坤征发当地民夫，在扬州旧城东南隅筑新垒。《旧五代史》把工程与兵火后居民南渡相联系。",
+      "impact": "军府在旧城内缩小驻防范围，返乡居民接下来面对的是经过战争和工程改变的城市。",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "令韩令坤督筑",
+        "fd_nt_jing": "南唐民户有南渡者"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_jiang_settlement",
+      "title": "南唐献四州，与后周画江为界",
+      "year": "显德五年三月（958）",
+      "sortYear": 958,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "陈觉到迎銮镇请和，刘承遇奉表交庐、舒、蕲、黄。后周所得合计十四州、六十县，柴荣复书安排唐军及家属先撤，再由将校交割城邑。",
+      "impact": "李璟原拟传位，后周回复无须传位。金陵仍有自己的朝廷。",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v332_li_chongjin"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "回书议定撤军交城",
+        "fd_nt_jing": "遣使献江北余州",
+        "v332_li_chongjin": "率军趋庐州"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_salt_supply",
+      "title": "后周议定岁给南唐海陵盐",
+      "year": "显德五年五月（958）",
+      "sortYear": 958,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "南唐以江南缺盐供军，请求海陵盐监改属。后周保留盐监，诏每年给南唐盐三十万斛。",
+      "impact": "州县易手也改变生产与供给渠道。诏定供给数和逐年交运数应分别看。",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "以给盐代替割让盐监",
+        "fd_nt_jing": "遣使为军需求海陵盐"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_calendar_gift",
+      "title": "金陵采用周历，后周使者携钦天历来",
+      "year": "显德五年五月（958）",
+      "sortYear": 958,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "李璟去帝号，称国主，停用本国年号并告太庙。后周命冯延鲁、钟谟赴唐，随行给衣帛及当年《钦天历》。",
+      "impact": "年历直接关系政令行文和礼仪日期。接受周历后，南唐仍自行任官和治理江南。",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "fd_wang_pu"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "遣使送钦天历",
+        "fd_nt_jing": "告太庙并用周正朔",
+        "fd_wang_pu": "此前主持钦天历工作"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v331_old128"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_criminal_code",
+      "title": "后周颁行大周刑统",
+      "year": "显德五年七月（958）",
+      "sortYear": 958,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "后周因旧律令文字难解、格敕繁杂，命张湜等详定刑统。显德五年七月始行新编。",
+      "impact": "它回应州县审案时条文并行、依据难统一的困境。宋初随后又修本朝刑统。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "命重编刑法条文"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v331_c293"
+      ],
+      "objects": [
+        "v332_obj_handover"
+      ]
+    },
+    {
+      "id": "v332_river_labor",
+      "title": "后周征州丁疏浚汴渠",
+      "year": "显德六年二月（959）",
+      "sortYear": 959,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "王朴到河阴勘堤，在汴口立斗门。韩通、吴廷祚调徐、宿、宋、单等州民夫浚汴。韩令坤和袁彦另管蔡水、五丈渠方向的工程。",
+      "impact": "汴口控制来水，接通蔡水与五丈渠可分别服务陈颍与青郓的漕运。沿线征工给各州带来不同负担。",
+      "people": [
+        "fd_chairong",
+        "v332_han_tong",
+        "fd_wang_pu"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "分派河渠工程",
+        "v332_han_tong": "领征夫浚汴",
+        "fd_wang_pu": "勘堤并设汴口斗门"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_north"
+      ]
+    },
+    {
+      "id": "v332_huai_famine",
+      "title": "淮南饥，后周诏以米贷民",
+      "year": "显德六年二月（959）",
+      "sortYear": 959,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《通鉴》于显德六年二月记淮南发生饥荒，柴荣命官府以粮贷民，有人担心贫户无力偿还。",
+      "impact": "江北改隶刚一年，救荒另有财政与粮运压力。借粮条文中未见每一州同样执行的记录。",
+      "people": [
+        "fd_chairong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "令以米赈贷"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
+      ],
+      "objects": [
+        "v332_obj_jiang"
+      ]
+    },
+    {
+      "id": "v332_qianning",
+      "title": "韩通治水道，乾宁军守将归周",
+      "year": "显德六年四月17日（959）",
+      "sortYear": 959,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "韩通先自沧州入辽境，修防开口，在乾宁军以南立栅。柴荣随后从沧州进军，宁州刺史王洪以乾宁军降。",
+      "impact": "进入后续州关之前，先有人负责疏水、补防和在沿途留营。",
+      "people": [
+        "fd_chairong",
+        "v332_han_tong",
+        "s_liao_muzong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "亲至乾宁军",
+        "v332_han_tong": "先遣治水道",
+        "s_liao_muzong": "乾宁军原属辽"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_north"
+      ]
+    },
+    {
+      "id": "v332_xiong_ba",
+      "title": "瓦桥、益津改设雄州和霸州",
+      "year": "显德六年五月（959）",
+      "sortYear": 959,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "瓦桥关设雄州，辖容城、归义。益津关设霸州，辖文安、大城。后周又命韩通督滨、棣两州丁夫筑霸州，以军队分戍两地。",
+      "impact": "由关隘到州治需要另划属县、修州城、布守兵。新设两州成为之后宋辽往来的边地。",
+      "people": [
+        "fd_chairong",
+        "v332_han_tong",
+        "s_liao_muzong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "设二州并置守军",
+        "v332_han_tong": "督民夫筑霸州",
+        "s_liao_muzong": "辽失两关"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_north"
+      ]
+    },
+    {
+      "id": "v332_liaozhou",
+      "title": "昭义军报攻取北汉辽州",
+      "year": "显德六年六月（959）",
+      "sortYear": 959,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "李筠从昭义边界进攻北汉，报攻下辽州，擒刺史张丕旦等。俘虏后来送入朝，柴荣下诏释放。",
+      "impact": "此处是太行山地的辽州，属于北汉的防区。与柴荣由河北水道北进辽国是两条不同的军事路线。",
+      "people": [
+        "fd_chairong",
+        "v332_li_jun",
+        "fd_nh_liujun"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "受捷报并释放俘虏",
+        "v332_li_jun": "从昭义出兵并奏捷",
+        "fd_nh_liujun": "辽州为北汉所守"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_north"
+      ]
+    },
+    {
+      "id": "v332_june_command",
+      "title": "符氏册立，赵匡胤改任殿前都点检",
+      "year": "显德六年六月9日（959）",
+      "sortYear": 959,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "柴荣北归后立符彦卿女为皇后，她是宣懿符皇后的妹妹。柴宗训封梁王。张永德去殿前军职，赵匡胤接任殿前都点检，韩通为侍卫亲军副都指挥使。",
+      "impact": "皇子封王、枢密任命和禁军改任先于柴荣去世。理解宫廷顾命也需核对当时各人手中的军职。",
+      "people": [
+        "fd_chairong",
+        "fd_zongxun",
+        "fd_zhao_kuangyin",
+        "v332_han_tong"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "封皇子并调换禁军职",
+        "fd_zongxun": "封为梁王",
+        "fd_zhao_kuangyin": "新任殿前都点检",
+        "v332_han_tong": "新任侍卫亲军副都指挥使"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_handover"
+      ]
+    },
+    {
+      "id": "v332_qing_burial",
+      "title": "后周世宗葬庆陵",
+      "year": "显德六年十一月1日（959）",
+      "sortYear": 959,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "显德六年十一月朔，柴荣葬庆陵，定庙号为世宗。范质领山陵使，窦俨、张昭等分管礼仪与卤簿。",
+      "impact": "庆陵是今新郑后周皇陵的一处，与后来柴宗训在宋代归葬的顺陵相邻。",
+      "people": [
+        "fd_chairong",
+        "fd_zongxun"
+      ],
+      "peopleRoles": {
+        "fd_chairong": "葬于庆陵",
+        "fd_zongxun": "其朝设置山陵使"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old120",
+        "v332_tomb",
+        "v43s_ss003",
+        "v332_xin12",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_mausoleums"
+      ]
+    },
+    {
+      "id": "v332_coin_issue",
+      "title": "南唐铸永通泉货当十钱",
+      "year": "显德六年七月（959）",
+      "sortYear": 959,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "据《通鉴》编年，李璟从钟谟议，铸永通泉货一当十，与开元钱等并行。馆藏资料亦记其为当十钱，所系始铸年有别。",
+      "impact": "编年叙述将铸钱与战费、岁贡、库藏及物价联系。法定折算是当时朝廷的规定。",
+      "people": [
+        "fd_nt_jing",
+        "fd_han_xizai"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "准铸当十钱",
+        "fd_han_xizai": "另建议用铁钱"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin"
+      ],
+      "objects": [
+        "v332_obj_money",
+        "v332_obj_coin"
+      ]
+    },
+    {
+      "id": "v332_coin_recall",
+      "title": "李璟罢永通大钱",
+      "year": "显德六年十月（959）",
+      "sortYear": 959,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "钟谟在储位和京师巡兵等事上失势，政治指控还涉及民间私铸。《通鉴》将永通大钱废止和钟谟被贬同记在十月。",
+      "impact": "载有该钱名的藏品是钱币实物。钱制的实施时限要和文件记载对读。",
+      "people": [
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "废止永通大钱"
+      },
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin"
+      ],
+      "objects": [
+        "v332_obj_money"
+      ]
+    },
+    {
+      "id": "v332_han_killed",
+      "title": "韩通在开封遇害",
+      "year": "建隆元年正月（960）",
+      "sortYear": 960,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "韩通闻陈桥兵变急归私第，军校王彦升追杀他，家人也遇害。《长编》辨析过韩通是否曾在宫门交战的不同叙述。",
+      "impact": "宋廷随后追赠中书令并命礼葬。兵变回京时的军纪命令和实际暴力都见于史籍。",
+      "people": [
+        "fd_zongxun",
+        "s_taizu",
+        "v332_han_tong"
+      ],
+      "peopleRoles": {
+        "fd_zongxun": "事变时仍为周帝",
+        "s_taizu": "即位后追赠并命收葬",
+        "v332_han_tong": "闻变回第被杀"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_handover"
+      ]
+    },
+    {
+      "id": "v332_zhou_court",
+      "title": "宋廷续任后周宰辅",
+      "year": "建隆元年二月（960）",
+      "sortYear": 960,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "范质、王溥、魏仁浦继续任宰相，吴廷祚仍居枢密。此前宋廷已封柴宗训为郑王、尊符太后为周太后，并令周宗正郭玘奉祭陵庙。",
+      "impact": "宫廷改朝与日常政务交接同时进行。外围在镇节度使还有各自的选择。",
+      "people": [
+        "s_taizu",
+        "fd_zongxun"
+      ],
+      "peopleRoles": {
+        "s_taizu": "续用周臣",
+        "fd_zongxun": "降封郑王"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_old120"
+      ],
+      "objects": [
+        "v332_obj_handover"
+      ]
+    },
+    {
+      "id": "v332_ze_lu",
+      "title": "李筠从昭义举兵，北汉发援",
+      "year": "建隆元年四月（960）",
+      "sortYear": 960,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "昭义节度使李筠据潞、泽间要地，向北汉刘钧求兵。宋派石守信、高怀德等先扼太行通道。北汉随后派兵南下并派官入李筠军。",
+      "impact": "北汉曾是李筠镇守潞州时的作战对手。向河东借兵是易代后新的军事选择。",
+      "people": [
+        "s_taizu",
+        "v332_li_jun",
+        "fd_nh_liujun"
+      ],
+      "peopleRoles": {
+        "s_taizu": "遣军扼太行",
+        "v332_li_jun": "举兵控泽潞",
+        "fd_nh_liujun": "发兵并遣官援李筠"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v332_ze_falls",
+      "title": "宋克泽州，李守节以上党城降",
+      "year": "建隆元年六月（960）",
+      "sortYear": 960,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋军攻陷泽州，李筠死于城陷。《宋史》本纪记赴火，列传正文有赴水的说法，后段又提及赴火。宋继续向上党进兵，李筠子李守节交城。",
+      "impact": "泽州破城与上党交城先后有别。李守节获赦，后有安置。",
+      "people": [
+        "s_taizu",
+        "v332_li_jun",
+        "fd_nh_liujun"
+      ],
+      "peopleRoles": {
+        "s_taizu": "亲征并接受李守节降",
+        "v332_li_jun": "在泽州陷落时死",
+        "fd_nh_liujun": "援兵失利退回太原"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v332_ze_relief",
+      "title": "泽、潞战后禁掠与减租",
+      "year": "建隆元年六月（960）",
+      "sortYear": 960,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "攻陷泽州后，宋廷命收埋遗骸、禁剽掠，并免泽州当年田租。上党降后，对潞州城附近特定范围民户另行蠲免，并对丁夫减免差役。",
+      "impact": "军事接管之后，安葬、复耕和役负是几项各有适用范围的政令。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "诏禁掠并减免田租役负"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v332_yang_resists",
+      "title": "李重进在扬州举兵",
+      "year": "建隆元年九月（960）",
+      "sortYear": 960,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "宋拟将李重进移镇青州，遣陈思诲送铁券安抚。李重进拘使、缮城，遣人求援南唐。李璟未纳，宋廷遣石守信等进讨。",
+      "impact": "扬州有城兵，却失去了外援，江南随后继续和宋廷遣使往来。",
+      "people": [
+        "s_taizu",
+        "v332_li_chongjin",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "s_taizu": "遣使赐券，后发兵进讨",
+        "v332_li_chongjin": "拒改镇并向南唐求援",
+        "fd_nt_jing": "未接受结援"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v332_yang_falls",
+      "title": "宋军攻破扬州",
+      "year": "建隆元年十一月11日（960）",
+      "sortYear": 960,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "石守信等率军迫近城下，赵匡胤亲至，宋军克扬州。李重进及家属赴火，城破后宋廷处死一批党众。",
+      "impact": "作战到扬州城下才结束。周恭帝在开封退位与淮南军镇失去独立军权相隔数月。",
+      "people": [
+        "s_taizu",
+        "v332_li_chongjin"
+      ],
+      "peopleRoles": {
+        "s_taizu": "亲至扬州城下",
+        "v332_li_chongjin": "城破身死"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v332_yang_relief",
+      "title": "扬州城破后赈米，遣还被迫从军者",
+      "year": "建隆元年十一月（960）",
+      "sortYear": 960,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《宋史》记宋廷给扬州城内民户米粮，幼者减半。给被迫入伍者衣履遣还，也向死于攻城工役者的家属给绢、蠲役。",
+      "impact": "战后记录把市民、被迫从军者和工役家庭分开处置，具体人数没有完整记载。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁城破后的赈恤诏"
+      },
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ],
+      "objects": [
+        "v332_obj_towns"
+      ]
     }
   ],
   "objects": [
@@ -252501,6 +253599,200 @@
         "v330_song483",
         "v331_old116"
       ]
+    },
+    {
+      "id": "v332_obj_shou",
+      "title": "寿春怎样从围城转入安置",
+      "subtitle": "紫金山援军、城门与战后还乡",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "粮道为什么沿着山寨修\n\n南唐齐王李景达在濠州调兵。诸将溯淮而上，在寿春附近紫金山列寨，以烽火和城内相应，又筑夹道以输粮。后周先夺外寨，柴荣再次渡淮后命赵匡胤攻寨断道。援军与守军难以相接。\n\n谁代表病中的守将\n\n朱元在换将压力下举寨降周，许文稹等随后被俘。刘仁赡重病。《资治通鉴》写监军周廷构、营田副使孙羽等作表，抬他出城。《旧五代史》以刘仁赡上表和出降叙事，仍记他不久去世。两书都记后周授其官，呈表和主将本人意愿需分别理解。\n\n州府和城里百姓去哪里\n\n后周将寿州州治移到下蔡，旧城作为寿春县。受降后的诏令免旧城周围五十里当年两税，容曾聚守山林者复业，允许亲属认领被掠家人，由官府出资收赎。诏令也要求收埋战场暴露的骸骨。条文显示战后有哪些待办的事务，户户能否团聚没有统计。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "v331_liu_renshan",
+        "v332_li_chongjin",
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v331_c293",
+        "v332_old117"
+      ]
+    },
+    {
+      "id": "v332_obj_jiang",
+      "title": "画江为界以后，周唐还要交割什么",
+      "subtitle": "州城、撤军、国书与海陵盐",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "战船为什么要先过北神堰\n\n北神堰一带的浅阻限制大舰，后周疏浚鹳水，使舰队从淮河进入长江。周军围克楚州，进至迎銮镇一带，在江口活动。南唐既要保江南，又要考虑江北剩余城池和在外军属。\n\n守军家属有什么安排\n\n陈觉到周营交涉，刘承遇递交献庐、舒、蕲、黄四州的表。后周收江北十四州六十县，长江为界。周方国书分别说到盟军撤返、唐方将校携军属启程、双方交割城邑和江中舟船通行。\n\n议和之后怎样拿到盐\n\n李璟去帝号、奉周年历，仍在金陵治国。他想让海陵盐监归南唐以供军。柴荣未交盐监，改按年给盐三十万斛。《通鉴》的数量是诏令规定，逐年交运的实收还需另外的记录。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "fd_nt_jing",
+        "v332_li_chongjin"
+      ],
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62"
+      ]
+    },
+    {
+      "id": "v332_obj_money",
+      "title": "南唐为什么把一枚钱定作十枚",
+      "subtitle": "江北失地、库藏与铸行大钱",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "军费、岁贡和物价一起变化\n\n南唐战争告一段落后，仍需应付贡输和国内开销。《通鉴》把府藏不足、货币少与物价上涨并叙。钟谟建议用高面额铜钱，韩熙载提出铸铁钱。这是两项以不同办法扩大支付能力的建议。\n\n一枚钱当多少由谁规定\n\n《通鉴》记永通泉货以一当十、唐国通宝以一当二，与开元钱并行。官定面值说明纳付规则，买卖双方是否按额接受，还受成色、用钱习惯和兑现预期影响。\n\n铸钱、盗铸和罢废\n\n永通大钱卷入宫廷对钟谟的指控。记载提到有人私铸，钟谟失势后钱也被废。判断这类钱何时铸行，需区分馆藏类型说明与《通鉴》的编年。",
+      "note": "",
+      "people": [
+        "fd_nt_jing",
+        "fd_han_xizai"
+      ],
+      "sources": [
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin"
+      ]
+    },
+    {
+      "id": "v332_obj_coin",
+      "title": "永通泉货",
+      "subtitle": "五代南唐　国立历史博物馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "circle.circle",
+      "dynasties": [
+        "five_dynasties"
+      ],
+      "body": "一件有馆藏编号的大钱\n\n馆藏编号83-01149，直径约三点五厘米。方穿有内廓，面文隶书对读，从上、下、右、左依次读为永、通、泉、货。钱背没有文字。这些是可以从这件藏品观察的特征。\n\n铸行年代的两种标法\n\n馆方将此类钱系于958年中兴元年。《资治通鉴》把始铸列在959年七月，记其为当十钱，并在同年冬记废止。《新五代史》也载钟谟请铸、后因其获罪而废。藏品没有铸造年月题记。\n\n面值与铸件大小\n\n以一当十是法定折算，直径是本件测量。与唐开元或后周周元通宝对照，可分别观察钱文、方孔、边廓和相对尺度。这些尺度本身还无法复原当时一斗米可换多少枚钱。",
+      "note": "",
+      "people": [
+        "fd_nt_jing"
+      ],
+      "sources": [
+        "v332_coin",
+        "v332_c294",
+        "v332_xin62"
+      ]
+    },
+    {
+      "id": "v332_obj_north",
+      "title": "关南收回了哪些州关",
+      "subtitle": "从水道进兵到雄州、霸州设守",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "船先从哪里进入\n\n韩通由沧州打通通向瀛、莫的水道，后周在乾宁军附近设栅。当地守将王洪降周。船队沿流至独流口，再溯入益津关。水道渐窄后，柴荣舍大舰改从陆路行军。\n\n两部史书怎样划定这一段\n\n益津关、瓦桥关守将相继交城，莫州、瀛州接着归周。《辽史》另并记淤口关与益津、瓦桥同失，记辽廷派南京留守萧思温应对。后周史详军队行程，辽史以关隘失守记此事。\n\n为什么地图还要标出幽州\n\n柴荣议进幽州，患病后停止深入。在瓦桥置雄州，在益津置霸州，各划属县并留兵守，韩通督筑霸州。幽州仍在辽南京道，沿关州郡从此成了宋辽之间长期交涉和修筑的区域。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "fd_zhao_kuangyin",
+        "v332_han_tong",
+        "s_liao_muzong"
+      ],
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
+      ]
+    },
+    {
+      "id": "v332_obj_handover",
+      "title": "陈桥一夜之后，开封怎样换朝",
+      "subtitle": "边报、禁军、诏命与旧臣",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "开拔发生在受禅之前\n\n镇州、定州奏报北汉与契丹动向，后周命殿前都点检赵匡胤率军北行。军队次陈桥驿后拥立主帅，回军至大梁。黄袍与营中密议出自宋代传下的叙述，细节需和宫中改朝的记录分读。\n\n京城曾发生什么\n\n韩通闻变回第，军校王彦升追杀他及家人。宋廷后来赠韩通中书令、命礼葬。《长编》同时保留韩通是否在宫门交战的异说，并说明所采用的记载。\n\n新朝接手哪些旧有事务\n\n柴宗训降为郑王，符氏称周太后。宋廷继续任用范质、王溥、魏仁浦、吴廷祚，并命官祭周陵庙。禁军调换、给诸镇颁诏、续办财政和典礼，分别有后续安排。",
+      "note": "",
+      "people": [
+        "fd_zongxun",
+        "fd_zhao_kuangyin",
+        "s_taizu",
+        "v332_han_tong"
+      ],
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "id": "v332_obj_towns",
+      "title": "宋初为什么先打泽潞，再打扬州",
+      "subtitle": "两个周臣、两条援路与战后复业",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "潞州通向太行与河东\n\n李筠镇昭义，自潞州据泽州，向刘钧求援。宋先命诸军控制太行通路，在长平和泽南交战，再攻泽州。诸史都记李筠死于城陷，死法和杀获数字互有出入。其子李守节其后以上党城降。\n\n孤守扬州的人在等谁\n\n李重进由郭威近亲、后周侍卫军主帅成为淮南节度使。宋说要他改镇，并赐铁券，他拘使治城，向南唐求援。李璟未接纳。扬州城下的宋军已有时间向南集结。\n\n城攻下后怎样对待民户\n\n泽州攻下后，宋禁掠、蠲当地田租，对潞州城附近部分民户又给减免。扬州城破后，记有处死李重进党众，也有给城中居民米粮、遣还被迫从军者、抚恤死于攻城工役者的诏令。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "fd_nh_liujun",
+        "v332_li_jun",
+        "v332_li_chongjin"
+      ],
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "id": "v332_obj_mausoleums",
+      "title": "从庆陵到顺陵",
+      "subtitle": "两代君主与新郑后周皇陵",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "庆陵祭谁\n\n柴荣于显德六年六月去世，十一月葬庆陵。郑州市文物局将墓主与今天新郑郭店镇陵上村附近的庆陵相对应，陵前尚存历代祭文碑。祭碑与最初葬仪相隔时间各异。\n\n谁在宋代才归葬于此\n\n柴宗训于960年退位，入宋后封郑王，后来居房州。973年去世，宋廷下令还葬庆陵旁，名顺陵。文物局记录顺陵墓室及墓道保存壁画。现存图像与墓葬身份要分别注明出处。\n\n同名陵寝怎样查找\n\n郭威葬同属后周皇陵的嵩陵。后周顺陵在新郑，李璟的南唐顺陵在南京江宁。后周庆陵也与明、辽的同名陵不同。人物、地点和时期可一起核对。",
+      "note": "",
+      "people": [
+        "fd_guowei",
+        "fd_chairong",
+        "fd_zongxun"
+      ],
+      "sources": [
+        "v332_c294",
+        "v332_old120",
+        "v332_tomb",
+        "v43s_ss003"
+      ]
     }
   ],
   "sequence": [
@@ -256824,6 +258116,38 @@
         "v330_old113",
         "v330_old114",
         "v330_tomb"
+      ]
+    },
+    {
+      "id": "v332_qingling",
+      "person": "fd_chairong",
+      "title": "后周庆陵",
+      "area": "河南新郑",
+      "location": "河南省新郑市郭店镇陵上村附近",
+      "status": "全国重点文物保护单位后周皇陵的组成部分。",
+      "body": "柴荣于959年葬庆陵。庆陵在新郑郭店镇陵上村一带，陵前现存多通祭文碑。碑的立刻年代与柴荣下葬的年代可分别辨认。",
+      "note": "",
+      "sources": [
+        "v332_c294",
+        "v332_old120",
+        "v332_tomb",
+        "v43s_ss003"
+      ]
+    },
+    {
+      "id": "v332_shunling",
+      "person": "fd_zongxun",
+      "title": "后周顺陵",
+      "area": "河南新郑",
+      "location": "河南省新郑市郭店镇陵上村附近",
+      "status": "全国重点文物保护单位后周皇陵的组成部分。",
+      "body": "柴宗训在973年去世后由宋廷命归葬庆陵之侧。郑州市文物局记顺陵位于庆陵东北，墓道和墓室尚保存壁画。这里的顺陵与南京江宁的南唐顺陵各有墓主。",
+      "note": "",
+      "sources": [
+        "v332_c294",
+        "v332_old120",
+        "v332_tomb",
+        "v43s_ss003"
       ]
     }
   ],
@@ -290616,7 +291940,10 @@
         "v43s_ss003",
         "v43s_ss250",
         "v43s_ss258",
-        "v43s_ss155"
+        "v43s_ss155",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
       ],
       "sections": [
         {
@@ -290709,6 +292036,33 @@
           "people": [],
           "events": [
             "v43s_military_power"
+          ]
+        },
+        {
+          "id": "s_taizu_v332_extension",
+          "title": "称帝后怎样让两处旧镇交出兵权",
+          "text": "朝廷起初续用周朝宰辅，也承认多位原镇将。李筠在泽潞联络北汉，宋军先夺太行要道，再下泽州与上党。李重进在扬州拒改镇，求援南唐未遂。宋军当年冬天破扬州。两场作战之间，中央已经重作调任与后勤安排。城破后的赈粮、免役等诏令，让地方交接也有可读的居民一面。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "v332_li_jun",
+            "v332_li_chongjin",
+            "fd_nh_liujun",
+            "fd_nt_jing"
+          ],
+          "events": [
+            "v332_zhou_court",
+            "v332_ze_lu",
+            "v332_ze_falls",
+            "v332_ze_relief",
+            "v332_yang_resists",
+            "v332_yang_falls",
+            "v332_yang_relief"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484"
           ]
         }
       ]
@@ -330760,6 +332114,37 @@
             "v331_old115",
             "v331_old116"
           ]
+        },
+        {
+          "id": "fd_chairong_v332_extension",
+          "title": "最后两年，淮河之盟与河北营建怎样并行",
+          "text": "楚州既失，周军沿新通的水道入江。南唐送来交割四州的国书，柴荣接受议和并准双方分别撤兵。海陵盐监仍归周，朝廷另许按年供应。次年韩通由沧州治水北进，水军与陆军沿不同路线到关外。雄、霸既置，幽州仍在辽境。柴荣病归后立符后、封梁王、调禁军职，六月去世。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_nt_jing",
+            "v332_han_tong",
+            "s_liao_muzong",
+            "fd_zongxun"
+          ],
+          "events": [
+            "v332_jiang_settlement",
+            "v332_salt_supply",
+            "v54_m08",
+            "v332_xiong_ba",
+            "v332_june_command"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old118",
+            "v332_xin62",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12"
+          ]
         }
       ],
       "sources": [
@@ -330777,126 +332162,199 @@
         "v331_hui12",
         "v331_hui27",
         "v331_c293",
-        "v331_old116"
+        "v331_old116",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_old119",
+        "v332_liao",
+        "v332_old120",
+        "v332_xin12"
       ]
     },
     {
       "person": "fd_zongxun",
-      "title": "柴宗训：后周恭帝",
-      "dek": "幼年继位，陈桥兵变后禅位于宋。",
+      "title": "柴宗训：从后周幼主到宋朝郑王",
+      "dek": "幼年继承后周帝位，陈桥兵变后退位。宋封郑王，死后归葬新郑顺陵。",
       "sections": [
         {
-          "id": "fd_zongxun-v54-1",
-          "title": "身份、时间与政权",
-          "text": "柴宗训在959—960进入中原五代的统治序列，史籍常以“后周恭帝”标识其身份。现有资料最醒目的线索是“幼年继位，陈桥兵变后禅位于宋”。这段在位时间只表示柴宗训在本政权内部的先后位置，不等于同一时期各地都承认中原五代的君主名号。阅读柴宗训时，应同时核对实际控制范围、对外称号和向其他政权使用的礼仪，避免把称帝、称王或节度使名义混成一种权力。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_zongxun_v332_1",
+          "title": "梁王册封为何迟到柴荣病归",
+          "text": "后周宫廷原有多位皇子。《新五代史》列柴宗训为第四子，记柴荣即位初大臣请求分封皇子，柴荣推迟。至显德六年北征返京，柴宗训才封梁王，同时宗让受封。关于行第，《旧五代史》在当时封王处称宗训为皇长子，《新五代史》在本纪开头计为第四子，两书的说法可与早年几位皇子已遇害的记录一并看。封王前后，皇后之位也重新册立，受册符氏是先前宣懿皇后的妹妹。后来她在宋廷被尊为周太后。新旧两朝各给的称号，由不同礼仪确定。",
           "kind": "史实与解读",
-          "events": [
-            "v54_p06"
-          ],
           "people": [
             "fd_zongxun",
-            "fd_zhao_kuangyin"
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_june_command"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
           ]
         },
         {
-          "id": "fd_zongxun-v54-2",
-          "title": "决定发生在什么结构中",
-          "text": "与柴宗训直接相关的节点是960年的“陈桥兵变”。赵匡胤受军士拥立，后周恭帝禅位。在这项变化中，柴宗训的可确认身份是相关行动者或在位者；柴宗训的个人决定要经过中原五代的军队、宫廷或官僚网络才会产生后果。柴宗训所对应的结果是：政权名义变化之后，军镇、官僚和地方控制仍需重新组合。 因此，解释柴宗训既不能把结果全归于性格，也不能用制度二字抹去个人在具体时刻的选择。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_zongxun_v332_2",
+          "title": "为什么在柩前即皇帝位",
+          "text": "柴荣六月病重召范质等受命，癸巳去世，甲午由遗诏命幼子在柩前即位。用父皇梓宫前的即位礼，确定国君已经更替，也延续丧礼。故朝宰辅与宿卫并未随梓宫入陵而离职，旧有任命还需继续办理各类日常公事。新朝在次年正月前仍用显德，君主身份变动和改元因此可以分开记在时间线上。欧阳修记他七岁，用的是古人记年龄的口径。宫廷文书仍须由原有相臣、枢密和禁军将领执行。",
           "kind": "史实与解读",
-          "events": [
-            "v54_p06"
-          ],
           "people": [
             "fd_zongxun",
-            "fd_zhao_kuangyin"
+            "fd_chairong",
+            "v332_han_tong",
+            "v332_li_chongjin"
+          ],
+          "events": [
+            "v54_reign_fd_zongxun_a"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
           ]
         },
         {
-          "id": "fd_zongxun-v54-3",
-          "title": "哪些材料能够作证",
-          "text": "与柴宗训同时代的证据包括开封与洛阳城址、墓葬材料、钱币和制度文书。这些材料能够检验城市、财政、交通、信仰和消费环境，但多数并非柴宗训本人使用或下令制作的遗物。把文献中的柴宗训行动与考古层位、器物年代相互校核时，只能说明彼此支持到什么程度；没有出土地点或可靠递藏的器物，不能仅凭风格附会到柴宗训。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_zongxun_v332_3",
+          "title": "庆陵营建与三位皇弟封王",
+          "text": "恭帝朝以范质为山陵使，礼仪、卤簿、仪仗和沿途桥道顿递分别交有司办理。八月，宗让改名熙让，封曹王，熙谨、熙诲也受封。十一月朔，柴荣葬庆陵。山陵、宗室册封和使者往来都在此时继续，能见到一个在位数月的幼主名下实际运转的朝廷事务。昭义和淮南驻军仍有主帅，后来在宋朝如何交兵权，还要到960年另看。",
           "kind": "史实与解读",
-          "events": [
-            "v54_p06"
-          ],
           "people": [
             "fd_zongxun",
-            "fd_zhao_kuangyin"
+            "fd_chairong",
+            "v332_li_chongjin"
+          ],
+          "events": [
+            "v332_qing_burial"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
           ]
         },
         {
-          "id": "fd_zongxun-v54-4",
-          "title": "把人物放回区域社会",
-          "text": "柴宗训不能只由“幼年继位，陈桥兵变后禅位于宋”这一句概括。其统治时段标作959—960，这是定位政权先后的坐标，不表示当时全中国只有一条共同帝序。对柴宗训的评价应先核对即位方式、实际控制范围和权力终结，再讨论道德褒贬；幼年继位，陈桥兵变后禅位于宋只是其中最醒目的节点。\n\n中原王朝以开封、洛阳为政治中心，却不能把诏令直接等同于对所有州县的有效控制。禁军、侍卫亲军、地方节度使和枢密机构共同分配兵权，皇位更替往往由军队拥立、宫廷政变与外部战争交织推动。河北与河东的军事集团、契丹力量和黄河交通始终影响朝局。城池易手不仅改变国号，也会带来军粮征调、人口迁徙和官员重新归属；文官、礼仪与财政制度则在频繁改朝换代中保持相当连续性。\n\n把柴宗训放回区域社会，还要区分三层后果：宫廷和军队怎样作出选择，州县与地方家族怎样执行或抵抗，税役、迁徙和战争又怎样落到普通人身上。正史擅长记录废立、征伐和君臣言论，却很少连续呈现家庭生计；器物、墓葬、碑刻与地方材料可以补充观察，也不能由一件精美遗物反推整个社会繁荣。\n\n因此，柴宗训的长期意义不在给中原五代贴上“兴”或“亡”的单一标签，而在辨认个人选择受到哪些军政结构约束，又给既有区域网络带来什么改变。能够确认的事实、基于多种材料的解释与后世形成的评价应分层陈述；材料没有回答的部分，应保留空白而不是用传说补齐。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v122_cssn_military"
-          ],
+          "id": "fd_zongxun_v332_4",
+          "title": "陈桥兵变怎样到达宫中",
+          "text": "周廷先据镇、定奏报命赵匡胤率军北出。出师者夜宿陈桥，次晨拥立主帅，当天折回开封。宫城内外发生多项行动，副帅韩通闻变遇害，宰相等参与受禅礼，周帝于正月甲辰逊位。关于兵变中的密议、谁先提出受禅及当天相见地点，后来的宋人叙述有别。幼主是朝廷诏书发出的名义主体，不能从诏书的礼貌辞令推定他的个人意思。《长编》还把大赦、改元、颁诏至外镇列在后续日子，宫中受禅未使各地同日改组。",
           "kind": "史实与解读",
-          "events": [
-            "v54_p06"
-          ],
           "people": [
             "fd_zongxun",
-            "fd_zhao_kuangyin"
+            "fd_zhao_kuangyin",
+            "s_taizu",
+            "v332_han_tong"
+          ],
+          "events": [
+            "v54_p06",
+            "v332_han_killed"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
           ]
         },
         {
-          "id": "fd_zongxun-v54-5",
-          "title": "史书如何塑造人物",
-          "text": "柴宗训的基本年代以《旧五代史》《新五代史》和《资治通鉴》互校。《旧五代史》保存较多五代朝廷材料，就柴宗训而言，《新五代史》带有鲜明褒贬义例，《资治通鉴》便于核对事件先后；三者共享材料时不算三份独立证据。阅读柴宗训时，涉及柴宗训的事实记载、史家评论和后世道德标签分别处理。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_zongxun_v332_5",
+          "title": "降为郑王以后住在哪里",
+          "text": "赵匡胤即位后，柴宗训受封郑王，符氏保周太后称号，后周先帝陵庙由指定官员继续奉祭。郑王后来迁居房州，距离开封已有数百里。封爵、安置地点和授予祭祀的规制各有记载，不能缩成退位当天的一个决定。开宝六年郑王死于房州，宋廷为他素服发哀，命还葬庆陵旁。民间流行的关于柴氏后人受誓约保护的说法，不能用来补写郑王在房州的日常。",
           "kind": "史实与解读",
-          "events": [
-            "v54_p06"
-          ],
           "people": [
             "fd_zongxun",
-            "fd_zhao_kuangyin"
+            "s_taizu"
+          ],
+          "events": [
+            "v54_reign_fd_zongxun_b",
+            "v332_zhou_court"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
+          ]
+        },
+        {
+          "id": "fd_zongxun_v332_6",
+          "title": "为什么新郑有庆陵与顺陵",
+          "text": "旧周帝生前已经降号，身后在宋的礼仪中获谥恭帝，归葬地叫顺陵。郑州市文物局将它与庆陵、嵩陵和懿陵一并列作新郑后周皇陵，记录墓室和墓道中尚保存壁画。庆陵是959年柴荣的葬所，顺陵是973年柴宗训的归葬地。跨过实际退位的十三年，以父子陵寝并置来读，更能看清后周皇室和下一朝礼仪如何相接。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_zongxun",
+            "fd_chairong",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_qing_burial",
+            "v54_reign_fd_zongxun_b"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
           ]
         }
       ],
       "sources": [
-        "v54_old",
-        "v54_new",
-        "v54_zztj",
-        "v54_chnm",
-        "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old120",
+        "v332_tomb",
+        "v43s_ss003"
       ]
     },
     {
@@ -332121,6 +333579,29 @@
             "v331_old116",
             "v331_nt11"
           ]
+        },
+        {
+          "id": "fd_nt_jing_v332_extension",
+          "title": "江北失地后，怎样保住江南财赋",
+          "text": "南唐先遣使到迎銮议和，再撤军交出庐、舒、蕲、黄，去帝号而奉周正朔。海陵盐监仍由周控制，改以周朝岁给盐供给江南。金陵需筹贡物和本国军费，出现铸当十钱的建议。南唐此时还在筹修江南城防并经营洪州，储位也几次调整。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_chairong",
+            "fd_han_xizai"
+          ],
+          "events": [
+            "v332_jiang_settlement",
+            "v332_salt_supply",
+            "v332_calendar_gift",
+            "v332_coin_issue",
+            "v332_coin_recall"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old118",
+            "v332_xin62",
+            "v332_coin"
+          ]
         }
       ],
       "sources": [
@@ -332150,7 +333631,11 @@
         "v331_c293",
         "v331_old115",
         "v331_old116",
-        "v331_nt11"
+        "v331_nt11",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin"
       ]
     },
     {
@@ -340642,6 +342127,27 @@
             "v330_old114",
             "v330_liao6"
           ]
+        },
+        {
+          "id": "s_liao_muzong_v332_extension",
+          "title": "萧思温出兵应对时，辽的南边失去了什么",
+          "text": "应历九年，周军循水路与陆路进关。《辽史》记命南京留守萧思温应战，也记益津、瓦桥、淤口三关被夺。《通鉴》详述柴荣得到瀛、莫并议攻幽州，随后因病停止进兵。后周在瓦桥、益津置州，新疆界改变南京道南端防守形势，幽州仍在辽手。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_chairong",
+            "v332_han_tong",
+            "fd_zhao_kuangyin"
+          ],
+          "events": [
+            "v54_m08",
+            "v332_qianning",
+            "v332_xiong_ba"
+          ],
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
         }
       ],
       "sources": [
@@ -340657,7 +342163,10 @@
         "v330_c291",
         "v330_c292",
         "v330_old114",
-        "v330_liao6"
+        "v330_liao6",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
       ]
     },
     {
@@ -494873,7 +496382,8 @@
         "v331_old116",
         "v331_old129",
         "v331_song262",
-        "v329_c290"
+        "v329_c290",
+        "v332_old117"
       ],
       "sections": [
         {
@@ -495020,6 +496530,28 @@
             "v331_li_gu",
             "fd_chairong",
             "fd_nt_jing"
+          ]
+        },
+        {
+          "id": "v331_liu_renshan_v332_extension",
+          "title": "寿春开城时，史书为什么留下不同写法",
+          "text": "紫金山援军一再受挫，寿春的城防仍在，城中却久缺粮。三月监军周廷构、营田副使孙羽等在刘仁赡重病时奉表。《通鉴》写作表和抬出城，《旧五代史》写守将上表并率将佐出降。两书随后都记后周授官、刘仁赡身故。受降后州治改到下蔡，民户复业与被掠家人收赎另见周诏。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "fd_chairong",
+            "fd_nt_jing"
+          ],
+          "events": [
+            "v332_shou_relief",
+            "v332_shou_break",
+            "v332_shou_surrender",
+            "v332_shou_relocates",
+            "v332_shou_relief_edict"
+          ],
+          "sources": [
+            "v331_c293",
+            "v332_old117"
           ]
         }
       ]
@@ -495169,6 +496701,485 @@
             "fd_chairong",
             "fd_nt_jing",
             "fd_songqiqiu"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v332_han_tong",
+      "title": "韩通：后周侍卫副帅，督筑开封与霸州",
+      "dek": "从后汉军校到后周宿卫副帅，参与都城、河渠与北边营建，陈桥军变时在开封遇害。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v331_c293",
+        "v332_old117"
+      ],
+      "sections": [
+        {
+          "id": "v332_han_tong_v332_1",
+          "title": "从后汉起兵到郭威入汴",
+          "text": "韩通早年在并州应募。刘知远从太原起兵时，他随军入东京。郭威征河中，他领兵随从并负伤，后来又在天雄军任军校。郭威由大名进开封时，他是已被委以兵事的军官。其仕途由帐下、地方军到宿卫逐步累积。同样随郭威起兵的李重进原有皇亲身份，韩通传则以战斗及历任军职解释他如何取得信任。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "fd_guowei"
+          ],
+          "events": [
+            "v329_kaifeng_looting"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        },
+        {
+          "id": "v332_han_tong_v332_2",
+          "title": "河工、设寨和驻军怎样合在一起",
+          "text": "郭威时黄河涨水灌河阴，韩通领广锐卒浚汴口，补城和兵营。柴荣时又参与疏浚深、冀之间胡卢河并筑诸镇，史传把这一带的修堤和遇到契丹骑兵的冲突接着写。河堤既调水，也能和城堡一起构成边防，管理者经常同时督兵和督役。《宋史》还记他沿路收葬战后遗骸，深州、定州间几处工程则由平原河道和军情串在一起。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_river_labor"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        },
+        {
+          "id": "v332_han_tong_v332_3",
+          "title": "秦凤军中怎样截断粮道",
+          "text": "柴荣发兵越大散关时，韩通担任西南面行营军职，参加围攻凤州，并分兵城固镇以阻蜀军输饷。秦、成、阶等先后易手后，凤州仍打到冬天。韩通升侍卫马步军都虞候，这段经历可以和前线州寨及后周调整军官的诏令互读。韩通后来长期负责宿卫，凤州阶段则能看到他在远离京师的山地用兵经验。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "fd_chairong"
+          ],
+          "events": [
+            "v331_feng_falls"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        },
+        {
+          "id": "v332_han_tong_v332_4",
+          "title": "柴荣南征时，谁留在开封管城",
+          "text": "柴荣在淮南用兵，韩通仍有京城巡检和侍卫司职事。筑外城时，四面各有将领分督，《宋史》称韩通总领其役。临阵将领需要京城有人维持宿卫、征工与物资，淮南战况也影响留守官员怎样分工。京中留守王朴还兼判开封府，于是军官的巡防与开封府的日常治理有了不同承担者。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "fd_chairong"
+          ],
+          "events": [
+            "v330_kaifeng_works",
+            "v332_huai_fleet"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        },
+        {
+          "id": "v332_han_tong_v332_5",
+          "title": "北征为何先请韩通去治水",
+          "text": "显德六年韩通和吴廷祚先征州夫浚汴。北征时韩通从沧州开水路，后统陆路军，与赵匡胤所领水路军配合。益津关改霸州后，他又督滨、棣民夫筑城。同一次北征中的水路、陆路与州城营建由不同工种和军队承担。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "fd_chairong",
+            "fd_zhao_kuangyin"
+          ],
+          "events": [
+            "v332_river_labor",
+            "v332_qianning",
+            "v332_xiong_ba"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        },
+        {
+          "id": "v332_han_tong_v332_6",
+          "title": "陈桥军到京之后，韩通怎样死去",
+          "text": "宋廷记韩通在闻变归第途中遭追杀，新朝追赠中书令。《长编》还记苏辙书中有他以亲卫在宫门交战的说法，李焘对照其他见闻后取仓促被杀的叙述。史书记其死时，既保留了开国暴力，也常以旧臣忠节解释追赠。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_han_tong",
+            "s_taizu",
+            "fd_zongxun"
+          ],
+          "events": [
+            "v332_han_killed",
+            "v54_p06"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v331_c293",
+            "v332_old117"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v332_li_jun",
+      "title": "李筠：后周昭义节度使，宋初据泽潞举兵",
+      "dek": "从后唐军官做到后周昭义主帅，多次出兵北汉。960年据泽潞举兵并向北汉求援，死于泽州城陷。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v328_c287"
+      ],
+      "sections": [
+        {
+          "id": "v332_li_jun_v332_1",
+          "title": "为什么传记从后唐写起",
+          "text": "李筠早年以骑射入后唐秦王李从荣帐下，从荣败后脱身，清泰初又从军。后来契丹军进入汴州，他曾属赵延寿。杜重威等旧晋将领在各地归降后，原来的禁军、州军并未整体解散，李筠的几次改隶可见其中的人员流动。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun"
+          ],
+          "events": [
+            "v324_prince_marshal"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        },
+        {
+          "id": "v332_li_jun_v332_2",
+          "title": "常山兵变怎样收场",
+          "text": "契丹军撤向北方后，留驻常山的契丹军官与旧晋军人之间因口粮等事积怨。李筠与多名军官约期夺兵库，控鹤军和城中居民参与战斗。撤走留兵后，冯道等推白再荣权领军府。战斗功劳与正式接任军府的人选出现分歧。列传写冯道担心众将争功又起冲突，因此按原有职位高低推定暂掌人选，李筠获授较远的刺史职。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun"
+          ],
+          "events": [
+            "v332_changshan"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        },
+        {
+          "id": "v332_li_jun_v332_3",
+          "title": "从滑州到昭义，潞州为什么要紧",
+          "text": "郭威在大名起兵时，李筠随军入汴，后历义成、彰德等镇，转任昭义。潞州扼太行南北交通，近泽州并可通北汉边界。显德朝他多次出兵石会关及辽州一带。959年六月他报拔辽州，与柴荣北征关南同时，所指为河东的辽州。这一段任职也让潞州军对周廷、河东和太行通道都积有多年经验。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun",
+            "fd_guowei",
+            "fd_chairong",
+            "fd_nh_liujun"
+          ],
+          "events": [
+            "v332_liaozhou"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        },
+        {
+          "id": "v332_li_jun_v332_4",
+          "title": "曾与刘钧为敌，为什么又向他求兵",
+          "text": "宋立后，李筠拒命，占泽州并遣人联络北汉主刘钧。《宋史》写他期待周朝禁军响应。刘钧出援，有自己的南进打算。二人此前长期交战，援军来后又需要就监军、先后位置与作战办法协调。《长编》记刘钧出发前曾遭赵华劝阻。筹援者对战事结果的预期并不一致。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun",
+            "s_taizu",
+            "fd_nh_liujun"
+          ],
+          "events": [
+            "v332_ze_lu"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        },
+        {
+          "id": "v332_li_jun_v332_5",
+          "title": "从太行关口到泽州城下",
+          "text": "宋军先抢通道，后在长平、泽州以南交锋。李筠败回泽州守城，刘钧未能解除包围。宋太祖随后亲临催攻。关于李筠死法，宋代记事有赴火说，《宋史》列传正文有赴水说，攻城结局比具体死法更能由多处记载互证。城陷以后宋军俘北汉宰相卫融，而刘钧能撤回晋阳，北汉政权此时仍在。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun",
+            "s_taizu",
+            "fd_nh_liujun"
+          ],
+          "events": [
+            "v332_ze_falls"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        },
+        {
+          "id": "v332_li_jun_v332_6",
+          "title": "李守节的选择和泽潞居民的处境",
+          "text": "李筠子李守节守上党，在父死后以城归宋，获赦并获授职。宋廷有禁止掠夺、收埋遗骸、免当地部分租役的命令。父子选择和两处城邑接手方式不同，读完将领列传，再看本纪的招抚与税役记载，可以跟上地方怎样恢复。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_jun",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_ze_falls",
+            "v332_ze_relief"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v328_c287"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v332_li_chongjin",
+      "title": "李重进：郭威外甥，后周侍卫帅与淮南节度使",
+      "dek": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v331_c293",
+        "v332_old117",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
+      ],
+      "sections": [
+        {
+          "id": "v332_li_chongjin_v332_1",
+          "title": "郭威外甥怎样在柴荣朝继续领兵",
+          "text": "李重进母为福庆长公主。郭威病重时令外甥拜柴荣，以定君臣相承。柴荣即位后，李重进仍领宿卫军。高平战况一度不利，他和白重赞所部留阵，参与周军反击。战后他继续居侍卫军要职。从郭威病中的顾命到柴荣军前任将，朝廷对两人关系的安排并没有排除他继续领兵。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "fd_guowei",
+            "fd_chairong"
+          ],
+          "events": [
+            "v54_reign_fd_chairong_a",
+            "v54_m05"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
+        },
+        {
+          "id": "v332_li_chongjin_v332_2",
+          "title": "从正阳到寿州城北",
+          "text": "李谷初围寿春不下，退保正阳。李重进赶到接战，击破刘彦贞率领的南唐援军，后来接管招讨兵事。围寿州期间，他和其他将领在南北夹淮筑堡护桥。到957年初，李重进又截打紫金山援军。两军既争州城，也争渡河和沿岸转送粮秣的条件。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "fd_chairong",
+            "v331_liu_renshan"
+          ],
+          "events": [
+            "v331_zhengyang_battle",
+            "v332_shou_relief"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
+        },
+        {
+          "id": "v332_li_chongjin_v332_3",
+          "title": "在下蔡和张永德怎样共事",
+          "text": "周军久围寿春时，两位将领各掌重兵。李重进本传说张永德曾疑其异志，后来两人相见释疑。南唐也曾以厚利劝李重进，李随即奏告朝廷。这些叙述出自列传，可与当时的营地、任官和前线行动核对。前一阶段南唐要使他脱离后周，宋初他转向金陵求援，两次交涉的主客位置变化很大。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "fd_chairong",
+            "fd_nt_jing"
+          ],
+          "events": [
+            "v332_shou_break",
+            "v332_shou_surrender"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
+        },
+        {
+          "id": "v332_li_chongjin_v332_4",
+          "title": "从关南转向淮南节度使",
+          "text": "北征时李重进会军瓦桥关，柴荣病后又命他出土门牵制河东。恭帝即位，他领淮南节度，驻已有新城与军府的扬州。正是这项任命，让他在都城换主后仍握有淮南兵力。周廷此前已在扬州故城分筑驻地，军镇可依靠州城和本部军队行使地方权力。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "fd_chairong",
+            "fd_zongxun"
+          ],
+          "events": [
+            "v54_m08",
+            "v54_reign_fd_zongxun_a"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
+        },
+        {
+          "id": "v332_li_chongjin_v332_5",
+          "title": "铁券到扬州，为什么没能说服守将",
+          "text": "宋代周后，李重进失去原来的宿卫指挥职，随后听闻将改镇青州。赵匡胤遣陈思诲赐铁券。李重进拘留使者、补修城壕，并向南唐求援。北边的李筠此前已被宋军攻灭，南唐也没有答应。宋朝史官所述心理可与调镇、拘使、求援的行动分开读。《长编》还记其亲吏翟守珣私与赵匡胤见面，朝廷已获悉两镇联络情况。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "s_taizu",
+            "fd_nt_jing",
+            "v332_li_jun"
+          ],
+          "events": [
+            "v332_yang_resists",
+            "v332_ze_falls"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
+          ]
+        },
+        {
+          "id": "v332_li_chongjin_v332_6",
+          "title": "扬州破城，为什么还要读赈恤令",
+          "text": "石守信等围攻扬州，赵匡胤至城下。城克，李重进与家属赴火，后来城中还有对其党人的处置。宋本纪紧接着记给城中居民粮米、放回被迫从军者和抚恤攻城役夫之家，一场州镇对抗也牵连城市的普通住户。朝廷下的抚恤令保留了受领身份的分别，也留下了哪些人承受攻城征发的线索。",
+          "kind": "史实与解读",
+          "people": [
+            "v332_li_chongjin",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_yang_falls",
+            "v332_yang_relief"
+          ],
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao"
           ]
         }
       ]
@@ -538437,6 +540448,159 @@
         "v331_old116",
         "v331_nt11"
       ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v332_han_tong",
+      "role": "治水、供军与统陆路军的宿卫将领",
+      "inverse": "派其浚汴、北征及督筑霸州",
+      "period": "后周至建隆初",
+      "note": "从后汉军校到后周宿卫副帅，参与都城、河渠与北边营建，陈桥军变时在开封遇害。",
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "s_liao_muzong",
+      "to": "fd_chairong",
+      "role": "北征后使辽失关南州关的后周君主",
+      "inverse": "周军进取关南时派萧思温应战的辽帝",
+      "period": "后周至建隆初",
+      "note": "改革军队，南征后蜀南唐并北取关南。",
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v332_li_jun",
+      "role": "镇潞州，多次率昭义军攻北汉",
+      "inverse": "接其辽州捷报并赦俘的周帝",
+      "period": "后周至建隆初",
+      "note": "从后唐军官做到后周昭义主帅，多次出兵北汉。960年据泽潞举兵并向北汉求援，死于泽州城陷。",
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v332_li_chongjin",
+      "role": "高平及淮南围城的侍卫军主帅",
+      "inverse": "命其接管寿州围军并调兵河东",
+      "period": "后周至建隆初",
+      "note": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "sources": [
+        "v331_c293",
+        "v332_old117",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "fd_guowei",
+      "to": "v332_li_chongjin",
+      "role": "福庆长公主之子，郭威外甥",
+      "inverse": "其舅，令其在顾命时拜柴荣",
+      "period": "后周至建隆初",
+      "note": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "fd_zongxun",
+      "to": "v332_han_tong",
+      "role": "在恭帝朝领天平军，仍掌宿卫",
+      "inverse": "韩通遇害时在位的后周君主",
+      "period": "后周至建隆初",
+      "note": "从后汉军校到后周宿卫副帅，参与都城、河渠与北边营建，陈桥军变时在开封遇害。",
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "fd_zongxun",
+      "to": "v332_li_chongjin",
+      "role": "嗣位后领淮南节度的旧将",
+      "inverse": "任命其领淮南的周帝",
+      "period": "后周至建隆初",
+      "note": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "sources": [
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v332_han_tong",
+      "role": "同掌周朝禁军，后在兵变中遇害",
+      "inverse": "同事后周，入宋后命官收葬韩通",
+      "period": "后周至建隆初",
+      "note": "从后汉军校到后周宿卫副帅，参与都城、河渠与北边营建，陈桥军变时在开封遇害。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v332_li_jun",
+      "role": "率昭义军抗宋的后周旧镇将",
+      "inverse": "遣兵后亲征泽、潞的宋帝",
+      "period": "后周至建隆初",
+      "note": "从后唐军官做到后周昭义主帅，多次出兵北汉。960年据泽潞举兵并向北汉求援，死于泽州城陷。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v332_li_chongjin",
+      "role": "拒绝移镇、据扬州的旧主帅",
+      "inverse": "下诏改镇并发军平扬州的宋帝",
+      "period": "后周至建隆初",
+      "note": "后周高平、寿春战事的主将之一，恭帝时领淮南。宋初拒移镇并据扬州，城破身死。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
+    },
+    {
+      "from": "fd_nh_liujun",
+      "to": "v332_li_jun",
+      "role": "宋初向北汉请求援兵的昭义军节度使",
+      "inverse": "遣援军出太行的北汉君主",
+      "period": "后周至建隆初",
+      "note": "从后唐军官做到后周昭义主帅，多次出兵北汉。960年据泽潞举兵并向北汉求援，死于泽州城陷。",
+      "sources": [
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
+      ]
     }
   ],
   "dynasties": [
@@ -541217,6 +543381,47 @@
             "v331_obj_envoys",
             "v331_obj_east"
           ]
+        },
+        {
+          "id": "fd-huai-to-yangtze-957-958",
+          "title": "从寿春围城到长江划界",
+          "text": "957年南唐援军沿淮而来，在紫金山修连寨和夹道。李重进截击，柴荣随后再渡淮，令赵匡胤攻寨断粮道。朱元举寨降，援军溃散。刘仁赡重病中，寿春开城。围城记不仅留下呈表、受降的不同写法，也记后周迁州治到下蔡，安置旧城驻军与民户，准被掠人口凭亲属认领收赎。\n\n958年周军疏鹳水引舰入江，楚州陷落。《旧五代史》还记破城后军民被杀和房舍焚毁。后周到迎銮镇，陈觉、刘承遇先后到周营交涉。周收江北十四州六十县。书信另议交割前两军的退出、守将与军属撤走、巡江和通行。李璟去帝号，仍治江南。\n\n从江北划出新的州界，盐监仍留海陵，南唐改由周朝给盐。战费和岁贡压在金陵库藏上，南唐官员提出铸大面值铜钱或铁钱。永通泉货可以与史书记载对比，看看同一场战争结束后，盐、税、货币和民户遭遇怎样彼此相连。",
+          "sources": [
+            "v331_c293",
+            "v332_old117",
+            "v332_c294",
+            "v332_old118",
+            "v332_xin62",
+            "v332_coin"
+          ],
+          "readings": [
+            "v332_obj_shou",
+            "v332_obj_jiang",
+            "v332_obj_money",
+            "v332_obj_coin"
+          ]
+        },
+        {
+          "id": "fd-guannan-and-succession-959",
+          "title": "关南新设二州，后周朝廷如何交接",
+          "text": "柴荣北进前，韩通自沧州治水先行。周军沿水道至益津关，继而以步骑赴瓦桥。莫州、瀛州陆续归周。《辽史》同时记三关失守与萧思温受命迎战。柴荣议攻幽州时发病停军，瓦桥、益津设雄、霸二州，各领属县，留下兵马。韩通督滨、棣丁夫筑霸州，关城由此开始承担州治和驻军的双重职责。\n\n南归后柴荣立符氏为后，封柴宗训为梁王。赵匡胤接张永德任殿前都点检，韩通为侍卫亲军副都指挥使，范质、王溥、魏仁浦和吴廷祚参与朝廷和枢密事务。半年后的一系列政变行动，发生在这一套宿卫与任官秩序中。\n\n柴荣死后，柴宗训奉遗诏即位。秋天几位皇弟封王，山陵使等安排庆陵葬仪。后周朝廷在显德六年仍发诏任官、接待使者、营建并举行典礼。年初北征、年中顾命和年末山陵，是三组可以逐一核对的事实。",
+          "sources": [
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v332_c294",
+            "v332_old119",
+            "v332_old120",
+            "v332_xin12",
+            "v332_c294",
+            "v332_old120",
+            "v332_tomb",
+            "v43s_ss003"
+          ],
+          "readings": [
+            "v332_obj_north",
+            "v332_obj_mausoleums"
+          ]
         }
       ],
       "sources": [
@@ -541412,7 +543617,18 @@
         "v331_old128",
         "v331_old129",
         "v331_song262",
-        "v331_nt11"
+        "v331_nt11",
+        "v332_old117",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_coin",
+        "v332_old119",
+        "v332_liao",
+        "v332_old120",
+        "v332_xin12",
+        "v332_tomb",
+        "v43s_ss003"
       ]
     },
     {
@@ -541573,6 +543789,24 @@
           "readings": [
             "v330_obj_gaoping"
           ]
+        },
+        {
+          "id": "slxj-song-founding-960",
+          "title": "陈桥过后，宋廷怎样接手军镇",
+          "text": "960年正月，后周接边报并令赵匡胤率兵北行。军夜宿陈桥，次晨拥立主帅，当天折回开封，宫中以受禅礼更替君主。韩通在京城遇害，后获礼葬。宋廷封柴宗训为郑王，续任范质等后周宰辅，命官祭祀周陵庙。禁军领袖改变名位时，原本负责财赋、枢密、州镇和礼仪的人中仍有许多延旧职。\n\n并非所有军镇都接受新安排。昭义节度使李筠据泽、潞举兵，向此前交战的北汉求援。宋军控制太行通道，打下泽州，继而接受李守节交出上党。淮南李重进闻要移镇青州，拒宋使赐券，在扬州备战，求援金陵未果。十一月宋军破城。两处州镇都曾服务后周，动兵所凭借的地势、旧军和外援各有不同。\n\n泽州战后诏禁掠、免田租，潞州附近民户另有减免。扬州城中有人被强迫从军，平城后得到衣履遣还，城中居民得到赈米，死于攻城工役者之家受到抚恤。开国第一年的政令还包含调任官员、驻防和地方恢复。此时辽据幽州，北汉仍守太原，李璟仍治江南。宋的朝廷已经成立，各方疆界与地方关系仍在变化。",
+          "sources": [
+            "v332_long1",
+            "v332_song1",
+            "v332_song484",
+            "v332_c294",
+            "v332_old119",
+            "v332_liao",
+            "v332_old120"
+          ],
+          "readings": [
+            "v332_obj_handover",
+            "v332_obj_towns"
+          ]
         }
       ],
       "sources": [
@@ -541625,7 +543859,14 @@
         "v330_c292",
         "v330_old114",
         "v330_liao6",
-        "v330_xin70"
+        "v330_xin70",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_old120"
       ]
     },
     {
@@ -552777,7 +555018,10 @@
       ],
       "people": [
         "s_zhaopu",
-        "s_caobin"
+        "s_caobin",
+        "v332_han_tong",
+        "v332_li_jun",
+        "v332_li_chongjin"
       ],
       "events": [
         "v43s_chenqiao",
@@ -552785,7 +555029,15 @@
         "v43s_southern_tang",
         "v43s_palace_exam",
         "v96s_song_fiscal",
-        "v96s_song_local_order"
+        "v96s_song_local_order",
+        "v332_han_killed",
+        "v332_zhou_court",
+        "v332_ze_lu",
+        "v332_ze_falls",
+        "v332_ze_relief",
+        "v332_yang_resists",
+        "v332_yang_falls",
+        "v332_yang_relief"
       ],
       "sources": [
         "v43s_ss001",
@@ -552794,7 +555046,12 @@
         "v43s_ss258",
         "v43s_ss173",
         "v55_songshi",
-        "v43s_ss250"
+        "v43s_ss250",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484",
+        "v332_xin12",
+        "v332_old120"
       ],
       "note": ""
     },
@@ -558304,7 +560561,10 @@
         "v330_wang_jun",
         "v331_li_gu",
         "v331_liu_renshan",
-        "v331_sun_sheng"
+        "v331_sun_sheng",
+        "v332_han_tong",
+        "v332_li_jun",
+        "v332_li_chongjin"
       ],
       "events": [
         "v54_m05",
@@ -558365,7 +560625,28 @@
         "v331_xiacai_labor",
         "v331_flight_land",
         "v331_exam_change",
-        "v331_cross_armies"
+        "v331_cross_armies",
+        "v332_shou_relief",
+        "v332_huai_fleet",
+        "v332_ritual_plan",
+        "v332_shou_break",
+        "v332_shou_surrender",
+        "v332_shou_relocates",
+        "v332_shou_relief_edict",
+        "v332_chu_water",
+        "v332_chuzhou",
+        "v332_yangzhou_small",
+        "v332_jiang_settlement",
+        "v332_salt_supply",
+        "v332_calendar_gift",
+        "v332_criminal_code",
+        "v332_river_labor",
+        "v332_huai_famine",
+        "v332_qianning",
+        "v332_xiong_ba",
+        "v332_liaozhou",
+        "v332_june_command",
+        "v54_reign_fd_zongxun_a"
       ],
       "sources": [
         "v54_new",
@@ -558391,7 +560672,18 @@
         "v331_old129",
         "v331_song262",
         "v331_nt11",
-        "v330_song483"
+        "v330_song483",
+        "v332_old117",
+        "v332_song484",
+        "v332_old119",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v332_liao",
+        "v332_old120",
+        "v332_xin12",
+        "v332_tomb",
+        "v43s_ss003"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -558405,18 +560697,31 @@
         }
       ],
       "people": [
-        "fd_zhao_kuangyin",
         "fd_chairong",
-        "fd_zhuwen"
+        "fd_zhao_kuangyin",
+        "v332_han_tong",
+        "v332_li_chongjin"
       ],
       "events": [
         "v54_p06",
         "v54_reign_fd_zongxun_a",
-        "v54_reign_fd_zongxun_b"
+        "v54_reign_fd_zongxun_b",
+        "v332_qing_burial",
+        "v332_han_killed",
+        "v332_zhou_court"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v332_c294",
+        "v332_old119",
+        "v332_old120",
+        "v332_xin12",
+        "v332_tomb",
+        "v43s_ss003",
+        "v332_long1",
+        "v332_song1",
+        "v332_song484"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -558787,7 +561092,17 @@
         "v331_sun_killed",
         "v331_cross_armies",
         "v331_xiang_fiscal",
-        "v331_tang_liao"
+        "v331_tang_liao",
+        "v332_shou_relief",
+        "v332_shou_break",
+        "v332_chuzhou",
+        "v332_yangzhou_small",
+        "v332_jiang_settlement",
+        "v332_salt_supply",
+        "v332_calendar_gift",
+        "v332_coin_issue",
+        "v332_coin_recall",
+        "v332_yang_resists"
       ],
       "sources": [
         "v54_new",
@@ -558821,7 +561136,16 @@
         "v331_old129",
         "v331_song262",
         "v331_nt11",
-        "v330_liao6"
+        "v330_liao6",
+        "v332_old117",
+        "v332_song484",
+        "v332_c294",
+        "v332_old118",
+        "v332_xin62",
+        "v331_old128",
+        "v332_coin",
+        "v332_long1",
+        "v332_song1"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -560278,7 +562602,10 @@
         "v54_m08",
         "v54_c06",
         "v54_e08",
-        "v54_s08"
+        "v54_s08",
+        "v332_liaozhou",
+        "v332_ze_lu",
+        "v332_ze_falls"
       ],
       "sources": [
         "v54_new",
@@ -560289,7 +562616,13 @@
         "v330_old114",
         "v330_liao6",
         "v330_xin70",
-        "v307_calendar"
+        "v307_calendar",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484",
+        "v332_long1",
+        "v332_song1"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -560567,7 +562900,8 @@
       "people": [
         "s_liao_shizong",
         "s_liao_jingzong",
-        "s_liao_taizu"
+        "s_liao_taizu",
+        "fd_chairong"
       ],
       "events": [
         "v55_reign_s_liao_muzong_a",
@@ -560586,7 +562920,10 @@
         "v330_xinkou",
         "v330_withdraw_taiyuan",
         "v331_huluriver",
-        "v331_tang_liao"
+        "v331_tang_liao",
+        "v332_qianning",
+        "v54_m08",
+        "v332_xiong_ba"
       ],
       "sources": [
         "v55_liaoshi",
@@ -560611,7 +562948,11 @@
         "v54_new",
         "v331_c293",
         "v331_old115",
-        "v331_old116"
+        "v331_old116",
+        "v332_c294",
+        "v332_old119",
+        "v332_liao",
+        "v332_song484"
       ],
       "note": "与宋朝及其他政权长期并立；在位段不等同对全部名义领土持续有效控制。"
     },

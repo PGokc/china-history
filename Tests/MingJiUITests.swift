@@ -6736,6 +6736,85 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV332ShouchunSeparatesSurrenderAndResettlement() {
+        let app = openSearchEvent("寿春守军开城受降", id: "v332_shou_surrender")
+        XCTAssertTrue(app.staticTexts["显德四年三月21日（957）"].exists)
+        openEventGuide("v332_obj_shou", title: "寿春怎样从围城转入安置", in: app)
+        assertReadingText("监军周廷构、营田副使孙羽等作表", also: "抬他出城", in: app)
+        assertReadingText("允许亲属认领被掠家人", also: "官府出资收赎", in: app)
+        shot("v332-shouchun", app)
+    }
+
+    @MainActor func testV332SaltSettlementKeepsSupplyAndJurisdictionSeparate() {
+        let app = openSearchEvent("后周议定岁给南唐海陵盐", id: "v332_salt_supply")
+        openEventGuide("v332_obj_jiang", title: "画江为界以后，周唐还要交割什么", in: app)
+        assertReadingText("柴荣未交盐监", also: "改按年给盐三十万斛", in: app)
+        shot("v332-salt", app)
+    }
+
+    @MainActor func testV332GuannanExplainsWhichCitiesChangedHands() {
+        let app = openSearchEvent("后周北取关南", id: "v54_m08")
+        openEventGuide("v332_obj_north", title: "关南收回了哪些州关", in: app)
+        assertReadingText("《辽史》另并记淤口关", also: "与益津、瓦桥同失", in: app)
+        assertReadingText("幽州仍在辽南京道", also: "宋辽之间长期交涉", in: app)
+        shot("v332-guannan", app)
+    }
+
+    @MainActor func testV332HandoverKeepsTheReignDateAndHanTong() {
+        let app = openSearchEvent("陈桥兵变，赵匡胤入开封受禅", id: "v54_p06")
+        XCTAssertTrue(app.staticTexts["显德七年正月4日（960）"].exists)
+        openEventGuide("v332_obj_handover", title: "陈桥一夜之后，开封怎样换朝", in: app)
+        assertReadingText("军校王彦升追杀他", also: "韩通闻变回第", in: app)
+        shot("v332-handover", app)
+    }
+
+    @MainActor func testV332YangzhouReliefLinksFromEventToReading() {
+        let app = openSearchEvent("扬州城破后赈米", id: "v332_yang_relief")
+        openEventGuide("v332_obj_towns", title: "宋初为什么先打泽潞，再打扬州", in: app)
+        assertReadingText("给城中居民米粮", also: "遣还被迫从军者", in: app)
+        shot("v332-yangzhou", app)
+    }
+
+    @MainActor func testV332ZongxunBiographyReachesShunling() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("柴宗训")
+        let result = app.buttons["search_person_fd_zongxun"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示柴宗训") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["为什么新郑有庆陵与顺陵"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("顺陵是973年柴宗训的归葬地", also: "庆陵是959年柴荣的葬所", in: app)
+        shot("v332-shunling", app)
+    }
+
+    @MainActor func testV332YangtzeChapterReachesTheCoinAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_five_dynasties"]
+        reach(dynasty, in: app, attempts: 14)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_five_dynasties"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_fd-huai-to-yangtze-957-958"]
+        reach(chapter, in: app, attempts: 27)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v332_obj_coin"]
+        revealAboveTabBar(reading, in: app)
+        shot("v332-coin-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["永通泉货"].waitForExistence(timeout: 8))
+        assertReadingText("把始铸列在959年七月", also: "记其为当十钱", in: app)
+        shot("v332-coin", app)
+    }
+
     @MainActor func testV331CopperEdictKeepsTheTwoOrdersSeparate() {
         let app = openSearchEvent("后周立监铸钱", id: "v331_copper_edict")
         XCTAssertTrue(app.staticTexts["显德二年九月1日（955）"].exists)
