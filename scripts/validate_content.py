@@ -1564,7 +1564,8 @@ if d['version'] >= 74:
  deepened=['fd_zhuwen','fd_cunxu','fd_siyuan','fd_jingtang','fd_zhiyuan','fd_guowei','fd_chairong','fd_wy_qianliu','fd_min_shenzhi','fd_nt_yu']
  for pid in deepened:
   article=articles[pid]
-  assert len(article['sections'])==6 and any(section['id'].startswith('v106-') for section in article['sections'])
+  baseline_sections = [section for section in article['sections'] if f'{pid}_v308_' not in section['id']]
+  assert len(baseline_sections)==6 and any(section['id'].startswith('v106-') for section in baseline_sections)
   assert sum(len(re.findall(r'[\u4e00-\u9fff]',section['text'])) for section in article['sections'])>=740
  print('V74 PASS: all durable reigns expose five historical lenses; ten consequential Five-Dynasties rulers gain a sixth evidence-bounded reading layer')
 if d['version'] >= 75:
@@ -1762,6 +1763,8 @@ if d['version']>=95:
   expected_sections.append('tang-xingyuan-jianzhen-and-wende')
  if d['version'] >= 281:
   expected_sections.append('tang-longji-dashun-and-chengdu')
+ if d['version'] >= 282:
+  expected_sections.extend(('tang-jingfu-jianghuai-and-coast', 'tang-jingfu-xingyuan-and-xingping'))
  assert [section['id'] for section in profile['sections']]==expected_sections
  assert len(re.findall(r'[\u4e00-\u9fff]',profile['overview']))>=400
  assert all(len(re.findall(r'[\u4e00-\u9fff]',section['text']))>=230 for section in profile['sections'])
@@ -7555,10 +7558,58 @@ if d['version'] >= 281:
   assert all(term in items['v307_obj_' + suffix]['body'] for term in terms), suffix
  for pid in ('t_zhangjun_zhaozong', 't_kongwei', 't_weizhaodu', 't_licunxiao', 't_wangshifan',
              't_sunkui', 't_lishunjie', 't_liuchongwang'):
-  chapters = articles[pid]['sections']
+  chapters = [chapter for chapter in articles[pid]['sections'] if chapter['id'].startswith(f'{pid}_v307_')]
   assert pid in context['people'] and len(chapters) == 6
   assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in chapters)
  tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
  chapter = next(row for row in tang['sections'] if row['id'] == 'tang-longji-dashun-and-chengdu')
  assert chapter['readings'] == identifiers
  print('V281 PASS: 48 events, eleven readings, eight biographies, manuscript and cave provenance, chronology and civil-year carry')
+
+if d['version'] >= 282:
+ records = {row['id']: row for row in d['events']}
+ items = {row['id']: row for row in d['objects']}
+ sources_by_id = {row['id']: row for row in d['sources']}
+ context = contexts['t_zhaozong']
+ additions = {identifier for identifier in records if identifier.startswith('v308_')}
+ assert len(additions) == 50 and additions <= set(context['events'])
+ assert {records[e]['category'] for e in additions} == {'政治', '军事', '文化', '经济', '社会'}
+ assert all(records[e]['sources'] and records[e]['objects'] and
+            set(records[e]['peopleRoles']) == set(records[e]['people']) for e in additions)
+ for name, civil, lunar in [('salt_transfer', 894, 893), ('deng_tanzhou', 894, 893), ('youzhou_taken', 895, 894)]:
+  event = records['v308_' + name]
+  assert (event['sortYear'], event['lunarYear']) == (civil, lunar), name
+ for name, date in [('fuzhou_taken', '五月2日'), ('su_hang', '闰五月'), ('fujian_observer', '十月4日'),
+                    ('march_campaign', '九月10日'), ('xingping', '九月17日'), ('youzhou_taken', '十二月28日')]:
+  assert date in records['v308_' + name]['year'], name
+ for name, fragments in {
+  'peng': ('九陇行县', '浸沤的麻', '城里另外留有饥馑'),
+  'xingyuan': ('八月辛丑', '八月壬申', '十一月辛丑', '乾宁元年'),
+  'huainan': ('黑云都', '高勖', '劝课农桑'),
+  'fuzhou': ('庚子', '辛丑', '十月', '福建观察使'),
+  'calendar_guide': ('闰五月', '894年初', '895年'),
+  'wang_tomb': ('盘龙村', '攒尖顶', '收养说'),
+  'qi_tomb': ('五代', '出土石像生二十一尊', '墓道壁画后绘'),
+ }.items():
+  assert all(fragment in items['v308_obj_' + name]['body'] for fragment in fragments), name
+ for name, src, host in [('wang_tomb', 'tomb_wang', 'huian.gov.cn'), ('qi_tomb', 'tomb_qi', 'wwj.baoji.gov.cn')]:
+  item = items['v308_obj_' + name]
+  assert not item['isTopic'] and item['symbol'] == 'building.columns'
+  assert 'v308_' + src in item['sources'] and host in sources_by_id['v308_' + src]['url']
+ for pid in ('t_wangchao', 't_gaoxu', 't_wangxiancheng', 't_yangshouliang', 't_xuyanruo', 't_liujianfeng'):
+  sections = articles[pid]['sections']
+  assert pid in context['people'] and len(sections) == 6
+  assert all(row['events'] and row['sources'] and len(row['people']) >= 2 for row in sections)
+ stage_biographies = [row for row in articles.values() if row['sections'] and
+                     all('_v308_' in section['id'] for section in row['sections'])]
+ assert len(stage_biographies) == 22 and all(len(row['sections']) >= 5 for row in stage_biographies)
+ tang = next(row for row in d['dynastyProfiles'] if row['id'] == 'tang')
+ chapters = ('tang-jingfu-jianghuai-and-coast', 'tang-jingfu-xingyuan-and-xingping')
+ links = [next(row['readings'] for row in tang['sections'] if row['id'] == chapter) for chapter in chapters]
+ assert all(len(rows) == 6 for rows in links)
+ flattened = {item for rows in links for item in rows}
+ assert flattened == {identifier for identifier in items if identifier.startswith('v308_')}
+ assert sum(items[e]['isTopic'] for e in flattened) == 10
+ assert all(items[e]['hasReadingSections'] and len(items[e]['body'].split('\n\n')) == 6 and
+            any(e in records[event]['objects'] for event in additions) for e in flattened)
+ print('V282 PASS: 50 events, 12 readings across two chapters, 22 biographies, two tombs, intercalary dates and three civil-year transitions')

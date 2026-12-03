@@ -6704,6 +6704,90 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(reading.isHittable)
     }
 
+    @MainActor func testV308TangJingfuChapterOpensTheWangChaoTomb() {
+        let app = launch(enterFamily: false)
+        let tang = app.buttons["dynasty_tang"]
+        reach(tang, in: app, attempts: 12)
+        tang.tap()
+        let interpretation = app.buttons["dynastyInterpretation_tang"]
+        reach(interpretation, in: app, attempts: 14)
+        interpretation.tap()
+        let contents = app.buttons["dynastyContents"]
+        XCTAssertTrue(contents.waitForExistence(timeout: 5))
+        contents.tap()
+        let chapter = app.buttons["dynastyChapter_tang-jingfu-jianghuai-and-coast"]
+        reach(chapter, in: app, attempts: 14)
+        chapter.tap()
+        let tomb = app.buttons["dynastyReading_v308_obj_wang_tomb"]
+        revealAboveTabBar(tomb, in: app)
+        shot("v308-tang-coastal-readings", app)
+        tomb.tap()
+        XCTAssertTrue(app.staticTexts["建筑与纪念"].waitForExistence(timeout: 5))
+        assertReadingText("盘龙村一带", also: "墓址有据", in: app)
+        assertReadingText("攒尖顶", also: "莲花纹", in: app)
+        shot("v308-wang-chao-tomb", app)
+    }
+
+    @MainActor func testV308FuzhouCaptureAndLaterAppointmentLinkTheBiography() {
+        let app = openSearchEvent("朝廷任王潮为福建观察使", id: "v308_fujian_observer")
+        XCTAssertTrue(app.staticTexts["景福二年十月4日（编年）（893）"].exists)
+        openEventGuide("v308_obj_fuzhou", title: "王潮如何从泉州转入福州", in: app)
+        assertReadingText("五月城中粮尽", also: "次日辛丑", in: app)
+        assertReadingText("当年十月才任命", also: "福建观察使", in: app)
+        shot("v308-fuzhou-chronology", app)
+        let person = app.buttons["explore_t_wangchao"]
+        revealAboveTabBar(person, in: app)
+        person.tap()
+        XCTAssertTrue(app.staticTexts["personName"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["personName"].label, "王潮")
+        openArticle(in: app)
+        XCTAssertTrue(app.staticTexts["王潮怎样从南下军人做到福建观察使"].exists)
+        shot("v308-wang-chao-longread", app)
+    }
+
+    @MainActor func testV308PengzhouRestoresTradeOutsideTheSiege() {
+        let app = openSearchEvent("九陇行县招抚居民", id: "v308_hemp")
+        openEventGuide("v308_obj_peng", title: "彭州围城时，百姓怎样从山中归田", in: app)
+        assertReadingText("临时迁设的九陇行县", also: "辨认亲属", in: app)
+        assertReadingText("先前浸沤的麻", also: "城里另外留有饥馑", in: app)
+        shot("v308-pengzhou-resettlement", app)
+    }
+
+    @MainActor func testV308XingyuanRetainsTheDifferentRecordedDates() {
+        let app = openSearchEvent("李茂贞攻入兴元", id: "v308_xingyuan_fall")
+        openEventGuide("v308_obj_xingyuan", title: "兴元失守与杨复恭遇害为何有两套编年", in: app)
+        assertReadingText("八月辛丑", also: "十一月辛丑", in: app)
+        assertReadingText("乾元被获", also: "仅杨守亮送京", in: app)
+        shot("v308-xingyuan-variants", app)
+    }
+
+    @MainActor func testV308IntercalaryMonthAndCrossYearHaveReadableLabels() {
+        let app = openSearchEvent("武胜防御使钱镠任苏杭观察使", id: "v308_su_hang")
+        XCTAssertTrue(app.staticTexts["景福二年闰五月（编年）（893）"].exists)
+        openEventGuide("v308_obj_calendar_guide", title: "边冈的新历如何进入唐廷", in: app)
+        assertReadingText("普通五月之后", also: "才到六月", in: app)
+        assertReadingText("景福二年腊月整月", also: "895年", in: app)
+        shot("v308-almanac-and-intercalation", app)
+        let later = openSearchEvent("李克用至幽州", id: "v308_youzhou_taken")
+        XCTAssertTrue(later.staticTexts["乾宁元年十二月28日（编年）（895）"].exists)
+        shot("v308-youzhou-civil-year", later)
+    }
+
+    @MainActor func testV308QiTombDistinguishesTheArchaeologyAndDisplay() {
+        let app = openSearchEvent("徐彦若获授凤翔，李茂贞拒绝交镇", id: "v308_replace_qi")
+        openEventGuide("v308_obj_qi_tomb", title: "宝鸡李茂贞墓与神道石像生", in: app)
+        assertReadingText("出土石像生二十一尊", also: "后配复制品", in: app)
+        assertReadingText("发掘时两墓墓道均无壁画", also: "今天墓道壁画后绘", in: app)
+        let sources = app.buttons["资料与出处"]
+        reach(sources, in: app)
+        sources.tap()
+        let catalog = app.buttons["source_v308_tomb_qi"]
+        revealAboveTabBar(catalog, in: app)
+        XCTAssertTrue(catalog.label.contains("宝鸡市文物局"))
+        XCTAssertTrue(app.staticTexts["sourceKind_v308_tomb_qi"].label.contains("wwj.baoji.gov.cn"))
+        shot("v308-qi-tomb-provenance", app)
+    }
+
     @MainActor func testV307SunKuiCommissionLinksToTheBiography() {
         let app = openSearchEvent("孙揆赴昭义途中被李存孝截获", id: "v307_sun_kui")
         let person = app.buttons["explore_t_sunkui"]

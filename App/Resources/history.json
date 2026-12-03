@@ -1,5 +1,5 @@
 {
-  "version": 281,
+  "version": 282,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -4073,7 +4073,12 @@
         "v306_successor",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v308_qi"
       ],
       "dynasty": "tang"
     },
@@ -12432,7 +12437,10 @@
         "v306_successor",
         "v307_chron",
         "v307_new",
-        "v307_xu_bio"
+        "v307_xu_bio",
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12636,7 +12644,10 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v308_chron",
+        "v308_new",
+        "v308_min"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12755,7 +12766,10 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v308_chron",
+        "v308_new",
+        "v308_chu"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12864,7 +12878,9 @@
         "v307_chron",
         "v307_old",
         "v307_new",
-        "v307_wang_bio"
+        "v307_wang_bio",
+        "v308_chron",
+        "v308_new"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12932,7 +12948,10 @@
       "parent": null,
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue"
       ],
       "dynasty": "five_dynasties"
     },
@@ -33452,7 +33471,10 @@
         "v305_old",
         "v304_capital",
         "v305_variants",
-        "v305_new_huang"
+        "v305_new_huang",
+        "v308_chron",
+        "v308_old",
+        "v308_new"
       ]
     },
     {
@@ -33601,7 +33623,11 @@
         "v306_yang_bio",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang"
       ]
     },
     {
@@ -33624,7 +33650,10 @@
         "v306_successor",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new"
       ]
     },
     {
@@ -33644,7 +33673,11 @@
         "v306_city",
         "v306_old",
         "v306_successor",
-        "v306_mao_bio"
+        "v306_mao_bio",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
       ]
     },
     {
@@ -33699,7 +33732,10 @@
         "v306_city",
         "v306_xingyuan",
         "v306_old",
-        "v306_successor"
+        "v306_successor",
+        "v308_chron",
+        "v308_wu",
+        "v308_chu"
       ]
     },
     {
@@ -33777,7 +33813,9 @@
         "v307_chron",
         "v307_old",
         "v307_new",
-        "v307_li_bio"
+        "v307_li_bio",
+        "v308_chron",
+        "v308_new"
       ]
     },
     {
@@ -33855,6 +33893,444 @@
         "v307_new",
         "v306_xingyuan",
         "v306_old"
+      ]
+    },
+    {
+      "id": "t_wangchao",
+      "name": "王潮",
+      "call": "由泉州刺史任福建观察使",
+      "summary": "据泉州后遣王彦复、王审知围福州。景福二年克城，秋冬之际获唐廷任命为福建观察使。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v308_wang_study",
+        "v308_tomb_wang"
+      ]
+    },
+    {
+      "id": "t_chenyan_fujian",
+      "name": "陈岩",
+      "call": "王潮以前的福建观察使",
+      "summary": "表王潮为泉州刺史。病卒后，亲属范晖自称留后，泉州与福州之间的战事随即展开。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v308_min_bios",
+        "v307_chron",
+        "v308_wang_study"
+      ]
+    },
+    {
+      "id": "t_fanhui_fujian",
+      "name": "范晖",
+      "call": "陈岩卒后自称福建留后",
+      "summary": "据福州抵抗王潮部，向董昌求援。城中断粮时夜间交印离城，旋为部下所杀。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v307_chron",
+        "v308_min_bios"
+      ]
+    },
+    {
+      "id": "t_wangyanfu",
+      "name": "王彦复",
+      "call": "王潮从弟，围福州时任都统",
+      "summary": "与都监王审知共同领兵围攻福州，据编年在景福二年五月先入城。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wang_study",
+        "v308_min",
+        "v308_min_bios",
+        "v307_calendar"
+      ]
+    },
+    {
+      "id": "t_gaoxu",
+      "name": "高勖",
+      "call": "杨行密军府的掌书记",
+      "summary": "杨行密再据扬州后拟以茶盐取民间布帛，高勖主张改向邻镇贸易，并令守令劝课农桑。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v307_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "id": "t_daiyougui",
+      "name": "戴友规",
+      "call": "曾提议护送淮南流民返乡",
+      "summary": "孙儒围宣州时，他向杨行密提出让随军过江和降附的淮南居民返乡。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v307_chron",
+        "v308_chu"
+      ]
+    },
+    {
+      "id": "t_wangxiancheng",
+      "name": "王先成",
+      "call": "提出彭州围城招安方案的军士",
+      "summary": "经王宗侃条陈禁掠、寻亲、设置九陇行县和恢复鬻麻等七项措施。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ]
+    },
+    {
+      "id": "t_wangzongkan",
+      "name": "王宗侃",
+      "call": "率西川部队围彭州的将领",
+      "summary": "掌彭州北寨，听王先成陈说后为他上报招安七策，获王建颁行。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_chron",
+        "v308_west_bios"
+      ]
+    },
+    {
+      "id": "t_yangsheng_pengzhou",
+      "name": "杨晟",
+      "call": "坚守彭州的威戎军节度使",
+      "summary": "先联结山南杨氏旧部抵御王建。城外招安与城内围困同时延续，乾宁元年战死。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_yang",
+        "v308_west_bios",
+        "v306_old"
+      ]
+    },
+    {
+      "id": "t_yangshouliang",
+      "name": "杨守亮",
+      "call": "在兴元接纳杨复恭的山南西道节度使",
+      "summary": "受到凤翔、静难等军围攻，兴元失守后退往阆州。他的被捕、遇害时间在记载中有差异。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v308_qi"
+      ]
+    },
+    {
+      "id": "t_hanjian_huazhou",
+      "name": "韩建",
+      "call": "华州镇国军节度使",
+      "summary": "与李茂贞等请讨兴元，部下在乾元截获杨守亮等人。旧纪与编年对奏获时间记载不同。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi",
+        "v307_chron",
+        "v308_yang",
+        "v308_next"
+      ]
+    },
+    {
+      "id": "t_wangxingyu",
+      "name": "王行瑜",
+      "call": "邠宁静难军节度使",
+      "summary": "与李茂贞出兵山南，后联兵在兴平逼退禁军，请授尚书令未成。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi",
+        "v306_xingyuan",
+        "v308_court_bios",
+        "v308_next"
+      ]
+    },
+    {
+      "id": "t_xuyanruo",
+      "name": "徐彦若",
+      "call": "获任凤翔而未能到任的宰相",
+      "summary": "奉诏移镇凤翔，护送的官军在兴平溃败。他回朝转御史大夫，后再次入相。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi",
+        "v307_chron"
+      ]
+    },
+    {
+      "id": "t_biangang",
+      "name": "边冈",
+      "call": "主持编造景福崇玄历的历算家",
+      "summary": "景福元年十二月，时任太子少詹事的边冈奏进新历，诏名《景福崇玄历》。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_almanac",
+        "v307_calendar",
+        "v308_new"
+      ]
+    },
+    {
+      "id": "t_liujianfeng",
+      "name": "刘建锋",
+      "call": "随孙儒作战后另领部众进入湖南",
+      "summary": "原守常州，孙儒败后与马殷南行，乾宁元年取潭州并称留后。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_chu",
+        "v307_chron",
+        "v308_wu"
+      ]
+    },
+    {
+      "id": "t_likuangwei",
+      "name": "李匡威",
+      "call": "先领卢龙、后寄居镇州的节帅",
+      "summary": "曾援王镕对抗河东，回军途中失幽州。寄居镇州后谋夺军府，兵变中遇害。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios"
+      ]
+    },
+    {
+      "id": "t_likuangchou",
+      "name": "李匡筹",
+      "call": "趁兄李匡威在外接替幽州",
+      "summary": "自称留后，后正式受节。李克用攻幽州时出逃，在沧州境内遇害。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios",
+        "v307_calendar",
+        "v308_next"
+      ]
+    },
+    {
+      "id": "t_wangrong_chengde",
+      "name": "王镕",
+      "call": "镇州成德军节度使",
+      "summary": "先后借卢龙军抗衡河东，后与李匡威发生争夺，并改变对邢州的军事立场。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios",
+        "v307_li_bio"
+      ]
+    },
+    {
+      "id": "t_taoya",
+      "name": "陶雅",
+      "call": "在歙州受当地人点名接任刺史",
+      "summary": "原任池州团练使。杨行密攻歙州久未克，按当地提出的条件改用陶雅，裴枢得以返朝。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ]
+    },
+    {
+      "id": "t_lishenfu",
+      "name": "李神福",
+      "call": "杨行密军中由护粮建议到领兵攻庐州的将领",
+      "summary": "曾建议坚守并拦截孙儒的馈运，后来进围庐州，舒州易手后任刺史。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu",
+        "v307_chron"
+      ]
+    },
+    {
+      "id": "t_cuizhaowei",
+      "name": "崔昭纬",
+      "call": "景福年间参与京师政局与盐铁议论的宰相",
+      "summary": "编年称他与邠、岐通消息，参与排挤杜让能，稍后又反对将盐铁机构移往汴州。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_court_bios",
+        "v307_chron",
+        "v308_next"
+      ]
+    },
+    {
+      "id": "t_guyanhui",
+      "name": "顾彦晖",
+      "call": "继兄顾彦朗主持东川军府",
+      "summary": "先由军中推为留后，送节受阻。景福二年再获授节，曾获李茂贞部支援，仍与西川议和。",
+      "note": "",
+      "dynasty": "tang",
+      "era": "晚唐",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_west_bios",
+        "v307_chron"
       ]
     }
   ],
@@ -49626,6 +50102,120 @@
       "title": "《新五代史》卷六十三·前蜀世家",
       "url": "https://zh.wikisource.org/wiki/新五代史/卷63",
       "note": "参读韦昭度讨西川、王建占成都及受命为西川节度使。"
+    },
+    {
+      "id": "v308_chron",
+      "title": "《资治通鉴》卷二百五十九·景福与乾宁初",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷259",
+      "note": "载孙儒败亡、彭州招安七策、福州破城、兴平败战和淮南边境贸易。"
+    },
+    {
+      "id": "v308_old",
+      "title": "《旧唐书》卷二十上·昭宗本纪景福年间",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上#景福元年",
+      "note": "对照兴元失守和韩建奏报的月份、昭宗任官及关中用兵。"
+    },
+    {
+      "id": "v308_new",
+      "title": "《新唐书》卷十·昭宗本纪",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷010#昭宗",
+      "note": "核对纪年、福州入城干支、彭州破城和阆州失守。"
+    },
+    {
+      "id": "v308_yang",
+      "title": "《新唐书》卷二百零八·杨复恭传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷208#楊復恭",
+      "note": "辨兴元与阆州两个阶段，并与编年对读被捕后如何处置。"
+    },
+    {
+      "id": "v308_qi",
+      "title": "《新五代史》卷四十·李茂贞与韩建",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷40#李茂貞",
+      "note": "交代凤翔势力的来历、兴元争夺及李茂贞晚年。"
+    },
+    {
+      "id": "v308_wu",
+      "title": "《新五代史》卷六十一·吴世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷61",
+      "note": "参看孙儒败亡、杨行密再入扬州及淮南军府的后续。"
+    },
+    {
+      "id": "v308_chu",
+      "title": "《新五代史》卷六十六·楚世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷66",
+      "note": "对读刘建锋、马殷在孙儒败后南走和取得潭州的叙述。"
+    },
+    {
+      "id": "v308_min",
+      "title": "《新五代史》卷六十八·闽世家",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷68",
+      "note": "参读王氏入闽、攻取福州、王潮任福建观察使以及王审知接掌。"
+    },
+    {
+      "id": "v308_hang",
+      "title": "《浙江通志》卷三十九所录《杭州罗城记》",
+      "url": "https://zh.wikisource.org/wiki/浙江通志_(四庫全書本)/卷039",
+      "note": "后世方志收录钱镠修城自述，提到夹城、罗郭、储藏和商旅。"
+    },
+    {
+      "id": "v308_wu_yue",
+      "title": "《吴越备史》卷一·杭州筑罗城",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/ZHSY100210_%E5%90%B3%E8%B6%8A%E5%82%99%E5%8F%B2_%E9%A1%8C_%E5%AE%8B%E8%8C%83%E5%9D%B0%E6%9E%97%E7%A6%B9%E6%92%B0_%E6%98%8E%E8%90%AC%E6%9B%86%E4%BA%8C%E5%8D%81%E4%B8%83%E5%B9%B4%E9%8C%A2%E9%81%94%E9%81%93%E5%88%BB%E6%9C%AC.pdf#page=35",
+      "note": "明刻古籍影像。此页有景福二年七月丁巳、十三都和筑罗城的记载。"
+    },
+    {
+      "id": "v308_court_bios",
+      "title": "《旧唐书》卷一百七十九·崔昭纬、徐彦若等传",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷179",
+      "note": "对读崔昭纬与邠、岐的联络、徐彦若入相和后来外任等事项。"
+    },
+    {
+      "id": "v308_west_bios",
+      "title": "《新唐书》卷一百八十六·杨晟、顾彦晖等传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷186",
+      "note": "参读杨晟和顾彦晖的军府资历、两川争夺与彭州城破。"
+    },
+    {
+      "id": "v308_min_bios",
+      "title": "《新唐书》卷一百九十·王潮传",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷190",
+      "note": "叙陈岩治福州、王潮遣王彦复和王审知进兵，以及福建五州归属。"
+    },
+    {
+      "id": "v308_north_bios",
+      "title": "《新五代史》卷三十九·王镕等传",
+      "url": "https://zh.wikisource.org/wiki/新五代史/卷39",
+      "note": "载成德军府世系、李匡威入镇及卢龙易主的过程。"
+    },
+    {
+      "id": "v308_next",
+      "title": "《资治通鉴》卷二百六十·乾宁二年以后",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷260",
+      "note": "查王行瑜与三镇入京、邠宁战事及此后关中政局。"
+    },
+    {
+      "id": "v308_almanac",
+      "title": "《新唐书》卷二十五·历志一",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷025",
+      "note": "卷首列出唐廷使用的八部历法，以《景福崇玄历》居末。"
+    },
+    {
+      "id": "v308_tomb_wang",
+      "title": "惠安县人民政府·螺阳王潮墓",
+      "url": "https://www.huian.gov.cn/zjha/whly/mswh/rwfw/201011/t20101120_1985702.htm",
+      "note": "核对盘龙村墓址、石构墓室和省级文物保护身份。"
+    },
+    {
+      "id": "v308_wang_study",
+      "title": "福建师范大学、惠安县博物馆作者的王潮墓志研究",
+      "url": "https://fjnews.fjsen.com/2024-11/12/content_31776687.htm",
+      "note": "文章说明墓室结构、历代重修以及清代碑铭与早期文献所记亲属的歧异。"
+    },
+    {
+      "id": "v308_tomb_qi",
+      "title": "宝鸡市文物局·李茂贞墓考古与展示说明",
+      "url": "https://wwj.baoji.gov.cn/col12953/col12954/col12980/202311/t20231116_840170.html",
+      "note": "区分发掘所见、景区石像生复制与增绘的墓道壁画，并说明两座墓室的不同复建情况。"
     }
   ],
   "relations": [
@@ -191023,7 +191613,8 @@
       ],
       "objects": [
         "v307_obj_hedong",
-        "v305_obj_salt"
+        "v305_obj_salt",
+        "v308_obj_trade"
       ]
     },
     {
@@ -191696,7 +192287,8 @@
       ],
       "objects": [
         "v307_obj_porridge",
-        "v307_obj_navy"
+        "v307_obj_navy",
+        "v308_obj_huainan"
       ]
     },
     {
@@ -191724,7 +192316,8 @@
         "v307_xu_bio"
       ],
       "objects": [
-        "v307_obj_porridge"
+        "v307_obj_porridge",
+        "v308_obj_trade"
       ]
     },
     {
@@ -191895,7 +192488,8 @@
         "v307_wang_bio"
       ],
       "objects": [
-        "v307_obj_hand"
+        "v307_obj_hand",
+        "v308_obj_peng"
       ]
     },
     {
@@ -191955,7 +192549,8 @@
       ],
       "objects": [
         "v307_obj_guards",
-        "v307_obj_hand"
+        "v307_obj_hand",
+        "v308_obj_xingyuan"
       ]
     },
     {
@@ -192015,9 +192610,1498 @@
       ],
       "objects": [
         "v307_obj_qingzhou",
-        "v307_obj_hand"
+        "v307_obj_hand",
+        "v308_obj_xingyuan"
       ],
       "lunarYear": 891
+    },
+    {
+      "id": "v308_petition",
+      "kind": "历史事件",
+      "year": "景福元年正月（892）",
+      "sortYear": 892,
+      "category": "政治",
+      "title": "五镇请出兵讨兴元",
+      "body": "凤翔、静难、镇国等五镇以杨守亮接纳杨复恭为由，请推李茂贞领兵征讨。《旧唐书》记诸军自供粮料。",
+      "impact": "朝廷先命和解，顾虑是凤翔若兼得山南将更难约束。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_yangshouliang",
+        "t_hanjian_huazhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "请求统兵",
+        "t_yangshouliang": "接纳杨复恭",
+        "t_hanjian_huazhou": "参与上表"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_yang"
+      ],
+      "objects": [
+        "v308_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v308_return_homes",
+      "kind": "历史事件",
+      "year": "景福元年正月（892）",
+      "sortYear": 892,
+      "category": "社会",
+      "title": "戴友规请护送淮南居民返乡",
+      "body": "孙儒攻宣州，杨行密问计。戴友规请先护送随军渡江和陆续归附的淮南人返乡，李神福等建议坚守并断运粮。",
+      "impact": "民户返乡复业和军队截粮，分别对准战争中的居民生计与兵粮。",
+      "people": [
+        "t_zhaozong",
+        "t_daiyougui",
+        "t_lishenfu",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_daiyougui": "提出护民还乡",
+        "t_lishenfu": "主张据险截运",
+        "fd_wu_xingmi": "采纳相关建议"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_campaign_order",
+      "kind": "历史事件",
+      "year": "景福元年二月（编年）（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "凤翔与静难先出兵，李茂贞后受招讨命",
+      "body": "李茂贞、王行瑜已经进讨兴元，朝廷仍在议授招讨使。牛徽提出以任命约束已出动的军队，昭宗随后命李茂贞为招讨使。",
+      "impact": "诏命到来晚于两镇举兵；朝廷试图把既成行动纳入军令。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_wangxingyu",
+        "t_durangneng"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "出兵后取得差遣",
+        "t_wangxingyu": "与凤翔联兵",
+        "t_durangneng": "参与中枢议事"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_yang"
+      ],
+      "objects": [
+        "v308_obj_xingyuan",
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v308_water",
+      "kind": "历史事件",
+      "year": "景福元年二月（编年）（892）",
+      "sortYear": 892,
+      "category": "经济",
+      "title": "涂、泗、濠三州耕获受阻，又逢水灾",
+      "body": "汴军与徐军连续交战，编年记涂、泗、濠三州居民不得耕收，又有水灾，死者甚多。",
+      "impact": "史书把耕作中断和水灾同时写进徐州战事，影响范围超出被围城内。",
+      "people": [
+        "t_zhaozong",
+        "t_shipu",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_shipu": "徐州守军主帅",
+        "t_zhuwen": "率汴军攻徐"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_xuzhou",
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_liu_xu",
+      "kind": "历史事件",
+      "year": "景福元年二月（编年）（892）",
+      "sortYear": 892,
+      "category": "政治",
+      "title": "刘崇望受命领徐州，行至华阴折返",
+      "body": "时溥求和后，朱全忠请求换帅。刘崇望获任感化节度使，时溥改授太子太师，随后因疑惧拒绝交城。",
+      "impact": "新任节帅未能到达治所，徐州的和议因此未能实现。",
+      "people": [
+        "t_zhaozong",
+        "t_liuchongwang",
+        "t_shipu",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liuchongwang": "行至华阴折回",
+        "t_shipu": "拒绝移任",
+        "t_zhuwen": "奏请换帅"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_xuzhou"
+      ]
+    },
+    {
+      "id": "v308_siege_fuzhou",
+      "kind": "历史事件",
+      "year": "景福元年春（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "王彦复与王审知从泉州进围福州",
+      "body": "陈岩卒后范晖自称留后。王潮以王彦复为都统、王审知为都监，进攻福州。编年另记地方居民输米、沿海等地派兵船助战。",
+      "impact": "《新唐书》本纪系出兵于三月；围攻延续到下一年。",
+      "people": [
+        "t_zhaozong",
+        "t_chenyan_fujian",
+        "t_wangchao",
+        "t_fanhui_fujian",
+        "t_wangyanfu",
+        "fd_min_shenzhi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_chenyan_fujian": "去世前领福建",
+        "t_wangchao": "由泉州发兵",
+        "t_fanhui_fujian": "据福州",
+        "t_wangyanfu": "任都统",
+        "fd_min_shenzhi": "任都监"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min"
+      ],
+      "objects": [
+        "v308_obj_fuzhou"
+      ]
+    },
+    {
+      "id": "v308_peng_siege",
+      "kind": "历史事件",
+      "year": "景福元年二月（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "王建命诸将合围彭州",
+      "body": "王宗裕、王宗侃等率军攻杨晟，城未破。杨守亮遣兵援杨晟，战事一度牵动成都附近。",
+      "impact": "王建已经领有西川节度使名号，近成都的彭州仍在杨晟手中。",
+      "people": [
+        "t_zhaozong",
+        "fd_fs_wangjian",
+        "t_yangsheng_pengzhou",
+        "t_wangzongkan",
+        "t_yangshouliang"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_fs_wangjian": "派兵围攻",
+        "t_yangsheng_pengzhou": "据彭州拒守",
+        "t_wangzongkan": "参与合围",
+        "t_yangshouliang": "派兵赴援"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ],
+      "objects": [
+        "v308_obj_peng",
+        "v307_obj_hand"
+      ]
+    },
+    {
+      "id": "v308_hang_garrison",
+      "kind": "历史事件",
+      "year": "景福元年四月（892）",
+      "sortYear": 892,
+      "category": "政治",
+      "title": "杭州置武胜军，钱镠任防御使",
+      "body": "唐廷在杭州设置武胜军，任钱镠为防御使。",
+      "impact": "次年钱镠又任苏杭观察、镇海节度，杭州军政地位经历数次变化。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "受武胜军防御使"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue"
+      ],
+      "objects": [
+        "v308_obj_city"
+      ]
+    },
+    {
+      "id": "v308_guards_run",
+      "kind": "历史事件",
+      "year": "景福元年四月（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "贾德晟被杀，其部骑兵奔凤翔",
+      "body": "李顺节遇害后，贾德晟出怨言。西门君遂奏杀贾德晟，其部下大量骑兵转入凤翔。",
+      "impact": "大顺末禁军内争延续到景福，凤翔从中央宿卫流出的兵中得到补充。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_lishunjie"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "凤翔接纳出奔骑兵",
+        "t_lishunjie": "此前在禁军冲突中被杀"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_yang"
+      ],
+      "objects": [
+        "v308_obj_court",
+        "v307_obj_guards"
+      ]
+    },
+    {
+      "id": "v308_sun_dead",
+      "kind": "历史事件",
+      "year": "景福元年六月6日（编年）（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "孙儒粮尽兵败，田頵在阵中俘获孙儒",
+      "body": "张训屯安吉切断孙儒粮道，军中又有疫病。六月戊寅杨行密出击，安仁义破营，田頵擒孙儒后将其斩首。",
+      "impact": "编年所记戊寅与《新唐书》本纪所写「陷扬州」相对照，前者明确交代宣州战事与稍后返回的先后。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "t_sunru"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "带兵决战",
+        "t_sunru": "粮尽、病中被俘"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_south_march",
+      "kind": "历史事件",
+      "year": "景福元年六月（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "刘建锋与马殷率孙儒余部南走",
+      "body": "孙儒兵败后，刘建锋和马殷收拢部众向洪州方向转进，张佶参与谋划。",
+      "impact": "另一部分孙儒军降杨行密，数年内旧部的两个去向改变了淮南与湖南的军势。",
+      "people": [
+        "t_zhaozong",
+        "t_sunru",
+        "t_liujianfeng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_sunru": "原先统领军队",
+        "t_liujianfeng": "被推为帅",
+        "fd_chu_mayin": "领前锋"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v308_chu"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_return_yangzhou",
+      "kind": "历史事件",
+      "year": "景福元年七月（编年）（892）",
+      "sortYear": 892,
+      "category": "社会",
+      "title": "杨行密再入广陵，接手多年兵火后的扬州",
+      "body": "《资治通鉴》在六月写杨行密回军，七月抵广陵，随即安排田頵主宣州、安仁义主润州。",
+      "impact": "将再次进城与次月正式受领淮南分开，也可与大顺末扬州军民迁徙的记录连续读。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "fd_xuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "领军返回广陵",
+        "fd_xuwen": "早先参与宣州赈粥"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v307_obj_porridge"
+      ]
+    },
+    {
+      "id": "v308_peng_residents",
+      "kind": "历史事件",
+      "year": "景福元年秋（编年）（892）",
+      "sortYear": 892,
+      "category": "社会",
+      "title": "王先成向王宗侃提出彭州招安七策",
+      "body": "王先成指出诸营入山俘掠加剧居民流离。王宗侃上报禁掠、设招安寨和找回被掠亲人的方案。",
+      "impact": "条陈将停止军人私掠、集中安置与恢复户口联系起来。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxiancheng",
+        "t_wangzongkan",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxiancheng": "草拟七策",
+        "t_wangzongkan": "代为上报",
+        "fd_fs_wangjian": "批准施行"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_peng"
+      ]
+    },
+    {
+      "id": "v308_hemp",
+      "kind": "历史事件",
+      "year": "景福元年秋（编年）（892）",
+      "sortYear": 892,
+      "category": "经济",
+      "title": "九陇行县招抚居民，彭州避兵者出山售麻",
+      "body": "围军一带临时设九陇行县，居民逐渐出山，取出原先浸沤的麻售卖，招安寨也一度形成市集。",
+      "impact": "买卖地点和住户回迁在彭州城外，直到894年州城本身仍在围困。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxiancheng",
+        "t_wangzongkan",
+        "t_yangsheng_pengzhou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxiancheng": "提出设县与卖麻复业",
+        "t_wangzongkan": "参与落实招安",
+        "t_yangsheng_pengzhou": "仍据彭州城"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_peng"
+      ]
+    },
+    {
+      "id": "v308_xingyuan_fall",
+      "kind": "历史事件",
+      "year": "景福元年八月（编年）（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "李茂贞攻入兴元，各书记月有别",
+      "body": "编年记八月辛丑，李茂贞破兴元，杨复恭等退到阆州。新纪作八月壬申，旧纪作十一月辛丑。",
+      "impact": "三种记法均在892年；正文采用编年串接后续，未将杨氏逃往阆州并入破城当天的处置。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_yangfugong",
+        "t_yangshouliang"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "围攻兴元",
+        "t_yangfugong": "随杨氏旧部退往阆州",
+        "t_yangshouliang": "失兴元后继续抵抗"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_xingyuan",
+        "v308_obj_qi_tomb"
+      ]
+    },
+    {
+      "id": "v308_yangzhou_commission",
+      "kind": "历史事件",
+      "year": "景福元年八月（编年）（892）",
+      "sortYear": 892,
+      "category": "政治",
+      "title": "朝廷任杨行密为淮南节度使",
+      "body": "昭宗正式授杨行密淮南节度使、同平章事，田頵知宣州留后，安仁义任润州刺史。",
+      "impact": "淮南的再次驻军、军府内部人事和唐廷任命有不同记录。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "确认新军府",
+        "fd_wu_xingmi": "获授淮南"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v308_gao_advice",
+      "kind": "历史事件",
+      "year": "景福元年八月后（编年）（892）",
+      "sortYear": 892,
+      "category": "经济",
+      "title": "高勖建议以本地所产向邻镇交换军需",
+      "body": "杨行密打算用茶盐换百姓布帛，掌书记高勖担心兵后加取将再致离散，建议与邻道交易并劝课农桑。",
+      "impact": "在编年叙述中，战后财政与保护尚能生产的农户是同一次决策。",
+      "people": [
+        "t_zhaozong",
+        "t_gaoxu",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_gaoxu": "主张贸易与劝农",
+        "fd_wu_xingmi": "采其议"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v308_xiao_seal",
+      "kind": "历史事件",
+      "year": "景福元年十月（编年）（892）",
+      "sortYear": 892,
+      "category": "政治",
+      "title": "李存孝以邢、洺、磁求朝廷授节",
+      "body": "李存孝与李存信不和，转向王镕和朱全忠，表请朝廷确认三州并合兵讨李克用。朝廷授节，未准会兵。",
+      "impact": "军镇正式授职与替军镇组织联军是两项分开的决定。",
+      "people": [
+        "t_zhaozong",
+        "t_licunxiao",
+        "t_likeyong",
+        "t_wangrong_chengde",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_licunxiao": "上表求节",
+        "t_likeyong": "失去部将效忠",
+        "t_wangrong_chengde": "与李存孝相通",
+        "t_zhuwen": "接受联络"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_li_bio"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_shenfu_campaign",
+      "kind": "历史事件",
+      "year": "景福元年十一月（编年）（892）",
+      "sortYear": 892,
+      "category": "军事",
+      "title": "李神福奉命进讨庐州蔡俦",
+      "body": "蔡俦与舒州刺史倪章连兵，曾遣使递印求朱全忠出援。朱全忠受印而不救，另报杨行密，杨行密遣李神福出兵。",
+      "impact": "认印与出军分属不同决定，庐州由此失去期待中的外援。",
+      "people": [
+        "t_zhaozong",
+        "t_lishenfu",
+        "fd_wu_xingmi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_lishenfu": "奉命攻庐州",
+        "fd_wu_xingmi": "遣军讨蔡俦",
+        "t_zhuwen": "得印后未出兵"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v308_almanac_submitted",
+      "kind": "历史事件",
+      "year": "景福元年十二月（编年）（892）",
+      "sortYear": 892,
+      "category": "文化",
+      "title": "边冈奏进新历，获名《景福崇玄历》",
+      "body": "《宣明历》使用日久渐有差误，边冈完成新历并上奏。编年在景福元年十二月记赐名。",
+      "impact": "这月起于西历892年末，史书未给具体某日。按唐历纪月，受名与次年的历日区分开记。",
+      "people": [
+        "t_zhaozong",
+        "t_biangang"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_biangang": "编造、奏进新历"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_almanac",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_calendar_guide"
+      ]
+    },
+    {
+      "id": "v308_gu_seal",
+      "kind": "历史事件",
+      "year": "景福二年正月（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "顾彦晖正式受东川节，利州交兵",
+      "body": "前次送往东川的旌节遭截。李茂贞再请授顾彦晖旌节，并令驻兴元的李继密赴援，西川军击败联军后顾彦晖求和。",
+      "impact": "东川军府对朝廷授节、凤翔外援和西川议和的依赖不断变化。",
+      "people": [
+        "t_zhaozong",
+        "t_guyanhui",
+        "t_limaozhen",
+        "fd_fs_wangjian"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_guyanhui": "正式受节",
+        "t_limaozhen": "表请正授并出援",
+        "fd_fs_wangjian": "出兵击东川与凤翔军"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_xingyuan",
+        "v307_obj_qingzhou"
+      ]
+    },
+    {
+      "id": "v308_replace_qi",
+      "kind": "历史事件",
+      "year": "景福二年正月（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "徐彦若获授凤翔，李茂贞拒绝交镇",
+      "body": "诏以徐彦若接凤翔，调李茂贞领山南西道兼武定。李茂贞想兼领凤翔，未接受调动。",
+      "impact": "这是一项未能完成的换帅，也是秋季兴平用兵的起点。",
+      "people": [
+        "t_zhaozong",
+        "t_xuyanruo",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuyanruo": "获命移镇凤翔",
+        "t_limaozhen": "拒绝让出凤翔"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "objects": [
+        "v308_obj_court",
+        "v308_obj_qi_tomb"
+      ]
+    },
+    {
+      "id": "v308_lose_youzhou",
+      "kind": "历史事件",
+      "year": "景福二年二月至三月（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "李匡威援成德后失去幽州军府",
+      "body": "李匡威出兵救王镕，返军途中得知李匡筹占军府并召还部众，只得留在外地，后来进入镇州。",
+      "impact": "编年在二月叙易手经过，新纪系三月；先前援兵、丢失军府和寄居镇州是连续变化。",
+      "people": [
+        "t_zhaozong",
+        "t_likuangwei",
+        "t_likuangchou",
+        "t_wangrong_chengde"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likuangwei": "援镇后失幽州",
+        "t_likuangchou": "据军府称留后",
+        "t_wangrong_chengde": "迎入镇州"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_kuangwei_died",
+      "kind": "历史事件",
+      "year": "景福二年四月（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "李匡威在镇州谋夺军府，遭成德军杀死",
+      "body": "李匡威趁王镕至住所吊祭时企图劫持。镇州亲军出手，编年也记市民墨君和参与救王镕。李匡威与部分同党被杀。",
+      "impact": "卢龙此前曾出兵援成德；此事之后李匡筹一方请求出兵报复。",
+      "people": [
+        "t_zhaozong",
+        "t_likuangwei",
+        "t_wangrong_chengde",
+        "t_likuangchou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likuangwei": "寄居镇州后试图夺权",
+        "t_wangrong_chengde": "获镇州亲军支持",
+        "t_likuangchou": "为兄请报复"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_chen_dead",
+      "kind": "历史事件",
+      "year": "景福二年四月（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "王建杀陈敬瑄、田令孜",
+      "body": "王建曾向朝廷请杀二人，未获准，后来以谋乱和通书等名将二人处死，并遣判官草表上奏。",
+      "impact": "成都交城后约两年，前节帅和前监军才遭杀害，不能把死亡写在891年入城当天。",
+      "people": [
+        "t_zhaozong",
+        "fd_fs_wangjian",
+        "t_chenjingxuan",
+        "t_tianlingzi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_fs_wangjian": "下令处置",
+        "t_chenjingxuan": "在新津被杀",
+        "t_tianlingzi": "下狱后遇害"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ],
+      "objects": [
+        "v308_obj_peng",
+        "v307_obj_hand"
+      ]
+    },
+    {
+      "id": "v308_xuzhou_taken",
+      "kind": "历史事件",
+      "year": "景福二年四月（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "汴军取彭城，时溥在燕子楼自焚",
+      "body": "汴军围彭城数月，时溥失城后与家人自焚，朱全忠次日入城。",
+      "impact": "《旧唐书》点名王重师、牛存节，《资治通鉴》则突出庞师古领军破城。",
+      "people": [
+        "t_zhaozong",
+        "t_shipu",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_shipu": "城破自焚",
+        "t_zhuwen": "接管彭城"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "objects": [
+        "v308_obj_xuzhou"
+      ]
+    },
+    {
+      "id": "v308_fuzhou_taken",
+      "kind": "历史事件",
+      "year": "景福二年五月2日（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "王彦复与王审知入福州，范晖夜走",
+      "body": "城粮耗尽，范晖前一夜将印交监军。五月庚子，王彦复等入城；次日范晖到沿海都，被自己部属所杀。",
+      "impact": "入城与范晖遇害分记两日，王潮获任观察使在十月。",
+      "people": [
+        "t_zhaozong",
+        "t_wangyanfu",
+        "fd_min_shenzhi",
+        "t_fanhui_fujian",
+        "t_wangchao"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangyanfu": "领兵进城",
+        "fd_min_shenzhi": "参与攻城",
+        "t_fanhui_fujian": "弃城后被杀",
+        "t_wangchao": "继而入城称留后"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_fuzhou",
+        "v308_obj_wang_tomb"
+      ]
+    },
+    {
+      "id": "v308_su_hang",
+      "kind": "历史事件",
+      "year": "景福二年闰五月（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "武胜防御使钱镠任苏杭观察使",
+      "body": "朝廷以钱镠为苏杭观察使。此条见景福二年闰五月，后于普通五月，先于六月。",
+      "impact": "钱镠的军府差遣在这一年内分次调整，镇海节度使任命还在秋天。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "由武胜防御使扩及苏杭"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_city",
+        "v308_obj_calendar_guide"
+      ]
+    },
+    {
+      "id": "v308_chengde_alignment",
+      "kind": "历史事件",
+      "year": "景福二年七月（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "王镕改助李克用攻邢州",
+      "body": "王镕一度遣兵救邢州，李克用在平山破成德军，兵进镇州。王镕请求出兵粮助攻邢，河东接受。",
+      "impact": "王镕在卢龙客军失势后又调整与河东关系，李存孝从原有同盟得到的援助随之改变。",
+      "people": [
+        "t_zhaozong",
+        "t_wangrong_chengde",
+        "t_likeyong",
+        "t_licunxiao"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangrong_chengde": "改变援军方向",
+        "t_likeyong": "进兵后得成德协助",
+        "t_licunxiao": "依邢州抗晋"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_north_bios"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_luzhou_taken",
+      "kind": "历史事件",
+      "year": "景福二年七月（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "杨行密与李神福军攻克庐州",
+      "body": "李神福围庐州，杨行密与田頵相继会兵，城破后蔡俦被杀。部下劝发蔡氏先墓，杨行密未许。",
+      "impact": "蔡俦先前曾掘杨家祖墓，编年保留这场拒绝报复的军中议论。",
+      "people": [
+        "t_zhaozong",
+        "t_lishenfu",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_lishenfu": "先行围城",
+        "fd_wu_xingmi": "自率兵会攻并拒掘墓"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_walls",
+      "kind": "历史事件",
+      "year": "景福二年七月（893）",
+      "sortYear": 893,
+      "category": "经济",
+      "title": "钱镠役使军士与民夫营建杭州罗城",
+      "body": "编年记钱镠发民夫及十三都军士筑罗城，城记叙从七月至十一月施工，兼记防守与舟车商旅。",
+      "impact": "大工程调度军队和劳役，同时把经济活动的区域纳入修城者考虑。",
+      "people": [
+        "t_zhaozong",
+        "fd_wy_qianliu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wy_qianliu": "主持扩修罗城"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue"
+      ],
+      "objects": [
+        "v308_obj_city"
+      ]
+    },
+    {
+      "id": "v308_she_terms",
+      "kind": "历史事件",
+      "year": "景福二年八月（编年）（893）",
+      "sortYear": 893,
+      "category": "社会",
+      "title": "歙州居民请由陶雅任刺史",
+      "body": "田頵攻歙州久不下。编年称歙人愿迎陶雅，杨行密即改任他；陶雅礼送原刺史裴枢还朝。",
+      "impact": "地方居民提出官员人选的记述，可见官德传闻也可能影响投降条件。",
+      "people": [
+        "t_zhaozong",
+        "t_taoya",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_taoya": "从池州赴任",
+        "fd_wu_xingmi": "同意改任陶雅"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v308_march_campaign",
+      "kind": "历史事件",
+      "year": "景福二年九月10日（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "李嗣周领禁军护送徐彦若赴凤翔",
+      "body": "九月乙亥，嗣覃王李嗣周领新募禁军屯兴平，欲护徐彦若赴镇，凤翔、静难联军到盩厔拒之。",
+      "impact": "前一纸任命没有换来凤翔交接，唐廷最终动用禁军。",
+      "people": [
+        "t_zhaozong",
+        "t_xuyanruo",
+        "t_limaozhen",
+        "t_wangxingyu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuyanruo": "由禁军护送赴镇",
+        "t_limaozhen": "出兵阻拦",
+        "t_wangxingyu": "与凤翔合兵"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v308_xingping",
+      "kind": "历史事件",
+      "year": "景福二年九月17日（编年）（893）",
+      "sortYear": 893,
+      "category": "军事",
+      "title": "禁军败于兴平，关中居民再度避兵",
+      "body": "壬午，李茂贞、王行瑜进逼兴平，禁军溃退。邠、岐军随后近逼三桥，京师出现士民奔散、聚众请诛主战者的情形。",
+      "impact": "徐彦若未到凤翔。军府接管失败随即演化为朝廷人事危机。",
+      "people": [
+        "t_zhaozong",
+        "t_xuyanruo",
+        "t_limaozhen",
+        "t_wangxingyu",
+        "t_durangneng"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_xuyanruo": "未能到凤翔",
+        "t_limaozhen": "逼退禁军",
+        "t_wangxingyu": "联兵逼近京师",
+        "t_durangneng": "战后受罪"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_court",
+        "v308_obj_qi_tomb"
+      ]
+    },
+    {
+      "id": "v308_du_died",
+      "kind": "历史事件",
+      "year": "景福二年十月（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "杜让能、杜弘徽被赐死",
+      "body": "兴平败后杜让能先贬，朝廷又处死三位内臣。李茂贞仍不撤，朝廷在十月令杜让能及弟杜弘徽自尽。",
+      "impact": "战后诏书与编年所录此前劝止出兵的陈说不同，可对照责任如何在失败后被归给宰相。",
+      "people": [
+        "t_zhaozong",
+        "t_durangneng",
+        "t_limaozhen",
+        "t_cuizhaowei"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_durangneng": "先劝止动兵，战后受死",
+        "t_limaozhen": "勒兵请求诛杜",
+        "t_cuizhaowei": "参与排挤杜让能"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "objects": [
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v308_fujian_observer",
+      "kind": "历史事件",
+      "year": "景福二年十月4日（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "朝廷任王潮为福建观察使",
+      "body": "十月戊戌，朝廷以原泉州刺史王潮领福建观察使，距五月入福州已有数月。",
+      "impact": "从军府留后转到奉朝命统辖福建；其弟王审知后来才接掌。",
+      "people": [
+        "t_zhaozong",
+        "t_wangchao",
+        "fd_min_shenzhi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangchao": "由泉州刺史受命",
+        "fd_min_shenzhi": "参与取得福州"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_fuzhou",
+        "v308_obj_wang_tomb"
+      ]
+    },
+    {
+      "id": "v308_shuzhou_office",
+      "kind": "历史事件",
+      "year": "景福二年十月（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "舒州倪章弃城，李神福接任刺史",
+      "body": "在庐州战败后，曾和蔡俦联兵的倪章从舒州离去，杨行密任李神福为舒州刺史。",
+      "impact": "李神福最先奉命攻的地方是庐州，后来获得的州官在舒州。",
+      "people": [
+        "t_zhaozong",
+        "t_lishenfu",
+        "fd_wu_xingmi"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_lishenfu": "任舒州刺史",
+        "fd_wu_xingmi": "安排新守"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_shangfu",
+      "kind": "历史事件",
+      "year": "景福二年十一月（编年）（893）",
+      "sortYear": 893,
+      "category": "政治",
+      "title": "王行瑜未得尚书令，获赐尚父号",
+      "body": "王行瑜请任尚书令。韦昭度举唐太宗和郭子仪的先例进言反对，朝廷另授太师、尚父并赐铁券。",
+      "impact": "军镇扩张之后，朝廷通过改授官荣回应请求，两种称号仍保留各自的礼制含义。",
+      "people": [
+        "t_zhaozong",
+        "t_wangxingyu",
+        "t_weizhaodu"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_wangxingyu": "求尚书令未得",
+        "t_weizhaodu": "举旧例劝止授职"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_court_bios"
+      ],
+      "objects": [
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v308_salt_transfer",
+      "kind": "历史事件",
+      "year": "景福二年十二月（编年）（894）",
+      "sortYear": 894,
+      "category": "经济",
+      "title": "朱全忠请迁盐铁机构至汴州",
+      "body": "朱全忠以供军方便为由请把盐铁机构迁入汴州。崔昭纬认为新并军镇者再管盐铁会更难限制，朝廷未准。",
+      "impact": "此唐历月已在西历894年初。请求涉及的是统筹财赋的机构，与市场买卖茶盐有别。",
+      "people": [
+        "t_zhaozong",
+        "t_zhuwen",
+        "t_cuizhaowei"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_zhuwen": "请求移驻汴州",
+        "t_cuizhaowei": "反对归并到军镇"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v307_old",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_trade",
+        "v308_obj_calendar_guide"
+      ],
+      "lunarYear": 893
+    },
+    {
+      "id": "v308_deng_tanzhou",
+      "kind": "历史事件",
+      "year": "景福二年十二月（编年）（894）",
+      "sortYear": 894,
+      "category": "军事",
+      "title": "邓处讷夺潭州，自称留后",
+      "body": "邵州邓处讷联朗州雷满攻占潭州，杀周岳并称留后，随后获唐廷任用。",
+      "impact": "这项地方易手始于景福二年腊月，已经进入西历894年；刘建锋五月再取潭州。",
+      "people": [
+        "t_zhaozong",
+        "t_liujianfeng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liujianfeng": "同年稍后攻潭州",
+        "fd_chu_mayin": "后来参与夺城"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_chu",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_huainan",
+        "v308_obj_calendar_guide"
+      ],
+      "lunarYear": 893
+    },
+    {
+      "id": "v308_lu_long_seal",
+      "kind": "历史事件",
+      "year": "乾宁元年正月（编年）（894）",
+      "sortYear": 894,
+      "category": "政治",
+      "title": "朝廷正式任李匡筹为卢龙节度使",
+      "body": "景福二年李匡筹占得幽州军府并自称留后，到乾宁元年正月才见朝廷授节。",
+      "impact": "军府实际易主、朝廷确认和后来河东取得幽州分属不同年份。",
+      "people": [
+        "t_zhaozong",
+        "t_likuangchou",
+        "t_likuangwei"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likuangchou": "由留后获授节度使",
+        "t_likuangwei": "此前已失幽州"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_xiao_dead",
+      "kind": "历史事件",
+      "year": "乾宁元年三月（编年）（894）",
+      "sortYear": 894,
+      "category": "军事",
+      "title": "邢州粮尽，李存孝降后被杀",
+      "body": "李克用围邢州，城粮耗尽以后李存孝请见。李克用使刘夫人将其引出，囚送晋阳处死。",
+      "impact": "由求节、改附而至围城，见河东旧部与河北边镇的立场变化。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_licunxiao",
+        "t_wangrong_chengde"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "围邢州并处死降将",
+        "t_licunxiao": "粮尽后降",
+        "t_wangrong_chengde": "前此尝援邢州"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_li_bio"
+      ],
+      "objects": [
+        "v308_obj_hebei"
+      ]
+    },
+    {
+      "id": "v308_tanzhou",
+      "kind": "历史事件",
+      "year": "乾宁元年五月（894）",
+      "sortYear": 894,
+      "category": "军事",
+      "title": "刘建锋、马殷入潭州",
+      "body": "刘建锋与马殷到龙回关与邵州守军接触。守军散去后，进兵取潭州，杀邓处讷，刘建锋称留后。",
+      "impact": "从孙儒旧部南走到进入湖南军府约两年，后来的马氏楚政权由此有了具体的军政前史。",
+      "people": [
+        "t_zhaozong",
+        "t_liujianfeng",
+        "fd_chu_mayin"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_liujianfeng": "入城后称留后",
+        "fd_chu_mayin": "参与导军入潭"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_chu"
+      ],
+      "objects": [
+        "v308_obj_huainan"
+      ]
+    },
+    {
+      "id": "v308_peng_fall",
+      "kind": "历史事件",
+      "year": "乾宁元年五月（编年）（894）",
+      "sortYear": 894,
+      "category": "军事",
+      "title": "西川军攻入彭州，杨晟战死",
+      "body": "彭州城中粮尽，西川军按王先成建议修通道登城，杨晟拒战而死。",
+      "impact": "城外居民回迁较早；城内粮尽和破城已经是下一阶段。",
+      "people": [
+        "t_zhaozong",
+        "fd_fs_wangjian",
+        "t_yangsheng_pengzhou",
+        "t_wangxiancheng"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_fs_wangjian": "持续用兵",
+        "t_yangsheng_pengzhou": "战死",
+        "t_wangxiancheng": "继续献策"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ],
+      "objects": [
+        "v308_obj_peng"
+      ]
+    },
+    {
+      "id": "v308_li_document",
+      "kind": "历史事件",
+      "year": "乾宁元年六月（编年）（894）",
+      "sortYear": 894,
+      "category": "文化",
+      "title": "任李谿为相的诏书宣读时遭拦",
+      "body": "宣制时刘崇鲁出班揽住白麻文书并哭谏，自称担心李谿不称相任。李谿继而上表自辩，被改授太子少傅。",
+      "impact": "正文用这次中断解释任宰相的制书为何仍可能发而不行；对私下谋划的记载需按史家叙述理解。",
+      "people": [
+        "t_zhaozong",
+        "t_cuizhaowei",
+        "t_xuyanruo"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_cuizhaowei": "编年记其支持阻任",
+        "t_xuyanruo": "当时随后再相"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_old"
+      ],
+      "objects": [
+        "v308_obj_court"
+      ]
+    },
+    {
+      "id": "v308_langzhou",
+      "kind": "历史事件",
+      "year": "乾宁元年七月（编年）（894）",
+      "sortYear": 894,
+      "category": "军事",
+      "title": "李茂贞军取阆州，杨氏北走",
+      "body": "在兴元失利后退往阆州的杨复恭、杨守亮等再次突围。《新唐书》本纪与编年均将阆州之败列在乾宁元年七月。",
+      "impact": "阆州失守与892年兴元失守可分别定位，《新唐书》列传对实际攻城者另有说法。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen",
+        "t_yangfugong",
+        "t_yangshouliang"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "编年所记主攻方",
+        "t_yangfugong": "从阆州出走",
+        "t_yangshouliang": "试图奔河东"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_yang"
+      ],
+      "objects": [
+        "v308_obj_xingyuan",
+        "v308_obj_qi_tomb"
+      ]
+    },
+    {
+      "id": "v308_yang_dead",
+      "kind": "历史事件",
+      "year": "乾宁元年八月（编年）（894）",
+      "sortYear": 894,
+      "category": "政治",
+      "title": "韩建遣兵截获杨氏，杨守亮被处斩",
+      "body": "《资治通鉴》在阆州陷后写华州军于乾元截捕杨氏，再献京师；新纪同年载杨守亮伏诛。旧纪对时间与新书列传对行刑地点有不同记载。",
+      "impact": "与892年旧纪十二月奏报并列对读，区分城失、截获、献俘与行刑。",
+      "people": [
+        "t_zhaozong",
+        "t_hanjian_huazhou",
+        "t_yangshouliang",
+        "t_yangfugong",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_hanjian_huazhou": "华州军截获",
+        "t_yangshouliang": "被押后处斩",
+        "t_yangfugong": "编年记同遭捕获",
+        "t_limaozhen": "出示杨复恭遗书"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang"
+      ],
+      "objects": [
+        "v308_obj_xingyuan"
+      ]
+    },
+    {
+      "id": "v308_tax_relief",
+      "kind": "历史事件",
+      "year": "乾宁元年八月（新纪）（894）",
+      "sortYear": 894,
+      "category": "经济",
+      "title": "朝廷下令减京畿与兴元等地赋役",
+      "body": "《新唐书》本纪记癸巳减京畿及兴元、洋、金、商州赋役。",
+      "impact": "减免所列地带包括刚经历反复交兵的京畿、山南；纪载可以定位受令地区，不能给出各县实际减额。",
+      "people": [
+        "t_zhaozong",
+        "t_limaozhen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_limaozhen": "相关区域曾遭用兵"
+      },
+      "sources": [
+        "v308_new",
+        "v308_old",
+        "v308_chron"
+      ],
+      "objects": [
+        "v308_obj_xingyuan",
+        "v308_obj_peng"
+      ]
+    },
+    {
+      "id": "v308_pizhou_tea",
+      "kind": "历史事件",
+      "year": "乾宁元年十一月（编年）（894）",
+      "sortYear": 894,
+      "category": "经济",
+      "title": "泗州改附淮南，汴州扣留赴市茶队",
+      "body": "泗州刺史张谏因受汴使凌慢转附杨行密。杨行密遣唐令回携茶往汴、宋，朱全忠扣其人并取茶。",
+      "impact": "州镇归属牵动这次贸易差遣的安全。编年把扣茶与扬、汴交恶联系起来。",
+      "people": [
+        "t_zhaozong",
+        "fd_wu_xingmi",
+        "t_zhuwen"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "fd_wu_xingmi": "遣人携茶贸易",
+        "t_zhuwen": "扣留使者与茶"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ],
+      "objects": [
+        "v308_obj_trade"
+      ]
+    },
+    {
+      "id": "v308_youzhou_taken",
+      "kind": "历史事件",
+      "year": "乾宁元年十二月28日（编年）（895）",
+      "sortYear": 895,
+      "category": "军事",
+      "title": "李克用至幽州，卢龙军请降",
+      "body": "李匡筹出逃，途中为卢彦威所杀。十二月丙辰，李克用进军幽州，城中大将请降。",
+      "impact": "这一天已是西历895年1月，其时唐廷仍在用乾宁元年纪日。",
+      "people": [
+        "t_zhaozong",
+        "t_likeyong",
+        "t_likuangchou"
+      ],
+      "peopleRoles": {
+        "t_zhaozong": "在位皇帝",
+        "t_likeyong": "率军到幽州",
+        "t_likuangchou": "此前离幽州出逃"
+      },
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v308_obj_hebei",
+        "v308_obj_calendar_guide"
+      ],
+      "lunarYear": 894
     }
   ],
   "objects": [
@@ -208049,6 +210133,302 @@
       ],
       "hasReadingSections": true,
       "isTopic": false
+    },
+    {
+      "id": "v308_obj_huainan",
+      "title": "孙儒败后，淮南人怎样恢复生业",
+      "subtitle": "粮道、归乡与战后的茶盐之议",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "围宣州时如何看待淮南流民\n\n孙儒卷土重来，杨行密一度考虑退保铜官。李神福等人提议据险坚守并截断馈运，戴友规则请护送部分淮南居民还乡，以恢复生业并动摇孙儒部。编年在同一处记下这两类建议，显示田里是否还有人耕作也能影响战事。\n\n战败以后原来的军伍去了哪里\n\n张训屯安吉截粮，孙儒部又遇疫病。景福元年六月，田頵俘获孙儒，他的一部分士卒向杨行密投降，刘建锋、马殷则带另一部分人南走。杨行密从降众中选人编黑云都，淮南战场的军事经验也随南行部队进入湖南。\n\n杨行密为什么没有照原议兑换布帛\n\n杨行密回扬州后缺少军用财物，拟用茶盐换取百姓手中的布帛。高勖认为多年兵火后再向本地取利将逼人离散，主张以本地所产与邻道换取所需，再用守令劝课农桑。编年记杨行密采纳，关于几年以后渐趋富庶的描述属于史家概括，难以据此列出各县恢复的具体速度。",
+      "note": "",
+      "people": [
+        "fd_wu_xingmi",
+        "t_sunru",
+        "t_gaoxu",
+        "t_daiyougui",
+        "t_liujianfeng"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu",
+        "v308_chu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_xuzhou",
+      "title": "徐州围攻怎样牵动三州耕作",
+      "subtitle": "战期耕穫、水灾和搁在路上的换帅",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "史书把灾情放在哪些地方\n\n朱全忠攻时溥经年未决。编年说涂、泗、濠三州的百姓受到战事影响，不能照常耕收，又遭水灾，死亡很多。这是战争与灾害叠加的记载，其中的死亡比例是编年对灾情的概括，用于辨认严重程度，不宜作为逐户统计。\n\n为什么刘崇望没有进入徐州\n\n时溥接受谈和的提议时，朱全忠要求他离开本镇。朝廷调刘崇望领感化军，并改授时溥东宫官。时溥怀疑落入圈套，继续据城。刘崇望行至华阴转回。数月后时溥又借监军奏称将士挽留，重新获授本镇，和平交接仍没落地。\n\n徐州城破后怎样再定名位\n\n893年春，朱友裕、庞师古先后参与围攻。四月汴军入城，时溥在燕子楼与家人自焚。朱全忠安排张廷范暂知军府，再请求由朝廷任命文臣；张廷范翌年才正式受节。《旧唐书》显列王重师、牛存节，《资治通鉴》突出庞师古破城，记述各取一层。",
+      "note": "",
+      "people": [
+        "t_shipu",
+        "t_zhuwen",
+        "t_liuchongwang"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_fuzhou",
+      "title": "王潮如何从泉州转入福州",
+      "subtitle": "米粮、兵船、入城与福建观察使",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "陈岩去世之后谁先掌印\n\n王潮原在泉州任刺史，福建观察使陈岩去世后，范晖在福州自称留后。编年记王潮遣从弟王彦复、弟王审知来攻，也记有人输米、山海不同人群出兵船。记录带有旧时称谓，既呈现支援来源，也不能据此替所有地方居民推定立场。\n\n福州失守与范晖遇害相隔多久\n\n范晖从董昌处求来援兵，围城却拖过一年。景福二年五月城中粮尽，他把印交给监军，夜里离开。编年在庚子记王彦复等入城，次日辛丑记范晖被杀。《新唐书》把破城和范晖死压在一句里，可对读两者不同写法。\n\n王潮什么时候得到正式差遣\n\n王潮进入福州先称留后，仍为陈岩治丧并与其家联姻。唐廷在当年十月才任命王潮为福建观察使。此时地方交接仍通过唐官名义进行。数年后王潮又获授威武军节度使，王审知得闽王之封更在唐亡以后。",
+      "note": "",
+      "people": [
+        "t_wangchao",
+        "t_chenyan_fujian",
+        "t_fanhui_fujian",
+        "t_wangyanfu",
+        "fd_min_shenzhi"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v308_wang_study",
+        "v307_calendar"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_peng",
+      "title": "彭州围城时，百姓怎样从山中归田",
+      "subtitle": "围营的俘掠、九陇行县和麻市",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "彭州居民为何没有进城避兵\n\n王建围攻杨晟时，许多居民躲到山谷。编年记诸营出营掠夺人口和财物，称为「淘虏」。王先成借军纪、家人分离和围营守备向王宗侃陈说，指出围军自己也在促使居民避开军营。\n\n为什么招安要和寻亲放在一起\n\n七策要求禁各寨擅自出掠，在招安寨集中安置还乡者。曾被掠的人口要先集到营场辨认亲属，再转送寨中。临时迁设的九陇行县处理民事，并准许居民自己的子弟进山招回家人，减轻对持兵招募者的疑惧。\n\n出售漚麻意味着什么\n\n王先成请让居民回田里找出先前浸沤的麻，卖出换取粮资。编年叙述寨旁渐有市场，人口随后回村。这反映围城时局部的民生措施；到乾宁元年五月彭州军才破，城里另外留有饥馑记载，两个空间应分别看。",
+      "note": "",
+      "people": [
+        "fd_fs_wangjian",
+        "t_yangsheng_pengzhou",
+        "t_wangxiancheng",
+        "t_wangzongkan"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_xingyuan",
+      "title": "兴元失守与杨复恭遇害为何有两套编年",
+      "subtitle": "景福元年的边镇用兵和乾宁元年的阆州",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "李茂贞何时取得招讨名义\n\n杨复恭大顺末已出京，山南西道节度使杨守亮接纳他。景福元年五镇请出兵，朝廷担心李茂贞兼有山南，先命和解。凤翔和静难先行出兵，朝议考虑山南伤亡和如何约束出兵者，才授李茂贞招讨名义。\n\n兴元失守有哪几种记日\n\n《资治通鉴》记景福元年八月辛丑，《新唐书》本纪记八月壬申，《旧唐书》本纪则记十一月辛丑。几部史书都把兴元失守系在892年。日干支或月份有出入，下文顺着编年读杨氏入阆州的后续，同时保留旧纪记法。\n\n落网地点与行刑地点是否同一处\n\n《旧唐书》本纪在景福元年十二月记韩建奏称已经斩首。《资治通鉴》另在乾宁元年记阆州失守、杨氏在乾元被获、八月于京师处置；《新唐书》杨复恭传又说杨复恭和杨守信就地被杀，仅杨守亮送京。几条记载能钉住乾元截获这一环，行刑地点和纪年仍应注明所据。",
+      "note": "",
+      "people": [
+        "t_limaozhen",
+        "t_yangfugong",
+        "t_yangshouliang",
+        "t_hanjian_huazhou",
+        "t_wangxingyu"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v308_qi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_court",
+      "title": "徐彦若为什么没能进入凤翔",
+      "subtitle": "兼镇争议、兴平退兵与杜让能之死",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "两份任命如何变成一场争执\n\n李茂贞请求镇兴元，昭宗授他山南西道兼武定，又让徐彦若代任凤翔。李茂贞想兼有凤翔，拒绝全盘接受调动。后来朝廷派嗣覃王李嗣周护送徐彦若，才把任官争执转成正式的军事调动。\n\n杜让能原先主张什么\n\n编年记杜让能曾劝昭宗慎于用兵，奉命后留中书计兵食。京师另有市人拦车请停战，也有居民躲进山谷。李茂贞与王行瑜推进兴平时，新募禁军败退，来军近逼三桥，京师再次请求惩办主战者。\n\n战败后何人承担责任\n\n杜让能先贬，三位内臣相继被处死，皇帝仍未使邠、岐撤兵。十月杜让能兄弟被赐死，李茂贞于是兼领凤翔、山南。官军败后颁布的罪诏将责任追向杜让能，与此前朝议载其反对动兵并存。次年徐彦若再次入相。李谿也一度获诏为相，却因宣制受阻而改官，可以接着看诏书在朝堂上怎样执行。",
+      "note": "",
+      "people": [
+        "t_zhaozong",
+        "t_xuyanruo",
+        "t_durangneng",
+        "t_limaozhen",
+        "t_wangxingyu",
+        "t_cuizhaowei"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_hebei",
+      "title": "成德为何先借卢龙兵，又助河东攻邢州",
+      "subtitle": "镇州接纳失位节帅与幽州两次换主",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "王镕最初为什么借兵\n\n河东李克用攻河北诸镇时，成德王镕多次求援于卢龙李匡威。李匡威在景福二年出兵解镇州之围，获成德赠与金帛。回军途中，其弟李匡筹占得幽州军府，又凭符召回出征士卒。原本率兵援人的节帅由此成了受人接纳的客将。\n\n镇州接纳李匡威后怎么变了局面\n\n王镕让李匡威留镇州并为他建宅。编年记李匡威曾为镇州修城、治兵，后来试图借王镕入宅吊祭之机夺权，被镇军所杀。同一年王镕起初还援邢州，待李克用进攻成德，又答应出兵粮助攻邢州；联盟随两处的压力改变。\n\n邢州与幽州何时先后失守\n\n李存孝在892年取得唐廷名义上的节度任命，894年因邢州粮尽而降，送往晋阳被杀。河东随后进兵卢龙，李匡筹弃幽州出走。幽州请降列在乾宁元年十二月，此次按西历已是895年初。这是在燕赵之间接连变动的另一轮军府交代。",
+      "note": "",
+      "people": [
+        "t_wangrong_chengde",
+        "t_likuangwei",
+        "t_likuangchou",
+        "t_likeyong",
+        "t_licunxiao"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v307_li_bio"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_trade",
+      "title": "淮南的茶怎样把扬州和汴州连在一起",
+      "subtitle": "本地征供、邻镇贸易与泗州改附",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "茶盐易布与跨镇贸易有何分别\n\n重回扬州后，杨行密和高勖商量用什么财物供军。原拟以茶盐从治下取得布帛，掌书记建议向邻镇换取所缺，由各地守令恢复耕桑。两条途径涉及不同的供给方，也将风险放到不同地方。\n\n一担茶过境还要看什么\n\n乾宁元年十一月，原归附汴州的泗州刺史张谏转向杨行密。杨行密随后遣唐令回带茶到汴、宋贸易，朱全忠扣人没茶。《资治通鉴》把此举放在两镇交恶之始，茶叶能否抵达买方受州镇归属和出使安全影响。\n\n汴州为何还想移入盐铁机构\n\n朱全忠此前请将盐铁机构迁至汴州，理由是便于供军。崔昭纬认为掌兵之人再管中央盐铁难以约束，朝廷下诏说明。把这个请求同普通跨境买卖并读，可以区分国库机构的控制、地方物交换与招募部众的供给。",
+      "note": "",
+      "people": [
+        "fd_wu_xingmi",
+        "t_gaoxu",
+        "t_zhuwen"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu",
+        "v307_old"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_city",
+      "title": "钱镠营建杭州罗城想围住什么",
+      "subtitle": "夹城外的军民、城防与商旅",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "先有夹城，还是先有罗城\n\n后世《浙江通志》引《吴越备史》，把新夹城系在大顺元年，把罗城系在景福二年。钱镠的《杭州罗城记》也先讲旧子城狭窄、再写夹城与筑罗郭，可以分辨地方长官从加固驻地到扩大城市防线的两个层面。\n\n修城用了哪些人\n\n编年与《吴越备史》都记有十三都军士与大批役夫。数字很大，适合用来说明动员的广度；无法把两种传世叙述当成独立的工名账册。城记描绘施工从七月延续到十一月，钱镠所述本身也是对工程的解释。\n\n城防怎样与商旅联系起来\n\n城记提到舟运、店商和负贩者，反映修城者希望把城外交通与交易纳入保护。景福二年钱镠还先后获苏杭观察与镇海节度差遣。复原城市边界须结合各时代地名，在今天游览临安城遗址也要区分唐末、五代和南宋营建。",
+      "note": "",
+      "people": [
+        "fd_wy_qianliu",
+        "t_zhaozong"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue",
+        "v307_calendar"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_calendar_guide",
+      "title": "边冈的新历如何进入唐廷",
+      "subtitle": "宣明历积差、上奏与朔闰对读",
+      "symbol": "text.book.closed",
+      "isTopic": true,
+      "body": "为什么官历要更新\n\n编年说长期使用的《宣明历》渐有差误，边冈造新历并在景福元年十二月上进，获名《景福崇玄历》。《新唐书》历志把它列为唐代所用官历最后一部。史书所记是积差和更新步骤，精度仍要由所用推算术和观测分别复核。\n\n读编年为什么还需注意闰月\n\n景福二年设闰五月，普通五月之后先过一个闰五月，才到六月。福州庚子入城记在五月，钱镠获苏杭观察差遣则见于闰月。用朔日表排出先后，可以避免把两件事放进同一个月。\n\n年号纪年如何跨到下一公历年\n\n景福二年腊月整月位于换算后的894年初；史书仍把朱全忠请迁盐铁和邓处讷夺潭州放在景福二年。乾宁元年十二月始于西历894年末，随后李克用入幽州的干支落在895年。此处保留史料中的唐历年月，并另给读者西历排序。",
+      "note": "",
+      "people": [
+        "t_biangang",
+        "t_zhaozong",
+        "fd_wy_qianliu"
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_almanac",
+        "v307_calendar"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_wang_tomb",
+      "title": "惠安盘龙村的王潮墓",
+      "subtitle": "唐末石构墓室与后世重修留下的文字",
+      "symbol": "building.columns",
+      "isTopic": false,
+      "body": "福州任官者为何葬在惠安\n\n王潮墓在今福建惠安县螺阳镇盘龙村一带。王潮从泉州起家，晚年在福州任职。福建师范大学、惠安县博物馆研究者指出，他在泉州经营时间较长，家眷也与泉州有联系。墓址有据，选择墓地的具体动机则属于结合地方材料的解释。\n\n进入墓室会看见怎样的结构\n\n公开资料记墓中有甬道和多进石室，前厅有层层收束的攒尖顶及莲花纹。花岗石构件与墓道、封门、墓室共同组成墓葬。后世曾修整地面建筑，现见墓前碑亭与石室的年代应分开说明。\n\n墓志上的亲属称谓能否直接填进家谱\n\n研究所引王潮墓志包含清代追述，与王审知墓志和传世史书所列子嗣并不尽合。有人提出收养说解释称谓差别，仍属推测。看王氏兄弟的承继可以依靠史书和官职记载，细到某一子究竟出于哪一房则要保留异说。",
+      "note": "",
+      "people": [
+        "t_wangchao",
+        "fd_min_shenzhi",
+        "t_chenyan_fujian"
+      ],
+      "sources": [
+        "v308_tomb_wang",
+        "v308_wang_study",
+        "v308_min",
+        "v308_chron"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "hasReadingSections": true
+    },
+    {
+      "id": "v308_obj_qi_tomb",
+      "title": "宝鸡李茂贞墓与神道石像生",
+      "subtitle": "五代遗存、发掘记录和后来的展示",
+      "symbol": "building.columns",
+      "isTopic": false,
+      "body": "为何用五代的墓看晚唐的军政人物\n\n李茂贞在景福年间据凤翔并兼有山南，晚年经历唐亡与后梁、后唐相争。墓葬属于五代，宝鸡市文物局将其作为李茂贞及夫人的合葬墓说明。读它可以追踪晚唐节帅的后续身份与礼制变化，不能用墓葬陈设代还景福年的官职。\n\n发掘的石像与步道所见有何区别\n\n文物局答复列出神道出土石像生二十一尊，并指出景区部分像为后配复制品，展示次序与考古出土次序有异。与其照现有步道数像重建仪制，可以先把出土数量、位置和现代陈列所见分开记。\n\n墓道壁画属于哪个时段\n\n同一份答复说明发掘时两墓墓道均无壁画，今天墓道壁画后绘。李茂贞墓室经历复建，夫人墓另开参观通道，保护和展示的改造方式不同。若要研究地下建筑原状，应读发掘及文保记录。",
+      "note": "",
+      "people": [
+        "t_limaozhen"
+      ],
+      "sources": [
+        "v308_tomb_qi",
+        "v308_qi",
+        "v308_chron"
+      ],
+      "dynasties": [
+        "tang",
+        "five_dynasties"
+      ],
+      "hasReadingSections": true
     }
   ],
   "sequence": [
@@ -238811,7 +241191,12 @@
         "v306_successor",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v308_qi"
       ],
       "sections": [
         {
@@ -239004,6 +241389,53 @@
             "t_yangfugong",
             "t_lishunjie",
             "t_liuchongwang"
+          ]
+        },
+        {
+          "id": "t_zhaozong_v308_1",
+          "title": "景福元年的山南出兵",
+          "text": "五镇请求讨杨守亮，昭宗本想调解，李茂贞、王行瑜已经出兵，朝廷才授招讨命。兴元失守以后杨氏转去阆州，山南军事联系延续至乾宁元年。兴元破城之月及韩建奏获之年在几部史书中有异。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_petition",
+            "v308_campaign_order",
+            "v308_xingyuan_fall",
+            "v308_yang_dead"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_yangfugong",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_zhaozong_v308_2",
+          "title": "徐彦若换镇与兴平败退",
+          "text": "昭宗拟令徐彦若任凤翔、李茂贞任山南。李拒交镇，嗣覃王所率护送禁军又在兴平败退。此后杜让能兄弟遇害，朝廷终于承认李茂贞兼领两镇。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_replace_qi",
+            "v308_march_campaign",
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_xuyanruo",
+            "t_durangneng",
+            "t_wangxingyu"
           ]
         }
       ]
@@ -284970,6 +287402,28 @@
             "t_sunru",
             "fd_wy_qianliu"
           ]
+        },
+        {
+          "id": "fd_wu_xingmi_v308_1",
+          "title": "再据扬州需要怎样的供给",
+          "text": "杨行密先在宣州挡住孙儒，后还军广陵，唐廷接着授淮南节度使。他从孙儒降兵中选出部伍编入黑云都。高勖主张将军府对物资的需求部分转向邻镇贸易，以保住本地农桑；泗州改附后茶队被扣，也显示跨境运输的局限。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_sun_dead",
+            "v308_return_yangzhou",
+            "v308_gao_advice",
+            "v308_pizhou_tea"
+          ],
+          "people": [
+            "t_gaoxu",
+            "t_sunru",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
@@ -284984,7 +287438,10 @@
         "v306_successor",
         "v307_chron",
         "v307_new",
-        "v307_xu_bio"
+        "v307_xu_bio",
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
       ]
     },
     {
@@ -286431,6 +288888,27 @@
             "v54_new",
             "v54_zztj"
           ]
+        },
+        {
+          "id": "fd_min_shenzhi_v308_1",
+          "title": "王彦复和王审知各任什么职",
+          "text": "王潮在陈岩去世后任王彦复为都统、王审知为都监。二人攻福州久未入城，一度请退，王潮令坚持。景福二年五月城中粮尽，范晖弃城，二将入福州。秋冬之际获唐廷授福建观察使的是王潮。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_wangyanfu",
+            "t_fanhui_fujian"
+          ]
         }
       ],
       "sources": [
@@ -286439,7 +288917,10 @@
         "v54_zztj",
         "v54_kaogu",
         "v54_chnm",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v308_chron",
+        "v308_new",
+        "v308_min"
       ]
     },
     {
@@ -287264,6 +289745,26 @@
           "people": [
             "fd_chu_mayin"
           ]
+        },
+        {
+          "id": "fd_chu_mayin_v308_1",
+          "title": "从孙儒败军到潭州军府",
+          "text": "孙儒败亡时马殷与刘建锋收拢部分余军，张佶参与谋事。到龙回关时，马殷招说邵州守军，刘建锋因而得以率部进入潭州，称留后。马殷的军中角色和后来接掌节镇、建楚是陆续发生的变化。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_south_march",
+            "v308_deng_tanzhou",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "t_sunru",
+            "t_liujianfeng"
+          ]
         }
       ],
       "sources": [
@@ -287272,7 +289773,10 @@
         "v54_zztj",
         "v54_kaogu",
         "v54_chnm",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v308_chron",
+        "v308_new",
+        "v308_chu"
       ]
     },
     {
@@ -288046,6 +290550,28 @@
             "t_tianlingzi",
             "t_zhaozong"
           ]
+        },
+        {
+          "id": "fd_fs_wangjian_v308_1",
+          "title": "彭州城外禁掠，城内仍被围",
+          "text": "王建合兵围杨晟，军营私掠与居民躲山引出王先成的七条招安办法。王建准令设寨、禁掠并复设临时县治。城外逐渐回复生产，彭州城仍在杨晟手中，到乾宁元年才被攻破。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v307_wang_bio"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_peng_residents",
+            "v308_hemp",
+            "v308_peng_fall"
+          ],
+          "people": [
+            "t_yangsheng_pengzhou",
+            "t_wangxiancheng",
+            "t_wangzongkan"
+          ]
         }
       ],
       "sources": [
@@ -288061,7 +290587,9 @@
         "v307_chron",
         "v307_old",
         "v307_new",
-        "v307_wang_bio"
+        "v307_wang_bio",
+        "v308_chron",
+        "v308_new"
       ]
     },
     {
@@ -288545,6 +291073,26 @@
             "v54_new",
             "v54_zztj"
           ]
+        },
+        {
+          "id": "fd_wy_qianliu_v308_1",
+          "title": "从置武胜军到罗城扩建",
+          "text": "景福元年杭州置武胜军，钱镠为防御使。次年闰五月任苏杭观察，七月兴筑罗城，秋受镇海节度。城记将军储、仓藏和商旅安全列入修城理由，罗城与原有夹城需要区别。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_hang",
+            "v308_wu_yue"
+          ],
+          "events": [
+            "v308_hang_garrison",
+            "v308_su_hang",
+            "v308_walls"
+          ],
+          "people": [
+            "t_zhaozong",
+            "fd_wu_xingmi"
+          ]
         }
       ],
       "sources": [
@@ -288553,7 +291101,10 @@
         "v54_zztj",
         "v54_kaogu",
         "v54_chnm",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v308_chron",
+        "v308_hang",
+        "v308_wu_yue"
       ]
     },
     {
@@ -423567,6 +426118,26 @@
             "t_zhuwen",
             "t_zhaochou"
           ]
+        },
+        {
+          "id": "t_shipu_v308_1",
+          "title": "为什么换帅未成，徐州仍被围",
+          "text": "时溥在三州受兵及水灾后议和，朱全忠以移镇为条件，朝廷遣刘崇望接徐州。时溥疑惧不出，刘崇望在华阴折返，时溥后来还复获唐廷任命。景福二年汴军破徐州，他与家人在燕子楼自焚。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new"
+          ],
+          "events": [
+            "v308_water",
+            "v308_liu_xu",
+            "v308_xuzhou_taken"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_liuchongwang"
+          ]
         }
       ],
       "sources": [
@@ -423575,7 +426146,10 @@
         "v305_old",
         "v304_capital",
         "v305_variants",
-        "v305_new_huang"
+        "v305_new_huang",
+        "v308_chron",
+        "v308_old",
+        "v308_new"
       ]
     },
     {
@@ -424557,6 +427131,28 @@
             "t_liuchongwang",
             "t_zhaozong"
           ]
+        },
+        {
+          "id": "t_yangfugong_v308_1",
+          "title": "退往阆州后的行踪为什么有分歧",
+          "text": "编年记892年李茂贞攻下兴元，杨复恭等退往阆州，894年才在乾元被截，随后献京处置。旧纪将韩建报斩编在892年，新书杨复恭传还把杨复恭和杨守亮的行刑地点分开。沿山南路线读时要保留这些差异。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_xingyuan_fall",
+            "v308_langzhou",
+            "v308_yang_dead"
+          ],
+          "people": [
+            "t_yangshouliang",
+            "t_limaozhen",
+            "t_hanjian_huazhou"
+          ]
         }
       ],
       "sources": [
@@ -424567,7 +427163,11 @@
         "v306_successor",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang"
       ]
     },
     {
@@ -424737,6 +427337,27 @@
             "t_kongwei",
             "t_likeyong"
           ]
+        },
+        {
+          "id": "t_durangneng_v308_1",
+          "title": "从反对讨河东到劝止伐凤翔",
+          "text": "昭宗拟讨李茂贞时，杜让能指出凤翔近在京畿，用兵失败难以收拾。昭宗仍令他掌军食、亲王领兵。兴平败后杜让能先遭贬，后来与弟杜弘徽被赐死。战前陈议、军食差遣、追罪诏在史书里有先后。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new"
+          ],
+          "events": [
+            "v308_replace_qi",
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_limaozhen",
+            "t_xuyanruo"
+          ]
         }
       ],
       "sources": [
@@ -424747,7 +427368,10 @@
         "v306_successor",
         "v307_chron",
         "v307_old",
-        "v307_new"
+        "v307_new",
+        "v308_chron",
+        "v308_old",
+        "v308_new"
       ]
     },
     {
@@ -424893,6 +427517,31 @@
             "t_zhaozong",
             "t_durangneng"
           ]
+        },
+        {
+          "id": "t_limaozhen_v308_1",
+          "title": "从擅攻兴元到兼领两镇",
+          "text": "李茂贞与王行瑜先发兵攻杨氏，后领招讨。入兴元后李继密先署府事。景福二年昭宗想另置凤翔节帅，李茂贞拒调并联王行瑜阻禁军，朝廷最后确认他兼领凤翔与山南。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_campaign_order",
+            "v308_xingyuan_fall",
+            "v308_replace_qi",
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_xuyanruo",
+            "t_wangxingyu",
+            "t_yangshouliang"
+          ]
         }
       ],
       "sources": [
@@ -424900,7 +427549,11 @@
         "v306_old",
         "v306_city",
         "v306_successor",
-        "v306_mao_bio"
+        "v306_mao_bio",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
       ]
     },
     {
@@ -425331,13 +427984,37 @@
             "t_zhuwen",
             "t_shipu"
           ]
+        },
+        {
+          "id": "t_sunru_v308_1",
+          "title": "断粮、疫病与旧部的不同去向",
+          "text": "杨行密部破广德营并截馈途，孙儒军食尽又逢疫病，孙儒为田頵所擒。有人降杨行密，部分被编入黑云都；刘建锋、马殷则收拢另一支向江西、湖南转进。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_sun_dead",
+            "v308_south_march",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_liujianfeng",
+            "fd_chu_mayin"
+          ]
         }
       ],
       "sources": [
         "v306_xingyuan",
         "v306_city",
         "v306_old",
-        "v306_successor"
+        "v306_successor",
+        "v308_chron",
+        "v308_wu",
+        "v308_chu"
       ]
     },
     {
@@ -425864,13 +428541,36 @@
             "t_likeyong",
             "t_zhuwen"
           ]
+        },
+        {
+          "id": "t_licunxiao_v308_1",
+          "title": "邢州领节和降后之死",
+          "text": "李存孝与李存信交恶，投书王镕、朱全忠，又上表唐廷。朝廷给他邢、洺、磁节度差遣，未应允合军。乾宁元年邢州粮尽，李存孝向李克用投降，之后在晋阳被杀。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v307_li_bio"
+          ],
+          "events": [
+            "v308_xiao_seal",
+            "v308_lose_youzhou",
+            "v308_xiao_dead"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_wangrong_chengde",
+            "t_zhuwen"
+          ]
         }
       ],
       "sources": [
         "v307_chron",
         "v307_old",
         "v307_new",
-        "v307_li_bio"
+        "v307_li_bio",
+        "v308_chron",
+        "v308_new"
       ]
     },
     {
@@ -426396,6 +429096,2600 @@
         "v307_chron",
         "v307_old",
         "v307_new"
+      ]
+    },
+    {
+      "person": "t_wangchao",
+      "title": "王潮怎样从南下军人做到福建观察使",
+      "dek": "据泉州后遣王彦复、王审知围福州。景福二年克城，秋冬之际获唐廷任命为福建观察使。",
+      "sections": [
+        {
+          "id": "t_wangchao_v308_1",
+          "title": "离开固始后何以南下",
+          "text": "王潮早年曾是县吏，后与兄弟为王绪召入军中。蔡州秦宗权催王绪出兵，双方反目，王绪一军从江淮南下，经江西入福建。《新五代史》把扩军、掠行和南安废王绪相继叙述。军队里有随行亲属，不能把所有同行者都当成出战士卒。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_min",
+            "v308_chron"
+          ],
+          "events": [
+            "v308_siege_fuzhou"
+          ],
+          "people": [
+            "fd_min_shenzhi",
+            "t_chenyan_fujian"
+          ]
+        },
+        {
+          "id": "t_wangchao_v308_2",
+          "title": "泉州为什么成为起点",
+          "text": "王潮获得军中拥立后转向泉州。传世史书记泉州有人希望他接管州城，廖彦若抵抗很久。攻取之后，福建观察使陈岩表王潮任泉州刺史。到景福元年之前，泉州让王潮可以征调军队和粮食，陈岩则仍在福州主持福建观察使府。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_min",
+            "v308_chron",
+            "v308_wang_study"
+          ],
+          "events": [
+            "v308_siege_fuzhou"
+          ],
+          "people": [
+            "t_chenyan_fujian",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangchao_v308_3",
+          "title": "围城时王潮在哪里承担责任",
+          "text": "陈岩死后，范晖在福州自行主军。王潮令王彦复为都统、王审知为都监；二人因城坚和伤亡多曾请求退军，王潮拒绝，并答应续供兵将。推断他主要在后方调度，有助于区分发令者和实际带兵入城者。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangyanfu",
+            "fd_min_shenzhi",
+            "t_fanhui_fujian"
+          ]
+        },
+        {
+          "id": "t_wangchao_v308_4",
+          "title": "先称留后，后领观察使",
+          "text": "景福二年五月福州粮尽，范晖离城，王彦复等进入。王潮继而入福州自称留后，对陈岩以旧任长官之礼治丧，并与其家联姻。十月受朝命为福建观察使，入城、表示暂知军政以及正式在诏敕中获得任命相隔数月。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_chenyan_fujian",
+            "t_fanhui_fujian",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangchao_v308_5",
+          "title": "从晚唐节镇到王审知接掌",
+          "text": "福州获得新军府地位后，王潮仍以唐廷授官为名。后任观察使、威武军节度使是两项先后取得的差遣。乾宁四年王潮去世后，王审知接管，至唐亡以后再从后梁取得闽王名号。将这几次授命放进同一时间线，可以避免把893年直接称作闽国建立。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_min",
+            "v308_wang_study"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_zhaozong",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangchao_v308_6",
+          "title": "为什么回到惠安才能看墓",
+          "text": "王潮墓在泉州辖内的惠安盘龙村。墓室石构结构与历代重修的地表建筑各有证据。墓志研究对母亲与子嗣称谓还保留分歧，较稳妥的办法是把可确认的兄弟承继和较晚碑铭所记的亲属另行查证。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_tomb_wang",
+            "v308_wang_study",
+            "v308_min"
+          ],
+          "events": [
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "fd_min_shenzhi",
+            "t_chenyan_fujian"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_min",
+        "v308_chron",
+        "v308_wang_study",
+        "v308_new",
+        "v308_tomb_wang"
+      ]
+    },
+    {
+      "person": "t_gaoxu",
+      "title": "高勖怎样看待兵后的淮南财用",
+      "dek": "杨行密再据扬州后拟以茶盐取民间布帛，高勖主张改向邻镇贸易，并令守令劝课农桑。",
+      "sections": [
+        {
+          "id": "t_gaoxu_v308_1",
+          "title": "幕职接触哪些事务",
+          "text": "高勖是舒城人，编年称他为杨行密的掌书记。掌书记在节镇幕中处理文书，也可能参与讨论征供与经营。现有记载以这场议论为主，履历细节有限，阅读时可先将他放在杨行密重返扬州的时点。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_return_yangzhou",
+            "v308_yangzhou_commission"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_daiyougui"
+          ]
+        },
+        {
+          "id": "t_gaoxu_v308_2",
+          "title": "扬州收复之前有几次流离",
+          "text": "杨行密曾在887年围广陵，后来失城。到大顺末，孙儒焚舍驱民渡江。景福之初戴友规又建议护送一部分淮南居民回乡。数次离乱发生在不同阶段，有些人多次流动，交替守城的军队也一再取用仓储。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_yangzhou_fire",
+            "v308_return_homes"
+          ],
+          "people": [
+            "t_sunru",
+            "t_daiyougui",
+            "fd_wu_xingmi"
+          ]
+        },
+        {
+          "id": "t_gaoxu_v308_3",
+          "title": "军中为什么想拿茶盐换布",
+          "text": "杨行密回到广陵后军用不足，希望用茶、盐换取居民布帛。布帛既可以自用，也可另作交换。从编年叙述看，争论重点是凭军府之力向谁换、会不会在战后同时抽走居民复业所需。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_gao_advice",
+            "v308_return_yangzhou"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "fd_xuwen"
+          ]
+        },
+        {
+          "id": "t_gaoxu_v308_4",
+          "title": "向邻道交易会移走什么压力",
+          "text": "高勖希望把军府能取到的货物换成外地所有、本地所缺，缓和居民负担；同时选可任的守令督劝农桑。编年说杨行密听从，田頵也认同。编年着重记下建议获采纳。淮南军府若要以外运换军粮，需要同时有能运货的水陆通道、肯交易的邻镇和掌理州县的人；其中任何一环改变都可能回过头影响农户。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_gao_advice",
+            "v308_yangzhou_commission"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_lishenfu"
+          ]
+        },
+        {
+          "id": "t_gaoxu_v308_5",
+          "title": "泗州改附如何使茶队被扣",
+          "text": "894年泗州转附杨行密，军府遣唐令回带茶往汴、宋贸易。朱全忠扣人并取茶，改变了此前的交易条件。这个事件说明跨镇交易可以降低本地征取，代价是营运容易受军事关系牵动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_pizhou_tea",
+            "v308_salt_transfer"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_zhuwen"
+          ]
+        },
+        {
+          "id": "t_gaoxu_v308_6",
+          "title": "史书怎样概括恢复程度",
+          "text": "编年把战后招回流散、减轻徭税和几年后公私渐复连写，表明编者理解的恢复路径。文字并未列州县户口、仓储余数或茶盐价格。对高勖的评价宜立在可复核的建议与执政者回应之上。数年后歙人点名请用陶雅的记载，则反映任用地方官也会成为一州议和的条件。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_shenfu_campaign",
+            "v308_luzhou_taken",
+            "v308_shuzhou_office"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_taoya"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v307_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_wangxiancheng",
+      "title": "王先成的七条招安办法怎样落实",
+      "dek": "经王宗侃条陈禁掠、寻亲、设置九陇行县和恢复鬻麻等七项措施。",
+      "sections": [
+        {
+          "id": "t_wangxiancheng_v308_1",
+          "title": "为什么一位军士向主将发言",
+          "text": "王先成是新津人，编年说他原是读书人，乱中从军。彭州围困时他先找负责北寨的王宗侃。王宗侃请他把建议写成可递给王建的条状，是从军中口头陈说转到围城统帅能够执行的命令。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_peng_residents"
+          ],
+          "people": [
+            "t_wangzongkan",
+            "fd_fs_wangjian"
+          ]
+        },
+        {
+          "id": "t_wangxiancheng_v308_2",
+          "title": "先禁止什么",
+          "text": "诸寨入山夺财、牵走牲畜和侵掠人口，导致居民更不敢出山。首批措施要求禁诸寨擅自出营俘掠，并划定樵牧活动边界。整顿军纪既使寨兵维持守备，也给民户重新出现的可能。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_peng_siege"
+          ],
+          "people": [
+            "t_wangzongkan",
+            "t_yangsheng_pengzhou"
+          ]
+        },
+        {
+          "id": "t_wangxiancheng_v308_3",
+          "title": "如何找回被掠的家人",
+          "text": "王先成要求将已被掠人口送到军营辨别亲属，认识的父子、夫妇和兄弟准许相从，再由人登记送到招安寨。文字显示方案考虑了人已分散到各营时如何核查，仅有禁令难以使家人立刻团聚。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_hemp"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_wangzongkan"
+          ]
+        },
+        {
+          "id": "t_wangxiancheng_v308_4",
+          "title": "行县和招安寨如何合作",
+          "text": "王先成建议在招安寨中暂设九陇行县，由县官处理户口等事务，再让本地青壮持帖入山叫回亲属。编年说居民来得太多，寨中一度扩容。民户自己带回消息，和差官兵进山的效果并不相同。为安置点指定一人总领，也便于追查私扣人口或军士骚扰，避免各营各自发帖招人。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_hemp"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_wangzongkan"
+          ]
+        },
+        {
+          "id": "t_wangxiancheng_v308_5",
+          "title": "为什么还能从麻知道经济恢复",
+          "text": "方案特别请劝民回乡取出藏在田里的漚麻，卖掉换取生活所需。编年记营寨旁渐成市集，之后陆续恢复原居。文本提供由军令到民间买卖的连续记录：收得的麻在躲山之前已经浸沤，当时最迫切的事是取出现有储物，出售换食，而非等下一季重新播种。单凭这一则仍难估出山户数或成交总量。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_hemp",
+            "v308_peng_residents"
+          ],
+          "people": [
+            "t_wangzongkan",
+            "t_yangsheng_pengzhou"
+          ]
+        },
+        {
+          "id": "t_wangxiancheng_v308_6",
+          "title": "城外招安以后，还发生了什么",
+          "text": "州城仍由杨晟控制。乾宁元年城内又有断粮记载，王先成建议修通道助攻，西川兵才进入城中。招安成功适用在部分围城外围，王先成本人也继续参与最后破城。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v307_wang_bio"
+          ],
+          "events": [
+            "v308_hemp",
+            "v308_peng_fall"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_yangsheng_pengzhou"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v307_wang_bio"
+      ]
+    },
+    {
+      "person": "t_yangshouliang",
+      "title": "杨守亮失去兴元后为何还能退守阆州",
+      "dek": "受到凤翔、静难等军围攻，兴元失守后退往阆州。他的被捕、遇害时间在记载中有差异。",
+      "sections": [
+        {
+          "id": "t_yangshouliang_v308_1",
+          "title": "走进杨氏养子网络",
+          "text": "《新唐书》列传称杨守亮本姓訾，早年从王仙芝一方，后来归杨复光收养。杨守信另与杨复恭有关。晚唐军中以收养建立亲属和指挥关系，同姓人物不一定都是同一人的亲生儿子。山南的协同需要看到各自实际统兵之处。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_yang",
+            "v308_chron"
+          ],
+          "events": [
+            "v307_gong_flight",
+            "v308_petition"
+          ],
+          "people": [
+            "t_yangfugong",
+            "t_yangsheng_pengzhou"
+          ]
+        },
+        {
+          "id": "t_yangshouliang_v308_2",
+          "title": "为何接纳从长安出走的人",
+          "text": "先据兴元的杨守亮收留失去京师地位的杨复恭。凤翔、静难及邻镇联合上奏，既要求追究接纳旧臣的责任，也要唐廷确认用兵名义。昭宗与中枢曾忧虑李茂贞占得山南之后更强。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_petition",
+            "v308_campaign_order"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_yangfugong",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_yangshouliang_v308_3",
+          "title": "兴元和彭州两线怎样关联",
+          "text": "杨晟在彭州抵御王建，杨守亮派兵支持，有部将尝试趋成都。山南诸营还有人进攻梓州、有人投向王建。守亮既面临凤翔方向的压力，也难统一东川、西川一带的行动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_campaign_order"
+          ],
+          "people": [
+            "t_yangsheng_pengzhou",
+            "fd_fs_wangjian",
+            "t_guyanhui"
+          ]
+        },
+        {
+          "id": "t_yangshouliang_v308_4",
+          "title": "出奔阆州靠的是哪条叙述",
+          "text": "《资治通鉴》和新书传记让人看到杨氏从兴元转往阆州的一段。《旧唐书》本纪把兴元失守列在十一月，新纪和编年则列八月，两部八月条的干支也不一致。编年所给的后续路线较完整，可以拿来串接，但月份异说仍需留下。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_xingyuan_fall",
+            "v308_langzhou"
+          ],
+          "people": [
+            "t_yangfugong",
+            "t_limaozhen",
+            "t_hanjian_huazhou"
+          ]
+        },
+        {
+          "id": "t_yangshouliang_v308_5",
+          "title": "截获和奏报在不同史书里如何写",
+          "text": "编年说乾宁元年阆州破后，杨氏由商山方向往河东，在乾元遇华州兵。杨守亮被献京师，受斩于独柳。旧纪早在景福元年十二月列韩建奏斩；新书传记另区分杨复恭等当场被杀与守亮押送入京。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang"
+          ],
+          "events": [
+            "v308_langzhou",
+            "v308_yang_dead"
+          ],
+          "people": [
+            "t_yangfugong",
+            "t_hanjian_huazhou",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_yangshouliang_v308_6",
+          "title": "兴元随后由谁管",
+          "text": "李茂贞遣李继密临时主持兴元。朝廷后来要李茂贞移山南、徐彦若接凤翔，命令遭拒，兴平动兵后李茂贞兼任。杨守亮一方失去治所与控制部众之后，山南仍是各镇争夺的军政地带。新纪在乾宁元年记兴元、洋、金、商等州减免赋役，也给这场争夺留下了行政和居民负担的一条线索。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_replace_qi",
+            "v308_xingping",
+            "v308_tax_relief"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_xuyanruo",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_yang",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi"
+      ]
+    },
+    {
+      "person": "t_xuyanruo",
+      "title": "徐彦若赴凤翔的诏命为何落空",
+      "dek": "奉诏移镇凤翔，护送的官军在兴平溃败。他回朝转御史大夫，后再次入相。",
+      "sections": [
+        {
+          "id": "t_xuyanruo_v308_1",
+          "title": "朝廷从何处调徐彦若",
+          "text": "景福二年，徐彦若原在中枢为相，诏令他出领凤翔。唐廷想令李茂贞改任山南西道兼武定，以两项相关任命划分凤翔与兴元。此前李茂贞已把李继密留在兴元，地方实际驻兵早过了纸面任命这一层。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_xingyuan_fall",
+            "v308_replace_qi"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_xuyanruo_v308_2",
+          "title": "为什么任命送出之后无法交接",
+          "text": "李茂贞未答应让出凤翔，反想继续兼领。朝廷最初仍可授官，却没有已经服从的凤翔守军来接新使。此处能把颁出任官诏、护送新使、实际到镇逐项对照。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new"
+          ],
+          "events": [
+            "v308_replace_qi",
+            "v308_march_campaign"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_xuyanruo_v308_3",
+          "title": "谁负责护送他",
+          "text": "昭宗命嗣覃王李嗣周领禁军到兴平护行，凤翔、静难军联兵抵御。编年对比两方招募和作战经历，称朝廷军多为新募人员，而地方军多有战阵经验。双方兵数是史籍所记，比较优劣还要看指挥与驻区。盩厔、兴平到三桥是兵势逼向京师的一条具体线路，也说明护送一名节度使为何牵动居民避兵。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new"
+          ],
+          "events": [
+            "v308_march_campaign",
+            "v308_xingping"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_wangxingyu",
+            "t_durangneng"
+          ]
+        },
+        {
+          "id": "t_xuyanruo_v308_4",
+          "title": "兴平退兵后京师怎样处置",
+          "text": "朝廷相继处分宰相和内臣以求撤兵，杜让能后来被赐死。李茂贞仍兼有凤翔、山南，徐彦若改任御史大夫，也未曾凭前一纸任命进入凤翔。只看官号表会漏掉兴平的实际交接失败。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_durangneng",
+            "t_limaozhen",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_xuyanruo_v308_5",
+          "title": "何时再次成为宰相",
+          "text": "乾宁元年，郑綮自请致仕，此后徐彦若复入中枢。先前改授御史大夫、回朝再次任相和凤翔任命是三段。与此同时李谿获诏而任相不成，也留下宣制如何受到反对的具体记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_old"
+          ],
+          "events": [
+            "v308_du_died",
+            "v308_li_document"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_cuizhaowei"
+          ]
+        },
+        {
+          "id": "t_xuyanruo_v308_6",
+          "title": "朝廷为何没有彻底放弃移镇",
+          "text": "在名义上设置另一位凤翔节帅，说明朝廷仍试图把山南与凤翔分给不同人。就任命能否落实而言，战后李茂贞兼镇已经改写最初计划。与刘崇望先领徐州后折返、此前孙揆途中被截放在一起读，可看到换帅受阻有拒绝交城、军队截拿和护送兵败几种不同经过；前两次的差遣地点也各有原军驻守。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v307_chron"
+          ],
+          "events": [
+            "v308_replace_qi",
+            "v308_xingping",
+            "v308_liu_xu",
+            "v307_sun_kui"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_zhaozong",
+            "t_liuchongwang"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_qi",
+        "v307_chron"
+      ]
+    },
+    {
+      "person": "t_liujianfeng",
+      "title": "刘建锋如何把孙儒旧部带到潭州",
+      "dek": "原守常州，孙儒败后与马殷南行，乾宁元年取潭州并称留后。",
+      "sections": [
+        {
+          "id": "t_liujianfeng_v308_1",
+          "title": "从哪一座城跟孙儒出战",
+          "text": "孙儒曾使刘建锋守常州。景福元年围宣州时刘建锋转随主军出战，常州另被部伍据守，又让杨行密部攻取。同一时期润州也改变控制，说明刘建锋在主帅军中与其所守州城之间并非始终固定。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_chu",
+            "v307_chron"
+          ],
+          "events": [
+            "v308_return_yangzhou",
+            "v308_sun_dead"
+          ],
+          "people": [
+            "t_sunru",
+            "fd_wu_xingmi"
+          ]
+        },
+        {
+          "id": "t_liujianfeng_v308_2",
+          "title": "围宣州为何成为分水岭",
+          "text": "孙儒的广德营受击，杨行密部截其粮道，军中又发生疫病。孙儒病中被击，田頵擒斩之。杨行密的部下接收不少士卒并从中挑选军人，刘建锋则和马殷率一部分未降者另行南走。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_sun_dead",
+            "v308_south_march"
+          ],
+          "people": [
+            "t_sunru",
+            "fd_wu_xingmi",
+            "fd_chu_mayin"
+          ]
+        },
+        {
+          "id": "t_liujianfeng_v308_3",
+          "title": "南走的部众怎样分工",
+          "text": "编年记刘建锋被推为帅，马殷主前锋，张佶参与谋划。书中所称部众沿路迅速增加，是史书记述的军势扩展，具体随行人数不能直接移作军户清册。三个人的职务变化则在此后湖南夺城与继承中还可继续追踪。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_south_march",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "fd_chu_mayin",
+            "t_sunru"
+          ]
+        },
+        {
+          "id": "t_liujianfeng_v308_4",
+          "title": "怎么进入潭州",
+          "text": "此前邓处讷会朗州兵击败周岳，自称留后。刘建锋和马殷到龙回关接触邵州守军，马殷说其归乡。邵州兵散，刘建锋军进入潭州，邓处讷被杀。编年保留了先瓦解关隘守备而后进入府治的过程。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_deng_tanzhou",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "fd_chu_mayin",
+            "fd_wu_xingmi"
+          ]
+        },
+        {
+          "id": "t_liujianfeng_v308_5",
+          "title": "节度继承如何转到马氏",
+          "text": "刘建锋占潭州后先称留后。这里仍是唐末节镇，马殷在其麾下；《新五代史》楚世家接叙刘建锋被杀、军中迎立马殷。将893年末至894年三次地方变动和稍后马殷继承一并看，才能把楚国之前的军府脉络串起来。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_chu",
+            "v308_new"
+          ],
+          "events": [
+            "v308_deng_tanzhou",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "fd_chu_mayin",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_liujianfeng_v308_6",
+          "title": "军中谁已经拥有在地力量",
+          "text": "占府后，刘建锋需要把原先远来的军士变成驻守一地的军队。《新五代史》叙马殷随后平定邻境并在刘建锋死后受推为主，地盘和军职都逐步累积。把楚世家的回顾与编年逐月条目并读，还能看出让邵州兵回乡与任命留后解决的是两道不同的地方问题，前者使通道不再被封，后者才关系府中命令由谁发出。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_south_march",
+            "v308_tanzhou"
+          ],
+          "people": [
+            "fd_chu_mayin",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_chu",
+        "v307_chron",
+        "v308_wu",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_chenyan_fujian",
+      "title": "陈岩留下的福建军府为何发生继任之争",
+      "dek": "表王潮为泉州刺史。病卒后，亲属范晖自称留后，泉州与福州之间的战事随即展开。",
+      "sections": [
+        {
+          "id": "t_chenyan_fujian_v308_1",
+          "title": "如何掌管福州",
+          "text": "陈岩先在晚唐战乱中取得福州。新书王潮传把他攻下州城、逐原有长官郑镒和朝廷授官分开记载，并把他写作建地之人。叙述中有从武装领袖到地方长官的变化，不能只用后来观察使官号概括早期身份。他进入福州所处的动荡，也说明当地原任长官已经不能一直维持城中秩序。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_min_bios",
+            "v308_min",
+            "v307_chron"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_fanhui_fujian",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_chenyan_fujian_v308_2",
+          "title": "为何让王潮领泉州",
+          "text": "王潮攻泉州以前已经在军中取代王绪。攻下泉州之后，福建观察使陈岩表任王潮为刺史，王氏取得可据以经营的州城，福州的观察使府并未同时易主。陈岩仍能向朝廷推荐州官；对一个兵力本来就在城外的人来说，任官则使占领所得的地方控制有了唐廷职官名义。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_min",
+            "v308_min_bios",
+            "v308_wang_study"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangchao",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_chenyan_fujian_v308_3",
+          "title": "临终到底要由谁接手",
+          "text": "编年叙陈岩病中遣人召王潮，王潮未到而陈岩卒，范晖取得军中拥立。关于二人亲属关系，编年写作妻弟，新书王潮传和《新五代史》闽世家写作女婿。若只沿其中一部史书画家族关系，便会把两种关系合为一条。就军府交接而言，各书都把范晖掌军放在陈岩卒后。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_fanhui_fujian"
+          ]
+        },
+        {
+          "id": "t_chenyan_fujian_v308_4",
+          "title": "旧任的家人在新军府如何安置",
+          "text": "范晖兵败出走，王潮入福州以后为陈岩治丧，并让女儿嫁给陈岩之子陈延晦。陈家受到抚恤，原任长官已经死亡，其旧部与亲属却仍与福州政治相关。稍后朝廷正式授王潮福建观察使；治丧和联姻是在地方发生的，授官另由朝廷决定，两种处理从不同方面使州城交接稳定下来。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min",
+            "v308_wang_study"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_fanhui_fujian",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_chenyan_fujian_v308_5",
+          "title": "为什么寿终年月也有歧异",
+          "text": "《资治通鉴》在大顺二年卷末提到陈岩已死，并叙范晖掌留后，《新唐书》本纪明确列景福元年三月。卷末叙事常交代引发次年行动的背景，《新五代史》也系死于景福元年。读春季福州进兵时，宜注明前一卷的交接叙事与本纪月日之间存在落点差异。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_new",
+            "v308_min"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_fanhui_fujian"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_min_bios",
+        "v308_min",
+        "v307_chron",
+        "v308_wang_study",
+        "v308_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_fanhui_fujian",
+      "title": "范晖据守福州的一年多",
+      "dek": "据福州抵抗王潮部，向董昌求援。城中断粮时夜间交印离城，旋为部下所杀。",
+      "sections": [
+        {
+          "id": "t_fanhui_fujian_v308_1",
+          "title": "陈岩病卒后如何得到留后之名",
+          "text": "范晖原为福建军中都将。陈岩病时据编年曾试图召泉州王潮，尚未完成交接便去世。范晖由福州将士推为留后，守住军府并组织抵御泉州军。正史列传把他与陈岩的关系写作女婿，编年写妻弟；这不影响确认他先在观察使府的部伍中掌事，却影响如何叙述家族承继的细节。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_new",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_chenyan_fujian",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_fanhui_fujian_v308_2",
+          "title": "福州为何还能向越州方向求援",
+          "text": "王彦复和王审知围城，范晖向董昌求救。编年把董昌与陈岩的婚姻关系、温台婺三州的援兵一并记下来。援军声势使王氏前军曾想暂停围攻。由福州向外求助的军府有亲缘与邻镇两条联系，得到承诺之后，援兵仍得越过不同州境才可能解围。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangyanfu",
+            "fd_min_shenzhi",
+            "t_chenyan_fujian"
+          ]
+        },
+        {
+          "id": "t_fanhui_fujian_v308_3",
+          "title": "印为什么在范晖离开前先交给监军",
+          "text": "城中存粮日益不足，援军也没能改变战势。范晖在王氏军入城前夜把印交给监军，随后逃走。监军与实际骑兵仍在不同环节：交印能结束范晖对军府的公开控制，无法让逃亡者保住部伍。王彦复等的入城有单独的纪日，旧军府人员的去向各不相同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangyanfu",
+            "fd_min_shenzhi",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_fanhui_fujian_v308_4",
+          "title": "他的死亡在史书中怎样记",
+          "text": "编年列入城第二天为辛丑，写范晖到了沿海都，被将士杀死。新书本纪把破城和范晖死合并在庚子条，列传又用追斩概括。较细的顺序可按编年阅读，具体遭谁追上或谁下手仍应注明版本。战后王潮为陈岩治丧并另与其家结亲，不能从这种善后措施推出范晖原先也同意让位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_chenyan_fujian",
+            "t_wangyanfu",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_fanhui_fujian_v308_5",
+          "title": "福州城外哪些人被写进围战史料",
+          "text": "记王潮兴师一段，编年说有人主动输米，山地、滨海地方的人还以兵船相助。范晖有自己的城防部众和暂时的外援，王氏也有来自地方的补充。谁能够长久维持粮运可以沿这两路记载寻线索，不宜把这些古书记述直接换成一幅按现代族群划分的支持地图。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangyanfu",
+            "fd_min_shenzhi"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v307_chron",
+        "v308_new",
+        "v308_min",
+        "v308_min_bios"
+      ]
+    },
+    {
+      "person": "t_wangyanfu",
+      "title": "王彦复怎样成为围福州的都统",
+      "dek": "与都监王审知共同领兵围攻福州，据编年在景福二年五月先入城。",
+      "sections": [
+        {
+          "id": "t_wangyanfu_v308_1",
+          "title": "亲属关系和军职如何对上",
+          "text": "编年称王彦复是王潮的从弟，王审知则是王潮之弟。进攻福州时王彦复任都统，王审知任都监。王潮由泉州调动军粮兵将，前线并非只有一名王氏将领。今人用王潮取福州概括这场战争，多半是沿军府归属说；若讨论谁到城下和谁领兵进城，史书已经给出另外两个人名。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangchao",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangyanfu_v308_2",
+          "title": "前军为什么提出退兵",
+          "text": "范晖据城还向董昌求援，王彦复等因城坚、部伍死伤多而想退兵，留待改日再谋。王潮不同意，答应兵不足增兵、将不足增将，必要时自行到前线。编年的对话显示兵将补充是后方必须交代的事项。实际围攻延续一年多，离开粮食与补充能力，单靠一份进军命令难以解释胜负。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangchao",
+            "fd_min_shenzhi",
+            "t_fanhui_fujian"
+          ]
+        },
+        {
+          "id": "t_wangyanfu_v308_3",
+          "title": "入城那一夜前后发生什么",
+          "text": "城粮耗尽后，范晖夜里把印交给监军出奔，外援也没有继续推进。编年写五月庚子王彦复等入城，次日才记范晖被杀。数月后由朝廷授观察使的是王潮。把两个具体日期与一项晚些的任命并排，可以读出发兵者、实际前军与新任观察使相互配合却各有职责。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_fujian_observer"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_fanhui_fujian",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangyanfu_v308_4",
+          "title": "在同一传记里为何会换一个主角",
+          "text": "《新五代史》从闽国王审知的传记开讲，叙攻福州时主要突出王审知，未逐一展列前军差遣；《新唐书》王潮传仍提到王彦复急攻。两种写法有不同的传主，所以要把编年所记都统和都监再拿来对照。仅据王彦复在史书出现的这一场战事，可以写明他的职责，家世以外的早年和结局另缺可靠记录。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_min",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangchao",
+            "fd_min_shenzhi"
+          ]
+        },
+        {
+          "id": "t_wangyanfu_v308_5",
+          "title": "军中由谁负责和城外人打交道",
+          "text": "编年记攻福州时有人送米，平湖洞和滨海也有兵船来援；这些说法留下一些受动员群体，却没列出谁逐一征调粮船。史书有据的是王彦复任都统、与王审知攻守同进，而王潮决定是否回军和是否增兵。军职记载可确定各自的位置，无须把地方输粮的所有行动都归为都统一人的措施。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_min_bios"
+          ],
+          "events": [
+            "v308_siege_fuzhou",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_wangchao",
+            "fd_min_shenzhi",
+            "t_fanhui_fujian"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v308_min_bios",
+        "v307_calendar"
+      ]
+    },
+    {
+      "person": "t_daiyougui",
+      "title": "戴友规为何在战前提起返乡",
+      "dek": "孙儒围宣州时，他向杨行密提出让随军过江和降附的淮南居民返乡。",
+      "sections": [
+        {
+          "id": "t_daiyougui_v308_1",
+          "title": "军议中的庐州人",
+          "text": "《资治通鉴》称戴友规为庐州人，把他放在孙儒进逼宣州时的一次军议中。杨行密考虑后撤，部下有人强调应固守并切敌人运输。戴友规提出的办法从两军之外的人讲起：有原在淮南而随军过江的，也有从孙儒一方来降的，他们都可能还记得原来能住和能耕的地方。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_yangzhou_fire",
+            "v308_return_homes"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_sunru",
+            "t_lishenfu"
+          ]
+        },
+        {
+          "id": "t_daiyougui_v308_2",
+          "title": "返乡为什么需要一支护送队",
+          "text": "扬州在孙儒与杨行密争夺中已屡遭兵火。原来驱民过江的行动说明江面能通船，也可能成为强制迁徙路线。戴友规请遣将先护送愿回淮南者，把渡江后的落脚和复业纳入军中安排。编年写到采纳建议，缺少逐村归还户口的记载，所以可把已经提出的办法与返乡人数分开看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v307_yangzhou_fire",
+            "v308_return_homes"
+          ],
+          "people": [
+            "t_sunru",
+            "fd_wu_xingmi",
+            "fd_xuwen"
+          ]
+        },
+        {
+          "id": "t_daiyougui_v308_3",
+          "title": "返乡与截粮可以同时做什么",
+          "text": "戴友规还估计，看到淮南人能够安居，孙儒军中原从淮南来的士卒也会思归。李神福等人的方案着眼于拉长对方战线、截运军粮；后来安吉确有截粮，孙儒军也有疫病。返乡的作用是戴友规对军心的推断，明确发生的截粮、大雨决战和将领伤亡还有各自的记载。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v308_chu"
+          ],
+          "events": [
+            "v308_return_homes",
+            "v308_sun_dead"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_lishenfu",
+            "t_sunru"
+          ]
+        },
+        {
+          "id": "t_daiyougui_v308_4",
+          "title": "从战时建议怎样接到战后经营",
+          "text": "杨行密再入广陵，后来正式领淮南。高勖建议恢复农桑并改从邻地以物换物，把军需和居民剩余分开安排。戴友规较早的想法不等同于这条财用方案，却能连着读见：战时先问居民能不能回去，战后再问他们还有没有种子、布帛和时间维持下一季生产。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_return_yangzhou",
+            "v308_gao_advice"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_gaoxu"
+          ]
+        },
+        {
+          "id": "t_daiyougui_v308_5",
+          "title": "和恢复前一年的仓储措施有什么差别",
+          "text": "大顺二年杨行密部进扬州扑火，以仓粮赈民并分粮给泗州。这次赈济发生在孙儒焚舍和驱民之后。到景福元年，戴友规再要求把过江居民护送回家，重点由紧急施食转向恢复定居。同一个区域的救济有实物供给，也有过渡安置；编年材料能辨认出的正是这两种行动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_yangzhou_relief",
+            "v308_return_homes"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_sunru",
+            "fd_xuwen"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v307_chron",
+        "v308_chu"
+      ]
+    },
+    {
+      "person": "t_wangzongkan",
+      "title": "王宗侃的北营怎样整顿彭州围军",
+      "dek": "掌彭州北寨，听王先成陈说后为他上报招安七策，获王建颁行。",
+      "sections": [
+        {
+          "id": "t_wangzongkan_v308_1",
+          "title": "为何先从东川战事见到他",
+          "text": "大顺末年，朝廷给顾彦晖送旌节，杨守厚截下使者并引军攻梓州。王建遣华洪、李简与王宗侃等去救。编年说王宗侃打破多座营寨。相助东川之后王建一度还想乘机执顾彦晖，两川之间有支援也有不公开的图谋，王宗侃的军事差遣正在这种关系中变动。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v307_east_seal",
+            "v308_gu_seal"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_guyanhui",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_wangzongkan_v308_2",
+          "title": "为什么北寨不能自行约束所有围军",
+          "text": "王宗侃负责彭州北营。王先成来陈说时，不同营寨各自出掠，夺得东西也各归本部。王宗侃不能凭北寨军令约束城的其他方向，便请王先成写成条状，由王建传令四面。识别谁具有何种军令权限，是编年保留这次转呈经过的一个原因。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_peng_residents"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "fd_fs_wangjian",
+            "t_yangsheng_pengzhou"
+          ]
+        },
+        {
+          "id": "t_wangzongkan_v308_3",
+          "title": "由他负责的一项具体措施是什么",
+          "text": "七策请令王宗侃专管招安。他可选部内谨慎能干的军官负责巡卫，让准备下山的居民在招安寨有地方停留。此前被俘掠的人还要在营场辨清家属后送往寨中。按一人统领的办法处罚私匿人口，既限制围军弊端，也降低军令分散时前后不一的问题。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_hemp"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "fd_fs_wangjian"
+          ]
+        },
+        {
+          "id": "t_wangzongkan_v308_4",
+          "title": "城外恢复后王宗侃还属于围军",
+          "text": "寨外有人卖麻、回村，彭州城仍长期不下，杨晟与守军仍在城内抵抗。王宗侃的招安发生在围攻指挥内，并不意味着军方已经与城中停战。乾宁元年彭州才破。将两个地带分开，也能说清为何史书在同一场围攻里先记居民下山，后记城内断粮。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_hemp",
+            "v308_peng_fall"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "fd_fs_wangjian",
+            "t_yangsheng_pengzhou"
+          ]
+        },
+        {
+          "id": "t_wangzongkan_v308_5",
+          "title": "在寨中设一个县能办哪些事",
+          "text": "七策请设九陇行县，由曾任南郑令的王丕暂摄县事，设置分曹处理民务。这使归来的居民有可以禀报和登记的地方，不必分别向当初掳人的军营求助。许青年亲自回山找亲属与许归田卖麻也相继安排，招安寨的功能因而涉及户口、抚恤与市场，和围军夺取城门的任务不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_hemp"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "fd_fs_wangjian",
+            "t_yangsheng_pengzhou"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v307_chron",
+        "v308_west_bios",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_yangsheng_pengzhou",
+      "title": "杨晟如何从镇守山关转为据彭州",
+      "dek": "先联结山南杨氏旧部抵御王建。城外招安与城内围困同时延续，乾宁元年战死。",
+      "sections": [
+        {
+          "id": "t_yangsheng_pengzhou_v308_1",
+          "title": "早年如何进入禁军与山南",
+          "text": "《新唐书》列传写杨晟本在凤翔，因与李昌符相忤出走，后入神策军。僖宗转往山南时，他曾守大散关，抵御朱玫方面进兵。到兴凤诸州先后失守，他又在西南地方聚军。名号、所领军士和实际驻守地点随行在迁变，不能将他从始至终写成彭州一地守将。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_west_bios",
+            "v308_chron",
+            "v306_old"
+          ],
+          "events": [
+            "v306_baoji",
+            "v308_peng_siege"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_yangsheng_pengzhou_v308_2",
+          "title": "为何和陈敬瑄、杨守亮先后同向",
+          "text": "王建围成都时，田令孜曾联杨晟，使他守彭州。成都旧主已经失势后，杨晟与杨守亮等互通兵力，尝试在新繁、汉州和梓州方向牵制。各方所守地域不同，共同点在于抵御王建扩张，并非已经由一个军府统一调兵。杨守亮送援靠近成都时，彭州之围仍未解。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_xingyuan_fall"
+          ],
+          "people": [
+            "t_yangshouliang",
+            "fd_fs_wangjian",
+            "t_tianlingzi"
+          ]
+        },
+        {
+          "id": "t_yangsheng_pengzhou_v308_3",
+          "title": "百姓的出山对守城者意味着什么",
+          "text": "围军营中俘掠引起逃散，王先成建议禁止掠夺并设招安寨。彭州城外有人因此恢复买卖，村落里渐有人回去耕作。城内守军由杨晟控制，粮运未因军寨外招安而解除。两处居民待遇相差甚大，是同一个地名之下会出现不同生计记载的缘故。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_peng_residents",
+            "v308_hemp"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "t_wangzongkan",
+            "fd_fs_wangjian"
+          ]
+        },
+        {
+          "id": "t_yangsheng_pengzhou_v308_4",
+          "title": "谁在破城时继续抵抗",
+          "text": "乾宁元年城粮已尽，编年写部分将领出降，西川兵缘新修通道登城，杨晟战死。《新唐书》列传也记王建最后攻入，另叙杨晟旧将安师建不肯改事王建而死。关城、州城与人身效忠在不同阶段彼此牵连；末段所见是军中选择，不能当成彭州所有居民的一致立场。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_hemp",
+            "v308_peng_fall"
+          ],
+          "people": [
+            "t_wangxiancheng",
+            "fd_fs_wangjian",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_yangsheng_pengzhou_v308_5",
+          "title": "杨氏诸将是否都有同一出身",
+          "text": "新书说杨晟宗系不详，详叙他从凤翔进入神策军；杨守亮本姓訾，由杨复光收养。两人在战局中合作，依据是不同军府面临共同压力。可确认的军事往来，足以解释兴元发出援军的原因，无须把杨晟划成杨守亮的兄弟、亲子或杨复恭的养子。两人的降退与遇害也不发生在同一处。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_west_bios",
+            "v308_yang",
+            "v308_chron"
+          ],
+          "events": [
+            "v308_peng_siege",
+            "v308_peng_fall",
+            "v308_langzhou"
+          ],
+          "people": [
+            "t_yangfugong",
+            "t_yangshouliang",
+            "fd_fs_wangjian"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_west_bios",
+        "v308_chron",
+        "v306_old",
+        "v308_new",
+        "v308_yang"
+      ]
+    },
+    {
+      "person": "t_hanjian_huazhou",
+      "title": "韩建与华州在关中争夺中站在哪里",
+      "dek": "与李茂贞等请讨兴元，部下在乾元截获杨守亮等人。旧纪与编年对奏获时间记载不同。",
+      "sections": [
+        {
+          "id": "t_hanjian_huazhou_v308_1",
+          "title": "华州节帅为何介入河东战事",
+          "text": "昭宗大顺初令宰相张濬出师时，韩建以镇国节度使兼行营都虞候和供军粮料。华州的驻兵与其职务使他能参与粮料和行营部署。战后朝廷复李克用官爵，韩建仍掌华州，数年后又在另一场关中军镇联合行动中上表。两次对外行动的军令来得并不一样。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_qi",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_policy",
+            "v308_petition"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_limaozhen",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_hanjian_huazhou_v308_2",
+          "title": "五镇上表如何变成先行出兵",
+          "text": "韩建与李茂贞等以杨守亮庇护杨复恭为由请求攻兴元。旧纪特别记五镇自备粮料，编年则详载朝廷先劝和解，而凤翔、静难已经率兵。韩建在上表名单里，首批围兴元的实际兵力则由所据史书区分，不能把共同递奏直接理解为五镇在同一天同路出征。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_petition",
+            "v308_campaign_order"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_wangxingyu",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_hanjian_huazhou_v308_3",
+          "title": "乾元截获以后发生了什么",
+          "text": "编年说杨氏由阆州逃至乾元，被华州兵截获，韩建随后献俘。新书列传分别写杨复恭和杨守信就地遇害、杨守亮押往京师；旧纪早两年便列韩建奏称已经处决。就韩建具体所为而言，截获、奏报、押送和行刑是四件事，不能统合成一条无异说的日期。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_xingyuan_fall",
+            "v308_langzhou",
+            "v308_yang_dead"
+          ],
+          "people": [
+            "t_yangfugong",
+            "t_yangshouliang",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_hanjian_huazhou_v308_4",
+          "title": "为何还要读下一年的三镇入京",
+          "text": "乾宁二年，河中继任纠纷涉及李克用和三镇。韩建与王行瑜、李茂贞拥兵入朝，在安福门前由韩建出面解释。随后大臣遇害，河东出军。旧年在华州控制与山南赴京之间担负截捕的韩建，此时又以一镇节帅参与中枢人事冲突。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_qi",
+            "v308_old"
+          ],
+          "events": [
+            "v308_yang_dead",
+            "v308_xingping"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_limaozhen",
+            "t_wangxingyu",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_hanjian_huazhou_v308_5",
+          "title": "同一场战事为何不再由李茂贞领众",
+          "text": "景福时两镇乘兴平禁军败退而进，乾宁二年河东军介入，先攻华州，又因得知邠、岐兵将接近车驾而移到渭桥。唐廷后来请李克用集中对付王行瑜，不对请罪的李茂贞立即再开一线。对于韩建，原有合兵关系未消失，但华州城的攻守和皇帝所在行在的安全已经需要另行衡量。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_qi",
+            "v308_old"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_yang_dead"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_wangxingyu",
+            "t_likeyong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_qi",
+        "v307_chron",
+        "v308_new",
+        "v308_yang",
+        "v308_next"
+      ]
+    },
+    {
+      "person": "t_wangxingyu",
+      "title": "王行瑜从邠宁出兵到请授尚书令",
+      "dek": "与李茂贞出兵山南，后联兵在兴平逼退禁军，请授尚书令未成。",
+      "sections": [
+        {
+          "id": "t_wangxingyu_v308_1",
+          "title": "在僖宗朝已有何种军功",
+          "text": "王行瑜起初处在邠宁军中，朱玫拥立襄王时，他奉命趋兴元，后来转而回长安杀朱玫。朝廷授他邠宁节度差遣，军府因此由参与政变者的旧部转为朝廷承认的边镇。兴元和长安在他接下来的行动中仍一再出现，每一次都要核对当时听命于谁。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v306_xingyuan"
+          ],
+          "events": [
+            "v306_baoji",
+            "v308_petition"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_wangxingyu_v308_2",
+          "title": "在出兵兴元前并非已经有诏",
+          "text": "景福元年，王行瑜参加请求讨兴元的五镇上表，和凤翔兵一道提前出军。唐廷后来授李茂贞招讨名义，又加王行瑜兼中书令，而兴元治所由李茂贞表李继密掌管。并肩出军和地方官名义的分配分别进行，合军并不意味着两镇同掌山南。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_petition",
+            "v308_campaign_order",
+            "v308_xingyuan_fall"
+          ],
+          "people": [
+            "t_limaozhen",
+            "t_yangshouliang",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_wangxingyu_v308_3",
+          "title": "为何从尚书令改为尚父",
+          "text": "邠、岐军击退兴平禁军之后，王行瑜请尚书令。韦昭度援引太宗曾任和郭子仪受命而辞让的往事反对。朝廷给王行瑜另外的官荣与尚父号，又给铁券。唐廷可以在不得不加礼之时保住某一职名，而获得尚父号本身并不等于获得一块新的土地。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_shangfu"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_limaozhen",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_wangxingyu_v308_4",
+          "title": "这场分歧如何延到乾宁二年",
+          "text": "乾宁二年，王行瑜因河中继承和京畿镇兵等争议与李茂贞、韩建共入长安。李克用随后率军讨邠宁，昭宗先许李茂贞请罪，再集中讨邠州。王行瑜出逃后遭杀。与景福年兴平交战相比，原先的军事同盟和皇帝能依赖的援兵都已经改变。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_next",
+            "v308_old",
+            "v308_new",
+            "v308_qi"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_limaozhen",
+            "t_hanjian_huazhou",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_wangxingyu_v308_5",
+          "title": "铁券与授节为何是不同凭信",
+          "text": "王行瑜领邠宁节度使多年，势力有其军镇驻地。正式授节提供统治一个军镇的官名，铁券则是一项赐予功臣的荣遇。编年在拒其尚书令后仍记授太师、尚父和铁券，正说明朝廷以不同的名号和赏典应付同一次奏请。下一阶段王行瑜仍凭静难军出动，军人的粮秣和乡土联系继续依托邠宁旧镇。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_next"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_shangfu"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_limaozhen",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v306_xingyuan",
+        "v308_qi",
+        "v308_court_bios",
+        "v308_next"
+      ]
+    },
+    {
+      "person": "t_biangang",
+      "title": "边冈和景福崇玄历能怎样帮助读晚唐日期",
+      "dek": "景福元年十二月，时任太子少詹事的边冈奏进新历，诏名《景福崇玄历》。",
+      "sections": [
+        {
+          "id": "t_biangang_v308_1",
+          "title": "边冈以什么身份呈交新历",
+          "text": "《资治通鉴》称边冈为太子少詹事，在景福元年十二月记他造新历既成而上进。这个官职属于东宫官署，修历事务的具体职责不能仅凭官衔推回其一生。编年保留的是造历、递交、命名三个结果。景福元年末这一月始于西历892年末，所记没有具体某日，保留到月已经足以定位。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_almanac",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_almanac_submitted",
+            "v308_su_hang"
+          ],
+          "people": [
+            "t_zhaozong",
+            "fd_wy_qianliu"
+          ]
+        },
+        {
+          "id": "t_biangang_v308_2",
+          "title": "为什么《宣明历》会被替换",
+          "text": "编年用逐渐失准概括旧历被更新的背景。官历要决定月朔、节气等时点，长期沿用时历算与实际天象可能积累偏差。《新唐书》历志把长庆宣明与景福崇玄放在相邻位置，一部诏用的历法被更替，具体误差、制作过程和各地实际采用的时间仍要各找材料。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_almanac"
+          ],
+          "events": [
+            "v308_almanac_submitted",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_biangang_v308_3",
+          "title": "新历这个名字不等于换了纪年",
+          "text": "景福二年有普通五月与闰五月。编年里先有福州入城的庚子，闰月又有钱镠领苏杭的朝命。阅读时把月名对应到朔日，才能知道闰月强调的是历法排月方式，和同一纪月里军府沿用唐朝年号属于两层标识。一本新历的获得题名没有把史书里的两个五月折为同一月。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_almanac",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_su_hang"
+          ],
+          "people": [
+            "fd_wy_qianliu",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_biangang_v308_4",
+          "title": "为什么一条景福史事会排进894年",
+          "text": "景福二年十二月朔已入西历894年。邓处讷攻潭州和朱全忠请迁盐铁仍属于同一唐历年。再晚一年的乾宁腊月跨入895年，李克用至幽州也发生在月份后段。边冈所造官历是当时的制度史材料，后世用于对读的公历排期另据朔闰表，两个日期系统可以并列。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_almanac",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_salt_transfer",
+            "v308_deng_tanzhou",
+            "v308_youzhou_taken"
+          ],
+          "people": [
+            "t_zhuwen",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_biangang_v308_5",
+          "title": "怎样知道卷中的日子没有抄错",
+          "text": "比较干支时先找当月月朔的干支，再顺推到事件所用的干支。例如景福二年五月朔是己亥，次日就是庚子、再下一日是辛丑，恰可对照福州入城和范晖遇害。这样得到的是当年记日的排序，不能用日序正确来证明史书叙述中的每一个人物动作。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_fuzhou_taken",
+            "v308_su_hang"
+          ],
+          "people": [
+            "t_wangchao",
+            "t_fanhui_fujian",
+            "fd_wy_qianliu"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_almanac",
+        "v307_calendar",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_likuangwei",
+      "title": "李匡威从幽州援军主帅到镇州客将",
+      "dek": "曾援王镕对抗河东，回军途中失幽州。寄居镇州后谋夺军府，兵变中遇害。",
+      "sections": [
+        {
+          "id": "t_likuangwei_v308_1",
+          "title": "幽州为何出手援镇州",
+          "text": "河东李克用进兵成德以后，王镕需要外援，反复请求幽州李匡威帮忙。李匡威领卢龙部队南下，景福二年在镇州方向逼退河东军，王镕以金帛答谢。对王镕而言，幽州援军有助于保住就近治所；对李匡威而言，亲自离开幽州会改变军府与留守部众之间的关系。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_xiao_seal"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "t_likuangchou",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_likuangwei_v308_2",
+          "title": "为什么来救人却失去了军府",
+          "text": "他回军到博野附近时，弟李匡筹控制幽州并以符召还部众。编年同时叙兄弟的家庭冲突，将其放在军变之前；符印和随军将士实际归谁是直接改变军府的一环。李匡威一度想入朝，王镕想到原先所受救助，把他迎入镇州。新五代史又留下为他设置住处的细节。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "t_likuangchou",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_likuangwei_v308_3",
+          "title": "受接纳时做了些什么",
+          "text": "编年说李匡威曾整饬镇州城壕、修器械并练兵，这些事能说明一名失位者在新居地仍有军事作用。王镕的长期统治也让军府亲兵和市民继续认其为主。借住与受礼养、实际带兵、获得成德的节度任命三者都不相通，军事援助的信用也不能自动转为新领地。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_north_bios",
+            "v308_new"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "t_likeyong"
+          ]
+        },
+        {
+          "id": "t_likuangwei_v308_4",
+          "title": "何时从客将变成争位者",
+          "text": "李匡威企图在王镕前来吊祭时扣人，再一道进入军府；镇军拒绝接纳，墨君和帮助王镕脱险。编年与王镕传都留有暴风雷雨和当街救人的叙述，必要时可区分中心事件与史家的戏剧性细节。李匡筹以兄死为由请征成德，朝廷没有准许这次请兵。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_kuangwei_died",
+            "v308_youzhou_taken"
+          ],
+          "people": [
+            "t_wangrong_chengde",
+            "t_likuangchou",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_likuangwei_v308_5",
+          "title": "两部书如何写他失去兵权",
+          "text": "编年写李匡筹发符召走行营兵，许多部众返回幽州；王镕传着重李匡威交回符印、转而投向京师方向。两段各突出军事调令与对印节的处置。李匡威后来能帮镇州训练兵士，说明仍有人从他行事，却不足以使卢龙军继续听命于他。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died"
+          ],
+          "people": [
+            "t_likuangchou",
+            "t_wangrong_chengde",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios"
+      ]
+    },
+    {
+      "person": "t_likuangchou",
+      "title": "李匡筹取得卢龙后为何只能守两年",
+      "dek": "自称留后，后正式受节。李克用攻幽州时出逃，在沧州境内遇害。",
+      "sections": [
+        {
+          "id": "t_likuangchou_v308_1",
+          "title": "占领军府和召回行营怎样相连",
+          "text": "李匡威救援成德时，李匡筹在幽州夺军府，自称留后，随后发符追还出征兵。编年写他兄长返抵博野一带才知道新形势。若只记两位节度使之间发生换任，容易漏掉能号令军人回来、使前方主将失去部众的动作。旧纪和新纪在二月至三月间呈现这一变化。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died"
+          ],
+          "people": [
+            "t_likuangwei",
+            "t_wangrong_chengde"
+          ]
+        },
+        {
+          "id": "t_likuangchou_v308_2",
+          "title": "正式的节度任命何时到来",
+          "text": "李匡筹在景福二年夺府之后主兵，乾宁元年正月才获唐廷正式任为卢龙节度使。其兄寄居镇州而遇害，李匡筹请出师报复，诏未许，仍有部伍稍后攻击成德州境。受节确认军职，并不同时为向成德进兵提供名义，两类上表各有结果。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died",
+            "v308_lu_long_seal"
+          ],
+          "people": [
+            "t_likuangwei",
+            "t_zhaozong",
+            "t_wangrong_chengde"
+          ]
+        },
+        {
+          "id": "t_likuangchou_v308_3",
+          "title": "河东如何进入这一轮争夺",
+          "text": "卢龙旧将刘仁恭所守蔚州驻卒过期未代，趁幽州易主试图回军，在居庸关受阻后逃往河东。《新五代史》将他向李克用提供燕地形势与河东进兵连在一起。到乾宁元年十一月，李克用攻武州、围新州。此前返回幽州无门的人，经由向河东求援改变身份。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_youzhou_taken"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_likuangwei"
+          ]
+        },
+        {
+          "id": "t_likuangchou_v308_4",
+          "title": "为何只记其死地而还要另记请降日",
+          "text": "李匡筹在援军受挫后带族人奔沧州，义昌节帅卢彦威图其辎重，派人途中杀之。幽州大将请降则发生在李克用兵到之时。十二月丙辰按西历属895年初。《新五代史》用乾宁元年叙此事，既可按唐历继读，也可按西历分出奔亡与新任接掌的先后。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_north_bios",
+            "v307_calendar"
+          ],
+          "events": [
+            "v308_youzhou_taken",
+            "v308_lose_youzhou"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_likuangchou_v308_5",
+          "title": "幽州请降后归谁领军",
+          "text": "旧主出逃之后河东军到城，后续并不是李克用长期改驻幽州。王镕传同卷的刘守光故事回顾李克用使刘仁恭权领，并留下亲信监督军府，随后再为他向唐廷请正式任命。旧主失位、外军入城、当地新主受命三个阶段的安排重新塑造幽州与河东的关系，还为稍后的卢龙不再出兵协助河东留下了新的争议。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_next",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_youzhou_taken",
+            "v308_lose_youzhou"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_wangrong_chengde",
+            "t_zhaozong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_north_bios",
+        "v307_calendar",
+        "v308_next"
+      ]
+    },
+    {
+      "person": "t_wangrong_chengde",
+      "title": "王镕如何在成德军府维持几次不同的联盟",
+      "dek": "先后借卢龙军抗衡河东，后与李匡威发生争夺，并改变对邢州的军事立场。",
+      "sections": [
+        {
+          "id": "t_wangrong_chengde_v308_1",
+          "title": "年少从哪里继承军府",
+          "text": "《新五代史》王镕传从成德王氏家族写起，先世在镇州累代领兵。王镕在中和二年继父王景崇主持军府，年尚幼，以旧有士马、积聚和家族声望维持中枢关系。成德在河东、义武、卢龙等镇之间，其任命名义和能否使镇州驻军听从是理解随后多年合纵的两个方面。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_north_bios",
+            "v308_chron",
+            "v308_old"
+          ],
+          "events": [
+            "v308_xiao_seal",
+            "v308_lose_youzhou"
+          ],
+          "people": [
+            "t_likuangwei",
+            "t_likeyong",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_wangrong_chengde_v308_2",
+          "title": "为什么三番求卢龙援兵",
+          "text": "李克用进兵镇州，王镕所在的成德军反复向幽州求援。景福二年河东取井陉一带，李匡威出兵又解镇州之围。援军得到金帛。王镕以自己求援促成对方长期外出为由，在李匡威失幽州后迎他来住。援兵退出时还有一支外地军队带来的人情与政治债务要处理。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_kuangwei_died"
+          ],
+          "people": [
+            "t_likeyong",
+            "t_likuangwei",
+            "t_likuangchou"
+          ]
+        },
+        {
+          "id": "t_wangrong_chengde_v308_3",
+          "title": "军府亲兵为何会拒绝那次交位",
+          "text": "李匡威谋夺成德时，王镕以与他一同回府为由脱离最初被扣处。进入亲军驻区以后，镇军拒纳李匡威，市民墨君和亦将王镕救出。史书记载的风雨与巷战细节可供理解地理，最可定位的是王镕由个人被制转为重新得到镇军保护，筹谋夺位者因此被杀。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_kuangwei_died",
+            "v308_lose_youzhou"
+          ],
+          "people": [
+            "t_likuangwei",
+            "t_likuangchou"
+          ]
+        },
+        {
+          "id": "t_wangrong_chengde_v308_4",
+          "title": "对邢州的立场为什么改变",
+          "text": "王镕曾让部众援助邢州李存孝，李克用进一步攻成德兵后，他又许供兵粮协攻邢州。遭到威胁的镇州与困在邢州的李存孝需要不同的支援。待李存孝粮尽投降，河东再向幽州推进。把王镕的数次选择放在军队行止中读，才能分清起初的约定与战后的实际共同作战。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_north_bios",
+            "v307_li_bio"
+          ],
+          "events": [
+            "v308_xiao_seal",
+            "v308_chengde_alignment",
+            "v308_xiao_dead",
+            "v308_youzhou_taken"
+          ],
+          "people": [
+            "t_licunxiao",
+            "t_likeyong",
+            "t_likuangchou"
+          ]
+        },
+        {
+          "id": "t_wangrong_chengde_v308_5",
+          "title": "旧有田储如何转成结盟时的筹码",
+          "text": "王镕传说成德累代积聚丰足，编年把他用金帛酬卢龙援兵与后来许援河东兵粮分别记录。即使书中的大数不当作精确账簿，仍可看见一地军府凭借物资延请外兵或买取退让。与相邻节镇关系改变时，金帛和兵粮分别有新的流向。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_north_bios"
+          ],
+          "events": [
+            "v308_lose_youzhou",
+            "v308_xiao_seal",
+            "v308_xiao_dead"
+          ],
+          "people": [
+            "t_likuangwei",
+            "t_likeyong"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_north_bios",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v307_li_bio"
+      ]
+    },
+    {
+      "person": "t_taoya",
+      "title": "歙州居民为什么请陶雅赴任",
+      "dek": "原任池州团练使。杨行密攻歙州久未克，按当地提出的条件改用陶雅，裴枢得以返朝。",
+      "sections": [
+        {
+          "id": "t_taoya_v308_1",
+          "title": "由哪支军队进入州县任职",
+          "text": "《新五代史》提到陶雅原是杨行密早年军中的将领，和刘威等人一起参加淮南战争。景福二年时他已经在池州任团练使。团练使和歙州刺史的职务不同，他能被另一地提出，编年解释为为人宽厚而得民，反映名声已越出本来辖境。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_return_yangzhou",
+            "v308_she_terms"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_lishenfu"
+          ]
+        },
+        {
+          "id": "t_taoya_v308_2",
+          "title": "围攻没有立刻打下歙州",
+          "text": "田頵从宣州领兵围歙州，原刺史裴枢固守。《资治通鉴》把久围不下和城内希望更换守官放在一起。这场城邑交接的背景仍是军队围困，向围城军提出接任者只是一种交换条件。所记歙人并未按身份逐一列名，不能将它扩成所有歙州人都参与了一次推举。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_she_terms",
+            "v308_yangzhou_commission"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_lishenfu"
+          ]
+        },
+        {
+          "id": "t_taoya_v308_3",
+          "title": "为什么接任后还礼送前刺史",
+          "text": "杨行密同意让陶雅主歙州，城中接纳新任，其后陶雅见裴枢，按礼送他还朝。已有的破城战例可有缴械、监禁或杀戮；这里最重要的区别是，改变州城归属之后原刺史仍能返回中枢。这一善后方式与编年记陶雅在任风评前后呼应。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_she_terms",
+            "v308_fuzhou_taken"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_wangchao"
+          ]
+        },
+        {
+          "id": "t_taoya_v308_4",
+          "title": "此后还在杨氏军政中扮演什么角色",
+          "text": "《新五代史》吴世家叙杨渥遇害后的继任争论，严可求把陶雅与刘威、李简等一起列为早年大将，认为他们仍各有心腹部众和判断。此叙述晚于歙州交接多年，可用来说明陶雅由军将到地方长官以后，仍是吴政权不能轻视的地方力量。歙州民望和此后持兵地位各有出处。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_she_terms",
+            "v308_yangzhou_commission"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "fd_xuwen",
+            "t_lishenfu"
+          ]
+        },
+        {
+          "id": "t_taoya_v308_5",
+          "title": "能看出杨行密的用人依据吗",
+          "text": "高勖在景福初年提出择善任的守令、劝课农桑，歙州的陶雅是另一个有具体姓名和地方反应的例子。编年未说杨行密因高勖建议才用陶雅，两条材料却可对读：军镇要向多地征调人粮，也须借地方认识的官员维持州城秩序，此次歙州还借此使前守官返朝。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_gao_advice",
+            "v308_she_terms"
+          ],
+          "people": [
+            "t_gaoxu",
+            "fd_wu_xingmi",
+            "t_lishenfu"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_wu"
+      ]
+    },
+    {
+      "person": "t_lishenfu",
+      "title": "李神福如何从宣州军议走到舒州",
+      "dek": "曾建议坚守并拦截孙儒的馈运，后来进围庐州，舒州易手后任刺史。",
+      "sections": [
+        {
+          "id": "t_lishenfu_v308_1",
+          "title": "他上一次同谁在浙西出军",
+          "text": "《新五代史》吴世家把李神福和田頵、安仁义等列为杨行密攻取苏、常、润一线所遣的部将；编年还记他出兵和、滁。苏州、常州与润州并不持续归同一方，临时出征的军将也未必到当地作长官。这一带的兵力配置是杨行密后来扛住孙儒进攻时的背景。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_yangzhou_relief",
+            "v308_return_homes"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_sunru"
+          ]
+        },
+        {
+          "id": "t_lishenfu_v308_2",
+          "title": "宣州受逼时主张守什么",
+          "text": "李神福和刘威看孙儒部远来，希望先扼据险处，不急着同主力决战，同时袭其馈运。戴友规着眼在迁徙居民和士卒思归。后来张训确实在安吉断粮，决定性的阵中俘获却由田頵完成。分清最早给出的意见和执行成功的具体部众，可以避免将宣州战功全给一人。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_return_homes",
+            "v308_sun_dead"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_daiyougui",
+            "t_sunru"
+          ]
+        },
+        {
+          "id": "t_lishenfu_v308_3",
+          "title": "庐州战事如何连到舒州任命",
+          "text": "蔡俦在庐州反杨行密，并与舒州倪章合兵。他们曾向朱全忠求救，未得到实际支持。李神福奉命领兵攻庐州，之后杨行密和田頵也到场。舒州倪章弃城，杨行密任李神福为舒州刺史，因此任官的州和最初奉命攻击的州不同。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_shenfu_campaign",
+            "v308_luzhou_taken",
+            "v308_shuzhou_office"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_taoya"
+          ]
+        },
+        {
+          "id": "t_lishenfu_v308_4",
+          "title": "为何后来的史书会把他写为水军将领",
+          "text": "吴世家在昭宗晚年又记李神福出攻临安、俘顾全武，以及攻杜洪、迎击荆南援兵的行动。那些战事和景福元年献守策相隔数年，其早期的粮运主张与晚期带军作战都能定位，不能移成一役。史书记录他在淮南有不同的任务：从陈说军议、领行营兵到取得一州刺史差遣，所历几个位置都有各自的同僚与州县。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_return_homes",
+            "v308_yangzhou_commission"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "fd_wy_qianliu"
+          ]
+        },
+        {
+          "id": "t_lishenfu_v308_5",
+          "title": "落到州城之前还有一次怎样的转折",
+          "text": "庐州守军中有张颢，曾随秦宗权、孙儒，后转向杨行密，蔡俦反叛时又被其所用。围困吃紧，张颢越城降入杨军。李神福进围遇到的并非旧部与敌众一直分明的战线，同一名军士的几次投降正显示淮南旧军从各处流入新军府的方式。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_new",
+            "v308_wu"
+          ],
+          "events": [
+            "v308_sun_dead",
+            "v308_shenfu_campaign",
+            "v308_luzhou_taken"
+          ],
+          "people": [
+            "fd_wu_xingmi",
+            "t_sunru",
+            "t_taoya"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_chron",
+        "v308_wu",
+        "v307_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "person": "t_cuizhaowei",
+      "title": "崔昭纬怎样借邠、岐影响朝议",
+      "dek": "编年称他与邠、岐通消息，参与排挤杜让能，稍后又反对将盐铁机构移往汴州。",
+      "sections": [
+        {
+          "id": "t_cuizhaowei_v308_1",
+          "title": "怎样从翰林进入政事堂",
+          "text": "《旧唐书》列传记崔昭纬出身清河，进士及第，历任中书舍人、翰林学士等职。大顺二年孔纬、张濬离相位时，崔昭纬和徐彦若同列宰相。官职与年代可从本纪对照；列传对他的性格评价则是史家在后来的褒贬，不宜用这评价替代任职的具体经过。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_court_bios",
+            "v308_old",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_restore",
+            "v308_replace_qi"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_xuyanruo"
+          ]
+        },
+        {
+          "id": "t_cuizhaowei_v308_2",
+          "title": "朝中争论怎样传到节镇",
+          "text": "编年记崔昭纬同邠、岐通消息，杜让能受命在中书筹兵粮时，他先有联络，战败后又托书将用兵责任归到杜让能。旧传着重写族人崔鋋向王行瑜通报政情的渠道。不同文字能互相参照，战后罪诏和当事人本来是否主战也应并列来看。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v308_xingping",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_durangneng",
+            "t_limaozhen",
+            "t_wangxingyu"
+          ]
+        },
+        {
+          "id": "t_cuizhaowei_v308_3",
+          "title": "阻盐铁移汴与通邠、岐有何分别",
+          "text": "大顺时孔纬已经反对朱全忠兼领盐铁。景福末朱全忠再次请把盐铁迁汴州，崔昭纬提出兵力增强后再管财赋将难以约制。未准迁移和其后朝中通外构陷并存。对同一人笔下的行动需要逐件按军镇和时间核对，不能因其借外援便推定他总支持每一镇。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v307_chron",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v307_salt",
+            "v308_salt_transfer"
+          ],
+          "people": [
+            "t_zhaozong",
+            "t_zhuwen",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_cuizhaowei_v308_4",
+          "title": "为什么宣制也能成为争权的现场",
+          "text": "李谿获命入相时，知制诰刘崇鲁当庭截白麻哭谏，旧传与编年都把崔昭纬写入事件背后。乾宁二年三镇又上章攻讦韦昭度、李谿，随后以兵入朝。王行瑜败后崔昭纬罢相，又被贬外。前一年的宣制中断与下一年的军镇用兵有先后，不可合并成同一次处分。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_next",
+            "v308_old",
+            "v308_court_bios"
+          ],
+          "events": [
+            "v308_li_document",
+            "v308_du_died"
+          ],
+          "people": [
+            "t_weizhaodu",
+            "t_wangxingyu",
+            "t_zhaozong"
+          ]
+        },
+        {
+          "id": "t_cuizhaowei_v308_5",
+          "title": "贬谪诏可以证明到哪一步",
+          "text": "旧传保存后来的贬斥文字，朝廷以暗通藩镇、泄露机事等作为罪名。制书说明执政者正式公开的理由，传记对内心的评价则属于记史口吻。若要查崔昭纬到底何时支持何人，可分别看邠州判官崔鋋的传话、刘崇鲁的朝堂动作和盐铁奏议各有哪份文字记载。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_court_bios",
+            "v308_chron",
+            "v308_next"
+          ],
+          "events": [
+            "v308_du_died",
+            "v308_salt_transfer",
+            "v308_li_document"
+          ],
+          "people": [
+            "t_wangxingyu",
+            "t_weizhaodu",
+            "t_zhuwen"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_court_bios",
+        "v308_old",
+        "v307_chron",
+        "v308_chron",
+        "v308_next"
+      ]
+    },
+    {
+      "person": "t_guyanhui",
+      "title": "顾彦晖怎样守住梓州而等待新颁旌节",
+      "dek": "先由军中推为留后，送节受阻。景福二年再获授节，曾获李茂贞部支援，仍与西川议和。",
+      "sections": [
+        {
+          "id": "t_guyanhui_v308_1",
+          "title": "为什么兄弟先后领东川",
+          "text": "新书列传说顾彦朗、顾彦晖兄弟早年同在军中，顾彦朗后领东川，署弟顾彦晖为汉州刺史。顾彦朗在成都之争曾助王建，后来去世，顾彦晖由军中推摄。王建与兄长的旧交、向弟弟表态的友军身份和争取过路州城的计划，是接下来需要逐次分辨的关系。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_west_bios",
+            "v308_chron",
+            "v307_chron"
+          ],
+          "events": [
+            "v307_east_seal",
+            "v308_gu_seal"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_yangshouliang"
+          ]
+        },
+        {
+          "id": "t_guyanhui_v308_2",
+          "title": "谁截走了送往东川的旌节",
+          "text": "大顺二年朝廷遣宋道弼送节，杨守亮使杨守厚截使夺节，又遣兵到梓州。顾彦晖告急，王建将领前往解围。编年还记王建想借犒军之机将顾彦晖扣住，顾彦晖因有人报信而未赴宴。援军得以击退一次进攻，尚不能说明它放弃了对东川的企图。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v307_chron",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v307_east_seal",
+            "v308_peng_siege"
+          ],
+          "people": [
+            "t_yangshouliang",
+            "fd_fs_wangjian",
+            "t_wangzongkan"
+          ]
+        },
+        {
+          "id": "t_guyanhui_v308_3",
+          "title": "景福二年这次授节为什么要另记",
+          "text": "在较早一次使者被夺节之后，李茂贞让人重新赐节。朝廷正式任顾彦晖为东川节度使，李茂贞又遣李继密援梓州。西川军在利州击败东川、凤翔兵以后，顾彦晖同王建议和，并表示要与李茂贞断开。接受一镇援助和在战后保持这项同盟是两项选择。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v308_gu_seal",
+            "v308_replace_qi"
+          ],
+          "people": [
+            "t_limaozhen",
+            "fd_fs_wangjian",
+            "t_xuyanruo"
+          ]
+        },
+        {
+          "id": "t_guyanhui_v308_4",
+          "title": "为什么一次和议无法决定两川边界",
+          "text": "两川贸易与军粮可以从梓州、绵州和剑门方向来往，征取关赋和运粮都可能引起争执。列传又叙王建日后屡遣军攻东川，朝廷曾下命调解，顾彦晖最终在乾宁四年梓州久围后身死。景福时正式受节，可作为这段争夺的中段节点，不能直接套到几年后的终局。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_west_bios",
+            "v308_chron",
+            "v308_new"
+          ],
+          "events": [
+            "v308_gu_seal",
+            "v308_peng_fall"
+          ],
+          "people": [
+            "fd_fs_wangjian",
+            "t_zhaozong",
+            "t_limaozhen"
+          ]
+        },
+        {
+          "id": "t_guyanhui_v308_5",
+          "title": "节与印在不同军权下有什么作用",
+          "text": "顾彦晖已能在梓州发令，旌节路上被扣时未立刻丢失其治所。李茂贞介入后再取得朝廷命书，军号与外援也没有使其立刻能指挥西川的援兵。此处至少有朝廷敕命、军号凭信、州城防卫与邻镇出军各一层，用哪层解释风向要看史书正在记哪一件事。",
+          "kind": "史实与解读",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_west_bios"
+          ],
+          "events": [
+            "v307_east_seal",
+            "v308_gu_seal"
+          ],
+          "people": [
+            "t_limaozhen",
+            "fd_fs_wangjian",
+            "t_yangshouliang"
+          ]
+        }
+      ],
+      "sources": [
+        "v308_west_bios",
+        "v308_chron",
+        "v307_chron",
+        "v308_old",
+        "v308_new"
       ]
     }
   ],
@@ -467253,6 +472547,158 @@
         "v307_cave",
         "v307_bureau"
       ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_wangchao",
+      "role": "授福建观察使的唐廷皇帝",
+      "inverse": "由泉州入福州后获任的观察使",
+      "note": "入城在五月，朝命在十月。两次事件各有纪日。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min"
+      ]
+    },
+    {
+      "from": "t_wangchao",
+      "to": "fd_min_shenzhi",
+      "role": "遣王审知为都监的兄长",
+      "inverse": "参与围福州并后来接掌福建的弟弟",
+      "note": "军职和兄弟关系有据，相关墓志所述子嗣异文另见王潮墓。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_min",
+        "v308_wang_study"
+      ]
+    },
+    {
+      "from": "t_wangchao",
+      "to": "t_wangyanfu",
+      "role": "举王彦复为都统的从兄",
+      "inverse": "景福年间领兵入福州的从弟",
+      "note": "王彦复、王审知共同在福州围军任职。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_xuyanruo",
+      "role": "下诏令徐彦若赴凤翔的皇帝",
+      "inverse": "获授凤翔而未到镇的宰相",
+      "note": "兴平败退后改任御史大夫。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_yangshouliang",
+      "role": "试图处置山南争端的唐廷皇帝",
+      "inverse": "留杨复恭而遭邻镇出兵的山南节帅",
+      "note": "兴元失守与截获后行刑的编年须分别校异。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_biangang",
+      "role": "诏命新历名称的皇帝",
+      "inverse": "奏进景福崇玄历的太子少詹事",
+      "note": "《新唐书》历志列为唐廷最后一部官历。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_almanac"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_gaoxu",
+      "role": "淮南军府重定时在位的皇帝",
+      "inverse": "景福年间讨论淮南供给的掌书记",
+      "note": "昭宗授杨行密淮南节度使，高勖的建议由杨行密在本镇采纳。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_wu"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_wangxiancheng",
+      "role": "彭州围攻期间在位的皇帝",
+      "inverse": "在西川围军中提出招安七事的军士",
+      "note": "王建当时领唐西川节度使，招安方案由其军府下令施行。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "from": "t_zhaozong",
+      "to": "t_liujianfeng",
+      "role": "潭州军府诸次易手时在位的皇帝",
+      "inverse": "乾宁元年入潭州后称留后的军将",
+      "note": "邓处讷曾获唐廷任命，刘建锋入城后先自称留后。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_chu"
+      ]
+    },
+    {
+      "from": "fd_wu_xingmi",
+      "to": "t_gaoxu",
+      "role": "接受高勖建议的淮南节帅",
+      "inverse": "提出邻镇贸易和劝课农桑的掌书记",
+      "note": "议在淮南重定之后，和后来的扣茶是两个事件。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_wu"
+      ]
+    },
+    {
+      "from": "t_wangzongkan",
+      "to": "t_wangxiancheng",
+      "role": "向王建转呈条状的彭州北寨统将",
+      "inverse": "起草禁掠、安置与复业七策的军士",
+      "note": "七策由王建同意后，在彭州外围执行。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new"
+      ]
+    },
+    {
+      "from": "t_liujianfeng",
+      "to": "fd_chu_mayin",
+      "role": "入潭州后自称留后的主帅",
+      "inverse": "从淮南败军到潭州的前锋将领",
+      "note": "景福元年南走，乾宁元年入潭州；马殷稍后接掌军府。",
+      "period": "景福至乾宁元年",
+      "sources": [
+        "v308_chron",
+        "v308_new",
+        "v308_chu"
+      ]
     }
   ],
   "dynasties": [
@@ -468389,6 +473835,52 @@
             "v307_obj_epitaph",
             "v307_obj_cave94"
           ]
+        },
+        {
+          "id": "tang-jingfu-jianghuai-and-coast",
+          "title": "景福、乾宁初的江淮复业与东南州镇",
+          "text": "892年孙儒粮道受阻，死于宣州战事。杨行密再入广陵，城外流散者、降兵和新获地方武装各有去向。高勖主张用邻镇贸易支军并劝课农桑。同一时段，徐州的围攻又叠加涂、泗、濠水灾，说明江淮的复业并未同步发生。\n\n福建方面，陈岩卒后范晖据福州，王潮从泉州发兵。王彦复和王审知受命围城，893年五月入福州，王潮到十月方领福建观察使。稍北的钱镠在杭州扩筑罗城，把军储与城中商旅纳入修城考虑。\n\n到894年，原随孙儒的刘建锋、马殷已经入潭州。泗州又因与汴使交恶归附淮南，杨行密遣唐令回载茶赴汴宋，被朱全忠扣留。地方归属、粮货交易和军府之间的交往从这些变化中可以并读。",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_wu",
+            "v308_chu",
+            "v308_min",
+            "v308_hang",
+            "v308_wang_study"
+          ],
+          "readings": [
+            "v308_obj_huainan",
+            "v308_obj_xuzhou",
+            "v308_obj_fuzhou",
+            "v308_obj_wang_tomb",
+            "v308_obj_city",
+            "v308_obj_trade"
+          ]
+        },
+        {
+          "id": "tang-jingfu-xingyuan-and-xingping",
+          "title": "景福、乾宁初的两川、关中与河北",
+          "text": "李茂贞和王行瑜在请命后、得诏前出兵山南。景福元年兴元失守，杨复恭、杨守亮等退往阆州。朝廷次年试图以徐彦若易李茂贞，护送新节帅的禁军又败于兴平，最后李茂贞兼得山南与凤翔。\n\n王建在成都受节以后还围着彭州。王先成的招安七策使外围居民出山、找亲属并售麻；彭州城内仍困守至894年。另一线的河北也数次更换盟军：李匡威援镇州后失幽州，李存孝固守邢州后降，李克用入幽州已经到了西历895年初。\n\n在同一时段，边冈奏进《景福崇玄历》。史书里的闰月和年末可经由历表逐条对照。兴元何月失守、杨氏何时被捕仍有史书记法之别，宝鸡李茂贞墓也需区分五代时的遗存和后加的展示。",
+          "sources": [
+            "v308_chron",
+            "v308_old",
+            "v308_new",
+            "v308_yang",
+            "v308_qi",
+            "v308_almanac",
+            "v308_tomb_qi",
+            "v307_calendar"
+          ],
+          "readings": [
+            "v308_obj_xingyuan",
+            "v308_obj_court",
+            "v308_obj_peng",
+            "v308_obj_hebei",
+            "v308_obj_calendar_guide",
+            "v308_obj_qi_tomb"
+          ]
         }
       ],
       "sources": [
@@ -468615,7 +474107,19 @@
         "v307_epitaph",
         "v307_cave",
         "v307_sun",
-        "v307_calendar"
+        "v307_calendar",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_wu",
+        "v308_chu",
+        "v308_min",
+        "v308_hang",
+        "v308_wang_study",
+        "v308_yang",
+        "v308_qi",
+        "v308_almanac",
+        "v308_tomb_qi"
       ]
     },
     {
@@ -478828,7 +484332,13 @@
         "t_sunkui",
         "t_lishunjie",
         "t_liuchongwang",
-        "t_zhanghuaishen"
+        "t_zhanghuaishen",
+        "t_wangchao",
+        "t_gaoxu",
+        "t_wangxiancheng",
+        "t_yangshouliang",
+        "t_xuyanruo",
+        "t_liujianfeng"
       ],
       "events": [
         "v43t_zhaozong_heir",
@@ -478890,7 +484400,57 @@
         "v307_hold_market",
         "v307_gong_flight",
         "v307_shun_end",
-        "v307_east_seal"
+        "v307_east_seal",
+        "v308_petition",
+        "v308_return_homes",
+        "v308_campaign_order",
+        "v308_water",
+        "v308_liu_xu",
+        "v308_siege_fuzhou",
+        "v308_peng_siege",
+        "v308_hang_garrison",
+        "v308_guards_run",
+        "v308_sun_dead",
+        "v308_south_march",
+        "v308_return_yangzhou",
+        "v308_peng_residents",
+        "v308_hemp",
+        "v308_xingyuan_fall",
+        "v308_yangzhou_commission",
+        "v308_gao_advice",
+        "v308_xiao_seal",
+        "v308_shenfu_campaign",
+        "v308_almanac_submitted",
+        "v308_gu_seal",
+        "v308_replace_qi",
+        "v308_lose_youzhou",
+        "v308_kuangwei_died",
+        "v308_chen_dead",
+        "v308_xuzhou_taken",
+        "v308_fuzhou_taken",
+        "v308_su_hang",
+        "v308_chengde_alignment",
+        "v308_luzhou_taken",
+        "v308_walls",
+        "v308_she_terms",
+        "v308_march_campaign",
+        "v308_xingping",
+        "v308_du_died",
+        "v308_fujian_observer",
+        "v308_shuzhou_office",
+        "v308_shangfu",
+        "v308_salt_transfer",
+        "v308_deng_tanzhou",
+        "v308_lu_long_seal",
+        "v308_xiao_dead",
+        "v308_tanzhou",
+        "v308_peng_fall",
+        "v308_li_document",
+        "v308_langzhou",
+        "v308_yang_dead",
+        "v308_tax_relief",
+        "v308_pizhou_tea",
+        "v308_youzhou_taken"
       ],
       "sources": [
         "v43t_jts20a",
@@ -478909,7 +484469,16 @@
         "v307_new",
         "v307_titles",
         "v307_epitaph",
-        "v307_cave"
+        "v307_cave",
+        "v308_chron",
+        "v308_old",
+        "v308_new",
+        "v308_yang",
+        "v308_qi",
+        "v308_wu",
+        "v308_chu",
+        "v308_min",
+        "v308_almanac"
       ],
       "note": "900—901年间一度被废而后复位，李裕短暂被立的经过见事件；总在位年代不表示亲政从未中断。"
     },
