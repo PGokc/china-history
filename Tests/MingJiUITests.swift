@@ -6736,6 +6736,85 @@ final class MingJiUITests: XCTestCase {
         shot("v309-iron-museum-source", app)
     }
 
+    @MainActor func testV333SouthernTangTracksBothCapitals() {
+        let app = openSearchEvent("李璟迁南都", id: "v333_court_south")
+        openEventGuide("v333_obj_capital", title: "李璟去了洪州，李煜为什么留在金陵", in: app)
+        assertReadingText("命吴王李从嘉为太子", also: "留监国", in: app)
+        assertReadingText("明列七月梓宫归金陵", also: "改名煜", in: app)
+        shot("v333-two-capitals", app)
+    }
+
+    @MainActor func testV333GaoBiographyShowsBorrowedRoadAndSurrender() {
+        let app = launch(enterFamily: false)
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("高继冲")
+        let result = app.buttons["search_person_fd_jn_jichong"]
+        guard result.waitForExistence(timeout: 8) else { return XCTFail("搜索未显示高继冲") }
+        result.tap()
+        openArticle(in: app)
+        app.buttons["articleContents"].tap()
+        let chapter = app.buttons["宋军进城与高氏奉表有什么先后"]
+        reach(chapter, in: app)
+        chapter.tap()
+        assertReadingText("李处耘以轻骑先到江陵北面", also: "入城并占要处", in: app)
+        shot("v333-gao", app)
+    }
+
+    @MainActor func testV333ZhaoEnvoyUsesTheCivilYearAcrossTheLunarBoundary() {
+        let app = openSearchEvent("宋遣赵璲赴潭朗", id: "v333_emissary")
+        XCTAssertTrue(app.staticTexts["建隆三年十二月20日（963）"].exists)
+        openEventGuide("v333_obj_hunan", title: "从潭州争位到朗州易手，周保权为何两次用兵", in: app)
+        assertReadingText("张从富等则阻宋使", also: "拆桥沉船塞路", in: app)
+        shot("v333-hunan", app)
+    }
+
+    @MainActor func testV333JingnanReturnToFarmingDistinguishesMilitaryOptions() {
+        let app = openSearchEvent("荆南军士可领种粮耕牛归农", id: "v333_demobilize")
+        openEventGuide("v333_obj_farm", title: "荆湖易手后，谁可以归农", in: app)
+        assertReadingText("修葺屋舍", also: "给耕牛和种粮", in: app)
+        assertReadingText("选择留军者", also: "复州、郢州为剩员", in: app)
+        shot("v333-farm", app)
+    }
+
+    @MainActor func testV333LawCodeSeparatesTheStatuteAndFurtherEdicts() {
+        let app = openSearchEvent("窦仪等上重定刑统", id: "v333_law_code")
+        XCTAssertTrue(app.staticTexts["建隆四年七月29日（963）"].exists)
+        openEventGuide("v333_obj_law", title: "从后周刑统到宋刑统，州县怎样用新法书", in: app)
+        assertReadingText("重定刑统三十卷", also: "编敕四卷", in: app)
+        shot("v333-law", app)
+    }
+
+    @MainActor func testV333RitualGuideExplainsTheDatingVariant() {
+        let app = openSearchEvent("聂崇义奏进三礼图", id: "v333_ritual_submission")
+        openEventGuide("v333_obj_ritual", title: "一幅祭器图怎样从后周议到北宋", in: app)
+        assertReadingText("《长编》记建隆二年五月来上", also: "建隆三年四月（962年）表上", in: app)
+        shot("v333-ritual", app)
+    }
+
+    @MainActor func testV333SongChapterReachesTheNationalLibraryEditionAboveTabBar() {
+        let app = launch(enterFamily: false)
+        let dynasty = app.buttons["dynasty_song_liao_xia_jin"]
+        reach(dynasty, in: app, attempts: 18)
+        dynasty.tap()
+        let interpretation = app.buttons["dynastyInterpretation_song_liao_xia_jin"]
+        reach(interpretation, in: app, attempts: 16)
+        interpretation.tap()
+        app.buttons["dynastyContents"].tap()
+        let chapter = app.buttons["dynastyChapter_slxj-early-song-jinghu-and-codes-961-963"]
+        reach(chapter, in: app, attempts: 26)
+        chapter.tap()
+        let reading = app.buttons["dynastyReading_v333_obj_book"]
+        revealAboveTabBar(reading, in: app)
+        shot("v333-edition-route", app)
+        reading.tap()
+        XCTAssertTrue(app.staticTexts["新定三礼图"].waitForExistence(timeout: 8))
+        assertReadingText("1175年镇江府学刻公文纸印本", also: "钱谦益跋", in: app)
+        shot("v333-edition", app)
+    }
+
     @MainActor func testV332ShouchunSeparatesSurrenderAndResettlement() {
         let app = openSearchEvent("寿春守军开城受降", id: "v332_shou_surrender")
         XCTAssertTrue(app.staticTexts["显德四年三月21日（957）"].exists)

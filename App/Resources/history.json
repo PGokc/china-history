@@ -1,5 +1,5 @@
 {
-  "version": 306,
+  "version": 307,
   "reviewed": "2026-11-01",
   "people": [
     {
@@ -5309,7 +5309,14 @@
         "v43s_ss003",
         "v332_long1",
         "v332_song1",
-        "v332_song484"
+        "v332_song484",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294"
       ],
       "dynasty": "song_liao_xia_jin",
       "birthOrder": 2,
@@ -12563,7 +12570,15 @@
         "v332_old119",
         "v332_liao",
         "v332_old120",
-        "v332_xin12"
+        "v332_xin12",
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12768,7 +12783,9 @@
         "v332_c294",
         "v332_old118",
         "v332_xin62",
-        "v332_coin"
+        "v332_coin",
+        "v333_long2",
+        "v332_song1"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12785,7 +12802,10 @@
       "parent": "fd_nt_jing",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
       ],
       "dynasty": "five_dynasties"
     },
@@ -12872,13 +12892,17 @@
       "temple": "",
       "era": "",
       "reign": "962—963",
-      "summary": "宋军借道时归降，荆南结束。",
+      "summary": "继叔父高保勖掌江陵，宋军借道时奉表纳三州，后改镇武宁。",
       "kind": "皇帝",
-      "note": "称帝、称王、藩镇名义与实际控制范围分开表述；同年并立不等于全国帝位交接。",
-      "parent": null,
+      "note": "高保融长子。962年权掌荆南，963年正式受宋节钺，入宋后改镇武宁。",
+      "parent": "fd_jn_baorong",
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
       ],
       "dynasty": "five_dynasties"
     },
@@ -37252,7 +37276,10 @@
         "v329_xin66",
         "v330_song483",
         "v331_c293",
-        "v331_old116"
+        "v331_old116",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
       ]
     },
     {
@@ -37407,6 +37434,69 @@
         "v332_c294",
         "v332_old119",
         "v332_liao"
+      ]
+    },
+    {
+      "id": "v333_zhou_baoquan",
+      "name": "周保权",
+      "call": "武平军最后一任节度使",
+      "summary": "少年继周行逢掌朗州，遣兵与张文表交战，又向宋请援。朗州失守后赴开封获赦。",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "kind": "人物",
+      "parent": "v330_zhou_xingfeng",
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_nie_chongyi",
+      "name": "聂崇义",
+      "call": "五代、宋初礼学家，《新定三礼图》集注者",
+      "summary": "经历后汉、后周与北宋，校经、定礼、绘制郊庙器物图，并参与宋初礼器争议。",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v332_c294"
+      ]
+    },
+    {
+      "id": "v333_dou_yi",
+      "name": "窦仪",
+      "call": "后周礼官、宋初大理寺长官",
+      "summary": "曾改定周代贡举制度，参议礼图，主持详定宋刑统与编敕。",
+      "dynasty": "five_dynasties",
+      "era": "五代宋初",
+      "kind": "人物",
+      "parent": null,
+      "temple": "",
+      "reign": "",
+      "note": "",
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294",
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
       ]
     }
   ],
@@ -55008,6 +55098,54 @@
       "title": "《宋史》卷四三一·聂崇义传",
       "url": "https://zh.wikisource.org/wiki/宋史/卷431",
       "note": "载后周祭器之议及宋初《三礼图》的上呈和参议。"
+    },
+    {
+      "id": "v333_long2",
+      "title": "《续资治通鉴长编》卷二·建隆二年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷002",
+      "note": "载南唐迁南都、李煜嗣位、盐法、监仓与禁军将领调任。"
+    },
+    {
+      "id": "v333_long3",
+      "title": "《续资治通鉴长编》卷三·建隆三年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷003",
+      "note": "载淮南赈贷、高继冲权军府、周保权承袭、张文表取潭州及纪年异同。"
+    },
+    {
+      "id": "v333_long4",
+      "title": "《续资治通鉴长编》卷四·963年",
+      "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷004",
+      "note": "记荆湖出兵、州镇交割、义仓、折杖与刊印刑统。按年编入乾德元年，改元诏在十一月。"
+    },
+    {
+      "id": "v333_song263",
+      "title": "《宋史》卷二六三·窦仪等传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷263",
+      "note": "载窦仪自后晋入仕、参与后周举贡、使南唐及重定刑统。"
+    },
+    {
+      "id": "v333_song270",
+      "title": "《宋史》卷二七〇·苏晓等传",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷270",
+      "note": "记苏晓等参与编定三十卷刑统及四卷编敕。"
+    },
+    {
+      "id": "v333_ancient",
+      "title": "国家图书馆·第一批国家珍贵古籍名录",
+      "url": "https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/P020141217510201045887.pdf#page=23",
+      "note": "第00277号著录国家图书馆藏1175年镇江府学刻公文纸印本《新定三礼图》。"
+    },
+    {
+      "id": "v333_ritual_print",
+      "title": "国家图书馆《文津流觞》·古籍插图中的古人生活",
+      "url": "https://www.nlc.cn/upload/attachments/2024-09-26/0448233e.pdf#page=2",
+      "note": "馆员陈红彦记载国图所藏镇江府学本的版本及刊印图解。"
+    },
+    {
+      "id": "v333_law_research",
+      "title": "中央研究院历史语言研究所·《宋史刑法志考正》",
+      "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/4364SjcvvpV.pdf",
+      "note": "比勘《宋史》刑法志与长编、会要，讨论刑统修撰、奏进和刊印制度。"
     }
   ],
   "relations": [
@@ -63237,7 +63375,8 @@
       "sources": [
         "v43s_ss250",
         "v43s_ss001",
-        "v43s_ss002"
+        "v43s_ss002",
+        "v333_long2"
       ]
     },
     {
@@ -79065,47 +79204,60 @@
     },
     {
       "id": "v54_reign_fd_nt_jing_b",
-      "year": "961",
+      "year": "建隆二年六月（961）",
       "sortYear": 961,
-      "title": "李璟统治终结",
-      "body": "李璟在961年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "李璟在南昌南都去世",
+      "body": "南唐国主李璟去世于南都。梓宫后来归金陵，南唐向宋请复其帝号，宋准之。李璟获庙号元宗，葬于顺陵。",
+      "impact": "洪州、金陵和南京江宁顺陵分别对应他晚年的都城、治丧地与安葬地。",
       "people": [
         "fd_nt_jing",
-        "fd_nt_bian"
+        "fd_nt_yu"
       ],
       "peopleRoles": {
-        "fd_nt_jing": "本政权在位者或前任",
-        "fd_nt_bian": "本政权在位者或前任"
+        "fd_nt_jing": "卒于南都，归葬江宁",
+        "fd_nt_yu": "主持父丧，请复帝号"
       },
       "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1",
+        "v325_museum",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v333_obj_capital"
+      ]
     },
     {
       "id": "v54_reign_fd_nt_yu_a",
-      "year": "961",
+      "year": "建隆二年六月至七月（961）",
       "sortYear": 961,
-      "title": "李煜进入统治序列",
-      "body": "文学艺术成就突出，宋军攻金陵后投降",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "李从嘉在金陵即位，改名李煜",
+      "body": "李璟去世后，留守金陵的李从嘉继为南唐国主，改名煜，尊母钟氏，立周氏为国后。《长编》在七月梓宫归金陵之后叙其即位。",
+      "impact": "《新五代史》把李璟六月去世和从嘉嗣位连叙，另记即位地点为金陵。朝廷对宋仍沿原有的朝贡礼节。",
       "people": [
         "fd_nt_yu",
         "fd_nt_jing"
       ],
       "peopleRoles": {
-        "fd_nt_yu": "本政权在位者或前任",
-        "fd_nt_jing": "本政权在位者或前任"
+        "fd_nt_yu": "由监国太子继为南唐国主",
+        "fd_nt_jing": "前任国主"
       },
       "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v333_obj_capital"
+      ]
     },
     {
       "id": "v54_reign_fd_nt_yu_b",
@@ -79297,69 +79449,93 @@
     },
     {
       "id": "v54_reign_fd_jn_baoxu_b",
-      "year": "962",
+      "year": "建隆三年十一月（962）",
       "sortYear": 962,
-      "title": "高保勖统治终结",
-      "body": "高保勖在962年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "高保勖病中交代荆南军政",
+      "body": "高保勖在江陵病重，向牙内将领梁延嗣问接任人选。延嗣建议将军府交回兄长高保融一支，保勖命侄儿高继冲权判内外军马事。",
+      "impact": "这次接任由军府先安排。高保勖去世以后，宋还要另发高继冲的节度官告。",
       "people": [
         "fd_jn_baoxu",
-        "fd_jn_baorong"
+        "fd_jn_jichong"
       ],
       "peopleRoles": {
-        "fd_jn_baoxu": "本政权在位者或前任",
-        "fd_jn_baorong": "本政权在位者或前任"
+        "fd_jn_baoxu": "病中部署军府继承",
+        "fd_jn_jichong": "受命权判军马事"
       },
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v333_obj_jingnan"
+      ]
     },
     {
       "id": "v54_reign_fd_jn_jichong_a",
-      "year": "962",
+      "year": "建隆三年十一月20日（962）",
       "sortYear": 962,
-      "title": "高继冲进入统治序列",
-      "body": "宋军借道时归降，荆南结束",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "高保勖病逝，高继冲权掌荆南",
+      "body": "高保勖病重，梁延嗣建议以高保融之子高继冲掌军。在其叔去世前，高继冲已权判内外军马事。宋朝到次年正月才正式任其为荆南节度使。",
+      "impact": "962年继掌军府和963年受朝廷节钺应分开。高氏继续由当地将吏主持民政和调兵。",
       "people": [
+        "fd_jn_baoxu",
         "fd_jn_jichong",
-        "fd_jn_baoxu"
+        "fd_jn_baorong"
       ],
       "peopleRoles": {
-        "fd_jn_jichong": "本政权在位者或前任",
-        "fd_jn_baoxu": "本政权在位者或前任"
+        "fd_jn_baoxu": "病中交军政，旋卒",
+        "fd_jn_jichong": "先权掌军府",
+        "fd_jn_baorong": "高继冲之父"
       },
       "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v333_obj_jingnan"
+      ]
     },
     {
       "id": "v54_reign_fd_jn_jichong_b",
-      "year": "963",
+      "year": "建隆四年二月（963）",
       "sortYear": 963,
-      "title": "高继冲统治终结",
-      "body": "高继冲在963年去世、被废、归降或政权覆亡，具体方式见帝序。",
-      "impact": "短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。",
+      "title": "宋军入江陵，高继冲奉表纳土",
+      "body": "宋军以赴湖南借道，李处耘率骑先入江陵城。高继冲在与慕容延钊回城后交纳牌印，遣使上表并报荆、归、峡三州及十七县。",
+      "impact": "宋廷遣王仁赡巡检、另发符印，州县官中有人暂仍旧职。高继冲当时仍领节度名号，年末另调武宁。",
       "people": [
         "fd_jn_jichong",
-        "fd_jn_baoxu"
+        "s_taizu"
       ],
       "peopleRoles": {
-        "fd_jn_jichong": "本政权在位者或前任",
-        "fd_jn_baoxu": "本政权在位者或前任"
+        "fd_jn_jichong": "交纳牌印并登记三州",
+        "s_taizu": "派巡检并暂留原帅名号"
       },
       "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
         "v54_new",
         "v54_zztj"
       ],
       "kind": "历史事件",
-      "category": "政治"
+      "category": "政治",
+      "objects": [
+        "v333_obj_jingnan"
+      ]
     },
     {
       "id": "v54_reign_fd_min_shenzhi_a",
@@ -231558,7 +231734,9 @@
         "v332_song431"
       ],
       "objects": [
-        "v332_obj_mausoleums"
+        "v332_obj_mausoleums",
+        "v333_obj_ritual",
+        "v333_obj_book"
       ]
     },
     {
@@ -231764,7 +231942,8 @@
         "v332_xin62"
       ],
       "objects": [
-        "v332_obj_jiang"
+        "v332_obj_jiang",
+        "v333_obj_capital"
       ]
     },
     {
@@ -231844,7 +232023,8 @@
         "v331_c293"
       ],
       "objects": [
-        "v332_obj_handover"
+        "v332_obj_handover",
+        "v333_obj_law"
       ]
     },
     {
@@ -232314,6 +232494,731 @@
       ],
       "objects": [
         "v332_obj_towns"
+      ]
+    },
+    {
+      "id": "v333_court_south",
+      "title": "李璟迁南都，留李从嘉在金陵监国",
+      "year": "建隆二年二月至三月（961）",
+      "sortYear": 961,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "李璟先命吴王李从嘉为太子，留严续、汤悦等辅佐。三月南唐君主到洪州南都，宫府空间不足，随行百官多愿返回。",
+      "impact": "上游的防御条件与都城容纳政务机构的能力是两回事。金陵仍有人处理原有的政务。",
+      "people": [
+        "fd_nt_jing",
+        "fd_nt_yu"
+      ],
+      "peopleRoles": {
+        "fd_nt_jing": "迁南都",
+        "fd_nt_yu": "留金陵监国"
+      },
+      "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_capital"
+      ]
+    },
+    {
+      "id": "v333_fields",
+      "title": "南唐罢屯田使职，改由州县征收",
+      "year": "建隆二年七月（961）",
+      "sortYear": 961,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "李煜即位后罢诸道屯田使的职事，让州县令佐随常赋征收原有租入，并留十分之一为禄廪。后周战争期间，南唐已先废负担最重的一批屯田务。",
+      "impact": "这项调整针对额外设官及侵扰。改由州县办理之后，相关田租仍有征收安排。",
+      "people": [
+        "fd_nt_yu",
+        "fd_nt_jing"
+      ],
+      "peopleRoles": {
+        "fd_nt_yu": "罢屯田使职",
+        "fd_nt_jing": "其朝曾兴屯田并罢其尤扰者"
+      },
+      "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1",
+        "v331_c293"
+      ],
+      "objects": [
+        "v333_obj_capital"
+      ]
+    },
+    {
+      "id": "v333_gate_army",
+      "title": "石守信等调镇，禁军军职改任",
+      "year": "建隆二年七月（961）",
+      "sortYear": 961,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋廷改授石守信、高怀德、王审琦、张令铎的节镇。《长编》记其罢禁军职事，又说石守信一时仍兼侍卫都指挥使，但已无原有处分权。",
+      "impact": "李焘的宴饮叙事综合笔记材料，并指出后人容易把961年与970年的调镇相混。任命记录可以与谈话细节分别核查。",
+      "people": [
+        "s_taizu",
+        "s_zhaopu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "改调宿卫将领",
+        "s_zhaopu": "向太祖建议调整宿卫"
+      },
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_jingnan"
+      ]
+    },
+    {
+      "id": "v333_salt_rules",
+      "title": "宋重新划定盐、酒麴禁令",
+      "year": "建隆二年四月（961）",
+      "sortYear": 961,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋廷调整私制酒麴和盐货的处罚门槛，在禁地私卖官盐、煮碱、将蚕盐带入城市，分别有规定。次年对部分数额又作调整。",
+      "impact": "蚕盐的给付与丝绢偿官相关，盐的运输、出售和赋税不能只读作一道普遍适用的禁令。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "定盐麴禁限"
+      },
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_salt"
+      ]
+    },
+    {
+      "id": "v333_salt_route",
+      "title": "徐宿郓济改给安邑、解县池盐",
+      "year": "建隆二年五月（961）",
+      "sortYear": 961,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋廷将徐、宿、郓、济由海盐改配解州安邑、解县两池盐。《长编》说原先海盐溯流上运，价费较重。",
+      "impact": "改盐源牵动原有盐路和官定销区，地方盐价是否下降还需实际征售材料。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "诏令改配盐源"
+      },
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_salt"
+      ]
+    },
+    {
+      "id": "v333_ritual_submission",
+      "title": "聂崇义奏进三礼图，尹拙奉诏参议",
+      "year": "建隆二年五月或三年四月（961—962）",
+      "sortYear": 961,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "聂崇义在后周已有讨论郊庙祭器的职事，入宋又考订图样。奏进新图后，有司审议祭玉尺寸、釜镬等形制。",
+      "impact": "《长编》系于961年五月，《宋史》聂崇义传作962年四月。宋代编成与国图所藏1175年印本是两个时间点。",
+      "people": [
+        "v333_nie_chongyi",
+        "v333_dou_yi",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v333_nie_chongyi": "考订并奏上图书",
+        "v333_dou_yi": "后来奉诏裁议",
+        "s_taizu": "命尹拙召儒臣参议"
+      },
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
+      ],
+      "objects": [
+        "v333_obj_ritual",
+        "v333_obj_book"
+      ]
+    },
+    {
+      "id": "v333_huai_famine",
+      "title": "宋开淮南仓，以军粮救济饥民",
+      "year": "建隆三年正月（962）",
+      "sortYear": 962,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "沈义伦自吴越还，见扬州、泗州饥民多死，建议从当地军储贷粮，秋收后再偿。主管官员忧翌年再荒，宋廷最终准其开仓。",
+      "impact": "从军仓借出的只是临时救荒粮。灾户能否偿还仍取决于下次收获。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "准于淮南开仓"
+      },
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_salt"
+      ]
+    },
+    {
+      "id": "v333_zhou_succession",
+      "title": "周行逢病中托孤，周保权继掌朗州",
+      "year": "建隆三年九月（962）",
+      "sortYear": 962,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "武平军节度使周行逢病重，将少年周保权托付将吏。周行逢去世后，周保权先为节度副使、权知朗州，后受宋廷授节。",
+      "impact": "朗州的继掌与开封的授官各有步骤。旧将对幼主的不同态度，很快影响潭州驻防。",
+      "people": [
+        "v330_zhou_xingfeng",
+        "v333_zhou_baoquan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v330_zhou_xingfeng": "病中托孤",
+        "v333_zhou_baoquan": "接掌军府，候宋授命",
+        "s_taizu": "后授武平节度"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_wenbiao",
+      "title": "张文表从衡州袭入潭州",
+      "year": "建隆三年十月（962）",
+      "sortYear": 962,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "衡州刺史张文表利用更戍永州的军队经过衡阳之机，袭入潭州，杀留后廖简。周保权命杨师璠进兵，并向荆南及宋请援。",
+      "impact": "李焘据行年记与十二月遣使诏，定袭城在962年十月。《宋史》周氏传将举兵列在明年春，可能重在翌年仍据潭州。",
+      "people": [
+        "v333_zhou_baoquan"
+      ],
+      "peopleRoles": {
+        "v333_zhou_baoquan": "遣杨师璠攻潭并求援"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_emissary",
+      "title": "宋遣赵璲赴潭朗，令荆南发兵相助",
+      "year": "建隆三年十二月20日（963）",
+      "sortYear": 963,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "建隆三年十二月甲辰，宋遣中使赵璲宣谕潭、朗，允许张文表归阙，命荆南发兵助周保权。此处旧历十二月跨入公元963年。",
+      "impact": "调停使者比慕容延钊大军先出。地方继任人、张文表与宋廷尚各有书表往来。",
+      "people": [
+        "s_taizu",
+        "v333_zhou_baoquan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "遣使宣谕",
+        "v333_zhou_baoquan": "此前已向宋乞师"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ],
+      "lunarYear": 962
+    },
+    {
+      "id": "v333_raise",
+      "title": "宋命慕容延钊等会兵襄阳",
+      "year": "建隆四年正月7日（963）",
+      "sortYear": 963,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "赵匡胤任慕容延钊为湖南道行营都部署，李处耘为都监，遣使调安、复等州兵在襄阳会集。另设军前水陆转运使。",
+      "impact": "潭州虽为最初出兵对象，襄阳和荆南还决定水陆运输及后续路线。",
+      "people": [
+        "s_taizu",
+        "v333_zhou_baoquan",
+        "fd_jn_jichong"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命诸道军会襄阳",
+        "v333_zhou_baoquan": "求援的武平主帅",
+        "fd_jn_jichong": "江陵位于南下道路上"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v333_obj_jingnan",
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_gao_appointed",
+      "title": "宋授高继冲荆南节度使",
+      "year": "建隆四年正月（963）",
+      "sortYear": 963,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高继冲代其叔掌军政后，宋廷正式授其江陵尹、荆南节度使，同月命荆南派舟兵响应对潭州的行动。",
+      "impact": "当时两方还有授节和奉诏的关系，宋军入江陵、接收地方则发生在随后。",
+      "people": [
+        "s_taizu",
+        "fd_jn_jichong"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁官告",
+        "fd_jn_jichong": "受宋命为荆南节度使"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_jingnan"
+      ]
+    },
+    {
+      "id": "v333_tan_recovers",
+      "title": "杨师璠取潭州，张文表被执杀",
+      "year": "建隆四年正月至二月（963）",
+      "sortYear": 963,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "周保权遣杨师璠领军，与张文表相持后进入潭州，张文表被部将执杀。宋中使赵璲到潭州时，攻守局势已经改变。",
+      "impact": "《长编》把擒文表附正月并辨诸书抵达先后，《宋史》本纪把枭首记作二月。宋军向江陵、朗州的进兵并未随之停止。",
+      "people": [
+        "v333_zhou_baoquan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v333_zhou_baoquan": "遣杨师璠领军",
+        "s_taizu": "先遣使拟劝归阙"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_yuezhou",
+      "title": "宋舟师经三江口取岳州",
+      "year": "建隆四年二月至三月（963）",
+      "sortYear": 963,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "慕容延钊遣武怀节等以舟师趋岳州，在三江口交战后攻得州城。李焘把实际战斗排在二月末，奏捷见于三月的记录。",
+      "impact": "岳州在洞庭湖出入长江水路。宋军继续逼近澧、朗时，舟师和陆军各有路线。",
+      "people": [
+        "s_taizu",
+        "v333_zhou_baoquan"
+      ],
+      "peopleRoles": {
+        "s_taizu": "令行营继续进兵",
+        "v333_zhou_baoquan": "岳州为部属所守"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_langzhou",
+      "title": "宋军入朗州，周氏军府失守",
+      "year": "建隆四年三月（963）",
+      "sortYear": 963,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "张从富等抵拒宋军，在澧州南败散。守军纵火焚朗州并驱迫居民出城。宋军进城、捕张从富，周保权在汪端挟持出走后被擒。",
+      "impact": "本纪总记得十四州、一监、六十六县。《长编》另记其后汪端叩州城，地方并非自破城当日全然安定。",
+      "people": [
+        "v333_zhou_baoquan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v333_zhou_baoquan": "军府失守后被擒",
+        "s_taizu": "任官接收原武平军州县"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_law_cane",
+      "title": "宋廷颁折杖格",
+      "year": "建隆四年三月21日（963）",
+      "sortYear": 963,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "宋廷下新定笞、杖、徒、流等按等第折杖的规定。徒刑责杖后免原徒役，普通流刑仍服役一年，加役流仍服役三年。",
+      "impact": "折杖另有免、赎、上请等条，改变的是几类刑罚的执行办法，和稍后刊印刑统是不同的政令。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "命有司颁新定条文"
+      },
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294",
+        "v332_song1",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v333_obj_law"
+      ]
+    },
+    {
+      "id": "v333_granaries",
+      "title": "宋令州县恢复义仓",
+      "year": "建隆四年三月（963）",
+      "sortYear": 963,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "《长编》据国史志及会要，记州县恢复义仓，官收两税粮时每石另输一斗贮藏，以备歉年。",
+      "impact": "义仓已有前代制度，复置诏给出了积储来源。地方实际收贮和发放数需要另外核查。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "令州县储粮防荒"
+      },
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_salt"
+      ]
+    },
+    {
+      "id": "v333_relief",
+      "title": "荆南、潭朗更定欠课和战后安置",
+      "year": "建隆四年四月（963）",
+      "sortYear": 963,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "宋对荆南、潭、朗下德音，减刑、放还部分配役者，蠲三年以前逋税及部分场院课利，命将掠获人口归还。",
+      "impact": "政令同时涉及新附地方财计与离散户口。对当年茶税和夏租的具体减免随后另有条令。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "下三地战后安置诏"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_farm"
+      ]
+    },
+    {
+      "id": "v333_tea",
+      "title": "宋免湖南当年茶税，另禁峡州盐井",
+      "year": "建隆四年四月（963）",
+      "sortYear": 963,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋廷在接收荆湖之后，下诏免湖南当年的茶税，并对峡州盐井下禁令。",
+      "impact": "一面暂缓湖南茶税，一面整顿荆南旧辖盐源。两道措施分别适用于不同的地区和物产。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "颁茶盐条令"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_farm"
+      ]
+    },
+    {
+      "id": "v333_shu_defense",
+      "title": "后蜀增置峡路水军",
+      "year": "建隆四年五月（963）",
+      "sortYear": 963,
+      "category": "军事",
+      "kind": "历史事件",
+      "body": "后蜀李昊建议与宋通职贡，王昭远劝阻。孟昶遣官领兵屯峡路，又在涪、泸、戎等州检阅棹手，增加水军。",
+      "impact": "宋取得江陵后，峡江相通的路段更受关注。后蜀内部在通使和加备上有不同取向。",
+      "people": [
+        "fd_ls_mengchang",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_ls_mengchang": "命屯峡路并增水军",
+        "s_taizu": "其朝已接收荆南"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_jingnan"
+      ]
+    },
+    {
+      "id": "v333_demobilize",
+      "title": "荆南军士可领种粮耕牛归农",
+      "year": "建隆四年六月（963）",
+      "sortYear": 963,
+      "category": "社会",
+      "kind": "历史事件",
+      "body": "荆南军士愿归农者，可由官府修葺住屋、给耕牛和种食。愿留者另分在复、郢二州，列剩员。",
+      "impact": "归农诏落在原藩镇兵籍调整之后，具体安置到多少人并无同一份清册可核。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "准兵归农并令备农资"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_farm"
+      ]
+    },
+    {
+      "id": "v333_extra_tax",
+      "title": "宋停潭州诸县旧有无名配敛",
+      "year": "建隆四年六月（963）",
+      "sortYear": 963,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "接管潭州后，宋诏免其诸县旧例杂配之物。《宋史》称无名配敛。",
+      "impact": "这是去除正式赋税以外的额外科派。早先赦免欠课与此后夏租减免各有地点和时限。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "停止潭州诸县额外科派"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_farm"
+      ]
+    },
+    {
+      "id": "v333_weights",
+      "title": "宋颁量衡于澧、朗诸州",
+      "year": "建隆四年七月（963）",
+      "sortYear": 963,
+      "category": "经济",
+      "kind": "历史事件",
+      "body": "宋廷把量衡器颁发澧、朗等州，《长编》把此举与当地征收偏重联系。",
+      "impact": "哪怕税名一样，具体验收尺度也会改变缴纳负担。官方器量与州县执行仍须分开。",
+      "people": [
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "s_taizu": "令澧朗采用颁定量衡"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_farm"
+      ]
+    },
+    {
+      "id": "v333_zhou_arrives",
+      "title": "周保权到开封待罪，获赦并任卫官",
+      "year": "建隆四年七月（963）",
+      "sortYear": 963,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "武平军失守数月后，周保权到开封上章待罪。宋廷赦免他，授右千牛卫上将军，后来修朗州旧邸为他的京城住所。",
+      "impact": "此时周氏已无原来节度军府，获赦后仍能在宋廷继续任职。",
+      "people": [
+        "v333_zhou_baoquan",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v333_zhou_baoquan": "获赦授卫职",
+        "s_taizu": "命释罪并安置"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_hunan"
+      ]
+    },
+    {
+      "id": "v333_law_code",
+      "title": "窦仪等上重定刑统，宋廷下诏刊印",
+      "year": "建隆四年七月29日（963）",
+      "sortYear": 963,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "窦仪、苏晓等上新定刑统三十卷和编敕四卷，朝廷令刊板模印颁行。此前窦仪因旧书条目繁难而提出详定。",
+      "impact": "官修文本把同类条目合在一起便于检用。三十卷刑统和四卷编敕一同奏上，是两种不同书目。",
+      "people": [
+        "v333_dou_yi",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "v333_dou_yi": "主持详定并奏上新书",
+        "s_taizu": "命刊板颁行"
+      },
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294",
+        "v332_song1",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v333_obj_law"
+      ]
+    },
+    {
+      "id": "v333_gao_transfers",
+      "title": "高继冲陪郊后调武宁军节度",
+      "year": "建隆四年十一月（963）",
+      "sortYear": 963,
+      "category": "政治",
+      "kind": "历史事件",
+      "body": "高继冲请求赴京参加南郊礼，经许可后举族入朝。礼毕，宋授他武宁军节度使，镇徐州，江陵改由宋任用的官员掌管。",
+      "impact": "二月江陵纳土与岁末由荆南改镇武宁相隔数月。高氏在宋廷续任与地方军府归宋同时可见。",
+      "people": [
+        "fd_jn_jichong",
+        "s_taizu"
+      ],
+      "peopleRoles": {
+        "fd_jn_jichong": "离江陵调武宁",
+        "s_taizu": "改授徐州职位"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "objects": [
+        "v333_obj_jingnan"
+      ]
+    },
+    {
+      "id": "v333_era_change",
+      "title": "宋太祖南郊合祭后改元乾德",
+      "year": "建隆四年十一月16日（963）",
+      "sortYear": 963,
+      "category": "文化",
+      "kind": "历史事件",
+      "body": "赵匡胤在南郊合祭天地，以祖考配享，礼毕颁赦并改元乾德。参加郊礼的旧地方君长包括高继冲。",
+      "impact": "《宋史》与《长编》常以乾德元年总题963年。具体诏令在十一月，前期书表仍可使用建隆四年。",
+      "people": [
+        "s_taizu",
+        "fd_jn_jichong"
+      ],
+      "peopleRoles": {
+        "s_taizu": "主郊祀并颁改元诏",
+        "fd_jn_jichong": "入京应礼"
+      },
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar"
+      ],
+      "objects": [
+        "v333_obj_ritual",
+        "v333_obj_jingnan"
       ]
     }
   ],
@@ -253792,6 +254697,204 @@
         "v332_old120",
         "v332_tomb",
         "v43s_ss003"
+      ]
+    },
+    {
+      "id": "v333_obj_capital",
+      "title": "李璟去了洪州，李煜为什么留在金陵",
+      "subtitle": "南唐的两个都城与一次继位",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么另营南都\n\n割让江北以后，金陵与后周新得州县隔江相望。李璟把洪州升为南昌府、营建南都，因为那里在长江上游，离江北前线较远。群臣中多有异议，唐镐支持迁都。议论起于后周末年，实际迁移发生在宋已开国之后。\n\n监国的人在哪里处理政务\n\n961年，李璟命吴王李从嘉为太子，留监国，严续与汤悦参与留守政务。李璟抵南都时，随行宫府、官署和民役挤在原有城市空间里。史籍说宫城与营署腾挪困难，随行群臣多想回去。迁都带来的题目既有对岸军情，也有地方能容纳多少机构。\n\n两部书怎样给嗣位分月\n\n李璟在六月卒于南都。《新五代史》将继位与六月之卒连叙，《续资治通鉴长编》明列七月梓宫归金陵，接叙李从嘉在金陵嗣位并改名煜。李煜在父丧后议礼、任官，双方使者仍循周宋定下的朝贡关系来往。",
+      "note": "",
+      "people": [
+        "fd_nt_jing",
+        "fd_nt_yu"
+      ],
+      "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_obj_salt",
+      "title": "徐宿四州为什么改用河东池盐",
+      "subtitle": "盐源、运费与淮南仓粮",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么盐要从上游配给\n\n徐、宿、郓、济原用海盐，从产地溯流水运，运费偏高。建隆二年诏改给安邑、解县两池盐。沿河州县买到的官盐，取决于官定销售地、可用的运输线路与仓场安排。\n\n蚕盐和普通买盐有什么分别\n\n编年史称蚕盐由官府先给，养蚕事毕，农户可随夏秋赋租缴绢折付。转卖入城另有禁限。宋初先调整盐禁和酒麴处罚，次年再定若干数额。地方食盐价格和役费还要看各地簿籍。\n\n谁来给饥民调粮\n\n沈义伦归自吴越，见扬、泗等处饥馑，请用军储贷民，待秋收再偿。主管官员担心再次歉收后无法还贷，皇帝令开仓。常年盐运与临时赈贷都离不开运输和仓储，使用的科目和偿付办法各有制度。",
+      "note": "",
+      "people": [
+        "s_taizu"
+      ],
+      "sources": [
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_obj_jingnan",
+      "title": "宋军说借道江陵，高继冲如何应对",
+      "subtitle": "襄阳会兵、进入江陵和交籍",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "借路是怎样提出的\n\n周保权向外请援后，宋遣慕容延钊、李处耘领军，会兵于襄阳，借道江陵并要求供应薪水。高继冲先愿在百里外供军，后来接受使者再议的要求。孙光宪倾向交土，李景威想据险设伏。\n\n军队何时到了城里\n\n《长编》详述李处耘先率轻骑驰至，分据城内要地。高继冲在城外还等主帅慕容延钊。《宋史》概括为犒师、开门纳军。两处记载详略不同，此后都有高氏奉表纳土、宋设巡检的记录。\n\n地图变色以后，谁还在原任\n\n宋从荆、归、峡三州接收十七县。高继冲最初仍有军职和节度名号，后来调武宁。宋史另记州县官一度留任，清点钱帛刍粮、赐发符印、迁置高氏族人各有后续。",
+      "note": "",
+      "people": [
+        "fd_jn_jichong",
+        "fd_jn_baoxu",
+        "s_taizu"
+      ],
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_obj_hunan",
+      "title": "从潭州争位到朗州易手，周保权为何两次用兵",
+      "subtitle": "张文表、杨师璠和宋军南下",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么求援\n\n周行逢病死，年少的周保权在朗州接军府。衡州刺史张文表沿戍兵调动路线进潭州，杀留后廖简。周保权遣杨师璠攻潭，又向荆南及宋求兵。\n\n张文表已败，为何援军继续向南\n\n张文表为周保权部所执杀。宋军接收江陵后继续进兵。朗州的李观象主张归宋，张从富等则阻宋使，拆桥沉船塞路。首领最初请援、牙将后来拒战，反映军府内的选择并不一致。\n\n居民后来怎样回来\n\n宋军沿洞庭湖口和澧水方向分进，朗州守军焚城，并驱迫居民离城。宋廷入城后改派官员，随后赦减部分罪、免欠税、许归农，并令收复的被掠人口归还。汪端等仍在活动，战后恢复延续了数月。",
+      "note": "",
+      "people": [
+        "v330_zhou_xingfeng",
+        "v333_zhou_baoquan",
+        "s_taizu",
+        "fd_jn_jichong"
+      ],
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_obj_farm",
+      "title": "荆湖易手后，谁可以归农",
+      "subtitle": "留任、撤兵、耕牛和夏租",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "兵籍里先问去留\n\n963年，宋令荆南老兵可以自便。后来对愿意务农的军士另有安置，官府可修葺屋舍，给耕牛和种粮。选择留军者分隶复州、郢州为剩员。军事归降之后，军户仍要选择生计。\n\n潭州和江陵分别停了哪些征收\n\n接管荆南、潭州、朗州后，宋下令豁免部分多年欠税。就当年，湖南有茶税减免，潭州诸县停无名配敛，荆南部分夏税减半，朗州所属另免夏租。这些措施有州县范围和年限。\n\n搬来的官员与原在州里的官员\n\n荆南部分州县官暂留原职。潭州由吕余庆权知州事，朗州亦有权知州官，之后还要补城、浚壕，应对汪端的再次进兵。围城解除、治安恢复与民户复耕发生在不同阶段。",
+      "note": "",
+      "people": [
+        "s_taizu",
+        "fd_jn_jichong",
+        "v333_zhou_baoquan"
+      ],
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "id": "v333_obj_ritual",
+      "title": "一幅祭器图怎样从后周议到北宋",
+      "subtitle": "聂崇义、尹拙与官定礼器",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么要把器物画出来\n\n郊庙中各类祭器长期按前官留式制作。柴荣命聂崇义考查旧图与礼书，图示器型，供有司制作和比较。到了宋初，聂崇义把多种礼图汇编为二十卷，再呈朝廷。\n\n为什么还要问釜与镬\n\n尹拙对器型和祭玉尺寸提出异议。关于炊器，尹拙依旧图保留釜，聂崇义据经拟用镬。有司比较《周礼》《仪礼》《诗》等，讨论两器并图并在鼎下示镬。窦仪参加裁定，图文变成实际礼器之前经历了多次校议。\n\n奏进年份如何写\n\n《长编》记建隆二年五月来上（961年），《宋史》聂崇义传记建隆三年四月（962年）表上。两个条目都写奏后交尹拙等参议，并非两套仪器已分别造好。现存较晚的版本可以看到布局和注解，不能据印本直接判断早期奏稿的形貌。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "s_taizu",
+        "v333_nie_chongyi",
+        "v333_dou_yi"
+      ],
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v332_c294"
+      ]
+    },
+    {
+      "id": "v333_obj_book",
+      "title": "新定三礼图",
+      "subtitle": "南宋镇江府学刻本　中国国家图书馆藏",
+      "hasReadingSections": true,
+      "isTopic": false,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "馆藏版本可以定到哪一年\n\n第一批国家珍贵古籍名录第00277号著录《新定三礼图》二十卷，由聂崇义集注。国图所藏是1175年镇江府学刻公文纸印本，有钱谦益跋。它是南宋印本，与北宋的成书和奏进相隔二百余年。\n\n图解给读者什么信息\n\n三礼图把礼书中的器物、服制和仪式位置画出，图旁或附解释。读时先看制作者将形制放在怎样的祭祀、典礼情境下，再看采用了哪些注经旧说。当时对具体尺度和器名仍可辩论。\n\n公文纸怎样帮助认识版本\n\n以既有公文纸印书，说明了存世纸叶有自身的材料史。刻板、印刷和后世收藏留下的跋语，要和聂崇义编撰文字区分。名录所载年代直接指向这部镇江府学印本。",
+      "note": "",
+      "people": [
+        "v333_nie_chongyi",
+        "v333_dou_yi"
+      ],
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
+      ]
+    },
+    {
+      "id": "v333_obj_law",
+      "title": "从后周刑统到宋刑统，州县怎样用新法书",
+      "subtitle": "按事分类、折杖法与刊版发放",
+      "hasReadingSections": true,
+      "isTopic": true,
+      "symbol": "text.book.closed",
+      "dynasties": [
+        "five_dynasties",
+        "song_liao_xia_jin"
+      ],
+      "body": "为什么已有刑统还要重编\n\n后周显德五年颁二十一卷刑统。宋初有人上书认为旧书仍繁难，窦仪提出详定，苏晓等同修。新书以既有律疏为基础，按事聚合与之相关的条文，也另上编敕。州县判案发生疑义，可以按同类条文检索。\n\n折杖如何影响应服的刑\n\n建隆四年已有新定折杖格。笞、杖、徒和部分流刑按轻重改用规定次数的杖责。徒刑受责后免服原徒役，一般流刑仍要配役一年，加役流另有三年。死罪、当赎、上请等须按另有程序处理。\n\n同日奏书，如何颁到州县\n\n《宋史》把颁书列在七月己卯。《长编》在同日记窦仪等上重定刑统三十卷、编敕四卷，并奉命刊板模印。编敕和刑统同时呈上，各有卷数。书志与编年互证官定文本，传世抄刻本属于另一个版本问题。",
+      "note": "",
+      "people": [
+        "fd_chairong",
+        "s_taizu",
+        "v333_dou_yi"
+      ],
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294"
       ]
     }
   ],
@@ -291943,7 +293046,14 @@
         "v43s_ss155",
         "v332_long1",
         "v332_song1",
-        "v332_song484"
+        "v332_song484",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294"
       ],
       "sections": [
         {
@@ -292063,6 +293173,38 @@
             "v332_long1",
             "v332_song1",
             "v332_song484"
+          ]
+        },
+        {
+          "id": "s_taizu_v333_extension",
+          "title": "从令军镇纳土到让官民使用新规章",
+          "text": "南路先由襄阳集兵，接管江陵，再沿水陆入湖南。两地既平，朝廷任巡检及权知州官，又为军士定去留，为部分民户减欠税和科派，向澧、朗颁量衡。与此同时，京城在按罪等第更定折杖，令窦仪等刊印刑统，商量礼图与郊礼。地方接管与朝廷典章都有各自的时间点。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_jn_jichong",
+            "v333_zhou_baoquan",
+            "v333_dou_yi",
+            "v333_nie_chongyi"
+          ],
+          "events": [
+            "v333_raise",
+            "v54_reign_fd_jn_jichong_b",
+            "v333_langzhou",
+            "v333_demobilize",
+            "v333_weights",
+            "v333_law_code",
+            "v333_era_change"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1",
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294"
           ]
         }
       ]
@@ -332145,6 +333287,34 @@
             "v332_old120",
             "v332_xin12"
           ]
+        },
+        {
+          "id": "fd_chairong_v333_extension",
+          "title": "后周的礼图与刑统怎样流入宋朝",
+          "text": "柴荣令礼官考订祭器并绘图，又令整理旧的律令、格敕，使按事查书更方便。聂崇义的旧图后来在宋廷由尹拙、窦仪等评议，后周颁过的刑统也经同一批时代相近的官员重定。柴荣时的操作、宋初修定和今存印本，可以依各自年代阅读。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "v333_dou_yi",
+            "s_taizu"
+          ],
+          "events": [
+            "v332_ritual_plan",
+            "v332_criminal_code",
+            "v333_ritual_submission",
+            "v333_law_code"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294"
+          ]
         }
       ],
       "sources": [
@@ -332169,7 +333339,15 @@
         "v332_old119",
         "v332_liao",
         "v332_old120",
-        "v332_xin12"
+        "v332_xin12",
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research"
       ]
     },
     {
@@ -333602,6 +334780,24 @@
             "v332_xin62",
             "v332_coin"
           ]
+        },
+        {
+          "id": "fd_nt_jing_v333_extension",
+          "title": "两都如何分工，最后怎样行治丧",
+          "text": "先将洪州升作南都，实际迁去时留从嘉在金陵为太子监国。群臣对洪州官署和营廨拥挤有所怨虑，迁都未久李璟即病故。梓宫从洪州归金陵，南唐请复帝号，后葬在南京江宁的顺陵。洪州、金陵及陵墓各自留下迁都和礼仪的证据。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_nt_yu"
+          ],
+          "events": [
+            "v333_court_south",
+            "v54_reign_fd_nt_jing_b"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_xin62",
+            "v332_song1"
+          ]
         }
       ],
       "sources": [
@@ -333635,7 +334831,9 @@
         "v332_c294",
         "v332_old118",
         "v332_xin62",
-        "v332_coin"
+        "v332_coin",
+        "v333_long2",
+        "v332_song1"
       ]
     },
     {
@@ -333762,6 +334960,25 @@
             "v54_new",
             "v54_zztj"
           ]
+        },
+        {
+          "id": "fd_nt_yu_v333_extension",
+          "title": "继位之初，为什么要把屯田交还州县",
+          "text": "李从嘉监国时留在金陵，南都去世的李璟后来归葬江宁。继位后他更名李煜，尊母、册后，重排严续、汤悦等职任，向宋修贡，又结束屯田务单独收租的办法。原属屯田的租仍随常赋交给州县，县官领到一定比例。这些举措可与其词名并读，看到他首先需要办理的是治丧、州县收入和对宋关系。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_nt_jing",
+            "s_taizu"
+          ],
+          "events": [
+            "v54_reign_fd_nt_yu_a",
+            "v333_fields"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_xin62",
+            "v332_song1"
+          ]
         }
       ],
       "sources": [
@@ -333770,7 +334987,10 @@
         "v54_zztj",
         "v54_kaogu",
         "v54_chnm",
-        "v54_wudaihuiyao"
+        "v54_wudaihuiyao",
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
       ]
     },
     {
@@ -334293,121 +335513,140 @@
     },
     {
       "person": "fd_jn_jichong",
-      "title": "高继冲：荆南末主",
-      "dek": "宋军借道时归降，荆南结束。",
+      "title": "高继冲：江陵如何由荆南归入宋朝",
+      "dek": "继叔父高保勖掌江陵，宋军借道时奉表纳三州，后改镇武宁。",
       "sections": [
         {
-          "id": "fd_jn_jichong-v54-1",
-          "title": "身份、时间与政权",
-          "text": "高继冲在962—963进入荆南的统治序列，史籍常以“荆南末主”标识其身份。现有资料最醒目的线索是“宋军借道时归降，荆南结束”。这段在位时间只表示高继冲在本政权内部的先后位置，不等于同一时期各地都承认荆南的君主名号。阅读高继冲时，应同时核对实际控制范围、对外称号和向其他政权使用的礼仪，避免把称帝、称王或节度使名义混成一种权力。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_jn_jichong_v333_1",
+          "title": "从高保融的儿子到叔父的继任者",
+          "text": "高继冲是高保融长子。祖父高从诲与父辈从中原王朝领荆南节钺，实际控制江陵及荆、归、峡等州。高保融在960年去世时，继任的是其弟高保勖。高保勖病危，梁延嗣建议将军府再交回高保融一支。高继冲先权理内外军政，到宋建隆四年正月收节度官告。少年一代虽承袭家族土地，也需要江陵僚佐支持和宋廷册授。高保勖在兄长治军时已多年判内外军。子承父、叔承兄和再交给侄儿分别发生，解释了支系承继为何没有固定的一条线。",
           "kind": "史实与解读",
-          "events": [
-            "v54_reign_fd_jn_jichong_a"
-          ],
           "people": [
             "fd_jn_jichong",
-            "fd_jn_baoxu"
+            "fd_jn_baorong",
+            "fd_jn_baoxu",
+            "s_taizu"
+          ],
+          "events": [
+            "v54_reign_fd_jn_jichong_a",
+            "v333_gao_appointed"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         },
         {
-          "id": "fd_jn_jichong-v54-2",
-          "title": "决定发生在什么结构中",
-          "text": "与高继冲直接相关的节点是962年的“高继冲进入统治序列”。宋军借道时归降，荆南结束。在这项变化中，高继冲的可确认身份是本政权在位者或前任；高继冲的个人决定要经过荆南的军队、宫廷或官僚网络才会产生后果。高继冲所对应的结果是：短期统治与并行政权必须放回本地军政网络理解，不拼接成全国单线帝序。 因此，解释高继冲既不能把结果全归于性格，也不能用制度二字抹去个人在具体时刻的选择。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_jn_jichong_v333_2",
+          "title": "军府为什么要听不同僚佐的意见",
+          "text": "按《长编》，高继冲请孙光宪掌刑政和赋役，梁延嗣负责兵事调度。湖南兵乱时，宋军请求借道且索行军薪水。高继冲先提议到离江陵较远处供军，以免百姓惊惧。需要他决断的事项有是否让军队穿行、怎么备食、由谁去探听军情。各事项牵涉地方财货、兵力和城防，委托僚佐仍要由节度使定进退。当时江陵先遣人回报湖南消息，再接到宋朝发水兵的诏书。地方军府对朝廷名义上的臣属与何时准大队入城，是持续协商的两件事。",
           "kind": "史实与解读",
-          "events": [
-            "v54_reign_fd_jn_jichong_a"
-          ],
           "people": [
             "fd_jn_jichong",
-            "fd_jn_baoxu"
+            "s_taizu",
+            "v333_zhou_baoquan"
+          ],
+          "events": [
+            "v333_raise",
+            "v333_gao_appointed"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         },
         {
-          "id": "fd_jn_jichong-v54-3",
-          "title": "哪些材料能够作证",
-          "text": "与高继冲同时代的证据包括江陵城址、水陆交通遗迹、墓葬和区域出土器物。这些材料能够检验城市、财政、交通、信仰和消费环境，但多数并非高继冲本人使用或下令制作的遗物。把文献中的高继冲行动与考古层位、器物年代相互校核时，只能说明彼此支持到什么程度；没有出土地点或可靠递藏的器物，不能仅凭风格附会到高继冲。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_jn_jichong_v333_3",
+          "title": "李景威与孙光宪各凭什么判断",
+          "text": "李景威料宋军会乘机取江陵，愿以少数兵在荆门险处埋伏。孙光宪则判断北宋攻下湖湘后不会交还这段通路，主张先封好府库、交出疆土。《长编》记高继冲先遣梁延嗣等犒军、兼查军势。两种主张在史书里通过对话保存，能从地理、兵力和后续进军理解争论，却无法断定逐句为现场记录。孙光宪此前已在江陵办理军府文事。州内兵力难以同时防荆门、渡口和城邑，江陵又在通往长江上游的水运线上。",
           "kind": "史实与解读",
-          "events": [
-            "v54_reign_fd_jn_jichong_a"
-          ],
           "people": [
             "fd_jn_jichong",
-            "fd_jn_baoxu"
+            "s_taizu"
+          ],
+          "events": [
+            "v333_raise",
+            "v54_reign_fd_jn_jichong_b"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         },
         {
-          "id": "fd_jn_jichong-v54-4",
-          "title": "把人物放回区域社会",
-          "text": "高继冲不能只由“宋军借道时归降，荆南结束”这一句概括。其统治时段标作962—963，这是定位政权先后的坐标，不表示当时全中国只有一条共同帝序。对高继冲的评价应先核对即位方式、实际控制范围和权力终结，再讨论道德褒贬；宋军借道时归降，荆南结束只是其中最醒目的节点。\n\n荆南疆域不大，却控制江陵这一长江中游交通节点。高氏向相邻强权反复称臣、接待使者并维持转运，不应简单理解为反复无常，而是小国在后梁、后唐、楚、南唐和宋之间求存的现实策略。江陵的价值来自水陆交通、商旅和信息汇集，也意味着军队借道与大国施压会迅速传到本地。963年高继冲归宋减少了全面攻城的破坏，但权力、军队和税收体系仍经历重新编组。\n\n把高继冲放回区域社会，还要区分三层后果：宫廷和军队怎样作出选择，州县与地方家族怎样执行或抵抗，税役、迁徙和战争又怎样落到普通人身上。正史擅长记录废立、征伐和君臣言论，却很少连续呈现家庭生计；器物、墓葬、碑刻与地方材料可以补充观察，也不能由一件精美遗物反推整个社会繁荣。\n\n因此，高继冲的长期意义不在给荆南贴上“兴”或“亡”的单一标签，而在辨认个人选择受到哪些军政结构约束，又给既有区域网络带来什么改变。能够确认的事实、基于多种材料的解释与后世形成的评价应分层陈述；材料没有回答的部分，应保留空白而不是用传说补齐。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_wudaihuiyao",
-            "v122_cssn_military"
-          ],
+          "id": "fd_jn_jichong_v333_4",
+          "title": "宋军进城与高氏奉表有什么先后",
+          "text": "《长编》载李处耘以轻骑先到江陵北面，在高继冲等待主帅时入城并占要处。高继冲陪慕容延钊入城后，交印并遣人奉表。《宋史》较简，记高氏犒师、开门、纳土。两书可互证江陵易手以及所报荆、归、峡三州十七县。不能把借道谈判与双方已经交割府库压成同一个决定。从军队占领到朝廷收上表册，前线军官掌握城门和街巷，后来的巡检及州县官才据分派的公文办公。",
           "kind": "史实与解读",
-          "events": [
-            "v54_reign_fd_jn_jichong_a"
-          ],
           "people": [
             "fd_jn_jichong",
-            "fd_jn_baoxu"
+            "s_taizu",
+            "v333_zhou_baoquan"
+          ],
+          "events": [
+            "v54_reign_fd_jn_jichong_b"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         },
         {
-          "id": "fd_jn_jichong-v54-5",
-          "title": "史书如何塑造人物",
-          "text": "高继冲所属的荆南主要依靠《新五代史》十国世家、《资治通鉴》及相关制度、考古材料互校。中原王朝编成的史书常从统一后的正统秩序回看地方政权，对高继冲的称号、礼仪和兴亡评价可能带有立场。关于高继冲，本文保留可核对的年代与行动，把史家评论视为解释对象，不将亡国结局倒推成所有早期选择都必然失败。",
-          "sources": [
-            "v54_old",
-            "v54_new",
-            "v54_zztj",
-            "v54_chnm",
-            "v54_kaogu",
-            "v54_wudaihuiyao"
-          ],
+          "id": "fd_jn_jichong_v333_5",
+          "title": "交出军府之后哪些人改任",
+          "text": "高继冲登记刍粮、钱帛等财货。梁延嗣改复州防御使，孙光宪知黄州，王仁赡奉命管荆南，又重新发给符印。部分原州县官留下处理日常政务，高氏的一些亲属迁至开封。愿归农的荆南军士获屋舍和种粮等安排，愿留者分隶复、郢。人的安置比城门交接持续更久。高保绅等人赴朝后，宋在京师给居宅。返回当地任官、改任外州、在京城居住，是高氏亲属和旧吏面临的不同选择。",
           "kind": "史实与解读",
-          "events": [
-            "v54_reign_fd_jn_jichong_a"
-          ],
           "people": [
             "fd_jn_jichong",
-            "fd_jn_baoxu"
+            "s_taizu"
+          ],
+          "events": [
+            "v54_reign_fd_jn_jichong_b",
+            "v333_relief",
+            "v333_demobilize"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "fd_jn_jichong_v333_6",
+          "title": "从江陵之主到徐州节度使",
+          "text": "高继冲请求赴京陪祭，宋准其举族入朝。南郊礼后，朝廷让他从江陵移任武宁军节度使，镇徐州。当地政务委托僚佐，开宝六年他去世，宋廷命官护丧。《宋史》将他写在荆南高氏世家，由何处领节度及当地府库能否独立决定，两段生涯应分别理解。高继冲在江陵时承接的是家族世守并可奉表交纳疆土的军府，徐州职任则是宋朝新颁的一道任命。",
+          "kind": "史实与解读",
+          "people": [
+            "fd_jn_jichong",
+            "s_taizu",
+            "fd_jn_baorong"
+          ],
+          "events": [
+            "v333_gao_transfers",
+            "v333_era_change"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         }
       ],
       "sources": [
-        "v54_old",
-        "v54_new",
-        "v54_zztj",
-        "v54_chnm",
-        "v54_kaogu",
-        "v54_wudaihuiyao"
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
       ]
     },
     {
@@ -495903,7 +497142,10 @@
         "v329_xin66",
         "v330_song483",
         "v331_c293",
-        "v331_old116"
+        "v331_old116",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
       ],
       "sections": [
         {
@@ -496058,6 +497300,27 @@
             "v331_c293",
             "v330_song483",
             "v331_old116"
+          ]
+        },
+        {
+          "id": "v330_zhou_xingfeng_v333_extension",
+          "title": "从大饥开仓到病中托付武平军",
+          "text": "周行逢在潭州赈饥，继掌朗州后仍差部属镇守衡州、永州一带。病重时以年幼的周保权托付军吏，并嘱防张文表擅兵。此后观察判官与部将对是否接受宋军进城意见分裂。制度、人物与军镇之间的相互牵制，在他死后可循连月的军报、使者与军队进路追踪。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_zhou_succession",
+            "v333_wenbiao",
+            "v333_langzhou"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
           ]
         }
       ]
@@ -497180,6 +498443,448 @@
             "v332_c294",
             "v332_old119",
             "v332_liao"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v333_zhou_baoquan",
+      "title": "周保权：武平军最后一任节度使",
+      "dek": "少年继周行逢掌朗州，遣兵与张文表交战，又向宋请援。朗州失守后赴开封获赦。",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ],
+      "sections": [
+        {
+          "id": "v333_zhou_baoquan_v333_1",
+          "title": "父死时接过的是怎样的军镇",
+          "text": "周行逢从武陵地方军起家，先掌潭州，后在朗州受武平节度。宋初周氏仍治潭、朗及附近州军，名义上受宋朝授节，军队、税粮与任官多由军府组织。周行逢病重，使将吏辅佐年约十一岁的保权。他继承的是一套有原任官员、驻军和兵粮的军政秩序，若干分守各州的旧将已经任事多年。周保权年幼接掌军府，先以副使权知朗州，朝廷颁下节度任命又是下一步。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "v330_zhou_xingfeng",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_zhou_succession",
+            "v331_zhou_wuping"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v333_zhou_baoquan_v333_2",
+          "title": "衡州旧将怎么进了潭州",
+          "text": "张文表是周行逢等逐走南唐军时的旧将，后来守衡州。更换永州守军的部队经过衡阳，他裹挟这支部队北上，突入潭州并杀廖简。周保权命杨师璠反攻，并向荆南、宋廷分别请援。宋史中有廖简饮宴误警的细节，官军驻地的转手及周氏急调援兵则两书均详。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "v330_zhou_xingfeng",
+            "fd_jn_jichong",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_wenbiao",
+            "v333_emissary"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v333_zhou_baoquan_v333_3",
+          "title": "为何张文表被杀仍有宋军南下",
+          "text": "朝廷先遣赵璲到潭、朗宣谕，后命慕容延钊等在襄阳集兵。杨师璠先后与张文表交战，将其俘获，文表被武平军所杀。宋已经掌控江陵，仍继续进军。李观象以两处军镇过去互为支援为由劝周保权归宋。张从富等却拒绝，拆断桥梁、沉船、伐木堵路。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "s_taizu",
+            "fd_jn_jichong"
+          ],
+          "events": [
+            "v333_tan_recovers",
+            "v54_reign_fd_jn_jichong_b"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v333_zhou_baoquan_v333_4",
+          "title": "朗州城破前后，幼主去了哪里",
+          "text": "宋军一支沿三江口进岳州，另一支向澧水、朗州推进。朗州诸将先败散，焚毁民屋与粮仓，驱迫居民入山。汪端挟周保权及家属出走。《长编》记在水南寺舍附近搜获，列传另有藏身山洞之说。可确定的结果是原军府失去主帅、宋设官治州，而先前部将尚有余部在外。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_yuezhou",
+            "v333_langzhou"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v333_zhou_baoquan_v333_5",
+          "title": "赴开封后为何还会领军职",
+          "text": "周保权至开封上章，宋太祖赦免并授右千牛卫上将军，又命修整朗州设在京城的旧邸。周保权此前领的是有辖境的武平节度，此后由宋朝另授卫职。到太宗初年，《宋史》还记他知并州，重新承担外地职事，但驻地、军队与家族旧镇均已重新组合。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "s_taizu",
+            "s_taizong"
+          ],
+          "events": [
+            "v333_zhou_arrives"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        },
+        {
+          "id": "v333_zhou_baoquan_v333_6",
+          "title": "湖南接管和恢复民生怎样分开",
+          "text": "赵匡胤命吕余庆权知潭州，地方又有给符印、罢无名配敛、减茶税和夏租的措施。汪端事后仍试图攻朗州，宋增筑州城、疏浚壕沟。数处州县恢复的速度难以同日而论。与周氏官员、府库的去处并读，可以看见旧军府退出后，州城防御和农时又怎样联系起来。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_zhou_baoquan",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_relief",
+            "v333_tea",
+            "v333_extra_tax"
+          ],
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v333_nie_chongyi",
+      "title": "聂崇义：五代、宋初礼学家，《新定三礼图》集注者",
+      "dek": "经历后汉、后周与北宋，校经、定礼、绘制郊庙器物图，并参与宋初礼器争议。",
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v332_c294"
+      ],
+      "sections": [
+        {
+          "id": "v333_nie_chongyi_v333_1",
+          "title": "从国学校书到礼器定制",
+          "text": "聂崇义是洛阳人，年轻时以三礼学入仕。后汉乾祐年间已为国子《礼记》博士，参与校订《公羊春秋》，在国学刊板。柴荣时历国子司业，兼太常博士。国子监重讲解经籍，太常主管祭礼等事，同一位官员可以把多年校经的工夫用到礼官要操作的图样上。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_ritual_plan"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        },
+        {
+          "id": "v333_nie_chongyi_v333_2",
+          "title": "柴荣为什么要求有可照做的图",
+          "text": "郊庙祭器从前由有司参照相传做法制作，年代远了会失去统一依凭。柴荣命他绘画考释，显德四年已见奏上，并命重作。国史又记后来命他与窦俨等检定祭玉。《周礼》有器名，《仪礼》保存使用场景，旧图又来自不同年代，官员须仔细处理三方面证据之间的差距。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "fd_chairong",
+            "v333_dou_yi"
+          ],
+          "events": [
+            "v332_ritual_plan",
+            "v333_ritual_submission"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        },
+        {
+          "id": "v333_nie_chongyi_v333_3",
+          "title": "祭宗庙一定要有迁出的神主吗",
+          "text": "有人认为周庙还没有祧室，暂不适合举行禘祫大祭。聂崇义举魏、刘宋、梁几朝例子，说明早期宗庙同样有合祭和禘礼，并申述按时追祭祖先的一套解释。朝廷采纳意见。争议背后是新王朝的祖先序列如何配上较早朝代遗下来的典礼规范。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_ritual_plan"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        },
+        {
+          "id": "v333_nie_chongyi_v333_4",
+          "title": "为什么量祭玉还会争到经文出处",
+          "text": "图书进宋廷后，尹拙等奉诏商量，举证祭玉尺度与旧图不同。聂崇义引用《周官》及诸家书回应。张昭等继续对读《周礼》、旧礼图与梁代礼家文献，窦仪讨论诸说并作裁定。诸臣辨尺寸时，同时在问一种尺度是古经所说、注家推衍，还是近朝沿用的制作习惯。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "v333_dou_yi",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_ritual_submission"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        },
+        {
+          "id": "v333_nie_chongyi_v333_5",
+          "title": "奏进究竟发生在哪一年",
+          "text": "《续资治通鉴长编》在建隆二年五月记来上，《宋史》聂崇义传在建隆三年四月记表上。两书都接着说有司复议。其本人图书、尹拙驳议、聂崇义答义和窦仪编次材料各有卷数，只看一个卷数容易把主稿与评议混为一谈。现存国图印本可供阅读，不能还原礼部当日收到的手稿。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "v333_dou_yi"
+          ],
+          "events": [
+            "v333_ritual_submission"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        },
+        {
+          "id": "v333_nie_chongyi_v333_6",
+          "title": "怎样从南宋印本读到北宋礼学",
+          "text": "镇江府学于1175年刊行的《新定三礼图》保存二十卷本，今藏国家图书馆。南宋读者面对的图文布局出自后来的生产和传播。读这部书可以追查宋人如何解释先秦礼器、如何据经画图。要判断当时宫廷实际用了何种器物，还要对照祭仪记录、出土器物或贡造清单。后来的读者从图上看到的是宋儒的解释传统，仍需留意作者把哪类典籍作为证据。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_nie_chongyi",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_ritual_submission",
+            "v333_era_change"
+          ],
+          "sources": [
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print",
+            "v332_c294"
+          ]
+        }
+      ]
+    },
+    {
+      "person": "v333_dou_yi",
+      "title": "窦仪：后周礼官、宋初大理寺长官",
+      "dek": "曾改定周代贡举制度，参议礼图，主持详定宋刑统与编敕。",
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294",
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
+      ],
+      "sections": [
+        {
+          "id": "v333_dou_yi_v333_1",
+          "title": "后晋军府中的文职如何参与边事",
+          "text": "窦仪是蓟州渔阳人，后晋登进士第，任景延广幕中的记室与从事。《宋史》记杨光远引契丹骑兵渡河时，他从景延广所在镇赴朝传报，陈说博州渡的防守。文书官不仅起草章奏，也承担实地打听形势、汇总信息和说明军情的职责。《宋史》载当时颜衎命他驿行入奏，指出两支兵马会合将危及河南。朝廷后派李守贞等控制要地。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi"
+          ],
+          "events": [
+            "v327_qingzhou_messenger"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ]
+        },
+        {
+          "id": "v333_dou_yi_v333_2",
+          "title": "贡举为什么既要定及格，也要定落第",
+          "text": "后周窦仪权知贡举，面对前榜覆试报落问题，提出改科目、限定省卷内容、定帖经对义成绩、分落第等级。落第等级关系下一年能否再试，判试结果也可能追责地方解试官。科举是文官取士制度，试章落到州府后即涉及选送、复考与责任。比如进士递交的省卷须交足规定数量，神道碑志不计在内。官方凭这些文卷了解应试者的写作能力。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi",
+            "fd_chairong"
+          ],
+          "events": [
+            "v331_exam_change"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ]
+        },
+        {
+          "id": "v333_dou_yi_v333_3",
+          "title": "随军主管三司和出使南唐",
+          "text": "后周征淮南，窦仪曾判行在三司。军需未能接续，世宗欲予问责，范质为之解救。恭帝时他奉使南唐，史书记对方因雨雪希望在廊下受诏，窦仪以奉命礼仪等候改日作答，最后在庭中行礼。前线供给与使节外交都用文官，所需的判断不同。传记在同一段记行在三司、河南府和出使职事，可以追踪窦仪在军费、地方官署与礼仪之间怎样历任。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi",
+            "fd_nt_jing",
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_salt_supply"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ]
+        },
+        {
+          "id": "v333_dou_yi_v333_4",
+          "title": "两位礼家的争议为何由他裁定",
+          "text": "宋廷得到聂崇义的图，命尹拙等复议。意见集中在祭玉应依哪个古注、尺寸如何，及釜、镬的图法。窦仪受命审阅两方答辩，逐条增损，以供朝廷取舍。礼官的工作可以沿编图、驳议、记录修改及官定实施四个步骤去读。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi",
+            "v333_nie_chongyi",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_ritual_submission"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ]
+        },
+        {
+          "id": "v333_dou_yi_v333_5",
+          "title": "旧书已经颁行，为何还要重修刑统",
+          "text": "显德刑统已给州县使用，宋初有官员上书称部分条文科目繁细。窦仪以判大理寺身份建议重定，和苏晓等校订三十卷刑统、四卷编敕。宋廷命刊印。编书要让审案者按同类规条找到条文，同时处理既有律疏及后来制敕的层次。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi",
+            "s_taizu",
+            "fd_chairong"
+          ],
+          "events": [
+            "v332_criminal_code",
+            "v333_law_code"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ]
+        },
+        {
+          "id": "v333_dou_yi_v333_6",
+          "title": "刑统与折杖格怎样一起读",
+          "text": "张昭等于三月奏定折杖等第，经允后颁行。窦仪等七月上重定刑统并编敕。前者改变笞、杖、徒、流的具体执行，后者整合供法司使用的条文，并把旧文与新敕分项。两者都在建隆四年，诏令时间与编书时间有别。窦仪在宋初还担任制诰官。赵普受相命时，范质等已罢，他主张由身兼同平章事的开封尹赵光义署敕，体现官位与签署权限的关系。",
+          "kind": "史实与解读",
+          "people": [
+            "v333_dou_yi",
+            "s_taizu"
+          ],
+          "events": [
+            "v333_law_cane",
+            "v333_law_code"
+          ],
+          "sources": [
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
           ]
         }
       ]
@@ -540601,6 +542306,148 @@
         "v332_song1",
         "v332_song484"
       ]
+    },
+    {
+      "from": "fd_jn_jichong",
+      "to": "fd_jn_baorong",
+      "role": "高继冲的父亲，前任荆南节度",
+      "inverse": "其长子，后由保勖交付军府",
+      "period": "建隆前后",
+      "note": "延续江陵小国的多方朝贡策略。",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "from": "fd_jn_jichong",
+      "to": "s_taizu",
+      "role": "出兵借道并改授高继冲武宁的宋帝",
+      "inverse": "纳荆南三州而改镇徐州的节度使",
+      "period": "建隆前后",
+      "note": "以禁军兵变建立宋朝，整合南方诸国与中央权力。",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "from": "fd_jn_jichong",
+      "to": "v333_zhou_baoquan",
+      "role": "荆南南邻请援的武平军主帅",
+      "inverse": "北邻守江陵，援军途经其境",
+      "period": "建隆前后",
+      "note": "少年继周行逢掌朗州，遣兵与张文表交战，又向宋请援。朗州失守后赴开封获赦。",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v333_zhou_baoquan",
+      "role": "先请援后被接管军府的朗州主帅",
+      "inverse": "遣援军并于其归朝后赦免授官",
+      "period": "建隆前后",
+      "note": "少年继周行逢掌朗州，遣兵与张文表交战，又向宋请援。朗州失守后赴开封获赦。",
+      "sources": [
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v333_nie_chongyi",
+      "role": "官修礼图的拟稿人",
+      "inverse": "收图后令尹拙等复议的宋帝",
+      "period": "建隆前后",
+      "note": "经历后汉、后周与北宋，校经、定礼、绘制郊庙器物图，并参与宋初礼器争议。",
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
+      ]
+    },
+    {
+      "from": "s_taizu",
+      "to": "v333_dou_yi",
+      "role": "主持详定律典的工部尚书、大理寺长官",
+      "inverse": "命刊版并颁布重定刑统的宋帝",
+      "period": "建隆前后",
+      "note": "曾改定周代贡举制度，参议礼图，主持详定宋刑统与编敕。",
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v333_nie_chongyi",
+      "role": "按旧图考订郊庙祭器的国子官",
+      "inverse": "命他绘图以便有司别造祭器的周帝",
+      "period": "建隆前后",
+      "note": "经历后汉、后周与北宋，校经、定礼、绘制郊庙器物图，并参与宋初礼器争议。",
+      "sources": [
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v332_c294"
+      ]
+    },
+    {
+      "from": "fd_chairong",
+      "to": "v333_dou_yi",
+      "role": "领后周贡举并随军判行在三司的礼官",
+      "inverse": "用其考贡举、理军需的周帝",
+      "period": "建隆前后",
+      "note": "曾改定周代贡举制度，参议礼图，主持详定宋刑统与编敕。",
+      "sources": [
+        "v333_long4",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294",
+        "v331_old115"
+      ]
+    },
+    {
+      "from": "fd_nt_jing",
+      "to": "fd_nt_yu",
+      "role": "留金陵监国并继位的儿子",
+      "inverse": "迁南都后以太子监国的父亲",
+      "period": "建隆前后",
+      "note": "文学艺术成就突出，宋军攻金陵后投降。",
+      "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
+      ]
+    },
+    {
+      "from": "fd_nt_yu",
+      "to": "s_taizu",
+      "role": "新位后继续接受其朝贡的宋帝",
+      "inverse": "其朝继续奉宋正朔的南唐国主",
+      "period": "建隆前后",
+      "note": "以禁军兵变建立宋朝，整合南方诸国与中央权力。",
+      "sources": [
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1"
+      ]
     }
   ],
   "dynasties": [
@@ -543422,6 +545269,35 @@
             "v332_obj_north",
             "v332_obj_mausoleums"
           ]
+        },
+        {
+          "id": "fd-nantang-two-capitals-961",
+          "title": "南唐两都如何分工，李煜怎样继位",
+          "text": "958年南唐交出江北，金陵距前线只一水之隔。李璟把洪州升作南昌府，在上游另营南都。961年他留下太子李从嘉监国，由严续、汤悦等处理金陵政务，自己领部分官员赴洪州。两都可以分置兵事和官署，洪州的营廨却难容随行人员，史籍记城内扩建与大批力役都难缓解这种约束。\n\n李璟六月去世于南都。《长编》在七月叙梓宫归金陵和从嘉继位，《新五代史》在六月记去世并连叙嗣位。李从嘉改名煜，重整枢密、宰辅及后宫安排，以南唐国主的名号继续和宋交聘。南唐请求恢复李璟的帝号以治丧，获宋准许。\n\n战后财政也要调整。李煜将原由屯田官另行办理的租收入归州县收纳。租仍随常赋收，只是执行者变了。定都、治丧和课税，都能帮助理解这位以词闻名的国主最初怎样接过李璟手中的政务。",
+          "sources": [
+            "v333_long2",
+            "v332_xin62",
+            "v332_song1"
+          ],
+          "readings": [
+            "v333_obj_capital"
+          ]
+        },
+        {
+          "id": "fd-jingnan-to-song-962-963",
+          "title": "江陵更主怎样牵动荆、归、峡三州",
+          "text": "高保融在960年去世后，由弟弟高保勖接管江陵。高保勖病重，又在幕僚建议下将军府交给高保融的儿子高继冲。高继冲先权知军府，次年获得宋廷授节，旧佐、族属和州县军官继续替他管理文书、河防、税粮。\n\n周保权在南边拒张文表时，向荆南和宋请援。宋军会兵襄阳，李处耘向江陵借道，要沿途准备军需。《长编》详载高继冲一方在隔远犒军、阻止宋军和交府库之间的讨论，又记骑兵先入城。《宋史》简记为犒师开门、随后奉表纳土。宋随后接收荆、归、峡三州十七县。\n\n新朝有意继续使用州县熟悉本地政务的旧官，同时添派巡检、另发符印，核查库储。高继冲仍留荆南数月，入京陪祀后才调任徐州。原军士的安置和旧高氏族人离开江陵，也都有各自的安排。",
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1"
+          ],
+          "readings": [
+            "v333_obj_jingnan",
+            "v333_obj_hunan",
+            "v333_obj_farm"
+          ]
         }
       ],
       "sources": [
@@ -543628,7 +545504,11 @@
         "v332_old120",
         "v332_xin12",
         "v332_tomb",
-        "v43s_ss003"
+        "v43s_ss003",
+        "v333_long2",
+        "v332_song1",
+        "v333_long3",
+        "v333_long4"
       ]
     },
     {
@@ -543807,6 +545687,33 @@
             "v332_obj_handover",
             "v332_obj_towns"
           ]
+        },
+        {
+          "id": "slxj-early-song-jinghu-and-codes-961-963",
+          "title": "从接收荆湖到颁新法，宋初怎样改管州县",
+          "text": "张文表据潭州后，周保权先用自己的武平军反攻，同时向外请援。宋军收荆南后继续进至洞庭湖口，三江口交战、岳州得失和朗州城破在不同时间点。旧主帅赴京授职，汪端等仍有部众，州城必须重新修防。潭州撤除旧例杂派，湖南一度免当年茶税。荆南旧军可归农或改列复、郢二州，州县还要接办复耕、屋舍和种食。\n\n宋初朝廷也在整理其他地方日常所用的规章。徐、宿等州改配解州池盐，理由涉及海盐逆水运的成本。澧、朗获颁量衡，接手当地税粮时可据官方尺度。州县恢复义仓以备歉年，是另一套与常税相连的储粮规定。\n\n规则还要靠文书传播。朝廷命窦仪等详定刑统和编敕，给法司刊板印书。此前朝廷已另发折杖格。聂崇义礼图则由后周的礼器图稿发展而来，入宋后再经尹拙等讨论。963年十一月南郊大礼后改元乾德，把恰在同一年发生的荆湖战争、版刻及礼仪放回各自日期，更容易认清新朝如何接管地方。",
+          "sources": [
+            "v333_long3",
+            "v333_long4",
+            "v330_song483",
+            "v332_song1",
+            "v333_long4",
+            "v333_song263",
+            "v333_song270",
+            "v333_law_research",
+            "v332_c294",
+            "v333_long2",
+            "v332_song431",
+            "v333_ancient",
+            "v333_ritual_print"
+          ],
+          "readings": [
+            "v333_obj_farm",
+            "v333_obj_law",
+            "v333_obj_ritual",
+            "v333_obj_book",
+            "v333_obj_salt"
+          ]
         }
       ],
       "sources": [
@@ -543866,7 +545773,17 @@
         "v332_c294",
         "v332_old119",
         "v332_liao",
-        "v332_old120"
+        "v332_old120",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v333_long2",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print"
       ]
     },
     {
@@ -555021,7 +556938,11 @@
         "s_caobin",
         "v332_han_tong",
         "v332_li_jun",
-        "v332_li_chongjin"
+        "v332_li_chongjin",
+        "fd_jn_jichong",
+        "v333_zhou_baoquan",
+        "v333_nie_chongyi",
+        "v333_dou_yi"
       ],
       "events": [
         "v43s_chenqiao",
@@ -555037,7 +556958,32 @@
         "v332_ze_relief",
         "v332_yang_resists",
         "v332_yang_falls",
-        "v332_yang_relief"
+        "v332_yang_relief",
+        "v333_gate_army",
+        "v333_salt_rules",
+        "v333_salt_route",
+        "v333_ritual_submission",
+        "v333_huai_famine",
+        "v333_zhou_succession",
+        "v333_emissary",
+        "v333_raise",
+        "v333_gao_appointed",
+        "v333_tan_recovers",
+        "v54_reign_fd_jn_jichong_b",
+        "v333_yuezhou",
+        "v333_langzhou",
+        "v333_law_cane",
+        "v333_granaries",
+        "v333_relief",
+        "v333_tea",
+        "v333_shu_defense",
+        "v333_demobilize",
+        "v333_extra_tax",
+        "v333_weights",
+        "v333_zhou_arrives",
+        "v333_law_code",
+        "v333_gao_transfers",
+        "v333_era_change"
       ],
       "sources": [
         "v43s_ss001",
@@ -555051,7 +556997,19 @@
         "v332_song1",
         "v332_song484",
         "v332_xin12",
-        "v332_old120"
+        "v332_old120",
+        "v333_long2",
+        "v333_long3",
+        "v333_long4",
+        "v332_song431",
+        "v333_ancient",
+        "v333_ritual_print",
+        "v330_song483",
+        "v307_calendar",
+        "v333_song263",
+        "v333_song270",
+        "v333_law_research",
+        "v332_c294"
       ],
       "note": ""
     },
@@ -560564,7 +562522,9 @@
         "v331_sun_sheng",
         "v332_han_tong",
         "v332_li_jun",
-        "v332_li_chongjin"
+        "v332_li_chongjin",
+        "v333_nie_chongyi",
+        "v333_dou_yi"
       ],
       "events": [
         "v54_m05",
@@ -561102,7 +563062,10 @@
         "v332_calendar_gift",
         "v332_coin_issue",
         "v332_coin_recall",
-        "v332_yang_resists"
+        "v332_yang_resists",
+        "v333_court_south",
+        "v54_reign_fd_nt_jing_b",
+        "v54_reign_fd_nt_yu_a"
       ],
       "sources": [
         "v54_new",
@@ -561145,7 +563108,9 @@
         "v331_old128",
         "v332_coin",
         "v332_long1",
-        "v332_song1"
+        "v332_song1",
+        "v333_long2",
+        "v325_museum"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -561160,8 +563125,8 @@
       ],
       "people": [
         "fd_nt_jing",
-        "fd_zhuwen",
-        "fd_yougui"
+        "s_taizu",
+        "fd_zhuwen"
       ],
       "events": [
         "v54_c08",
@@ -561169,12 +563134,17 @@
         "v54_reign_fd_nt_yu_b",
         "v54_m09",
         "v54_e09",
-        "v54_s09"
+        "v54_s09",
+        "v333_fields"
       ],
       "sources": [
         "v54_new",
         "v54_zztj",
-        "v54_kaogu"
+        "v54_kaogu",
+        "v333_long2",
+        "v332_xin62",
+        "v332_song1",
+        "v331_c293"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -561306,7 +563276,12 @@
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -561321,16 +563296,24 @@
       ],
       "people": [
         "fd_jn_baoxu",
-        "fd_zhuwen",
-        "fd_yougui"
+        "fd_jn_baorong",
+        "s_taizu",
+        "v333_zhou_baoquan"
       ],
       "events": [
         "v54_reign_fd_jn_jichong_a",
-        "v54_reign_fd_jn_jichong_b"
+        "v54_reign_fd_jn_jichong_b",
+        "v333_raise",
+        "v333_gao_appointed"
       ],
       "sources": [
         "v54_new",
-        "v54_zztj"
+        "v54_zztj",
+        "v333_long3",
+        "v333_long4",
+        "v330_song483",
+        "v332_song1",
+        "v307_calendar"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
@@ -562088,7 +564071,8 @@
         "v331_cheng_defects",
         "v331_shu_iron",
         "v331_feng_falls",
-        "v331_four_prefectures"
+        "v331_four_prefectures",
+        "v333_shu_defense"
       ],
       "sources": [
         "v54_new",
@@ -562119,7 +564103,10 @@
         "v324_lib",
         "v286_museum",
         "v331_old115",
-        "v331_hui27"
+        "v331_hui27",
+        "v333_long3",
+        "v333_long4",
+        "v332_song1"
       ],
       "note": "在位段只表示本政权内部统治，不等同对全国或全部名义领土的有效控制。"
     },
