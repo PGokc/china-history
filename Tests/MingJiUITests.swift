@@ -6830,6 +6830,48 @@ final class MingJiUITests: XCTestCase {
         shot("v344-tomb", app)
     }
 
+    @MainActor func testV351YongzhengConstellationRecentersAndSeparatesSuccession() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--uitesting", "--ui-dynasty", "qing"]
+        app.launch()
+        XCTAssertTrue(app.tabBars.buttons["家族"].waitForExistence(timeout: 10))
+        app.tabBars.buttons["家族"].tap()
+        let entry = app.buttons["yongzhengConstellation"]
+        XCTAssertTrue(entry.waitForExistence(timeout: 5))
+        entry.tap()
+
+        let focus = app.descendants(matching: .any)["constellationFocus"].firstMatch
+        XCTAssertTrue(focus.waitForExistence(timeout: 5))
+        XCTAssertTrue(focus.label.contains("胤禛"))
+        XCTAssertFalse(app.tabBars.firstMatch.exists)
+        XCTAssertTrue(app.buttons["constellationPerson_q_hongshi"].isHittable)
+        XCTAssertTrue(app.buttons["constellationPerson_q_qianlong"].isHittable)
+        XCTAssertTrue(app.buttons["constellationPerson_q_hongzhou"].isHittable)
+        shot("v351-yongzheng-constellation", app)
+
+        app.buttons["constellationPerson_q_hongshi"].tap()
+        XCTAssertTrue(focus.label.contains("弘时"))
+        XCTAssertTrue(app.buttons["constellationPerson_q_lishi"].label.contains("母亲"))
+        XCTAssertTrue(app.buttons["constellationPerson_q_yongzheng"].label.contains("父亲"))
+        shot("v351-hongshi-constellation", app)
+
+        app.buttons["constellationSuccession"].tap()
+        XCTAssertTrue(app.buttons["constellationReign_q_yongzheng"].isSelected)
+        XCTAssertTrue(app.buttons["constellationReign_q_kangxi"].isHittable)
+        XCTAssertFalse(app.buttons["constellationPerson_q_hongshi"].exists)
+        app.buttons["constellationReign_q_qianlong"].tap()
+        XCTAssertTrue(app.buttons["constellationReign_q_qianlong"].isSelected)
+        XCTAssertTrue(app.buttons["constellationPersonDetail"].label.contains("弘历"))
+        shot("v351-qianlong-succession", app)
+
+        app.buttons["constellationKinship"].tap()
+        XCTAssertTrue(focus.label.contains("弘时"))
+        app.buttons["constellationReset"].tap()
+        XCTAssertTrue(focus.label.contains("胤禛"))
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(app.tabBars.buttons["家族"].waitForExistence(timeout: 5))
+    }
+
     @MainActor func testV349RenzongShowsBirthMotherAndFosterMother() {
         let app = openSearchEvent("李氏生皇子赵受益", id: "v349_birth")
         XCTAssertTrue(app.staticTexts["大中祥符三年四月14日辛酉（1010）"].exists)

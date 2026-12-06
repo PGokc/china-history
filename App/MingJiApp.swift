@@ -25,6 +25,7 @@ enum DetailRoute: Hashable {
     case personEvents(String, MajorEventCategory)
     case person(String), family(String), connections(String), event(String), object(String), tomb(String), article(String), portrait(String)
     case dynastySequence(String), dynastyCollection(String), dynastyInterpretation(String)
+    case yongzhengConstellation
     case dynasty(String), prehistorySite(String), zhouGuide, eraTopic(String), collectionCategory(String, String), search, about
 }
 struct RootView: View {
@@ -199,6 +200,7 @@ struct RouteDestination: View {
         case .personEvents(let id, let category): PersonSectionPage(store: store, personID: id, section: .events, initialEventCategory: category)
         case .relatives(let id, let group): FamilyMembersPage(store: store, personID: id, group: group)
         case .family(let id): LocalFamilyPage(store: store, initial: id, path: $path)
+        case .yongzhengConstellation: FamilyConstellationPage(store: store)
         case .article(let id): ArticleReader(store: store, personID: id)
         case .portrait(let id): PortraitPage(store: store, personID: id)
         case .connections(let id): ConnectionsPage(store: store, personID: id)
@@ -242,6 +244,10 @@ struct FamilyPage: View {
         ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
+                    if (isRoot && dynastyID == "qing") || selected == FamilyConstellationPage.yongzheng {
+                        NavigationRow(title: "雍正家族星图", subtitle: "亲属关系与皇位承继", symbol: "point.3.connected.trianglepath.dotted",
+                                      route: .yongzhengConstellation, identifier: "yongzhengConstellation")
+                    }
                     if let previous = trail.last {
                         Button {
                             _ = trail.popLast(); edge = .leading
