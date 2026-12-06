@@ -5,6 +5,7 @@ struct PersonPage: View {
     let store: HistoryStore
     let personID: String
     @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var selectedEventCategory: MajorEventCategory
     init(store: HistoryStore, personID: String) {
         self.store = store
@@ -13,8 +14,22 @@ struct PersonPage: View {
     }
     var p: Person { store.person(personID) }
     var body: some View {
+        ScrollViewReader { proxy in
+            overview
+                .onChange(of: selectedEventCategory) { _, _ in
+                    withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) {
+                        proxy.scrollTo("majorEventsPreview", anchor: .top)
+                    }
+                }
+        }
+        .readingDetailChrome()
+        .navigationTitle("人物概览")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var overview: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
+            VStack(alignment: .leading, spacing: 20) {
                 let headerLayout = typeSize.isAccessibilitySize
                     ? AnyLayout(VStackLayout(alignment: .leading, spacing: 16))
                     : AnyLayout(HStackLayout(alignment: .top, spacing: 18))
@@ -28,12 +43,11 @@ struct PersonPage: View {
                         }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("portraitEntry")
                     }
                     VStack(alignment: .leading, spacing: 8) {
-                        Text(p.kind).font(.caption.weight(.medium)).foregroundStyle(Theme.cinnabar)
                         Text(p.name)
                             .font(.system(typeSize.isAccessibilitySize ? .title : .largeTitle, design: .serif))
                             .foregroundStyle(Theme.ink).fixedSize(horizontal: false, vertical: true)
                             .accessibilityIdentifier("personName")
-                        Text(p.call).font(.subheadline).foregroundStyle(Theme.muted)
+                        Text(p.call.isEmpty ? p.kind : p.call).font(.subheadline).foregroundStyle(Theme.muted)
                         if p.kind == "皇帝" { Text("在位 \(p.reign)").font(.caption).monospacedDigit() }
                     }
                     .dynamicTypeSize(...DynamicTypeSize.accessibility1)
@@ -52,27 +66,27 @@ struct PersonPage: View {
                             }
                             Spacer(minLength: 8)
                         }.padding(.vertical, 17).frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
-                            .overlay(alignment: .top) { Rectangle().fill(Theme.line.opacity(0.8)).frame(height: 0.5) }
-                            .overlay(alignment: .bottom) { Rectangle().fill(Theme.line.opacity(0.8)).frame(height: 0.5) }
+                            .overlay(alignment: .top) { Rectangle().fill(Theme.line.opacity(0.6)).frame(height: 0.5) }
                     }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("articleEntry")
                 }
                 PersonQuickLinks(items: quickLinks)
                 if p.kind == "皇帝" && !store.events(p.id).isEmpty {
                     MajorEventsPanel(store: store, personID: p.id, selection: $selectedEventCategory, previewLimit: 2)
+                        .id("majorEventsPreview")
                 }
-            }.padding(24).padding(.bottom, Theme.pageBottomAfterStandardPadding)
-        }.background(Theme.paper).foregroundStyle(Theme.text)
-            .navigationTitle("人物概览").navigationBarTitleDisplayMode(.inline).toolbarBackground(Theme.paper, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar)
+            }.padding(.horizontal, 24).padding(.top, 20).padding(.bottom, 28)
+        }
     }
     var relationSummary: String {
         var parts: [String] = []
         if let father = store.parents(p.id).first(where: { $0.kind == "father" }) { parts.append("父亲\(store.person(father.to).name)") }
         if !store.children(p.id).isEmpty { parts.append("收录\(store.children(p.id).count)位" + (store.hasNonBiologicalChildren(p.id) ? "子女与嗣继者" : "子女")) }
-        if parts.isEmpty { return store.hasFamily(p.id) ? "家族亲属与往来人物" : "往来人物与关系变迁" }
         return parts.joined(separator: "，")
     }
     var heritageSummary: String {
-        ([store.tomb(p.id)?.title].compactMap { $0 } + store.objects(p.id).map(\.title)).joined(separator: "、")
+        ([store.tomb(p.id)?.title].compactMap { $0 } + store.objects(p.id).map(\.title))
+            .prefix(2)
+            .joined(separator: "、")
     }
     var quickLinks: [PersonQuickItem] {
         var items: [PersonQuickItem] = []
@@ -83,10 +97,7 @@ struct PersonPage: View {
         if store.hasFamily(p.id) || !store.associates(p.id).isEmpty { items.append(.init(id: "category_relationships", title: "人物关系", subtitle: relationSummary, route: .personSection(p.id, .relationships))) }
         if p.kind != "皇帝" && !store.events(p.id).isEmpty { items.append(.init(id: "category_events", title: "重大事件", subtitle: "\(store.events(p.id).count)项相关事件", route: .personEvents(p.id, store.preferredEventCategory(p.id)))) }
         if store.tomb(p.id) != nil || !store.objects(p.id).isEmpty { items.append(.init(id: "category_remains", title: store.tomb(p.id) == nil ? "相关遗珍" : "遗珍与陵寝", subtitle: heritageSummary, route: .personSection(p.id, .remains))) }
-        let recordsSubtitle = p.kind == "皇帝"
-            ? (p.temple.isEmpty && p.era.isEmpty ? "称号、在位与史料依据" : "庙号、年号与史料依据")
-            : "生平称号与史料依据"
-        items.append(.init(id: "category_records", title: "称号与资料", subtitle: recordsSubtitle, route: .personSection(p.id, .records)))
+        items.append(.init(id: "category_records", title: "称号与资料", subtitle: "", route: .personSection(p.id, .records)))
         return items
     }
 }
@@ -102,21 +113,23 @@ struct PersonQuickLinks: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text("人物档案").font(.system(.title3, design: .serif).weight(.medium)).foregroundStyle(Theme.ink).padding(.bottom, 6)
-            ForEach(Array(items.enumerated()), id: \.element.id) { index, item in
+            ForEach(items) { item in
                 NavigationLink(value: item.route) {
-                    HStack(alignment: .top, spacing: 14) {
-                        Text(String(format: "%02d", index + 1))
-                            .font(.caption2.monospacedDigit().weight(.medium))
-                            .foregroundStyle(Theme.cinnabar)
-                            .frame(width: 24, alignment: .leading)
-                            .padding(.top, 2)
-                        VStack(alignment: .leading, spacing: 5) {
-                            Text(item.title).font(.headline).foregroundStyle(Theme.ink)
-                            if !item.subtitle.isEmpty { Text(item.subtitle).font(.caption).foregroundStyle(Theme.muted).lineLimit(typeSize.isAccessibilitySize ? nil : 2) }
+                    VStack(alignment: .leading, spacing: 5) {
+                        Text(item.title).font(.headline).foregroundStyle(Theme.ink)
+                        if !item.subtitle.isEmpty && !typeSize.isAccessibilitySize {
+                            Text(item.subtitle).font(.caption).foregroundStyle(Theme.muted).lineLimit(2)
                         }
-                    }.frame(maxWidth: .infinity, minHeight: 52, alignment: .leading).padding(.vertical, 10).contentShape(Rectangle())
-                }.buttonStyle(QuietRowStyle()).accessibilityIdentifier(item.id)
-                if index < items.count - 1 { Rectangle().fill(Theme.line.opacity(0.5)).frame(height: 0.5) }
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                    .padding(.vertical, 6)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(QuietRowStyle())
+                .accessibilityIdentifier(item.id)
+                if item.id != items.last?.id {
+                    Rectangle().fill(Theme.line.opacity(0.4)).frame(height: 0.5)
+                }
             }
         }
     }
@@ -161,8 +174,11 @@ struct PersonSectionPage: View {
     var p: Person { store.person(personID) }
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 22) {
-                Text(p.name).font(.subheadline).foregroundStyle(Theme.cinnabar)
+            VStack(alignment: .leading, spacing: 16) {
+                Text(p.name)
+                    .font(.system(.title2, design: .serif).weight(.medium))
+                    .foregroundStyle(Theme.ink)
+                    .accessibilityAddTraits(.isHeader)
                 switch section {
                 case .relationships: relationships
                 case .court: court
@@ -180,8 +196,8 @@ struct PersonSectionPage: View {
                     }
                 case .records: records
                 }
-            }.padding(24).padding(.bottom, Theme.pageBottomAfterStandardPadding)
-        }.background(Theme.paper).foregroundStyle(Theme.text)
+            }.padding(.horizontal, 24).padding(.top, 20).padding(.bottom, 28)
+        }.readingDetailChrome()
             .navigationTitle(section.rawValue).navigationBarTitleDisplayMode(.inline).toolbarBackground(Theme.paper, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar)
     }
     @ViewBuilder var court: some View {
@@ -278,20 +294,19 @@ struct MajorEventsPanel: View {
         return store.relatedPeriodEvents(personID, in: selection, limit: previewLimit ?? 6)
     }
     var isShowingRelatedEvents: Bool { filteredEvents.isEmpty && !relatedEvents.isEmpty }
-    var containsPeriodContext: Bool {
-        !isShowingRelatedEvents && filteredEvents.contains { !$0.people.contains(personID) }
-    }
     var visibleEvents: [HistoryEvent] {
         let items = isShowingRelatedEvents ? relatedEvents : filteredEvents
         guard let previewLimit else { return items }
         return Array(items.prefix(previewLimit))
     }
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            sectionTitle("重大事件")
-            if let context = store.reignContext(personID) {
-                Text(isShowingRelatedEvents ? "延伸阅读 · 同一历史阶段" : (inReignOnly ? (containsPeriodContext ? "在位时期 · 含同期背景  \(context.periodLabel)" : "在位时期  \(context.periodLabel)") : "生平及身后影响"))
-                    .font(.caption).foregroundStyle(Theme.muted).accessibilityIdentifier("eventTimeScope")
+        VStack(alignment: .leading, spacing: 8) {
+            if previewLimit != nil { sectionTitle("重大事件") }
+            if let context = store.reignContext(personID), !isShowingRelatedEvents {
+                Text(inReignOnly ? "在位 \(context.periodLabel)" : "生平及身后影响")
+                    .font(.caption)
+                    .foregroundStyle(Theme.muted)
+                    .accessibilityIdentifier("eventTimeScope")
             }
             if typeSize.isAccessibilitySize {
                 VStack(alignment: .leading, spacing: 0) {
@@ -306,24 +321,21 @@ struct MajorEventsPanel: View {
                         }
                     }
                 }
-                .frame(height: 42)
+                .frame(height: 44)
             }
 
             if isShowingRelatedEvents {
-                Text("本类暂无可直接归于\(store.person(personID).name)的事件，以下内容用于理解同一历史阶段，不表示其亲自参与。")
-                    .font(.caption).foregroundStyle(Theme.muted).lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
+                Text("相关时代背景")
+                    .font(.subheadline.weight(.medium))
+                    .foregroundStyle(Theme.muted)
+                    .accessibilityAddTraits(.isHeader)
                     .accessibilityIdentifier("majorEventsRelatedContext")
-            } else if containsPeriodContext {
-                Text("部分条目用于交代这一在位时期的制度与社会背景，不表示均由\(store.person(personID).name)亲自推动。")
-                    .font(.caption).foregroundStyle(Theme.muted).lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("majorEventsPeriodContext")
+                    .padding(.top, 4)
             }
 
             if visibleEvents.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("本页尚未收录与\(store.person(personID).name)相关的\(selection.rawValue)事件。")
+                    Text("暂无\(selection.rawValue)事件")
                         .font(.subheadline).foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("majorEventsEmpty")
@@ -333,10 +345,12 @@ struct MajorEventsPanel: View {
                             .frame(minHeight: 44).buttonStyle(QuietRowStyle())
                             .accessibilityIdentifier("majorEventsAlternative")
                     }
-                }.frame(maxWidth: .infinity, minHeight: 60, alignment: .leading)
+                }.frame(maxWidth: .infinity, alignment: .leading)
             } else {
                 VStack(spacing: 0) {
-                    ForEach(visibleEvents) { EventRow(event: $0) }
+                    ForEach(visibleEvents) { event in
+                        EventRow(event: event, isPeriodContext: inReignOnly && !isShowingRelatedEvents && !event.people.contains(personID))
+                    }
                 }
             }
 
@@ -368,7 +382,7 @@ struct MajorEventsPanel: View {
                     .frame(width: 24, height: 1.5)
                     .frame(maxWidth: .infinity, alignment: typeSize.isAccessibilitySize ? .leading : .center)
             }
-            .frame(maxWidth: .infinity, minHeight: 42)
+            .frame(maxWidth: .infinity, minHeight: 44)
             .contentShape(Rectangle())
         }
         .buttonStyle(QuietRowStyle())

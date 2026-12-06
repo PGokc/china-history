@@ -448,14 +448,27 @@ struct BranchConnector: View {
 func sectionTitle(_ title: String) -> some View { Text(title).font(.system(.title3, design: .serif).weight(.medium)).foregroundStyle(Theme.ink).padding(.bottom, 8) }
 struct EventRow: View {
     let event: HistoryEvent
+    var isPeriodContext = false
+
     var body: some View {
         NavigationLink(value: DetailRoute.event(event.id)) {
-            HStack(alignment: .top, spacing: 16) {
-                VStack(alignment: .leading, spacing: 7) { Text(event.year).font(.caption).foregroundStyle(Theme.cinnabar); Text(event.title).font(.body).foregroundStyle(Theme.text) }
-                Spacer()
-            }.frame(maxWidth: .infinity, minHeight: 48, alignment: .leading).padding(.vertical, 12).contentShape(Rectangle())
-        }.buttonStyle(QuietRowStyle()).overlay(alignment: .bottom) { Rectangle().fill(Theme.line.opacity(0.45)).frame(height: 0.5) }
-            .accessibilityIdentifier("event_\(event.id)")
+            VStack(alignment: .leading, spacing: 5) {
+                Text(event.year).font(.caption).foregroundStyle(Theme.cinnabar)
+                Text(event.title).font(.body).foregroundStyle(Theme.text)
+                if isPeriodContext {
+                    Text("同期背景")
+                        .font(.caption)
+                        .foregroundStyle(Theme.muted)
+                        .accessibilityIdentifier("periodContext_\(event.id)")
+                }
+            }
+            .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+            .padding(.vertical, 9)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(QuietRowStyle())
+        .overlay(alignment: .bottom) { Rectangle().fill(Theme.line.opacity(0.35)).frame(height: 0.5) }
+        .accessibilityIdentifier("event_\(event.id)")
     }
 }
 struct SuccessionPage: View {

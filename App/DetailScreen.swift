@@ -6,7 +6,7 @@ struct DetailScreen: View {
     let store: HistoryStore
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 26) {
+            VStack(alignment: .leading, spacing: 20) {
                 switch route {
                 case .event(let id): if let e = store.content.events.first(where: { $0.id == id }) { eventContent(e) }
                 case .object(let id): if let o = store.content.objects.first(where: { $0.id == id }) { objectContent(o) }
@@ -14,8 +14,14 @@ struct DetailScreen: View {
                 case .about: about
                 default: EmptyView()
                 }
-            }.frame(maxWidth: .infinity, alignment: .leading).padding(24).padding(.bottom, Theme.pageBottomAfterStandardPadding)
-        }.background(Theme.paper).foregroundStyle(Theme.text).navigationBarTitleDisplayMode(.inline).toolbarBackground(Theme.paper, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 24)
+            .padding(.top, 20)
+            .padding(.bottom, 28)
+        }
+        .readingDetailChrome()
+        .navigationBarTitleDisplayMode(.inline)
     }
     func title(_ eyebrow: String, _ text: String) -> some View {
         VStack(alignment: .leading, spacing: 9) { Text(eyebrow).font(.caption).foregroundStyle(Theme.cinnabar); Text(text).font(.system(.largeTitle, design: .serif).weight(.medium)).foregroundStyle(Theme.ink).fixedSize(horizontal: false, vertical: true) }
@@ -32,33 +38,44 @@ struct DetailScreen: View {
             title(e.year, e.title)
             block("发生了什么", e.body)
             block("改变与影响", e.impact)
-            if let objectIDs = e.objects, !objectIDs.isEmpty {
-                VStack(alignment: .leading, spacing: 8) {
-                    sectionTitle("相关阅读")
-                    ForEach(objectIDs, id: \.self) { id in
-                        if let object = store.content.objects.first(where: { $0.id == id }) {
-                            NavigationRow(title: object.title, subtitle: object.subtitle, symbol: object.symbol,
-                                          route: .object(id), identifier: "eventObject_\(id)")
-                        }
-                    }
-                }
-            }
+            eventReadings(e)
             linkedPeople(e.people, roles: e.peopleRoles)
-            ForEach(e.people, id: \.self) { id in if let a = store.article(id) { NavigationLink("延伸阅读　\(a.title)", value: DetailRoute.article(id)).font(.subheadline).frame(minHeight: 44) } }
             SourcesView(store: store, ids: e.sources)
         }
     }
+    @ViewBuilder private func eventReadings(_ event: HistoryEvent) -> some View {
+        let objects = (event.objects ?? []).compactMap { id in store.content.objects.first { $0.id == id } }
+        let articles = event.people.compactMap { store.article($0) }
+        if !objects.isEmpty || !articles.isEmpty {
+            VStack(alignment: .leading, spacing: 0) {
+                sectionTitle("相关阅读")
+                ForEach(objects) { object in
+                    NavigationRow(title: object.title, subtitle: object.subtitle, symbol: object.symbol,
+                                  route: .object(object.id), identifier: "eventObject_\(object.id)")
+                }
+                ForEach(articles) { article in
+                    NavigationRow(title: article.title, subtitle: "", symbol: "book.closed",
+                                  route: .article(article.person), identifier: "eventArticle_\(article.person)")
+                }
+            }
+        }
+    }
+
     func objectContent(_ o: Artifact) -> some View {
         Group {
             title(o.collectionCategory.title, o.title)
-            if let image = o.image {
-                LocalImage(name: image)
-                    .frame(maxHeight: 290)
-                    .frame(maxWidth: .infinity)
-                    .accessibilityLabel(o.title)
-                    .accessibilityIdentifier("artifactImage")
+            VStack(alignment: .leading, spacing: 8) {
+                if let image = o.image {
+                    LocalImage(name: image)
+                        .frame(maxHeight: 290)
+                        .frame(maxWidth: .infinity)
+                        .accessibilityLabel(o.title)
+                        .accessibilityIdentifier("artifactImage")
+                }
+                if !o.subtitle.isEmpty {
+                    Text(o.subtitle).font(.subheadline).foregroundStyle(Theme.muted)
+                }
             }
-            Text(o.subtitle).font(.headline).foregroundStyle(Theme.muted)
             objectReading(o)
             if !o.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                 block(o.collectionCategory.detailNoteTitle, o.note)
@@ -98,21 +115,19 @@ struct DetailScreen: View {
     ) -> some View {
         if !ids.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
-                sectionTitle("从人物继续探索")
+                sectionTitle("相关人物")
                 ForEach(ids, id: \.self) { id in
                     let person = store.person(id)
                     let opensFamily = opensFamilyForEmperors && person.kind == "皇帝"
                     NavigationLink(value: opensFamily ? DetailRoute.family(id) : DetailRoute.person(id)) {
-                        HStack {
-                            Text(person.name)
-                            Spacer()
-                            if let role = roles?[id] {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(person.name).font(.headline).foregroundStyle(Theme.ink)
+                            if let role = roles?[id], !role.isEmpty {
                                 Text(role).font(.caption).foregroundStyle(Theme.muted)
-                            } else if opensFamily {
-                                Text("家族").font(.caption).foregroundStyle(Theme.muted)
                             }
                         }
-                        .frame(minHeight: 52)
+                        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                        .padding(.vertical, 2)
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(QuietRowStyle())
@@ -125,11 +140,21 @@ struct DetailScreen: View {
         Group {
             title("关于", "史迹")
             Text("在朝代、帝序、家族与遗珍之间，读懂人物与时代。").font(.title3)
-            block("资料", "正文依据史料与馆藏资料整理，各节附有出处并标明来源性质；古籍开放转录用于核对原文，不等同官方校勘版本。争议记载另作说明。")
+            block("资料", "正文附有出处，并标明发布或承载机构。古籍开放转录可用于核对原文，不等同官方校勘版本。媒体报道仍需追溯原始记录。争议记载另作说明。")
             block("阅读", "文章与图片可离线查看；外部出处需要联网。阅读进度仅保存在本机。")
         }
     }
 
+}
+
+extension View {
+    func readingDetailChrome() -> some View {
+        self.clipped()
+            .background(Theme.paper)
+            .foregroundStyle(Theme.text)
+            .toolbarBackground(Theme.paper, for: .navigationBar, .tabBar)
+            .toolbarBackground(.visible, for: .navigationBar, .tabBar)
+    }
 }
 
 private struct DetailParagraph: UIViewRepresentable {
@@ -172,27 +197,38 @@ struct SourcesView: View {
     var body: some View {
         if compact {
             entries(numbered: false)
-        } else {
-            VStack(alignment: .leading, spacing: 16) {
+        } else if !uniqueIDs.isEmpty {
+            VStack(alignment: .leading, spacing: 0) {
                 Divider()
-                DisclosureGroup("资料与出处", isExpanded: $expanded) {
-                    VStack(alignment: .leading, spacing: 12) {
-                        Text("来源标签说明发布或承载机构，不代替对具体记载的判断；“古籍转录”不等同官方校勘版本，媒体报道仍需追溯原始记录。")
-                            .font(.caption)
+                Button {
+                    withAnimation(.easeOut(duration: 0.18)) { expanded.toggle() }
+                } label: {
+                    HStack(spacing: 10) {
+                        Text("资料与出处")
+                            .font(.subheadline.weight(.medium))
+                            .foregroundStyle(Theme.ink)
+                        Spacer(minLength: 4)
+                        Text("\(uniqueIDs.count)条")
+                            .font(.caption.monospacedDigit())
                             .foregroundStyle(Theme.muted)
-                            .lineSpacing(4)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .accessibilityIdentifier("sourceProvenanceNote")
-                        entries(numbered: true)
-                    }.padding(.top, 12)
-                }
-                    .font(.subheadline).tint(Theme.muted)
-                    .onChange(of: expanded) { _, isExpanded in
-                        guard isExpanded else { return }
-                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.18) {
-                            onExpand?()
-                        }
+                        Image(systemName: expanded ? "chevron.up" : "chevron.down")
+                            .font(.caption.weight(.medium))
+                            .foregroundStyle(Theme.muted)
+                            .accessibilityHidden(true)
                     }
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(QuietRowStyle())
+                .accessibilityLabel("资料与出处")
+                .accessibilityValue("\(uniqueIDs.count)条，\(expanded ? "已展开" : "已折叠")")
+                if expanded { entries(numbered: true) }
+            }
+            .onChange(of: expanded) { _, isExpanded in
+                guard isExpanded else { return }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.18) {
+                    onExpand?()
+                }
             }
         }
     }
@@ -218,13 +254,13 @@ struct SourcesView: View {
                             Text("\(source.provenance.rawValue)　\(source.host)")
                                 .font(.caption2.weight(.medium))
                                 .foregroundStyle(Theme.cinnabar)
-                                .lineLimit(1)
+                                .fixedSize(horizontal: false, vertical: true)
                                 .accessibilityIdentifier("sourceKind_\(id)")
                             Link(destination: url) {
                                 Text(source.title)
                                     .font(.subheadline)
                                     .multilineTextAlignment(.leading)
-                                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .topLeading)
+                                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                                     .contentShape(Rectangle())
                             }
                                 .accessibilityHint("在浏览器中打开原始出处")

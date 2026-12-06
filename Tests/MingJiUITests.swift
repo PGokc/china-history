@@ -136,6 +136,56 @@ final class MingJiUITests: XCTestCase {
         shot("v109-prehistory-grouped-guide", app)
     }
 
+    @MainActor func testV353DetailPagesKeepActionsAboveTheTabBar() {
+        let app = launch()
+        app.buttons["personHero"].tap()
+        XCTAssertTrue(app.staticTexts["人物档案"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["庙号、年号与史料依据"].exists)
+        XCTAssertFalse(app.staticTexts["皇帝"].exists)
+        shot("v353-person-overview", app)
+        let events = app.buttons["category_events"]
+        reach(events, in: app, attempts: 10)
+        events.tap()
+        XCTAssertTrue(app.navigationBars["重大事件"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["eventCategory_政治"].isHittable)
+        shot("v353-event-filter", app)
+
+        app.tabBars.buttons["朝代"].tap()
+        app.buttons["globalSearch"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("在应天建立明朝")
+        let result = app.buttons["search_event_founding"]
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        result.tap()
+        XCTAssertTrue(app.staticTexts["发生了什么"].waitForExistence(timeout: 5))
+        shot("v353-event-detail", app)
+
+        let sources = app.buttons["资料与出处"]
+        assertCompactPageEnding(sources, in: app)
+        sources.tap()
+        let reference = app.descendants(matching: .any)["source_ms2"].firstMatch
+        reach(reference, in: app)
+        app.swipeUp()
+        XCTAssertTrue(reference.isHittable)
+        XCTAssertLessThan(reference.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v353-event-sources", app)
+
+        app.tabBars.buttons["遗珍"].tap()
+        app.buttons["collectionFeatured"].tap()
+        XCTAssertTrue(app.staticTexts["宣德青花"].waitForExistence(timeout: 5))
+        shot("v353-artifact-detail", app)
+        assertCompactPageEnding(sources, in: app)
+        sources.tap()
+        let artifactReference = app.descendants(matching: .any)["source_ewer"].firstMatch
+        reach(artifactReference, in: app)
+        app.swipeUp()
+        XCTAssertTrue(artifactReference.isHittable)
+        XCTAssertLessThan(artifactReference.frame.maxY, app.tabBars.firstMatch.frame.minY)
+        shot("v353-artifact-sources", app)
+    }
+
     @MainActor func testV352BrowsingUsesLayoutAndKeepsContextAvailable() {
         let app = launch(enterFamily: false)
         XCTAssertTrue(app.staticTexts["中国历史"].exists)
@@ -2718,8 +2768,9 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(result.waitForExistence(timeout: 5)); result.tap()
         let sources = event.buttons["资料与出处"]
         reach(sources, in: event, attempts: 16); sources.tap()
-        XCTAssertTrue(event.staticTexts["sourceProvenanceNote"].waitForExistence(timeout: 5))
+        XCTAssertFalse(event.staticTexts["sourceProvenanceNote"].exists)
         let transcript = event.staticTexts["sourceKind_v49h_houhanshu"]
+        XCTAssertTrue(transcript.waitForExistence(timeout: 5))
         let scholarship = event.staticTexts["sourceKind_v49h_cambridge"]
         XCTAssertEqual(transcript.label, "古籍转录　zh.wikisource.org")
         XCTAssertEqual(scholarship.label, "学术研究　cambridge.org")
@@ -2853,7 +2904,7 @@ final class MingJiUITests: XCTestCase {
     @MainActor func testV80PageFamiliesUseCompactBottomSpacing() throws {
         let overview = launch(enterFamily: false)
         reach(overview.buttons["dynasty_sui"], in: overview, attempts: 10); overview.buttons["dynasty_sui"].tap()
-        assertCompactPageEnding(overview.buttons["资料与出处"], in: overview)
+        assertCompactPageEnding(overview.buttons["dynastyInterpretation_sui"], in: overview)
         shot("v80-dynasty-detail-compact-ending", overview)
         overview.terminate()
 
@@ -3456,8 +3507,12 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(context.buttons["search_person_changluo"].waitForExistence(timeout: 5)); context.buttons["search_person_changluo"].tap()
         reach(context.buttons["eventCategory_军事"], in: context, attempts: 12); context.buttons["eventCategory_军事"].tap()
         XCTAssertTrue(context.staticTexts["majorEventsRelatedContext"].waitForExistence(timeout: 5))
-        XCTAssertEqual(context.staticTexts["eventTimeScope"].label, "延伸阅读 · 同一历史阶段")
-        XCTAssertTrue(context.staticTexts["萨尔浒战役"].exists)
+        XCTAssertEqual(context.staticTexts["majorEventsRelatedContext"].label, "相关时代背景")
+        XCTAssertFalse(context.staticTexts["eventTimeScope"].exists)
+        let firstContextEvent = context.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "event_")).firstMatch
+        XCTAssertTrue(firstContextEvent.waitForExistence(timeout: 5))
+        XCTAssertTrue(firstContextEvent.isHittable)
+        XCTAssertTrue(firstContextEvent.label.contains("1619"))
         shot("v90-related-period-history", context)
         context.terminate()
 
@@ -3489,8 +3544,10 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(search.waitForExistence(timeout: 5)); search.tap(); search.typeText("李治")
         XCTAssertTrue(app.buttons["search_person_t_gaozong"].waitForExistence(timeout: 5)); app.buttons["search_person_t_gaozong"].tap()
         reach(app.buttons["eventCategory_经济"], in: app, attempts: 12); app.buttons["eventCategory_经济"].tap()
-        XCTAssertTrue(app.staticTexts["majorEventsPeriodContext"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["eventTimeScope"].label.hasPrefix("在位时期 · 含同期背景"))
+        let contextMarker = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "periodContext_")).firstMatch
+        XCTAssertTrue(contextMarker.waitForExistence(timeout: 5))
+        XCTAssertEqual(contextMarker.label, "同期背景")
+        XCTAssertTrue(app.staticTexts["eventTimeScope"].label.hasPrefix("在位"))
         shot("v91-period-context-disclosure", app)
     }
 
@@ -3506,7 +3563,7 @@ final class MingJiUITests: XCTestCase {
         reach(app.buttons["eventCategory_社会"], in: app, attempts: 12); app.buttons["eventCategory_社会"].tap()
         XCTAssertTrue(app.staticTexts["释放奴婢诏令与战后社会恢复"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.staticTexts["昭君出塞"].exists)
-        XCTAssertFalse(app.staticTexts["majorEventsPeriodContext"].exists)
+        XCTAssertFalse(app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "periodContext_")).firstMatch.exists)
         shot("v96-eastern-han-social-history", app)
     }
 
