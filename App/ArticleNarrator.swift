@@ -516,10 +516,6 @@ struct ArticleNarrationBar: View {
     @ObservedObject var narrator: ArticleNarrator
     @State private var showingSettings = false
 
-    var displayTitle: String {
-        narrator.isActive ? narrator.currentTitle : "从当前章节开始"
-    }
-
     private var startingTitle: String {
         article.sections.first(where: { $0.id == visibleSectionID })?.title ?? article.sections.first?.title ?? ""
     }
@@ -527,6 +523,49 @@ struct ArticleNarrationBar: View {
     var body: some View {
         VStack(spacing: 0) {
             Rectangle().fill(Theme.line.opacity(0.75)).frame(height: 0.5)
+            if narrator.isActive {
+                playbackControls
+            } else {
+                idleControls
+            }
+        }
+        .background(Theme.paper)
+        .foregroundStyle(Theme.ink)
+        .sheet(isPresented: $showingSettings) {
+            NarrationSettingsSheet(narrator: narrator)
+                .presentationDetents([.medium, .large])
+                .presentationDragIndicator(.visible)
+        }
+    }
+
+    private var idleControls: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            if let error = narrator.loadErrorMessage {
+                Text(error).font(.footnote).foregroundStyle(Theme.cinnabar)
+                    .padding(.top, 8)
+            }
+            HStack(spacing: 8) {
+                Button { narrator.toggle(article: article, from: visibleSectionID) } label: {
+                    Label(typeSize.isAccessibilitySize ? "朗读" : "朗读当前章节", systemImage: "play.fill")
+                        .font(.subheadline.weight(.medium))
+                        .frame(minHeight: 44, alignment: .leading)
+                        .contentShape(Rectangle())
+                }
+                .foregroundStyle(Theme.cinnabar)
+                .accessibilityLabel("开始朗读")
+                .accessibilityIdentifier("narrationToggle")
+                .accessibilityValue(startingTitle)
+
+                Spacer(minLength: 0)
+                settingsButton
+            }
+        }
+        .padding(.horizontal, 24)
+        .padding(.vertical, 2)
+    }
+
+    private var playbackControls: some View {
+        VStack(spacing: 0) {
             if narrator.canSeek {
                 HStack(spacing: 12) {
                     Text(timeLabel(narrator.elapsed))
@@ -542,13 +581,12 @@ struct ArticleNarrationBar: View {
                 }
                 .font(.caption.monospacedDigit())
                 .foregroundStyle(Theme.muted)
-                .padding(.horizontal, 22)
-                .padding(.top, 10)
+                .padding(.horizontal, 24)
+                .padding(.top, 6)
             }
             if typeSize.isAccessibilitySize {
-                Text(displayTitle).font(.subheadline).foregroundStyle(Theme.ink)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 24).padding(.top, 12)
+                playbackTitle
+                    .padding(.horizontal, 24).padding(.top, 8)
             }
             HStack(spacing: 8) {
                 Button { narrator.toggle(article: article, from: visibleSectionID) } label: {
@@ -560,21 +598,15 @@ struct ArticleNarrationBar: View {
                     .overlay(Circle().stroke(Theme.cinnabar.opacity(0.75), lineWidth: 1))
                 }
                 .foregroundStyle(Theme.cinnabar)
-                .accessibilityLabel(narrator.isLoading ? "取消载入" : (narrator.isSpeaking ? "暂停朗读" : (narrator.isPaused ? "继续朗读" : "开始朗读")))
+                .accessibilityLabel(narrator.isLoading ? "取消载入" : (narrator.isSpeaking ? "暂停朗读" : "继续朗读"))
                 .accessibilityIdentifier("narrationToggle")
-                .accessibilityValue(narrator.isActive ? narrator.currentTitle : startingTitle)
+                .accessibilityValue(narrator.currentTitle)
 
-                if !typeSize.isAccessibilitySize {
-                VStack(alignment: .leading, spacing: 3) {
-                    Text("朗读").font(.caption).foregroundStyle(Theme.cinnabar)
-                    Text(narrator.loadErrorMessage ?? displayTitle)
-                        .font(.subheadline)
-                        .foregroundStyle(narrator.loadErrorMessage == nil ? Theme.ink : Theme.cinnabar)
-                        .lineLimit(1)
+                if typeSize.isAccessibilitySize {
+                    Spacer(minLength: 0)
+                } else {
+                    playbackTitle.lineLimit(1)
                 }
-                .frame(maxWidth: .infinity, alignment: .leading)
-
-                } else { Spacer(minLength: 0) }
 
                 Button { narrator.previous() } label: {
                     Image(systemName: "backward.end").font(.system(size: 17, weight: .medium)).frame(width: 44, height: 44)
@@ -592,24 +624,28 @@ struct ArticleNarrationBar: View {
                 .accessibilityLabel("下一节")
                 .accessibilityIdentifier("narrationNext")
 
-                Button { showingSettings = true } label: {
-                    Image(systemName: "slider.horizontal.3")
-                        .font(.system(size: 15))
-                        .frame(width: 44, height: 44)
-                }
-                .accessibilityLabel("朗读设置")
-                .accessibilityIdentifier("narrationSettings")
+                settingsButton
             }
             .padding(.horizontal, 18)
-            .padding(.vertical, 9)
+            .padding(.vertical, 4)
         }
-        .background(Theme.paper)
-        .foregroundStyle(Theme.ink)
-        .sheet(isPresented: $showingSettings) {
-            NarrationSettingsSheet(narrator: narrator)
-                .presentationDetents([.medium, .large])
-                .presentationDragIndicator(.visible)
+    }
+
+    private var playbackTitle: some View {
+        Text(narrator.currentTitle)
+            .font(.subheadline)
+            .foregroundStyle(Theme.ink)
+            .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private var settingsButton: some View {
+        Button { showingSettings = true } label: {
+            Image(systemName: "slider.horizontal.3")
+                .font(.system(size: 15))
+                .frame(width: 44, height: 44)
         }
+        .accessibilityLabel("朗读设置")
+        .accessibilityIdentifier("narrationSettings")
     }
 
     private func timeLabel(_ interval: TimeInterval) -> String {

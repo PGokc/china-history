@@ -29,50 +29,22 @@ struct PrehistoryPage: View {
         GeometryReader { geometry in
             ScrollView {
                 VStack(spacing: 0) {
-                    VStack(alignment: .leading, spacing: 6) {
-                        Text("约210万年前—约前2070")
-                            .font(.caption.monospacedDigit()).foregroundStyle(Theme.cinnabar)
+                    VStack(alignment: .leading, spacing: 4) {
                         Text("在时间中观察遗址")
-                            .font(.system(.title2, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
-                        Text("拖动年代，地图只保留与当前时间重叠的地点。")
-                            .font(.subheadline).foregroundStyle(Theme.muted)
+                            .font(.system(.headline, design: .serif)).foregroundStyle(Theme.ink)
+                        Text("拖动时间轴，看哪些遗址处于同时期。")
+                            .font(.footnote).foregroundStyle(Theme.muted)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 24).padding(.top, 18).padding(.bottom, 8)
+                    .padding(.horizontal, 24).padding(.top, 10)
                     Picker("时间范围", selection: $scale) {
                         ForEach(PrehistoryScale.allCases) { item in Text(item.rawValue).tag(item) }
-                    }.pickerStyle(.segmented).padding(.horizontal, 20).padding(.vertical, 12)
+                    }.pickerStyle(.segmented).padding(.horizontal, 24).padding(.vertical, 8)
                         .accessibilityIdentifier("timeScale")
                     PrehistoryMap(sites: visibleSites, resetToken: scale.rawValue, openSite: open)
-                        .frame(height: typeSize.isAccessibilitySize ? 310 : max(360, geometry.size.height * 0.56))
+                        .frame(height: typeSize.isAccessibilitySize ? 280 : min(352, max(245, geometry.size.height * 0.47)))
                         .accessibilityIdentifier("prehistoryTimeMap")
-                    VStack(alignment: .leading, spacing: 14) {
-                        HStack(alignment: .firstTextBaseline) {
-                            Text(scale.label(age)).font(.system(.title2, design: .serif).weight(.medium))
-                                .foregroundStyle(Theme.ink).accessibilityIdentifier("timelineDate")
-                            Spacer(minLength: 8)
-                            Button { showingDates = true } label: { Image(systemName: "info.circle").frame(width: 44, height: 44) }
-                                .accessibilityLabel("年代说明")
-                        }
-                        Slider(value: Binding(get: { -age }, set: { age = -$0 }), in: scale.sliderRange, step: scale.step)
-                            .tint(Theme.cinnabar).accessibilityLabel("历史时间轴")
-                            .accessibilityValue(scale.label(age)).accessibilityIdentifier("historyTimeSlider")
-                        HStack {
-                            Text(scale.label(scale.older)); Spacer(); Text(scale.label(scale.younger))
-                        }.font(.caption2).foregroundStyle(Theme.muted)
-                        HStack {
-                            Button("更早") { if let previous { age = previous } }.disabled(previous == nil)
-                                .frame(minWidth: 44, minHeight: 44).accessibilityIdentifier("earlierTime")
-                            Spacer()
-                            Button { showingSites = true } label: {
-                                Text(visibleSites.isEmpty ? "这一时期暂无收录" : "同时期遗址 \(visibleSites.count)处")
-                                    .font(.subheadline.weight(.medium)).frame(minHeight: 44)
-                            }.accessibilityIdentifier("contemporarySites")
-                            Spacer()
-                            Button("更晚") { if let next { age = next } }.disabled(next == nil)
-                                .frame(minWidth: 44, minHeight: 44).accessibilityIdentifier("laterTime")
-                        }
-                    }.padding(.horizontal, 24).padding(.top, 10).padding(.bottom, 30)
+                    timelineControls
 
                     VStack(alignment: .leading, spacing: 34) {
                         if let profile = store.dynastyProfile("prehistory") {
@@ -147,6 +119,8 @@ struct PrehistoryPage: View {
             NavigationStack {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 20) {
+                        Text("约210万年前—约前2070")
+                            .font(.subheadline.monospacedDigit()).foregroundStyle(Theme.cinnabar)
                         Text("年代是理解历史的坐标，也有测年与分期的不确定性。")
                         Text("地图按已收录遗址的约略年代筛选。同一时期出现，表示年代范围重叠，不代表彼此必然有交流。")
                         Text("只有约略测年点的遗址，在最接近的时间刻度显示；它不表示完整存续期。距今年代与公元前年代在轴上按1950年参照换算，原始年代写法保留在遗址卡片。")
@@ -158,6 +132,87 @@ struct PrehistoryPage: View {
             }.presentationDetents([.medium, .large])
         }
         .accessibilityIdentifier("prehistoryPage")
+    }
+
+    private var timelineControls: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            HStack {
+                Text(scale.label(age))
+                    .font(.system(.title3, design: .serif).weight(.medium))
+                    .foregroundStyle(Theme.ink)
+                    .accessibilityIdentifier("timelineDate")
+                Spacer(minLength: 8)
+                Button { showingDates = true } label: {
+                    Image(systemName: "info.circle").frame(width: 44, height: 44)
+                }
+                .accessibilityLabel("年代说明")
+            }
+            Slider(value: Binding(get: { -age }, set: { age = -$0 }), in: scale.sliderRange, step: scale.step)
+                .tint(Theme.cinnabar)
+                .accessibilityLabel("历史时间轴")
+                .accessibilityValue(scale.label(age))
+                .accessibilityIdentifier("historyTimeSlider")
+            HStack {
+                Text(scale.label(scale.older))
+                Spacer(minLength: 12)
+                Text(scale.label(scale.younger))
+                    .multilineTextAlignment(.trailing)
+            }
+            .font(.caption2)
+            .foregroundStyle(Theme.muted)
+
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) {
+                    earlierTimeButton
+                    Spacer(minLength: 0)
+                    contemporarySitesButton
+                    Spacer(minLength: 0)
+                    laterTimeButton
+                }
+                VStack(alignment: .leading, spacing: 4) {
+                    contemporarySitesButton
+                    HStack {
+                        earlierTimeButton
+                        Spacer()
+                        laterTimeButton
+                    }
+                }
+            }
+        }
+        .padding(.horizontal, 24)
+        .padding(.top, 4)
+        .padding(.bottom, 18)
+    }
+
+    private var earlierTimeButton: some View {
+        Button { if let previous { age = previous } } label: {
+            Text("更早")
+                .fixedSize(horizontal: true, vertical: false)
+                .frame(minWidth: 44, minHeight: 44)
+                .contentShape(Rectangle())
+        }
+        .disabled(previous == nil)
+        .accessibilityIdentifier("earlierTime")
+    }
+
+    private var laterTimeButton: some View {
+        Button { if let next { age = next } } label: {
+            Text("更晚")
+                .fixedSize(horizontal: true, vertical: false)
+                .frame(minWidth: 44, minHeight: 44)
+                .contentShape(Rectangle())
+        }
+        .disabled(next == nil)
+        .accessibilityIdentifier("laterTime")
+    }
+
+    private var contemporarySitesButton: some View {
+        Button { showingSites = true } label: {
+            Text(visibleSites.isEmpty ? "这一时期暂无收录" : "同时期遗址 \(visibleSites.count)处")
+                .font(.subheadline.weight(.medium))
+                .frame(minHeight: 44)
+        }
+        .accessibilityIdentifier("contemporarySites")
     }
 }
 

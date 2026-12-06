@@ -113,6 +113,16 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(app.sliders["historyTimeSlider"].exists)
         XCTAssertFalse(app.buttons["prehistoryTimelineEntry"].exists)
         XCTAssertTrue(app.staticTexts["在时间中观察遗址"].exists)
+        let navigationTop = app.navigationBars.firstMatch.frame.maxY
+        let tabBarTop = app.tabBars.firstMatch.frame.minY
+        let map = app.descendants(matching: .any)["prehistoryTimeMap"]
+        XCTAssertGreaterThanOrEqual(map.frame.minY, navigationTop)
+        XCTAssertGreaterThan(map.frame.height, 240)
+        for control in [app.sliders["historyTimeSlider"], app.buttons["earlierTime"],
+                        app.buttons["contemporarySites"], app.buttons["laterTime"]] {
+            XCTAssertTrue(control.isHittable)
+            XCTAssertLessThanOrEqual(control.frame.maxY, tabBarTop)
+        }
         shot("v109-prehistory-map-first", app)
 
         let guide = app.staticTexts["prehistorySiteGuide"]
@@ -310,12 +320,21 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(search.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "search_site_")).firstMatch.exists)
         shot("v111-search-suggestion", search)
     }
+    @MainActor private func waitForNarrationPlayback(in app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        let playing = app.buttons.matching(NSPredicate(
+            format: "identifier == %@ AND label == %@", "narrationToggle", "暂停朗读"
+        )).firstMatch
+        XCTAssertTrue(playing.waitForExistence(timeout: 25), file: file, line: line)
+    }
+
     @MainActor func testV12ArticleNarrationControls() throws {
         let app = launch(); openArticle(in: app)
         XCTAssertTrue(app.buttons["narrationToggle"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["narrationSettings"].exists)
-        XCTAssertTrue(app.buttons["narrationPrevious"].exists)
-        XCTAssertTrue(app.buttons["narrationNext"].exists)
+        XCTAssertFalse(app.tabBars.firstMatch.exists)
+        XCTAssertFalse(app.buttons["narrationPrevious"].exists)
+        XCTAssertFalse(app.buttons["narrationNext"].exists)
+        XCTAssertFalse(app.sliders["narrationProgress"].exists)
         XCTAssertEqual(app.buttons["narrationToggle"].label, "开始朗读")
         app.buttons["narrationSettings"].tap()
         XCTAssertTrue(app.navigationBars["朗读设置"].waitForExistence(timeout: 5))
@@ -323,10 +342,12 @@ final class MingJiUITests: XCTestCase {
         XCTAssertEqual(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "narrationVoice_")).count, 0)
         app.buttons["完成"].tap()
         app.buttons["narrationToggle"].tap()
-        XCTAssertEqual(app.buttons["narrationToggle"].label, "暂停朗读")
+        waitForNarrationPlayback(in: app)
         XCTAssertTrue(app.sliders["narrationProgress"].waitForExistence(timeout: 5))
-        app.tabBars.buttons["朝代"].tap()
-        app.tabBars.buttons["家族"].tap()
+        XCTAssertTrue(app.buttons["narrationNext"].isHittable)
+        shot("v350-reader-playing", app)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(app.tabBars.buttons["家族"].waitForExistence(timeout: 5))
         openArticle(in: app)
         XCTAssertTrue(app.buttons["narrationToggle"].waitForExistence(timeout: 5))
         XCTAssertEqual(app.buttons["narrationToggle"].label, "开始朗读")
@@ -861,7 +882,7 @@ final class MingJiUITests: XCTestCase {
         XCTAssertEqual(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "narrationVoice_")).count, 0)
         app.buttons["完成"].tap()
         toggle.tap()
-        XCTAssertEqual(toggle.label, "暂停朗读")
+        waitForNarrationPlayback(in: app)
         XCTAssertTrue(app.sliders["narrationProgress"].waitForExistence(timeout: 5))
         toggle.tap()
         XCTAssertEqual(toggle.label, "继续朗读")
@@ -873,16 +894,15 @@ final class MingJiUITests: XCTestCase {
         if app.buttons["narrationNext"].isEnabled { app.buttons["narrationNext"].tap() }
         XCTAssertEqual(toggle.label, "继续朗读")
         toggle.tap()
-        XCTAssertEqual(toggle.label, "暂停朗读")
+        waitForNarrationPlayback(in: app)
         app.sliders["narrationProgress"].adjust(toNormalizedSliderPosition: 0.6)
         XCTAssertEqual(toggle.label, "暂停朗读")
         shot("v38-paused-reader", app)
         toggle.tap()
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(app.tabBars.buttons["帝序"].waitForExistence(timeout: 5))
         app.tabBars.buttons["朝代"].tap()
         app.tabBars.buttons["帝序"].tap()
-        XCTAssertTrue(toggle.waitForExistence(timeout: 5))
-        XCTAssertEqual(toggle.label, "开始朗读")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
         openArticle(in: app)
         XCTAssertEqual(toggle.label, "开始朗读")
     }
@@ -1500,7 +1520,7 @@ final class MingJiUITests: XCTestCase {
         menu.tap(); app.buttons["1368年为什么值得单独记住"].tap()
         XCTAssertEqual(menu.value as? String, "1368年为什么值得单独记住")
         app.buttons["narrationToggle"].tap()
-        XCTAssertEqual(app.buttons["narrationToggle"].label, "暂停朗读")
+        waitForNarrationPlayback(in: app)
         menu.tap(); app.buttons["开篇"].tap()
         XCTAssertEqual(app.buttons["narrationToggle"].label, "开始朗读")
         XCTAssertEqual(menu.value as? String, "开篇")
@@ -1509,10 +1529,13 @@ final class MingJiUITests: XCTestCase {
         XCTAssertEqual(menu.value as? String, "开篇")
         XCTAssertEqual(app.buttons["narrationToggle"].label, "开始朗读")
         app.buttons["narrationToggle"].tap()
-        XCTAssertTrue(app.buttons["narrationPrevious"].waitForExistence(timeout: 5))
+        waitForNarrationPlayback(in: app)
+        XCTAssertTrue(app.buttons["narrationPrevious"].exists)
         XCTAssertFalse(app.buttons["narrationPrevious"].isEnabled)
         XCTAssertEqual(menu.value as? String, "一场饥荒之后")
-        app.tabBars.buttons["朝代"].tap(); app.tabBars.buttons["家族"].tap(); openArticle(in: app)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(app.tabBars.buttons["家族"].waitForExistence(timeout: 5))
+        openArticle(in: app)
         XCTAssertEqual(app.buttons["narrationToggle"].label, "开始朗读")
         shot("v44-round2-no-autoplay", app)
     }
@@ -1524,8 +1547,8 @@ final class MingJiUITests: XCTestCase {
         reachReadingLink(app.buttons["court_lishanzhang"], in: app); app.buttons["court_lishanzhang"].tap()
         openArticle(in: app)
         app.buttons["articleContents"].tap(); app.buttons["开篇"].tap()
-        XCTAssertFalse(app.buttons["narrationPrevious"].isEnabled)
-        XCTAssertFalse(app.buttons["narrationNext"].isEnabled)
+        XCTAssertFalse(app.buttons["narrationPrevious"].exists)
+        XCTAssertFalse(app.buttons["narrationNext"].exists)
         XCTAssertEqual(app.buttons["narrationToggle"].value as? String, "在战场背后组织胜利")
         shot("v44-round3-large-reader", app)
         app.buttons["articleContents"].tap()
@@ -1533,12 +1556,18 @@ final class MingJiUITests: XCTestCase {
         shot("v44-round3-large-contents", app)
         app.buttons["史书里也留下了质问"].tap()
         let sources = app.buttons["资料与出处"]
-        reachReadingLink(sources, in: app); sources.tap()
-        let links = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "source_"))
-        let last = links.element(boundBy: links.count - 1)
-        reachReadingLink(last, in: app); app.swipeUp()
-        XCTAssertGreaterThanOrEqual(last.frame.height, 44 - 0.01)
-        XCTAssertLessThanOrEqual(last.frame.maxY, app.buttons["narrationToggle"].frame.minY)
+        reachReadingLink(sources, in: app)
+        app.swipeUp()
+        XCTAssertLessThanOrEqual(sources.frame.maxY, app.buttons["narrationToggle"].frame.minY)
+        sources.coordinate(withNormalizedOffset: CGVector(dx: 0.25, dy: 0.5)).tap()
+        let source = app.descendants(matching: .any)["source_v2f_ms127"]
+        guard source.waitForExistence(timeout: 5) else {
+            shot("v44-round3-large-source-missing", app)
+            return XCTFail("正文末尾的资料链接未展开")
+        }
+        reachReadingLink(source, in: app); app.swipeUp()
+        XCTAssertGreaterThanOrEqual(source.frame.height, 44 - 0.01)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY)
         XCTAssertFalse(app.staticTexts["继续探索"].exists)
         shot("v44-round3-large-source-footer", app)
     }
@@ -2484,7 +2513,7 @@ final class MingJiUITests: XCTestCase {
         let lastSource = qing.buttons["source_v66_zs_women_school"]
         reachReadingLink(lastSource, in: qing); qing.swipeUp()
         XCTAssertTrue(lastSource.exists)
-        XCTAssertLessThanOrEqual(lastSource.frame.maxY, qing.tabBars.firstMatch.frame.minY)
+        XCTAssertLessThanOrEqual(lastSource.frame.maxY, qing.buttons["narrationToggle"].frame.minY)
         shot("v66-qiu-jin-sources", qing)
     }
 
@@ -5539,7 +5568,7 @@ final class MingJiUITests: XCTestCase {
         reach(museum, in: lingnan, attempts: 10)
         for _ in 0..<3 { lingnan.swipeUp() }
         XCTAssertTrue(museum.exists)
-        XCTAssertLessThanOrEqual(museum.frame.maxY, lingnan.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(museum.frame.maxY, lingnan.buttons["narrationToggle"].frame.minY - 16)
         shot("v183-zhao-tuo-sources-and-page-ending", lingnan)
     }
 
@@ -5583,7 +5612,7 @@ final class MingJiUITests: XCTestCase {
         reach(source, in: reading, attempts: 8)
         for _ in 0..<3 { reading.swipeUp() }
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v184-cao-shen-sources-and-page-ending", reading)
     }
 
@@ -5653,7 +5682,7 @@ final class MingJiUITests: XCTestCase {
         let source = frontier.descendants(matching: .any)["source_v186_shiji109"]
         reach(source, in: frontier, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, frontier.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, frontier.buttons["narrationToggle"].frame.minY - 16)
         shot("v186-li-guang-sources-and-safe-ending", frontier)
         frontier.terminate()
 
@@ -5699,7 +5728,7 @@ final class MingJiUITests: XCTestCase {
         let source = person.descendants(matching: .any)["source_v187_hanshu63"]
         reach(source, in: person, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, person.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, person.buttons["narrationToggle"].frame.minY - 16)
         shot("v187-liu-he-sources-and-safe-ending", person)
         person.terminate()
 
@@ -5741,7 +5770,7 @@ final class MingJiUITests: XCTestCase {
         let source = knowledge.descendants(matching: .any)["source_v188_hanshu36"]
         reach(source, in: knowledge, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, knowledge.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, knowledge.buttons["narrationToggle"].frame.minY - 16)
         shot("v188-liu-xiang-sources-and-safe-ending", knowledge)
         knowledge.terminate()
 
@@ -5804,7 +5833,7 @@ final class MingJiUITests: XCTestCase {
         let source = reading.descendants(matching: .any)["source_v189_hanshu99b"]
         reach(source, in: reading, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v189-wang-mang-primary-sources-and-safe-ending", reading)
     }
 
@@ -5832,7 +5861,7 @@ final class MingJiUITests: XCTestCase {
         let source = reading.descendants(matching: .any)["source_v190_houhanshu17"]
         reach(source, in: reading, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v190-feng-yi-primary-source-and-safe-ending", reading)
     }
 
@@ -5859,7 +5888,7 @@ final class MingJiUITests: XCTestCase {
         let source = reading.descendants(matching: .any)["source_v191_houhanshu42"]
         reach(source, in: reading, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v191-chu-king-primary-source-and-safe-ending", reading)
         reading.terminate()
 
@@ -5906,7 +5935,7 @@ final class MingJiUITests: XCTestCase {
         let source = frontier.descendants(matching: .any)["source_v192_houhanshu87"]
         reach(source, in: frontier, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, frontier.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, frontier.buttons["narrationToggle"].frame.minY - 16)
         shot("v192-deng-zhi-primary-source-and-safe-ending", frontier)
         frontier.terminate()
 
@@ -5953,7 +5982,7 @@ final class MingJiUITests: XCTestCase {
         let source = regency.descendants(matching: .any)["source_v193_houhanshu69"]
         reach(source, in: regency, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, regency.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, regency.buttons["narrationToggle"].frame.minY - 16)
         shot("v193-dou-wu-primary-source-and-safe-ending", regency)
         regency.terminate()
 
@@ -6000,7 +6029,7 @@ final class MingJiUITests: XCTestCase {
         let source = state.descendants(matching: .any)["source_v194_houhanshu75"]
         reach(source, in: state, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, state.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, state.buttons["narrationToggle"].frame.minY - 16)
         shot("v194-liu-yan-source-and-safe-ending", state)
         state.terminate()
 
@@ -6061,7 +6090,7 @@ final class MingJiUITests: XCTestCase {
         let source = reading.descendants(matching: .any)["source_v195_sanguozhi10"]
         reach(source, in: reading, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v195-xun-yu-source-and-safe-ending", reading)
     }
 
@@ -6088,7 +6117,7 @@ final class MingJiUITests: XCTestCase {
         let source = reading.descendants(matching: .any)["source_v196_sgz39"]
         reach(source, in: reading, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, reading.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, reading.buttons["narrationToggle"].frame.minY - 16)
         shot("v196-ma-su-primary-source-and-safe-ending", reading)
         reading.terminate()
 
@@ -6135,7 +6164,7 @@ final class MingJiUITests: XCTestCase {
         let source = historiography.descendants(matching: .any)["source_v197_jinshu82"]
         reach(source, in: historiography, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, historiography.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, historiography.buttons["narrationToggle"].frame.minY - 16)
         shot("v197-chen-shou-primary-source-and-safe-ending", historiography)
         historiography.terminate()
 
@@ -6199,7 +6228,7 @@ final class MingJiUITests: XCTestCase {
         let source = princes.descendants(matching: .any)["source_v198_js59"]
         reach(source, in: princes, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, princes.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, princes.buttons["narrationToggle"].frame.minY - 16)
         shot("v198-sima-liang-source-and-safe-ending", princes)
         princes.terminate()
 
@@ -6262,7 +6291,7 @@ final class MingJiUITests: XCTestCase {
         let source = idiom.descendants(matching: .any)["source_v199_js73"]
         reach(source, in: idiom, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, idiom.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, idiom.buttons["narrationToggle"].frame.minY - 16)
         shot("v199-yu-liang-source-and-safe-ending", idiom)
         idiom.terminate()
 
@@ -6308,7 +6337,7 @@ final class MingJiUITests: XCTestCase {
         let empressSource = regency.descendants(matching: .any)["source_v200_js32"]
         reach(empressSource, in: regency, attempts: 8)
         XCTAssertTrue(empressSource.exists)
-        XCTAssertLessThanOrEqual(empressSource.frame.maxY, regency.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(empressSource.frame.maxY, regency.buttons["narrationToggle"].frame.minY - 16)
         shot("v200-chu-suanzi-source-and-safe-ending", regency)
         regency.terminate()
 
@@ -6355,7 +6384,7 @@ final class MingJiUITests: XCTestCase {
         let emperorSource = command.descendants(matching: .any)["source_v201_js9"]
         reach(emperorSource, in: command, attempts: 8)
         XCTAssertTrue(emperorSource.exists)
-        XCTAssertLessThanOrEqual(emperorSource.frame.maxY, command.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(emperorSource.frame.maxY, command.buttons["narrationToggle"].frame.minY - 16)
         shot("v201-xiaowu-source-and-safe-ending", command)
         command.terminate()
 
@@ -6402,7 +6431,7 @@ final class MingJiUITests: XCTestCase {
         let huanSource = huanChu.descendants(matching: .any)["source_v202_js85"]
         reach(huanSource, in: huanChu, attempts: 8)
         XCTAssertTrue(huanSource.exists)
-        XCTAssertLessThanOrEqual(huanSource.frame.maxY, huanChu.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(huanSource.frame.maxY, huanChu.buttons["narrationToggle"].frame.minY - 16)
         shot("v202-huan-xuan-source-and-safe-ending", huanChu)
         huanChu.terminate()
 
@@ -6457,7 +6486,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v203_ss5"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v203-wendi-source-and-safe-ending", app)
     }
 
@@ -6492,7 +6521,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v204_ss8"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v204-mingdi-source-and-safe-ending", app)
     }
 
@@ -6530,7 +6559,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v205_nqs3"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v205-wudi-source-and-safe-ending", app)
     }
 
@@ -6568,7 +6597,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v206_ls2"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v206-fushan-source-and-safe-ending", app)
     }
 
@@ -6606,7 +6635,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v207_ls32"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v207-chen-qingzhi-source-and-safe-ending", app)
     }
 
@@ -6644,7 +6673,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v208_zztj165"]
         reach(source, in: app, attempts: 8)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v208-jiangling-source-and-safe-ending", app)
     }
 
@@ -17718,7 +17747,7 @@ final class MingJiUITests: XCTestCase {
         let source = app.descendants(matching: .any)["source_v210_ming"]
         reach(source, in: app, attempts: 6)
         XCTAssertTrue(source.exists)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v210-northern-wei-levy-source", app)
     }
 
@@ -17764,7 +17793,7 @@ final class MingJiUITests: XCTestCase {
             }
         }
         XCTAssertTrue(source.isHittable)
-        XCTAssertLessThanOrEqual(source.frame.maxY, app.tabBars.firstMatch.frame.minY - 16)
+        XCTAssertLessThanOrEqual(source.frame.maxY, app.buttons["narrationToggle"].frame.minY - 16)
         shot("v209-chen-fall-source-and-safe-ending", app)
     }
 
