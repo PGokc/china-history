@@ -94,10 +94,11 @@ struct DynastyPage: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 0) {
-                VStack(alignment: .leading, spacing: 10) {
-                    Text("中国历史").font(.system(.largeTitle, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
-                    Text("沿年代看王朝更替，也看见并立与转折。").font(.body).foregroundStyle(Theme.text).lineSpacing(5)
-                }.padding(.bottom, 26)
+                Text("中国历史")
+                    .font(.system(.largeTitle, design: .serif).weight(.medium))
+                    .foregroundStyle(Theme.ink)
+                    .accessibilityAddTraits(.isHeader)
+                    .padding(.bottom, 18)
                 ForEach(store.content.dynasties ?? []) { dynasty in
                     DynastyRow(dynasty: dynasty, isSelected: dynasty.id == selectedDynasty) {
                         if dynasty.selectable { selectedDynasty = dynasty.id }
@@ -146,21 +147,15 @@ struct DynastyRow: View {
                 .foregroundStyle(isSelected ? Theme.cinnabar : Theme.muted)
                 .multilineTextAlignment(typeSize.isAccessibilitySize ? .leading : .trailing)
                 .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.vertical, 17)
+        .overlay(alignment: .leading) {
             if isSelected {
-                VStack(spacing: -1) {
-                    Text("当")
-                    Text("前")
-                }
-                .font(.system(size: 9, design: .serif).weight(.medium))
-                .foregroundStyle(Theme.cinnabar)
-                .frame(width: 24, height: 36)
-                .overlay { Rectangle().stroke(Theme.cinnabar.opacity(0.82), lineWidth: 0.8) }
-                .transition(.opacity.combined(with: .scale(scale: 0.9)))
-                .accessibilityHidden(true)
+                Rectangle().fill(Theme.cinnabar).frame(width: 2, height: 20)
+                    .offset(x: -10)
+                    .accessibilityHidden(true)
             }
         }
-        .padding(.vertical, 20).padding(.horizontal, 16)
-        .background(isSelected ? Theme.cinnabar.opacity(0.025) : Color.clear)
         .animation(.easeOut(duration: 0.22), value: isSelected)
         .contentShape(Rectangle())
     }
@@ -276,19 +271,19 @@ struct FamilyPage: View {
         VStack(spacing: 0) {
             let parents = store.parents(selected)
             if !parents.isEmpty && !typeSize.isAccessibilitySize && parents.count <= 2 {
-                familySectionHeading("祖先", detail: "父母与上一代")
+                familySectionHeading("祖先")
                 HStack(alignment: .top, spacing: 12) {
                     ForEach(parents) { link in
                         node(store.person(link.to), label: store.parentLabel(link.kind), direction: .top)
                     }
                 }
-                BranchConnector(count: parents.count, upward: true).frame(height: 30)
+                BranchConnector(count: parents.count, upward: true).frame(height: 22)
             }
             hero.id(selected)
                 .transition(reduceMotion ? .identity : .asymmetric(insertion: .move(edge: edge).combined(with: .opacity), removal: .opacity))
             if !parents.isEmpty && (typeSize.isAccessibilitySize || parents.count > 2) {
                 VStack(spacing: 10) {
-                    familySectionHeading("祖先", detail: "父母与上一代")
+                    familySectionHeading("祖先")
                     ForEach(parents) { link in
                         node(store.person(link.to), label: store.parentLabel(link.kind), direction: .top)
                     }
@@ -297,7 +292,7 @@ struct FamilyPage: View {
             let spouses = store.spouses(selected)
             if !spouses.isEmpty {
                 VStack(alignment: .leading, spacing: 4) {
-                    familySectionHeading("配偶", detail: "婚姻与后妃关系")
+                    familySectionHeading("配偶")
                     let columns = typeSize.isAccessibilitySize ? [GridItem(.flexible())] : [GridItem(.flexible(), spacing: 20), GridItem(.flexible())]
                     LazyVGrid(columns: columns, alignment: .leading, spacing: 14) {
                         ForEach(spouses) { person in
@@ -313,13 +308,13 @@ struct FamilyPage: View {
                             .accessibilityIdentifier("relative_\(person.id)")
                         }
                     }
-                }.padding(.top, 22)
+                }.padding(.top, 16)
             }
             let children = store.children(selected)
             if !children.isEmpty {
-                BranchConnector(count: 1, upward: false).frame(height: 22)
+                BranchConnector(count: 1, upward: false).frame(height: 18)
                 HStack(alignment: .firstTextBaseline) {
-                    familySectionHeading(store.childrenHeading(selected), detail: store.hasNonBiologicalChildren(selected) ? "收录\(children.count)位，亲生与嗣继分别标示" : children.contains { $0.birthOrderNote != nil } ? "收录\(children.count)位，已列齿序在前" : "收录\(children.count)位，按已知排行")
+                    familySectionHeading(store.childrenHeading(selected), count: children.count)
                     Spacer(minLength: 12)
                     NavigationLink(value: DetailRoute.relatives(selected, .children)) {
                         Text(store.hasNonBiologicalChildren(selected) ? "查看全部" : "查看排行").font(.caption).foregroundStyle(Theme.cinnabar).frame(minHeight: 44)
@@ -340,13 +335,18 @@ struct FamilyPage: View {
             }
         }.accessibilityElement(children: .contain)
     }
-    func familySectionHeading(_ title: String, detail: String) -> some View {
-        VStack(alignment: .leading, spacing: 3) {
-            Text(title).font(.system(.headline, design: .serif)).foregroundStyle(Theme.ink)
-            Text(detail).font(.caption2).foregroundStyle(Theme.muted)
+    func familySectionHeading(_ title: String, count: Int? = nil) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            Text(title)
+                .font(.system(.headline, design: .serif))
+                .foregroundStyle(Theme.ink)
+                .accessibilityAddTraits(.isHeader)
+            if let count {
+                Text("\(count)位").font(.caption.monospacedDigit()).foregroundStyle(Theme.muted)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.bottom, 10)
+        .padding(.bottom, 6)
     }
     func childNode(_ person: Person) -> some View {
         Button { focus(person.id, from: .bottom) } label: {
@@ -376,11 +376,11 @@ struct FamilyPage: View {
                 }
             } else {
                 HStack(alignment: .center, spacing: 20) {
-                    LocalImage(name: store.image(selected)).frame(width: 108, height: 154)
+                    LocalImage(name: store.image(selected)).frame(width: 94, height: 128)
                     VStack(alignment: .leading, spacing: 10) { Text(p.name).font(.system(.title, design: .serif)); heroDetails }.frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
-        }.padding(20).frame(maxWidth: .infinity, alignment: .leading).background(Theme.ink, in: RoundedRectangle(cornerRadius: 8)).foregroundStyle(Theme.paper)
+        }.padding(16).frame(maxWidth: .infinity, alignment: .leading).background(Theme.ink, in: RoundedRectangle(cornerRadius: 8)).foregroundStyle(Theme.paper)
             .contentShape(Rectangle())
             .onTapGesture { path.append(.person(selected)) }
             .simultaneousGesture(DragGesture(minimumDistance: 20).onEnded(swipe))
@@ -393,7 +393,6 @@ struct FamilyPage: View {
             if let label = store.portrait(selected)?.displayLabel { Text(label).font(.caption).foregroundStyle(Theme.paper.opacity(0.85)) }
             if p.kind == "皇帝" { Text("在位 \(p.reign)").font(.caption).monospacedDigit() }
             else { Text(p.kind).font(.caption) }
-            Text("人物详情").font(.caption.weight(.medium)).foregroundStyle(Theme.paper.opacity(0.72)).padding(.top, 5)
         }
     }
     func node(_ person: Person, label: String, direction: Edge) -> some View {
@@ -407,7 +406,7 @@ struct FamilyPage: View {
     }
     var siblings: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack { Text("同辈").font(.subheadline); Spacer(); if !typeSize.isAccessibilitySize { Text("可左右轻扫人物卡").font(.caption).foregroundStyle(Theme.muted) } }
+            familySectionHeading("同辈")
             if typeSize.isAccessibilitySize {
                 NavigationLink(value: DetailRoute.relatives(selected, .siblings)) {
                     Text("查看\(store.siblings(p).count)位同辈")
@@ -463,6 +462,7 @@ struct SuccessionPage: View {
     let store: HistoryStore
     let dynastyID: String
     @Environment(\.dynamicTypeSize) private var typeSize
+    @State private var showsSequenceContext = false
     var items: [Succession] { store.sequence(in: dynastyID) }
     private var groups: [SuccessionGroup] {
         guard dynastyID == "ming" || dynastyID == "zhou" || dynastyID == "three_kingdoms" || dynastyID == "jin" || dynastyID == "northern_southern" || dynastyID == "five_dynasties" || dynastyID == "song_liao_xia_jin" else {
@@ -492,8 +492,6 @@ struct SuccessionPage: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 0) {
-                Text(store.sequenceIntroduction(dynastyID))
-                    .font(.subheadline).foregroundStyle(Theme.muted).padding(.bottom, 20).fixedSize(horizontal: false, vertical: true)
                 ForEach(groups) { group in
                     if let title = group.title {
                         Text(title)
@@ -513,7 +511,7 @@ struct SuccessionPage: View {
                                 hidesPortrait: typeSize.isAccessibilitySize || store.image(p.id) == nil
                             )
                         }.buttonStyle(QuietRowStyle()).accessibilityIdentifier("succession_\(item.id)")
-                        Rectangle().fill(Theme.line.opacity(0.46)).frame(height: 0.5).padding(.leading, typeSize.isAccessibilitySize || store.image(p.id) == nil ? 0 : 78)
+                        Rectangle().fill(Theme.line.opacity(0.4)).frame(height: 0.5)
                     }
                 }
                 Text(successionNote)
@@ -521,7 +519,32 @@ struct SuccessionPage: View {
                     .accessibilityIdentifier("successionEndNote")
             }.padding(24).padding(.bottom, Theme.pageBottomAfterStandardPadding)
         }.background(Theme.paper).foregroundStyle(Theme.text).navigationTitle(store.dynastyName(dynastyID) + "帝序").navigationBarTitleDisplayMode(.inline).toolbarBackground(Theme.paper, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar)
-            .toolbar { ToolbarItem(placement: .topBarTrailing) { GlobalSearchLink() } }
+            .toolbar {
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    GlobalSearchLink()
+                    Button { showsSequenceContext = true } label: { Image(systemName: "info.circle") }
+                        .accessibilityLabel("帝序说明")
+                }
+            }
+            .sheet(isPresented: $showsSequenceContext) {
+                NavigationStack {
+                    ScrollView {
+                        Text(store.sequenceIntroduction(dynastyID))
+                            .lineSpacing(6)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(24)
+                    }
+                    .background(Theme.paper)
+                    .navigationTitle("帝序说明")
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("完成") { showsSequenceContext = false }
+                        }
+                    }
+                }
+                .presentationDetents([.medium, .large])
+            }
             .accessibilityIdentifier("successionPage_\(dynastyID)")
             .id(dynastyID)
     }
@@ -583,51 +606,52 @@ private struct SuccessionRow: View {
                     .accessibilityHidden(true)
             }
 
-            VStack(alignment: .leading, spacing: 0) {
+            VStack(alignment: .leading, spacing: 6) {
                 Text(person.name)
                     .font(.system(.title3, design: .serif).weight(.semibold))
                     .foregroundStyle(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
-
-                if !eraName.isEmpty || !person.temple.isEmpty {
+                ViewThatFits(in: .horizontal) {
                     HStack(alignment: .firstTextBaseline, spacing: 12) {
-                        if !eraName.isEmpty {
-                            Text(["夏后氏传统王序", "西周", "东周"].contains(item.polity) ? eraName : (eraName == "无年号" ? "未使用年号" : "年号 \(eraName)"))
-                                .font(.subheadline.weight(.medium))
-                                .foregroundStyle(Theme.cinnabar)
-                                .accessibilityIdentifier("successionEra_\(item.id)")
-                        }
-                        Spacer(minLength: 8)
-                        if !person.temple.isEmpty {
-                            Text(["无", "无庙号"].contains(person.temple) ? "无庙号" : "庙号 \(person.temple)")
-                                .font(.caption)
-                                .foregroundStyle(Theme.muted)
-                                .multilineTextAlignment(.trailing)
-                                .accessibilityIdentifier("successionTemple_\(item.id)")
-                        }
+                        reignDetails
                     }
-                    .padding(.top, 7)
+                    .fixedSize(horizontal: true, vertical: false)
+                    VStack(alignment: .leading, spacing: 4) { reignDetails }
                 }
-
-                HStack(alignment: .firstTextBaseline, spacing: 12) {
-                    Text(item.polity == "夏后氏传统王序" ? "个人王年不详" : "在位 \(item.years)")
-                        .font(.caption.monospacedDigit())
-                        .foregroundStyle(Theme.muted)
-                        .accessibilityIdentifier("successionReign_\(item.id)")
-                    Spacer(minLength: 6)
-                    Text(transitionText)
-                        .font(.caption)
-                        .foregroundStyle(Theme.muted)
-                        .multilineTextAlignment(.trailing)
-                        .lineLimit(2)
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .firstTextBaseline, spacing: 12) { secondaryDetails }
+                        .fixedSize(horizontal: true, vertical: false)
+                    VStack(alignment: .leading, spacing: 4) { secondaryDetails }
                 }
-                .padding(.top, 8)
+                .font(.caption)
+                .foregroundStyle(Theme.muted)
             }
             .frame(maxWidth: .infinity, minHeight: hidesPortrait ? 84 : 82, alignment: .topLeading)
         }
         .padding(.vertical, 16)
         .contentShape(Rectangle())
         .accessibilityElement(children: .contain)
+    }
+
+    @ViewBuilder private var reignDetails: some View {
+        if !eraName.isEmpty {
+            Text(["夏后氏传统王序", "西周", "东周"].contains(item.polity) ? eraName : (eraName == "无年号" ? "未使用年号" : "年号 \(eraName)"))
+                .font(.subheadline.weight(.medium))
+                .foregroundStyle(Theme.cinnabar)
+                .accessibilityIdentifier("successionEra_\(item.id)")
+        }
+        Text(item.polity == "夏后氏传统王序" ? "个人王年不详" : "在位 \(item.years)")
+            .font(.subheadline.monospacedDigit())
+            .foregroundStyle(Theme.ink)
+            .accessibilityIdentifier("successionReign_\(item.id)")
+    }
+
+    @ViewBuilder private var secondaryDetails: some View {
+        Text(transitionText)
+        if !person.temple.isEmpty {
+            Text(["无", "无庙号"].contains(person.temple) ? "无庙号" : "庙号 \(person.temple)")
+                .accessibilityIdentifier("successionTemple_\(item.id)")
+        }
     }
 
     private var eraName: String {
@@ -664,31 +688,62 @@ struct CollectionPage: View {
     private var categories: [CollectionCategory] {
         CollectionCategory.allCases.filter { $0 == .tombs ? !store.tombs(in: dynastyID).isEmpty : !artifacts(for: $0).isEmpty }
     }
-    private var totalCount: Int { categories.reduce(0) { $0 + itemCount(for: $1) } }
+    @Environment(\.dynamicTypeSize) private var typeSize
+    private var featuredArtifact: Artifact? {
+        let selected = ["ming": "porcelain", "tang": "v259_obj_oxen", "song_liao_xia_jin": "v349_obj_portrait"]
+        guard let featuredID = selected[dynastyID] else { return nil }
+        return store.objects(in: dynastyID).first { $0.id == featuredID && $0.image != nil }
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                Text("收录\(totalCount)项。沿思想、典籍与遗存，理解制度、知识和生活的变化。")
-                    .font(.subheadline).foregroundStyle(Theme.muted).lineSpacing(4).padding(.bottom, 24)
+                if let artifact = featuredArtifact {
+                    NavigationLink(value: DetailRoute.object(artifact.id)) {
+                        let layout = typeSize.isAccessibilitySize
+                            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+                            : AnyLayout(HStackLayout(spacing: 18))
+                        layout {
+                            LocalImage(name: artifact.image)
+                                .frame(width: 98, height: 112)
+                                .accessibilityHidden(true)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(artifact.title)
+                                    .font(.system(.title2, design: .serif).weight(.medium))
+                                    .foregroundStyle(Theme.ink)
+                                Text(artifact.subtitle)
+                                    .font(.subheadline)
+                                    .foregroundStyle(Theme.muted)
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        .padding(.vertical, 14)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(QuietRowStyle())
+                    .accessibilityIdentifier("collectionFeatured")
+                    Rectangle().fill(Theme.line.opacity(0.65)).frame(height: 0.5)
+                        .padding(.top, 12)
+                }
                 ForEach(categories) { category in
                     NavigationLink(value: DetailRoute.collectionCategory(dynastyID, category.rawValue)) {
-                        VStack(alignment: .leading, spacing: 7) {
-                            HStack(alignment: .firstTextBaseline, spacing: 12) {
-                                Text(category.title).font(.system(.title2, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
-                                Spacer(minLength: 8)
-                                Text("\(itemCount(for: category))项")
-                                    .font(.caption.monospacedDigit()).foregroundStyle(Theme.muted)
-                                    .accessibilityIdentifier("collectionCount_\(category.rawValue)")
-                            }
-                            Text(category.note).font(.subheadline).foregroundStyle(Theme.muted)
+                        HStack(alignment: .firstTextBaseline, spacing: 12) {
+                            Text(category.title)
+                                .font(.system(.title2, design: .serif).weight(.medium))
+                                .foregroundStyle(Theme.ink)
+                            Spacer(minLength: 8)
+                            Text("\(itemCount(for: category))项")
+                                .font(.subheadline.monospacedDigit())
+                                .foregroundStyle(Theme.muted)
+                                .fixedSize()
+                                .accessibilityIdentifier("collectionCount_\(category.rawValue)")
                         }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.vertical, 22)
+                        .frame(minHeight: 64)
+                        .padding(.vertical, 4)
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(QuietRowStyle()).accessibilityIdentifier("collectionCategory_\(category.rawValue)")
-                    Rectangle().fill(Theme.line.opacity(0.5)).frame(height: 0.5)
+                    Rectangle().fill(Theme.line.opacity(0.4)).frame(height: 0.5)
                 }
             }.padding(.horizontal, 24).padding(.top, 24).padding(.bottom, Theme.pageBottom)
         }
@@ -714,9 +769,6 @@ enum CollectionCategory: String, CaseIterable, Identifiable {
     }
     var detailNoteTitle: String {
         switch self { case .ideas: return "理解线索"; case .texts, .topics: return "阅读线索"; default: return "观看提示" }
-    }
-    var note: String {
-        switch self { case .ideas: return "观念如何形成，又如何改变时代"; case .objects: return "器物中的工艺、生活与交流"; case .texts: return "制度、知识与艺术文本"; case .architecture: return "宫殿、寺院与纪念空间"; case .tombs: return "陵区、墓主与皇位传承"; case .topics: return "从史事、人物与文献理解一个时期" }
     }
 }
 

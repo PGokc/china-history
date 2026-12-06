@@ -29,14 +29,12 @@ struct PrehistoryPage: View {
         GeometryReader { geometry in
             ScrollView {
                 VStack(spacing: 0) {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text("在时间中观察遗址")
-                            .font(.system(.headline, design: .serif)).foregroundStyle(Theme.ink)
-                        Text("拖动时间轴，看哪些遗址处于同时期。")
-                            .font(.footnote).foregroundStyle(Theme.muted)
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 24).padding(.top, 10)
+                    Text("在时间中观察遗址")
+                        .font(.system(.headline, design: .serif))
+                        .foregroundStyle(Theme.ink)
+                        .accessibilityAddTraits(.isHeader)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal, 24).padding(.top, 10)
                     Picker("时间范围", selection: $scale) {
                         ForEach(PrehistoryScale.allCases) { item in Text(item.rawValue).tag(item) }
                     }.pickerStyle(.segmented).padding(.horizontal, 24).padding(.vertical, 8)
@@ -57,8 +55,6 @@ struct PrehistoryPage: View {
                                         .foregroundStyle(Theme.ink)
                                     Text("从人类演化、农业形成与区域社会读懂考古证据")
                                         .font(.subheadline).foregroundStyle(Theme.text).lineSpacing(4)
-                                    Text("五个问题 · 一篇宏观导读")
-                                        .font(.caption).foregroundStyle(Theme.cinnabar)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
                                 .padding(.vertical, 19)
@@ -69,12 +65,14 @@ struct PrehistoryPage: View {
                             .buttonStyle(.plain)
                             .accessibilityIdentifier("prehistoryInterpretationEntry")
                         }
-                        VStack(alignment: .leading, spacing: 7) {
+                        HStack(alignment: .firstTextBaseline, spacing: 10) {
                             Text("遗址导览")
                                 .font(.system(.title2, design: .serif).weight(.medium)).foregroundStyle(Theme.ink)
+                                .accessibilityAddTraits(.isHeader)
                                 .accessibilityIdentifier("prehistorySiteGuide")
-                            Text("29处遗址按历史问题分成三段；地图负责比较时间与位置，列表负责进入详细阅读。")
-                                .font(.subheadline).foregroundStyle(Theme.muted).lineSpacing(4)
+                            Text("\(sites.count)处")
+                                .font(.subheadline.monospacedDigit()).foregroundStyle(Theme.muted)
+                                .accessibilityIdentifier("prehistorySiteCount")
                         }
                         ForEach(Array(guideGroups.enumerated()), id: \.offset) { _, group in
                             PrehistoryGuideSection(store: store, title: group.title, note: group.note, ids: group.ids)
@@ -150,6 +148,7 @@ struct PrehistoryPage: View {
             Slider(value: Binding(get: { -age }, set: { age = -$0 }), in: scale.sliderRange, step: scale.step)
                 .tint(Theme.cinnabar)
                 .accessibilityLabel("历史时间轴")
+                .accessibilityHint("调整地图显示的年代")
                 .accessibilityValue(scale.label(age))
                 .accessibilityIdentifier("historyTimeSlider")
             HStack {

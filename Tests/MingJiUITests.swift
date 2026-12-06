@@ -136,6 +136,34 @@ final class MingJiUITests: XCTestCase {
         shot("v109-prehistory-grouped-guide", app)
     }
 
+    @MainActor func testV352BrowsingUsesLayoutAndKeepsContextAvailable() {
+        let app = launch(enterFamily: false)
+        XCTAssertTrue(app.staticTexts["中国历史"].exists)
+        XCTAssertFalse(app.staticTexts["沿年代看王朝更替，也看见并立与转折。"].exists)
+        shot("v352-dynasty-index", app)
+
+        app.tabBars.buttons["帝序"].tap()
+        XCTAssertTrue(app.staticTexts["年号 洪武"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["在位 1368—1398"].isHittable)
+        shot("v352-succession-index", app)
+        app.buttons["帝序说明"].tap()
+        XCTAssertTrue(app.navigationBars["帝序说明"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "绍武、永历于1646年并立")).firstMatch.exists)
+        app.buttons["完成"].tap()
+
+        app.tabBars.buttons["遗珍"].tap()
+        let featured = app.buttons["collectionFeatured"]
+        XCTAssertTrue(featured.waitForExistence(timeout: 5))
+        XCTAssertTrue(featured.label.contains("宣德青花"))
+        XCTAssertFalse(app.staticTexts["器物中的工艺、生活与交流"].exists)
+        shot("v352-ming-collection", app)
+        featured.tap()
+        XCTAssertTrue(app.staticTexts["宣德青花"].waitForExistence(timeout: 5))
+        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons["collectionCategory_objects"].tap()
+        XCTAssertTrue(app.navigationBars["器物"].waitForExistence(timeout: 5))
+    }
+
     @MainActor func testV110FiveUserExperienceRounds() throws {
         let navigation = launch(enterFamily: false)
         navigation.buttons["dynasty_prehistory"].tap()
@@ -821,7 +849,8 @@ final class MingJiUITests: XCTestCase {
         let app = launch()
         XCTAssertTrue(app.buttons["relative_di"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["祖先"].exists)
-        XCTAssertTrue(app.staticTexts["子女"].exists)
+        XCTAssertTrue(app.staticTexts["子女与承继"].exists)
+        XCTAssertFalse(app.staticTexts["婚姻与后妃关系"].exists)
         shot("v34-expanded-family", app)
 
         app.tabBars.buttons["朝代"].tap()
@@ -5177,9 +5206,9 @@ final class MingJiUITests: XCTestCase {
         XCTAssertTrue(app.sliders["historyTimeSlider"].exists)
         shot("v172-prehistory-map-first", app)
 
-        let countNote = app.staticTexts["29处遗址按历史问题分成三段；地图负责比较时间与位置，列表负责进入详细阅读。"]
-        reach(countNote, in: app, attempts: 16)
-        XCTAssertTrue(countNote.exists)
+        let count = app.staticTexts["prehistorySiteCount"]
+        reach(count, in: app, attempts: 16)
+        XCTAssertEqual(count.label, "29处")
         let baishiya = app.buttons["prehistoricGuide_baishiya"]
         reach(baishiya, in: app, attempts: 16)
         XCTAssertTrue(baishiya.isHittable)

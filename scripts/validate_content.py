@@ -3812,7 +3812,8 @@ if d['version'] >= 146:
  profile=next(item for item in d['dynastyProfiles'] if item['id']=='prehistory')
  assert v172_source_ids&set(profile['sources']) and all(term in profile['overview'] for term in ['郧县','白石崖','水洞沟','南庄头','井头山','裴李岗','凌家滩','石家河'])
  guide=(R/'App/PrehistoryTimelinePage.swift').read_text()
- assert '29处遗址按历史问题分成三段' in guide
+ assert all(f'("{title}",' in guide for title in ('远古人类','定居与农业','复杂聚落'))
+ assert 'prehistorySiteCount' in guide
  assert all(f'"{site_id}"' in guide for site_id in v172_site_ids)
  assert not re.search(r'本轮|补充内容|数据缺口|高标准|验收线|开发进度|AI生成|fallback|占位|正在完善|产品将|产品采用',corpus,re.I)
  print('V146 PASS: eight five-layer prehistory readings connect million-year human fossils, Denisovan evidence, lithic exchange, coastal adaptation, early food production and regional centers without collapsing sites into a single ancestry or dynasty')
